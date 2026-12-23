@@ -118,3 +118,6 @@ page=location.hash.slice(1)||'home';if(!menu.some(x=>x[0]===page))page='home';re
 (async()=>{await refresh();if(configured)try{admin=(await api('session')).authenticated}catch{}if(page==='admin')render()})();
 setInterval(()=>{if(page!=='admin'&&navigator.onLine)refresh()},15000);
 if('serviceWorker'in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{});
+
+function applyClubTheme(theme){document.documentElement.dataset.theme=theme;const b=document.querySelector('#theme-toggle');if(b){b.textContent=theme==='light'?'☾':'☀';b.setAttribute('aria-label',theme==='light'?'Gece moduna geç':'Gündüz moduna geç')}document.querySelector('meta[name="theme-color"]')?.setAttribute('content',theme==='light'?'#ffffff':'#000000')}
+let clubTheme;try{clubTheme=localStorage.getItem('ks-theme')}catch{}applyClubTheme(clubTheme==='light'||clubTheme==='dark'?clubTheme:matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');document.querySelector('#theme-toggle')?.addEventListener('click',()=>{const theme=document.documentElement.dataset.theme==='light'?'dark':'light';applyClubTheme(theme);try{localStorage.setItem('ks-theme',theme)}catch{}});
