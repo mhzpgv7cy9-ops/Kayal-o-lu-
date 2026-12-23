@@ -19,6 +19,7 @@ const setCookie=(res,t,max)=>res.setHeader('Set-Cookie','ks_session='+t+'; Path=
 function sameOrigin(req){try{return new URL(req.headers.origin).host===req.headers.host&&new URL(req.headers.origin).protocol==='https:'}catch{return false}}
 function passwordOk(v){if(typeof v!=='string'||v.length>200)return false;if(validHash()){const [salt,key]=process.env.ADMIN_PASSWORD_HASH.split(':');return timingSafeEqual(scryptSync(v,salt,64),Buffer.from(key,'hex'))}if(!validPassword())return false;return timingSafeEqual(Buffer.from(hash(v),'hex'),Buffer.from(hash(process.env.ADMIN_PASSWORD),'hex'))}
 async function current(){const raw=await redis('GET',KEY);return raw?JSON.parse(raw):blank()}
+function audioType(b){if(b.length<12)return null;if(b.toString('ascii',0,3)==='ID3')return 'audio/mpeg';if(b.toString('ascii',0,4)==='RIFF'&&b.toString('ascii',8,12)==='WAVE')return 'audio/wav';if(b.toString('ascii',4,8)==='ftyp')return 'audio/mp4';if(b.toString('ascii',0,4)==='OggS')return 'audio/ogg';if(b.toString('ascii',0,4)==='fLaC')return 'audio/flac';if(b[0]===255&&(b[1]&246)===240)return 'audio/aac';if(b[0]===255&&(b[1]&224)===224)return 'audio/mpeg';return null}
 export default async function handler(req,res){
  res.setHeader('Cache-Control','no-store');res.setHeader('Content-Type','application/json; charset=utf-8');
  const send=(s,v)=>res.status(s).json(v);
@@ -27,7 +28,7 @@ export default async function handler(req,res){
   if(req.method==='GET'&&action==='audio'){
    const id=req.query?.id;if(typeof id!=='string'||!/^[a-f0-9]{64}$/.test(id)||!configured())return send(404,{error:'Ses bulunamadı.'});
    let raw=await redis('GET','kayaliogluspor:audio:'+id);if(!raw){const n=Number(await redis('GET','kayaliogluspor:audio-count:'+id));if(!Number.isInteger(n)||n<1||n>32)return send(404,{error:'Ses bulunamadı.'});const parts=await Promise.all(Array.from({length:n},(_,i)=>redis('GET','kayaliogluspor:audio-part:'+id+':'+i)));if(parts.some(p=>!p))return send(404,{error:'Ses bulunamadı.'});raw=parts.join('')}
-   const b=Buffer.from(raw,'base64');res.setHeader('Content-Type','audio/mpeg');res.setHeader('Cache-Control','public, max-age=31536000, immutable');res.setHeader('Accept-Ranges','bytes');const range=req.headers.range;
+   const b=Buffer.from(raw,'base64');res.setHeader('Content-Type',audioType(b)||'audio/mpeg');res.setHeader('Cache-Control','public, max-age=31536000, immutable');res.setHeader('Accept-Ranges','bytes');const range=req.headers.range;
    if(range){const m=/^bytes=(\d*)-(\d*)$/.exec(range);let start=m&&m[1]?Number(m[1]):0,end=m&&m[2]?Math.min(Number(m[2]),b.length-1):b.length-1;if(m&&!m[1]&&m[2]){start=Math.max(0,b.length-Number(m[2]));end=b.length-1}if(!m||start>end||start>=b.length){res.setHeader('Content-Range','bytes */'+b.length);return res.status(416).end()}res.setHeader('Content-Range','bytes '+start+'-'+end+'/'+b.length);res.setHeader('Content-Length',end-start+1);return res.status(206).send(b.subarray(start,end+1))}
    res.setHeader('Content-Length',b.length);return res.status(200).send(b)
   }
@@ -57,7 +58,7 @@ export default async function handler(req,res){
    const key='kayaliogluspor:audio-part:'+hash(id)+':'+index;await redis('SET',key,base64,'EX',86400);return send(200,{ok:true})
   }
   if(action==='finishAudio'){
-   const {id,total}=req.body||{};if(typeof id!=='string'||!/^[a-f0-9-]{36}$/.test(id)||!Number.isInteger(total)||total<1||total>32)return send(400,{error:'Geçersiz ses.'});const digest=hash(id);const keys=Array.from({length:total},(_,i)=>'kayaliogluspor:audio-part:'+digest+':'+i);const parts=await Promise.all(keys.map(k=>redis('GET',k)));if(parts.some(p=>!p))return send(400,{error:'Eksik ses parçası.'});const b=Buffer.from(parts.join(''),'base64');if(b.length<4||b.length>10000000||!(b.toString('ascii',0,3)==='ID3'||(b[0]===255&&(b[1]&224)===224)))return send(400,{error:'Geçerli MP3 gerekli.'});await Promise.all(keys.map(k=>redis('PERSIST',k)));await redis('SET','kayaliogluspor:audio-count:'+digest,String(total));return send(200,{id:digest})
+   const {id,total}=req.body||{};if(typeof id!=='string'||!/^[a-f0-9-]{36}$/.test(id)||!Number.isInteger(total)||total<1||total>32)return send(400,{error:'Geçersiz ses.'});const digest=hash(id);const keys=Array.from({length:total},(_,i)=>'kayaliogluspor:audio-part:'+digest+':'+i);const parts=await Promise.all(keys.map(k=>redis('GET',k)));if(parts.some(p=>!p))return send(400,{error:'Eksik ses parçası.'});const b=Buffer.from(parts.join(''),'base64');if(b.length>10000000||!audioType(b))return send(400,{error:'Desteklenen bir ses dosyası gerekli (MP3, M4A, WAV, AAC, OGG, FLAC).'});await Promise.all(keys.map(k=>redis('PERSIST',k)));await redis('SET','kayaliogluspor:audio-count:'+digest,String(total));return send(200,{id:digest})
   }
   if(action==='uploadAudio'){
    const {base64}=req.body||{};if(typeof base64!=='string'||base64.length>4000000||!/^[A-Za-z0-9+/]+={0,2}$/.test(base64))return send(400,{error:'MP3 en fazla 3 MB olabilir.'});
