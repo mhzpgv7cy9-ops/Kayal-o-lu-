@@ -10,3 +10,5 @@ button{color:#fff}.brand,.menu,.quick,.outline,.tabs button,.form-actions button
 @media(max-width:650px){aside,#bottom{background:var(--header)}.brand{min-width:0}.brand small{letter-spacing:0;font-size:9px}.brand span{overflow-wrap:anywhere}#theme-toggle{padding:6px 8px}.header{gap:5px}.menu{padding:5px}}
 
 .sponsor-card img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;object-position:center;background:var(--panel);border-radius:8px;margin-bottom:14px}.sponsor-card{overflow:hidden}
+
+.grid.sponsor-list{grid-template-columns:minmax(0,1fr);gap:16px}.sponsor-list .sponsor-card{width:100%;text-align:center}.sponsor-list .sponsor-card img{width:100%;height:clamp(150px,42vw,320px);aspect-ratio:auto;object-fit:contain;object-position:center}
