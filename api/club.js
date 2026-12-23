@@ -24,6 +24,13 @@ export default async function handler(req,res){
  const send=(s,v)=>res.status(s).json(v);
  const action=typeof req.query?.action==='string'?req.query.action:'';
  try{
+  if(req.method==='GET'&&action==='audio'){
+   const id=req.query?.id;if(typeof id!=='string'||!/^[a-f0-9]{64}$/.test(id)||!configured())return send(404,{error:'Ses bulunamadı.'});
+   const raw=await redis('GET','kayaliogluspor:audio:'+id);if(!raw)return send(404,{error:'Ses bulunamadı.'});
+   const b=Buffer.from(raw,'base64');res.setHeader('Content-Type','audio/mpeg');res.setHeader('Cache-Control','public, max-age=31536000, immutable');res.setHeader('Accept-Ranges','bytes');const range=req.headers.range;
+   if(range){const m=/^bytes=(\d*)-(\d*)$/.exec(range);let start=m&&m[1]?Number(m[1]):0,end=m&&m[2]?Math.min(Number(m[2]),b.length-1):b.length-1;if(m&&!m[1]&&m[2]){start=Math.max(0,b.length-Number(m[2]));end=b.length-1}if(!m||start>end||start>=b.length){res.setHeader('Content-Range','bytes */'+b.length);return res.status(416).end()}res.setHeader('Content-Range','bytes '+start+'-'+end+'/'+b.length);res.setHeader('Content-Length',end-start+1);return res.status(206).send(b.subarray(start,end+1))}
+   res.setHeader('Content-Length',b.length);return res.status(200).send(b)
+  }
   if(req.method==='GET'&&action==='image'){
    const id=req.query?.id;if(typeof id!=='string'||!/^[a-f0-9]{64}$/.test(id)||!configured())return send(404,{error:'Görsel bulunamadı.'});
    const raw=await redis('GET','kayaliogluspor:image:'+id);if(!raw)return send(404,{error:'Görsel bulunamadı.'});
@@ -45,6 +52,11 @@ export default async function handler(req,res){
   }
   const t=cookie(req);if(!t||!await redis('GET',tokenKey(t)))return send(401,{error:'Oturum açmalısın.'});
   if(action==='logout'){await redis('DEL',tokenKey(t));setCookie(res,'',0);return send(200,{ok:true})}
+  if(action==='uploadAudio'){
+   const {base64}=req.body||{};if(typeof base64!=='string'||base64.length>4000000||!/^[A-Za-z0-9+/]+={0,2}$/.test(base64))return send(400,{error:'MP3 en fazla 3 MB olabilir.'});
+   const b=Buffer.from(base64,'base64');if(b.length<4||b.length>3000000||!(b.toString('ascii',0,3)==='ID3'||(b[0]===255&&(b[1]&224)===224)))return send(400,{error:'Geçerli MP3 gerekli.'});
+   const id=hash(base64);await redis('SET','kayaliogluspor:audio:'+id,base64);return send(200,{id})
+  }
   if(action==='upload'){
    const {type,base64}=req.body||{};if(!['image/jpeg','image/png','image/webp'].includes(type)||typeof base64!=='string'||base64.length>1400000||!/^[A-Za-z0-9+/]+={0,2}$/.test(base64))return send(400,{error:'Geçersiz görsel veya dosya çok büyük.'});
    const b=Buffer.from(base64,'base64');const valid=type==='image/jpeg'?b[0]===255&&b[1]===216&&b[2]===255:type==='image/png'?b.subarray(0,8).toString('hex')==='89504e470d0a1a0a':b.toString('ascii',0,4)==='RIFF'&&b.toString('ascii',8,12)==='WEBP';if(!valid||b.length>1000000)return send(400,{error:'Geçersiz görsel.'});
