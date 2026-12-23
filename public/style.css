@@ -17,4 +17,4 @@ button{color:#fff}.brand,.menu,.quick,.outline,.tabs button,.form-actions button
 
 
 /* Club colours layered over the original day/night background */
-body,:root[data-theme="light"] body{background:linear-gradient(135deg,rgba(245,197,24,.24),transparent 42%,rgba(168,13,36,.28)),var(--bg);background-attachment:fixed;min-height:100vh}.layout main{background:transparent}.header{border-bottom:3px solid #f5c518;box-shadow:0 2px 0 #a80d24}.card{border-top:2px solid #a80d24}.card h3{border-left:3px solid #f5c518;padding-left:8px}
+body,:root[data-theme="light"] body{background:linear-gradient(135deg,rgba(245,197,24,.95) 0%,rgba(245,197,24,.78) 18%,transparent 48%,rgba(168,13,36,.85) 80%,#a80d24 100%),var(--bg);background-attachment:fixed;min-height:100vh}.layout main{background:transparent}.header{border-bottom:3px solid #f5c518;box-shadow:0 2px 0 #a80d24}.card{border-top:2px solid #a80d24}.card h3{border-left:3px solid #f5c518;padding-left:8px}
