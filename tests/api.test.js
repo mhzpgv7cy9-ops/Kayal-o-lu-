@@ -1,0 +1,22 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {scryptSync} from 'node:crypto';
+import handler from '../api/club.js';
+import {blank} from '../lib/model.js';
+function req(method='GET',action='',body={},cookie='',origin='https://ks.test'){return {method,query:{action},body,headers:{host:'ks.test',origin,cookie,'x-forwarded-for':'127.0.0.1'}}}
+async function call(request){const out={headers:{},setHeader(k,v){this.headers[k]=v},status(n){this.code=n;return this},json(v){this.body=v;return this}};await handler(request,out);return out}
+test('unconfigured mode is read-only and empty',async()=>{delete process.env.UPSTASH_REDIS_REST_URL;delete process.env.UPSTASH_REDIS_REST_TOKEN;delete process.env.ADMIN_PASSWORD_HASH;const r=await call(req());assert.equal(r.code,200);assert.deepEqual(r.body.data,blank());assert.equal((await call(req('POST','save',{data:blank()}))).code,503)});
+test('authenticated CRUD flow with mock storage, CSRF, expired/logout and version collision',async()=>{
+ const env={UPSTASH_REDIS_REST_URL:'https://mock.invalid',UPSTASH_REDIS_REST_TOKEN:'mock',ADMIN_PASSWORD_HASH:'0'.repeat(32)+':'+scryptSync('test-password-123','0'.repeat(32),64).toString('hex')};Object.assign(process.env,env);
+ const db=new Map(),real=global.fetch;global.fetch=async(url,o)=>{const [cmd,...a]=JSON.parse(o.body);let result=null;if(cmd==='GET')result=db.get(a[0])??null;if(cmd==='SET'){db.set(a[0],a[1]);result='OK'}if(cmd==='DEL'){result=Number(db.delete(a[0]))}if(cmd==='EVAL'){if(a[0].includes('INCR')){result=Number(db.get(a[2])||0)+1;db.set(a[2],result)}else {const old=db.get(a[2]);const v=old?JSON.parse(old).version:0;result=Number(v===Number(a[3]));if(result)db.set(a[2],a[4])}}return {ok:true,json:async()=>({result})}};
+ try{
+ assert.equal((await call(req('POST','save',{data:blank()}))).code,401);
+ assert.equal((await call(req('POST','login',{password:'test-password-123'},'','https://other.test'))).code,403);
+ assert.equal((await call(req('POST','login',{password:'wrong'}))).code,401);
+ const login=await call(req('POST','login',{password:'test-password-123'}));assert.equal(login.code,200);assert.match(login.headers['Set-Cookie'],/HttpOnly; Secure; SameSite=Strict/);const session=login.headers['Set-Cookie'].split(';')[0];
+ assert.equal((await call(req('GET','session',{},session))).body.authenticated,true);
+ const d=blank();d.news.push({id:'test',title:'Test',date:'2026-12-23',body:'Test',image:''});const save=await call(req('POST','save',{data:d},session));assert.equal(save.code,200);assert.equal(save.body.data.version,1);assert.equal((await call(req())).body.data.news[0].title,'Test');assert.equal((await call(req('POST','save',{data:d},session))).code,409);
+ const next=save.body.data;next.news=[];assert.equal((await call(req('POST','save',{data:next},session))).code,200);
+ assert.equal((await call(req('POST','logout',{},session))).code,200);assert.equal((await call(req('POST','save',{data:next},session))).code,401);
+ }finally{global.fetch=real;for(const key of Object.keys(env))delete process.env[key]}
+});
