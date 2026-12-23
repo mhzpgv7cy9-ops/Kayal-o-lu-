@@ -70,7 +70,18 @@ function installation(){return [heading('Uygulamayı yükle','Kayalıoğluspor h
 async function api(action,body){const r=await fetch('/api/club'+(action?'?action='+encodeURIComponent(action):''),{method:body?'POST':'GET',headers:body?{'Content-Type':'application/json'}:{},body:body?JSON.stringify(body):undefined,credentials:'same-origin',cache:'no-store'});const j=await r.json();if(!r.ok)throw Error(j.error||'İstek başarısız');return j}
 async function refresh(){const beforeTV=JSON.stringify(data.youtube);try{const r=await api('');data=r.data;configured=r.configured;offline=false;loaded=true;try{localStorage.setItem('ks-public-v1',JSON.stringify(data))}catch{}}catch{offline=true;try{const saved=localStorage.getItem('ks-public-v1');if(saved)data=JSON.parse(saved)}catch{}}$('#connection').textContent=offline?' · Çevrimdışı / son kayıtlar':loaded&&!configured?' · Kurulum bekleniyor':'';if(page!=='admin'&&(page!=='tv'||beforeTV!==JSON.stringify(data.youtube)))render()}
 function field(k,label,type='text',required=false,value=''){let input;if(Array.isArray(type)){input=E('select','',type.map(v=>{const o=E('option','',statuses[v]||v);o.value=v;return o}));input.value=value||type[0]}else if(type==='textarea'){input=E('textarea','');input.value=value??''}else{input=E('input','');input.type=type;input.value=value??'';if(type==='number'){input.min='0';input.max='9999';input.step='1'}}
- input.name=k;input.required=!!required;return E('label','field',label,input)}
+ input.name=k;input.required=!!required;
+ if(k==='image'){
+  const file=E('input','');file.type='file';file.accept='image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp';const status=E('span','meta','');const preview=img(value,'Görsel önizleme')||E('img','');preview.alt='Görsel önizleme';preview.hidden=!value;preview.width=120;
+  file.addEventListener('change',async()=>{const selected=file.files[0];if(!selected)return;const submit=file.form?.querySelector('button[type=submit]');if(submit)submit.disabled=true;file.disabled=true;status.textContent='Yükleniyor…';try{
+   if(selected.size>15000000)throw Error('En fazla 15 MB dosya seçin.');
+   const bitmap=await createImageBitmap(selected);const canvas=document.createElement('canvas');const scale=Math.min(1,1600/Math.max(bitmap.width,bitmap.height));canvas.width=Math.max(1,Math.round(bitmap.width*scale));canvas.height=Math.max(1,Math.round(bitmap.height*scale));canvas.getContext('2d').drawImage(bitmap,0,0,canvas.width,canvas.height);bitmap.close();
+   let encoded=canvas.toDataURL('image/webp',0.88);if(encoded.length>1300000)encoded=canvas.toDataURL('image/webp',0.65);if(encoded.length>1300000)throw Error('Görsel çok büyük; daha küçük bir dosya seçin.');
+   const [header,base64]=encoded.split(',');const type=header.slice(5).split(';')[0];const result=await api('upload',{type,base64});input.value=location.origin+'/api/club?action=image&id='+result.id;preview.src=input.value;preview.hidden=false;status.textContent='Görsel yüklendi. Kaydet düğmesine basın.';
+  }catch(e){status.textContent=e.message}finally{file.disabled=false;if(submit)submit.disabled=false;file.value=''}});
+  return E('div','field',E('label','field',label,input),E('label','field','Telefondan görsel seç (JPG, PNG, WebP)',file),status,preview)
+ }
+ return E('label','field',label,input)}
 function submitForm(fields,fn,label='Kaydet'){const f=E('form','form',fields);const b=E('button','',label);b.type='submit';f.append(b);f.addEventListener('submit',async e=>{e.preventDefault();b.disabled=true;try{await fn(Object.fromEntries(new FormData(f)))}catch(err){toast(err.message)}finally{b.disabled=false}});return f}
 async function saveContent(next){const r=await api('save',{data:next});data=r.data;try{localStorage.setItem('ks-public-v1',JSON.stringify(data))}catch{}toast('İçerik kaydedildi ve yayınlandı.');editId=null;render()}
 function adminView(){
