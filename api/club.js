@@ -24,6 +24,11 @@ export default async function handler(req,res){
  const send=(s,v)=>res.status(s).json(v);
  const action=typeof req.query?.action==='string'?req.query.action:'';
  try{
+  if(req.method==='GET'&&action==='image'){
+   const id=req.query?.id;if(typeof id!=='string'||!/^[a-f0-9]{64}$/.test(id)||!configured())return send(404,{error:'Görsel bulunamadı.'});
+   const raw=await redis('GET','kayaliogluspor:image:'+id);if(!raw)return send(404,{error:'Görsel bulunamadı.'});
+   const {type,base64}=JSON.parse(raw);res.setHeader('Content-Type',type);res.setHeader('Cache-Control','public, max-age=31536000, immutable');return res.status(200).send(Buffer.from(base64,'base64'))
+  }
   if(req.method==='GET'&&action===''){return configured()?send(200,{data:await current(),configured:authConfigured()}):send(200,{data:blank(),configured:false})}
   if(!authConfigured())return send(503,{error:'Yönetim altyapısı henüz kurulmadı.'});
   if(req.method==='GET'&&action==='session'){const t=cookie(req);return send(200,{authenticated:!!(t&&await redis('GET',tokenKey(t)))})}
@@ -40,6 +45,11 @@ export default async function handler(req,res){
   }
   const t=cookie(req);if(!t||!await redis('GET',tokenKey(t)))return send(401,{error:'Oturum açmalısın.'});
   if(action==='logout'){await redis('DEL',tokenKey(t));setCookie(res,'',0);return send(200,{ok:true})}
+  if(action==='upload'){
+   const {type,base64}=req.body||{};if(!['image/jpeg','image/png','image/webp'].includes(type)||typeof base64!=='string'||base64.length>1400000||!/^[A-Za-z0-9+/]+={0,2}$/.test(base64))return send(400,{error:'Geçersiz görsel veya dosya çok büyük.'});
+   const b=Buffer.from(base64,'base64');const valid=type==='image/jpeg'?b[0]===255&&b[1]===216&&b[2]===255:type==='image/png'?b.subarray(0,8).toString('hex')==='89504e470d0a1a0a':b.toString('ascii',0,4)==='RIFF'&&b.toString('ascii',8,12)==='WEBP';if(!valid||b.length>1000000)return send(400,{error:'Geçersiz görsel.'});
+   const id=hash(type+base64);await redis('SET','kayaliogluspor:image:'+id,JSON.stringify({type,base64}));return send(200,{id})
+  }
   if(action==='save'){
    if(JSON.stringify(req.body||{}).length>750000)return send(413,{error:'Veri çok büyük.'});
    let next;try{next=sanitize(req.body?.data)}catch(e){return send(400,{error:e.message})}
