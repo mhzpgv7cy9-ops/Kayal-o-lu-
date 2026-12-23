@@ -35,7 +35,7 @@ function article(r){return E('article','card',img(r.image,r.title),r.date?E('div
 function grid(rows,renderRow,cls='grid'){return rows.length?E('div',cls,rows.map(renderRow)):missing()}
 function home(){
  const live=data.matches.find(x=>x.status==='live');const upcoming=[...data.matches].filter(x=>x.status==='scheduled').sort((a,b)=>a.date.localeCompare(b.date))[0];const latest=sortDate(data.matches.filter(x=>x.status==='finished'))[0];const m=live||upcoming||latest;
- const hero=E('div','hero',E('div','hero-content',E('h1','','Kayalıoğlu Spor Kulübü',E('br'),'Resmî Uygulaması'),E('p','','Kulübün, maçın, tribünün bir arada.'),button('Maç merkezine git',()=>go('matches'))));
+ const hero=E('div','hero',E('div','hero-content',E('div','eyebrow','1956 · KAYALIOĞLUSPOR'),E('h1','','SARI KIRMIZI.',E('br'),'OMUZ OMUZA.'),E('p','','Kulübün, maçın, tribünün bir arada.'),button('Maç merkezine git',()=>go('matches'))));
  const quick=E('div','grid three',menu.filter(x=>['news','standings','players','tv','fans','sponsors'].includes(x[0])).map(([k,i,t])=>{const b=button('',()=>go(k),'quick');b.append(E('span','',i),t);return b}));
  return [hero,section(live?'Canlı maç':upcoming?'Sıradaki maç':latest?'Son maç':'Maç merkezi',m?matchCard(m):missing('Maç bilgisi bekleniyor','Fikstür eklendiğinde maç bilgileri burada görünecek.'),'matches'),section('Kulüp',quick),section('Son haberler',grid(sortDate(data.news).slice(0,2),article),'news')]
 }
