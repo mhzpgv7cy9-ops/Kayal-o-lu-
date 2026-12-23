@@ -42,11 +42,33 @@ function home(){
 function matches(){const filtered=data.matches.filter(m=>matchFilter==='all'||m.status===matchFilter);return [heading('Maç merkezi','Fikstür, sonuçlar, canlı skor ve ilk 11.'),E('div','tabs',[['all','Tümü'],['live','Canlı'],['scheduled','Fikstür'],['finished','Sonuçlar']].map(([v,t])=>button(t,()=>{matchFilter=v;render()},matchFilter===v?'active':''))),grid(sortDate(filtered),matchCard)]}
 function standings(){const rows=[...data.standings].sort((a,b)=>b.points-a.points||(b.gf-b.ga)-(a.gf-a.ga)||b.gf-a.gf);return [heading('Puan durumu','Yönetim tarafından girilen lig tablosu.'),rows.length?E('div','table-wrap',E('table','',E('thead','',E('tr','',['#','Takım','O','G','B','M','A','Y','AV','P'].map(t=>E('th','',t)))),E('tbody','',rows.map((r,i)=>E('tr','',[i+1,r.team,r.played,r.won,r.drawn,r.lost,r.gf,r.ga,r.gf-r.ga,r.points].map(v=>E('td','',v))))))):missing('Puan tablosu bekleniyor'),E('p','meta','Sıralama: puan, averaj ve atılan gol. Lig özel averaj kuralları otomatik uygulanmaz.')]}
 function players(){return [heading('Takım kadrosu','Oyuncu profilleri ve mevkiler.'),grid(data.players,r=>E('article','card',E('div','player',img(r.image,r.name)||E('div','player-placeholder',r.number||'KS'),E('div','',E('div','meta',r.number?'#'+r.number:'',r.position),E('h3','',r.name))),r.bio?E('p','',r.bio):null),'grid three')]}
-function tv(){const {channel,video}=data.youtube;let content=missing('Yayın henüz eklenmedi','YouTube kanalı ve yayın bilgisi yönetim panelinden eklenebilir.');if(/^[\w-]{11}$/.test(video)){const f=document.createElement('iframe');f.className='video';f.src='https://www.youtube-nocookie.com/embed/'+video;f.title='Kayalıoğluspor TV yayını';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';f.allowFullscreen=true;content=f}
- return [heading('Kayalıoğluspor TV','Canlı karşılaşmalar ve maç özetleri.'),E('div','card',content,channel?link('YouTube kanalını aç',channel):null,video?link('YouTube’da izle','https://www.youtube.com/watch?v='+video):null)]}
+const TV_CHANNEL='https://www.youtube.com/@kayalioglusportv';
+const tvArchive=[
+ {id:'fyFSvqkbQ6o',title:'Kayalıoğluspor- Gölmarmaraspor maç özeti',kind:'Maç özeti',duration:'2:54'},
+ {id:'Ea1lCBg0kUE',title:'Turgutalp gençlik karşısında bulduğumuz gol',kind:'Gol',duration:'0:23'},
+ {id:'lDqR5FCtG5Y',title:'Kayalıoğluspor-Gölmarmaraspor/ Manisa 1. Amatör 9. Hafta',kind:'Canlı yayın arşivi',duration:'2 sa 36 dk'}
+];
+function tvCard(v){
+ const thumbnail=img('https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg','');
+ const play=button('',()=>{
+  const f=document.createElement('iframe');f.className='video';f.src='https://www.youtube-nocookie.com/embed/'+v.id+'?autoplay=1';f.title=v.title;f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';f.allowFullscreen=true;play.replaceWith(f);
+ },'tv-play');
+ play.setAttribute('aria-label',v.title+' oynat');
+ play.append(thumbnail,E('span','tv-play-symbol','▶'),v.duration?E('span','tv-duration',v.duration):null);
+ return E('article','card tv-card',play,E('div','meta',v.kind),E('h3','',v.title),link('YouTube’da izle','https://www.youtube.com/watch?v='+v.id));
+}
+function tv(){
+ const {channel,video}=data.youtube;
+ const featured=/^[\w-]{11}$/.test(video)&&!tvArchive.some(v=>v.id===video)?{id:video,title:'Kayalıoğluspor TV yayını',kind:'Öne çıkan yayın'}:null;
+ return [heading('Kayalıoğluspor TV','Canlı karşılaşmalar ve maç özetleri.',link('YouTube kanalı',channel||TV_CHANNEL)),
+ featured?section('Öne çıkan yayın',tvCard(featured)):null,
+ section('Videolar',grid(tvArchive.filter(v=>v.kind!=='Canlı yayın arşivi'),tvCard)),
+ section('Canlı yayın arşivi',grid(tvArchive.filter(v=>v.kind==='Canlı yayın arşivi'),tvCard)),
+ E('div','card tv-links',link('Kanalın tüm videoları',TV_CHANNEL+'/videos'),link('Canlı yayınlar',TV_CHANNEL+'/streams'))]
+}
 function installation(){return [heading('Uygulamayı yükle','Kayalıoğluspor her zaman cebinde.'),E('div','card',E('h2','','Android / Chrome'),E('p','','Tarayıcı menüsünden Uygulamayı yükle veya Ana ekrana ekle seçeneğini kullan.'),installPrompt?button('Şimdi yükle',doInstall):null),section('iPhone / iPad',E('div','card',E('p','','Safari’de Paylaş düğmesine dokun. Ana Ekrana Ekle seçeneğini seç ve Ekle’ye bas.'))),section('Çevrimdışı kullanım',E('div','card',E('p','','İlk başarılı ziyaretten sonra uygulama ekranları ve son başarıyla alınan kulüp verileri internet olmadan da açılabilir. Canlı skor ve yönetim işlemleri internet gerektirir.')))]}
 async function api(action,body){const r=await fetch('/api/club'+(action?'?action='+encodeURIComponent(action):''),{method:body?'POST':'GET',headers:body?{'Content-Type':'application/json'}:{},body:body?JSON.stringify(body):undefined,credentials:'same-origin',cache:'no-store'});const j=await r.json();if(!r.ok)throw Error(j.error||'İstek başarısız');return j}
-async function refresh(){try{const r=await api('');data=r.data;configured=r.configured;offline=false;loaded=true;try{localStorage.setItem('ks-public-v1',JSON.stringify(data))}catch{}}catch{offline=true;try{const saved=localStorage.getItem('ks-public-v1');if(saved)data=JSON.parse(saved)}catch{}}$('#connection').textContent=offline?' · Çevrimdışı / son kayıtlar':loaded&&!configured?' · Kurulum bekleniyor':'';if(page!=='admin')render()}
+async function refresh(){const beforeTV=JSON.stringify(data.youtube);try{const r=await api('');data=r.data;configured=r.configured;offline=false;loaded=true;try{localStorage.setItem('ks-public-v1',JSON.stringify(data))}catch{}}catch{offline=true;try{const saved=localStorage.getItem('ks-public-v1');if(saved)data=JSON.parse(saved)}catch{}}$('#connection').textContent=offline?' · Çevrimdışı / son kayıtlar':loaded&&!configured?' · Kurulum bekleniyor':'';if(page!=='admin'&&(page!=='tv'||beforeTV!==JSON.stringify(data.youtube)))render()}
 function field(k,label,type='text',required=false,value=''){let input;if(Array.isArray(type)){input=E('select','',type.map(v=>{const o=E('option','',statuses[v]||v);o.value=v;return o}));input.value=value||type[0]}else if(type==='textarea'){input=E('textarea','');input.value=value??''}else{input=E('input','');input.type=type;input.value=value??'';if(type==='number'){input.min='0';input.max='9999';input.step='1'}}
  input.name=k;input.required=!!required;return E('label','field',label,input)}
 function submitForm(fields,fn,label='Kaydet'){const f=E('form','form',fields);const b=E('button','',label);b.type='submit';f.append(b);f.addEventListener('submit',async e=>{e.preventDefault();b.disabled=true;try{await fn(Object.fromEntries(new FormData(f)))}catch(err){toast(err.message)}finally{b.disabled=false}});return f}
@@ -56,7 +78,7 @@ function adminView(){
  if(!admin){const f=submitForm([field('password','Yönetici parolası','password',true)],async v=>{await api('login',v);admin=true;render();toast('Oturum açıldı.')},'Giriş yap');return [heading('Yönetim paneli','Yetkili kulüp yöneticileri için.'),E('div','card login-card',f)]}
  const tabs=E('div','tabs',Object.keys(schemas).map(k=>button(titles[k],()=>{editGroup=k;editId=null;render()},editGroup===k?'active':'')));
  const logout=button('Çıkış yap',async()=>{try{await api('logout',{});admin=false;render()}catch(e){toast(e.message)}},'outline');
- const current=editGroup==='youtube'?data.youtube:data[editGroup].find(r=>r.id===editId)||{};
+ const current=editGroup==='youtube'?{...data.youtube,channel:data.youtube.channel||TV_CHANNEL}:data[editGroup].find(r=>r.id===editId)||{};
  const f=submitForm(schemas[editGroup].map(([k,l,t,r])=>field(k,l,t,r,current[k])),async values=>{
   const next=structuredClone(data);
   if(editGroup==='youtube')next.youtube=values;else{const id=editId||crypto.randomUUID();const row={id,...values};next[editGroup]=[...next[editGroup].filter(r=>r.id!==id),row]}
@@ -73,6 +95,6 @@ window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installProm
 window.addEventListener('appinstalled',()=>{installPrompt=null;$('#install').hidden=true;toast('Uygulama yüklendi.')});
 window.addEventListener('online',refresh);window.addEventListener('offline',()=>{offline=true;$('#connection').textContent=' · Çevrimdışı';});
 page=location.hash.slice(1)||'home';if(!menu.some(x=>x[0]===page))page='home';render();
-(async()=>{await refresh();if(configured)try{admin=(await api('session')).authenticated}catch{}render()})();
+(async()=>{await refresh();if(configured)try{admin=(await api('session')).authenticated}catch{}if(page==='admin')render()})();
 setInterval(()=>{if(page!=='admin'&&navigator.onLine)refresh()},15000);
 if('serviceWorker'in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{});
