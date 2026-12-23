@@ -14,3 +14,6 @@ button{color:#fff}.brand,.menu,.quick,.outline,.tabs button,.form-actions button
 .grid.sponsor-list{grid-template-columns:minmax(0,1fr);gap:16px}.sponsor-list .sponsor-card{width:100%;text-align:center}.sponsor-list .sponsor-card img{width:100%;height:clamp(150px,42vw,320px);aspect-ratio:auto;object-fit:contain;object-position:center}
 
 .news-dialog{width:min(680px,calc(100% - 28px));max-height:85dvh;overflow:auto;color:var(--ink);background:var(--panel);border:1px solid var(--line)}.news-dialog::backdrop{background:#0009}.news-dialog img{height:auto;max-height:350px;object-fit:contain}.news-dialog .section-top{align-items:flex-start}.card>button.outline{margin-top:12px}
+
+/* Club colour background, with readable day/night surfaces */
+body{background:linear-gradient(135deg,#a80d24 0%,#a80d24 42%,#f5c518 100%);background-attachment:fixed;min-height:100vh} :root[data-theme="light"] body{background:linear-gradient(135deg,#f5c518 0%,#ffdf65 40%,#a80d24 100%);background-attachment:fixed} .layout main{background:var(--bg);border-radius:14px;padding:16px} footer{background:var(--header)}
