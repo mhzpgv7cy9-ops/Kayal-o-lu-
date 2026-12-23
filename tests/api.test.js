@@ -20,3 +20,13 @@ test('authenticated CRUD flow with mock storage, CSRF, expired/logout and versio
  assert.equal((await call(req('POST','logout',{},session))).code,200);assert.equal((await call(req('POST','save',{data:next},session))).code,401);
  }finally{global.fetch=real;for(const key of Object.keys(env))delete process.env[key]}
 });
+test('mobile setup supports Vercel KV variables and strong server-only password',async()=>{
+ const env={KV_REST_API_URL:'https://mock.invalid',KV_REST_API_TOKEN:'mock',ADMIN_PASSWORD:'test-only-strong-password'};Object.assign(process.env,env);
+ const real=global.fetch;global.fetch=async(url,o)=>{assert.equal(url,env.KV_REST_API_URL);const [cmd]=JSON.parse(o.body);return {ok:true,json:async()=>({result:cmd==='EVAL'?1:null})}};
+ try{
+ assert.equal((await call(req())).body.configured,true);
+ assert.equal((await call(req('POST','login',{password:'wrong'}))).code,401);
+ assert.equal((await call(req('POST','login',{password:env.ADMIN_PASSWORD}))).code,200);
+ process.env.ADMIN_PASSWORD='short';assert.equal((await call(req())).body.configured,false);
+ }finally{global.fetch=real;for(const key of Object.keys(env))delete process.env[key]}
+});

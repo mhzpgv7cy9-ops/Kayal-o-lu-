@@ -3,17 +3,21 @@ import {blank,sanitize} from '../lib/model.js';
 const KEY='kayaliogluspor:content:v1';
 const hash=v=>createHash('sha256').update(v).digest('hex');
 const tokenKey=t=>'kayaliogluspor:session:'+hash(t);
-const configured=()=>Boolean(process.env.UPSTASH_REDIS_REST_URL&&process.env.UPSTASH_REDIS_REST_TOKEN);
-const authConfigured=()=>configured()&&/^[a-f0-9]{32}:[a-f0-9]{128}$/.test(process.env.ADMIN_PASSWORD_HASH||'');
+const redisUrl=()=>process.env.UPSTASH_REDIS_REST_URL||process.env.KV_REST_API_URL;
+const redisToken=()=>process.env.UPSTASH_REDIS_REST_TOKEN||process.env.KV_REST_API_TOKEN;
+const configured=()=>Boolean(redisUrl()&&redisToken());
+const validHash=()=>/^[a-f0-9]{32}:[a-f0-9]{128}$/.test(process.env.ADMIN_PASSWORD_HASH||'');
+const validPassword=()=>typeof process.env.ADMIN_PASSWORD==='string'&&process.env.ADMIN_PASSWORD.length>=16&&process.env.ADMIN_PASSWORD.length<=200;
+const authConfigured=()=>configured()&&(validHash()||validPassword());
 async function redis(...cmd){
- const res=await fetch(process.env.UPSTASH_REDIS_REST_URL,{method:'POST',headers:{Authorization:'Bearer '+process.env.UPSTASH_REDIS_REST_TOKEN,'Content-Type':'application/json'},body:JSON.stringify(cmd),signal:AbortSignal.timeout(8000)});
+ const res=await fetch(redisUrl(),{method:'POST',headers:{Authorization:'Bearer '+redisToken(),'Content-Type':'application/json'},body:JSON.stringify(cmd),signal:AbortSignal.timeout(8000)});
  if(!res.ok)throw Error('Storage unavailable');
  const j=await res.json();if(j.error)throw Error('Storage unavailable');return j.result
 }
 const cookie=req=>(req.headers.cookie||'').match(/(?:^|;\s*)ks_session=([a-f0-9]{64})(?:;|$)/)?.[1];
 const setCookie=(res,t,max)=>res.setHeader('Set-Cookie','ks_session='+t+'; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age='+max);
 function sameOrigin(req){try{return new URL(req.headers.origin).host===req.headers.host&&new URL(req.headers.origin).protocol==='https:'}catch{return false}}
-function passwordOk(v){if(typeof v!=='string'||v.length>200)return false;const [salt,key]=(process.env.ADMIN_PASSWORD_HASH||'').split(':');return timingSafeEqual(scryptSync(v,salt,64),Buffer.from(key,'hex'))}
+function passwordOk(v){if(typeof v!=='string'||v.length>200)return false;if(validHash()){const [salt,key]=process.env.ADMIN_PASSWORD_HASH.split(':');return timingSafeEqual(scryptSync(v,salt,64),Buffer.from(key,'hex'))}if(!validPassword())return false;return timingSafeEqual(Buffer.from(hash(v),'hex'),Buffer.from(hash(process.env.ADMIN_PASSWORD),'hex'))}
 async function current(){const raw=await redis('GET',KEY);return raw?JSON.parse(raw):blank()}
 export default async function handler(req,res){
  res.setHeader('Cache-Control','no-store');res.setHeader('Content-Type','application/json; charset=utf-8');
