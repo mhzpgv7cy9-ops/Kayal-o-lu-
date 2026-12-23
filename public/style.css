@@ -22,3 +22,5 @@ body,:root[data-theme="light"] body{background:linear-gradient(135deg,rgba(245,1
 .fan-banner{background:linear-gradient(125deg,#a80d24 0%,#78091a 75%,#f5c518 75%);color:#fff;padding:24px}.fan-banner h2{font-size:clamp(28px,7vw,48px);margin:12px 0}.fan-banner .meta{color:#ffe16b}.fan-banner button{margin:8px 8px 0 0;background:#f5c518;color:#181818}.fan-chant{white-space:pre-line;border-left:4px solid #f5c518;border-bottom:1px solid var(--line);padding:14px;margin:8px 0;font-weight:700}.fan-banner p{max-width:75%}
 
 .fan-audio{display:block;width:100%;margin-top:12px}
+
+.fan-banner .meta{letter-spacing:.08em}.details p{white-space:pre-line}
