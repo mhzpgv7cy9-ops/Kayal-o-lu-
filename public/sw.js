@@ -1,4 +1,4 @@
-const CACHE='ks-shell-v35', SHELL=['/','/index.html','/theme.js?v=35','/app.js?v=35','/style.css?v=35','/manifest.webmanifest','/club-logo.png','/club-icon-192.png','/club-icon-512.png'];
+const CACHE='ks-shell-v36', SHELL=['/','/index.html','/theme.js?v=36','/app.js?v=36','/style.css?v=36','/manifest.webmanifest','/club-logo.png','/club-icon-192.png','/club-icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('ks-shell-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==self.location.origin||u.pathname.startsWith('/api/'))return;
@@ -6,5 +6,5 @@ self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.me
  if(SHELL.includes(u.pathname)||SHELL.includes(u.pathname+u.search))e.respondWith(fetch(e.request).then(r=>{if(r.ok){const copy=r.clone();caches.open(CACHE).then(c=>c.put(e.request,copy))}return r}).catch(()=>caches.match(e.request)))
 });
 
-self.addEventListener('push',e=>{let d={};try{d=e.data.json()}catch{}e.waitUntil(self.registration.showNotification(d.title||'Kayalıoğluspor',{body:d.body||'Yeni kulüp bildirimi',icon:'/club-icon-192.png',badge:'/club-icon-192.png',data:{page:['matches','news','tv'].includes(d.page)?d.page:'home'}}))});
-self.addEventListener('notificationclick',e=>{e.notification.close();const url=new URL('/#'+(e.notification.data?.page||'home'),self.location.origin).href;e.waitUntil(self.clients.matchAll({type:'window',includeUncontrolled:true}).then(async cs=>{for(const c of cs){if(new URL(c.url).origin===self.location.origin){await c.navigate(url);return c.focus()}}return self.clients.openWindow(url)}))});
+self.addEventListener('push',e=>{let d={};try{d=e.data.json()}catch{}e.waitUntil(self.registration.showNotification(d.title||'Kayalıoğluspor',{body:d.body||'Yeni kulüp bildirimi',icon:'/club-icon-192.png',badge:'/club-icon-192.png',data:{page:['matches','news','tv'].includes(d.page)?d.page:'home',matchId:d.matchId}}))});
+self.addEventListener('notificationclick',e=>{e.notification.close();const url=new URL('/#'+(e.notification.data?.page||'home')+(e.notification.data?.page==='matches'&&e.notification.data?.matchId?'/'+encodeURIComponent(e.notification.data.matchId):''),self.location.origin).href;e.waitUntil(self.clients.matchAll({type:'window',includeUncontrolled:true}).then(async cs=>{for(const c of cs){if(new URL(c.url).origin===self.location.origin){await c.navigate(url);return c.focus()}}return self.clients.openWindow(url)}))});
