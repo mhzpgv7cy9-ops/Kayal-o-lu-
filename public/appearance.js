@@ -1,4 +1,4 @@
-import {canonicalTeamKey} from './team-crests.js?v=88';
+import {canonicalTeamKey} from './team-crests.js?v=89';
 export const MENU_IDS=Object.freeze(['home','matches','news','standings','players','tv','fans','sponsors','membership','polls','magazine','store','notifications','instagram','archive','install','admin']);
 export const BANNER_TARGETS=Object.freeze(MENU_IDS.filter(id=>id!=='admin'));
 export const DEFAULT_BANNERS=Object.freeze([

@@ -90,3 +90,10 @@ table .team-crest{width:25px;height:25px;flex-basis:25px}
 .menu-notice-count{margin-left:auto}
 #notice-count[hidden],.menu-notice-count[hidden]{display:none!important}
 @media(max-width:420px){#notice-bell{width:34px;height:34px;flex-basis:34px}}
+
+.club-media{margin:0 0 12px;width:100%;overflow:hidden;border-radius:10px;background:var(--surface);border:1px solid var(--line)}
+.card .club-media .club-photo,.club-media .club-photo{display:block;width:100%;height:auto;max-height:300px;object-fit:contain;border-radius:0;background:#131313;margin:0}
+.club-media figcaption{padding:8px 10px;line-height:1.4}
+.club-gallery .card{padding:8px}.club-gallery .club-media{margin:0}
+.match-media{margin-top:12px}.match-media .club-photo{max-height:220px}
+.full-media .club-photo{max-height:65dvh}

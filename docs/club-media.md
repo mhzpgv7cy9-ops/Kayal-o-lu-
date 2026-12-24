@@ -1,0 +1,7 @@
+# Kulüp görselleri (v89)
+- Fotoğrafsız 11 hazır yerel basın haberine gerçek takım arşivi fotoğrafları veya ilgili maç özeti grafiği eklendi. Bir maçtan çekildiği doğrulanmayan fotoğraflar açık biçimde "Kulüp arşivi" olarak etiketlendi; tarihî İrfan Gürmen haberi kulüp armasıyla gösterilir.
+- 13 Aralık Soma maç karesinde Soma’da Spor / Cevdet Yıldırım kaynak bilgisi ve fotoğraftaki özgün işaretler korunmuştur. 19 Aralık 4–0 galibiyetine kullanıcı için hazırlanmış Kayalıoğluspor TV maç özeti grafiği eşlenmiştir.
+- Gördes beyaz formalı takım karesi arşiv olarak belirtilir. Diğer maçlara yanlış tarihli fotoğraf atanmaz.
+- Kulüp tarihi ve arşivinde fotoğraf bölümü; maç ve haber düzenleme ekranlarında görsel/altyazı alanı. Hazır haberler yönetimden düzenlenip veritabanında yayınlanabilir. Kullanıcının eklediği HTTPS fotoğraflar önceliklidir.
+- Galeri seçici iPhone'un sistem dosya/fotoğraf seçim ekranını açar; kullanıcı yalnız seçtiği görselleri yükler. Cihazda desteklenen resimler yeniden sıkıştırılır. Gerçek oyuncu yüzleri değiştirilmez, oyuncu kimliği tahmini yapılmaz.
+- Kaynaklar kullanıcının daha önce kulüp içeriği için gönderdiği siyah formalı takım fotoğrafı, beyaz formalı takım fotoğrafı, 13 Aralık Soma maç karesi ve mevcut 4–0 maç özeti grafiğidir. Statik WebP dosyaları EXIF taşımadan sıkıştırılmıştır. Yeni içerik veya fotoğraf yayınlamak için yine mevcut yetkili yönetim paneli ve veritabanı yeterlidir.
