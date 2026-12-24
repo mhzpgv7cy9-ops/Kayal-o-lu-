@@ -60,6 +60,7 @@ export default async function handler(req,res){
    const t=randomBytes(32).toString('hex');await redis('SET',tokenKey(t),'1','EX',28800);await redis('DEL',rate);setCookie(res,t,28800);return send(200,{authenticated:true})
   }
   const t=cookie(req);if(!t||!await redis('GET',tokenKey(t)))return send(401,{error:'Oturum açmalısın.'});
+  if(action==='fanMembers'){const cursor=String(req.body?.cursor||'0');if(!/^\d{1,24}$/.test(cursor))return send(400,{error:'Geçersiz sayfa.'});const phase=req.body?.phase==='legacy'?'legacy':'account';const result=await redis('SCAN',cursor,'MATCH',phase==='legacy'?'ks:fan:member:*':'ks:fan:account:*','COUNT',100);const keys=result[1];const rows=keys.length?await redis('MGET',...keys):[];const members=rows.filter(Boolean).map(x=>JSON.parse(x)).filter(m=>m.id).map(m=>({id:m.id,fullName:m.fullName||'',name:m.name||'',joined:m.joined||'',secured:!!m.passwordHash}));return send(200,{members,cursor:String(result[0]),phase})}
   if(action==='orders'){const rows=await redis('LRANGE','ks:store:orders',0,199);return send(200,{orders:rows.map(x=>JSON.parse(x))})}
   if(action==='logout'){await redis('DEL',tokenKey(t));setCookie(res,'',0);return send(200,{ok:true})}
   if(action==='uploadAudioPart'){
