@@ -40,10 +40,10 @@ export default async function handler(req,res){
   if(req.method==='GET'&&action===''){return configured()?send(200,{data:await current(),configured:authConfigured()}):send(200,{data:blank(),configured:false})}
   if(req.method==='POST'&&action==='order'){
    if(!configured()||!sameOrigin(req))return send(403,{error:'Geçersiz istek.'});
-   const {size,quantity,name,phone}=req.body||{};
-   if(!['S','M','L'].includes(size)||!Number.isInteger(quantity)||quantity<1||quantity>10||typeof name!=='string'||name.trim().length<2||name.length>100||typeof phone!=='string'||!/^[+0-9 ()-]{10,25}$/.test(phone))return send(400,{error:'Sipariş bilgilerini kontrol edin.'});
+   const {size,quantity,name,phone,address}=req.body||{};
+   if(size!=='L'||!Number.isInteger(quantity)||quantity<1||quantity>10||typeof name!=='string'||name.trim().length<2||name.length>100||typeof phone!=='string'||!/^[+0-9 ()-]{10,25}$/.test(phone)||typeof address!=='string'||address.trim().length<12||address.length>500)return send(400,{error:'Sipariş bilgilerini kontrol edin.'});
    const rate='ks:order:rate:'+hash(String(req.headers['x-real-ip']||req.headers['x-forwarded-for']||'unknown').split(',')[0]);const n=await redis('EVAL',"local n=redis.call('INCR',KEYS[1]); if n==1 then redis.call('EXPIRE',KEYS[1],3600) end; return n",1,rate);if(n>10)return send(429,{error:'Daha sonra tekrar deneyin.'});
-   const id='KS-'+randomBytes(8).toString('hex').toUpperCase();const row={id,product:'Kırmızı Kayalıoğluspor tişörtü',size,quantity,unitPrice:1000,total:quantity*1000,name:name.trim(),phone,created:new Date().toISOString(),status:'Onay bekliyor'};await redis('LPUSH','ks:store:orders',JSON.stringify(row));return send(200,{id})
+   const id='KS-'+randomBytes(8).toString('hex').toUpperCase();const row={id,product:'Kırmızı Kayalıoğluspor tişörtü',size,quantity,unitPrice:1000,total:quantity*1000,name:name.trim(),phone,address:address.trim(),created:new Date().toISOString(),status:'Onay bekliyor'};await redis('LPUSH','ks:store:orders',JSON.stringify(row));return send(200,{id,total:row.total})
   }
   if(!authConfigured())return send(503,{error:'Yönetim altyapısı henüz kurulmadı.'});
   if(req.method==='GET'&&action==='session'){const t=cookie(req);return send(200,{authenticated:!!(t&&await redis('GET',tokenKey(t)))})}
