@@ -1,3 +1,4 @@
+import {sanitizeAppearance} from '../public/appearance.js';
 import {orderNotice} from './push.js';
 import {randomBytes,createHash,scryptSync,timingSafeEqual} from 'node:crypto';
 import {blank,sanitize} from '../lib/model.js';
@@ -83,6 +84,8 @@ export default async function handler(req,res){
   if(action==='save'){
    if(JSON.stringify(req.body||{}).length>750000)return send(413,{error:'Veri çok büyük.'});
    let next;try{next=sanitize(req.body?.data)}catch(e){return send(400,{error:e.message})}
+   // Preserve appearance when an older installed app saves content without the new setting.
+   if(!Object.hasOwn(req.body?.data||{},'appearance'))next.appearance=sanitizeAppearance((await current()).appearance);
    const previous=next.version;next.version++;
    const script="local raw=redis.call('GET',KEYS[1]); local version=0; if raw then version=cjson.decode(raw).version end; if version~=tonumber(ARGV[1]) then return 0 end; redis.call('SET',KEYS[1],ARGV[2]); return 1";
    if(!await redis('EVAL',script,1,KEY,String(previous),JSON.stringify(next)))return send(409,{error:'Başka bir yönetici veriyi değiştirdi. Yenile ve tekrar dene.'});

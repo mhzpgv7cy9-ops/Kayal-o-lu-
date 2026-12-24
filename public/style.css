@@ -65,3 +65,20 @@ footer,footer #connection,footer .agency-credit,footer .agency-credit a{color:#0
 .match .team-identity,.quick-live .team-identity{justify-content:center;text-align:left}
 table .team-crest{width:25px;height:25px;flex-basis:25px}
 @media(max-width:430px){.team-crest{width:26px;height:26px;flex-basis:26px}.team-identity{gap:4px}.match .team-label{font-size:clamp(.79rem,3.5vw,1rem)}}
+
+/* Server-managed design: default identity preserved, optional uploaded banner photos. */
+.hero-banner-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
+.hero-carousel.has-banner-image:before{transform:none;inset:0;width:100%;background:linear-gradient(90deg,rgba(8,8,12,.85),rgba(8,8,12,.32));opacity:1;z-index:0}
+.hero-carousel.has-banner-image:after{display:none}
+.hero-carousel.has-banner-image .hero-content,.hero-carousel.has-banner-image .hero-content h1,.hero-carousel.has-banner-image .hero-content p,.hero-carousel.has-banner-image .eyebrow{color:white}
+.hero-carousel.has-banner-image .hero-dots{position:relative;z-index:1}
+[data-custom-colors="true"] .hero-carousel:not(.has-banner-image){background:linear-gradient(125deg,#171018,var(--red) 68%,var(--yellow))}
+[data-custom-colors="true"] .hero-carousel:not(.has-banner-image) .hero-content,[data-custom-colors="true"] .hero-carousel:not(.has-banner-image) .hero-content h1,[data-custom-colors="true"] .hero-carousel:not(.has-banner-image) .hero-content p,[data-custom-colors="true"] .hero-carousel:not(.has-banner-image) .eyebrow{color:white}
+[data-custom-colors="true"] .hero:before{background:var(--yellow)}
+[data-custom-colors="true"] .hero .hero-content button{background:var(--red);color:var(--brand-button-ink)}
+[data-custom-colors="true"] .header:after{background:linear-gradient(90deg,var(--red) 50%,var(--yellow) 50%)}
+.design-rows{display:grid;gap:12px;margin-top:12px}
+.design-row{display:grid;gap:10px}
+.appearance-admin input[type=color]{height:48px;padding:5px;max-width:100%}
+.appearance-admin .section-top{flex-wrap:wrap;gap:10px}
+.appearance-admin .form-actions{display:flex;flex-wrap:wrap;gap:6px}

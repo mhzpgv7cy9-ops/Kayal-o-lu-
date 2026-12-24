@@ -1,10 +1,7 @@
 name: Kayaliogluspor production deploy
+# Normal publishing is handled by Vercel's native GitHub integration on main.
+# This hook remains available only as a manual recovery action.
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'public/sw.js'
-      - '.github/workflows/deploy.yml'
   workflow_dispatch:
 permissions:
   contents: read
