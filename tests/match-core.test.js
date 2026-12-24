@@ -1,0 +1,13 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {sameFixture,mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows,automaticCandidates} from '../public/match-core.js';
+const day='2027-01-10',fixture={id:'fixture-test',home:'Karabulutspor',away:'Kayalıoğluspor',date:day+'T14:00',status:'scheduled',homeScore:null,awayScore:null};
+const feed={id:1234,home:'Karabulut Spor',away:'Kayaliogluspor',date:day,status:'live',homeScore:0,awayScore:1,events:'30 Gol'};
+const now=Date.parse(day+'T14:30:00+03:00');
+test('same fixture requires date, home and away; Turkish name variants accepted',()=>{assert(sameFixture(fixture,feed));assert(!sameFixture(fixture,{...feed,date:'2027-01-11'}));assert(!sameFixture(fixture,{...feed,home:feed.away,away:feed.home}));});
+test('manual score and reset cannot be overwritten, and result remains stable',()=>{for(const f of [{...fixture,manual:'yes'},{...fixture,status:'finished',homeScore:1,awayScore:0}])assert.deepEqual(mergeFixtures([f],[fixture],[feed]),[f]);assert.equal(mergeFixtures([fixture],[],[feed])[0].awayScore,1)});
+test('same-day live and final status are never converted to scheduled',()=>{const future={...fixture,date:'2027-01-17T14:00'};assert.equal(featuredMatch([{...fixture,status:'live',awayScore:1,homeScore:0},future],day).match.status,'live');assert.equal(featuredMatch([{...fixture,status:'finished',homeScore:0,awayScore:1},future],day).match.status,'finished')});
+test('active window limited to match time',()=>{assert(activeWindow([fixture],now));assert(!activeWindow([fixture],now-8*3600000));assert(!activeWindow([{...fixture,status:'finished'}],now))});
+test('notification links are safe and target exact match',()=>{assert.equal(matchHash(fixture.id),'#matches/fixture-test');assert.equal(matchHash('../admin'),'#matches')});
+test('event chronology newest first with no invented data',()=>assert.deepEqual(eventRows('10 Gol\n50 Sarı kart'),['50 Sarı kart','10 Gol']));
+test('automatic notices require saved exact fixture, valid time, unmodified record',()=>{assert.equal(automaticCandidates([feed],[fixture],now)[0].matchId,fixture.id);assert.equal(automaticCandidates([feed],[],now).length,0);assert.equal(automaticCandidates([feed],[{...fixture,manual:'yes'}],now).length,0);assert.equal(automaticCandidates([feed],[fixture],now+12*3600000).length,0);assert.equal(automaticCandidates([feed],[{...fixture,status:'finished'}],now).length,0)});

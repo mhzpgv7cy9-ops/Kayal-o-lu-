@@ -38,7 +38,7 @@ export default async function handler(req,res){
    const raw=await redis('GET','kayaliogluspor:image:'+id);if(!raw)return send(404,{error:'Görsel bulunamadı.'});
    const {type,base64}=JSON.parse(raw);res.setHeader('Content-Type',type);res.setHeader('Cache-Control','public, max-age=31536000, immutable');return res.status(200).send(Buffer.from(base64,'base64'))
   }
-  if(req.method==='GET'&&action===''){return configured()?send(200,{data:await current(),configured:authConfigured()}):send(200,{data:blank(),configured:false})}
+  if(req.method==='GET'&&action===''){if(req.query?.public==='1')res.setHeader('Cache-Control','public, max-age=0, s-maxage=5, stale-while-revalidate=5');return configured()?send(200,{data:await current(),configured:authConfigured()}):send(200,{data:blank(),configured:false})}
   if(req.method==='POST'&&action==='order'){
    if(!configured()||!sameOrigin(req))return send(403,{error:'Geçersiz istek.'});
    const {size,quantity,name,phone,address}=req.body||{};
@@ -89,5 +89,5 @@ export default async function handler(req,res){
    return send(200,{data:next})
   }
   return send(404,{error:'İşlem bulunamadı.'})
- }catch{return send(503,{error:'Sunucuya ulaşılamadı. Daha sonra tekrar dene.'})}
+ }catch{res.setHeader('Cache-Control','no-store');return send(503,{error:'Sunucuya ulaşılamadı. Daha sonra tekrar dene.'})}
 }
