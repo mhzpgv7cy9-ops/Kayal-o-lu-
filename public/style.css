@@ -97,3 +97,58 @@ table .team-crest{width:25px;height:25px;flex-basis:25px}
 .club-gallery .card{padding:8px}.club-gallery .club-media{margin:0}
 .match-media{margin-top:12px}.match-media .club-photo{max-height:220px}
 .full-media .club-photo{max-height:65dvh}
+
+/* Mobile-first match operator; separate from the fan-facing score page. */
+.operator-panel{--op-green:#13874b;display:grid;gap:12px;min-width:0;padding:14px;background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--red)}
+.operator-panel h2,.operator-panel h3,.operator-panel p{margin:0}
+.operator-panel h3{border:0;padding:0;font-size:15px}
+.operator-section-head,.operator-board-meta,.operator-settings{display:flex;justify-content:space-between;align-items:center;gap:8px;min-width:0}
+.operator-panel .operator-section-head h2{font-size:18px;letter-spacing:.02em}
+.operator-mode,.operator-state,.operator-event-badge{flex:none;font-size:10px;font-weight:800;padding:5px 8px;border-radius:5px;background:var(--surface);color:var(--ink);letter-spacing:.045em}
+.operator-settings{flex-wrap:wrap}
+.operator-switch{display:flex;align-items:center;gap:5px;font-size:12px;color:var(--ink);white-space:nowrap;cursor:pointer}
+.operator-panel .operator-switch input{accent-color:var(--red);margin:0}
+.operator-test{border-color:#e09b16}.operator-test .operator-mode{background:#f8d661;color:#282211}
+.operator-test-warning{font-size:12px;color:#282211;background:#f8d661;padding:9px;border-radius:6px}
+.operator-board{background:#14171b;border:1px solid #363d46;color:#fff;border-radius:12px;padding:12px;display:grid;gap:12px;text-align:center}
+.operator-board .meta{color:#b8c1cc;font-size:11px}
+.operator-board-meta{text-align:left}
+.operator-state{color:#e7eaee;background:#38404a}
+.operator-state.live{color:#fff;background:#13874b}
+.operator-state.half{color:#222;background:#f9c94c}
+.operator-scoreline{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:8px}
+.operator-scoreline .team-identity{display:flex;flex-direction:column;align-items:center;gap:7px;min-width:0;text-align:center;font-size:12px;line-height:1.2;overflow-wrap:anywhere;color:#fff}
+.operator-scoreline .team-label{white-space:normal;overflow:visible;max-width:100%}
+.operator-scoreline .team-crest{width:46px;height:46px;flex-basis:auto}
+.operator-scoreline .team-crest img{width:100%;height:100%}
+.operator-score{font-size:clamp(30px,7vw,54px);font-weight:900;font-variant-numeric:tabular-nums;white-space:nowrap;color:#fff;letter-spacing:-.045em}
+.operator-clock{font-size:22px;color:#75d8a0;font-variant-numeric:tabular-nums;line-height:1;letter-spacing:.02em}
+.operator-phase-actions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.operator-panel button{font-size:13px;min-height:44px;line-height:1.2;padding:9px 7px}
+.operator-panel button:disabled{opacity:.4;cursor:not-allowed}
+.operator-clock-controls{display:grid;grid-template-columns:minmax(90px,1fr) 2fr;align-items:end;gap:8px;padding:10px;background:var(--surface);border-radius:10px}
+.operator-clock-controls .field,.operator-fields .field{font-size:11px;margin:0;min-width:0}
+.operator-clock-controls input,.operator-fields input{margin-bottom:0!important;min-height:42px}
+.operator-clock-buttons{display:grid;grid-template-columns:36px 36px minmax(0,1fr);gap:5px}
+.operator-clock-buttons button:last-child{grid-column:1/-1}
+.operator-teams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.operator-team{min-width:0;display:grid;gap:7px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.operator-side{font-size:10px;letter-spacing:.08em;font-weight:800;color:var(--muted)}
+.operator-team .team-identity{justify-content:flex-start;gap:6px;font-weight:700;font-size:12px;text-align:left}
+.operator-team .team-label{white-space:normal;overflow-wrap:anywhere}
+.operator-team-cards{font-size:12px;color:var(--muted)}
+.operator-team-actions{display:grid;grid-template-columns:1fr;gap:5px}
+.operator-team-actions .operator-goal{background:#13874b;color:white;font-weight:800;font-size:15px}
+.operator-team-actions .outline{background:var(--panel);text-align:left;font-size:12px}
+.operator-composer{padding:12px;border:1px solid var(--red);border-radius:10px;display:grid;gap:8px;background:var(--surface)}
+.operator-event-badge:empty{display:none}.operator-event-badge{background:var(--red);color:#fff}
+.operator-fields{display:grid;grid-template-columns:minmax(75px,1fr) minmax(0,2fr);gap:8px}
+.operator-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.operator-publish{background:#13874b;color:white;font-weight:800}
+.operator-feedback{padding:10px;border-radius:8px;font-size:12px;color:var(--ink);background:var(--surface);border:1px solid var(--line)}
+.operator-timeline{padding:12px;background:var(--surface);border-radius:10px;display:grid;gap:8px}
+.operator-extras{padding:12px;border-radius:10px;background:var(--surface)}
+.operator-extras summary{font-size:14px;font-weight:800}
+.operator-extras .operator-actions{margin-top:10px}
+@media(min-width:700px){.operator-team-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.operator-team-actions .operator-goal{grid-column:1/-1}.operator-clock-controls{grid-template-columns:minmax(120px,1fr) 3fr}.operator-clock-buttons{grid-template-columns:44px 44px minmax(0,1fr) minmax(0,1fr)}.operator-clock-buttons button:last-child{grid-column:auto}}
+@media(max-width:420px){.operator-panel{padding:9px;gap:10px}.operator-panel .operator-section-head h2{font-size:15px}.operator-phase-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.operator-team{padding:7px}.operator-clock-controls{grid-template-columns:minmax(72px,1fr) minmax(0,2fr)}}

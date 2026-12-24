@@ -1,5 +1,5 @@
-importScripts('/notice-badge.js?v=89');
-const CACHE='ks-shell-v89', SHELL=['/','/index.html','/theme.js?v=89','/app.js?v=89','/match-core.js?v=89','/team-crests.js?v=89','/appearance.js?v=89','/notice-badge.js?v=89','/club-media.js?v=89','/style.css?v=89','/manifest.webmanifest','/club-logo.png','/club-icon-192.png','/club-icon-512.png','/crests/karabulut.png','/crests/karakurt.png','/crests/akhisar1922.png','/crests/kirkagac-altay.png','/crests/turgutalp.png','/crests/golmarmara.png'];
+importScripts('/notice-badge.js?v=90');
+const CACHE='ks-shell-v90', SHELL=['/','/index.html','/theme.js?v=90','/app.js?v=90','/match-core.js?v=90','/team-crests.js?v=90','/appearance.js?v=90','/notice-badge.js?v=90','/club-media.js?v=90','/live-operator.js?v=90','/style.css?v=90','/manifest.webmanifest','/club-logo.png','/club-icon-192.png','/club-icon-512.png','/crests/karabulut.png','/crests/karakurt.png','/crests/akhisar1922.png','/crests/kirkagac-altay.png','/crests/turgutalp.png','/crests/golmarmara.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('ks-shell-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==self.location.origin||u.pathname.startsWith('/api/'))return;
