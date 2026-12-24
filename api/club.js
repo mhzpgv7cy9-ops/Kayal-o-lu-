@@ -38,6 +38,13 @@ export default async function handler(req,res){
    const {type,base64}=JSON.parse(raw);res.setHeader('Content-Type',type);res.setHeader('Cache-Control','public, max-age=31536000, immutable');return res.status(200).send(Buffer.from(base64,'base64'))
   }
   if(req.method==='GET'&&action===''){return configured()?send(200,{data:await current(),configured:authConfigured()}):send(200,{data:blank(),configured:false})}
+  if(req.method==='POST'&&action==='order'){
+   if(!configured()||!sameOrigin(req))return send(403,{error:'Geçersiz istek.'});
+   const {size,quantity,name,phone}=req.body||{};
+   if(!['S','M','L'].includes(size)||!Number.isInteger(quantity)||quantity<1||quantity>10||typeof name!=='string'||name.trim().length<2||name.length>100||typeof phone!=='string'||!/^[+0-9 ()-]{10,25}$/.test(phone))return send(400,{error:'Sipariş bilgilerini kontrol edin.'});
+   const rate='ks:order:rate:'+hash(String(req.headers['x-real-ip']||req.headers['x-forwarded-for']||'unknown').split(',')[0]);const n=await redis('EVAL',"local n=redis.call('INCR',KEYS[1]); if n==1 then redis.call('EXPIRE',KEYS[1],3600) end; return n",1,rate);if(n>10)return send(429,{error:'Daha sonra tekrar deneyin.'});
+   const id='KS-'+randomBytes(8).toString('hex').toUpperCase();const row={id,product:'Kırmızı Kayalıoğluspor tişörtü',size,quantity,name:name.trim(),phone,created:new Date().toISOString(),status:'Onay bekliyor'};await redis('LPUSH','ks:store:orders',JSON.stringify(row));return send(200,{id})
+  }
   if(!authConfigured())return send(503,{error:'Yönetim altyapısı henüz kurulmadı.'});
   if(req.method==='GET'&&action==='session'){const t=cookie(req);return send(200,{authenticated:!!(t&&await redis('GET',tokenKey(t)))})}
   if(req.method!=='POST')return send(405,{error:'İşlem desteklenmiyor.'});
@@ -52,6 +59,7 @@ export default async function handler(req,res){
    const t=randomBytes(32).toString('hex');await redis('SET',tokenKey(t),'1','EX',28800);await redis('DEL',rate);setCookie(res,t,28800);return send(200,{authenticated:true})
   }
   const t=cookie(req);if(!t||!await redis('GET',tokenKey(t)))return send(401,{error:'Oturum açmalısın.'});
+  if(action==='orders'){const rows=await redis('LRANGE','ks:store:orders',0,199);return send(200,{orders:rows.map(x=>JSON.parse(x))})}
   if(action==='logout'){await redis('DEL',tokenKey(t));setCookie(res,'',0);return send(200,{ok:true})}
   if(action==='uploadAudioPart'){
    const {id,index,total,base64}=req.body||{};if(typeof id!=='string'||!/^[a-f0-9-]{36}$/.test(id)||!Number.isInteger(index)||!Number.isInteger(total)||total<1||total>32||index<0||index>=total||typeof base64!=='string'||base64.length>480000||!/^[A-Za-z0-9+/]+={0,2}$/.test(base64))return send(400,{error:'Geçersiz ses parçası.'});
