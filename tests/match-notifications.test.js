@@ -7,7 +7,7 @@ async function click(data,existing=false) {
   const listeners={};let opened,posted,closed=false,pending;
   const origin='https://example.test';
   const self={location:{origin},addEventListener:(k,v)=>listeners[k]=v,clients:{matchAll:async()=>existing?[{url:origin+'/#home',focus:async()=>{},postMessage:m=>posted=m}]:[],openWindow:async u=>opened=u}};
-  runInNewContext(code,{self,URL});
+  runInNewContext(code,{self,URL,importScripts:()=>{},KSNoticeBadge:{update:async()=>0,native:async()=>{}}});
   listeners.notificationclick({notification:{data,close:()=>closed=true},waitUntil:p=>pending=p});
   await pending;return {opened,posted,closed};
 }
