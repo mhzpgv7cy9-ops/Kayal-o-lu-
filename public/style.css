@@ -26,3 +26,5 @@ body,:root[data-theme="light"] body{background:linear-gradient(135deg,rgba(245,1
 .fan-banner .meta{letter-spacing:.08em}.details p{white-space:pre-line}
 
 .quick-live{border:2px solid #a80d24}.quick-live input:not([type=checkbox]),.quick-live select,.quick-live textarea{width:100%;margin:6px 0}.quick-live .quick-actions{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}.quick-live button{min-height:48px;white-space:normal}.quick-live .quick-goal{background:#a80d24;color:#fff;font-weight:800}.quick-live .muted{white-space:pre-line}.quick-live input[type=checkbox]{width:auto;margin-right:8px}
+
+.agency-credit{display:block;margin-top:8px;font-size:12px;line-height:1.6;text-align:center}.agency-credit a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
