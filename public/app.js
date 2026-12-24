@@ -153,10 +153,12 @@ function adminPushPanel(){const t=E('input',''),b=E('textarea',''),s=E('select',
 
 
 function quickLivePanel(){
- const rows=publicMatches().sort((a,b)=>a.date.localeCompare(b.date)),m=rows.find(x=>x.id===quickMatchId)||rows.find(x=>x.status==='live')||rows.find(x=>x.status==='scheduled')||rows.at(-1);
+ const rows=publicMatches().sort((a,b)=>a.date.localeCompare(b.date)),m=rows.find(x=>x.id===quickMatchId);
+ if(!m){const picker=E('select','',E('option','','— Fikstürden maç seçin —'),rows.map(x=>{const o=E('option','',x.date.slice(0,10)+' • '+x.home+' – '+x.away);o.value=x.id;return o}));picker.options[0].value='';picker.onchange=()=>{if(rows.some(x=>x.id===picker.value)){quickMatchId=picker.value;render()}};return E('section','card quick-live',E('h2','','CANLI MAÇ KONTROLÜ'),E('p','meta','1. Fikstürden ilgili maçı seçin. 2. Kadro, skor veya duyuruyu düzenleyin. 3. Bildirim gönderin.'),picker)}
+
  if(!m)return E('section','card',E('h2','','Canlı kontrol'),E('p','','Önce fikstür ekleyin.'));
  quickMatchId=m.id;
- const select=E('select','',rows.map(x=>{const o=E('option','',x.date.slice(0,10)+' • '+x.home+' – '+x.away);o.value=x.id;return o}));select.value=m.id;select.onchange=()=>{quickMatchId=select.value;render()};
+ const select=E('select','',rows.map(x=>{const o=E('option','',x.date.slice(0,10)+' • '+x.home+' – '+x.away);o.value=x.id;return o}));const resetOption=E('option','','— Başka maç seçin —');resetOption.value='';select.prepend(resetOption);select.value=m.id;select.onchange=()=>{quickMatchId=select.value;render()};
  const minute=E('input','');minute.placeholder='Dakika (45+2)';minute.value=m.minute||'';minute.maxLength=20;
  const player=E('input','');player.placeholder='Oyuncu / giren – çıkan';player.maxLength=150;
  const note=E('textarea','');note.placeholder='Maç anlatımı veya kadro';note.maxLength=2000;
