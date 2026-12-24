@@ -55,3 +55,13 @@ footer,footer #connection,footer .agency-credit,footer .agency-credit a{color:#0
 
 /* Match event chronology */
 .match-timeline{list-style:none;padding:0;margin:.7rem 0;display:grid;gap:.5rem}.match-timeline li{display:flex;align-items:flex-start;gap:.6rem;padding:.65rem .75rem;border:1px solid currentColor;border-radius:.65rem;overflow-wrap:anywhere}.event-icon{flex:0 0 1.5rem}.roster-lines{white-space:pre-line}
+
+/* Equal-size club crests, accessible name retained when unknown or missing. */
+.team-identity{display:inline-flex;align-items:center;gap:6px;min-width:0;max-width:100%;vertical-align:middle}
+.team-label{min-width:0;overflow-wrap:anywhere}
+.team-crest{display:inline-flex;flex:0 0 32px;width:32px;height:32px;align-items:center;justify-content:center;border-radius:7px;background:#fafafa;border:1px solid #e9e9e9;padding:2px;box-sizing:border-box}
+.team-crest img{width:100%;height:100%;object-fit:contain;display:block;border-radius:0}
+.match .team,.quick-live .team{min-width:0}
+.match .team-identity,.quick-live .team-identity{justify-content:center;text-align:left}
+table .team-crest{width:25px;height:25px;flex-basis:25px}
+@media(max-width:430px){.team-crest{width:26px;height:26px;flex-basis:26px}.team-identity{gap:4px}.match .team-label{font-size:clamp(.79rem,3.5vw,1rem)}}
