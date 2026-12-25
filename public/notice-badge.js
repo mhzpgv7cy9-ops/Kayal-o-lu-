@@ -36,5 +36,20 @@
  async function native(n,nav=root.navigator){
   try{if(n>0&&typeof nav?.setAppBadge==='function')await nav.setAppBadge(n);else if(n===0&&typeof nav?.clearAppBadge==='function')await nav.clearAppBadge()}catch{}
  }
- root.KSNoticeBadge={reduce,count,update,native};
+ // Only public push contents; private order notices never enter this local history.
+ function publicSnapshot(row){
+  if(!row||row.page==='admin'||typeof row.id!=='string'||!/^[a-zA-Z0-9-]{1,128}$/.test(row.id)||typeof row.title!=='string'||typeof row.body!=='string')return null;
+  return {id:row.id,title:row.title.slice(0,100),body:row.body.slice(0,700),page:['matches','news','tv','home'].includes(row.page)?row.page:'home',matchId:typeof row.matchId==='string'&&/^[a-zA-Z0-9-]{1,80}$/.test(row.matchId)?row.matchId:undefined,created:Number.isFinite(row.created)?row.created:Date.now()};
+ }
+ async function snapshots(row){
+  const database=await db();
+  return new Promise((resolve,reject)=>{
+   const tx=database.transaction('state',row?'readwrite':'readonly'),store=tx.objectStore('state'),req=store.get('public-notices');let result=[];
+   req.onsuccess=()=>{result=(Array.isArray(req.result)?req.result:[]).map(publicSnapshot).filter(r=>r&&r.created>=Date.now()-MAX_AGE);
+    if(row){const clean=publicSnapshot(row);if(clean){result=[clean,...result.filter(r=>r.id!==clean.id)].sort((a,b)=>b.created-a.created).slice(0,200);store.put(result,'public-notices')}}
+   };
+   tx.oncomplete=()=>resolve(result);tx.onerror=tx.onabort=()=>reject(tx.error||Error('Bildirim kaydı okunamadı'));
+  });
+ }
+ root.KSNoticeBadge={reduce,count,update,native,publicSnapshot,snapshots};
 })(globalThis);

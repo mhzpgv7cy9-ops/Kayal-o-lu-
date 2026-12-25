@@ -152,3 +152,5 @@ table .team-crest{width:25px;height:25px;flex-basis:25px}
 .operator-extras .operator-actions{margin-top:10px}
 @media(min-width:700px){.operator-team-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.operator-team-actions .operator-goal{grid-column:1/-1}.operator-clock-controls{grid-template-columns:minmax(120px,1fr) 3fr}.operator-clock-buttons{grid-template-columns:44px 44px minmax(0,1fr) minmax(0,1fr)}.operator-clock-buttons button:last-child{grid-column:auto}}
 @media(max-width:420px){.operator-panel{padding:9px;gap:10px}.operator-panel .operator-section-head h2{font-size:15px}.operator-phase-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.operator-team{padding:7px}.operator-clock-controls{grid-template-columns:minmax(72px,1fr) minmax(0,2fr)}}
+
+.notification-body{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65}.notification-detail{border-left:4px solid var(--red);padding:1.1rem}.notification-detail h2{margin-top:0;font-size:1.4rem;overflow-wrap:anywhere}.notification-detail .notification-body{font-size:1rem}

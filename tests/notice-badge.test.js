@@ -38,13 +38,13 @@ test('background push increments device badge while always displaying notificati
  await push('1','matches');await push('2','news');await push('2','news');await push('private','admin');
  assert.equal(shown.length,4);assert.deepEqual(counts,[1,2,2]);
  listeners.notificationclick({notification:{data:{noticeId:'1',page:'matches',matchId:'m1'},close(){}},waitUntil:p=>pending=p});await pending;
- assert.equal(counts.at(-1),1);assert(messages.some(m=>m.type==='NOTICE_BADGE_CHANGED'));assert.equal(messages.at(-1).hash,'#matches/m1');
+ assert.equal(counts.at(-1),1);assert(messages.some(m=>m.type==='NOTICE_BADGE_CHANGED'));assert.equal(messages.at(-1).hash,'#notifications/1');
 });
 test('app shell has accessible bell and same cache version as service worker',()=>{
  const html=readFileSync(new URL('../public/index.html',import.meta.url),'utf8'),app=readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
  assert.match(html,/id="notice-bell"[^>]+aria-label="Bildirimler"/);
  assert.match(html,/id="notice-count" hidden/);
- assert.match(app,/notice-badge\.js\?v=90/);
- assert.match(sw,/notice-badge\.js\?v=90/);
+ assert.match(app,/notice-badge\.js\?v=91/);
+ assert.match(sw,/notice-badge\.js\?v=91/);
  assert.match(app,/type:'readThrough',at:readAt/);
 });

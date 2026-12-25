@@ -1,5 +1,5 @@
-importScripts('/notice-badge.js?v=90');
-const CACHE='ks-shell-v90', SHELL=['/','/index.html','/theme.js?v=90','/app.js?v=90','/match-core.js?v=90','/team-crests.js?v=90','/appearance.js?v=90','/notice-badge.js?v=90','/club-media.js?v=90','/live-operator.js?v=90','/style.css?v=90','/manifest.webmanifest','/club-logo.png','/club-icon-192.png','/club-icon-512.png','/crests/karabulut.png','/crests/karakurt.png','/crests/akhisar1922.png','/crests/kirkagac-altay.png','/crests/turgutalp.png','/crests/golmarmara.png'];
+importScripts('/notice-badge.js?v=91');
+const CACHE='ks-shell-v91', SHELL=['/','/index.html','/theme.js?v=91','/app.js?v=91','/match-core.js?v=91','/team-crests.js?v=91','/appearance.js?v=91','/notice-badge.js?v=91','/club-media.js?v=91','/live-operator.js?v=91','/style.css?v=91','/manifest.webmanifest','/club-logo.png','/club-icon-192.png','/club-icon-512.png','/crests/karabulut.png','/crests/karakurt.png','/crests/akhisar1922.png','/crests/kirkagac-altay.png','/crests/turgutalp.png','/crests/golmarmara.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('ks-shell-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==self.location.origin||u.pathname.startsWith('/api/'))return;
@@ -8,5 +8,34 @@ self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.me
 });
 
 async function updateBadge(action){try{const n=await KSNoticeBadge.update(action);await KSNoticeBadge.native(n);const cs=await self.clients.matchAll({type:'window',includeUncontrolled:true});cs.forEach(c=>c.postMessage({type:'NOTICE_BADGE_CHANGED'}))}catch{}}
-self.addEventListener('push',e=>{let d={};try{d=e.data?.json()||{}}catch{};e.waitUntil(Promise.all([self.registration.showNotification(d.title||'Kayalıoğluspor',{body:d.body||'Yeni kulüp bildirimi',icon:'/club-icon-192.png',badge:'/club-icon-192.png',data:{page:['matches','news','tv','admin'].includes(d.page)?d.page:'home',matchId:d.matchId,noticeId:d.noticeId}}),self.clients.matchAll({type:'window',includeUncontrolled:true}).then(cs=>cs.forEach(c=>c.postMessage({type:'CONTENT_CHANGED'}))),d.page==='admin'?Promise.resolve():updateBadge({type:'receive',id:d.noticeId})]))});
-self.addEventListener('notificationclick',e=>{e.notification.close();const data=e.notification.data||{},id=data.noticeId||'',matchId=typeof data.matchId==='string'&&/^[a-zA-Z0-9-]{1,80}$/.test(data.matchId)?data.matchId:'';const isMatch=data.page==='matches';const hash=isMatch?'#matches'+(matchId?'/'+matchId:''):'#notifications'+(id?'/'+encodeURIComponent(id):'');const url=new URL(isMatch?'/'+hash:'/?notice='+encodeURIComponent(id||'latest')+hash,self.location.origin).href;e.waitUntil((async()=>{if(data.page!=='admin'&&id)await updateBadge({type:'read',id});const cs=await self.clients.matchAll({type:'window',includeUncontrolled:true});for(const c of cs){if(new URL(c.url).origin!==self.location.origin)continue;try{await c.focus();c.postMessage({type:isMatch?'OPEN_MATCHES':'OPEN_NOTIFICATION',hash});return}catch{}}await self.clients.openWindow(url)})())});
+function noticeId(value){return typeof value==='string'&&/^[a-zA-Z0-9-]{1,128}$/.test(value)?value:''}
+function localId(){return 'local-'+crypto.randomUUID()}
+async function rememberPublic(d){if(!['matches','news','tv','home'].includes(d.page))return;try{await KSNoticeBadge.snapshots({id:d.noticeId,title:d.title,body:d.body,page:d.page,matchId:d.matchId,created:d.created})}catch{}}
+self.addEventListener('push',e=>{
+ let d={};try{d=e.data?.json()||{}}catch{}
+ const id=noticeId(d.noticeId)||(d.page==='admin'?'':localId()),title=d.title||'Kayalıoğluspor',body=d.body||'Yeni kulüp bildirimi',page=['matches','news','tv','admin'].includes(d.page)?d.page:'home',created=Date.now();
+ e.waitUntil(Promise.all([
+  self.registration.showNotification(title,{body,icon:'/club-icon-192.png',badge:'/club-icon-192.png',data:{page,matchId:d.matchId,noticeId:id,created}}),
+  self.clients.matchAll({type:'window',includeUncontrolled:true}).then(cs=>cs.forEach(c=>c.postMessage({type:'CONTENT_CHANGED'}))),
+  page==='admin'?Promise.resolve():Promise.all([rememberPublic({noticeId:id,title,body,page,matchId:d.matchId,created}),updateBadge({type:'receive',id})])
+ ]));
+});
+self.addEventListener('notificationclick',e=>{
+ const n=e.notification,d=n.data||{},privateNotice=d.page==='admin',id=noticeId(d.noticeId)||(!privateNotice&&n.title&&n.body?localId():''),hash='#notifications'+(id?'/'+id:'');
+ const url=new URL('/?notice='+encodeURIComponent(id||'latest')+hash,self.location.origin).href;
+ e.waitUntil((async()=>{
+  if(!privateNotice&&id){
+   // Old OS notifications can still supply their real title/body even when originally delivered without an ID.
+   if(n.title&&n.body)await rememberPublic({noticeId:id,title:n.title,body:n.body,page:d.page,matchId:d.matchId,created:d.created||Date.now()});
+   await updateBadge({type:'read',id});
+  }
+  n.close();
+  const cs=await self.clients.matchAll({type:'window',includeUncontrolled:true});
+  for(const c of cs){if(new URL(c.url).origin!==self.location.origin)continue;try{
+   // Navigate the existing iOS PWA window to the exact URL: message-only delivery may be missed during wake.
+   if(typeof c.navigate==='function'){try{const next=await c.navigate(url);if(next){await next.focus();return}}catch{}}
+   await c.focus();c.postMessage({type:'OPEN_NOTIFICATION',hash});return;
+  }catch{}}
+  await self.clients.openWindow(url);
+ })());
+});
