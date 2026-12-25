@@ -51,11 +51,11 @@ export function fallbackOutput(value){
  const summary=value.allTrusted&&typeof value.tavilySummary==='string'?clean(value.tavilySummary).slice(0,1500):'';
  const sources=rows.map(r=>({url:sourceUrl(r.url),title:clean(r.title).slice(0,140)}));
  const tokens=summary.toLocaleLowerCase('en-US').match(/\p{L}+/gu)||[];
- const englishWords=new Set(['the','is','are','when','and','of','to','in','a','an','if','player','players','ball','with','according','must','than','their','from','be']);
+ const englishWords=new Set(['the','is','are','when','and','of','to','in','a','an','if','player','players','ball','with','according','must','than','their','from','be','this','that','these','not','do','does','provided','sources','therefore','has','have','can','cannot','will','would','which','information','about']);
  const turkishWords=new Set(['ve','bir','ile','için','olan','olarak','ise','veya','göre','oyuncu','top','takım','maç','bu','da','de','daha','oyuncunun']);
- const clearlyEnglish=tokens.filter(w=>englishWords.has(w)).length>=4&&tokens.filter(w=>turkishWords.has(w)).length<2&&!/[çğıöşüİ]/i.test(summary);
+ const clearlyEnglish=tokens.filter(w=>englishWords.has(w)).length>=4&&tokens.filter(w=>turkishWords.has(w)).length<2;
  if(summary.length>=10&&!clearlyEnglish)return {mode:'tavily',answer:summary,sources};
- return {mode:'web-results',answer:'Türkçe otomatik özet alınamadı. Tavily aramasında bulunan kaynaklar:\n'+rows.map(r=>clean(r.title).slice(0,140)+' · '+clean(r.content).slice(0,140)+'…').join('\n\n'),sources};
+ return {mode:'web-results',answer:'Türkçe otomatik özet alınamadı. Aşağıdaki web kaynaklarından bilgiyi kontrol edebilirsin.',sources};
 }
 export function createHandler({db=redis,generate=research,env=process.env,now=Date.now}={}){
  return async function handler(req,res){

@@ -6,8 +6,23 @@ const club=v=>normalize(v).includes('kayalioglu');
 const formatDate=v=>{const s=String(v||'');const m=s.match(/^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?/);return m?m[3]+'.'+m[2]+'.'+m[1]+(m[4]?' · '+m[4]+'.'+m[5]+' TSİ':''):'Tarih açıklanmadı'};
 const source=(title,url)=>({title,url});
 const local=(answer,sources)=>({mode:'club',answer,sources});
-export function localAnswer(question,{matches=[],standings=[],official,news=[],now=Date.now()}={}){
+const appSource=(title,page)=>source(title,'https://kayaliogluspor.vercel.app/#'+page);
+export function localAnswer(question,{matches=[],standings=[],official,news=[],roster=[],sponsors=[],academy=[],store=[],youtube={},now=Date.now()}={}){
  const q=normalize(question);
+ if(/(teknik direktor|antrenor|hoca|teknik ekip)/.test(q)&&!/(rakib|rakip|karabulut|golmarmara|akhisar 1922|karakurt|kirka[gğ]ac|turgutalp)/.test(q)){
+  const coaches=roster.filter(r=>r.coach);if(coaches.length)return local('Kulüp uygulamasında kayıtlı teknik ekip: '+coaches.map(r=>r.name+' — '+r.position).join('; ')+'.',[appSource('Takım kadrosu · Teknik ekip','players')]);
+ }
+ const players=roster.filter(r=>!r.coach),player=players.find(r=>normalize(r.name).length>=5&&q.includes(normalize(r.name)));
+ if(player){const stats=player.confirmedStats||{},parts=[player.name+' — '+(player.position||'Mevki teyit bekliyor')+'.'];if(player.number)parts.push('Kayıtlı forma numarası: '+player.number+'.');if(player.bio)parts.push(player.bio);if(/gol/.test(q))parts.push('Teyitli gol kaydı: '+(stats.goals==null?'Henüz doğrulanmadı':'en az '+stats.goals)+'.');return local(parts.join('\n'),[appSource('Oyuncu profilleri','players')])}
+ if(/(kadro|futbolcu|oyuncu|kaleci)/.test(q)&&!/(rakip|karabulut|golmarmara|akhisar 1922|karakurt|kirka[gğ]ac|turgutalp|ilk 11|ilk on bir|mac kadrosu)/.test(q)&&players.length){
+  const filtered=/kaleci/.test(q)?players.filter(r=>/kaleci/i.test(r.position)):players;
+  if(filtered.length){const all=/isim|kimler|liste|kadro|kaleci/.test(q);return local('Kulüp uygulamasında '+filtered.length+' '+(/kaleci/.test(q)?'kaleci':'A takım futbolcusu')+' kayıtlı.'+(all?'\n'+filtered.map(r=>r.name+(r.position?' · '+r.position:'')).join('\n'):'')+'\nBu liste maç günü kadrosu değildir.',[appSource('Oyuncular','players')])}
+ }
+ if(/sponsor/.test(q)&&sponsors.length)return local('Kulüp uygulamasında kayıtlı sponsorlar:\n'+sponsors.map(r=>r.name).filter(Boolean).join('\n'),[appSource('Sponsorlar','sponsors')]);
+ if(/(akademi|futbol okulu)/.test(q)&&academy.length)return local('Kayıtlı futbol akademisi programları:\n'+academy.map(r=>[r.title,r.schedule,r.venue].filter(Boolean).join(' · ')).join('\n'),[appSource('Futbol akademisi','academy')]);
+ if(/(forma|store|magaza|urun)/.test(q)&&!/(forma no|forma numara)/.test(q)&&store.length)return local('Kulüp mağazasındaki ürünler:\n'+store.map(r=>[r.title,r.price].filter(Boolean).join(' · ')).join('\n'),[appSource('Store','store')]);
+ if(/(youtube|kayaliogluspor tv|canli yayin)/.test(q)&&youtube.channel)return local('Kayalıoğluspor TV yayınlarına kulüp uygulamasının TV bölümünden ulaşabilirsin.',[appSource('Kayalıoğluspor TV','tv'),source('YouTube kanalı',youtube.channel)]);
+
  if(/(kurulus|kuruldu|kos? kac yil|tarihce|renkleri|arma)/.test(q)&&/(kayalioglu|kulup|takim)/.test(q))return local('Kayalıoğluspor 1956 yılında kuruldu. Kulübümüzün renkleri sarı ve kırmızıdır.',[source('beIN SPORTS · kulüp tarihi',clubSource)]);
  if(/(puan|siralama|kacinci|lider)/.test(q)&&!/(gecmis|202[0-5]|hafta\s*\d)/.test(q)){
   const rows=standings.filter(r=>r.team),i=rows.findIndex(r=>club(r.team));if(i<0)return null;
@@ -15,7 +30,15 @@ export function localAnswer(question,{matches=[],standings=[],official,news=[],n
   return local((fresh?'Manisa ASKF tablosuna göre ':'Uygulamadaki son kayıtlı tabloda ')+'Kayalıoğluspor '+r.points+' puanla '+(i+1)+'. sırada. '+(fresh?'Tablonun güncelleme bilgisi: '+String(official.standingsUpdatedAt).replace('T',' ').slice(0,16)+'.':'Bu kayıt canlı olarak doğrulanmış değildir.'),[source('Manisa ASKF · Puan durumu',officialStandings)]);
  }
  const rows=matches.filter(m=>club(m.home)||club(m.away));
- if(/(siradaki|sonraki|gelecek|mac ne zaman|rakip kim|kiminle)/.test(q)){
+ const opponents=rows.map(m=>club(m.home)?m.away:m.home).filter(Boolean);
+ const namedOpponent=opponents.find(n=>normalize(n).length>4&&q.includes(normalize(n)));
+ if(namedOpponent&&/(mac|karsilas|fikstur|sonuc|skor)/.test(q)){
+  const relevant=rows.filter(m=>normalize(club(m.home)?m.away:m.home)===normalize(namedOpponent));
+  const selected=/(sonuc|skor|bitti|biten|kacti)/.test(q)?relevant.filter(m=>m.status==='finished'&&m.homeScore!=null&&m.awayScore!=null).sort((a,b)=>b.date.localeCompare(a.date))[0]:relevant.filter(m=>m.status==='scheduled'&&Date.parse(m.date+(m.date?.endsWith('Z')||/[+-]\d\d:\d\d$/.test(m.date)?'':'+03:00'))>=now-3*3600000).sort((a,b)=>a.date.localeCompare(b.date))[0];
+  if(selected)return local('Uygulama maç kaydı: '+selected.home+(selected.status==='finished'?' '+selected.homeScore+' – '+selected.awayScore+' ':' – ')+selected.away+'\n'+formatDate(selected.date)+(selected.venue?' · '+selected.venue:'')+'.',[appSource('Maç merkezi','matches')]);
+ }
+
+ if(/(siradaki|sonraki|gelecek|maci? ne zaman|rakip kim|kiminle)/.test(q)){
   const m=rows.filter(m=>m.status==='scheduled'&&Date.parse(m.date+(m.date?.endsWith('Z')||/[+-]\d\d:\d\d$/.test(m.date)?'':'+03:00'))>=now-3*3600000).sort((a,b)=>a.date.localeCompare(b.date))[0];if(!m)return null;
   return local('Uygulamaya kayıtlı sıradaki maç: '+m.home+' – '+m.away+'\n'+formatDate(m.date)+(m.venue?' · '+m.venue:'')+'.\nKesin maç programı için Manisa ASKF duyurusunu kontrol edin.',[source('Manisa ASKF · Fikstür',officialFixtures)]);
  }
@@ -35,7 +58,7 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
  const input=E('textarea','kayai-question');input.placeholder='Kayalıoğluspor hakkında ne merak ediyorsun?';input.maxLength=300;input.rows=3;input.required=true;input.setAttribute('aria-label','Sorunuz');
  const submit=E('button','kayai-submit','Sor');submit.type='submit';
  const form=E('form','kayai-form',input,submit);
- const box=E('section','card kayai-card',E('div','kayai-banner',E('span','kayai-symbol','✦'),E('div','',E('h2','','kayAI'),E('p','','Sarı-kırmızının bilgi asistanı'))),status,E('p','meta','Öncelikle web araştırması yapar; erişim yoksa kulüp kayıtlarını açıkça belirtir. Yapay zekâ yanılabilir; kişisel bilgi paylaşmayın. Web modunda sorunuz Tavily aramasına; soru ve kamuya açık kaynak alıntıları Groq yapay zekâsına gönderilir. Taraftar hesabı bilgileriniz paylaşılmaz.'),form,output);
+ const box=E('section','card kayai-card',E('div','kayai-banner',E('span','kayai-symbol','✦'),E('div','',E('h2','','kayAI'),E('p','','Sarı-kırmızının bilgi asistanı'))),status,E('p','meta','Önce uygulamadaki Türkçe bilgileri kullanır; yanıt yoksa web araştırması yapar. Yapay zekâ yanılabilir; kişisel bilgi paylaşmayın. Web modunda sorunuz Tavily aramasına; soru ve kamuya açık kaynak alıntıları Groq yapay zekâsına gönderilir. Taraftar hesabı bilgileriniz paylaşılmaz.'),form,output);
  let available=false;
  const availability=fetcher('/api/kayai',{cache:'no-store',signal:AbortSignal.timeout(6000)}).then(r=>r.ok?r.json():null).then(j=>{available=j?.webAvailable===true;status.textContent=available?'Web araştırması açık · Taraftar hesabı ile · Aylık ücretsiz kredi havuzu':'Kulüp bilgi modu · Web yapay zekâsı henüz etkin değil'}).catch(()=>{status.textContent='Kulüp bilgi modu · Bağlantı olmadığı için web araştırması kapalı'});
  function renderAnswer(result,notice='',login=false){
@@ -48,6 +71,7 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
   e.preventDefault();if(submit.disabled)return;const q=input.value.trim();if(q.length<3){output.textContent='Lütfen bir soru yazın.';return}
   if(/[<>]|https?:\/\/|www\.|[\w.+-]+@[\w.-]+\.[a-z]{2,}|(?:\d[ .()-]*){10,}/i.test(q)){output.textContent='Bağlantı veya kişisel bilgi paylaşmayın.';return}
   const localResult=localAnswer(q,getPublicData());
+  if(localResult){renderAnswer(localResult);return}
   submit.disabled=true;submit.textContent='Araştırılıyor…';output.textContent='Kaynaklar araştırılıyor…';
   const fallback=(notice,login=false)=>{
    if(localResult){renderAnswer(localResult,notice,login);return}
