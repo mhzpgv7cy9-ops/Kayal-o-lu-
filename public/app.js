@@ -1,23 +1,23 @@
-import {kayaiView} from './kayai.js?v=108';
-import {clubInboxView,adminInboxView} from './club-inbox.js?v=108';
-import {mediaStudioView} from './media-studio.js?v=108';
-import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=108';
-import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=108';
-import {academyView} from './academy.js?v=108';
-import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=108';
-import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=108';
-import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=108';
-import {clubMemoryView,memoryModerationView} from './club-memory.js?v=108';
-import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=108';
-import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=108';
-import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=108';
-import {magazineCard,magazinePagesField} from './magazine-reader.js?v=108';
-import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=108';
-import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=108';
-import './notice-badge.js?v=108';
-import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=108';
-import {crestFor,canonicalTeamKey} from './team-crests.js?v=108';
-import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=108';
+import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=109';
+import {clubInboxView,adminInboxView} from './club-inbox.js?v=109';
+import {mediaStudioView} from './media-studio.js?v=109';
+import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=109';
+import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=109';
+import {academyView} from './academy.js?v=109';
+import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=109';
+import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=109';
+import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=109';
+import {clubMemoryView,memoryModerationView} from './club-memory.js?v=109';
+import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=109';
+import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=109';
+import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=109';
+import {magazineCard,magazinePagesField} from './magazine-reader.js?v=109';
+import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=109';
+import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=109';
+import './notice-badge.js?v=109';
+import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=109';
+import {crestFor,canonicalTeamKey} from './team-crests.js?v=109';
+import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=109';
 const incomingNotice=new URLSearchParams(location.search).get('notice');if(incomingNotice){const safe=/^[a-zA-Z0-9-]{1,128}$/.test(incomingNotice)&&incomingNotice!=='latest'?'/'+incomingNotice:'';history.replaceState(null,'','/#notifications'+safe);}
 async function straightenTff(image){
  if(!window.cv?.Mat){await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://docs.opencv.org/4.10.0/opencv.js';s.onload=resolve;s.onerror=reject;document.head.append(s)});if(window.cv?.then)window.cv=await window.cv;else if(!window.cv?.Mat)await new Promise((resolve,reject)=>{const start=Date.now();const timer=setInterval(()=>{if(window.cv?.Mat){clearInterval(timer);resolve()}else if(Date.now()-start>20000){clearInterval(timer);reject(Error('Belge düzeltme motoru yüklenemedi'))}},100)})}
@@ -216,6 +216,7 @@ function adminView(){
  if(!admin){const f=submitForm([field('password','Yönetici parolası','password',true)],async v=>{await api('login',v);admin=true;render();toast('Oturum açıldı.')},'Giriş yap');return [heading('Yönetim paneli','Yetkili kulüp yöneticileri için.'),E('div','card login-card',f)]}
  const liveTab=button('Canlı maç',()=>{editGroup='live';editId=null;render()},editGroup==='live'?'active':'');const tabs=E('div','tabs',liveTab,Object.keys(schemas).map(k=>button(titles[k],()=>{editGroup=k;editId=null;render()},editGroup===k?'active':'')));
  const logout=button('Çıkış yap',async()=>{try{await api('logout',{});admin=false;render()}catch(e){toast(e.message)}},'outline');
+ tabs.append(button('kayAI hafızası',()=>{editGroup='kayaiMemory';editId=null;render()},editGroup==='kayaiMemory'?'active':''));
  tabs.append(button('Mesaj kutusu',()=>{editGroup='inbox';editId=null;render()},editGroup==='inbox'?'active':''));
  tabs.append(button('Taraftar üyeleri',()=>{editGroup='fanMembers';editId=null;render()},editGroup==='fanMembers'?'active':''));
  tabs.append(button('Dijital tribün',()=>{editGroup='community';editId=null;render()},editGroup==='community'?'active':''));
@@ -226,6 +227,7 @@ function adminView(){
  if(editGroup==='live')return [heading('Yönetim paneli','Canlı maç operasyonu.',logout),tabs,quickLivePanel()];clearInterval(quickClockTimer);
  if(editGroup==='appearance'){return [heading('Yönetim paneli','Uygulama görünüm ayarları.',logout),tabs,appearancePanel()]}
  if(editGroup==='community')return [heading('Yönetim paneli','QR damgaları ve taraftar içerikleri.',logout),tabs,adminCommunityPanel({E,button,matches:publicMatches(),request:fanRequest,origin:location.origin}),memoryModerationView({loadPending:()=>fanRequest({action:'moderationQueue'}),reviewStory:(id,decision)=>fanRequest({action:'moderate',id,decision}),notify:toast})];
+ if(editGroup==='kayaiMemory')return [heading('Yönetim paneli','kayAI öğrenme ve bilgi onayı.',logout),tabs,kayaiMemoryAdmin({E,button,toast})];
  if(editGroup==='inbox')return [heading('Yönetim paneli','Taraftarların özel mesajları ve kulüp yanıtları.',logout),tabs,adminInboxView({E,button,toast})];
  if(editGroup==='mediaStudio')return [heading('Yönetim paneli','Kulüp grafikleri hazırlama ve dışa aktarma.',logout),tabs,mediaStudioView({matches:publicMatches(),crestFor:name=>crestFor(name,[]),toast})];
  if(editGroup==='sponsorAnalytics')return [heading('Yönetim paneli','Sponsorların anonim toplu istatistikleri.',logout),tabs,sponsorAnalyticsView({E,button,sponsors:data.sponsors||[]})];
@@ -298,7 +300,7 @@ function notifications(){
  // The view is attached after render; promises yield before their first DOM write.
  load();const reload=button('Yenile',load,'outline');reload.id='notification-refresh';return [heading(id?'Bildirim detayı':'Bildirimler',id?'Telefonuna gelen bildirimin tam metni':'Son 30 günün bildirim geçmişi',id?button('Tüm bildirimler',()=>go('notifications'),'outline'):null),reload,out]
 }
-function render(){applyAppearance();nav();const launcher=$('#kayai-launcher');if(launcher)launcher.hidden=page==='kayai';const components={home,kayai:()=>[heading('kayAI','Kulübümüzün bilgi ve araştırma asistanı.'),kayaiView({E,button,link,go,getPublicData:()=>({matches:publicMatches(),standings:leagueRows(),official:liveFeed.official,news:publicNews(),roster:currentRoster(),sponsors:data.sponsors,academy:data.academy,store:data.store,youtube:data.youtube})})],instagram:()=>[heading('Instagram','Kayalıoğluspor sosyal medya'),E('section','card',E('h2','','@sadecekayaliogluspor'),E('p','','Kulübümüzün Instagram paylaşımlarını takip edin.'),link('Instagram profilini aç','https://www.instagram.com/sadecekayaliogluspor/'))],notifications,matches,standings,players,tv,install:installation,admin:adminView,news:()=>[heading('Haberler','Kulüpten son gelişmeler.'),grid(sortDate(publicNews()),article)],fans:fansPage,membership,messages:()=>[heading('Kulübe mesaj','Kulübe özel olarak yazın, yanıtlarınızı buradan takip edin.'),clubInboxView({E,button,member:fanMember,onMembership:()=>go('membership'),toast,onUnread:updateInboxBadge})],polls,magazine,store,archive,travel:()=>[heading('Deplasman organizasyonu','Deplasman yolculuğu için kulüp duyuruları ve gönüllü katılım.'),awayTravelView({E,button,link,matches:publicMatches(),member:fanMember,onMembership:()=>go('membership')})],academy:()=>[heading('Futbol akademisi','Lig dışı futbol okulu ve gelişim programı.'),academyView({E,records:data.academy||[]})],sponsors:()=>[heading('Sponsorlarımız','Kulübe destek veren iş ortakları.'),E('p','meta','Sponsor kartı görünürlüğü ve bağlantı dokunuşları yalnızca anonim toplu sayaçlarla ölçülür; hesap ve iletişim bilgileri kullanılmaz.'),grid(data.sponsors,r=>{const card=E('article','card sponsor-card',img(r.image,r.name),E('h3','',r.name),E('p','',r.description),link('Web sitesi',r.website));instrumentSponsorCard(card,r);return card},'grid sponsor-list')]};main.replaceChildren(...components[page]?.().filter(Boolean)||home());if(['home','membership','install'].includes(page))main.append(pushPanel());if(page==='matches'&&location.hash.startsWith('#matches/')){const target=document.getElementById('match-'+location.hash.slice(9));if(target){const details=target.querySelector('details');if(details)details.open=true;target.scrollIntoView({block:'center'})}}if(page==='admin'&&admin&&configured&&!offline&&editGroup!=='appearance'&&editGroup!=='live'&&editGroup!=='fanMembers'&&editGroup!=='community'&&!['mediaStudio','sponsorAnalytics','awayTravel','inbox'].includes(editGroup)){main.append(adminOrders(),adminPushPanel())}}
+function render(){applyAppearance();nav();const launcher=$('#kayai-launcher');if(launcher)launcher.hidden=page==='kayai';const components={home,kayai:()=>[heading('kayAI','Kulübümüzün bilgi ve araştırma asistanı.'),kayaiView({E,button,link,go,getPublicData:()=>({matches:publicMatches(),standings:leagueRows(),official:liveFeed.official,news:publicNews(),roster:currentRoster(),sponsors:data.sponsors,academy:data.academy,store:data.store,youtube:data.youtube})})],instagram:()=>[heading('Instagram','Kayalıoğluspor sosyal medya'),E('section','card',E('h2','','@sadecekayaliogluspor'),E('p','','Kulübümüzün Instagram paylaşımlarını takip edin.'),link('Instagram profilini aç','https://www.instagram.com/sadecekayaliogluspor/'))],notifications,matches,standings,players,tv,install:installation,admin:adminView,news:()=>[heading('Haberler','Kulüpten son gelişmeler.'),grid(sortDate(publicNews()),article)],fans:fansPage,membership,messages:()=>[heading('Kulübe mesaj','Kulübe özel olarak yazın, yanıtlarınızı buradan takip edin.'),clubInboxView({E,button,member:fanMember,onMembership:()=>go('membership'),toast,onUnread:updateInboxBadge})],polls,magazine,store,archive,travel:()=>[heading('Deplasman organizasyonu','Deplasman yolculuğu için kulüp duyuruları ve gönüllü katılım.'),awayTravelView({E,button,link,matches:publicMatches(),member:fanMember,onMembership:()=>go('membership')})],academy:()=>[heading('Futbol akademisi','Lig dışı futbol okulu ve gelişim programı.'),academyView({E,records:data.academy||[]})],sponsors:()=>[heading('Sponsorlarımız','Kulübe destek veren iş ortakları.'),E('p','meta','Sponsor kartı görünürlüğü ve bağlantı dokunuşları yalnızca anonim toplu sayaçlarla ölçülür; hesap ve iletişim bilgileri kullanılmaz.'),grid(data.sponsors,r=>{const card=E('article','card sponsor-card',img(r.image,r.name),E('h3','',r.name),E('p','',r.description),link('Web sitesi',r.website));instrumentSponsorCard(card,r);return card},'grid sponsor-list')]};main.replaceChildren(...components[page]?.().filter(Boolean)||home());if(['home','membership','install'].includes(page))main.append(pushPanel());if(page==='matches'&&location.hash.startsWith('#matches/')){const target=document.getElementById('match-'+location.hash.slice(9));if(target){const details=target.querySelector('details');if(details)details.open=true;target.scrollIntoView({block:'center'})}}if(page==='admin'&&admin&&configured&&!offline&&editGroup!=='appearance'&&editGroup!=='live'&&editGroup!=='fanMembers'&&editGroup!=='community'&&!['mediaStudio','sponsorAnalytics','awayTravel','inbox','kayaiMemory'].includes(editGroup)){main.append(adminOrders(),adminPushPanel())}}
 async function doInstall(){if(!installPrompt){go('install');return}try{await installPrompt.prompt();await installPrompt.userChoice}finally{installPrompt=null;$('#install').hidden=true;render()}}
 
 $('#notice-bell')?.addEventListener('click',()=>go('notifications'));

@@ -1,3 +1,4 @@
+import {LearningError,listKnowledge,listPending,suggestMemory,approveMemory,removeMemory} from '../lib/kayai-memory.js';
 import {MODEL,DOMAINS,hash,normalize,validQuestion,scopeQuestion,enabled,sourceUrl,searchResults,verifiedOutput,reserve} from '../lib/kayai-core.js';
 const redis=async(...cmd)=>{const r=await fetch(process.env.UPSTASH_REDIS_REST_URL||process.env.KV_REST_API_URL,{method:'POST',headers:{Authorization:'Bearer '+(process.env.UPSTASH_REDIS_REST_TOKEN||process.env.KV_REST_API_TOKEN),'Content-Type':'application/json'},body:JSON.stringify(cmd),signal:AbortSignal.timeout(6500)});if(!r.ok)throw Error('storage');const j=await r.json();if(j.error)throw Error('storage');return j.result};
 async function account(req,db){
@@ -7,6 +8,7 @@ async function account(req,db){
  const raw=await db('GET',key),m=raw?JSON.parse(raw):null;
  return m&& (session||!m.passwordHash)?key:null;
 }
+async function adminAuthorized(req,db){const t=(req.headers.cookie||'').match(/(?:^|;\s*)ks_session=([a-f0-9]{64})(?:;|$)/)?.[1];return Boolean(t&&await db('GET','kayaliogluspor:session:'+hash(t)))}
 const sameOrigin=req=>{try{return new URL(req.headers.origin).protocol==='https:'&&new URL(req.headers.origin).host===req.headers.host&&(!req.headers['sec-fetch-site']||req.headers['sec-fetch-site']==='same-origin')}catch{return false}};
 class ProviderFailure extends Error{
  constructor(provider,status){super('provider unavailable');this.provider=provider;this.status=status}
@@ -61,8 +63,22 @@ export function createHandler({db=redis,generate=research,env=process.env,now=Da
  return async function handler(req,res){
   res.setHeader('Cache-Control','private, no-store');res.setHeader('Content-Type','application/json; charset=utf-8');
   const send=(s,b)=>res.status(s).json(b);
-  if(req.method==='GET')return send(200,{webAvailable:enabled(env,now()),mode:enabled(env,now())?'web':'club',note:'Web araştırması yalnızca doğrulanmış ücretsiz kota ve taraftar oturumuyla çalışır.'});
+  if(req.method==='GET'){
+   if(req.query?.memory==='admin'){if(req.headers['sec-fetch-site']&&!['same-origin','none'].includes(req.headers['sec-fetch-site']))return send(403,{error:'Geçersiz kaynak.'});try{if(!await adminAuthorized(req,db))return send(401,{error:'Yönetici oturumu gerekli.'});return send(200,{pending:await listPending(db,now()),knowledge:await listKnowledge(db)})}catch{return send(503,{error:'Bilgi hafızası şu anda kullanılamıyor.'})}}
+   let knowledge=[];if(req.query?.memory==='1'){try{knowledge=await listKnowledge(db)}catch{}}
+   return send(200,{webAvailable:enabled(env,now()),mode:enabled(env,now())?'web':'club',note:'Web araştırması yalnızca doğrulanmış ücretsiz kota ve taraftar oturumuyla çalışır.',...(req.query?.memory==='1'?{knowledge}:{})});
+  }
   if(req.method!=='POST'||!sameOrigin(req))return send(403,{error:'Geçersiz kaynak.'});
+  if(req.body?.action){
+   const b=req.body,allowed=['suggest','approve','reject','delete'];
+   if(!allowed.includes(b.action)||Array.isArray(b)||JSON.stringify(b).length>3000||Object.keys(b).some(k=>!['action','id','question','answer','source'].includes(k)))return send(400,{error:'Geçersiz bilgi hafızası isteği.'});
+   try{
+    if(b.action==='suggest'){if(!await account(req,db))return send(401,{error:'Bilgi önermek için taraftar hesabına giriş yapın.'});return send(200,await suggestMemory(db,b,now()))}
+    if(!await adminAuthorized(req,db))return send(401,{error:'Yönetici oturumu gerekli.'});
+    if(b.action==='approve')return send(200,await approveMemory(db,b,now()));
+    return send(200,await removeMemory(db,b.id,b.action==='delete'));
+   }catch(e){if(e instanceof LearningError)return send(e.status,{error:e.message});return send(503,{error:'Bilgi hafızası kaydedilemedi.'})}
+  }
   if(!req.body||Object.keys(req.body).some(k=>k!=='question')||Array.isArray(req.body))return send(400,{error:'Geçersiz istek.'});
   const q=validQuestion(req.body.question);if(!q)return send(400,{error:'Kısa bir soru yazın. Bağlantı, talimat veya özel bilgi eklemeyin.'});
   if(!scopeQuestion(q))return send(400,{error:'kayAI, Kayalıoğluspor ve futbol hakkında yardımcı olur.'});
