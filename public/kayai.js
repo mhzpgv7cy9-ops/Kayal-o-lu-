@@ -76,6 +76,7 @@ const memoryText=q=>normalize(q).replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\bens
 export function memoryIntent(question){
  let q=memoryText(question).replace(/^(kayaliogluspor|kayalioglu spor|takimimiz)\s+/,'').trim();
  // Explicit or implied most recent match shirt; only match bounded variants.
+ if(/^(?:(?:en )?son (?:mac(?:ta|imizda)? )?forma(?:miz|yi|si)?|son giyilen forma)$/.test(q))return 'last-worn-kit';
  if(/^(?:(?:en )?son(?: mac(?:ta|imizda)?| karsilasmada)? )?(?:hangi (?:forma(?:yi|yla| ile|si|sini)?|renk(?:te)? forma(?:yi|yla| ile)?)) (?:giydik|giydi|giyildi|oynadik|oynadi|sahaya ciktik|sahaya cikti)(?: acaba)?$/.test(q)||
     /^(?:en )?son (?:giydigimiz|giydigi) forma (?:hangisi|ne|neydi|hangisiydi)$/.test(q)||
     /^(?:en )?son (?:macta|macimizda) (?:hangi forma|forma rengi) (?:neydi|hangisiydi)$/.test(q))return 'last-worn-kit';

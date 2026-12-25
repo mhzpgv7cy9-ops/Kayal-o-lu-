@@ -22,7 +22,7 @@ test('member auth, shared monthly quota only, provider receives only question, r
 test('provider failures and quota-storage failure never fabricate answer',async()=>{const db=async(cmd,...args)=>cmd==='EVAL'?1:args[0].startsWith('ks:fan:session:')?key:JSON.stringify({name:'x'});assert.equal((await send(createHandler({env,now,db,generate:async()=>({...result,rows:[]})}),req('Ofsayt nedir?'))).code,502);assert.equal((await send(createHandler({env,now,db:async()=>{throw Error('storage')} ,generate:()=>assert.fail()}),req('Ofsayt nedir?'))).code,503)});
 test('reservation includes only the atomic 1000/month free credit pool and no member/day limit',async()=>{await reserve(async(cmd,script,n,...keys)=>{assert.equal(cmd,'EVAL');assert.equal(n,1);assert.match(script,/m>=1000/);assert.match(script,/EXPIRE/);assert.equal(keys.length,1);assert.match(keys[0],/^ks:kayai:m:/);assert.doesNotMatch(keys[0],/b{64}/);return 1},key,now())});
 test('local match, standings, archive answers clearly not live web AI',()=>{assert.match(localAnswer('Sıradaki maç ne zaman?',{matches:[match],now:now()}).answer,/10\.01\.2027 · 13\.00 TSİ/);assert.match(localAnswer('Kayalıoğluspor kaç puanda?',{standings:[{team:'Akhisar',points:19},{team:'Kayalıoğluspor',points:18}]}).answer,/18 puanla 2\. sırada/);assert.equal(localAnswer('Ofsayt kuralı nedir?',{}),null);assert.match(localAnswer('Kayalıoğluspor ne zaman kuruldu?',{}).answer,/1956/);assert.equal(localAnswer('Kayalıoğluspor ne zaman kuruldu?',{}).mode,'club')});
-test('menu, home quick tile, shell and stylesheet versioned; API excluded from SW',()=>{const files=Object.fromEntries(['app.js','appearance.js','index.html','sw.js'].map(name=>[name,readFileSync(new URL('../public/'+name,import.meta.url),'utf8')]));assert.match(files['app.js'],/kayai:.*kayaiView/);assert.match(files['app.js'],/'messages','kayai'/);assert.match(files['appearance.js'],/'home','kayai'/);assert.match(files['index.html'],/kayai\.css\?v=115/);assert.match(files['sw.js'],/kayai\.js\?v=115/);assert.match(files['sw.js'],/u\.pathname\.startsWith\('\/api\/'\)/)});
+test('menu, home quick tile, shell and stylesheet versioned; API excluded from SW',()=>{const files=Object.fromEntries(['app.js','appearance.js','index.html','sw.js'].map(name=>[name,readFileSync(new URL('../public/'+name,import.meta.url),'utf8')]));assert.match(files['app.js'],/kayai:.*kayaiView/);assert.match(files['app.js'],/'messages','kayai'/);assert.match(files['appearance.js'],/'home','kayai'/);assert.match(files['index.html'],/kayai\.css\?v=116/);assert.match(files['sw.js'],/kayai\.js\?v=116/);assert.match(files['sw.js'],/u\.pathname\.startsWith\('\/api\/'\)/)});
 test('browser view offers actual local answer and disabled web message, then verified source with mocked enabled API',async()=>{class Node{constructor(tag,cls,...children){this.tag=tag;this.cls=cls;this.children=children.filter(Boolean);this.events={};this.value='';this.textContent=''}setAttribute(){}addEventListener(k,fn){this.events[k]=fn}replaceChildren(...c){this.children=c.filter(Boolean);this.textContent=''}focus(){}}
  const E=(...a)=>new Node(...a),button=(label,fn)=>{const b=E('button','',label);b.events.click=fn;return b},link=(label,url)=>E('a','',label,url),walk=(n,p)=>n&&typeof n==='object'?(p(n)?n:n.children.map(x=>walk(x,p)).find(Boolean)):null,all=n=>typeof n==='string'?n:((n.textContent||'')+' '+n.children.map(all).join(' '));
  let web=false,calls=0;const fetcher=async(url,o)=>{calls++;if(o.method==='POST')return {ok:true,json:async()=>({...verifiedOutput(result),checkedAt:new Date(now()).toISOString()})};return {ok:true,json:async()=>({webAvailable:web,knowledge:[]})}};
@@ -78,7 +78,7 @@ test('avatar overrides general card image height so the full face fits',()=>{con
 
 test('approved correction matches exact and equivalent recent shirt phrases but not another match or shop',()=>{
  const approved=[{question:'Enson hangi formayı giydik',answer:'Diadora siyah forma',approvedAt:'2026-12-25T23:27:34.233Z'}];
- for(const q of ['Enson hangi formayı giydik','En son hangi formayı giydik?','Son maçta hangi formayla oynadık?','En son giydiğimiz forma hangisi?','Kayalıoğluspor son maçta hangi formayı giydi?'])assert.equal(recalledAnswer(q,approved)?.answer,'Diadora siyah forma',q);
+ for(const q of ['Enson forma','Son forma','Son maçta forma','Enson hangi formayı giydik','En son hangi formayı giydik?','Son maçta hangi formayla oynadık?','En son giydiğimiz forma hangisi?','Kayalıoğluspor son maçta hangi formayı giydi?'])assert.equal(recalledAnswer(q,approved)?.answer,'Diadora siyah forma',q);
  for(const q of ['Forma fiyatı?','Son maçta Karabulutspor hangi formayı giydi?','Bir sonraki maçta hangi formayı giyeceğiz?','2024 maçında hangi formayı giydik?','En son hangi futbolcuyu transfer ettik?'])assert.equal(recalledAnswer(q,approved),null,q);
  assert.equal(localAnswer('Enson hangi formayı giydik',{store:[{title:'Sarı kırmızı forma',price:'1000 TL'}]}),null);
  assert.match(localAnswer('Forma fiyatı?',{store:[{title:'Sarı kırmızı forma',price:'1000 TL'}]}).answer,/1000 TL/);
@@ -99,4 +99,12 @@ test('same open chat refreshes moderator approvals on each question; memory wins
  assert.match(await ask('Sıradaki maç ne zaman?'),/Yönetimin onayladığı doğru maç bilgisi/);
  assert.match(await ask('En son hangi formayı giydik?'),/Diadora siyah forma/);
  knowledge=[];assert.match(await ask('Sıradaki maç ne zaman?'),/Karabulutspor/);assert.equal(gets,5);
+});
+
+test('official app title wraps instead of truncating and mobile header can grow without squeezing logo or controls',()=>{
+ const s=readFileSync(new URL('../public/style.css',import.meta.url),'utf8'),html=readFileSync(new URL('../public/index.html',import.meta.url),'utf8');
+ assert.match(html,/Kayalıoğlu Spor Kulübü Resmî Uygulaması/);
+ assert.match(s,/\.header \.brand small\{[^}]*white-space:normal[^}]*\}/);
+ assert.doesNotMatch(s,/\.header \.brand small\{[^}]*(?:text-overflow:ellipsis|white-space:nowrap)/);
+ assert.match(s,/\.header \.brand img\{flex:none\}/);assert.match(s,/@media\(max-width:650px\)\{\.header\{height:auto;min-height:65px/);
 });
