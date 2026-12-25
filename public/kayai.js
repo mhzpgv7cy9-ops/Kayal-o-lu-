@@ -23,7 +23,7 @@ export function localAnswer(question,{matches=[],standings=[],official,news=[],r
  ];
  const q=aliases.find(([pattern])=>pattern.test(raw))?.[1]||raw;
  if(/(teknik direktor|antrenor|hoca|teknik ekip)/.test(q)&&!/(rakib|rakip|karabulut|golmarmara|akhisar 1922|karakurt|kirka[gğ]ac|turgutalp)/.test(q)){
-  const coaches=roster.filter(r=>r.coach);if(coaches.length)return local('Kulüp uygulamasında kayıtlı teknik ekip: '+coaches.map(r=>r.name+' — '+r.position).join('; ')+'.',[appSource('Takım kadrosu · Teknik ekip','players')]);
+  const coaches=roster.filter(r=>r.coach);if(coaches.length)return local(''+coaches.map(r=>r.name+' — '+r.position).join('; ')+'.',[appSource('Takım kadrosu · Teknik ekip','players')]);
  }
  const players=roster.filter(r=>!r.coach);
  const exact=players.find(r=>normalize(r.name).length>=5&&q.includes(normalize(r.name)));
@@ -52,16 +52,16 @@ export function localAnswer(question,{matches=[],standings=[],official,news=[],r
  if(namedOpponent&&/(mac|karsilas|fikstur|sonuc|skor)/.test(q)){
   const relevant=rows.filter(m=>normalize(club(m.home)?m.away:m.home)===normalize(namedOpponent));
   const selected=/(sonuc|skor|bitti|biten|kacti)/.test(q)?relevant.filter(m=>m.status==='finished'&&m.homeScore!=null&&m.awayScore!=null).sort((a,b)=>b.date.localeCompare(a.date))[0]:relevant.filter(m=>m.status==='scheduled'&&Date.parse(m.date+(m.date?.endsWith('Z')||/[+-]\d\d:\d\d$/.test(m.date)?'':'+03:00'))>=now-3*3600000).sort((a,b)=>a.date.localeCompare(b.date))[0];
-  if(selected)return local('Uygulama maç kaydı: '+selected.home+(selected.status==='finished'?' '+selected.homeScore+' – '+selected.awayScore+' ':' – ')+selected.away+'\n'+formatDate(selected.date)+(selected.venue?' · '+selected.venue:'')+'.',[appSource('Maç merkezi','matches')]);
+  if(selected)return local(''+selected.home+(selected.status==='finished'?' '+selected.homeScore+' – '+selected.awayScore+' ':' – ')+selected.away+'\n'+formatDate(selected.date)+(selected.venue?' · '+selected.venue:'')+'.',[appSource('Maç merkezi','matches')]);
  }
 
  if(/(siradaki|sonraki|gelecek|maci? ne zaman|rakip kim|kiminle)/.test(q)){
   const m=rows.filter(m=>m.status==='scheduled'&&Date.parse(m.date+(m.date?.endsWith('Z')||/[+-]\d\d:\d\d$/.test(m.date)?'':'+03:00'))>=now-3*3600000).sort((a,b)=>a.date.localeCompare(b.date))[0];if(!m)return null;
-  return local('Uygulamaya kayıtlı sıradaki maç: '+m.home+' – '+m.away+'\n'+formatDate(m.date)+(m.venue?' · '+m.venue:'')+'.\nKesin maç programı için Manisa ASKF duyurusunu kontrol edin.',[source('Manisa ASKF · Fikstür',officialFixtures)]);
+  return local('Sıradaki maç: '+m.home+' – '+m.away+'\n'+formatDate(m.date)+(m.venue?' · '+m.venue:'')+'.\nKesin maç programı için Manisa ASKF duyurusunu kontrol edin.',[source('Manisa ASKF · Fikstür',officialFixtures)]);
  }
  if(/(son mac|en son mac|son sonuc|son galibiyet)/.test(q)){
   const m=rows.filter(m=>m.status==='finished'&&m.homeScore!=null&&m.awayScore!=null).sort((a,b)=>b.date.localeCompare(a.date))[0];if(!m)return null;
-  return local('Uygulamaya kayıtlı son sonuç: '+m.home+' '+m.homeScore+' – '+m.awayScore+' '+m.away+'\n'+formatDate(m.date)+'.',[source('Manisa ASKF · Fikstür ve maç sonuçları',officialFixtures)]);
+  return local('Son maç: '+m.home+' '+m.homeScore+' – '+m.awayScore+' '+m.away+'\n'+formatDate(m.date)+'.',[source('Manisa ASKF · Fikstür ve maç sonuçları',officialFixtures)]);
  }
  if(/(son haber|kulup haber)/.test(q)){
   const rows=news.filter(n=>n.title&&n.date).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3);if(!rows.length)return null;
@@ -84,13 +84,14 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
  const form=E('form','kayai-form',input,submit);
  const feedback=E('p','kayai-feedback');feedback.setAttribute('role','status');feedback.setAttribute('aria-live','polite');
  const learning=E('div','kayai-learning');
- const box=E('section','card kayai-card',E('div','kayai-banner',E('span','kayai-symbol','✦'),E('div','',E('h2','','kayAI'),E('p','','Sarı-kırmızının bilgi asistanı'))),E('p','kayai-learning-notice','kayAI geliştirme ve öğrenme aşamasındadır. Her sorunuza doğru cevap vermeyebilir.'),status,E('p','meta','Önce uygulamadaki Türkçe bilgileri kullanır; yanıt yoksa web araştırması yapar. Yapay zekâ yanılabilir; kişisel bilgi paylaşmayın. Web modunda sorunuz Tavily aramasına; soru ve kamuya açık kaynak alıntıları Groq yapay zekâsına gönderilir. Taraftar hesabı bilgileriniz paylaşılmaz.'),form,feedback,output,learning);
+ const box=E('section','card kayai-card',E('div','kayai-banner',E('span','kayai-symbol','✦'),E('div','',E('h2','','kayAI'),E('p','','Sarı-kırmızının bilgi asistanı'))),E('p','kayai-learning-notice','kayAI geliştirme ve öğrenme aşamasındadır. Her sorunuza doğru cevap vermeyebilir.'),status,E('p','meta','Kişisel bilgi paylaşmayın. Web araştırmasında sorunuz Tavily ve Groq hizmetlerine iletilebilir.'),form,feedback,output,learning);
  let available=false,knowledge=[];
- const availability=fetcher('/api/kayai?memory=1',{cache:'no-store',signal:AbortSignal.timeout(6000)}).then(r=>r.ok?r.json():null).then(j=>{available=j?.webAvailable===true;knowledge=Array.isArray(j?.knowledge)?j.knowledge:[];status.textContent=available?'Web araştırması açık · Taraftar hesabı ile · Aylık ücretsiz kredi havuzu':'Kulüp bilgi modu · Web yapay zekâsı henüz etkin değil'}).catch(()=>{status.textContent='Kulüp bilgi modu · Bağlantı olmadığı için web araştırması kapalı'});
+ const availability=fetcher('/api/kayai?memory=1',{cache:'no-store',signal:AbortSignal.timeout(6000)}).then(r=>r.ok?r.json():null).then(j=>{available=j?.webAvailable===true;knowledge=Array.isArray(j?.knowledge)?j.knowledge:[];status.textContent=available?'Sorunu yazabilirsin.':'Kulüp bilgileri hazır; web araştırması henüz etkin değil'}).catch(()=>{status.textContent='Kulüp bilgi modu · Bağlantı olmadığı için web araştırması kapalı'});
  function renderAnswer(result,notice='',login=false){
   const label=result.mode==='web'?'WEB ARAŞTIRMASI · TAVILY + GROQ':result.mode==='tavily'?'WEB ARAŞTIRMASI · TAVILY YAPAY ZEKÂ ÖZETİ':result.mode==='web-results'?'WEB ARAMASI · KAYNAK ALINTILARI':result.mode==='memory'?'KAYAI HAFIZASI · KULÜP ONAYLI BİLGİ':'KULÜP KAYITLARI · WEB ARAMASI DEĞİL';
   const refs=(Array.isArray(result.sources)?result.sources:[]).slice(0,4).map(s=>{try{const u=new URL(s.url);if(u.protocol!=='https:'||u.username||u.password)return null;return link(s.title||u.hostname,u.href)}catch{return null}}).filter(Boolean);
-  const card=E('article','kayai-answer',E('span','meta kayai-mode',label),E('p','kayai-text',result.answer),result.mode==='tavily'?E('p','meta','Groq erişilemedi; Tavily’nin otomatik özeti. Kaynakları ayrıca kontrol edin.'):null,result.checkedAt?E('p','meta','Kontrol: '+new Date(result.checkedAt).toLocaleString('tr-TR',{timeZone:'Europe/Istanbul'})):null,refs.length?E('div','kayai-sources',E('h3','','Kaynaklar'),...refs):null);
+  const details=E('details','kayai-answer-details',E('summary','','Kaynak ve ayrıntılar'),E('span','meta kayai-mode',label),result.mode==='tavily'?E('p','meta','Tavily’nin otomatik özeti. Kaynakları ayrıca kontrol edin.'):null,result.checkedAt?E('p','meta','Kontrol: '+new Date(result.checkedAt).toLocaleString('tr-TR',{timeZone:'Europe/Istanbul'})):null,refs.length?E('div','kayai-sources',...refs):null);
+  const card=E('article','kayai-answer',E('p','kayai-text',result.answer),details);
   output.replaceChildren(...[notice?E('p','kayai-status',notice):null,card,login?button('Taraftar hesabına giriş',()=>go('membership'),'outline'):null].filter(Boolean));
  }
  const ask=async e=>{
@@ -101,7 +102,7 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
   const bringAnswer=()=>{if(typeof requestAnimationFrame==='function')requestAnimationFrame(()=>output.scrollIntoView?.({block:'nearest',behavior:'auto'}))};
   if(localResult){renderAnswer(localResult);feedback.textContent='Yanıt hazır ✓';bringAnswer();return}
   if(q.length<3){feedback.textContent='Bir iki harf daha yazarsan yardımcı olabilirim.';return}
-  submit.disabled=true;submit.textContent='Araştırılıyor…';output.textContent='Kaynaklar araştırılıyor…';
+  submit.disabled=true;submit.textContent='Araştırılıyor…';output.textContent='Yanıt hazırlanıyor…';
   const fallback=(notice,login=false)=>{
    if(localResult){renderAnswer(localResult,notice,login);return}
    output.replaceChildren(...[E('p','kayai-text',notice),login?button('Taraftar hesabına giriş',()=>go('membership'),'outline'):null,link('Manisa ASKF',officialFixtures),link('TFF','https://www.tff.org/'),link('IFAB · Futbol oyun kuralları','https://www.theifab.com/laws/latest/')].filter(Boolean));
