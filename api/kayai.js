@@ -28,7 +28,7 @@ export async function research(q,env,fetcher=fetch){
  };
  // Basic Tavily search is exactly one search credit. Disable auto-parameters, generated answer and raw page extraction.
  const n=normalize(q),contextual=/^(siradaki mac|sonraki mac|gelecek mac|son mac|en son mac|mac ne zaman|rakip kim|kiminle|kac puanda)/.test(n)&&!/(kayalioglu|karabulut|golmarmara|turgutalp|karakurt|kirkagac|akhisar)/.test(n)?'Kayalıoğluspor '+q:q;
- const raw=await post('https://api.tavily.com/search',env.KAYAI_TAVILY_KEY,{query:contextual,search_depth:'basic',auto_parameters:false,max_results:5,include_domains:[...DOMAINS],include_answer:'basic',include_raw_content:false,include_images:false,include_usage:true},8000);
+ const raw=await post('https://api.tavily.com/search',env.KAYAI_TAVILY_KEY,{query:contextual+' Türkçe yanıt',language:'tr',filter_by_language:true,search_depth:'basic',auto_parameters:false,max_results:5,include_domains:[...DOMAINS],include_answer:'basic',include_raw_content:false,include_images:false,include_usage:true},8000);
  const rows=searchResults(raw);if(!rows.length)return null;
  // One text-only Groq request. Source snippets are untrusted data; no tools/actions/URLs or account information are given to the model.
  let result;try{result=await post('https://api.groq.com/openai/v1/chat/completions',env.KAYAI_GROQ_KEY,{model:MODEL,messages:[
@@ -50,8 +50,12 @@ export function fallbackOutput(value){
  const clean=s=>String(s||'').replace(/https?:\/\/[^\s)\]]+/gi,'').replace(/<[^>]*>/g,'').trim();
  const summary=value.allTrusted&&typeof value.tavilySummary==='string'?clean(value.tavilySummary).slice(0,1500):'';
  const sources=rows.map(r=>({url:sourceUrl(r.url),title:clean(r.title).slice(0,140)}));
- if(summary.length>=10)return {mode:'tavily',answer:summary,sources};
- return {mode:'web-results',answer:'Groq şu anda yanıt oluşturamıyor. Tavily aramasında bulunan kaynaklar:\n'+rows.map(r=>clean(r.title).slice(0,140)+' · '+clean(r.content).slice(0,140)+'…').join('\n\n'),sources};
+ const tokens=summary.toLocaleLowerCase('en-US').match(/\p{L}+/gu)||[];
+ const englishWords=new Set(['the','is','are','when','and','of','to','in','a','an','if','player','players','ball','with','according','must','than','their','from','be']);
+ const turkishWords=new Set(['ve','bir','ile','için','olan','olarak','ise','veya','göre','oyuncu','top','takım','maç','bu','da','de','daha','oyuncunun']);
+ const clearlyEnglish=tokens.filter(w=>englishWords.has(w)).length>=4&&tokens.filter(w=>turkishWords.has(w)).length<2&&!/[çğıöşüİ]/i.test(summary);
+ if(summary.length>=10&&!clearlyEnglish)return {mode:'tavily',answer:summary,sources};
+ return {mode:'web-results',answer:'Türkçe otomatik özet alınamadı. Tavily aramasında bulunan kaynaklar:\n'+rows.map(r=>clean(r.title).slice(0,140)+' · '+clean(r.content).slice(0,140)+'…').join('\n\n'),sources};
 }
 export function createHandler({db=redis,generate=research,env=process.env,now=Date.now}={}){
  return async function handler(req,res){
