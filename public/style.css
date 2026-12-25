@@ -163,3 +163,6 @@ table .team-crest{width:25px;height:25px;flex-basis:25px}
 .profile-stat strong{font-size:1.2rem}.profile-stat small{font-size:.7rem;overflow-wrap:anywhere}.profile-source{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:8px}
 .profile-stat-grid .profile-stat{background:transparent;color:inherit}
 @media(max-width:420px){.player-profile-card .player img,.player-profile-card .player-placeholder{width:70px;height:88px}}
+
+/* Visual treatment only: reduce paper blue cast without altering portrait pixels or facial identity. */
+.player-profile-card .player .player-scan{filter:saturate(.45) contrast(1.1) brightness(1.03);object-fit:contain;background:#d9dce1;}

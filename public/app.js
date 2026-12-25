@@ -1,12 +1,12 @@
-import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=93';
-import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=93';
-import {magazineCard,magazinePagesField} from './magazine-reader.js?v=93';
-import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=93';
-import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=93';
-import './notice-badge.js?v=93';
-import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=93';
-import {crestFor,canonicalTeamKey} from './team-crests.js?v=93';
-import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=93';
+import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=94';
+import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=94';
+import {magazineCard,magazinePagesField} from './magazine-reader.js?v=94';
+import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=94';
+import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=94';
+import './notice-badge.js?v=94';
+import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=94';
+import {crestFor,canonicalTeamKey} from './team-crests.js?v=94';
+import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=94';
 const incomingNotice=new URLSearchParams(location.search).get('notice');if(incomingNotice){const safe=/^[a-zA-Z0-9-]{1,128}$/.test(incomingNotice)&&incomingNotice!=='latest'?'/'+incomingNotice:'';history.replaceState(null,'','/#notifications'+safe);}
 async function straightenTff(image){
  if(!window.cv?.Mat){await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://docs.opencv.org/4.10.0/opencv.js';s.onload=resolve;s.onerror=reject;document.head.append(s)});if(window.cv?.then)window.cv=await window.cv;else if(!window.cv?.Mat)await new Promise((resolve,reject)=>{const start=Date.now();const timer=setInterval(()=>{if(window.cv?.Mat){clearInterval(timer);resolve()}else if(Date.now()-start>20000){clearInterval(timer);reject(Error('Belge düzeltme motoru yüklenemedi'))}},100)})}
@@ -96,13 +96,13 @@ function standings(){return [heading('Puan durumu','Manisa 1. Amatör Lig · Akh
 function currentRoster(){return rosterProfiles(data.players,data.matches)}
 function playerPortrait(r){
  if(!r.photo)return E('div','player-placeholder',r.number||'KS');
- const portrait=E('img','');portrait.src=r.photo.src;portrait.alt=r.name;portrait.loading='lazy';portrait.addEventListener('error',()=>portrait.replaceWith(E('div','player-placeholder','KS')));return portrait
+ const portrait=E('img',r.photo.scan?'player-scan':'');portrait.src=r.photo.src;portrait.alt=r.name;portrait.loading='lazy';portrait.addEventListener('error',()=>portrait.replaceWith(E('div','player-placeholder','KS')));return portrait
 }
 function profileStat(label,value){return E('div','profile-stat',E('strong','',value==null?'—':'≥ '+value),E('small','',label))}
 function profileCard(r){
  const photo=playerPortrait(r),stats=r.confirmedStats;
  const details=r.coach?null:E('details','details',E('summary','','İstatistikler ve kaynaklar'),E('p','meta','≥ en az doğrulanan sayı; — veri henüz teyit edilmedi.'),E('div','profile-stat-grid',profileStat('Asist',stats.assists),profileStat('Sarı kart',stats.yellowCards),profileStat('Kırmızı kart',stats.redCards),profileStat('Dakika',stats.minutes)),r.stats?E('p','roster-lines','Yönetim notu: '+r.stats):null,stats.sources.length?E('ul','',stats.sources.map(m=>E('li','',dateText(m.date)+' · '+m.opponent+' · ',m.url?link(m.source,m.url):m.source,m.goals?' · Gol: '+m.goals:'',m.goalAttributionPending?' · Gol kaydı teyit bekliyor':''))):E('p','meta','Teyitli ayrıntılı maç kaydı henüz yok.'));
- return E('article','card player-profile-card',E('div','player',photo,E('div','',E('div','meta',r.number?'Kayıtlı forma no: '+r.number+' · ':'',r.position),E('h3','',r.name),r.verified?E('p','meta',r.coach?'Teknik ekip':'Teyitli A takım kaydı'):E('p','meta','Kulüp yönetimi kaydı'))),r.photo?.caption?E('p','meta',r.photo.caption):null,r.bio?E('p','',r.bio):null,!r.coach?E('div','profile-stat-grid',profileStat('Maç',stats.matches),profileStat('Gol',stats.goals),profileStat('Asist',stats.assists)):null,details)
+ return E('article','card player-profile-card',E('div','player',photo,E('div','',E('div','meta',r.number?'Kayıtlı forma no: '+r.number+' · ':'',r.position),E('h3','',r.name),r.verified?E('p','meta',r.coach?'Teknik ekip':'Teyitli A takım kaydı'):E('p','meta','Kulüp yönetimi kaydı'))),r.photo?.caption?E('p','meta',r.photo.source?link(r.photo.caption,r.photo.source):r.photo.caption):null,r.bio?E('p','',r.bio):null,!r.coach?E('div','profile-stat-grid',profileStat('Maç',stats.matches),profileStat('Gol',stats.goals),profileStat('Asist',stats.assists)):null,details)
 }
 function players(){const roster=currentRoster(),footballers=roster.filter(p=>!p.coach),coach=roster.filter(p=>p.coach);return [heading('Takım kadrosu','2026/27 · '+footballers.length+' futbolcu'),E('section','card',E('p','meta',playerProfileSource.label),E('p','',playerProfileSource.note),E('div','profile-source',link('Kulüp kadro kaynağı',playerProfileSource.club),link('TFF faal lisans',playerProfileSource.registration),link('ASKF ceza listesi',playerProfileSource.discipline))),...coach.length?[section('Teknik ekip',grid(coach,profileCard))]:[],section('A takım futbolcuları',grid(footballers,profileCard,'grid two'))]}
 const TV_CHANNEL='https://www.youtube.com/@kayalioglusportv';
