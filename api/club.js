@@ -83,7 +83,12 @@ export default async function handler(req,res){
   }
   if(action==='save'){
    if(JSON.stringify(req.body||{}).length>750000)return send(413,{error:'Veri çok büyük.'});
-   let next;try{next=sanitize(req.body?.data)}catch(e){return send(400,{error:e.message})}
+   const incoming=req.body?.data;let candidate=incoming;
+   if(Array.isArray(incoming?.magazine)&&incoming.magazine.some(row=>row&&typeof row==='object'&&(!Object.hasOwn(row,'pageImages')||!Object.hasOwn(row,'pdf')))){
+    const previous=await current(),prior=new Map((previous.magazine||[]).map(r=>[r.id,r]));
+    candidate={...incoming,magazine:incoming.magazine.map(row=>{if(!row||typeof row!=='object')return row;const old=prior.get(row.id);if(!old)return row;return {...row,...(!Object.hasOwn(row,'pageImages')?{pageImages:old.pageImages??''}:{}),...(!Object.hasOwn(row,'pdf')?{pdf:old.pdf??''}:{})}})}
+   }
+   let next;try{next=sanitize(candidate)}catch(e){return send(400,{error:e.message})}
    // Preserve appearance when an older installed app saves content without the new setting.
    if(!Object.hasOwn(req.body?.data||{},'appearance'))next.appearance=sanitizeAppearance((await current()).appearance);
    const previous=next.version;next.version++;
