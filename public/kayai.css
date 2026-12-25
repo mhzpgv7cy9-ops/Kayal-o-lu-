@@ -4,3 +4,5 @@
 #kayai-launcher{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(22px + env(safe-area-inset-bottom,0px));z-index:18;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:96px;min-height:52px;padding:0 15px;border:1px solid #ffffff4d;border-radius:28px;background:linear-gradient(135deg,#ad122b,#78101f);color:#ffda40;font:800 15px/1 system-ui,-apple-system,sans-serif;letter-spacing:-.35px;box-shadow:0 5px 19px #0005;cursor:pointer;touch-action:manipulation}
 #kayai-launcher svg{width:23px;height:23px;flex:none}#kayai-launcher[hidden]{display:none!important}#kayai-launcher:focus-visible{outline:3px solid #ffc928;outline-offset:3px}#kayai-launcher:active{transform:scale(.97)}
 @media(max-width:650px){#kayai-launcher{right:calc(12px + env(safe-area-inset-right,0px));bottom:calc(76px + env(safe-area-inset-bottom,0px));min-height:50px;padding:0 12px;min-width:90px}}
+
+.kayai-quota-alert{margin:0;padding:14px 16px;border:1px solid #d9a20b;border-radius:12px;background:#fff4ce;color:#644900;font-weight:700;line-height:1.5}

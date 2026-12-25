@@ -69,7 +69,7 @@ export function createHandler({db=redis,generate=research,env=process.env,now=Da
   if(!enabled(env,now()))return send(503,{error:'Web araştırması henüz etkin değil. Kulüp bilgileri ve resmî kaynaklar kullanılabilir.'});
   try{
    const owner=await account(req,db);if(!owner)return send(401,{error:'Web araştırması için taraftar hesabınıza giriş yapın.'});
-   if(!await reserve(db,owner,now()))return send(429,{error:'Aylık ücretsiz web araştırması kotası doldu. Yeni ayda yeniden kullanılabilir.'});
+   if(!await reserve(db,owner,now()))return send(429,{code:'MONTHLY_QUOTA',error:'Aylık ücretsiz kotanızı doldurdunuz.'});
    const generated=await generate(q,env);const result=generated?.tavilyFallback?fallbackOutput(generated):verifiedOutput(generated);if(!result)return send(502,{error:'Doğrulanabilir web kaynağı bulunamadı. Güvenilir olmayan bir yanıt üretmedim.'});
    return send(200,{...result,checkedAt:new Date(now()).toISOString()});
   }catch(e){if(e instanceof ProviderFailure){console.warn('[kayAI] '+e.provider+' HTTP '+e.status);return send(503,{error:providerMessage(e)})}return send(503,{error:'Taraftar hesabı veya ücretsiz kota denetimi şu anda kullanılamıyor. Daha sonra tekrar deneyin.'})}

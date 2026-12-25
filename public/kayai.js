@@ -35,8 +35,7 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
  const input=E('textarea','kayai-question');input.placeholder='Kayalıoğluspor hakkında ne merak ediyorsun?';input.maxLength=300;input.rows=3;input.required=true;input.setAttribute('aria-label','Sorunuz');
  const submit=E('button','kayai-submit','Sor');submit.type='submit';
  const form=E('form','kayai-form',input,submit);
- const examples=E('div','kayai-examples',...['Sıradaki maç ne zaman?','Kayalıoğluspor kaç puanda?','Son maç sonucu nedir?','Ofsayt kuralı nedir?'].map(q=>button(q,()=>{input.value=q;input.focus()},'outline')));
- const box=E('section','card kayai-card',E('div','kayai-banner',E('span','kayai-symbol','✦'),E('div','',E('h2','','kayAI'),E('p','','Sarı-kırmızının bilgi asistanı'))),status,E('p','meta','Öncelikle web araştırması yapar; erişim yoksa kulüp kayıtlarını açıkça belirtir. Yapay zekâ yanılabilir; kişisel bilgi paylaşmayın. Web modunda sorunuz Tavily aramasına; soru ve kamuya açık kaynak alıntıları Groq yapay zekâsına gönderilir. Taraftar hesabı bilgileriniz paylaşılmaz.'),examples,form,output);
+ const box=E('section','card kayai-card',E('div','kayai-banner',E('span','kayai-symbol','✦'),E('div','',E('h2','','kayAI'),E('p','','Sarı-kırmızının bilgi asistanı'))),status,E('p','meta','Öncelikle web araştırması yapar; erişim yoksa kulüp kayıtlarını açıkça belirtir. Yapay zekâ yanılabilir; kişisel bilgi paylaşmayın. Web modunda sorunuz Tavily aramasına; soru ve kamuya açık kaynak alıntıları Groq yapay zekâsına gönderilir. Taraftar hesabı bilgileriniz paylaşılmaz.'),form,output);
  let available=false;
  const availability=fetcher('/api/kayai',{cache:'no-store',signal:AbortSignal.timeout(6000)}).then(r=>r.ok?r.json():null).then(j=>{available=j?.webAvailable===true;status.textContent=available?'Web araştırması açık · Taraftar hesabı ile · Aylık ücretsiz kredi havuzu':'Kulüp bilgi modu · Web yapay zekâsı henüz etkin değil'}).catch(()=>{status.textContent='Kulüp bilgi modu · Bağlantı olmadığı için web araştırması kapalı'});
  function renderAnswer(result,notice='',login=false){
@@ -58,7 +57,10 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
    await availability;
    if(!available){fallback('Web yapay zekâsı henüz etkin değil.');return}
    const r=await fetcher('/api/kayai',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:q}),cache:'no-store',signal:AbortSignal.timeout(26000)});const j=await r.json();
-   if(!r.ok){fallback(j.error||'Web araştırması yapılamadı.',r.status===401);return}
+   if(!r.ok){
+    if(j.code==='MONTHLY_QUOTA'){const alert=E('p','kayai-quota-alert','Aylık ücretsiz kotanızı doldurdunuz.');alert.setAttribute('role','alert');output.replaceChildren(alert);if(localResult)renderAnswer(localResult,'Aylık ücretsiz kotanızı doldurdunuz.');return}
+    fallback(j.error||'Web araştırması yapılamadı.',r.status===401);return
+   }
    renderAnswer(j);
   }catch{fallback('Web araştırması yapılamadı. Daha sonra yeniden deneyin.')}finally{submit.disabled=false;submit.textContent='Sor'}
  });
