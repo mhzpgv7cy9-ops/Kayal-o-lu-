@@ -88,6 +88,10 @@ export default async function handler(req,res){
     const previous=await current(),prior=new Map((previous.magazine||[]).map(r=>[r.id,r]));
     candidate={...incoming,magazine:incoming.magazine.map(row=>{if(!row||typeof row!=='object')return row;const old=prior.get(row.id);if(!old)return row;return {...row,...(!Object.hasOwn(row,'pageImages')?{pageImages:old.pageImages??''}:{}),...(!Object.hasOwn(row,'pdf')?{pdf:old.pdf??''}:{})}})}
    }
+   if(Array.isArray(candidate?.matches)&&candidate.matches.some(row=>row&&typeof row==='object'&&!Object.hasOwn(row,'weatherForecast'))){
+    const old=await current(),prior=new Map((old.matches||[]).map(m=>[m.id,m.weatherForecast]));
+    candidate={...candidate,matches:candidate.matches.map(row=>row&&typeof row==='object'&&!Object.hasOwn(row,'weatherForecast')&&prior.has(row.id)?{...row,weatherForecast:prior.get(row.id)??''}:row)};
+   }
    let next;try{next=sanitize(candidate)}catch(e){return send(400,{error:e.message})}
    // Preserve appearance when an older installed app saves content without the new setting.
    if(!Object.hasOwn(req.body?.data||{},'appearance'))next.appearance=sanitizeAppearance((await current()).appearance);

@@ -1,0 +1,64 @@
+import {makeStampQr} from './stamp-qr.js?v=95';
+const matchIdOk=v=>typeof v==='string'&&/^[A-Za-z0-9-]{1,80}$/.test(v);
+const codeOk=v=>typeof v==='string'&&/^[A-HJ-NP-Z2-9]{8}$/.test(v);
+export function parseStamp(hash){const hit=/^#polls\/stamp\/([A-Za-z0-9-]{1,80})\/([A-HJ-NP-Z2-9]{8})$/.exec(hash||'');return hit?{match:hit[1],code:hit[2]}:null}
+export function stampLink(origin,match,code){if(!matchIdOk(match)||!codeOk(code))throw Error('Geçersiz damga.');const u=new URL(origin);if(u.protocol!=='https:')throw Error('QR kod için HTTPS gerekli.');return u.origin+'/#polls/stamp/'+match+'/'+code}
+const choiceLabels={win:'Kayalıoğluspor kazanır',draw:'Beraberlik',loss:'Rakip kazanır'};
+const stampTitle=(id,matches)=>{const m=matches.find(x=>x.id===id);return m?m.home+' – '+m.away:id};
+export function selectCommunityMatch(ms,now=Date.now()){const sorted=[...ms].sort((a,b)=>a.date.localeCompare(b.date));return sorted.find(m=>m.status==='live')||sorted.find(m=>m.status==='scheduled'&&Date.parse(m.date+'+03:00')>now)||sorted.filter(m=>m.status==='finished').at(-1)||null}
+function prettyDate(v){if(!v)return '';const date=new Date(v.length===10?v+'T12:00:00+03:00':v);return Number.isNaN(+date)?v:new Intl.DateTimeFormat('tr-TR',{timeZone:'Europe/Istanbul',dateStyle:'medium'}).format(date)}
+function labelInput(E,title,input){return E('label','community-label',title,input)}
+function inputScore(E,v){const x=E('input','');x.type='number';x.min='0';x.max='20';x.step='1';x.required=true;x.value=v??'';return x}
+function matchPicker(E,matches,selected){const picker=E('select','community-select');for(const m of matches){const opt=E('option','',prettyDate(m.date.slice(0,10))+' · '+m.home+' – '+m.away);opt.value=m.id;picker.append(opt)}picker.value=selected||'';picker.setAttribute('aria-label','Karşılaşma seç');return picker}
+function showCommunityError(E,status,error){status.textContent=error?.message||'İşlem tamamlanamadı.'}
+export function communityPanel({E,button,go,matches,member,request,read,pendingStamp,clearStamp,matchEvents,onOpenMatch,selectedId}){
+ const chosen=matches.find(m=>m.id===pendingStamp?.match)||matches.find(m=>m.id===selectedId)||selectCommunityMatch(matches),sorted=[...matches].sort((a,b)=>b.date.localeCompare(a.date));
+ const choice=matchPicker(E,sorted,chosen?.id),body=E('div','community-content'),state=E('p','meta',''),shell=E('div','community-shell',E('section','card community-hero',E('div','meta','ÖZMACIRLAR • DİJİTAL TRİBÜN'),E('h2','','Bir maç, bir hatıra.'),E('p','','Tribündeki yerini al, maçın nabzını tut ve tahmin liginde yarış.'),member?E('p','meta','Katılmak için taraftar kartını kullan.'):button('Taraftar kartı oluştur / giriş yap',()=>go('membership'))),E('section','card',E('h2','','Karşılaşma seç'),choice,button('Yenile',()=>load(),'outline'),state),body);
+ let serial=0;
+ async function load(){
+  const generation=++serial,selected=matches.find(m=>m.id===choice.value)||chosen;
+  state.textContent='Yükleniyor…';body.replaceChildren();
+  let payload,unavailableMatch=false;try{payload=await read(selected?.id||'')}catch(e){if(e.status===400&&selected){try{payload=await read('');unavailableMatch=true}catch{}}if(!payload){if(generation===serial){state.textContent='Tribün verisi alınamadı. '+(e.message||'Tekrar deneyin.');}return}}
+  if(generation!==serial||!shell.isConnected)return;
+  state.textContent=unavailableMatch?'Bu maç için oylama ve damga, kulüp yönetimi fikstürü kaydettiğinde açılacak.':'';const current=unavailableMatch?null:payload.match||selected;
+  const err=E('p','community-status','');let busy=false;
+  async function act(b){if(!member){go('membership');return}if(busy)return;busy=true;err.textContent='Kaydediliyor…';try{const r=await request(b);if(b.action==='stampRedeem'){pendingStamp=null;clearStamp?.();}const message=r.message||'İşlem tamamlandı.';await load();state.textContent=message}catch(e){showCommunityError(E,err,e)}finally{busy=false}}
+  const stampList=E('section','card',E('h2','','Hatıra pasaportum'),E('strong','community-count',String(payload.stamps?.length||0)+' damga'),E('p','meta','Maç günü yönetim tarafından açılan QR kodu okut. Damga dijital hatıradır; bilet veya kesin katılım kanıtı değildir.'),...((payload.stamps||[]).map(s=>E('article','community-stamp',E('span','stamp-symbol','1956'),E('div','',E('strong','',s.home&&s.away?s.home+' – '+s.away:stampTitle(s.match,matches)),E('p','meta',prettyDate(s.date)))))));
+  if(pendingStamp){
+   stampList.append(E('div','notice','QR kodundan açılan maç: '+stampTitle(pendingStamp.match,matches)),
+      member?button('Hatıra damgamı al',()=>act({action:'stampRedeem',match:pendingStamp.match,code:pendingStamp.code})):button('Giriş yap, sonra damganı al',()=>go('membership')),button('Kodu kapat',()=>{pendingStamp=null;clearStamp?.();load()},'outline'));
+  }else if(current){
+   const code=E('input','');code.type='text';code.placeholder='Maç günü verilen kod';code.maxLength=8;code.autocomplete='off';
+   stampList.append(labelInput(E,'QR kodu yerine sekiz karakterli kod',code),button('Damgayı al',()=>{if(!codeOk(code.value.trim().toUpperCase())){err.textContent='Geçerli kodu girin.';return}act({action:'stampRedeem',match:current.id,code:code.value.trim().toUpperCase()})},'outline'))
+  }
+  const league=E('section','card',E('h2','','Taraftar tahmin ligi'),E('p','meta','Ücretsiz, bahis veya ödül ödemesi yok. Tam skor = 3 puan; doğru sonuç = 1 puan. Yalnız kulüp kayıtlarına alınan tamamlanmış maçlar puanlanır. Sadece gönüllü takma adlar listelenir.'));
+  if(member){
+   league.append(E('p','meta',payload.leaderboardEnabled?'Listede görünen takma adın: '+(payload.myAlias||'Taraftar'):'Puan tablonu paylaşmak isteğe bağlıdır.'),button(payload.leaderboardEnabled?'Sıralamadan ayrıl':'Anonim sıralamaya katıl',()=>act({action:'leaderboardOptIn',enabled:!payload.leaderboardEnabled}),'outline'));
+  }
+  if(current?.status==='scheduled'&&Date.parse(current.date+'+03:00')>Date.now()){
+   if(payload.myPrediction)league.append(E('p','notice','Tahminin: '+payload.myPrediction.home+' – '+payload.myPrediction.away));
+   else{const h=inputScore(E),a=inputScore(E);const f=E('form','community-score',labelInput(E,current.home,h),labelInput(E,current.away,a));const submit=E('button','','Tahmini kaydet');submit.type='submit';f.append(submit);f.addEventListener('submit',ev=>{ev.preventDefault();if(!h.value||!a.value)return;act({action:'predict',match:current.id,home:Number(h.value),away:Number(a.value)})});league.append(f)}
+  }else league.append(E('p','meta','Bu karşılaşmanın tahmin süresi kapalı.'));
+  const rankings=payload.leaderboard||[];
+  if(rankings.length){const table=E('table','community-ranking',E('thead','',E('tr','',...['#','Takma ad','Puan','Tam','Doğru'].map(x=>E('th','',x)))));const tbody=E('tbody','');rankings.forEach(r=>tbody.append(E('tr','',...([r.rank,r.alias,r.points,r.exact,r.correct].map(v=>E('td','',String(v??'')))))));table.append(tbody);league.append(E('div','table-scroll',table))}else league.append(E('p','muted','Henüz sıralamaya katılan veya puan alan taraftar yok.'));
+  const pulse=E('section','card',E('h2','','Maçın nabzı'),current?E('p','',current.home+' – '+current.away):E('p','muted','Henüz karşılaşma yok.'),current?E('div','community-current-score',current.status==='scheduled'?'Maç öncesi':current.status==='live'?'CANLI · '+(current.homeScore??selected?.homeScore??'–')+' : '+(current.awayScore??selected?.awayScore??'–'):'Maç sonu · '+(current.homeScore??selected?.homeScore??'–')+' : '+(current.awayScore??selected?.awayScore??'–')):null);
+  if(current&&selected){pulse.append(button('Maç anlatımı',()=>onOpenMatch(selected.id),'outline'),matchEvents({...selected,...current}))}
+  const votes=payload.pulse||{},total=Number(votes.total)||0;
+  if(current){pulse.append(E('h3','','Sence sonuç ne olur?'),E('p','meta',total+' oy · '+(votes.open?'Oylama açık':'Oylama kapalı')));
+  for(const [key,label] of Object.entries(choiceLabels)){const n=Number(votes.counts?.[key])||0;const progress=E('progress','pulse-progress');progress.max=Math.max(1,total);progress.value=n;progress.setAttribute('aria-label',label+' '+n+' oy');const row=E('div','pulse-row',E('div','pulse-label',E('strong','',label),E('span','meta',total?Math.round(n/total*100)+'%':'%0')),progress);if(votes.open&&!votes.myVote)row.append(button('Oy ver',()=>act({action:'pulseVote',match:current.id,choice:key}),'outline'));if(votes.myVote===key)row.append(E('p','meta','Senin oyun ✓'));pulse.append(row)}}
+  const comments=E('section','card',E('h2','','Tribün yorumları'),E('p','meta','Yorumlar maçla ilgili, saygılı ve kişisel bilgi içermeyen metinler olmalı. Yönetim onayından sonra görünür.'));
+  for(const c of payload.comments||[])comments.append(E('article','community-comment',E('strong','',c.alias),E('p','',c.text),E('p','meta',prettyDate(c.created))));
+  if(!(payload.comments||[]).length)comments.append(E('p','muted','Henüz onaylı yorum yok.'));
+  if(current&&member){const input=E('textarea','');input.maxLength=280;input.rows=3;input.placeholder='Maçla ilgili düşüncen';const consent=E('input','');consent.type='checkbox';const form=E('form','community-comment-form',labelInput(E,'Yorum',input),E('label','community-consent',consent,'Yönetim incelemesinden sonra takma adımla yayımlanmasını kabul ediyorum.'));const submit=E('button','','İncelemeye gönder');submit.type='submit';form.append(submit);form.addEventListener('submit',ev=>{ev.preventDefault();if(!consent.checked||input.value.trim().length<3){err.textContent='Metni yazın ve yayın iznini işaretleyin.';return}act({action:'commentSubmit',match:current.id,text:input.value.trim(),consent:true})});comments.append(form)}
+  else if(current)comments.append(button('Yorum yapmak için giriş',()=>go('membership'),'outline'));
+  body.replaceChildren(stampList,league,pulse,comments,err);
+ }
+ choice.addEventListener('change',load);queueMicrotask(load);return shell
+}
+export function adminCommunityPanel({E,button,matches,request,origin}){
+ const issue=E('section','card',E('h2','','Maç günü QR / hatıra damgası'),E('p','meta','Yalnız maç günü, statta gösterilmek üzere kısa süreli QR kod üret. Kod her taraftar kartı için maç başına bir kez kullanılabilir.'));
+ const valid=matches.filter(m=>m.status==='scheduled'||m.status==='live'||m.status==='finished').sort((a,b)=>b.date.localeCompare(a.date));const select=matchPicker(E,valid,selectCommunityMatch(valid)?.id);const out=E('div','stamp-qr-box'),status=E('p','meta',''),issueButton=button('Yeni QR kod üret',async()=>{if(!select.value)return;if(!globalThis.confirm('Bu karşılaşma için 20 dakika geçerli bir QR kodu üretilecek. Devam edilsin mi?'))return;issueButton.disabled=true;out.replaceChildren();status.textContent='Hazırlanıyor…';try{const r=await request({action:'stampIssue',match:select.value});const target=stampLink(origin,typeof r.match==='string'?r.match:select.value,r.code);status.textContent='Kod geçerlilik sonu: '+new Date(r.expiresAt).toLocaleString('tr-TR',{timeZone:'Europe/Istanbul'});out.append(makeStampQr(target),E('p','community-code',r.code),E('p','meta','Telefon kamerasıyla QR kodu okutun. Damga ekranına yönlendirir. Tarayıcı hesabını tanımazsa taraftar kartınızla yeniden giriş yapın.'),button('Bağlantıyı kopyala',async()=>{try{await navigator.clipboard.writeText(target);status.textContent='QR bağlantısı kopyalandı.'}catch{status.textContent='Bağlantı kopyalanamadı.'}},'outline'))}catch(e){showCommunityError(E,status,e)}finally{issueButton.disabled=false}});issue.append(select,issueButton,status,out);
+ const status2=E('p','meta',''),queue=E('div','');let loading=false;
+ async function refresh(){if(loading)return;loading=true;status2.textContent='Yükleniyor…';try{const r=await request({action:'moderationQueue'});const rows=(r.items||[]).filter(x=>x.kind==='comment');status2.textContent=rows.length+' kayıt';queue.replaceChildren(...rows.map(row=>{const card=E('article','community-comment',E('strong','',row.alias+' · '+(row.status==='approved'?'Yayında':'Onay bekliyor')),E('p','',row.text),E('p','meta',stampTitle(row.match,matches)+' · '+prettyDate(row.created)));const action=async(decision)=>{if(!confirm(decision==='approve'?'Yorum takma adıyla yayınlansın mı?':'Bu yorum kaldırılsın mı?'))return;try{await request({action:'moderate',id:row.id,decision});await refresh()}catch(e){status2.textContent=e.message}};if(row.status!=='approved')card.append(button('Onayla',()=>action('approve')));card.append(button('Kaldır',()=>action('remove'),'outline'));return card}));if(!rows.length)queue.append(E('p','muted','Yorum yok.'))}catch(e){status2.textContent=e.message}finally{loading=false}}
+ return E('div','community-shell',issue,E('section','card',E('h2','','Tribün yorumlarını denetle'),button('Onay kuyruğunu getir',refresh,'outline'),status2,queue))
+}
