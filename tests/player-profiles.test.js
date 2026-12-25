@@ -63,7 +63,7 @@ test('stats are minimum confirmed appearances and goals, no fabricated unknown z
 test('only verified real portrait fallback by player identity; admin safe HTTPS photo takes precedence',()=>{
  assert.equal(profilePhoto({name:'Fırat Aydan'}).src,'/media/player-firat-aydan.webp');
  assert.equal(profilePhoto({name:'Deniz Kerem Kaçar'}).src,'/media/coach-deniz-kerem-kacar.webp');
- assert.equal(profilePhoto({name:'Ege Naymancı'}),null);
+ assert.equal(profilePhoto({name:'Ege Naymancı'}).src,'/media/player-ege-naymanci.webp');assert.equal(profilePhoto({name:'Furkan Okka'}),null);
  assert.equal(profilePhoto({name:'Fırat Aydan',image:'javascript:alert(1)'}).src,'/media/player-firat-aydan.webp');
  assert.equal(profilePhoto({name:'Fırat Aydan',image:'https://example.org/custom.webp'}).src,'https://example.org/custom.webp');
  assert.ok(isCoach({name:'Deniz Kerem Kaçar',position:'Teknik sorumlu'}));assert.ok(!isCoach({name:'Fırat Aydan',position:'Forvet'}));
@@ -88,3 +88,5 @@ test('new completed admin match adds explicit verified goals, starts and cards; 
  assert.equal(profileStats('Fırat Aydan',[cancel]).matches,3);
  assert.equal(profileStats('Fırat Aydan',[cancel]).yellowCards,1);
 });
+
+test('team sheet photos are assigned only to the correctly named player, admin photo wins; precisely 20 players have real images',()=>{const profiles=rosterProfiles([]).filter(p=>!p.coach);assert.equal(profiles.filter(p=>p.photo).length,20);assert.deepEqual(profiles.filter(p=>!p.photo).map(p=>p.name).sort(),['Ahmet Altan Ağgez','Atilla Yakıt','Furkan Okka','İsmail Çiftçi','Mehmet Pala'].sort());assert.equal(profilePhoto({name:'Mustafa Çakıcı'}).src,'/media/player-mustafa-cakici.webp');assert.equal(profilePhoto({name:'Muhammed Tanışman'}).src,'/media/player-muhammed-tanisman.webp');assert.equal(profilePhoto({name:'Mustafa Çakıcı',image:'https://example.org/portrait.jpg'}).src,'https://example.org/portrait.jpg')});

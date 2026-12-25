@@ -165,6 +165,9 @@ const photos=new Map([
  [playerKey('Fırat Aydan'),{src:'/media/player-firat-aydan.webp',caption:'Fırat Aydan • kulübün verdiği ve kimliği teyitli gerçek fotoğraf'}],
  [coachKey,{src:'/media/coach-deniz-kerem-kacar.webp',caption:'Deniz Kerem Kaçar • kulübün verdiği orijinal röportaj karesi'}]
 ]);
+// Only original cropped photo pixels from the 13 Dec 2026 TFF team sheet supplied by the club. The document, dates of birth, and licence numbers are not included.
+const teamSheetPortraits=[["Mustafa Çakıcı", "mustafa-cakici"], ["Emrecan Alkan", "emrecan-alkan"], ["Yunus Emre Güngör", "yunus-emre-gungor"], ["Hamitcan Duman", "hamitcan-duman"], ["Osman Çakır", "osman-cakir"], ["Haktan Morgül", "haktan-morgul"], ["Halil Akman", "halil-akman"], ["Emre Aydoğan", "emre-aydogan"], ["Erol Bican", "erol-bican"], ["Rasim Akaslan", "rasim-akaslan"], ["Servet Can Hasırcı", "servet-can-hasirci"], ["Süleyman Kazak", "suleyman-kazak"], ["Mert Ayber", "mert-ayber"], ["Mehmet Koray Uslu", "mehmet-koray-uslu"], ["Nurittin Efe Dengiz", "nurittin-efe-dengiz"], ["Batuhan Berke Aksu", "batuhan-berke-aksu"], ["Ege Naymancı", "ege-naymanci"], ["Burak Küçükyaşar", "burak-kucuk-yasar"], ["Muhammed Tanışman", "muhammed-tanisman"]];
+for(const [name,slug] of teamSheetPortraits)photos.set(playerKey(name),{src:'/media/player-'+slug+'.webp',caption:'13 Aralık 2026 • Kulübün ilettiği TFF müsabaka listesi fotoğrafı'});
 export function isCoach(profile){return playerKey(profile?.name)===coachKey||/(?:teknik|antrenör|hoca)/i.test(String(profile?.position||''))}
 export function profilePhoto(profile){
  const raw=typeof profile?.image==='string'?profile.image.trim():'';
