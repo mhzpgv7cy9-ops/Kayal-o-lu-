@@ -65,8 +65,8 @@ export function createHandler({db=redis,generate=research,env=process.env,now=Da
   const send=(s,b)=>res.status(s).json(b);
   if(req.method==='GET'){
    if(req.query?.memory==='admin'){if(req.headers['sec-fetch-site']&&!['same-origin','none'].includes(req.headers['sec-fetch-site']))return send(403,{error:'Geçersiz kaynak.'});try{if(!await adminAuthorized(req,db))return send(401,{error:'Yönetici oturumu gerekli.'});return send(200,{pending:await listPending(db,now()),knowledge:await listKnowledge(db)})}catch{return send(503,{error:'Bilgi hafızası şu anda kullanılamıyor.'})}}
-   let knowledge=[];if(req.query?.memory==='1'){try{knowledge=await listKnowledge(db)}catch{}}
-   return send(200,{webAvailable:enabled(env,now()),mode:enabled(env,now())?'web':'club',note:'Web araştırması yalnızca doğrulanmış ücretsiz kota ve taraftar oturumuyla çalışır.',...(req.query?.memory==='1'?{knowledge}:{})});
+   let knowledge=[],memoryAvailable=true;if(req.query?.memory==='1'){try{knowledge=await listKnowledge(db)}catch{memoryAvailable=false}}
+   return send(200,{webAvailable:enabled(env,now()),mode:enabled(env,now())?'web':'club',note:'Web araştırması yalnızca doğrulanmış ücretsiz kota ve taraftar oturumuyla çalışır.',...(req.query?.memory==='1'?{knowledge,memoryAvailable}:{})});
   }
   if(req.method!=='POST'||!sameOrigin(req))return send(403,{error:'Geçersiz kaynak.'});
   if(req.body?.action){

@@ -37,7 +37,7 @@ export function localAnswer(question,{matches=[],standings=[],official,news=[],r
  }
  if(/sponsor/.test(q)&&sponsors.length)return local('Kulüp uygulamasında kayıtlı sponsorlar:\n'+sponsors.map(r=>r.name).filter(Boolean).join('\n'),[appSource('Sponsorlar','sponsors')]);
  if(/(akademi|futbol okulu)/.test(q)&&academy.length)return local('Kayıtlı futbol akademisi programları:\n'+academy.map(r=>[r.title,r.schedule,r.venue].filter(Boolean).join(' · ')).join('\n'),[appSource('Futbol akademisi','academy')]);
- if(/(forma|store|magaza|urun)/.test(q)&&!/(forma no|forma numara)/.test(q)&&store.length)return local('Kulüp mağazasındaki ürünler:\n'+store.map(r=>[r.title,r.price].filter(Boolean).join(' · ')).join('\n'),[appSource('Store','store')]);
+ if(/(forma|store|magaza|urun)/.test(q)&&!/(forma no|forma numara|giy|giydi|giye|forma ile|formayla|formasi ile|formayla|mac|karsilas)/.test(q)&&(/^(forma|formalar)$/.test(q)||/(store|magaza|urun|fiyat|satin|stok|beden|siparis)/.test(q))&&store.length)return local('Kulüp mağazasındaki ürünler:\n'+store.map(r=>[r.title,r.price].filter(Boolean).join(' · ')).join('\n'),[appSource('Store','store')]);
  if(/(youtube|kayaliogluspor tv|canli yayin)/.test(q)&&youtube.channel)return local('Kayalıoğluspor TV yayınlarına kulüp uygulamasının TV bölümünden ulaşabilirsin.',[appSource('Kayalıoğluspor TV','tv'),source('YouTube kanalı',youtube.channel)]);
 
  if(/(kurulus|kuruldu|kos? kac yil|tarihce|renkleri|arma)/.test(q)&&/(kayalioglu|kulup|takim)/.test(q))return local('Kayalıoğluspor 1956 yılında kuruldu. Kulübümüzün renkleri sarı ve kırmızıdır.',[source('beIN SPORTS · kulüp tarihi',clubSource)]);
@@ -69,10 +69,25 @@ export function localAnswer(question,{matches=[],standings=[],official,news=[],r
  }
  return null;
 }
-const memoryText=q=>normalize(q).replace(/[^\p{L}\p{N}\s]/gu,'').trim().replace(/\s+/g,' ');
+// Exact text first, then narrowly equivalent phrasing. Do not use arbitrary fuzzy
+// matching: a question about a rival, a future fixture or a different fact must not
+// inherit a correction for another question.
+const memoryText=q=>normalize(q).replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\benson\b/g,'en son').trim().replace(/\s+/g,' ');
+export function memoryIntent(question){
+ let q=memoryText(question).replace(/^(kayaliogluspor|kayalioglu spor|takimimiz)\s+/,'').trim();
+ // Explicit or implied most recent match shirt; only match bounded variants.
+ if(/^(?:(?:en )?son(?: mac(?:ta|imizda)?| karsilasmada)? )?(?:hangi (?:forma(?:yi|yla| ile|si|sini)?|renk(?:te)? forma(?:yi|yla| ile)?)) (?:giydik|giydi|giyildi|oynadik|oynadi|sahaya ciktik|sahaya cikti)(?: acaba)?$/.test(q)||
+    /^(?:en )?son (?:giydigimiz|giydigi) forma (?:hangisi|ne|neydi|hangisiydi)$/.test(q)||
+    /^(?:en )?son (?:macta|macimizda) (?:hangi forma|forma rengi) (?:neydi|hangisiydi)$/.test(q))return 'last-worn-kit';
+ return null;
+}
 export function recalledAnswer(question,knowledge=[]){
  const sought=memoryText(question);if(!sought)return null;
- const found=Array.isArray(knowledge)?knowledge.find(k=>memoryText(k.question)===sought&&typeof k.answer==='string'&&k.approvedAt):null;
+ const approved=Array.isArray(knowledge)?knowledge.filter(k=>typeof k.question==='string'&&typeof k.answer==='string'&&k.approvedAt):[];
+ const direct=approved.filter(k=>memoryText(k.question)===sought);
+ const intent=memoryIntent(question);
+ const equivalent=intent?approved.filter(k=>memoryIntent(k.question)===intent):[];
+ const found=(intent?[...direct,...equivalent]:direct).sort((a,b)=>String(b.approvedAt).localeCompare(String(a.approvedAt)))[0];
  if(!found)return null;
  return {mode:'memory',answer:found.answer,checkedAt:found.approvedAt,sources:found.source?[source('Onaylanan bilgi · kaynak',found.source)]:[]};
 }
@@ -88,8 +103,19 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
  const fullMascot=E('img','kayai-full-mascot');fullMascot.src=mascot.src;fullMascot.alt='Kayalıoğluspor armalı kayAI maskotu';fullMascot.loading='lazy';
  const preview=E('details','kayai-mascot-preview',E('summary','','Maskotu gör'),fullMascot);
  const box=E('section','card kayai-card',E('div','kayai-banner',E('span','kayai-mascot',mascot),E('div','',E('h2','','kayAI'),E('p','','Sarı-kırmızının bilgi asistanı'))),preview,E('p','kayai-learning-notice','kayAI geliştirme ve öğrenme aşamasındadır. Her sorunuza doğru cevap vermeyebilir.'),status,E('p','meta','Kişisel bilgi paylaşmayın. Web araştırmasında sorunuz Tavily ve Groq hizmetlerine iletilebilir.'),form,feedback,output,learning);
- let available=false,knowledge=[];
- const availability=fetcher('/api/kayai?memory=1',{cache:'no-store',signal:AbortSignal.timeout(6000)}).then(r=>r.ok?r.json():null).then(j=>{available=j?.webAvailable===true;knowledge=Array.isArray(j?.knowledge)?j.knowledge:[];status.textContent=available?'Sorunu yazabilirsin.':'Kulüp bilgileri hazır; web araştırması henüz etkin değil'}).catch(()=>{status.textContent='Kulüp bilgi modu · Bağlantı olmadığı için web araştırması kapalı'});
+ let available=false,knowledge=[],requestSequence=0;
+ async function refreshKnowledge(){
+  const sequence=++requestSequence;
+  try{
+   const r=await fetcher('/api/kayai?memory=1',{cache:'no-store',signal:AbortSignal.timeout(8000)});
+   if(!r.ok)throw Error('memory unavailable');
+   const j=await r.json();if(sequence!==requestSequence)return false;
+   available=j?.webAvailable===true;
+   if(!Array.isArray(j?.knowledge)||j.memoryAvailable===false)throw Error('memory unavailable');
+   knowledge=j.knowledge;status.textContent=available?'Sorunu yazabilirsin.':'Kulüp bilgileri hazır; web araştırması henüz etkin değil';return true;
+  }catch{if(sequence===requestSequence){status.textContent='Kulüp hafızası şu anda yenilenemiyor.';available=false}return false}
+ }
+ void refreshKnowledge();
  function renderAnswer(result,notice='',login=false){
   const label=result.mode==='web'?'WEB ARAŞTIRMASI · TAVILY + GROQ':result.mode==='tavily'?'WEB ARAŞTIRMASI · TAVILY YAPAY ZEKÂ ÖZETİ':result.mode==='web-results'?'WEB ARAMASI · KAYNAK ALINTILARI':result.mode==='memory'?'KAYAI HAFIZASI · KULÜP ONAYLI BİLGİ':'KULÜP KAYITLARI · WEB ARAMASI DEĞİL';
   const refs=(Array.isArray(result.sources)?result.sources:[]).slice(0,4).map(s=>{try{const u=new URL(s.url);if(u.protocol!=='https:'||u.username||u.password)return null;return link(s.title||u.hostname,u.href)}catch{return null}}).filter(Boolean);
@@ -103,24 +129,27 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
   feedback.textContent='Soru alındı…';input.blur?.();
   let localResult=null;try{localResult=localAnswer(q,getPublicData())}catch{feedback.textContent='Kulüp kayıtları okunamadı; web erişimi kontrol ediliyor.'}
   const bringAnswer=()=>{if(typeof requestAnimationFrame==='function')requestAnimationFrame(()=>output.scrollIntoView?.({block:'nearest',behavior:'auto'}))};
-  if(localResult){renderAnswer(localResult);feedback.textContent='Yanıt hazır ✓';bringAnswer();return}
-  if(q.length<3){feedback.textContent='Bir iki harf daha yazarsan yardımcı olabilirim.';return}
-  submit.disabled=true;submit.textContent='Araştırılıyor…';output.textContent='Yanıt hazırlanıyor…';
+  submit.disabled=true;submit.textContent='Yanıt hazırlanıyor…';output.textContent='Yanıt hazırlanıyor…';
   const fallback=(notice,login=false)=>{
    if(localResult){renderAnswer(localResult,notice,login);return}
    output.replaceChildren(...[E('p','kayai-text',notice),login?button('Taraftar hesabına giriş',()=>go('membership'),'outline'):null,link('Manisa ASKF',officialFixtures),link('TFF','https://www.tff.org/'),link('IFAB · Futbol oyun kuralları','https://www.theifab.com/laws/latest/')].filter(Boolean));
   };
   try{
-   await availability;
-   const recalled=recalledAnswer(q,knowledge);if(recalled){renderAnswer(recalled);return}
+   // Every question refreshes the approved database, even if a club answer already exists.
+   // A moderator's correction has priority and does not consume web search credits.
+   const fresh=await refreshKnowledge();
+   const recalled=recalledAnswer(q,knowledge);if(recalled){renderAnswer(recalled,fresh?'':'Kulüp hafızasının son kayıtlı yanıtı.');feedback.textContent='Yanıt hazır ✓';return}
+   if(localResult){renderAnswer(localResult,fresh?'':'Kulüp hafızası şu anda yenilenemedi.');feedback.textContent='Yanıt hazır ✓';return}
+   if(q.length<3){feedback.textContent='Bir iki harf daha yazarsan yardımcı olabilirim.';output.replaceChildren();return}
    if(!available){fallback('Web yapay zekâsı henüz etkin değil.');return}
+   submit.textContent='Araştırılıyor…';
    const r=await fetcher('/api/kayai',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:q}),cache:'no-store',signal:AbortSignal.timeout(26000)});const j=await r.json();
    if(!r.ok){
     if(j.code==='MONTHLY_QUOTA'){const alert=E('p','kayai-quota-alert','Aylık ücretsiz kotanızı doldurdunuz.');alert.setAttribute('role','alert');output.replaceChildren(alert);if(localResult)renderAnswer(localResult,'Aylık ücretsiz kotanızı doldurdunuz.');return}
     fallback(j.error||'Web araştırması yapılamadı.',r.status===401);return
    }
    renderAnswer(j);
-  }catch{fallback('Web araştırması yapılamadı. Daha sonra yeniden deneyin.')}finally{submit.disabled=false;submit.textContent='Sor';feedback.textContent='İşlem tamamlandı.';bringAnswer()}
+  }catch{fallback('Web araştırması yapılamadı. Daha sonra yeniden deneyin.')}finally{submit.disabled=false;submit.textContent='Sor';if(feedback.textContent==='Soru alındı…')feedback.textContent='İşlem tamamlandı.';bringAnswer()}
  };
  // Real click works for keyboard and mouse; touchend handles iPhone taps directly.
  // A gesture that moves or lasts too long is not a tap. Suppress the synthesized click.
@@ -144,7 +173,7 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
  return box;
 }
 export function kayaiMemoryAdmin({E,button,toast,fetcher=fetch}){
- const box=E('section','card kayai-card',E('h2','','kayAI öğrenme ve hafıza'),E('p','meta','Yalnız kamuya açık ve doğrulanmış, kalıcı bilgiler yayımlanmalıdır. Güncel maç ve kadro verilerini ilgili yönetim bölümünden düzeltin. Bekleyen öneriler 30 gün sonra inceleme listesinden çıkar.'));
+ const box=E('section','card kayai-card',E('h2','','kayAI öğrenme ve hafıza'),E('p','meta','Yalnızca kamuya açık ve doğrulanmış bilgiler yayımlayın. Onaylanan yanıt aynı soruda uygulama ve web sonuçlarından önce gösterilir. Güncel maç ve kadro verilerini ilgili yönetim bölümünden de düzeltin. Bekleyen öneriler 30 gün sonra inceleme listesinden çıkar.'));
  const notice=E('p','kayai-feedback');notice.setAttribute('role','status');const pendingBox=E('div',''),publishedBox=E('div','');
  const request=async(action,fields={})=>{const r=await fetcher('/api/kayai'+(action?'':'?memory=admin'),{method:action?'POST':'GET',credentials:'same-origin',cache:'no-store',...(action?{headers:{'Content-Type':'application/json'},body:JSON.stringify({action,...fields})}:{}),signal:AbortSignal.timeout(12000)});const j=await r.json();if(!r.ok)throw Error(j.error||'Hafıza işlemi başarısız.');return j};
  const act=async(action,fields)=>{try{await request(action,fields);toast('kayAI hafızası güncellendi.');await load()}catch(e){notice.textContent=e.message}};
