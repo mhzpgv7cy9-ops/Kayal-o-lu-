@@ -56,9 +56,10 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
  const status=E('p','kayai-status','Web araştırması durumu kontrol ediliyor…');status.setAttribute('role','status');
  const output=E('div','kayai-output');output.setAttribute('aria-live','polite');
  const input=E('textarea','kayai-question');input.placeholder='Kayalıoğluspor hakkında ne merak ediyorsun?';input.maxLength=300;input.rows=3;input.required=true;input.setAttribute('aria-label','Sorunuz');
- const submit=E('button','kayai-submit','Sor');submit.type='submit';
+ const submit=E('button','kayai-submit','Sor');submit.type='button';
  const form=E('form','kayai-form',input,submit);
- const box=E('section','card kayai-card',E('div','kayai-banner',E('span','kayai-symbol','✦'),E('div','',E('h2','','kayAI'),E('p','','Sarı-kırmızının bilgi asistanı'))),status,E('p','meta','Önce uygulamadaki Türkçe bilgileri kullanır; yanıt yoksa web araştırması yapar. Yapay zekâ yanılabilir; kişisel bilgi paylaşmayın. Web modunda sorunuz Tavily aramasına; soru ve kamuya açık kaynak alıntıları Groq yapay zekâsına gönderilir. Taraftar hesabı bilgileriniz paylaşılmaz.'),form,output);
+ const feedback=E('p','kayai-feedback');feedback.setAttribute('role','status');feedback.setAttribute('aria-live','polite');
+ const box=E('section','card kayai-card',E('div','kayai-banner',E('span','kayai-symbol','✦'),E('div','',E('h2','','kayAI'),E('p','','Sarı-kırmızının bilgi asistanı'))),status,E('p','meta','Önce uygulamadaki Türkçe bilgileri kullanır; yanıt yoksa web araştırması yapar. Yapay zekâ yanılabilir; kişisel bilgi paylaşmayın. Web modunda sorunuz Tavily aramasına; soru ve kamuya açık kaynak alıntıları Groq yapay zekâsına gönderilir. Taraftar hesabı bilgileriniz paylaşılmaz.'),form,feedback,output);
  let available=false;
  const availability=fetcher('/api/kayai',{cache:'no-store',signal:AbortSignal.timeout(6000)}).then(r=>r.ok?r.json():null).then(j=>{available=j?.webAvailable===true;status.textContent=available?'Web araştırması açık · Taraftar hesabı ile · Aylık ücretsiz kredi havuzu':'Kulüp bilgi modu · Web yapay zekâsı henüz etkin değil'}).catch(()=>{status.textContent='Kulüp bilgi modu · Bağlantı olmadığı için web araştırması kapalı'});
  function renderAnswer(result,notice='',login=false){
@@ -67,11 +68,13 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
   const card=E('article','kayai-answer',E('span','meta kayai-mode',label),E('p','kayai-text',result.answer),result.mode==='tavily'?E('p','meta','Groq erişilemedi; Tavily’nin otomatik özeti. Kaynakları ayrıca kontrol edin.'):null,result.checkedAt?E('p','meta','Kontrol: '+new Date(result.checkedAt).toLocaleString('tr-TR',{timeZone:'Europe/Istanbul'})):null,refs.length?E('div','kayai-sources',E('h3','','Kaynaklar'),...refs):null);
   output.replaceChildren(...[notice?E('p','kayai-status',notice):null,card,login?button('Taraftar hesabına giriş',()=>go('membership'),'outline'):null].filter(Boolean));
  }
- form.addEventListener('submit',async e=>{
-  e.preventDefault();if(submit.disabled)return;const q=input.value.trim();if(q.length<3){output.textContent='Lütfen bir soru yazın.';return}
+ const ask=async e=>{
+  e?.preventDefault?.();if(submit.disabled)return;const q=input.value.trim();if(q.length<3){feedback.textContent='Lütfen bir soru yazın.';input.focus();return}
   if(/[<>]|https?:\/\/|www\.|[\w.+-]+@[\w.-]+\.[a-z]{2,}|(?:\d[ .()-]*){10,}/i.test(q)){output.textContent='Bağlantı veya kişisel bilgi paylaşmayın.';return}
-  const localResult=localAnswer(q,getPublicData());
-  if(localResult){renderAnswer(localResult);return}
+  feedback.textContent='Soru alındı…';input.blur?.();
+  let localResult=null;try{localResult=localAnswer(q,getPublicData())}catch{feedback.textContent='Kulüp kayıtları okunamadı; web erişimi kontrol ediliyor.'}
+  const bringAnswer=()=>{if(typeof requestAnimationFrame==='function')requestAnimationFrame(()=>output.scrollIntoView?.({block:'nearest',behavior:'auto'}))};
+  if(localResult){renderAnswer(localResult);feedback.textContent='Yanıt hazır ✓';bringAnswer();return}
   submit.disabled=true;submit.textContent='Araştırılıyor…';output.textContent='Kaynaklar araştırılıyor…';
   const fallback=(notice,login=false)=>{
    if(localResult){renderAnswer(localResult,notice,login);return}
@@ -86,7 +89,17 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
     fallback(j.error||'Web araştırması yapılamadı.',r.status===401);return
    }
    renderAnswer(j);
-  }catch{fallback('Web araştırması yapılamadı. Daha sonra yeniden deneyin.')}finally{submit.disabled=false;submit.textContent='Sor'}
- });
+  }catch{fallback('Web araştırması yapılamadı. Daha sonra yeniden deneyin.')}finally{submit.disabled=false;submit.textContent='Sor';feedback.textContent='İşlem tamamlandı.';bringAnswer()}
+ };
+ // Real click works for keyboard and mouse; touchend handles iPhone taps directly.
+ // A gesture that moves or lasts too long is not a tap. Suppress the synthesized click.
+ let touch=null,lastTouch=0;
+ submit.addEventListener('touchstart',e=>{const t=e.touches?.[0];touch=e.touches?.length===1&&t?{x:t.clientX,y:t.clientY,at:Date.now()}:null},{passive:true});
+ submit.addEventListener('touchmove',e=>{const t=e.touches?.[0];if(touch&&(!t||Math.abs(t.clientX-touch.x)>10||Math.abs(t.clientY-touch.y)>10))touch=null},{passive:true});
+ submit.addEventListener('touchcancel',()=>{touch=null},{passive:true});
+ submit.addEventListener('touchend',e=>{const t=e.changedTouches?.[0],start=touch;touch=null;if(!start||!t||Math.abs(t.clientX-start.x)>10||Math.abs(t.clientY-start.y)>10||Date.now()-start.at>650)return;e.preventDefault();lastTouch=Date.now();void ask(e)},{passive:false});
+ submit.addEventListener('click',e=>{if(Date.now()-lastTouch<700&&e.detail!==0){e.preventDefault();return}return ask(e)});
+ form.addEventListener('submit',e=>{e.preventDefault();return ask(e)});
+ input.addEventListener('input',()=>{if(!submit.disabled){feedback.textContent='';output.replaceChildren()}});
  return box;
 }

@@ -6,3 +6,5 @@
 @media(max-width:650px){#kayai-launcher{right:calc(12px + env(safe-area-inset-right,0px));bottom:calc(76px + env(safe-area-inset-bottom,0px));min-height:50px;padding:0 12px;min-width:90px}}
 
 .kayai-quota-alert{margin:0;padding:14px 16px;border:1px solid #d9a20b;border-radius:12px;background:#fff4ce;color:#644900;font-weight:700;line-height:1.5}
+
+.kayai-feedback:empty{display:none}.kayai-feedback{margin:0;color:var(--text);font-size:14px;font-weight:700}.kayai-submit{touch-action:manipulation;pointer-events:auto;position:relative;min-height:50px;cursor:pointer;-webkit-tap-highlight-color:rgba(255,205,39,.45)}.kayai-submit:active{filter:brightness(.82);transform:scale(.98)}@media(max-width:650px){.kayai-submit{width:100%;min-height:54px;justify-self:stretch}}
