@@ -36,22 +36,31 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
  const submit=E('button','kayai-submit','Sor');submit.type='submit';
  const form=E('form','kayai-form',input,submit);
  const examples=E('div','kayai-examples',...['Sıradaki maç ne zaman?','Kayalıoğluspor kaç puanda?','Son maç sonucu nedir?','Ofsayt kuralı nedir?'].map(q=>button(q,()=>{input.value=q;input.focus()},'outline')));
- const box=E('section','card kayai-card',E('div','kayai-banner',E('span','kayai-symbol','✦'),E('div','',E('h2','','kayAI'),E('p','','Sarı-kırmızının bilgi asistanı'))),status,E('p','meta','Kulüp kayıtları ve kaynak bağlantılarıyla yanıt. Yapay zekâ yanılabilir; kişisel bilgi paylaşmayın. Web modunda sorunuz Tavily aramasına; soru ve kamuya açık kaynak alıntıları Groq yapay zekâsına gönderilir. Taraftar hesabı bilgileriniz paylaşılmaz.'),examples,form,output);
+ const box=E('section','card kayai-card',E('div','kayai-banner',E('span','kayai-symbol','✦'),E('div','',E('h2','','kayAI'),E('p','','Sarı-kırmızının bilgi asistanı'))),status,E('p','meta','Öncelikle web araştırması yapar; erişim yoksa kulüp kayıtlarını açıkça belirtir. Yapay zekâ yanılabilir; kişisel bilgi paylaşmayın. Web modunda sorunuz Tavily aramasına; soru ve kamuya açık kaynak alıntıları Groq yapay zekâsına gönderilir. Taraftar hesabı bilgileriniz paylaşılmaz.'),examples,form,output);
  let available=false;
- fetcher('/api/kayai',{cache:'no-store',signal:AbortSignal.timeout(6000)}).then(r=>r.ok?r.json():null).then(j=>{available=j?.webAvailable===true;status.textContent=available?'Web araştırması açık · Taraftar hesabı ile, günlük sınırlı':'Kulüp bilgi modu · Web yapay zekâsı henüz etkin değil'}).catch(()=>{status.textContent='Kulüp bilgi modu · Bağlantı olmadığı için web araştırması kapalı'});
- function renderAnswer(result){
+ const availability=fetcher('/api/kayai',{cache:'no-store',signal:AbortSignal.timeout(6000)}).then(r=>r.ok?r.json():null).then(j=>{available=j?.webAvailable===true;status.textContent=available?'Web araştırması açık · Taraftar hesabı ile, günlük sınırlı':'Kulüp bilgi modu · Web yapay zekâsı henüz etkin değil'}).catch(()=>{status.textContent='Kulüp bilgi modu · Bağlantı olmadığı için web araştırması kapalı'});
+ function renderAnswer(result,notice='',login=false){
   const label=result.mode==='web'?'WEB ARAŞTIRMASI · TAVILY + GROQ':'KULÜP KAYITLARI · WEB ARAMASI DEĞİL';
   const refs=(Array.isArray(result.sources)?result.sources:[]).slice(0,4).map(s=>{try{const u=new URL(s.url);if(u.protocol!=='https:'||u.username||u.password)return null;return link(s.title||u.hostname,u.href)}catch{return null}}).filter(Boolean);
   const card=E('article','kayai-answer',E('span','meta kayai-mode',label),E('p','kayai-text',result.answer),result.checkedAt?E('p','meta','Kontrol: '+new Date(result.checkedAt).toLocaleString('tr-TR',{timeZone:'Europe/Istanbul'})):null,refs.length?E('div','kayai-sources',E('h3','','Kaynaklar'),...refs):null);
-  output.replaceChildren(card);
+  output.replaceChildren(...[notice?E('p','kayai-status',notice):null,card,login?button('Taraftar hesabına giriş',()=>go('membership'),'outline'):null].filter(Boolean));
  }
  form.addEventListener('submit',async e=>{
   e.preventDefault();if(submit.disabled)return;const q=input.value.trim();if(q.length<3){output.textContent='Lütfen bir soru yazın.';return}
   if(/[<>]|https?:\/\/|www\.|[\w.+-]+@[\w.-]+\.[a-z]{2,}|(?:\d[ .()-]*){10,}/i.test(q)){output.textContent='Bağlantı veya kişisel bilgi paylaşmayın.';return}
-  const result=localAnswer(q,getPublicData());if(result){renderAnswer(result);return}
-  if(!available){output.replaceChildren(E('p','kayai-text','Bu soruya kulüp kayıtlarından doğrulanmış yanıt bulamadım. Web yapay zekâsı henüz etkin değil.'),link('Manisa ASKF',officialFixtures),link('TFF', 'https://www.tff.org/'),link('IFAB · Futbol oyun kuralları','https://www.theifab.com/laws/latest/'));return}
-  submit.disabled=true;output.textContent='Kaynaklar araştırılıyor…';
-  try{const r=await fetcher('/api/kayai',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:q}),cache:'no-store',signal:AbortSignal.timeout(26000)});const j=await r.json();if(!r.ok){output.replaceChildren(E('p','',j.error||'Araştırma yapılamadı.'),r.status===401?button('Taraftar hesabına giriş',()=>go('membership'),'outline'):null);return}renderAnswer(j)}catch{output.textContent='Araştırma yapılamadı. Daha sonra yeniden deneyin.'}finally{submit.disabled=false}
+  const localResult=localAnswer(q,getPublicData());
+  submit.disabled=true;submit.textContent='Araştırılıyor…';output.textContent='Kaynaklar araştırılıyor…';
+  const fallback=(notice,login=false)=>{
+   if(localResult){renderAnswer(localResult,notice,login);return}
+   output.replaceChildren(...[E('p','kayai-text',notice),login?button('Taraftar hesabına giriş',()=>go('membership'),'outline'):null,link('Manisa ASKF',officialFixtures),link('TFF','https://www.tff.org/'),link('IFAB · Futbol oyun kuralları','https://www.theifab.com/laws/latest/')].filter(Boolean));
+  };
+  try{
+   await availability;
+   if(!available){fallback('Web yapay zekâsı henüz etkin değil.');return}
+   const r=await fetcher('/api/kayai',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:q}),cache:'no-store',signal:AbortSignal.timeout(26000)});const j=await r.json();
+   if(!r.ok){fallback(j.error||'Web araştırması yapılamadı.',r.status===401);return}
+   renderAnswer(j);
+  }catch{fallback('Web araştırması yapılamadı. Daha sonra yeniden deneyin.')}finally{submit.disabled=false;submit.textContent='Sor'}
  });
  return box;
 }
