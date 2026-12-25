@@ -51,5 +51,27 @@
    tx.oncomplete=()=>resolve(result);tx.onerror=tx.onabort=()=>reject(tx.error||Error('Bildirim kaydı okunamadı'));
   });
  }
- root.KSNoticeBadge={reduce,count,update,native,publicSnapshot,snapshots};
+ // A notification tap can wake an existing iOS PWA without navigating it or
+ // delivering a message. Share a short-lived, one-time routing intent via IDB.
+ // Store only the opaque notice ID, tap token and timestamp, never title/body.
+ const OPEN_TTL=10*60*1000;
+ function normalizeOpen(row,now=Date.now()){
+  if(!row||typeof row.id!=='string'||!/^([a-zA-Z0-9-]{1,128})$/.test(row.id)||typeof row.token!=='string'||!/^([a-zA-Z0-9-]{1,128})$/.test(row.token)||!Number.isFinite(row.at)||row.at<now-OPEN_TTL||row.at>now+30000)return null;
+  return {id:row.id,token:row.token,at:row.at};
+ }
+ function reduceOpen(previous,action={},now=Date.now()){
+  const old=normalizeOpen(previous,now);
+  if(action.type==='save'){const next=normalizeOpen(action.intent,now);return next&&(!old||next.at>=old.at)?next:old}
+  if(action.type==='ack'&&old?.token===action.token)return null;
+  return old;
+ }
+ async function pendingOpen(action={type:'read'}){
+  const database=await db();
+  return new Promise((resolve,reject)=>{
+   const tx=database.transaction('state','readwrite'),store=tx.objectStore('state'),req=store.get('notice-open');let result=null;
+   req.onsuccess=()=>{result=reduceOpen(req.result,action);if(result)store.put(result,'notice-open');else store.delete('notice-open')};
+   tx.oncomplete=()=>resolve(result);tx.onerror=tx.onabort=()=>reject(tx.error||Error('Bildirim yönlendirmesi okunamadı'));
+  });
+ }
+ root.KSNoticeBadge={reduce,count,update,native,publicSnapshot,snapshots,normalizeOpen,reduceOpen,pendingOpen};
 })(globalThis);

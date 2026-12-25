@@ -1,23 +1,23 @@
-import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=116';
-import {clubInboxView,adminInboxView} from './club-inbox.js?v=116';
-import {mediaStudioView} from './media-studio.js?v=116';
-import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=116';
-import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=116';
-import {academyView} from './academy.js?v=116';
-import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=116';
-import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=116';
-import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=116';
-import {clubMemoryView,memoryModerationView} from './club-memory.js?v=116';
-import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=116';
-import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=116';
-import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=116';
-import {magazineCard,magazinePagesField} from './magazine-reader.js?v=116';
-import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=116';
-import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=116';
-import './notice-badge.js?v=116';
-import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=116';
-import {crestFor,canonicalTeamKey} from './team-crests.js?v=116';
-import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=116';
+import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=117';
+import {clubInboxView,adminInboxView} from './club-inbox.js?v=117';
+import {mediaStudioView} from './media-studio.js?v=117';
+import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=117';
+import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=117';
+import {academyView} from './academy.js?v=117';
+import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=117';
+import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=117';
+import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=117';
+import {clubMemoryView,memoryModerationView} from './club-memory.js?v=117';
+import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=117';
+import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=117';
+import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=117';
+import {magazineCard,magazinePagesField} from './magazine-reader.js?v=117';
+import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=117';
+import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=117';
+import './notice-badge.js?v=117';
+import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=117';
+import {crestFor,canonicalTeamKey} from './team-crests.js?v=117';
+import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=117';
 const incomingNotice=new URLSearchParams(location.search).get('notice');if(incomingNotice){const safe=/^[a-zA-Z0-9-]{1,128}$/.test(incomingNotice)&&incomingNotice!=='latest'?'/'+incomingNotice:'';history.replaceState(null,'','/#notifications'+safe);}
 async function straightenTff(image){
  if(!window.cv?.Mat){await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://docs.opencv.org/4.10.0/opencv.js';s.onload=resolve;s.onerror=reject;document.head.append(s)});if(window.cv?.then)window.cv=await window.cv;else if(!window.cv?.Mat)await new Promise((resolve,reject)=>{const start=Date.now();const timer=setInterval(()=>{if(window.cv?.Mat){clearInterval(timer);resolve()}else if(Date.now()-start>20000){clearInterval(timer);reject(Error('Belge düzeltme motoru yüklenemedi'))}},100)})}
@@ -68,7 +68,34 @@ function paintNoticeBadge(){const label=$('#notice-count'),bell=$('#notice-bell'
 async function syncNoticeBadge(action){try{unreadNotices=await globalThis.KSNoticeBadge.update(action);paintNoticeBadge();await globalThis.KSNoticeBadge.native(unreadNotices)}catch{}}
 function nav(){const ordered=currentAppearance().menuOrder.map(id=>menu.find(m=>m[0]===id)).filter(Boolean);for(const [selector,items] of [['#nav',ordered],['#bottom',menu.filter(x=>['home','matches','tv','news'].includes(x[0]))]]){const n=$(selector);const theme=selector==='#nav'?document.getElementById('theme-toggle'):null;n.replaceChildren(...items.map(([k,i,t])=>{const b=button('',()=>go(k),page===k?'active':'');b.append(E('span','navicon',i),E('span','',t));if(k==='notifications'){const badge=E('span','menu-notice-count');badge.id='menu-notice-count';badge.hidden=true;b.append(badge)}if(k==='messages'){const badge=E('span','menu-notice-count');badge.id='menu-inbox-count';badge.hidden=true;b.append(badge)}if(page===k)b.setAttribute('aria-current','page');return b}));if(theme){const first=n.firstElementChild;const row=E('div','nav-home-row');first.replaceWith(row);row.append(first,theme)}}paintNoticeBadge();paintInboxBadge()}
 function go(p){if(['membership','polls','archive','travel','messages'].includes(p)&&!fanLoaded)loadFan();if(!menu.some(x=>x[0]===p))p='home';page=p;$('#sidebar').classList.remove('open');$('#menu').setAttribute('aria-expanded','false');if(location.hash!=='#'+p)history.pushState(null,'','#'+p);render();window.scrollTo(0,0);if(['home','matches','standings','admin'].includes(p))refresh()}
-function notificationRoute(){const stamp=parseStamp(location.hash);if(stamp)rememberPendingStamp(stamp);page=location.hash.slice(1).split('/')[0]||'home';if(!menu.some(x=>x[0]===page))page='home';if(page==='matches')matchFilter='all';if(['membership','polls','archive','travel','messages'].includes(page)&&!fanLoaded)loadFan();render()}window.addEventListener('popstate',notificationRoute);window.addEventListener('hashchange',notificationRoute);navigator.serviceWorker?.addEventListener('message',e=>{if(['OPEN_MATCHES','OPEN_NOTIFICATION'].includes(e.data?.type)){location.hash=e.data.hash||'#matches';notificationRoute();if(page==='matches')refresh()}});
+function notificationRoute(){const stamp=parseStamp(location.hash);if(stamp)rememberPendingStamp(stamp);page=location.hash.slice(1).split('/')[0]||'home';if(!menu.some(x=>x[0]===page))page='home';if(page==='matches')matchFilter='all';if(['membership','polls','archive','travel','messages'].includes(page)&&!fanLoaded)loadFan();render()}window.addEventListener('popstate',notificationRoute);window.addEventListener('hashchange',notificationRoute);
+// Resume an OS notification tap even if iOS wakes an existing tab without
+// delivering the service-worker message or applying WindowClient.navigate().
+let handledNoticeToken='',noticeDrainBusy=false,noticeWakeTimers=[];
+function safeNoticeHash(value){return typeof value==='string'&&/^#notifications(?:\/[a-zA-Z0-9-]{1,128})?$/.test(value)?value:'#notifications'}
+function applyNoticeOpen(hash,intent){
+ const route=safeNoticeHash(hash),token=intent?.token;
+ if(token&&handledNoticeToken===token)return false;
+ if(token)handledNoticeToken=token;
+ if(location.hash!==route||page!=='notifications'){
+  history.pushState(null,'',route);$('#sidebar').classList.remove('open');$('#menu').setAttribute('aria-expanded','false');notificationRoute();window.scrollTo(0,0);
+ }
+ return true;
+}
+async function drainNoticeOpen(){
+ if(document.visibilityState!=='visible'||noticeDrainBusy)return;
+ noticeDrainBusy=true;
+ try{
+  const helper=globalThis.KSNoticeBadge;if(!helper?.pendingOpen)return;
+  const row=await helper.pendingOpen();if(!row||document.visibilityState!=='visible')return;
+  applyNoticeOpen('#notifications'+(row.id==='latest'?'':'/'+row.id),row);
+  // Acknowledgement only after a visible page has applied the route, not on receipt.
+  await helper.pendingOpen({type:'ack',token:row.token});
+ }catch{}finally{noticeDrainBusy=false}
+}
+function recoverNoticeOnWake(){if(document.visibilityState!=='visible')return;noticeWakeTimers.forEach(clearTimeout);void drainNoticeOpen();noticeWakeTimers=[setTimeout(drainNoticeOpen,350),setTimeout(drainNoticeOpen,1200),setTimeout(drainNoticeOpen,3000)]}
+navigator.serviceWorker?.addEventListener('message',e=>{if(['OPEN_MATCHES','OPEN_NOTIFICATION'].includes(e.data?.type)){applyNoticeOpen(e.data.hash,e.data.intent);recoverNoticeOnWake()}});
+
 function teamIdentity(name){
  const identity=E('span','team-identity'),path=crestFor(name,currentAppearance().crests);
  if(path){const mark=E('span','team-crest');const icon=E('img','');icon.src=path;icon.alt='';icon.width=32;icon.height=32;icon.loading='lazy';icon.addEventListener('error',()=>mark.remove());mark.append(icon);identity.append(mark)}
@@ -310,11 +337,11 @@ $('.brand').addEventListener('click',()=>go('home'));$('#install').addEventListe
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;$('#install').hidden=false;if(page==='install')render()});
 window.addEventListener('appinstalled',()=>{installPrompt=null;$('#install').hidden=true;toast('Uygulama yüklendi.')});
 window.addEventListener('online',refresh);window.addEventListener('offline',()=>{offline=true;$('#connection').textContent=' · Çevrimdışı';});
-notificationRoute();syncNoticeBadge();
+notificationRoute();syncNoticeBadge();recoverNoticeOnWake();
 (async()=>{await refresh();if(configured)try{admin=(await api('session')).authenticated}catch{}if(page==='admin')render()})();
 let lastAutoRefresh=0;
 function liveRefresh(force=false){if(document.visibilityState!=='visible'||!navigator.onLine)return;const urgent=['home','matches'].includes(page)&&activeWindow(publicMatches());if(force!==true&&Date.now()-lastAutoRefresh<(urgent?15000:120000))return;lastAutoRefresh=Date.now();if(page==='notifications'){document.getElementById('notification-refresh')?.click();return}if(page!=='admin')refresh()}
-setInterval(liveRefresh,15000);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){syncNoticeBadge();liveRefresh();navigator.serviceWorker?.getRegistration().then(r=>r?.update()).catch(()=>{})}});window.addEventListener('pageshow',()=>{syncNoticeBadge();liveRefresh()});navigator.serviceWorker?.addEventListener('message',e=>{if(e.data?.type==='NOTICE_BADGE_CHANGED'){syncNoticeBadge();if(page==='notifications'&&!noticeRouteId())document.getElementById('notification-refresh')?.click()}if(e.data?.type==='CONTENT_CHANGED')liveRefresh(true)});
+setInterval(liveRefresh,15000);setInterval(drainNoticeOpen,15000);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){recoverNoticeOnWake();syncNoticeBadge();liveRefresh();navigator.serviceWorker?.getRegistration().then(r=>r?.update()).catch(()=>{})}});window.addEventListener('pageshow',()=>{recoverNoticeOnWake();syncNoticeBadge();liveRefresh()});window.addEventListener('focus',recoverNoticeOnWake);navigator.serviceWorker?.addEventListener('message',e=>{if(e.data?.type==='NOTICE_BADGE_CHANGED'){syncNoticeBadge();if(page==='notifications'&&!noticeRouteId())document.getElementById('notification-refresh')?.click()}if(e.data?.type==='CONTENT_CHANGED')liveRefresh(true)});
 if('serviceWorker'in navigator)navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{});
 
 async function pushCall(body){const r=await fetch('/api/push',{method:body?'POST':'GET',headers:body?{'Content-Type':'application/json'}:{},body:body?JSON.stringify(body):undefined,cache:'no-store'});const j=await r.json();if(!r.ok)throw Error(j.error);return j}

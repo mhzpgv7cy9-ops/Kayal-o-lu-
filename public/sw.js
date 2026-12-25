@@ -1,5 +1,5 @@
-importScripts('/notice-badge.js?v=116');
-const CACHE='ks-shell-v116', SHELL=['/','/index.html','/kayai.js?v=116','/kayai.css?v=116','/theme.js?v=116','/app.js?v=116','/match-core.js?v=116','/team-crests.js?v=116','/team-crests.js','/appearance.js?v=116','/notice-badge.js?v=116','/club-media.js?v=116','/live-operator.js?v=116','/style.css?v=116','/fan-community.js?v=116','/fan-community.css?v=116','/stamp-qr.js?v=116','/club-memory.js?v=116','/club-memory.css?v=116','/smart-matchday.js?v=116','/smart-matchday.js','/smart-matchday.css?v=116','/weather-forecast.js?v=116','/match-calendar.js?v=116','/academy.js?v=116','/academy.css?v=116','/club-inbox.js?v=116','/club-inbox.css?v=116','/media-studio.js?v=116','/media-studio.css?v=116','/sponsor-centre.js?v=116','/sponsor-centre.css?v=116','/away-travel.js?v=116','/away-travel.css?v=116','/magazine-reader.js?v=116','/magazine-reader.css?v=116','/player-profiles.js?v=116','/official-scores-ui.js?v=116','/media/kayai-mascot.svg','/media/player-firat-aydan.webp','/media/player-mehmet-pala.webp','/media/coach-deniz-kerem-kacar.webp','/media/player-mustafa-cakici.webp','/media/player-emrecan-alkan.webp','/media/player-yunus-emre-gungor.webp','/media/player-hamitcan-duman.webp','/media/player-osman-cakir.webp','/media/player-haktan-morgul.webp','/media/player-halil-akman.webp','/media/player-emre-aydogan.webp','/media/player-erol-bican.webp','/media/player-rasim-akaslan.webp','/media/player-servet-can-hasirci.webp','/media/player-suleyman-kazak.webp','/media/player-mert-ayber.webp','/media/player-mehmet-koray-uslu.webp','/media/player-nurittin-efe-dengiz.webp','/media/player-batuhan-berke-aksu.webp','/media/player-ege-naymanci.webp','/media/player-burak-kucuk-yasar.webp','/media/player-muhammed-tanisman.webp','/manifest.webmanifest','/club-logo.png','/club-icon-192.png','/club-icon-512.png','/crests/karabulut.png','/crests/karakurt.png','/crests/akhisar1922.png','/crests/kirkagac-altay.png','/crests/turgutalp.png','/crests/golmarmara.png'];
+importScripts('/notice-badge.js?v=117');
+const CACHE='ks-shell-v117', SHELL=['/','/index.html','/kayai.js?v=117','/kayai.css?v=117','/theme.js?v=117','/app.js?v=117','/match-core.js?v=117','/team-crests.js?v=117','/team-crests.js','/appearance.js?v=117','/notice-badge.js?v=117','/club-media.js?v=117','/live-operator.js?v=117','/style.css?v=117','/fan-community.js?v=117','/fan-community.css?v=117','/stamp-qr.js?v=117','/club-memory.js?v=117','/club-memory.css?v=117','/smart-matchday.js?v=117','/smart-matchday.js','/smart-matchday.css?v=117','/weather-forecast.js?v=117','/match-calendar.js?v=117','/academy.js?v=117','/academy.css?v=117','/club-inbox.js?v=117','/club-inbox.css?v=117','/media-studio.js?v=117','/media-studio.css?v=117','/sponsor-centre.js?v=117','/sponsor-centre.css?v=117','/away-travel.js?v=117','/away-travel.css?v=117','/magazine-reader.js?v=117','/magazine-reader.css?v=117','/player-profiles.js?v=117','/official-scores-ui.js?v=117','/media/kayai-mascot.svg','/media/player-firat-aydan.webp','/media/player-mehmet-pala.webp','/media/coach-deniz-kerem-kacar.webp','/media/player-mustafa-cakici.webp','/media/player-emrecan-alkan.webp','/media/player-yunus-emre-gungor.webp','/media/player-hamitcan-duman.webp','/media/player-osman-cakir.webp','/media/player-haktan-morgul.webp','/media/player-halil-akman.webp','/media/player-emre-aydogan.webp','/media/player-erol-bican.webp','/media/player-rasim-akaslan.webp','/media/player-servet-can-hasirci.webp','/media/player-suleyman-kazak.webp','/media/player-mert-ayber.webp','/media/player-mehmet-koray-uslu.webp','/media/player-nurittin-efe-dengiz.webp','/media/player-batuhan-berke-aksu.webp','/media/player-ege-naymanci.webp','/media/player-burak-kucuk-yasar.webp','/media/player-muhammed-tanisman.webp','/manifest.webmanifest','/club-logo.png','/club-icon-192.png','/club-icon-512.png','/crests/karabulut.png','/crests/karakurt.png','/crests/akhisar1922.png','/crests/kirkagac-altay.png','/crests/turgutalp.png','/crests/golmarmara.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('ks-shell-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==self.location.origin||u.pathname.startsWith('/api/'))return;
@@ -20,22 +20,42 @@ self.addEventListener('push',e=>{
   page==='admin'?Promise.resolve():Promise.all([rememberPublic({noticeId:id,title,body,page,matchId:d.matchId,created}),updateBadge({type:'receive',id})])
  ]));
 });
+// Bound platform APIs because some iOS versions fail to resolve navigate/focus
+// promptly while an installed web app is suspended. Do not block the wake on IDB.
+function limited(promise,ms){let timer;return Promise.race([Promise.resolve(promise).catch(()=>null),new Promise(resolve=>{timer=setTimeout(()=>resolve(null),ms)})]).finally(()=>clearTimeout(timer))}
 self.addEventListener('notificationclick',e=>{
  const n=e.notification,d=n.data||{},privateNotice=d.page==='admin',id=noticeId(d.noticeId)||(!privateNotice&&n.title&&n.body?localId():''),hash='#notifications'+(id?'/'+id:'');
  const url=new URL('/?notice='+encodeURIComponent(id||'latest')+hash,self.location.origin).href;
+ // Unique tap, even when the same OS notification is opened again.
+ const intent={id:id||'latest',token:crypto.randomUUID(),at:Date.now()};
+ const message={type:'OPEN_NOTIFICATION',hash,intent};
+ n.close();
  e.waitUntil((async()=>{
-  if(!privateNotice&&id){
-   // Old OS notifications can still supply their real title/body even when originally delivered without an ID.
+  const save=Promise.resolve().then(()=>KSNoticeBadge.pendingOpen?.({type:'save',intent})).catch(()=>null);
+  const archive=(!privateNotice&&id)?(async()=>{
    if(n.title&&n.body)await rememberPublic({noticeId:id,title:n.title,body:n.body,page:d.page,matchId:d.matchId,created:d.created||Date.now()});
    await updateBadge({type:'read',id});
-  }
-  n.close();
+  })():Promise.resolve();
+  const finish=()=>limited(Promise.allSettled([save,archive]),1800);
   const cs=await self.clients.matchAll({type:'window',includeUncontrolled:true});
-  for(const c of cs){if(new URL(c.url).origin!==self.location.origin)continue;try{
-   // Navigate the existing iOS PWA window to the exact URL: message-only delivery may be missed during wake.
-   if(typeof c.navigate==='function'){try{const next=await c.navigate(url);if(next){await next.focus();return}}catch{}}
-   await c.focus();c.postMessage({type:'OPEN_NOTIFICATION',hash});return;
-  }catch{}}
-  await self.clients.openWindow(url);
+  // Focus the existing installed window first. Try a direct message before AND
+  // after focus, and persist the route so a missed message is recovered on resume.
+  for(const c of cs){if(new URL(c.url).origin!==self.location.origin)continue;
+   try{
+    try{c.postMessage(message)}catch{}
+    const focusing=Promise.resolve().then(()=>c.focus()).then(()=>true,()=>false);
+    await limited(save,700);
+    const focused=await limited(focusing,1500);
+    try{c.postMessage(message)}catch{}
+    // The direct URL also supports an older already-open client and a full reload.
+    // Never assume a successful navigate alone means the suspended view changed.
+    if(typeof c.navigate==='function'){
+     const next=await limited(Promise.resolve().then(()=>c.navigate(url)),1800);
+     if(next){try{next.postMessage(message)}catch{};if(!focused)await limited(Promise.resolve().then(()=>next.focus()),1000);await finish();return}
+    }
+    if(focused){await finish();return}
+   }catch{}
+  }
+  await limited(save,700);await self.clients.openWindow(url);await finish();
  })());
 });
