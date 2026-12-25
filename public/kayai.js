@@ -8,11 +8,28 @@ const source=(title,url)=>({title,url});
 const local=(answer,sources)=>({mode:'club',answer,sources});
 const appSource=(title,page)=>source(title,'https://kayaliogluspor.vercel.app/#'+page);
 export function localAnswer(question,{matches=[],standings=[],official,news=[],roster=[],sponsors=[],academy=[],store=[],youtube={},now=Date.now()}={}){
- const q=normalize(question);
+ const raw=normalize(question).trim().replace(/[?!.]+$/,'').trim();
+ const aliases=[
+  [/^(?:tek|tekni|teknik|teknik dir(?:ekt(?:o(?:r)?)?)?|antr(?:en(?:o(?:r)?)?)?)$/,'teknik direktor kim'],
+  [/^(?:sir|sira|siradaki|sonraki|gelecek|mac|maci|fikstur|fikst|ne zaman)$/,'siradaki mac ne zaman'],
+  [/^(?:son|sonu|sonuc|skor|son mac|mac sonucu)$/,'son mac sonucu'],
+  [/^(?:pu|pua|puan|puan d|puan du|siralama|kacinci)$/,'puan durumu'],
+  [/^(?:kad|kadr|kadro|futbolcu|oyuncu|oyuncular|futbolcular)$/,'kadro kimler'],
+  [/^(?:spon|spons|sponso|sponsor|sponsorlar)$/,'sponsorlar kim'],
+  [/^(?:aka|akad|akade|akadem|akademi)$/,'akademi'],
+  [/^(?:tv|yout|youtu|youtube|yayin)$/,'youtube'],
+  [/^(?:haber|haberler|son haberler)$/,'son haber'],
+  [/^(?:kurulus|tarihce|renk|renkler|arma)$/,'kayalioglu '+raw]
+ ];
+ const q=aliases.find(([pattern])=>pattern.test(raw))?.[1]||raw;
  if(/(teknik direktor|antrenor|hoca|teknik ekip)/.test(q)&&!/(rakib|rakip|karabulut|golmarmara|akhisar 1922|karakurt|kirka[gğ]ac|turgutalp)/.test(q)){
   const coaches=roster.filter(r=>r.coach);if(coaches.length)return local('Kulüp uygulamasında kayıtlı teknik ekip: '+coaches.map(r=>r.name+' — '+r.position).join('; ')+'.',[appSource('Takım kadrosu · Teknik ekip','players')]);
  }
- const players=roster.filter(r=>!r.coach),player=players.find(r=>normalize(r.name).length>=5&&q.includes(normalize(r.name)));
+ const players=roster.filter(r=>!r.coach);
+ const exact=players.find(r=>normalize(r.name).length>=5&&q.includes(normalize(r.name)));
+ const candidates=!exact&&raw.length>=3&&raw.split(/\s+/).length<=3?players.filter(r=>{const n=normalize(r.name);return n.startsWith(raw)||n.split(/\s+/).some(word=>word===raw)}):[];
+ if(candidates.length>1)return local('Bu isimle birden fazla futbolcu kayıtlı. Hangisini kastediyorsun?\n'+candidates.map(r=>r.name).join('\n'),[appSource('Oyuncu profilleri','players')]);
+ const player=exact||(candidates.length===1?candidates[0]:null);
  if(player){const stats=player.confirmedStats||{},parts=[player.name+' — '+(player.position||'Mevki teyit bekliyor')+'.'];if(player.number)parts.push('Kayıtlı forma numarası: '+player.number+'.');if(player.bio)parts.push(player.bio);if(/gol/.test(q))parts.push('Teyitli gol kaydı: '+(stats.goals==null?'Henüz doğrulanmadı':'en az '+stats.goals)+'.');return local(parts.join('\n'),[appSource('Oyuncu profilleri','players')])}
  if(/(kadro|futbolcu|oyuncu|kaleci)/.test(q)&&!/(rakip|karabulut|golmarmara|akhisar 1922|karakurt|kirka[gğ]ac|turgutalp|ilk 11|ilk on bir|mac kadrosu)/.test(q)&&players.length){
   const filtered=/kaleci/.test(q)?players.filter(r=>/kaleci/i.test(r.position)):players;
@@ -69,12 +86,13 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
   output.replaceChildren(...[notice?E('p','kayai-status',notice):null,card,login?button('Taraftar hesabına giriş',()=>go('membership'),'outline'):null].filter(Boolean));
  }
  const ask=async e=>{
-  e?.preventDefault?.();if(submit.disabled)return;const q=input.value.trim();if(q.length<3){feedback.textContent='Lütfen bir soru yazın.';input.focus();return}
+  e?.preventDefault?.();if(submit.disabled)return;const q=input.value.trim();if(q.length<2){feedback.textContent='Lütfen bir kelime veya soru yazın.';input.focus();return}
   if(/[<>]|https?:\/\/|www\.|[\w.+-]+@[\w.-]+\.[a-z]{2,}|(?:\d[ .()-]*){10,}/i.test(q)){output.textContent='Bağlantı veya kişisel bilgi paylaşmayın.';return}
   feedback.textContent='Soru alındı…';input.blur?.();
   let localResult=null;try{localResult=localAnswer(q,getPublicData())}catch{feedback.textContent='Kulüp kayıtları okunamadı; web erişimi kontrol ediliyor.'}
   const bringAnswer=()=>{if(typeof requestAnimationFrame==='function')requestAnimationFrame(()=>output.scrollIntoView?.({block:'nearest',behavior:'auto'}))};
   if(localResult){renderAnswer(localResult);feedback.textContent='Yanıt hazır ✓';bringAnswer();return}
+  if(q.length<3){feedback.textContent='Bir iki harf daha yazarsan yardımcı olabilirim.';return}
   submit.disabled=true;submit.textContent='Araştırılıyor…';output.textContent='Kaynaklar araştırılıyor…';
   const fallback=(notice,login=false)=>{
    if(localResult){renderAnswer(localResult,notice,login);return}

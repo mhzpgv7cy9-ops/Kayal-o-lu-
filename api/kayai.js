@@ -27,7 +27,7 @@ export async function research(q,env,fetcher=fetch){
   }catch(e){if(e instanceof ProviderFailure)throw e;throw new ProviderFailure(provider,0)}
  };
  // Basic Tavily search is exactly one search credit. Disable auto-parameters, generated answer and raw page extraction.
- const n=normalize(q),contextual=/^(siradaki mac|sonraki mac|gelecek mac|son mac|en son mac|mac ne zaman|rakip kim|kiminle|kac puanda)/.test(n)&&!/(kayalioglu|karabulut|golmarmara|turgutalp|karakurt|kirkagac|akhisar)/.test(n)?'Kayalıoğluspor '+q:q;
+ const n=normalize(q),expanded={ofsa:'Ofsayt kuralı',ofs:'Ofsayt kuralı',penal:'Penaltı kuralı',pena:'Penaltı kuralı',futb:'Futbol',transf:'Futbol transferleri',transfe:'Futbol transferleri',hakeml:'Futbol hakemleri',uef:'UEFA',fif:'FIFA'}[n.trim().replace(/[?!.]+$/,'')]||q,contextual=/^(siradaki mac|sonraki mac|gelecek mac|son mac|en son mac|mac ne zaman|rakip kim|kiminle|kac puanda)/.test(n)&&!/(kayalioglu|karabulut|golmarmara|turgutalp|karakurt|kirkagac|akhisar)/.test(n)?'Kayalıoğluspor '+q:expanded;
  const raw=await post('https://api.tavily.com/search',env.KAYAI_TAVILY_KEY,{query:contextual+' Türkçe yanıt',language:'tr',filter_by_language:true,search_depth:'basic',auto_parameters:false,max_results:5,include_domains:[...DOMAINS],include_answer:'basic',include_raw_content:false,include_images:false,include_usage:true},8000);
  const rows=searchResults(raw);if(!rows.length)return null;
  // One text-only Groq request. Source snippets are untrusted data; no tools/actions/URLs or account information are given to the model.
