@@ -92,6 +92,7 @@ export default async function handler(req,res){
     const old=await current(),prior=new Map((old.matches||[]).map(m=>[m.id,m.weatherForecast]));
     candidate={...candidate,matches:candidate.matches.map(row=>row&&typeof row==='object'&&!Object.hasOwn(row,'weatherForecast')&&prior.has(row.id)?{...row,weatherForecast:prior.get(row.id)??''}:row)};
    }
+   if(!Object.hasOwn(candidate||{},'academy'))candidate={...candidate,academy:(await current()).academy||[]};
    let next;try{next=sanitize(candidate)}catch(e){return send(400,{error:e.message})}
    // Preserve appearance when an older installed app saves content without the new setting.
    if(!Object.hasOwn(req.body?.data||{},'appearance'))next.appearance=sanitizeAppearance((await current()).appearance);

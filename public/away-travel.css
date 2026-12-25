@@ -1,0 +1,16 @@
+.away-plan{display:grid;gap:13px;padding:clamp(13px,3vw,20px);min-width:0}
+.away-plan-head{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.away-plan h2{margin:0;font-size:1.15rem;line-height:1.35}
+.away-plan-tag{background:var(--yellow);color:#191919;font-weight:800;font-size:.65rem;padding:5px 8px;border-radius:5px;letter-spacing:.09em}
+.away-plan-note,.away-plan p{margin:0;line-height:1.5;overflow-wrap:anywhere}
+.away-plan-select{width:100%;min-height:44px}
+.away-plan-content,.away-plan-details,.away-admin-fields,.away-admin-field{display:grid;gap:10px;min-width:0}
+.away-plan-details{padding:12px;border:1px solid var(--line);border-left:3px solid var(--yellow);background:var(--surface);border-radius:9px}
+.away-plan-counts{display:grid;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.away-plan-counts>div{display:grid;gap:6px;justify-items:center;text-align:center;padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+.away-plan-counts strong{font-size:1.6rem;color:var(--accent);line-height:1.2}
+.away-plan-actions{display:flex;flex-wrap:wrap;gap:8px}
+.away-plan-actions>button{min-height:44px;flex:1 1 140px;padding:10px 12px}
+.away-choice-selected{font-weight:750;background:var(--yellow)!important;color:#151515!important;border:1px solid var(--yellow)}
+.away-admin-field>input,.away-admin-field>textarea{width:100%;min-height:44px}
+.away-admin-field>span{font-size:.86rem;font-weight:650}

@@ -1,4 +1,4 @@
-import {canonicalTeamKey} from './team-crests.js?v=95';
+import {canonicalTeamKey} from './team-crests.js?v=96';
 const media=(src,caption)=>Object.freeze({src:'/media/'+src,caption});
 export const CLUB_MEDIA=Object.freeze({
  white:media('takim-beyaz.webp','Kulüp arşivi • Beyaz formalı takımımız'),

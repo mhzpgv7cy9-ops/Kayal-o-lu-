@@ -30,7 +30,7 @@ function mockRedis(){
   if(code===scripts.state){
    if(conflictOnce){conflictOnce=false;return 0}
    const [state,account,session,guard,index,user,fixture,...extra]=keys;
-   const [raw,next,mode,guardRaw,op,value,fixtureRaw,checkFixture]=args;
+   const [raw,next,mode,guardRaw,op,value,fixtureRaw,checkFixture,travelIndex,travelDigest]=args;
    if((get(state)||'')!==raw)return 0;
    if(!get(account)||mode==='fan-session'&&get(session)!==account)return -1;
    if(rotateGuardOnce&&guardRaw){rotateGuardOnce=false;put(guard,'rotated',1200);}
@@ -42,6 +42,20 @@ function mockRedis(){
     put(extra[0],value);if(!sets.has(index))sets.set(index,new Set());sets.get(index).add(extra[0]);
    }
    if(op==='delete'){
+    const changes=[];
+    if(travelIndex){
+     if(!/^[a-f0-9]{64}$/.test(travelDigest)||travelIndex!=='ks:travel:participation:'+travelDigest)return -5;
+     const keys=[...(sets.get(travelIndex)||[])];if(keys.length>32)return -5;
+     for(const k of keys){
+      if(!/^ks:travel:plan:[a-f0-9]{64}$/.test(k))return -5;
+      const raw=get(k);if(raw===null)continue;
+      let plan;try{plan=JSON.parse(raw)}catch{return -5}
+      if(!plan||plan.version!==1||!plan.rsvps||typeof plan.rsvps!=='object')return -5;
+      if(Object.hasOwn(plan.rsvps,travelDigest)){delete plan.rsvps[travelDigest];changes.push([k,JSON.stringify(plan)])}
+     }
+    }
+    for(const [k,v] of changes)kv.set(k,v); // KEEPTTL
+    if(travelIndex)del(travelIndex);
     for(const k of sets.get(index)||[])del(k);for(const k of extra)del(k);
     del(index);if(get(user)===account)del(user);del(account);if(mode==='fan-session')del(session);
    }
@@ -67,7 +81,7 @@ function mockRedis(){
   else throw Error('Unexpected Redis command '+cmd);
   return {ok:true,json:async()=>({result})};
  }
- return {fetcher,kv,sets,get,put,del,conflict:()=>conflictOnce=true,rotate:()=>rotateGuardOnce=true,changeFixture:()=>changeFixtureOnce=true};
+ return {fetcher,kv,sets,expires,get,put,del,conflict:()=>conflictOnce=true,rotate:()=>rotateGuardOnce=true,changeFixture:()=>changeFixtureOnce=true};
 }
 function request({method='POST',body={},query={},cookie='',origin=ORIGIN,ip='203.0.113.3'}={}){
  const req={method,body,query,headers:{cookie,origin,host:HOST,'x-real-ip':ip}};
@@ -239,4 +253,21 @@ test('fixture changes during an engagement write fail closed; safe score/timelin
  const r=await get({action:'community',match:oldId});
  assert.deepEqual(Object.keys(r.body.match).sort(),['id','home','away','date','status','homeScore','awayScore','minute','events'].sort());
  assert.equal(r.body.match.homeScore,2);assert.equal(r.body.match.minute,'37');assert.match(r.body.match.events,/Gol/);
+}));
+
+test('account deletion validates travel participation first and atomically removes only that account response',async()=>harness(async({mock})=>{
+ const a=await post(userDetails('deplasman-sil',4)),b=await post(userDetails('deplasman-kalsin',5));
+ const c=cookieOf(a),cb=cookieOf(b),accountA=mock.get(prefix+'session:'+keyHash(c.slice('ks_fan='.length))),accountB=mock.get(prefix+'session:'+keyHash(cb.slice('ks_fan='.length)));
+ const digestA=keyHash('away-travel-v1:'+accountA),digestB=keyHash('away-travel-v1:'+accountB);
+ const travelIndex='ks:travel:participation:'+digestA,planKey='ks:travel:plan:'+keyHash(oldId),badKey='ks:travel:plan:'+keyHash('fake-malformed');
+ const original={version:1,meetingPoint:'Halka açık meydan',rsvps:{[digestA]:'yes',[digestB]:'no'}};
+ mock.put(planKey,JSON.stringify(original),172800);const ttl=mock.expires.get(planKey);
+ mock.put(badKey,'not json',172800);mock.sets.set(travelIndex,new Set([planKey,badKey]));
+ assert.equal((await post({action:'delete',password:'not-real-password-123'},c)).code,503);
+ assert.equal((await get({},c)).body.member.id,a.body.member.id);assert.deepEqual(JSON.parse(mock.get(planKey)),original);
+ mock.sets.set(travelIndex,new Set([planKey]));
+ assert.equal((await post({action:'delete',password:'not-real-password-123'},c)).code,200);
+ assert.equal(mock.get(accountA),null);assert.ok(mock.get(accountB));assert.equal(mock.sets.has(travelIndex),false);
+ assert.deepEqual(JSON.parse(mock.get(planKey)).rsvps,{[digestB]:'no'});
+ assert.equal(mock.expires.get(planKey),ttl);
 }));
