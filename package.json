@@ -12,7 +12,6 @@
     "node": ">=22"
   },
   "dependencies": {
-    "ai": "6.0.353",
     "web-push": "3.6.7"
   }
 }

@@ -36,11 +36,11 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
  const submit=E('button','kayai-submit','Sor');submit.type='submit';
  const form=E('form','kayai-form',input,submit);
  const examples=E('div','kayai-examples',...['Sıradaki maç ne zaman?','Kayalıoğluspor kaç puanda?','Son maç sonucu nedir?','Ofsayt kuralı nedir?'].map(q=>button(q,()=>{input.value=q;input.focus()},'outline')));
- const box=E('section','card kayai-card',E('div','kayai-banner',E('span','kayai-symbol','✦'),E('div','',E('h2','','kayAI'),E('p','','Sarı-kırmızının bilgi asistanı'))),status,E('p','meta','Kulüp kayıtları ve kaynak bağlantılarıyla yanıt. Yapay zekâ yanılabilir; kişisel bilgi paylaşmayın. Web aramasına yalnızca sorunuzu göndeririz.'),examples,form,output);
+ const box=E('section','card kayai-card',E('div','kayai-banner',E('span','kayai-symbol','✦'),E('div','',E('h2','','kayAI'),E('p','','Sarı-kırmızının bilgi asistanı'))),status,E('p','meta','Kulüp kayıtları ve kaynak bağlantılarıyla yanıt. Yapay zekâ yanılabilir; kişisel bilgi paylaşmayın. Web modunda sorunuz Tavily aramasına; soru ve kamuya açık kaynak alıntıları Groq yapay zekâsına gönderilir. Taraftar hesabı bilgileriniz paylaşılmaz.'),examples,form,output);
  let available=false;
  fetcher('/api/kayai',{cache:'no-store',signal:AbortSignal.timeout(6000)}).then(r=>r.ok?r.json():null).then(j=>{available=j?.webAvailable===true;status.textContent=available?'Web araştırması açık · Taraftar hesabı ile, günlük sınırlı':'Kulüp bilgi modu · Web yapay zekâsı henüz etkin değil'}).catch(()=>{status.textContent='Kulüp bilgi modu · Bağlantı olmadığı için web araştırması kapalı'});
  function renderAnswer(result){
-  const label=result.mode==='web'?'WEB ARAŞTIRMASI':'KULÜP KAYITLARI · WEB ARAMASI DEĞİL';
+  const label=result.mode==='web'?'WEB ARAŞTIRMASI · TAVILY + GROQ':'KULÜP KAYITLARI · WEB ARAMASI DEĞİL';
   const refs=(Array.isArray(result.sources)?result.sources:[]).slice(0,4).map(s=>{try{const u=new URL(s.url);if(u.protocol!=='https:'||u.username||u.password)return null;return link(s.title||u.hostname,u.href)}catch{return null}}).filter(Boolean);
   const card=E('article','kayai-answer',E('span','meta kayai-mode',label),E('p','kayai-text',result.answer),result.checkedAt?E('p','meta','Kontrol: '+new Date(result.checkedAt).toLocaleString('tr-TR',{timeZone:'Europe/Istanbul'})):null,refs.length?E('div','kayai-sources',E('h3','','Kaynaklar'),...refs):null);
   output.replaceChildren(card);
