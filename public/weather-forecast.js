@@ -1,4 +1,4 @@
-import {localMatchTime,matchdayVenue,matchdayWeather} from './smart-matchday.js?v=96';
+import {localMatchTime,matchdayVenue,matchdayWeather} from './smart-matchday.js?v=97';
 const districts=['Akhisar','Soma','Gördes','Kırkağaç','Gölmarmara'];
 export function safeWeatherForecast(value){
  if(value==null||value==='')return '';

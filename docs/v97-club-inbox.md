@@ -1,0 +1,8 @@
+# v97 — Kulübe özel mesaj kutusu
+
+- Üye taraftar **Kulübe mesaj** sayfasından konu ve özel mesaj yazabilir. Kendi konuşmalarını açıp kulüp yanıtlarını ve okunmamış yanıt sayısını görebilir. Gerekirse aynı konuşmada tekrar yazabilir. Hesap sahibi olmayan ziyaretçi üye girişine yönlendirilir.
+- Yetkili yönetici **Yönetim → Mesaj kutusu** ile gelen konuşmaları görüntüler, gerçek insan yanıtını yazar ve gerekirse kapatır. Otomatik/uydurma cevap, dış e-posta/WhatsApp ya da herkese açık push gönderilmez.
+- Özel konuşmalar kamu haberlerinde/bildirim geçmişinde/tribün yorumlarında veya public API'de saklanmaz. Üyelik oturumu erişim kontrolü ve sunucu sahiplik doğrulaması zorunludur. Yönetim oturumu ayrı kontrol edilir. Misafir başka bir hesap adına veya konuşma kimliğiyle mesaj okuyamaz/yanıtlayamaz. Kişiye ait okunmamış sayı sadece bu uygulama oturumunda görünür, özel mesajlar cihazın kamu bildirimleriyle karışmaz. No-store; ek dosya, kimlik/ödeme belgesi, hassas bilgi talep edilmez. Uzunluk ve hız sınırı, bounded storage ve konuşma başına son gerçek hareketten itibaren 90 günlük TTL kullanılır. Hesap silindiğinde ilgili konuşmalar atomik temizlenir.
+- Bu konuşma yalnızca kulüp yönetimi ve sahibi arasındadır; gerçek kimlik/telefon/e-posta gibi verileri ayrı toplama alanı yoktur. Yönetici cevapları kullanıcı kendi cihazında mesaj kutusunu açıp yenilediğinde görür; gizli cevaplar herkese yayınlanmaz.
+
+Testler yalnız mock hesap ve Redis; üretimde gerçek mesaj/yanıt gönderilip okunmadı. Hazır ve doğrulanırsa mevcut tek 22.45 yayın hedefi v97 olur; aksi hâlde v96 planı korunur ve v97 sonraki testli pakete dahil edilir.

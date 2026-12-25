@@ -1,5 +1,5 @@
-import {canonicalTeamKey} from './team-crests.js?v=96';
-export const MENU_IDS=Object.freeze(['home','matches','news','standings','players','tv','fans','sponsors','membership','polls','magazine','store','notifications','instagram','archive','travel','academy','install','admin']);
+import {canonicalTeamKey} from './team-crests.js?v=97';
+export const MENU_IDS=Object.freeze(['home','matches','news','standings','players','tv','fans','sponsors','membership','messages','polls','magazine','store','notifications','instagram','archive','travel','academy','install','admin']);
 export const BANNER_TARGETS=Object.freeze(MENU_IDS.filter(id=>id!=='admin'));
 export const DEFAULT_BANNERS=Object.freeze([
  Object.freeze({title:'MAÇ',subtitle:'MERKEZİ.',description:'Fikstür, canlı skor ve maç sonuçları.',button:'Maç merkezine git',target:'matches',image:''}),

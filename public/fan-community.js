@@ -1,4 +1,4 @@
-import {makeStampQr} from './stamp-qr.js?v=96';
+import {makeStampQr} from './stamp-qr.js?v=97';
 const matchIdOk=v=>typeof v==='string'&&/^[A-Za-z0-9-]{1,80}$/.test(v);
 const codeOk=v=>typeof v==='string'&&/^[A-HJ-NP-Z2-9]{8}$/.test(v);
 export function parseStamp(hash){const hit=/^#polls\/stamp\/([A-Za-z0-9-]{1,80})\/([A-HJ-NP-Z2-9]{8})$/.exec(hash||'');return hit?{match:hit[1],code:hit[2]}:null}

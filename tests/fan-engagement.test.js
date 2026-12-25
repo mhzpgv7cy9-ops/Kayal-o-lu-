@@ -30,7 +30,7 @@ function mockRedis(){
   if(code===scripts.state){
    if(conflictOnce){conflictOnce=false;return 0}
    const [state,account,session,guard,index,user,fixture,...extra]=keys;
-   const [raw,next,mode,guardRaw,op,value,fixtureRaw,checkFixture,travelIndex,travelDigest]=args;
+   const [raw,next,mode,guardRaw,op,value,fixtureRaw,checkFixture,travelIndex,travelDigest,inboxIndex,inboxDigest]=args;
    if((get(state)||'')!==raw)return 0;
    if(!get(account)||mode==='fan-session'&&get(session)!==account)return -1;
    if(rotateGuardOnce&&guardRaw){rotateGuardOnce=false;put(guard,'rotated',1200);}
@@ -54,6 +54,13 @@ function mockRedis(){
       if(Object.hasOwn(plan.rsvps,travelDigest)){delete plan.rsvps[travelDigest];changes.push([k,JSON.stringify(plan)])}
      }
     }
+    const inboxKeys=[...(sets.get(inboxIndex)||[])];
+    if(inboxIndex){
+     if(!/^[a-f0-9]{64}$/.test(inboxDigest)||inboxIndex!=='ks:inbox:member:'+inboxDigest||inboxKeys.length>20)return -5;
+     for(const k of inboxKeys){const i=k.slice(-24);if(!/^[a-f0-9]{24}$/.test(i)||k!=='ks:inbox:thread:'+inboxDigest+':'+i)return -5;const lookup=get('ks:inbox:lookup:'+i);if(lookup&&lookup!==k)return -5}
+    }
+    for(const k of inboxKeys){const i=k.slice(-24);del(k);del('ks:inbox:summary:'+inboxDigest+':'+i);del('ks:inbox:lookup:'+i);sets.get('ks:inbox:threads')?.delete(k)}
+    if(inboxIndex){del(inboxIndex);del('ks:inbox:rate:new:'+inboxDigest);del('ks:inbox:rate:reply:'+inboxDigest)}
     for(const [k,v] of changes)kv.set(k,v); // KEEPTTL
     if(travelIndex)del(travelIndex);
     for(const k of sets.get(index)||[])del(k);for(const k of extra)del(k);
@@ -270,4 +277,20 @@ test('account deletion validates travel participation first and atomically remov
  assert.equal(mock.get(accountA),null);assert.ok(mock.get(accountB));assert.equal(mock.sets.has(travelIndex),false);
  assert.deepEqual(JSON.parse(mock.get(planKey)).rsvps,{[digestB]:'no'});
  assert.equal(mock.expires.get(planKey),ttl);
+}));
+
+test('account deletion prevalidates private inbox before travel cleanup and removes only own conversations',async()=>harness(async({mock})=>{
+ const a=await post(userDetails('mesaj-sil',6)),b=await post(userDetails('mesaj-kalsin',7));
+ const c=cookieOf(a),cb=cookieOf(b),accountA=mock.get(prefix+'session:'+keyHash(c.slice(7))),accountB=mock.get(prefix+'session:'+keyHash(cb.slice(7)));
+ const ownerA=keyHash('club-inbox-v1:'+accountA),ownerB=keyHash('club-inbox-v1:'+accountB),i='a'.repeat(24),j='b'.repeat(24);
+ const keyA='ks:inbox:thread:'+ownerA+':'+i,keyB='ks:inbox:thread:'+ownerB+':'+j,index='ks:inbox:member:'+ownerA;
+ const digest=keyHash('away-travel-v1:'+accountA),travelIndex='ks:travel:participation:'+digest,travelKey='ks:travel:plan:'+keyHash('test');
+ mock.put(travelKey,JSON.stringify({version:1,rsvps:{[digest]:'yes'}}),1000);mock.sets.set(travelIndex,new Set([travelKey]));
+ mock.put(keyA,'private A',172800);mock.put(keyB,'private B',172800);
+ mock.put('ks:inbox:summary:'+ownerA+':'+i,'A summary',172800);mock.put('ks:inbox:lookup:'+i,keyA,172800);mock.put('ks:inbox:lookup:'+j,keyB,172800);
+ mock.sets.set(index,new Set([keyA,keyB]));mock.sets.set('ks:inbox:threads',new Set([keyA,keyB]));
+ assert.equal((await post({action:'delete',password:'not-real-password-123'},c)).code,503);
+ assert.ok(mock.get(accountA));assert.ok(mock.get(keyA));assert.equal(JSON.parse(mock.get(travelKey)).rsvps[digest],'yes');
+ mock.sets.set(index,new Set([keyA]));assert.equal((await post({action:'delete',password:'not-real-password-123'},c)).code,200);
+ assert.equal(mock.get(keyA),null);assert.equal(mock.get('ks:inbox:summary:'+ownerA+':'+i),null);assert.equal(mock.get('ks:inbox:lookup:'+i),null);assert.equal(mock.get(keyB),'private B');assert.equal(mock.get('ks:inbox:lookup:'+j),keyB);assert.equal(mock.sets.get('ks:inbox:threads').has(keyA),false);assert.equal(mock.sets.get('ks:inbox:threads').has(keyB),true);
 }));

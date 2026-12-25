@@ -1,5 +1,5 @@
-import {canonicalTeamKey} from './team-crests.js?v=96';
-import {localMatchTime} from './smart-matchday.js?v=96';
+import {canonicalTeamKey} from './team-crests.js?v=97';
+import {localMatchTime} from './smart-matchday.js?v=97';
 const idOk=v=>typeof v==='string'&&/^[A-Za-z0-9-]{1,80}$/.test(v);
 const utf8=new TextEncoder();
 export function calendarText(value){return String(value??'').slice(0,2000).replace(/\\/g,'\\\\').replace(/\r\n|\r|\n/g,'\\n').replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g,'').replace(/;/g,'\\;').replace(/,/g,'\\,')}
