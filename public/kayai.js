@@ -84,8 +84,10 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
  const form=E('form','kayai-form',input,submit);
  const feedback=E('p','kayai-feedback');feedback.setAttribute('role','status');feedback.setAttribute('aria-live','polite');
  const learning=E('div','kayai-learning');
- const mascot=E('img','kayai-mascot-image');mascot.src='/media/kayai-mascot.jpg';mascot.alt='kayAI maskotu';mascot.decoding='async';
- const box=E('section','card kayai-card',E('div','kayai-banner',E('span','kayai-mascot',mascot),E('div','',E('h2','','kayAI'),E('p','','Sarı-kırmızının bilgi asistanı'))),E('p','kayai-learning-notice','kayAI geliştirme ve öğrenme aşamasındadır. Her sorunuza doğru cevap vermeyebilir.'),status,E('p','meta','Kişisel bilgi paylaşmayın. Web araştırmasında sorunuz Tavily ve Groq hizmetlerine iletilebilir.'),form,feedback,output,learning);
+ const mascot=E('img','kayai-mascot-image');mascot.src='/media/kayai-mascot.svg';mascot.alt='kayAI maskotu';mascot.decoding='async';
+ const fullMascot=E('img','kayai-full-mascot');fullMascot.src=mascot.src;fullMascot.alt='Kayalıoğluspor armalı kayAI maskotu';fullMascot.loading='lazy';
+ const preview=E('details','kayai-mascot-preview',E('summary','','Maskotu gör'),fullMascot);
+ const box=E('section','card kayai-card',E('div','kayai-banner',E('span','kayai-mascot',mascot),E('div','',E('h2','','kayAI'),E('p','','Sarı-kırmızının bilgi asistanı'))),preview,E('p','kayai-learning-notice','kayAI geliştirme ve öğrenme aşamasındadır. Her sorunuza doğru cevap vermeyebilir.'),status,E('p','meta','Kişisel bilgi paylaşmayın. Web araştırmasında sorunuz Tavily ve Groq hizmetlerine iletilebilir.'),form,feedback,output,learning);
  let available=false,knowledge=[];
  const availability=fetcher('/api/kayai?memory=1',{cache:'no-store',signal:AbortSignal.timeout(6000)}).then(r=>r.ok?r.json():null).then(j=>{available=j?.webAvailable===true;knowledge=Array.isArray(j?.knowledge)?j.knowledge:[];status.textContent=available?'Sorunu yazabilirsin.':'Kulüp bilgileri hazır; web araştırması henüz etkin değil'}).catch(()=>{status.textContent='Kulüp bilgi modu · Bağlantı olmadığı için web araştırması kapalı'});
  function renderAnswer(result,notice='',login=false){
