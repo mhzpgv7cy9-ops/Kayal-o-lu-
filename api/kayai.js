@@ -8,10 +8,23 @@ async function account(req,db){
  return m&& (session||!m.passwordHash)?key:null;
 }
 const sameOrigin=req=>{try{return new URL(req.headers.origin).protocol==='https:'&&new URL(req.headers.origin).host===req.headers.host&&(!req.headers['sec-fetch-site']||req.headers['sec-fetch-site']==='same-origin')}catch{return false}};
+class ProviderFailure extends Error{
+ constructor(provider,status){super('provider unavailable');this.provider=provider;this.status=status}
+}
+function providerMessage(err){
+ const name=err.provider==='tavily'?'Tavily':'Groq';
+ if([401,403].includes(err.status))return name+' API anahtarı kabul edilmedi. Kulüp yöneticisi bağlantıyı kontrol etmeli.';
+ if(err.status===429||err.status===432||err.status===433)return name+' ücretsiz kullanım sınırına ulaştı. Daha sonra tekrar deneyin.';
+ if(err.status===400||err.status===422)return name+' araştırma isteğini kabul etmedi. Kulüp yöneticisi bağlantıyı kontrol etmeli.';
+ return name+' şu anda yanıt veremiyor. Daha sonra tekrar deneyin.';
+}
 export async function research(q,env,fetcher=fetch){
  const post=async(url,key,data,timeout)=>{
-  const r=await fetcher(url,{method:'POST',headers:{Authorization:'Bearer '+key,'Content-Type':'application/json'},body:JSON.stringify(data),signal:AbortSignal.timeout(timeout),redirect:'error'});
-  if(!r.ok)throw Error('provider unavailable');return r.json()
+  const provider=url==='https://api.tavily.com/search'?'tavily':'groq';
+  try{
+   const r=await fetcher(url,{method:'POST',headers:{Authorization:'Bearer '+key.trim(),'Content-Type':'application/json'},body:JSON.stringify(data),signal:AbortSignal.timeout(timeout),redirect:'error'});
+   if(!r.ok)throw new ProviderFailure(provider,r.status);return await r.json();
+  }catch(e){if(e instanceof ProviderFailure)throw e;throw new ProviderFailure(provider,0)}
  };
  // Basic Tavily search is exactly one search credit. Disable auto-parameters, generated answer and raw page extraction.
  const n=normalize(q),contextual=/^(siradaki mac|sonraki mac|gelecek mac|son mac|en son mac|mac ne zaman|rakip kim|kiminle|kac puanda)/.test(n)&&!/(kayalioglu|karabulut|golmarmara|turgutalp|karakurt|kirkagac|akhisar)/.test(n)?'Kayalıoğluspor '+q:q;
@@ -39,7 +52,7 @@ export function createHandler({db=redis,generate=research,env=process.env,now=Da
    if(!await reserve(db,owner,now()))return send(429,{error:'Ücretsiz araştırma kotası doldu. Daha sonra tekrar deneyin.'});
    const result=verifiedOutput(await generate(q,env));if(!result)return send(502,{error:'Doğrulanabilir web kaynağı bulunamadı. Güvenilir olmayan bir yanıt üretmedim.'});
    return send(200,{...result,checkedAt:new Date(now()).toISOString()});
-  }catch{return send(503,{error:'Web araştırması şu anda kullanılamıyor. Yanıt oluşturulamadı.'})}
+  }catch(e){if(e instanceof ProviderFailure){console.warn('[kayAI] '+e.provider+' HTTP '+e.status);return send(503,{error:providerMessage(e)})}return send(503,{error:'Taraftar hesabı veya ücretsiz kota denetimi şu anda kullanılamıyor. Daha sonra tekrar deneyin.'})}
  };
 }
 export default createHandler();

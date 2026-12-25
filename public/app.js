@@ -1,23 +1,23 @@
-import {kayaiView} from './kayai.js?v=100';
-import {clubInboxView,adminInboxView} from './club-inbox.js?v=100';
-import {mediaStudioView} from './media-studio.js?v=100';
-import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=100';
-import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=100';
-import {academyView} from './academy.js?v=100';
-import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=100';
-import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=100';
-import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=100';
-import {clubMemoryView,memoryModerationView} from './club-memory.js?v=100';
-import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=100';
-import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=100';
-import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=100';
-import {magazineCard,magazinePagesField} from './magazine-reader.js?v=100';
-import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=100';
-import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=100';
-import './notice-badge.js?v=100';
-import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=100';
-import {crestFor,canonicalTeamKey} from './team-crests.js?v=100';
-import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=100';
+import {kayaiView} from './kayai.js?v=101';
+import {clubInboxView,adminInboxView} from './club-inbox.js?v=101';
+import {mediaStudioView} from './media-studio.js?v=101';
+import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=101';
+import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=101';
+import {academyView} from './academy.js?v=101';
+import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=101';
+import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=101';
+import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=101';
+import {clubMemoryView,memoryModerationView} from './club-memory.js?v=101';
+import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=101';
+import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=101';
+import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=101';
+import {magazineCard,magazinePagesField} from './magazine-reader.js?v=101';
+import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=101';
+import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=101';
+import './notice-badge.js?v=101';
+import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=101';
+import {crestFor,canonicalTeamKey} from './team-crests.js?v=101';
+import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=101';
 const incomingNotice=new URLSearchParams(location.search).get('notice');if(incomingNotice){const safe=/^[a-zA-Z0-9-]{1,128}$/.test(incomingNotice)&&incomingNotice!=='latest'?'/'+incomingNotice:'';history.replaceState(null,'','/#notifications'+safe);}
 async function straightenTff(image){
  if(!window.cv?.Mat){await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://docs.opencv.org/4.10.0/opencv.js';s.onload=resolve;s.onerror=reject;document.head.append(s)});if(window.cv?.then)window.cv=await window.cv;else if(!window.cv?.Mat)await new Promise((resolve,reject)=>{const start=Date.now();const timer=setInterval(()=>{if(window.cv?.Mat){clearInterval(timer);resolve()}else if(Date.now()-start>20000){clearInterval(timer);reject(Error('Belge düzeltme motoru yüklenemedi'))}},100)})}
