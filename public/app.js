@@ -1,22 +1,22 @@
-import {clubInboxView,adminInboxView} from './club-inbox.js?v=97';
-import {mediaStudioView} from './media-studio.js?v=97';
-import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=97';
-import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=97';
-import {academyView} from './academy.js?v=97';
-import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=97';
-import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=97';
-import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=97';
-import {clubMemoryView,memoryModerationView} from './club-memory.js?v=97';
-import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=97';
-import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=97';
-import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=97';
-import {magazineCard,magazinePagesField} from './magazine-reader.js?v=97';
-import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=97';
-import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=97';
-import './notice-badge.js?v=97';
-import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=97';
-import {crestFor,canonicalTeamKey} from './team-crests.js?v=97';
-import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=97';
+import {clubInboxView,adminInboxView} from './club-inbox.js?v=98';
+import {mediaStudioView} from './media-studio.js?v=98';
+import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=98';
+import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=98';
+import {academyView} from './academy.js?v=98';
+import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=98';
+import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=98';
+import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=98';
+import {clubMemoryView,memoryModerationView} from './club-memory.js?v=98';
+import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=98';
+import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=98';
+import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=98';
+import {magazineCard,magazinePagesField} from './magazine-reader.js?v=98';
+import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=98';
+import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=98';
+import './notice-badge.js?v=98';
+import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=98';
+import {crestFor,canonicalTeamKey} from './team-crests.js?v=98';
+import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=98';
 const incomingNotice=new URLSearchParams(location.search).get('notice');if(incomingNotice){const safe=/^[a-zA-Z0-9-]{1,128}$/.test(incomingNotice)&&incomingNotice!=='latest'?'/'+incomingNotice:'';history.replaceState(null,'','/#notifications'+safe);}
 async function straightenTff(image){
  if(!window.cv?.Mat){await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://docs.opencv.org/4.10.0/opencv.js';s.onload=resolve;s.onerror=reject;document.head.append(s)});if(window.cv?.then)window.cv=await window.cv;else if(!window.cv?.Mat)await new Promise((resolve,reject)=>{const start=Date.now();const timer=setInterval(()=>{if(window.cv?.Mat){clearInterval(timer);resolve()}else if(Date.now()-start>20000){clearInterval(timer);reject(Error('Belge düzeltme motoru yüklenemedi'))}},100)})}

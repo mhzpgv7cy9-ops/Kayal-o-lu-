@@ -1,0 +1,5 @@
+# v98 – Ana veri servisi üretim düzeltmesi
+
+25 Aralık 2026, v97 yayımlandı: 43 statik varlık SHA-256 doğrulandı; taraftar, deplasman, sponsor/özel mesaj yetkilendirmesi ve ASKF sağlık kontrolleri geçti. Ancak /api/club bütün GET isteklerine HTTP 500 FUNCTION_INVOCATION_FAILED döndürdü, /api/push çalışıyordu. Vercel yönetim günlüklerine erişim yetkisi doğrulanamadı.
+
+Vercel'in @vercel/nft Node dosya izleyicisi 0.30.1 ile v97 api/club.js izlenince iki transitive import çözülemedi: public/appearance.js içinden team-crests.js?v=97 ve public/weather-forecast.js içinden smart-matchday.js?v=97. Başlangıçta paketlenemeyen dosyalar böylece yerel olarak yeniden üretildi. Bu iki ortak modül düz, query içermeyen yollarla içe aktarılıyor; PWA bare ve versioned varlıkları önbelleğe alıyor. Vercel api/club.js fonksiyonuna public/*.js açıkça includeFiles olarak eklendi. Aynı NFT izleyicisi v98'de her iki dosyayı dahil ediyor ve ilgili uyarı kalmıyor. 136 test ve build geçti. Gerçek veri değiştirilmedi; yeni özellik veya paket eklenmedi. Yeni canlı /api/club GET 200 ve statik dosya bütünlüğü doğrulanmalı, aksi halde hazır denmemeli.
