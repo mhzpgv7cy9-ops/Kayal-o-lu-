@@ -52,3 +52,13 @@ test('Mağaza1956 replaces the prior default store banner without changing other
  assert.match(app,/\['store','◇','Mağaza1956'\]/);assert.match(app,/store-forma-sari-2026','store-forma-cubuklu-2026/);assert.match(app,/magaza-banner-products/);assert.match(view,/logo.alt='Mağaza1956'/);
  assert.match(sw,/magaza1956-logo.webp/);assert.match(sw,/store-forma-sari.webp/);assert.match(sw,/store-forma-cubuklu.webp/);
 });
+
+test('mobile nav replaces only the News shortcut, preserving the News menu and all four bottom destinations',async()=>{
+ const fs=await import('node:fs'),app=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
+ assert.match(app,/\['#bottom',\['home','matches','store','tv'\]/);
+ assert.match(app,/\['news','▤','Haberler'\]/);
+ assert.match(app,/selector==='#bottom'\&\&k==='store'/);
+ assert.match(app,/brand.src='\/media\/magaza1956-nav-logo.webp'/);
+ assert.match(app,/b.setAttribute\('aria-label','Mağaza1956'\)/);
+ const sw=fs.readFileSync(new URL('../public/sw.js',import.meta.url),'utf8');assert.match(sw,/magaza1956-nav-logo.webp/);
+});
