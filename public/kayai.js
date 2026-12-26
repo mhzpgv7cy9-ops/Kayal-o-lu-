@@ -1,4 +1,4 @@
-import {fixtureIntent} from './kayai-fixtures.js?v=125';
+import {fixtureIntent} from './kayai-fixtures.js?v=126';
 import {ruleAnswer} from './kayai-rules.js';
 import {leagueIntent,externalLeagueContext} from './kayai-league.js';
 const officialStandings='https://manisaaskf.com.tr/puan-durumlari?group=28&league=4&season=1';
@@ -110,10 +110,9 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
  const form=E('form','kayai-form',input,submit);
  const feedback=E('p','kayai-feedback');feedback.setAttribute('role','status');feedback.setAttribute('aria-live','polite');
  const learning=E('div','kayai-learning');
- const mascot=E('img','kayai-mascot-image');mascot.src='/media/kayai-mascot.svg';mascot.alt='kayAI maskotu';mascot.decoding='async';
- const fullMascot=E('img','kayai-full-mascot');fullMascot.src=mascot.src;fullMascot.alt='Kayalıoğluspor armalı kayAI maskotu';fullMascot.loading='lazy';
+ const fullMascot=E('img','kayai-full-mascot');fullMascot.src='/media/kayai-mascot.svg';fullMascot.alt='Kayalıoğluspor armalı kayAI maskotu';fullMascot.loading='lazy';
  const preview=E('details','kayai-mascot-preview',E('summary','','Maskotu gör'),fullMascot);
- const intro=E('div','kayai-intro',E('div','kayai-banner',E('span','kayai-mascot',mascot),E('div','',E('h2','','kayAI'),E('p','','Sarı-kırmızının bilgi asistanı'))),preview,E('p','kayai-learning-notice','kayAI geliştirme ve öğrenme aşamasındadır. Her sorunuza doğru cevap vermeyebilir.'),status,E('p','meta','Kişisel bilgi paylaşmayın. Web araştırmasında sorunuz Tavily ve Groq hizmetlerine iletilebilir.'));
+ const intro=E('div','kayai-intro',preview,E('p','kayai-learning-notice','kayAI geliştirme ve öğrenme aşamasındadır. Her sorunuza doğru cevap vermeyebilir.'),status,E('p','meta','Kişisel bilgi paylaşmayın. Web araştırmasında sorunuz Tavily ve Groq hizmetlerine iletilebilir.'));
  const thread=E('div','kayai-thread',intro,output,learning);
  const box=E('section','card kayai-card kayai-chat',thread,E('div','kayai-composer',feedback,form));
  const turns=[];let lastQuestion='';
