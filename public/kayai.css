@@ -18,3 +18,16 @@
 .kayai-banner .kayai-mascot>img.kayai-mascot-image,#kayai-launcher .kayai-launcher-avatar>img{width:100%;height:100%;max-width:none;max-height:none;min-height:0;object-fit:cover;object-position:50% 0%;transform:scale(1.52);transform-origin:50% 0%;border-radius:0}
 
 .kayai-mascot-preview{justify-self:start;width:100%;font-size:13px}.kayai-mascot-preview summary{cursor:pointer;color:var(--muted);font-weight:700}.kayai-card .kayai-mascot-preview .kayai-full-mascot{display:block;width:min(100%,420px);height:auto;max-height:none;object-fit:contain;margin:10px auto 0;border-radius:12px}
+
+/* Compact modal: always leave a visible margin around the underlying page.
+   Separate scroll area keeps the close control visible even on long answers. */
+#kayai-dialog{position:fixed;inset:0;margin:auto;width:min(560px,calc(100% - 28px));max-width:calc(100% - 28px);max-height:76vh;max-height:min(76dvh,calc(100dvh - 52px));padding:0;border:1px solid var(--line);border-radius:20px;color:var(--ink);background:var(--panel);box-shadow:0 20px 70px #0009;overflow:hidden}
+#kayai-dialog[open]{display:flex;flex-direction:column}
+#kayai-dialog::backdrop{background:rgba(0,0,0,.46)}
+.kayai-dialog-top{flex:none;display:flex;gap:12px;align-items:center;min-height:54px;padding:7px 12px;border-bottom:1px solid var(--line);background:var(--panel)}
+#kayai-close{display:inline-grid;place-items:center;flex:0 0 44px;width:44px;height:44px;min-width:44px;padding:0;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:600 29px/1 system-ui;cursor:pointer;touch-action:manipulation}
+#kayai-close:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+#kayai-dialog-title{color:var(--ink);font-size:18px}
+.kayai-dialog-content{min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:12px}
+.kayai-dialog-content .kayai-card{margin:0;max-width:none;box-shadow:none}
+@media(max-width:420px){#kayai-dialog{width:calc(100% - 22px);max-width:calc(100% - 22px);border-radius:16px}.kayai-dialog-content{padding:9px}.kayai-dialog-content .kayai-card{padding:10px}}
