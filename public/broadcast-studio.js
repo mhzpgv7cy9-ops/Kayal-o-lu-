@@ -1,4 +1,4 @@
-import {FootballBroadcastControl} from './broadcast-control.js?v=143';
+import {FootballBroadcastControl} from './broadcast-control.js?v=144';
 // Local rehearsal only. The browser never receives a YouTube key or sends media.
 export function broadcastScore(match,now=Date.now()){
  const score=v=>v===null||v===undefined||v===''?'–':Number.isInteger(Number(v))&&Number(v)>=0?String(v):'–';
@@ -8,6 +8,18 @@ export function broadcastScore(match,now=Date.now()){
 }
 export function localCameraConstraints(quality='720'){
  const high=quality==='1080';return {video:{facingMode:{ideal:'environment'},width:{ideal:high?1920:1280},height:{ideal:high?1080:720},frameRate:{ideal:30,max:30}},audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}};
+}
+// Auto-enter landscape on phones; an explicit exit holds until the next rotation.
+export function studioLayout(state, action){
+ const next={...state};
+ if(action.type==='orientation'&&next.landscape!==action.landscape){
+  next.landscape=action.landscape;
+  next.full=action.landscape;
+  next.controls=false;
+ }
+ if(action.type==='toggle'){next.full=!next.full;next.controls=false}
+ if(action.type==='controls'&&next.full)next.controls=!next.controls;
+ return next;
 }
 export function stopMedia(stream){for(const track of stream?.getTracks?.()||[])track.stop()}
 const node=(doc,tag,cls,text)=>{const e=doc.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e};
@@ -43,11 +55,38 @@ export function broadcastStudioView({document:doc=globalThis.document,matches=[]
  const checkbox=(title,on=true)=>{const e=node(doc,'input');e.type='checkbox';e.checked=on;return {e,l:label(doc,title,e)}};
  const score=checkbox('Skor tabelası'),logoToggle=checkbox('TV logosu'),sponsorToggle=checkbox('Sponsor logosu');const video=node(doc,'video','broadcast-source');video.muted=true;video.playsInline=true;video.setAttribute('playsinline','');video.setAttribute('aria-hidden','true');
  const canvas=node(doc,'canvas','broadcast-canvas');canvas.width=1280;canvas.height=720;canvas.setAttribute('aria-label','Canlı yayın prova görüntüsü');let stream=null,active=true,request=0,logo=null,sponsor=null,sponsorName='',animation=0,loaded=false,homeCrest=null,awayCrest=null,manual=false,muted=false,lastDraw=0,lastClock='';const control=new FootballBroadcastControl();
+ const toolbar=node(doc,'div','broadcast-fullscreen-toolbar');
+ const portraitHint=node(doc,'span','broadcast-rotate-hint','Yatay görünüm için telefonu çevir');
+ const fullscreen=button(doc,'⛶ Tam ekran',()=>applyLayout({type:'toggle'}));
+ const controlsToggle=button(doc,'⚙ Kontroller',()=>applyLayout({type:'controls'}));
+ controlsToggle.hidden=true;controlsToggle.setAttribute('aria-expanded','false');
+ toolbar.append(portraitHint,controlsToggle,fullscreen);
+ const landscapeMedia=doc.defaultView?.matchMedia?.('(orientation: landscape) and (max-height: 650px)');
+ let layout={landscape:false,full:false,controls:false};
+ function applyLayout(action){
+  if(!active)return;
+  layout=studioLayout(layout,action);
+  root.classList.toggle('broadcast-fullscreen',layout.full);
+  root.classList.toggle('broadcast-controls-open',layout.controls);
+  doc.body.classList.toggle('broadcast-fullscreen-active',layout.full&&root.isConnected);
+  fullscreen.textContent=layout.full?'✕ Tam ekrandan çık':'⛶ Tam ekran';
+  fullscreen.setAttribute('aria-pressed',String(layout.full));
+  controlsToggle.hidden=!layout.full;
+  controlsToggle.textContent=layout.controls?'✕ Kontrolleri gizle':'⚙ Kontroller';
+  controlsToggle.setAttribute('aria-expanded',String(layout.controls));
+ }
+ function orient(){applyLayout({type:'orientation',landscape:!!landscapeMedia?.matches})}
+ const orientationListener=()=>orient();
+ landscapeMedia?.addEventListener?.('change',orientationListener);
+ // Older iOS versions use MediaQueryList.addListener.
+ if(!landscapeMedia?.addEventListener)landscapeMedia?.addListener?.(orientationListener);
+ function key(e){if(e.key==='Escape'&&layout.full)applyLayout({type:'toggle'})}
+ doc.addEventListener('keydown',key);
  const msg=node(doc,'p','broadcast-status','DENEME MODU • YouTube’a görüntü gönderilmez.');msg.setAttribute('role','status');
  const start=button(doc,'Kamera ve mikrofonu aç',async()=>{if(!media?.getUserMedia){msg.textContent='Kamera erişimi bu tarayıcıda kullanılamıyor.';return}const token=++request;start.disabled=true;try{const incoming=await media.getUserMedia(localCameraConstraints(quality.value));if(!active||token!==request){stopMedia(incoming);return}stream=incoming;for(const track of stream.getAudioTracks())track.enabled=!muted;video.srcObject=stream;await video.play();if(!active||token!==request)return;const v=stream.getVideoTracks()[0]?.getSettings?.()||{};msg.textContent='Kamera açık · '+(v.width||'')+'×'+(v.height||'')+' · mikrofon '+(stream.getAudioTracks().length?'bağlı':'yok')+' · yalnızca bu cihazda.';stop.disabled=false;quality.disabled=true}catch(e){stopMedia(stream);stream=null;video.srcObject=null;msg.textContent='Kamera / mikrofon açılamadı. Telefon izinlerini ve tarayıcıyı kontrol edin.';start.disabled=false;stop.disabled=true}});
  const stop=button(doc,'Kamerayı kapat',()=>closeCamera());stop.disabled=true;
  function closeCamera(){++request;stopMedia(stream);stream=null;video.srcObject=null;quality.disabled=false;start.disabled=false;stop.disabled=true;msg.textContent='Deneme modu · kamera ve mikrofon kapalı.'}
- function cleanup(){if(!active)return;active=false;closeCamera();cancelAnimationFrame(animation);observer.disconnect();doc.removeEventListener('visibilitychange',visibility);globalThis.removeEventListener?.('pagehide',cleanup)}
+ function cleanup(){if(!active)return;active=false;closeCamera();cancelAnimationFrame(animation);observer.disconnect();doc.body.classList.remove('broadcast-fullscreen-active');landscapeMedia?.removeEventListener?.('change',orientationListener);if(!landscapeMedia?.removeEventListener)landscapeMedia?.removeListener?.(orientationListener);doc.removeEventListener('keydown',key);doc.removeEventListener('visibilitychange',visibility);globalThis.removeEventListener?.('pagehide',cleanup)}
  function visibility(){if(doc.hidden)closeCamera()}
  const observer=new MutationObserver(()=>{if(loaded&&!root.isConnected)cleanup()});observer.observe(doc.body,{childList:true,subtree:true});doc.addEventListener('visibilitychange',visibility);globalThis.addEventListener?.('pagehide',cleanup);
  async function setSponsor(){const s=sponsors.find(v=>v.id===sponsorSelect.value);sponsorName=s?.name||'';sponsor=null;if(s?.image){const id=s.id,im=await naturalImage(s.image,ImageClass,origin);if(id===sponsorSelect.value)sponsor=im}}
@@ -72,11 +111,14 @@ export function broadcastStudioView({document:doc=globalThis.document,matches=[]
  async function loadCrests(){const id=select.value,m=currentMatch();homeCrest=awayCrest=null;if(!m)return;const [home,away]=await Promise.all([naturalImage(crestFor(m.home),ImageClass,origin),naturalImage(crestFor(m.away),ImageClass,origin)]);if(select.value===id){homeCrest=home;awayCrest=away}}
  select.addEventListener('change',()=>{control.reset(currentMatch());updateBoard();void loadCrests()});
  mode.addEventListener('change',()=>{manual=mode.value==='manual';if(manual)control.reset(currentMatch());localControls.hidden=!manual;updateBoard()});
- function draw(now=0){if(root.isConnected)loaded=true;if(!active)return;const m=currentOverlay();if(now-lastDraw>=33){drawBroadcastFrame(canvas,{video,match:m,logo,sponsor,scene:scene.value,score:score.e.checked,showLogo:logoToggle.e.checked,showSponsor:sponsorToggle.e.checked,sponsorName,goal:manual?control.activeGoal():'',homeCrest,awayCrest});lastDraw=now}const display=broadcastScore(m);const clock=(manual?control.clock:display.time)+'|'+display.score;if(clock!==lastClock){lastClock=clock;updateBoard()}animation=requestAnimationFrame(draw)}
+ function draw(now=0){if(root.isConnected&&!loaded){loaded=true;orient()}if(!active)return;const m=currentOverlay();if(now-lastDraw>=33){drawBroadcastFrame(canvas,{video,match:m,logo,sponsor,scene:scene.value,score:score.e.checked,showLogo:logoToggle.e.checked,showSponsor:sponsorToggle.e.checked,sponsorName,goal:manual?control.activeGoal():'',homeCrest,awayCrest});lastDraw=now}const display=broadcastScore(m);const clock=(manual?control.clock:display.time)+'|'+display.score;if(clock!==lastClock){lastClock=clock;updateBoard()}animation=requestAnimationFrame(draw)}
  updateBoard();void loadCrests();
 
- root.append(node(doc,'h2','','Kayalıoğluspor TV • Yayın Stüdyosu'),node(doc,'p','broadcast-note','Bu ilk aşama interaktif prova ekranıdır. Gerçek yayın için iPhone yayın motorunun imzalı uygulaması gerekir; burada yayın anahtarı istenmez.'),canvas,video,msg,node(doc,'div','broadcast-grid'),node(doc,'div','broadcast-actions'));
+ root.append(node(doc,'h2','','Kayalıoğluspor TV • Yayın Stüdyosu'),node(doc,'p','broadcast-note','Bu ilk aşama interaktif prova ekranıdır. Gerçek yayın için iPhone yayın motorunun imzalı uygulaması gerekir; burada yayın anahtarı istenmez.'),canvas,toolbar,video,msg,node(doc,'div','broadcast-grid'),node(doc,'div','broadcast-actions'));
  root.querySelector('.broadcast-grid').append(label(doc,'Karşılaşma',select),label(doc,'Kamera kalitesi',quality),label(doc,'Yayın sahnesi',scene),label(doc,'Sponsor',sponsorSelect),score.l,logoToggle.l,sponsorToggle.l);
  root.querySelector('.broadcast-actions').append(start,stop);root.append(board);
- root.append(node(doc,'p','meta','Otomatik mod kulübün skorunu okur. Yerel kontrol yalnızca prova grafiğini değiştirir. Sponsorlar yalnızca mevcut kulüp kayıtlarından seçilir.'));requestAnimationFrame(draw);return root;
+ root.append(node(doc,'p','meta','Otomatik mod kulübün skorunu okur. Yerel kontrol yalnızca prova grafiğini değiştirir. Sponsorlar yalnızca mevcut kulüp kayıtlarından seçilir.'));const panel=node(doc,'div','broadcast-settings-panel');
+ for(const el of [msg,root.querySelector('.broadcast-grid'),root.querySelector('.broadcast-actions'),board,root.lastElementChild])panel.append(el);
+ root.append(panel);
+ requestAnimationFrame(draw);return root;
 }
