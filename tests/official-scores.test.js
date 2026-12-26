@@ -42,3 +42,12 @@ test('verified unseen fixtures appear; changed-date existing pairing remains unt
  const added=officialMatchRows([],official);assert.equal(added.length,1);assert.equal(added[0].officialPlanned,true);assert.equal(added[0].source,'Manisa ASKF');
  const old={...f,id:'manual-match',date:'2027-01-18T13:00',manual:'yes'};const kept=officialMatchRows([old],official);assert.equal(kept.length,1);assert.deepEqual(kept[0],old);
 });
+
+test('all group fixtures remain separate from the club-only fixture list',()=>{
+ const a=parseOfficialFixtures(fixtures(10),10);
+ assert.equal(a.fixtures.length,0);
+ assert.equal(a.groupFixtures.length,1);
+ assert.equal(a.groupFixtures[0].home,'Gölmarmaraspor');
+ assert.equal(a.groupFixtures[0].away,'Karabulutspor');
+ assert.equal(a.groupFixtures[0].date,'2026-12-26T13:00');
+});

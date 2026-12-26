@@ -1,3 +1,4 @@
+import {fixtureIntent} from './kayai-fixtures.js';
 import {ruleAnswer} from './kayai-rules.js';
 import {leagueIntent,externalLeagueContext} from './kayai-league.js';
 const officialStandings='https://manisaaskf.com.tr/puan-durumlari?group=28&league=4&season=1';
@@ -10,6 +11,7 @@ const source=(title,url)=>({title,url});
 const local=(answer,sources)=>({mode:'club',answer,sources});
 const appSource=(title,page)=>source(title,'https://kayaliogluspor.vercel.app/#'+page);
 export function localAnswer(question,{matches=[],standings=[],official,news=[],roster=[],sponsors=[],academy=[],store=[],youtube={},now=Date.now()}={}){
+ if(fixtureIntent(question))return null;
  const raw=normalize(question).trim().replace(/[?!.]+$/,'').trim();
  const rules=ruleAnswer(question);if(rules)return rules;
  if(externalLeagueContext(raw))return null;
@@ -143,10 +145,10 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
    // Every question refreshes the approved database, even if a club answer already exists.
    // A moderator's correction has priority and does not consume web search credits.
    const fresh=await refreshKnowledge();
-   const recalled=recalledAnswer(q,knowledge);if(recalled){renderAnswer(recalled,fresh?'':'Kulüp hafızasının son kayıtlı yanıtı.');feedback.textContent='Yanıt hazır ✓';return}
+   const recalled=fixtureIntent(q)?null:recalledAnswer(q,knowledge);if(recalled){renderAnswer(recalled,fresh?'':'Kulüp hafızasının son kayıtlı yanıtı.');feedback.textContent='Yanıt hazır ✓';return}
    if(localResult){renderAnswer(localResult,fresh?'':'Kulüp hafızası şu anda yenilenemedi.');feedback.textContent='Yanıt hazır ✓';return}
    if(q.length<3){feedback.textContent='Bir iki harf daha yazarsan yardımcı olabilirim.';output.replaceChildren();return}
-   if(!available&&!leagueIntent(q)){fallback('Bu soruyu yanıtlamak için internet araştırması gerekiyor. Kulüp bilgileri ve ilgili resmî kaynaklara buradan ulaşabilirsin.');return}
+   if(!available&&!leagueIntent(q)&&!fixtureIntent(q)){fallback('Bu soruyu yanıtlamak için internet araştırması gerekiyor. Kulüp bilgileri ve ilgili resmî kaynaklara buradan ulaşabilirsin.');return}
    submit.textContent='Araştırılıyor…';
    const r=await fetcher('/api/kayai',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:q}),cache:'no-store',signal:AbortSignal.timeout(26000)});const j=await r.json();
    if(!r.ok){
