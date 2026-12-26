@@ -76,3 +76,10 @@ test('shop banner preserves full portrait photos on desktop and mobile, without 
  assert.ok(!/\.magaza-banner-product\{[^}]*aspect-ratio:1(?:;|\})/.test(css));
  assert.ok(!/\.magaza-banner-product img\{[^}]*object-fit:cover/.test(css));
 });
+
+test('carousel shares fixed mobile height, places unclipped photo subjects behind foreground text',async()=>{
+ const fs=await import('node:fs'),css=fs.readFileSync(new URL('../public/style.css',import.meta.url),'utf8'),app=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
+ assert.match(css,/\.hero\.hero-carousel,\.hero\.hero-carousel\.magaza-collection\{height:clamp\(260px,70vw,320px\);min-height:clamp\(260px,70vw,320px\);max-height:clamp\(260px,70vw,320px\)/);
+ assert.match(css,/\[data-kit=yellow\] img\{clip-path:polygon\(/);assert.match(css,/\[data-kit=striped\] img\{clip-path:polygon\(/);
+ assert.match(css,/\.magaza-collection \.hero-content\{position:relative;z-index:3/);assert.match(app,/figure.dataset.kit/);
+});

@@ -1,24 +1,24 @@
-import {createStorefront} from './storefront.js?v=133';
-import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=133';
-import {clubInboxView,adminInboxView} from './club-inbox.js?v=133';
-import {mediaStudioView} from './media-studio.js?v=133';
-import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=133';
-import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=133';
-import {academyView} from './academy.js?v=133';
-import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=133';
-import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=133';
-import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=133';
-import {clubMemoryView,memoryModerationView} from './club-memory.js?v=133';
-import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=133';
-import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=133';
-import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=133';
-import {magazineCard,magazinePagesField} from './magazine-reader.js?v=133';
-import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=133';
-import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=133';
-import './notice-badge.js?v=133';
-import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=133';
-import {crestFor,canonicalTeamKey} from './team-crests.js?v=133';
-import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=133';
+import {createStorefront} from './storefront.js?v=134';
+import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=134';
+import {clubInboxView,adminInboxView} from './club-inbox.js?v=134';
+import {mediaStudioView} from './media-studio.js?v=134';
+import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=134';
+import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=134';
+import {academyView} from './academy.js?v=134';
+import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=134';
+import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=134';
+import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=134';
+import {clubMemoryView,memoryModerationView} from './club-memory.js?v=134';
+import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=134';
+import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=134';
+import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=134';
+import {magazineCard,magazinePagesField} from './magazine-reader.js?v=134';
+import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=134';
+import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=134';
+import './notice-badge.js?v=134';
+import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=134';
+import {crestFor,canonicalTeamKey} from './team-crests.js?v=134';
+import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=134';
 const incomingNotice=new URLSearchParams(location.search).get('notice');if(incomingNotice){const safe=/^[a-zA-Z0-9-]{1,128}$/.test(incomingNotice)&&incomingNotice!=='latest'?'/'+incomingNotice:'';history.replaceState(null,'','/#notifications'+safe);}
 async function straightenTff(image){
  if(!window.cv?.Mat){await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://docs.opencv.org/4.10.0/opencv.js';s.onload=resolve;s.onerror=reject;document.head.append(s)});if(window.cv?.then)window.cv=await window.cv;else if(!window.cv?.Mat)await new Promise((resolve,reject)=>{const start=Date.now();const timer=setInterval(()=>{if(window.cv?.Mat){clearInterval(timer);resolve()}else if(Date.now()-start>20000){clearInterval(timer);reject(Error('Belge düzeltme motoru yüklenemedi'))}},100)})}
@@ -130,7 +130,7 @@ function homeCarousel(){clearInterval(heroTimer);const design=currentAppearance(
  if(isMagaza){const heading=E('h1','magaza-banner-heading');const logo=E('img','magaza-banner-logo');logo.src='/media/magaza1956-logo.webp';logo.alt='Mağaza1956';heading.append(logo);
  content.replaceChildren(E('div','eyebrow','RESMÎ KULÜP MAĞAZASI'),heading,E('p','',s[2]),button(s[3],()=>go(s[4])));
  const products=(data.store||[]).filter(p=>['store-forma-sari-2026','store-forma-cubuklu-2026'].includes(p.id)&&validUrl(p.image));
- if(products.length){const gallery=E('div','magaza-banner-products',...products.map(p=>{const photo=E('img','');photo.src=p.image;photo.alt=p.title;return E('figure','magaza-banner-product',photo)}));hero.insertBefore(gallery,dots)}
+ if(products.length){const gallery=E('div','magaza-banner-products',...products.map(p=>{const photo=E('img','');photo.src=p.image;photo.alt=p.title;const figure=E('figure','magaza-banner-product',photo);figure.dataset.kit=p.id==='store-forma-sari-2026'?'yellow':'striped';return figure}));hero.insertBefore(gallery,dots)}
  }else content.replaceChildren(E('div','eyebrow','1956 · KAYALIOĞLUSPOR'),E('h1',s[4]==='tv'?'hero-tv-title':'',s[0],E('br'),s[1]),E('p','',s[2]),button(s[3],()=>go(s[4])));dots.replaceChildren(...slides.map((s,j)=>{const b=button('',()=>{show(j);restart()},'hero-dot'+(j===heroIndex?' selected':''));b.setAttribute('aria-label',s[3]);b.setAttribute('aria-pressed',String(j===heroIndex));return b}));}function restart(){clearInterval(heroTimer);heroTimer=setInterval(()=>{if(!hero.isConnected){clearInterval(heroTimer);return}if(document.visibilityState==='visible')show(heroIndex+1)},design.carouselSeconds*1000)}hero.append(content,dots);hero.addEventListener('touchstart',e=>{touchX=e.changedTouches[0].clientX},{passive:true});hero.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-touchX;if(Math.abs(dx)>45){show(heroIndex+(dx<0?1:-1));restart()}},{passive:true});show(heroIndex);restart();return hero}
 function smartMatchday(){const rows=publicMatches().map(m=>({...m,weatherForecast:readWeatherForecast(m.weatherForecast)})),m=selectMatchdayMatch(rows);const view=renderSmartMatchday({E,button,link,matches:rows,official:liveFeed.official,teamIdentity,openMatch,go});if(m&&calendarFixtures([m]).length)view.append(button('Maçı takvime ekle',()=>shareMatchCalendar([m],{toast}),'outline'));return view}
 function home(){
