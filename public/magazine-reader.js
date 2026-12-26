@@ -1,3 +1,4 @@
+import {loadPhotoSource,editPhoto,encodeEditedPhoto} from './photo-editor.js';
 // A published magazine contains metadata and an ordered list of page-image URLs.
 // The reader fetches only the page being viewed; uploads reuse the existing admin API.
 export const MAX_MAGAZINE_PAGES=32;
@@ -176,6 +177,7 @@ export function magazinePagesField(label,value,{api,document:doc=globalThis.docu
  const list=node(doc,'div','magazine-page-order');
  const file=node(doc,'input','');file.type='file';file.multiple=true;file.accept='image/jpeg,image/png,image/webp';
  const fileLabel=node(doc,'label','field','Onaylı JPG/PNG/WebP sayfaları seç (en fazla 32 sayfa)');fileLabel.append(file);
+ const adjust=node(doc,'input','');adjust.type='checkbox';const adjustLabel=node(doc,'label','photo-editor-checkbox');adjustLabel.append(adjust,node(doc,'span','','Sayfaları yüklemeden önce kırp / sığdır (isteğe bağlı)'));
  const status=node(doc,'p','meta');status.setAttribute('role','status');
  function refreshRows(){
   const rows=pageLines(input.value);list.replaceChildren();
@@ -200,13 +202,13 @@ export function magazinePagesField(label,value,{api,document:doc=globalThis.docu
   if(existing.length+files.length>MAX_MAGAZINE_PAGES){status.textContent='Bir dergide en fazla 32 sayfa olabilir.';file.value='';return}
   if(!confirmUpload?.('Yalnızca yayımlanması onaylanmış ve paylaşım hakkınız olan sayfaları yükleyin. Seçilen '+files.length+' sayfa görseli sunucuya yüklenecek. Devam edilsin mi?')){file.value='';return}
   const submit=file.form?.querySelector('button[type=submit]');
-  root.setAttribute('aria-busy','true');file.disabled=true;input.readOnly=true;if(submit)submit.disabled=true;
+  root.setAttribute('aria-busy','true');file.disabled=adjust.disabled=true;input.readOnly=true;if(submit)submit.disabled=true;
   // Disable editing while uploading (readOnly keeps named field in FormData).
   list.replaceChildren();let completed=0;
   try{
    for(const selected of files){
     status.textContent='Sayfa yükleniyor: '+(completed+1)+' / '+files.length;
-    const payload=await encodeFile(selected,{document:doc});
+    let payload;if(adjust.checked){const image=await loadPhotoSource(selected);const edited=await editPhoto(image,{document:doc,max:2000,title:'Dergi sayfası '+(completed+1)+' / '+files.length});if(!edited){status.textContent=completed+' sayfa hazır. Kalan sayfalar iptal edildi.';return}payload=encodeEditedPhoto(edited,{document:doc})}else payload=await encodeFile(selected,{document:doc});
     const result=await api('upload',payload);
     if(!/^[a-f0-9]{64}$/.test(result?.id||''))throw Error('Yükleme yanıtı doğrulanamadı.');
     const url=sanitizeMagazineUrl(origin+'/api/club?action=image&id='+result.id);
@@ -214,7 +216,7 @@ export function magazinePagesField(label,value,{api,document:doc=globalThis.docu
    }
    status.textContent=completed+' sayfa hazır. Sırayı kontrol edin; yayınla düğmesi dergiyi ziyaretçilere açar.';
   }catch(e){status.textContent=completed+' sayfa hazır. '+(e.message||'Yükleme başarısız.')+' Kalan dosyaları tekrar seçebilirsiniz.'}
-  finally{input.readOnly=false;file.disabled=false;file.value='';root.removeAttribute('aria-busy');if(submit)submit.disabled=false;refreshRows()}
+  finally{input.readOnly=false;file.disabled=adjust.disabled=false;file.value='';root.removeAttribute('aria-busy');if(submit)submit.disabled=false;refreshRows()}
  });
- root.append(info,inputLabel,fileLabel,status,list);refreshRows();return root;
+ root.append(info,inputLabel,fileLabel,adjustLabel,status,list);refreshRows();return root;
 }

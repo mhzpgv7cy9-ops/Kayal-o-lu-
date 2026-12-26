@@ -1,26 +1,27 @@
-import {createInstallTracker,installConsentCard,installStatsView} from './install-stats.js?v=140';
+import {loadPhotoSource,editPhoto,encodeEditedPhoto,photoDisplayFit} from './photo-editor.js';
+import {createInstallTracker,installConsentCard,installStatsView} from './install-stats.js?v=141';
 const installTracker=createInstallTracker();
-import {createStorefront} from './storefront.js?v=140';
-import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=140';
-import {clubInboxView,adminInboxView} from './club-inbox.js?v=140';
-import {mediaStudioView} from './media-studio.js?v=140';
-import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=140';
-import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=140';
-import {academyView} from './academy.js?v=140';
-import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=140';
-import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=140';
-import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=140';
-import {clubMemoryView,memoryModerationView} from './club-memory.js?v=140';
-import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=140';
-import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=140';
-import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=140';
-import {magazineCard,magazinePagesField} from './magazine-reader.js?v=140';
-import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=140';
-import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=140';
-import './notice-badge.js?v=140';
-import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=140';
-import {crestFor,canonicalTeamKey} from './team-crests.js?v=140';
-import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=140';
+import {createStorefront} from './storefront.js?v=141';
+import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=141';
+import {clubInboxView,adminInboxView} from './club-inbox.js?v=141';
+import {mediaStudioView} from './media-studio.js?v=141';
+import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=141';
+import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=141';
+import {academyView} from './academy.js?v=141';
+import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=141';
+import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=141';
+import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=141';
+import {clubMemoryView,memoryModerationView} from './club-memory.js?v=141';
+import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=141';
+import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=141';
+import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=141';
+import {magazineCard,magazinePagesField} from './magazine-reader.js?v=141';
+import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=141';
+import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=141';
+import './notice-badge.js?v=141';
+import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=141';
+import {crestFor,canonicalTeamKey} from './team-crests.js?v=141';
+import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=141';
 const incomingNotice=new URLSearchParams(location.search).get('notice');if(incomingNotice){const safe=/^[a-zA-Z0-9-]{1,128}$/.test(incomingNotice)&&incomingNotice!=='latest'?'/'+incomingNotice:'';history.replaceState(null,'','/#notifications'+safe);}
 async function straightenTff(image){
  if(!window.cv?.Mat){await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://docs.opencv.org/4.10.0/opencv.js';s.onload=resolve;s.onerror=reject;document.head.append(s)});if(window.cv?.then)window.cv=await window.cv;else if(!window.cv?.Mat)await new Promise((resolve,reject)=>{const start=Date.now();const timer=setInterval(()=>{if(window.cv?.Mat){clearInterval(timer);resolve()}else if(Date.now()-start>20000){clearInterval(timer);reject(Error('Belge düzeltme motoru yüklenemedi'))}},100)})}
@@ -128,7 +129,7 @@ function publicMatches(){return officialMatchRows(mergeFixtures(data.matches,ini
 function openMatch(id){matchFilter='all';if(location.hash!==matchHash(id))history.pushState(null,'',matchHash(id));notificationRoute();refresh()}
 
 let heroIndex=0,heroTimer;
-function homeCarousel(){clearInterval(heroTimer);const design=currentAppearance(),slides=design.banners.map(b=>[b.title,b.subtitle,b.description,b.button,b.target,b.image]);const hero=E('div','hero hero-carousel');const content=E('div','hero-content');const dots=E('div','hero-dots');let touchX=0;function show(i){heroIndex=(i+slides.length)%slides.length;const s=slides[heroIndex];hero.dataset.slide=s[4];hero.querySelector('.hero-banner-image')?.remove();hero.querySelector('.magaza-banner-products')?.remove();hero.classList.toggle('magaza-collection',s[4]==='store'&&!s[5]);hero.classList.toggle('has-banner-image',Boolean(s[5]));if(s[5]){const backdrop=E('img','hero-banner-image');backdrop.src=s[5];backdrop.alt='';backdrop.onerror=()=>{if(backdrop.isConnected){backdrop.remove();hero.classList.remove('has-banner-image')}};hero.prepend(backdrop)}content.classList.remove('hero-enter');void content.offsetWidth;content.classList.add('hero-enter');const isMagaza=s[4]==='store'&&!s[5];
+function homeCarousel(){clearInterval(heroTimer);const design=currentAppearance(),slides=design.banners.map(b=>[b.title,b.subtitle,b.description,b.button,b.target,b.image]);const hero=E('div','hero hero-carousel');const content=E('div','hero-content');const dots=E('div','hero-dots');let touchX=0;function show(i){heroIndex=(i+slides.length)%slides.length;const s=slides[heroIndex];hero.dataset.slide=s[4];hero.querySelector('.hero-banner-image')?.remove();hero.querySelector('.magaza-banner-products')?.remove();hero.classList.toggle('magaza-collection',s[4]==='store'&&!s[5]);hero.classList.toggle('has-banner-image',Boolean(s[5]));if(s[5]){const backdrop=E('img','hero-banner-image');backdrop.src=s[5];backdrop.style.objectFit=photoDisplayFit(s[5]);backdrop.alt='';backdrop.onerror=()=>{if(backdrop.isConnected){backdrop.remove();hero.classList.remove('has-banner-image')}};hero.prepend(backdrop)}content.classList.remove('hero-enter');void content.offsetWidth;content.classList.add('hero-enter');const isMagaza=s[4]==='store'&&!s[5];
  if(isMagaza){const heading=E('h1','magaza-banner-heading');const logo=E('img','magaza-banner-logo');logo.src='/media/magaza1956-banner-logo.webp';logo.alt='Mağaza1956';heading.append(logo);
  content.replaceChildren(E('div','eyebrow','RESMÎ KULÜP MAĞAZASI'),heading,E('p','',s[2]),button(s[3],()=>go(s[4])));
  const products=(data.store||[]).filter(p=>['store-forma-sari-2026','store-forma-cubuklu-2026'].includes(p.id)&&validUrl(p.image));
@@ -152,7 +153,7 @@ function standings(){return [heading('Puan durumu','Manisa 1. Amatör Lig · Akh
 function currentRoster(){return rosterProfiles(data.players,data.matches)}
 function playerPortrait(r){
  if(!r.photo)return E('div','player-placeholder',r.number||'KS');
- const portrait=E('img',r.photo.scan?'player-scan':'');portrait.src=r.photo.src;portrait.alt=r.name;portrait.loading='lazy';portrait.addEventListener('error',()=>portrait.replaceWith(E('div','player-placeholder','KS')));return portrait
+ const portrait=E('img',r.photo.scan?'player-scan':'');portrait.src=r.photo.src;if(photoDisplayFit(r.photo.src)==='contain')portrait.style.objectFit='contain';portrait.alt=r.name;portrait.loading='lazy';portrait.addEventListener('error',()=>portrait.replaceWith(E('div','player-placeholder','KS')));return portrait
 }
 function profileStat(label,value){return E('div','profile-stat',E('strong','',value==null?'—':'≥ '+value),E('small','',label))}
 function profileCard(r){
@@ -193,15 +194,18 @@ function field(k,label,type='text',required=false,value=''){if(k==='weatherForec
  input.name=k;input.required=!!required;
  if(k==='audio'){const file=E('input','');file.type='file';file.accept='';const status=E('span','meta','');file.addEventListener('change',async()=>{const selected=file.files[0];if(!selected)return;const submit=file.form?.querySelector('button[type=submit]');if(submit)submit.disabled=true;file.disabled=true;try{if(selected.size>10000000)throw Error('Ses dosyası en fazla 10 MB olabilir.');status.textContent='Yükleniyor…';const base64=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(String(reader.result).split(',')[1]);reader.onerror=reject;reader.readAsDataURL(selected)});const id=crypto.randomUUID(),total=Math.ceil(base64.length/480000);for(let index=0;index<total;index++){status.textContent='Yükleniyor… '+Math.round(index/total*100)+'%';await api('uploadAudioPart',{id,index,total,base64:base64.slice(index*480000,(index+1)*480000)})}const result=await api('finishAudio',{id,total});input.value=location.origin+'/api/club?action=audio&id='+result.id;status.textContent='Ses dosyası yüklendi. Yayınla düğmesine basın.'}catch(e){status.textContent=e.message||'Yükleme başarısız.'}finally{file.disabled=false;if(submit)submit.disabled=false;file.value=''}});return E('div','field',E('label','field',label,input),E('label','field','Dosyalar’dan ses dosyası seç (MP3, M4A, WAV, AAC, OGG – 10 MB)',file),status)}
  if(k==='image'){
-  const file=E('input','');file.type='file';file.accept='image/*';const status=E('span','meta','');const preview=img(value,'Görsel önizleme')||E('img','');preview.alt='Görsel önizleme';preview.hidden=!value;preview.width=120;
-  file.addEventListener('change',async()=>{const selected=file.files[0];if(!selected)return;const submit=file.form?.querySelector('button[type=submit]');if(submit)submit.disabled=true;file.disabled=true;status.textContent='Yükleniyor…';try{
-   if(selected.size>15000000)throw Error('En fazla 15 MB dosya seçin.');
-   const objectUrl=URL.createObjectURL(selected);const bitmap=new Image();try{await new Promise((resolve,reject)=>{bitmap.onload=resolve;bitmap.onerror=()=>reject(Error('Fotoğraf açılamadı. JPG, PNG veya WebP seçin.'));bitmap.src=objectUrl});}catch(e){URL.revokeObjectURL(objectUrl);throw e}const canvas=document.createElement('canvas');const scale=Math.min(1,1600/Math.max(bitmap.naturalWidth,bitmap.naturalHeight));canvas.width=Math.max(1,Math.round(bitmap.naturalWidth*scale));canvas.height=Math.max(1,Math.round(bitmap.naturalHeight*scale));canvas.getContext('2d').drawImage(bitmap,0,0,canvas.width,canvas.height);URL.revokeObjectURL(objectUrl);
-   let encoded=canvas.toDataURL('image/webp',0.88);if(encoded.length>1300000)encoded=canvas.toDataURL('image/webp',0.65);if(encoded.length>1300000)throw Error('Görsel çok büyük; daha küçük bir dosya seçin.');
-   const [header,base64]=encoded.split(',');const type=header.slice(5).split(';')[0];const result=await api('upload',{type,base64});input.value=location.origin+'/api/club?action=image&id='+result.id;preview.src=input.value;preview.hidden=false;status.textContent='Yeni görsel hazır. Değişiklikleri yayınla düğmesine basın.';
-  }catch(e){status.textContent=e.message}finally{file.disabled=false;if(submit)submit.disabled=false;file.value=''}});
-  return E('div','field',E('label','field',label,input),E('label','field','Galeriden / fotoğraflardan görsel seç',file),status,preview)
+  const file=E('input','');file.type='file';file.accept='image/*';const status=E('span','meta','');status.setAttribute('role','status');const preview=E('img','photo-editor-upload-preview');preview.alt='Görsel önizleme';preview.hidden=!value;if(value&&validUrl(value))preview.src=value;
+  const existing=button('Mevcut fotoğrafı düzenle',()=>prepare(input.value),'outline');existing.disabled=!value;
+  input.addEventListener('input',()=>{existing.disabled=!input.value;preview.hidden=!validUrl(input.value);if(!preview.hidden)preview.src=input.value});
+  let busy=false;
+  async function prepare(source){if(!source||busy)return;busy=true;const submit=file.form?.querySelector('button[type=submit]');if(submit)submit.disabled=true;file.disabled=existing.disabled=true;input.readOnly=true;status.textContent='Fotoğraf açılıyor…';
+   try{const bitmap=await loadPhotoSource(source);const canvas=await editPhoto(bitmap);if(!canvas){status.textContent='Düzenleme iptal edildi; önceki görsel değişmedi.';return}status.textContent='Yükleniyor…';const payload=encodeEditedPhoto(canvas);const result=await api('upload',payload);if(!/^[a-f0-9]{64}$/.test(result?.id||''))throw Error('Yükleme doğrulanamadı.');input.value=location.origin+'/api/club?action=image&id='+result.id+(canvas.dataset.displayFit==='contain'?'&fit=contain':'');preview.src=input.value;preview.hidden=false;status.textContent='Yeni görsel hazır. Değişiklikleri yayınla düğmesine basın.'}
+   catch(e){status.textContent=e.message||'Fotoğraf düzenlenemedi.'}finally{busy=false;file.disabled=false;existing.disabled=!input.value;input.readOnly=false;if(submit)submit.disabled=false;file.value=''}
+  }
+  file.addEventListener('change',()=>prepare(file.files?.[0]));
+  return E('div','field',E('label','field',label,input),E('label','field','Galeriden / fotoğraflardan görsel seç',file),existing,status,preview)
  }
+
  return E('label','field',label,input)}
 function submitForm(fields,fn,label='Kaydet'){const f=E('form','form',fields);const b=E('button','',label);b.type='submit';f.append(b);f.addEventListener('submit',async e=>{e.preventDefault();b.disabled=true;try{await fn(Object.fromEntries(new FormData(f)))}catch(err){toast(err.message)}finally{b.disabled=false}});return f}
 async function saveContent(next){const r=await api('save',{data:next});data=r.data;try{localStorage.setItem('ks-public-v1',JSON.stringify(data))}catch{}toast('İçerik kaydedildi ve yayınlandı.');editId=null;render()}

@@ -1,3 +1,4 @@
+import {editPhoto} from './photo-editor.js';
 // Admin-only, local graphics export. No server calls, uploads, match changes or social posting.
 export const STUDIO_FORMATS=Object.freeze({'4:5':[1080,1350],'16:9':[1920,1080],'9:16':[1080,1920]});
 export const STUDIO_TYPES=Object.freeze({prematch:'MAÇA DOĞRU',matchday:'MAÇ GÜNÜ',lineup:'İLK 11',half:'İLK YARI SONU',final:'MAÇ SONU',goal:'GOL!'});
@@ -283,8 +284,9 @@ export function mediaStudioView({document:doc=globalThis.document,matches=[],cre
  const lineup=n(doc,'textarea','');lineup.name='lineup';lineup.rows=11;lineup.maxLength=4000;lineup.placeholder='Her satırda bir oyuncu: forma numarası, ad soyad';const lineupField=field(doc,'İlk 11 (kulüp kadrosu, her satırda bir isim)',lineup);
  const substitutes=n(doc,'textarea','');substitutes.name='substitutes';substitutes.rows=9;substitutes.maxLength=4000;substitutes.placeholder='Her satırda bir yedek futbolcu';const benchField=field(doc,'Yedek oyuncular (her satırda bir isim)',substitutes);
  const goalFields=n(doc,'div','media-goal-fields'),side=n(doc,'select',''),player=n(doc,'input',''),minute=n(doc,'input','');side.name='goalSide';player.name='goalPlayer';minute.name='goalMinute';player.maxLength=100;minute.maxLength=8;minute.placeholder='Örn. 45+2';goalFields.append(field(doc,'Golü atan takım',side),field(doc,'Golü atan oyuncu',player),field(doc,'Gol dakikası',minute));
- const file=n(doc,'input','');file.type='file';file.accept='image/jpeg,image/png,image/webp,image/avif,image/heic,image/heif';const fileStatus=n(doc,'p','meta','Fotoğraf isteğe bağlıdır; dosya sunucuya gitmez. Fotoğraftaki yüzler değiştirilmez, görüntü kırpılmaz.');const fileField=field(doc,'Kendi fotoğrafını seç (isteğe bağlı)',file);
- const removePhoto=btn(doc,'Fotoğrafı kaldır',()=>{++fileToken;photo=null;file.value='';fileStatus.textContent='Fotoğraf kaldırıldı.';void update()});const actions=n(doc,'div','form-actions media-studio-actions');let currentBlob=null,currentSpec=null,photo=null,fileToken=0,generation=0;
+ const file=n(doc,'input','');file.type='file';file.accept='image/jpeg,image/png,image/webp,image/avif,image/heic,image/heif';const fileStatus=n(doc,'p','meta','Fotoğraf isteğe bağlıdır; dosya sunucuya gitmez. Fotoğrafı isteğe bağlı kırpabilir veya çerçeveye sığdırabilirsin; yüzler değiştirilmez.');const fileField=field(doc,'Kendi fotoğrafını seç (isteğe bağlı)',file);
+ const removePhoto=btn(doc,'Fotoğrafı kaldır',()=>{++fileToken;photo=originalPhoto=null;edit.disabled=true;file.value='';fileStatus.textContent='Fotoğraf kaldırıldı.';void update()});const actions=n(doc,'div','form-actions media-studio-actions');let currentBlob=null,currentSpec=null,photo=null,originalPhoto=null,fileToken=0,generation=0;
+ const edit=btn(doc,'Fotoğrafı kırp / sığdır',async()=>{if(!originalPhoto)return;try{const selected=await editPhoto(originalPhoto,{document:doc,max:1600});if(selected){photo=selected;fileStatus.textContent='Fotoğraf düzenlendi; cihazda kalır.';void update()}}catch(e){fileStatus.textContent=e.message||'Fotoğraf düzenlenemedi.'}});edit.disabled=true;
  const preview=btn(doc,'Önizlemeyi yenile',()=>update()),download=btn(doc,'PNG indir',()=>{if(!currentBlob||!currentSpec)return;downloadBlob(doc,currentBlob,exportName(currentSpec),urlApi)},''),share=btn(doc,'Paylaş / Fotoğraflara kaydet',async()=>{
   if(!currentBlob||!currentSpec)return;
   try{
@@ -294,7 +296,7 @@ export function mediaStudioView({document:doc=globalThis.document,matches=[],cre
   }catch(e){if(e?.name!=='AbortError')toast('Paylaşım açılamadı; PNG indir düğmesini kullanın.')}
  },'outline');
  actions.append(preview,download,share);download.disabled=share.disabled=true;
- controls.append(scoreFields,scopeField,lineupField,benchField,goalFields,fileField,fileStatus,removePhoto,actions);
+ controls.append(scoreFields,scopeField,lineupField,benchField,goalFields,fileField,fileStatus,edit,removePhoto,actions);
  const notice=n(doc,'div','media-studio-status');notice.setAttribute('role','status');
  const canvas=n(doc,'canvas','media-studio-canvas');canvas.setAttribute('aria-label','PNG önizlemesi');const previewBox=n(doc,'section','card media-studio-preview');previewBox.append(notice,canvas);root.append(controls,previewBox);
  const cache=new Map();
@@ -325,7 +327,7 @@ export function mediaStudioView({document:doc=globalThis.document,matches=[],cre
    if(spec.kind==='lineup'&&spec.lineupScope==='full'&&photo)notice.textContent+=' Tam kadroda tüm isimlerin okunması için fotoğraf kullanılmadı. Fotoğraflı ayrı İlk 11 veya Yedekler görseli seçebilirsin.';
   }catch(e){if(g===generation){notice.textContent=e?.message||'Önizleme oluşturulamadı.';notice.className='media-studio-status media-draft'}}
  }
- file.addEventListener('change',async()=>{const f=file.files?.[0];if(!f)return;const token=++fileToken;++generation;currentBlob=currentSpec=null;download.disabled=share.disabled=true;fileStatus.textContent='Fotoğraf açılıyor…';try{const i=await loadPhotoFile(f,{urlApi,ImageClass});if(token!==fileToken)return;photo=i;fileStatus.textContent='Fotoğraf hazır; yalnızca yerel önizlemede kullanılıyor.';void update()}catch(e){if(token===fileToken){photo=null;fileStatus.textContent=e?.message||'Fotoğraf okunamadı.';void update()}}});
+ file.addEventListener('change',async()=>{const f=file.files?.[0];if(!f)return;const token=++fileToken;++generation;currentBlob=currentSpec=null;download.disabled=share.disabled=true;fileStatus.textContent='Fotoğraf açılıyor…';try{const i=await loadPhotoFile(f,{urlApi,ImageClass});if(token!==fileToken)return;photo=originalPhoto=i;edit.disabled=false;fileStatus.textContent='Fotoğraf hazır; yalnızca yerel önizlemede kullanılıyor.';void update()}catch(e){if(token===fileToken){photo=originalPhoto=null;edit.disabled=true;fileStatus.textContent=e?.message||'Fotoğraf okunamadı.';void update()}}});
  for(const e of [match,kind])e.addEventListener('change',()=>{syncFields();void update()});
  format.addEventListener('change',()=>{void update()});
  scope.addEventListener('change',()=>{lineupField.hidden=scope.value==='bench';benchField.hidden=scope.value==='first';void update()});

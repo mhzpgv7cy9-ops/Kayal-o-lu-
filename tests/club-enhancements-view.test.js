@@ -1,3 +1,4 @@
+import {photoDisplayFit} from '../public/photo-editor.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -13,7 +14,7 @@ class El{
  find(predicate){return predicate(this)?this:this.children.flatMap(c=>c instanceof El?[c.find(predicate)]:[]).find(Boolean)}
 }
 test('real player view displays 25 players, actual Fırat and coach images and unknown stat marker',()=>{
- const E=(...x)=>new El(...x),ctx={data:{players:[],matches:[]},rosterProfiles,playerProfileSource,E,dateText:x=>x,link:(label,url)=>E('a','',label,url),heading:(...x)=>E('heading','',...x),section:(...x)=>E('section','',...x),grid:(rows,fn)=>E('grid','',rows.map(fn))};
+ const E=(...x)=>new El(...x),ctx={data:{players:[],matches:[]},rosterProfiles,playerProfileSource,photoDisplayFit,E,dateText:x=>x,link:(label,url)=>E('a','',label,url),heading:(...x)=>E('heading','',...x),section:(...x)=>E('section','',...x),grid:(rows,fn)=>E('grid','',rows.map(fn))};
  runInNewContext(app.slice(app.indexOf('function currentRoster(){'),app.indexOf('const TV_CHANNEL=')),ctx);
  const view=E('main','',ctx.players());
  assert.match(view.text,/25 futbolcu/);assert.match(view.text,/Fırat Aydan/);assert.match(view.text,/Deniz Kerem Kaçar/);assert.match(view.text,/≥ 2/);assert.match(view.text,/—/);
