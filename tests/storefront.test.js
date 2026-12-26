@@ -62,3 +62,9 @@ test('mobile nav replaces only the News shortcut, preserving the News menu and a
  assert.match(app,/b.setAttribute\('aria-label','Mağaza1956'\)/);
  const sw=fs.readFileSync(new URL('../public/sw.js',import.meta.url),'utf8');assert.match(sw,/magaza1956-nav-logo.webp/);
 });
+
+test('bottom shortcuts use home icon, larger ball and original TV logo while keeping routes and labels',async()=>{
+ const fs=await import('node:fs'),app=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8'),css=fs.readFileSync(new URL('../public/style.css',import.meta.url),'utf8'),sw=fs.readFileSync(new URL('../public/sw.js',import.meta.url),'utf8');
+ assert.match(app,/bottom-home-icon/);assert.match(app,/bottom-ball-icon/);assert.match(app,/bottom-tv-logo/);assert.match(app,/logo.src='\/media\/ks-tv-nav-logo.webp'/);
+ assert.match(css,/bottom-ball-icon\{[^}]*font-size:26px/);assert.match(sw,/ks-tv-nav-logo.webp/);assert.ok(fs.existsSync(new URL('../public/media/ks-tv-nav-logo.webp',import.meta.url)));
+});

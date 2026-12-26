@@ -1,24 +1,24 @@
-import {createStorefront} from './storefront.js?v=130';
-import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=130';
-import {clubInboxView,adminInboxView} from './club-inbox.js?v=130';
-import {mediaStudioView} from './media-studio.js?v=130';
-import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=130';
-import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=130';
-import {academyView} from './academy.js?v=130';
-import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=130';
-import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=130';
-import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=130';
-import {clubMemoryView,memoryModerationView} from './club-memory.js?v=130';
-import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=130';
-import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=130';
-import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=130';
-import {magazineCard,magazinePagesField} from './magazine-reader.js?v=130';
-import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=130';
-import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=130';
-import './notice-badge.js?v=130';
-import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=130';
-import {crestFor,canonicalTeamKey} from './team-crests.js?v=130';
-import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=130';
+import {createStorefront} from './storefront.js?v=131';
+import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=131';
+import {clubInboxView,adminInboxView} from './club-inbox.js?v=131';
+import {mediaStudioView} from './media-studio.js?v=131';
+import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=131';
+import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=131';
+import {academyView} from './academy.js?v=131';
+import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=131';
+import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=131';
+import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=131';
+import {clubMemoryView,memoryModerationView} from './club-memory.js?v=131';
+import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=131';
+import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=131';
+import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=131';
+import {magazineCard,magazinePagesField} from './magazine-reader.js?v=131';
+import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=131';
+import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=131';
+import './notice-badge.js?v=131';
+import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=131';
+import {crestFor,canonicalTeamKey} from './team-crests.js?v=131';
+import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=131';
 const incomingNotice=new URLSearchParams(location.search).get('notice');if(incomingNotice){const safe=/^[a-zA-Z0-9-]{1,128}$/.test(incomingNotice)&&incomingNotice!=='latest'?'/'+incomingNotice:'';history.replaceState(null,'','/#notifications'+safe);}
 async function straightenTff(image){
  if(!window.cv?.Mat){await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://docs.opencv.org/4.10.0/opencv.js';s.onload=resolve;s.onerror=reject;document.head.append(s)});if(window.cv?.then)window.cv=await window.cv;else if(!window.cv?.Mat)await new Promise((resolve,reject)=>{const start=Date.now();const timer=setInterval(()=>{if(window.cv?.Mat){clearInterval(timer);resolve()}else if(Date.now()-start>20000){clearInterval(timer);reject(Error('Belge düzeltme motoru yüklenemedi'))}},100)})}
@@ -72,7 +72,7 @@ async function syncNoticeBadge(action){
  if(document.visibilityState!=='visible')return;
  try{unreadNotices=await globalThis.KSNoticeBadge.update(action);paintNoticeBadge();if(document.visibilityState==='visible')await globalThis.KSNoticeBadge.native(unreadNotices)}catch{}
 }
-function nav(){const ordered=currentAppearance().menuOrder.map(id=>menu.find(m=>m[0]===id)).filter(Boolean);for(const [selector,items] of [['#nav',ordered],['#bottom',['home','matches','store','tv'].map(id=>menu.find(m=>m[0]===id)).filter(Boolean)]]){const n=$(selector);const theme=selector==='#nav'?document.getElementById('theme-toggle'):null;n.replaceChildren(...items.map(([k,i,t])=>{const b=button('',()=>go(k),page===k?'active':'');if(selector==='#bottom'&&k==='store'){b.classList.add('bottom-magaza-tab');const brand=E('img','bottom-magaza-logo');brand.src='/media/magaza1956-nav-logo.webp';brand.alt='Mağaza1956';b.setAttribute('aria-label','Mağaza1956');b.append(brand)}else b.append(E('span','navicon',i),E('span','',t));if(k==='notifications'){const badge=E('span','menu-notice-count');badge.id='menu-notice-count';badge.hidden=true;b.append(badge)}if(k==='messages'){const badge=E('span','menu-notice-count');badge.id='menu-inbox-count';badge.hidden=true;b.append(badge)}if(page===k)b.setAttribute('aria-current','page');return b}));if(theme){const first=n.firstElementChild;const row=E('div','nav-home-row');first.replaceWith(row);row.append(first,theme)}}paintNoticeBadge();paintInboxBadge()}
+function nav(){const ordered=currentAppearance().menuOrder.map(id=>menu.find(m=>m[0]===id)).filter(Boolean);for(const [selector,items] of [['#nav',ordered],['#bottom',['home','matches','store','tv'].map(id=>menu.find(m=>m[0]===id)).filter(Boolean)]]){const n=$(selector);const theme=selector==='#nav'?document.getElementById('theme-toggle'):null;n.replaceChildren(...items.map(([k,i,t])=>{const b=button('',()=>go(k),page===k?'active':'');if(selector==='#bottom'&&k==='store'){b.classList.add('bottom-magaza-tab');const brand=E('img','bottom-magaza-logo');brand.src='/media/magaza1956-nav-logo.webp';brand.alt='Mağaza1956';b.setAttribute('aria-label','Mağaza1956');b.append(brand)}else if(selector==='#bottom'&&k==='tv'){b.classList.add('bottom-tv-tab');const logo=E('img','bottom-tv-logo');logo.src='/media/ks-tv-nav-logo.webp';logo.alt='';b.append(logo,E('span','bottom-tab-label',t));b.setAttribute('aria-label',t)}else if(selector==='#bottom'&&k==='home'){b.classList.add('bottom-home-tab');const icon=document.createElementNS('http://www.w3.org/2000/svg','svg');icon.setAttribute('viewBox','0 0 24 24');icon.setAttribute('class','bottom-home-icon');icon.setAttribute('aria-hidden','true');const path=document.createElementNS('http://www.w3.org/2000/svg','path');path.setAttribute('d','M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z');path.setAttribute('fill','none');path.setAttribute('stroke','currentColor');path.setAttribute('stroke-width','1.8');path.setAttribute('stroke-linejoin','round');icon.append(path);b.append(icon,E('span','bottom-tab-label',t));b.setAttribute('aria-label',t)}else if(selector==='#bottom'&&k==='matches'){b.classList.add('bottom-match-tab');const ball=E('span','navicon bottom-ball-icon',i);ball.setAttribute('aria-hidden','true');b.append(ball,E('span','bottom-tab-label',t));b.setAttribute('aria-label',t)}else b.append(E('span','navicon',i),E('span','',t));if(k==='notifications'){const badge=E('span','menu-notice-count');badge.id='menu-notice-count';badge.hidden=true;b.append(badge)}if(k==='messages'){const badge=E('span','menu-notice-count');badge.id='menu-inbox-count';badge.hidden=true;b.append(badge)}if(page===k)b.setAttribute('aria-current','page');return b}));if(theme){const first=n.firstElementChild;const row=E('div','nav-home-row');first.replaceWith(row);row.append(first,theme)}}paintNoticeBadge();paintInboxBadge()}
 function go(p){if(p==='kayai'){openKayai();return}closeKayai();if(['membership','polls','archive','travel','messages'].includes(p)&&!fanLoaded)loadFan();if(!menu.some(x=>x[0]===p))p='home';page=p;$('#sidebar').classList.remove('open');$('#menu').setAttribute('aria-expanded','false');if(location.hash!=='#'+p)history.pushState(null,'','#'+p);render();window.scrollTo(0,0);if(['home','matches','standings','admin'].includes(p))refresh()}
 function notificationRoute(){closeKayai();const directKayai=location.hash==='#kayai';if(directKayai)history.replaceState(null,'','#home');const stamp=parseStamp(location.hash);if(stamp)rememberPendingStamp(stamp);page=location.hash.slice(1).split('/')[0]||'home';if(!menu.some(x=>x[0]===page))page='home';if(page==='matches')matchFilter='all';if(['membership','polls','archive','travel','messages'].includes(page)&&!fanLoaded)loadFan();render();if(directKayai)openKayai()}window.addEventListener('popstate',notificationRoute);window.addEventListener('hashchange',notificationRoute);
 // Resume an OS notification tap even if iOS wakes an existing tab without

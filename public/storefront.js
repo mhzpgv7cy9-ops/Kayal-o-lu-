@@ -1,4 +1,4 @@
-import {normalizeSizes,productPrice,formatPrice,orderLines} from './store-core.js?v=130';
+import {normalizeSizes,productPrice,formatPrice,orderLines} from './store-core.js?v=131';
 export function createStorefront({E,button,link,photo,submitOrder,onPayment,notify=()=>{},getProducts,isOnline=()=>true,onPending=()=>{}}){
  const cart=new Map();let category='',query='',sort='featured',busy=false;
  const rows=()=>getProducts()||[];

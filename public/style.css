@@ -207,3 +207,11 @@ table .team-crest{width:25px;height:25px;flex-basis:25px}
 #bottom button.bottom-magaza-tab{justify-content:center;min-width:0;min-height:48px;padding:4px 3px}
 #bottom .bottom-magaza-logo{display:block;width:100%;max-width:108px;height:auto;max-height:38px;object-fit:contain;aspect-ratio:auto;background:#fff;border-radius:5px;padding:2px}
 #bottom button.bottom-magaza-tab.active{background:color-mix(in srgb,var(--red) 12%,transparent);box-shadow:inset 0 -2px 0 var(--red)}
+
+/* Mobile shortcuts: a real house, a larger ball and the official TV mark. */
+#bottom button.bottom-home-tab,#bottom button.bottom-match-tab,#bottom button.bottom-tv-tab{min-width:0;justify-content:center;gap:3px;padding:4px 2px}
+#bottom .bottom-home-icon{display:block;width:25px;height:28px;flex-shrink:0}
+#bottom .bottom-ball-icon{display:grid;place-items:center;font-size:26px;line-height:1;width:30px;height:28px;flex-shrink:0}
+#bottom .bottom-tv-logo{display:block;width:29px;height:29px;object-fit:contain;border-radius:50%;flex-shrink:0}
+#bottom .bottom-tab-label{line-height:1.1;text-align:center;max-width:100%;overflow-wrap:normal}
+#bottom .bottom-tv-tab .bottom-tab-label{font-size:clamp(9px,2.55vw,11px)}
