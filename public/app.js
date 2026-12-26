@@ -1,24 +1,24 @@
-import {createStorefront} from './storefront.js?v=137';
-import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=137';
-import {clubInboxView,adminInboxView} from './club-inbox.js?v=137';
-import {mediaStudioView} from './media-studio.js?v=137';
-import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=137';
-import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=137';
-import {academyView} from './academy.js?v=137';
-import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=137';
-import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=137';
-import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=137';
-import {clubMemoryView,memoryModerationView} from './club-memory.js?v=137';
-import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=137';
-import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=137';
-import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=137';
-import {magazineCard,magazinePagesField} from './magazine-reader.js?v=137';
-import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=137';
-import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=137';
-import './notice-badge.js?v=137';
-import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=137';
-import {crestFor,canonicalTeamKey} from './team-crests.js?v=137';
-import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=137';
+import {createStorefront} from './storefront.js?v=138';
+import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=138';
+import {clubInboxView,adminInboxView} from './club-inbox.js?v=138';
+import {mediaStudioView} from './media-studio.js?v=138';
+import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=138';
+import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=138';
+import {academyView} from './academy.js?v=138';
+import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=138';
+import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=138';
+import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=138';
+import {clubMemoryView,memoryModerationView} from './club-memory.js?v=138';
+import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=138';
+import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=138';
+import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=138';
+import {magazineCard,magazinePagesField} from './magazine-reader.js?v=138';
+import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=138';
+import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=138';
+import './notice-badge.js?v=138';
+import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=138';
+import {crestFor,canonicalTeamKey} from './team-crests.js?v=138';
+import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=138';
 const incomingNotice=new URLSearchParams(location.search).get('notice');if(incomingNotice){const safe=/^[a-zA-Z0-9-]{1,128}$/.test(incomingNotice)&&incomingNotice!=='latest'?'/'+incomingNotice:'';history.replaceState(null,'','/#notifications'+safe);}
 async function straightenTff(image){
  if(!window.cv?.Mat){await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://docs.opencv.org/4.10.0/opencv.js';s.onload=resolve;s.onerror=reject;document.head.append(s)});if(window.cv?.then)window.cv=await window.cv;else if(!window.cv?.Mat)await new Promise((resolve,reject)=>{const start=Date.now();const timer=setInterval(()=>{if(window.cv?.Mat){clearInterval(timer);resolve()}else if(Date.now()-start>20000){clearInterval(timer);reject(Error('Belge düzeltme motoru yüklenemedi'))}},100)})}
@@ -361,7 +361,7 @@ window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installProm
 window.addEventListener('appinstalled',()=>{installPrompt=null;$('#install').hidden=true;toast('Uygulama yüklendi.')});
 window.addEventListener('online',refresh);window.addEventListener('offline',()=>{offline=true;$('#connection').textContent=' · Çevrimdışı';});
 notificationRoute();syncNoticeBadge();recoverNoticeOnWake();
-(async()=>{await refresh();if(configured)try{admin=(await api('session')).authenticated}catch{}if(page==='admin')render()})();
+(async()=>{try{await refresh()}finally{window.KSSplash?.finish()}if(configured)try{admin=(await api('session')).authenticated}catch{}if(page==='admin')render()})();
 let lastAutoRefresh=0;
 function liveRefresh(force=false){if(document.visibilityState!=='visible'||!navigator.onLine)return;const urgent=['home','matches'].includes(page)&&activeWindow(publicMatches());if(force!==true&&Date.now()-lastAutoRefresh<(urgent?15000:120000))return;lastAutoRefresh=Date.now();if(page==='notifications'){document.getElementById('notification-refresh')?.click();return}if(page!=='admin')refresh()}
 setInterval(liveRefresh,15000);setInterval(drainNoticeOpen,15000);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){recoverNoticeOnWake();syncNoticeBadge();liveRefresh(true);navigator.serviceWorker?.getRegistration().then(r=>r?.update()).catch(()=>{})}});window.addEventListener('pageshow',()=>{recoverNoticeOnWake();syncNoticeBadge();liveRefresh()});window.addEventListener('focus',recoverNoticeOnWake);navigator.serviceWorker?.addEventListener('message',e=>{if(e.data?.type==='NOTICE_BADGE_CHANGED'){syncNoticeBadge();if(document.visibilityState==='visible'&&page==='notifications'&&!noticeRouteId())document.getElementById('notification-refresh')?.click()}if(e.data?.type==='CONTENT_CHANGED')liveRefresh(true)});

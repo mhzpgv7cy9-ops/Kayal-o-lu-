@@ -1,0 +1,17 @@
+/* Cold-launch brand screen: no network dependency beyond the existing crest. */
+#club-splash{position:fixed;z-index:9999;inset:0;display:grid;place-items:center;pointer-events:none;overflow:hidden;color:#fff;background:radial-gradient(ellipse at 50% 43%,#3c171e 0,#191216 43%,#101114 74%);opacity:1;visibility:visible;animation:ks-splash-safety .28s ease 2.1s forwards}
+#club-splash .splash-brand{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:translateY(-2vh);width:100%;padding:0 20px;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.splash-emblem{position:relative;width:clamp(126px,35vw,168px);height:clamp(126px,35vw,168px);display:grid;place-items:center;margin-bottom:25px;animation:ks-splash-emblem .6s cubic-bezier(.2,.8,.2,1) both}
+.splash-emblem:before{content:"";position:absolute;inset:-12px;border:1px solid #ffcd274d;border-top-color:#ffcd27;border-bottom-color:#a80d24;border-radius:50%;animation:ks-splash-ring .85s ease-out both}
+.splash-emblem img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 10px 22px #0008)}
+.splash-club-name{font-size:clamp(17px,5vw,23px);font-weight:850;letter-spacing:.10em;color:#fff;animation:ks-splash-text .53s .11s both}
+.splash-year{display:flex;align-items:center;gap:10px;color:#ffcd27;font-size:13px;letter-spacing:.24em;font-weight:750;margin:12px 0 15px;animation:ks-splash-text .53s .2s both}
+.splash-year span{display:block;width:30px;height:2px;background:linear-gradient(90deg,#a80d24,#ffcd27)}
+.splash-motto{font-size:10px;font-weight:650;letter-spacing:.26em;color:#d8b8a5;animation:ks-splash-text .53s .25s both}
+#club-splash.is-ready{animation:ks-splash-safety .24s ease both}
+#club-splash.is-skipped{display:none}
+@keyframes ks-splash-emblem{from{transform:scale(.83);opacity:.35}to{transform:scale(1);opacity:1}}
+@keyframes ks-splash-ring{from{transform:rotate(-100deg) scale(.9);opacity:0}to{transform:rotate(0) scale(1);opacity:1}}
+@keyframes ks-splash-text{from{transform:translateY(7px);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes ks-splash-safety{to{opacity:0;visibility:hidden}}
+@media(prefers-reduced-motion:reduce){.splash-emblem,.splash-emblem:before,.splash-club-name,.splash-year,.splash-motto{animation:none}#club-splash{animation:ks-splash-safety 0s 1.6s forwards}#club-splash.is-ready{animation:ks-splash-safety 0s both}}
