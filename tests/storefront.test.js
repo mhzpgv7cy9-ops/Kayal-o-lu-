@@ -83,3 +83,8 @@ test('carousel shares fixed mobile height, places unclipped photo subjects behin
  assert.match(css,/\[data-kit=yellow\] img\{clip-path:polygon\(/);assert.match(css,/\[data-kit=striped\] img\{clip-path:polygon\(/);
  assert.match(css,/\.magaza-collection \.hero-content\{position:relative;z-index:3/);assert.match(app,/figure.dataset.kit/);
 });
+
+test('home banner uses uploaded stacked brand mark separately from store masthead and bottom navigation',async()=>{
+ const fs=await import('node:fs'),app=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8'),view=fs.readFileSync(new URL('../public/storefront.js',import.meta.url),'utf8'),sw=fs.readFileSync(new URL('../public/sw.js',import.meta.url),'utf8');
+ assert.match(app,/logo.src='\/media\/magaza1956-banner-logo.webp'/);assert.match(view,/logo.src='\/media\/magaza1956-logo.webp'/);assert.match(sw,/magaza1956-banner-logo.webp/);assert.ok(fs.existsSync(new URL('../public/media/magaza1956-banner-logo.webp',import.meta.url)));
+});

@@ -250,3 +250,8 @@ table .team-crest{width:25px;height:25px;flex-basis:25px}
  .hero.hero-carousel.magaza-collection .hero-content .eyebrow{font-size:9px;letter-spacing:.12em}
  .hero.hero-carousel.magaza-collection .hero-content button{margin-top:6px}
 }
+
+/* Stacked Mağaza1956 mark, centered on 1956; keep carousel controls aligned. */
+.hero.hero-carousel.magaza-collection .magaza-banner-logo{max-width:290px;max-height:100px}
+.hero.hero-carousel.magaza-collection .hero-dots{position:absolute;left:0;right:0;bottom:16px;z-index:4}
+@media(max-width:650px){.hero.hero-carousel.magaza-collection .magaza-banner-logo{max-width:225px;max-height:75px}.hero.hero-carousel.magaza-collection .hero-dots{bottom:12px}}

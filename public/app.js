@@ -1,24 +1,24 @@
-import {createStorefront} from './storefront.js?v=134';
-import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=134';
-import {clubInboxView,adminInboxView} from './club-inbox.js?v=134';
-import {mediaStudioView} from './media-studio.js?v=134';
-import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=134';
-import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=134';
-import {academyView} from './academy.js?v=134';
-import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=134';
-import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=134';
-import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=134';
-import {clubMemoryView,memoryModerationView} from './club-memory.js?v=134';
-import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=134';
-import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=134';
-import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=134';
-import {magazineCard,magazinePagesField} from './magazine-reader.js?v=134';
-import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=134';
-import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=134';
-import './notice-badge.js?v=134';
-import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=134';
-import {crestFor,canonicalTeamKey} from './team-crests.js?v=134';
-import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=134';
+import {createStorefront} from './storefront.js?v=135';
+import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=135';
+import {clubInboxView,adminInboxView} from './club-inbox.js?v=135';
+import {mediaStudioView} from './media-studio.js?v=135';
+import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=135';
+import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=135';
+import {academyView} from './academy.js?v=135';
+import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=135';
+import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=135';
+import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=135';
+import {clubMemoryView,memoryModerationView} from './club-memory.js?v=135';
+import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=135';
+import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=135';
+import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=135';
+import {magazineCard,magazinePagesField} from './magazine-reader.js?v=135';
+import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=135';
+import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=135';
+import './notice-badge.js?v=135';
+import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=135';
+import {crestFor,canonicalTeamKey} from './team-crests.js?v=135';
+import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=135';
 const incomingNotice=new URLSearchParams(location.search).get('notice');if(incomingNotice){const safe=/^[a-zA-Z0-9-]{1,128}$/.test(incomingNotice)&&incomingNotice!=='latest'?'/'+incomingNotice:'';history.replaceState(null,'','/#notifications'+safe);}
 async function straightenTff(image){
  if(!window.cv?.Mat){await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://docs.opencv.org/4.10.0/opencv.js';s.onload=resolve;s.onerror=reject;document.head.append(s)});if(window.cv?.then)window.cv=await window.cv;else if(!window.cv?.Mat)await new Promise((resolve,reject)=>{const start=Date.now();const timer=setInterval(()=>{if(window.cv?.Mat){clearInterval(timer);resolve()}else if(Date.now()-start>20000){clearInterval(timer);reject(Error('Belge düzeltme motoru yüklenemedi'))}},100)})}
@@ -127,7 +127,7 @@ function openMatch(id){matchFilter='all';if(location.hash!==matchHash(id))histor
 
 let heroIndex=0,heroTimer;
 function homeCarousel(){clearInterval(heroTimer);const design=currentAppearance(),slides=design.banners.map(b=>[b.title,b.subtitle,b.description,b.button,b.target,b.image]);const hero=E('div','hero hero-carousel');const content=E('div','hero-content');const dots=E('div','hero-dots');let touchX=0;function show(i){heroIndex=(i+slides.length)%slides.length;const s=slides[heroIndex];hero.dataset.slide=s[4];hero.querySelector('.hero-banner-image')?.remove();hero.querySelector('.magaza-banner-products')?.remove();hero.classList.toggle('magaza-collection',s[4]==='store'&&!s[5]);hero.classList.toggle('has-banner-image',Boolean(s[5]));if(s[5]){const backdrop=E('img','hero-banner-image');backdrop.src=s[5];backdrop.alt='';backdrop.onerror=()=>{if(backdrop.isConnected){backdrop.remove();hero.classList.remove('has-banner-image')}};hero.prepend(backdrop)}content.classList.remove('hero-enter');void content.offsetWidth;content.classList.add('hero-enter');const isMagaza=s[4]==='store'&&!s[5];
- if(isMagaza){const heading=E('h1','magaza-banner-heading');const logo=E('img','magaza-banner-logo');logo.src='/media/magaza1956-logo.webp';logo.alt='Mağaza1956';heading.append(logo);
+ if(isMagaza){const heading=E('h1','magaza-banner-heading');const logo=E('img','magaza-banner-logo');logo.src='/media/magaza1956-banner-logo.webp';logo.alt='Mağaza1956';heading.append(logo);
  content.replaceChildren(E('div','eyebrow','RESMÎ KULÜP MAĞAZASI'),heading,E('p','',s[2]),button(s[3],()=>go(s[4])));
  const products=(data.store||[]).filter(p=>['store-forma-sari-2026','store-forma-cubuklu-2026'].includes(p.id)&&validUrl(p.image));
  if(products.length){const gallery=E('div','magaza-banner-products',...products.map(p=>{const photo=E('img','');photo.src=p.image;photo.alt=p.title;const figure=E('figure','magaza-banner-product',photo);figure.dataset.kit=p.id==='store-forma-sari-2026'?'yellow':'striped';return figure}));hero.insertBefore(gallery,dots)}
