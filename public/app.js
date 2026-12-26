@@ -1,24 +1,24 @@
-import {createStorefront} from './storefront.js?v=135';
-import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=135';
-import {clubInboxView,adminInboxView} from './club-inbox.js?v=135';
-import {mediaStudioView} from './media-studio.js?v=135';
-import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=135';
-import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=135';
-import {academyView} from './academy.js?v=135';
-import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=135';
-import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=135';
-import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=135';
-import {clubMemoryView,memoryModerationView} from './club-memory.js?v=135';
-import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=135';
-import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=135';
-import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=135';
-import {magazineCard,magazinePagesField} from './magazine-reader.js?v=135';
-import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=135';
-import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=135';
-import './notice-badge.js?v=135';
-import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=135';
-import {crestFor,canonicalTeamKey} from './team-crests.js?v=135';
-import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=135';
+import {createStorefront} from './storefront.js?v=136';
+import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=136';
+import {clubInboxView,adminInboxView} from './club-inbox.js?v=136';
+import {mediaStudioView} from './media-studio.js?v=136';
+import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=136';
+import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=136';
+import {academyView} from './academy.js?v=136';
+import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=136';
+import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=136';
+import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=136';
+import {clubMemoryView,memoryModerationView} from './club-memory.js?v=136';
+import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=136';
+import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=136';
+import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=136';
+import {magazineCard,magazinePagesField} from './magazine-reader.js?v=136';
+import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=136';
+import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=136';
+import './notice-badge.js?v=136';
+import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=136';
+import {crestFor,canonicalTeamKey} from './team-crests.js?v=136';
+import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=136';
 const incomingNotice=new URLSearchParams(location.search).get('notice');if(incomingNotice){const safe=/^[a-zA-Z0-9-]{1,128}$/.test(incomingNotice)&&incomingNotice!=='latest'?'/'+incomingNotice:'';history.replaceState(null,'','/#notifications'+safe);}
 async function straightenTff(image){
  if(!window.cv?.Mat){await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://docs.opencv.org/4.10.0/opencv.js';s.onload=resolve;s.onerror=reject;document.head.append(s)});if(window.cv?.then)window.cv=await window.cv;else if(!window.cv?.Mat)await new Promise((resolve,reject)=>{const start=Date.now();const timer=setInterval(()=>{if(window.cv?.Mat){clearInterval(timer);resolve()}else if(Date.now()-start>20000){clearInterval(timer);reject(Error('Belge düzeltme motoru yüklenemedi'))}},100)})}

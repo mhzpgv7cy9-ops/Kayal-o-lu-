@@ -3,7 +3,7 @@ export const MENU_IDS=Object.freeze(['home','kayai','matches','news','standings'
 export const BANNER_TARGETS=Object.freeze(MENU_IDS.filter(id=>id!=='admin'));
 export const DEFAULT_BANNERS=Object.freeze([
  Object.freeze({title:'MAÇ',subtitle:'MERKEZİ.',description:'Fikstür, canlı skor ve maç sonuçları.',button:'Maç merkezine git',target:'matches',image:''}),
- Object.freeze({title:'Mağaza1956',subtitle:'',description:'Yeni forma koleksiyonu. Sarı kırmızıyı üzerinde taşı.',button:'Mağazayı keşfet',target:'store',image:''}),
+ Object.freeze({title:'Mağaza1956',subtitle:'',description:'Sarı kırmızıyı üzerinde taşı.',button:'Mağazayı keşfet',target:'store',image:''}),
  Object.freeze({title:'KAYALIOĞLUSPOR',subtitle:'TV.',description:'Maç yayınları, özetler ve videolar.',button:'TV’ye git',target:'tv',image:''})
 ]);
 export const defaultAppearance=()=>({primary:'#b3102a',secondary:'#ffcd27',carouselSeconds:5,banners:DEFAULT_BANNERS.map(x=>({...x})),menuOrder:[...MENU_IDS],crests:[]});
@@ -24,9 +24,10 @@ export function sanitizeAppearance(raw){
  const seen=new Set();
  return {primary:color(raw.primary??fallback.primary),secondary:color(raw.secondary??fallback.secondary),carouselSeconds:seconds,
   banners:banners.map(b=>{if(!b||typeof b!=='object'||!BANNER_TARGETS.includes(b.target))throw Error('Geçersiz banner hedefi.');const row={title:text(b.title,45,true),subtitle:text(b.subtitle??'',45),description:text(b.description??'',160),button:text(b.button,45,true),target:b.target,image:imageUrl(b.image??'')};if(row.target==='store'){
-    if(/^KAYALIOĞLU(?:SPOR)?$/i.test(row.title)&&/^STORE\.?$/i.test(row.subtitle)){row.title='Mağaza1956';row.subtitle='';row.description='Yeni forma koleksiyonu. Sarı kırmızıyı üzerinde taşı.';}
+    if(/^KAYALIOĞLU(?:SPOR)?$/i.test(row.title)&&/^STORE\.?$/i.test(row.subtitle)){row.title='Mağaza1956';row.subtitle='';row.description='Sarı kırmızıyı üzerinde taşı.';}
     for(const k of ['title','subtitle','description','button'])row[k]=row[k].replace(/Kayalıoğluspor Store|Kayalıoğlu Store|\bSTORE\b/gi,'Mağaza1956');
     if(/^(Mağaza1956)[’']?a git$/i.test(row.button))row.button='Mağazayı keşfet';
+    if(row.description==='Yeni forma koleksiyonu. Sarı kırmızıyı üzerinde taşı.')row.description='Sarı kırmızıyı üzerinde taşı.';
    }return row}),
   menuOrder:normalizeMenu(raw.menuOrder??fallback.menuOrder),
   crests:crests.map(c=>{if(!c||typeof c!=='object')throw Error('Geçersiz arma kaydı.');const team=text(c.team,90,true),key=canonicalTeamKey(team),image=imageUrl(c.image??'');if(!key||key==='kayalioglu'||!image||seen.has(key))throw Error('Rakip adı ve tek bir geçerli arma gerekli; Kayalıoğluspor arması korunur.');seen.add(key);return {team,image}})};

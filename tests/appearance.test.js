@@ -47,3 +47,11 @@ test('appearance works through authenticated save, public read and legacy save; 
   const reset=structuredClone(savedLegacy.body.data);reset.appearance=defaultAppearance();const resetResult=await call(request('POST','save',{data:reset},session));assert.equal(resetResult.code,200);assert.equal(resetResult.body.data.news.length,1);
  }finally{global.fetch=real;for(const key of Object.keys(env))delete process.env[key]}
 });
+
+test('store banner does not advertise an unconfirmed new collection, including stored previous default',async()=>{
+ const {defaultAppearance,safeAppearance}=await import('../public/appearance.js');const d=defaultAppearance();
+ assert.equal(d.banners[1].description,'Sarı kırmızıyı üzerinde taşı.');
+ const old=structuredClone(d);old.banners[1].description='Yeni forma koleksiyonu. Sarı kırmızıyı üzerinde taşı.';
+ assert.equal(safeAppearance(old).banners[1].description,'Sarı kırmızıyı üzerinde taşı.');
+ old.banners[1].description='Kulübün resmî ürünleri';assert.equal(safeAppearance(old).banners[1].description,'Kulübün resmî ürünleri');
+});
