@@ -1,3 +1,5 @@
+import {leagueIntent,officialLeagueAnswer,SUPERLIG_URL} from '../public/kayai-league.js';
+import {getSuperLig} from '../lib/tff-superlig.js';
 import {LearningError,listKnowledge,listPending,suggestMemory,approveMemory,removeMemory} from '../lib/kayai-memory.js';
 import {MODEL,DOMAINS,hash,normalize,validQuestion,scopeQuestion,enabled,sourceUrl,searchResults,verifiedOutput,reserve} from '../lib/kayai-core.js';
 const redis=async(...cmd)=>{const r=await fetch(process.env.UPSTASH_REDIS_REST_URL||process.env.KV_REST_API_URL,{method:'POST',headers:{Authorization:'Bearer '+(process.env.UPSTASH_REDIS_REST_TOKEN||process.env.KV_REST_API_TOKEN),'Content-Type':'application/json'},body:JSON.stringify(cmd),signal:AbortSignal.timeout(6500)});if(!r.ok)throw Error('storage');const j=await r.json();if(j.error)throw Error('storage');return j.result};
@@ -59,7 +61,7 @@ export function fallbackOutput(value){
  if(summary.length>=10&&!clearlyEnglish)return {mode:'tavily',answer:summary,sources};
  return {mode:'web-results',answer:'Türkçe otomatik özet alınamadı. Aşağıdaki web kaynaklarından bilgiyi kontrol edebilirsin.',sources};
 }
-export function createHandler({db=redis,generate=research,env=process.env,now=Date.now}={}){
+export function createHandler({db=redis,generate=research,leagueTable=getSuperLig,env=process.env,now=Date.now}={}){
  return async function handler(req,res){
   res.setHeader('Cache-Control','private, no-store');res.setHeader('Content-Type','application/json; charset=utf-8');
   const send=(s,b)=>res.status(s).json(b);
@@ -81,6 +83,10 @@ export function createHandler({db=redis,generate=research,env=process.env,now=Da
   }
   if(!req.body||Object.keys(req.body).some(k=>k!=='question')||Array.isArray(req.body))return send(400,{error:'Geçersiz istek.'});
   const q=validQuestion(req.body.question);if(!q)return send(400,{error:'Kısa bir soru yazın. Bağlantı, talimat veya özel bilgi eklemeyin.'});
+  // The official public league table requires no model, paid web credit or membership.
+  const intent=leagueIntent(q);
+  if(intent){try{const answer=officialLeagueAnswer(intent,await leagueTable());if(answer)return send(200,answer)}catch{}
+   return send(200,{mode:'official',answer:'TFF’nin güncel Süper Lig puan cetvelinden bu sorunun yanıtını doğrulayamadım. Yanlış bilgi vermemek için resmî tabloyu kontrol edebilirsin.',sources:[{title:'TFF · Trendyol Süper Lig Puan Cetveli',url:SUPERLIG_URL}]})}
   if(!scopeQuestion(q))return send(400,{error:'kayAI, Kayalıoğluspor ve futbol hakkında yardımcı olur.'});
   if(!enabled(env,now()))return send(503,{error:'Web araştırması henüz etkin değil. Kulüp bilgileri ve resmî kaynaklar kullanılabilir.'});
   try{
