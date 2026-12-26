@@ -255,3 +255,14 @@ table .team-crest{width:25px;height:25px;flex-basis:25px}
 .hero.hero-carousel.magaza-collection .magaza-banner-logo{max-width:290px;max-height:100px}
 .hero.hero-carousel.magaza-collection .hero-dots{position:absolute;left:0;right:0;bottom:16px;z-index:4}
 @media(max-width:650px){.hero.hero-carousel.magaza-collection .magaza-banner-logo{max-width:225px;max-height:75px}.hero.hero-carousel.magaza-collection .hero-dots{bottom:12px}}
+
+/* Aggregate installation statistics: mobile-first management cards. */
+.install-metrics .section-top{gap:12px;flex-wrap:wrap}
+.install-metrics-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:10px;margin:12px 0 20px}
+.install-metric-card{border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px;background:var(--panel)}
+.install-metric-value{font-size:2rem;line-height:1.15;color:var(--yellow);font-weight:900}
+.install-metric-card small{font-size:.72rem}
+.install-daily-list{margin-bottom:12px}
+.install-metrics-consent h3{font-size:1rem;margin:0 0 8px}
+.install-metrics-consent .form-actions{gap:8px;flex-wrap:wrap}
+body.light .install-metric-value,[data-theme="light"] .install-metric-value{color:var(--red)}

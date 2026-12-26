@@ -17,7 +17,7 @@ test('launch assets exist at exact iOS native dimensions and shell caches animat
  }
  assert.equal([...html.matchAll(/rel="apple-touch-startup-image"/g)].length,10);
  assert.match(html,/id="club-splash" aria-hidden="true"/);
- assert.match(sw,/\/splash\.css\?v=138/);assert.match(sw,/\/splash\.js\?v=138/);
+ assert.match(sw,/\/splash\.css\?v=139/);assert.match(sw,/\/splash\.js\?v=139/);
 });
 test('normal opening animates briefly; slow loading never blocks indefinitely',()=>{
  const x=simulate();x.finish();assert.equal(x.timers[1].t,630);x.timers[1].f();assert(x.classes.has('is-ready'));
