@@ -34,7 +34,7 @@
   });
  }
  async function native(n,nav=root.navigator){
-  try{if(n>0&&typeof nav?.setAppBadge==='function')await nav.setAppBadge(n);else if(n===0&&typeof nav?.clearAppBadge==='function')await nav.clearAppBadge()}catch{}
+  try{if(n>0&&typeof nav?.setAppBadge==='function')await nav.setAppBadge(n);else if(n===0&&typeof nav?.clearAppBadge==='function')await nav.clearAppBadge();else if(n===0&&typeof nav?.setAppBadge==='function')await nav.setAppBadge(0)}catch{}
  }
  // Only public push contents; private order notices never enter this local history.
  function publicSnapshot(row){

@@ -44,8 +44,8 @@ test('app shell has accessible bell and same cache version as service worker',()
  const html=readFileSync(new URL('../public/index.html',import.meta.url),'utf8'),app=readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
  assert.match(html,/id="notice-bell"[^>]+aria-label="Bildirimler"/);
  assert.match(html,/id="notice-count" hidden/);
- assert.match(app,/notice-badge\.js\?v=120/);
- assert.match(sw,/notice-badge\.js\?v=120/);
+ assert.match(app,/notice-badge\.js\?v=121/);
+ assert.match(sw,/notice-badge\.js\?v=121/);
  assert.match(app,/type:'readThrough',at:readAt/);
 });
 
@@ -65,4 +65,22 @@ test('existing foreground/resumed app opens exact notification when the SW messa
  location.hash='#home';ctx.page='home';ctx.applyNoticeOpen('#notifications/notice-1',{token:'tap-1'});assert.equal(location.hash,'#home');
  pending={id:'notice-2',token:'tap-2',at:Date.now()+1};await ctx.drainNoticeOpen();assert.equal(location.hash,'#notifications/notice-2');assert.equal(renders,2);
  assert.match(text,/window.addEventListener\('focus',recoverNoticeOnWake\)/);assert.match(text,/visibilitychange',\(\)=>\{if\(document.visibilityState==='visible'\)\{recoverNoticeOnWake/);
+});
+
+test('hidden notification view cannot mark received notices read or overwrite the native badge',async()=>{
+ const app=readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
+ const code=app.slice(app.indexOf('async function syncNoticeBadge('),app.indexOf('function nav()'));
+ let visibility='hidden',updates=[],native=[],paints=0;
+ const ctx={document:{get visibilityState(){return visibility}},globalThis:{KSNoticeBadge:{update:async a=>{updates.push(a);return 2},native:async n=>native.push(n)}},unreadNotices:0,paintNoticeBadge:()=>paints++};
+ runInNewContext(code,ctx);await ctx.syncNoticeBadge({type:'readThrough',at:Date.now()});await ctx.syncNoticeBadge();
+ assert.equal(updates.length,0);assert.equal(native.length,0);
+ visibility='visible';await ctx.syncNoticeBadge();assert.equal(paints,1);assert.deepEqual(native,[2]);
+ assert.match(app,/if\(document.visibilityState==='visible'&&page==='notifications'&&!noticeRouteId\(\)\)/);
+});
+test('concurrent background pushes leave the latest unread count on the app icon',async()=>{
+ const h=helper(),listeners={},native=[],shown=[];let rows=[],pending=[];
+ const self={location:{origin:'https://example.test'},addEventListener:(k,v)=>listeners[k]=v,registration:{showNotification:async t=>shown.push(t)},clients:{matchAll:async()=>[]}};
+ runInNewContext(sw,{self,URL,setTimeout,clearTimeout,crypto:{randomUUID:()=> 'token'},importScripts:()=>{},KSNoticeBadge:{update:async a=>{rows=h.reduce(rows,a);return h.count(rows)},native:async n=>{if(n===1)await new Promise(r=>setTimeout(r,30));native.push(n)},snapshots:async()=>{}}});
+ for(const id of ['one','two','three'])listeners.push({data:{json:()=>({noticeId:id,page:'news',title:id})},waitUntil:p=>pending.push(p)});
+ await Promise.all(pending);assert.deepEqual(native,[1,2,3]);assert.equal(shown.length,3);
 });

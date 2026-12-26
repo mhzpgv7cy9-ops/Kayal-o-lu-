@@ -1,23 +1,23 @@
-import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=120';
-import {clubInboxView,adminInboxView} from './club-inbox.js?v=120';
-import {mediaStudioView} from './media-studio.js?v=120';
-import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=120';
-import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=120';
-import {academyView} from './academy.js?v=120';
-import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=120';
-import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=120';
-import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=120';
-import {clubMemoryView,memoryModerationView} from './club-memory.js?v=120';
-import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=120';
-import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=120';
-import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=120';
-import {magazineCard,magazinePagesField} from './magazine-reader.js?v=120';
-import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=120';
-import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=120';
-import './notice-badge.js?v=120';
-import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=120';
-import {crestFor,canonicalTeamKey} from './team-crests.js?v=120';
-import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=120';
+import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=121';
+import {clubInboxView,adminInboxView} from './club-inbox.js?v=121';
+import {mediaStudioView} from './media-studio.js?v=121';
+import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=121';
+import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=121';
+import {academyView} from './academy.js?v=121';
+import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=121';
+import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=121';
+import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=121';
+import {clubMemoryView,memoryModerationView} from './club-memory.js?v=121';
+import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=121';
+import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=121';
+import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=121';
+import {magazineCard,magazinePagesField} from './magazine-reader.js?v=121';
+import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=121';
+import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=121';
+import './notice-badge.js?v=121';
+import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=121';
+import {crestFor,canonicalTeamKey} from './team-crests.js?v=121';
+import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=121';
 const incomingNotice=new URLSearchParams(location.search).get('notice');if(incomingNotice){const safe=/^[a-zA-Z0-9-]{1,128}$/.test(incomingNotice)&&incomingNotice!=='latest'?'/'+incomingNotice:'';history.replaceState(null,'','/#notifications'+safe);}
 async function straightenTff(image){
  if(!window.cv?.Mat){await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://docs.opencv.org/4.10.0/opencv.js';s.onload=resolve;s.onerror=reject;document.head.append(s)});if(window.cv?.then)window.cv=await window.cv;else if(!window.cv?.Mat)await new Promise((resolve,reject)=>{const start=Date.now();const timer=setInterval(()=>{if(window.cv?.Mat){clearInterval(timer);resolve()}else if(Date.now()-start>20000){clearInterval(timer);reject(Error('Belge düzeltme motoru yüklenemedi'))}},100)})}
@@ -65,7 +65,12 @@ let unreadNotices=0,inboxUnread=0,inboxOwner=null;
 function paintInboxBadge(){const label=$('#menu-inbox-count');if(!label)return;const n=fanMember&&fanMember.id===inboxOwner?inboxUnread:0;label.hidden=n===0;label.textContent=n>99?'99+':String(n);label.setAttribute('aria-label',n+' okunmamış özel mesaj')}
 function updateInboxBadge(count){inboxOwner=fanMember?.id||null;inboxUnread=Number.isSafeInteger(count)&&count>=0?count:0;paintInboxBadge()}
 function paintNoticeBadge(){const label=$('#notice-count'),bell=$('#notice-bell');if(label){label.hidden=unreadNotices===0;label.textContent=unreadNotices>99?'99+':String(unreadNotices);bell?.setAttribute('aria-label',unreadNotices?unreadNotices+' okunmamış bildirim':'Bildirimler')}const menuCount=$('#menu-notice-count');if(menuCount){menuCount.hidden=unreadNotices===0;menuCount.textContent=unreadNotices>99?'99+':String(unreadNotices)}}
-async function syncNoticeBadge(action){try{unreadNotices=await globalThis.KSNoticeBadge.update(action);paintNoticeBadge();await globalThis.KSNoticeBadge.native(unreadNotices)}catch{}}
+async function syncNoticeBadge(action){
+ // A suspended notification view is not a read. Never let a hidden page
+ // overwrite the home-screen badge set by an incoming push.
+ if(document.visibilityState!=='visible')return;
+ try{unreadNotices=await globalThis.KSNoticeBadge.update(action);paintNoticeBadge();if(document.visibilityState==='visible')await globalThis.KSNoticeBadge.native(unreadNotices)}catch{}
+}
 function nav(){const ordered=currentAppearance().menuOrder.map(id=>menu.find(m=>m[0]===id)).filter(Boolean);for(const [selector,items] of [['#nav',ordered],['#bottom',menu.filter(x=>['home','matches','tv','news'].includes(x[0]))]]){const n=$(selector);const theme=selector==='#nav'?document.getElementById('theme-toggle'):null;n.replaceChildren(...items.map(([k,i,t])=>{const b=button('',()=>go(k),page===k?'active':'');b.append(E('span','navicon',i),E('span','',t));if(k==='notifications'){const badge=E('span','menu-notice-count');badge.id='menu-notice-count';badge.hidden=true;b.append(badge)}if(k==='messages'){const badge=E('span','menu-notice-count');badge.id='menu-inbox-count';badge.hidden=true;b.append(badge)}if(page===k)b.setAttribute('aria-current','page');return b}));if(theme){const first=n.firstElementChild;const row=E('div','nav-home-row');first.replaceWith(row);row.append(first,theme)}}paintNoticeBadge();paintInboxBadge()}
 function go(p){if(['membership','polls','archive','travel','messages'].includes(p)&&!fanLoaded)loadFan();if(!menu.some(x=>x[0]===p))p='home';page=p;$('#sidebar').classList.remove('open');$('#menu').setAttribute('aria-expanded','false');if(location.hash!=='#'+p)history.pushState(null,'','#'+p);render();window.scrollTo(0,0);if(['home','matches','standings','admin'].includes(p))refresh()}
 function notificationRoute(){const stamp=parseStamp(location.hash);if(stamp)rememberPendingStamp(stamp);page=location.hash.slice(1).split('/')[0]||'home';if(!menu.some(x=>x[0]===page))page='home';if(page==='matches')matchFilter='all';if(['membership','polls','archive','travel','messages'].includes(page)&&!fanLoaded)loadFan();render()}window.addEventListener('popstate',notificationRoute);window.addEventListener('hashchange',notificationRoute);
@@ -316,14 +321,14 @@ function notifications(){
    let row=null,error='';
    if(/^[a-f0-9]{64}$/.test(id))try{const r=await fetch('/api/push?notice='+encodeURIComponent(id),{cache:'no-store',credentials:'same-origin',signal:AbortSignal.timeout(9000)});const j=await r.json();if(r.ok&&j.row?.id===id)row=j.row;else error=j.error||'Bildirim bulunamadı.'}catch{error='Bildirim şu anda alınamadı.'}
    if(!still())return;
-   if(row||local){out.replaceChildren(notificationCard(row||local,true));if((row||local).page!=='admin')await syncNoticeBadge({type:'read',id});return}
+   if(row||local){out.replaceChildren(notificationCard(row||local,true));if(document.visibilityState==='visible'&&(row||local).page!=='admin')await syncNoticeBadge({type:'read',id});return}
    out.replaceChildren(E('div','notice',error||'Bu bildirimin metni bulunamadı.'),button('Tüm bildirimleri göster',()=>go('notifications'),'outline'));return;
   }
   const local=await cachedNotices();let rows=local,error='';
   try{const r=await fetch('/api/push?history=1',{cache:'no-store',credentials:'same-origin',signal:AbortSignal.timeout(9000)});const j=await r.json();if(!r.ok)throw Error(j.error||'Bildirimler alınamadı.');const all=new Map(local.map(n=>[n.id,n]));for(const n of j.rows||[])all.set(n.id,n);rows=[...all.values()].sort((a,b)=>b.created-a.created)}catch(e){error=e.message||'Bildirimler alınamadı.'}
   if(!still())return;
   out.replaceChildren(...(rows.length?rows.map(n=>notificationCard(n)):[E('p','',error||'Henüz bildirim yok.')]));
-  if(!error)await syncNoticeBadge({type:'readThrough',at:readAt});
+  if(!error&&document.visibilityState==='visible')await syncNoticeBadge({type:'readThrough',at:readAt});
  };
  // The view is attached after render; promises yield before their first DOM write.
  load();const reload=button('Yenile',load,'outline');reload.id='notification-refresh';return [heading(id?'Bildirim detayı':'Bildirimler',id?'Telefonuna gelen bildirimin tam metni':'Son 30 günün bildirim geçmişi',id?button('Tüm bildirimler',()=>go('notifications'),'outline'):null),reload,out]
@@ -342,13 +347,13 @@ notificationRoute();syncNoticeBadge();recoverNoticeOnWake();
 (async()=>{await refresh();if(configured)try{admin=(await api('session')).authenticated}catch{}if(page==='admin')render()})();
 let lastAutoRefresh=0;
 function liveRefresh(force=false){if(document.visibilityState!=='visible'||!navigator.onLine)return;const urgent=['home','matches'].includes(page)&&activeWindow(publicMatches());if(force!==true&&Date.now()-lastAutoRefresh<(urgent?15000:120000))return;lastAutoRefresh=Date.now();if(page==='notifications'){document.getElementById('notification-refresh')?.click();return}if(page!=='admin')refresh()}
-setInterval(liveRefresh,15000);setInterval(drainNoticeOpen,15000);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){recoverNoticeOnWake();syncNoticeBadge();liveRefresh();navigator.serviceWorker?.getRegistration().then(r=>r?.update()).catch(()=>{})}});window.addEventListener('pageshow',()=>{recoverNoticeOnWake();syncNoticeBadge();liveRefresh()});window.addEventListener('focus',recoverNoticeOnWake);navigator.serviceWorker?.addEventListener('message',e=>{if(e.data?.type==='NOTICE_BADGE_CHANGED'){syncNoticeBadge();if(page==='notifications'&&!noticeRouteId())document.getElementById('notification-refresh')?.click()}if(e.data?.type==='CONTENT_CHANGED')liveRefresh(true)});
+setInterval(liveRefresh,15000);setInterval(drainNoticeOpen,15000);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){recoverNoticeOnWake();syncNoticeBadge();liveRefresh(true);navigator.serviceWorker?.getRegistration().then(r=>r?.update()).catch(()=>{})}});window.addEventListener('pageshow',()=>{recoverNoticeOnWake();syncNoticeBadge();liveRefresh()});window.addEventListener('focus',recoverNoticeOnWake);navigator.serviceWorker?.addEventListener('message',e=>{if(e.data?.type==='NOTICE_BADGE_CHANGED'){syncNoticeBadge();if(document.visibilityState==='visible'&&page==='notifications'&&!noticeRouteId())document.getElementById('notification-refresh')?.click()}if(e.data?.type==='CONTENT_CHANGED')liveRefresh(true)});
 if('serviceWorker'in navigator)navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{});
 
 async function pushCall(body){const r=await fetch('/api/push',{method:body?'POST':'GET',headers:body?{'Content-Type':'application/json'}:{},body:body?JSON.stringify(body):undefined,cache:'no-store'});const j=await r.json();if(!r.ok)throw Error(j.error);return j}
-async function enablePush(){try{if(!('PushManager'in window)||!('serviceWorker'in navigator)||!('Notification'in window))throw Error('iPhone’da önce uygulamayı ana ekrana ekleyip oradan açın.');if(await Notification.requestPermission()!=='granted')throw Error('Bildirim izni verilmedi.');const reg=await navigator.serviceWorker.ready;const {publicKey}=await pushCall();const bytes=Uint8Array.from(atob(publicKey.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat((4-publicKey.length%4)%4)),c=>c.charCodeAt(0));const s=await reg.pushManager.getSubscription()||await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:bytes});await pushCall({action:'subscribe',subscription:s.toJSON()});toast('Canlı bildirim aboneliğiniz aktif.');document.getElementById('push-welcome')?.close();return true}catch(e){toast(e.message);return false}}
+async function enablePush(){try{if(!('PushManager'in window)||!('serviceWorker'in navigator)||!('Notification'in window))throw Error('iPhone’da önce uygulamayı ana ekrana ekleyip oradan açın.');if(await Notification.requestPermission()!=='granted')throw Error('Bildirim izni verilmedi.');const reg=await navigator.serviceWorker.ready;const {publicKey}=await pushCall();const bytes=Uint8Array.from(atob(publicKey.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat((4-publicKey.length%4)%4)),c=>c.charCodeAt(0));const s=await reg.pushManager.getSubscription()||await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:bytes});await pushCall({action:'subscribe',subscription:s.toJSON()});await syncNoticeBadge();toast('Canlı bildirim aboneliğiniz aktif.');document.getElementById('push-welcome')?.close();return true}catch(e){toast(e.message);return false}}
 async function disablePush(){try{const r=await navigator.serviceWorker.ready,s=await r.pushManager.getSubscription();if(s){await pushCall({action:'unsubscribe',subscription:s.toJSON()});await s.unsubscribe()}await syncNoticeBadge({type:'readThrough',at:Date.now()});toast('Bildirim aboneliği kapatıldı.')}catch(e){toast(e.message)}}
-function pushPanel(){return E('section','card',E('h2','','Canlı bildirimler'),E('p','','Gol ve kulüp duyurularını telefonunuzda alın. iPhone’da uygulamayı ana ekrana ekleyin.'),button('Bildirimleri aç',enablePush),button('Bildirimleri kapat',disablePush,'outline'))}
+function pushPanel(){return E('section','card',E('h2','','Canlı bildirimler'),E('p','','Gol ve kulüp duyurularını telefonunuzda alın. iPhone’da Ayarlar → Bildirimler → Kayalıoğluspor → İşaretler açık olmalı; okunmamış bildirim sayısı ana ekran simgesinde görünür.'),button('Bildirimleri aç',enablePush),button('Bildirimleri kapat',disablePush,'outline'))}
 function adminPushPanel(){const t=E('input',''),b=E('textarea',''),s=E('select','');t.placeholder='Bildirim başlığı';t.maxLength=100;b.placeholder='Bildirim metni';b.maxLength=240;for(const [v,n] of [['matches','Maç merkezi'],['news','Haberler'],['tv','TV']]){const o=E('option','',n);o.value=v;s.append(o)}return E('section','card',E('h2','','Toplu telefon bildirimi'),t,b,s,button('Bildirim gönder',async()=>{if(!t.value.trim()||!b.value.trim())return toast('Başlık ve metin gerekli.');if(!confirm('İzin veren tüm cihazlara bildirim gönderilsin mi?'))return;try{const j=await pushCall({action:'send',title:t.value,body:b.value,page:s.value});toast(j.sent+' gönderildi, '+j.failed+' başarısız.')}catch(e){toast(e.message)}}))}
 
 
@@ -446,4 +451,4 @@ window.addEventListener('appinstalled',firstPushWelcome);
 firstPushWelcome();
 
 // Pull to refresh on public pages, without discarding form input.
-(()=>{let start=null,busy=false;const indicator=E('div','pull-refresh','Yenilemek için aşağı çekin');indicator.setAttribute('role','status');document.body.append(indicator);const reset=()=>{start=null;indicator.classList.remove('visible');indicator.style.transform=''};document.addEventListener('touchstart',e=>{reset();if(busy||e.touches.length!==1||window.scrollY>2||['admin','store','membership','polls','messages','kayai'].includes(page)||e.target.closest('input,textarea,select,dialog'))return;start={x:e.touches[0].clientX,y:e.touches[0].clientY,d:0}},{passive:true});document.addEventListener('touchmove',e=>{if(!start)return;const t=e.touches[0],dy=t.clientY-start.y,dx=t.clientX-start.x;if(Math.abs(dx)>Math.abs(dy)||dy<0||window.scrollY>2){reset();return}start.d=dy;if(dy>20){if(e.cancelable)e.preventDefault();indicator.classList.add('visible');indicator.textContent=dy>=85?'Yenilemek için bırakın':'Yenilemek için aşağı çekin';indicator.style.transform='translate(-50%,'+Math.min(65,dy*.55)+'px)'}},{passive:false});document.addEventListener('touchcancel',reset,{passive:true});document.addEventListener('touchend',async()=>{if(!start||start.d<85){reset();return}start=null;busy=true;indicator.textContent='Yenileniyor…';try{if(page==='notifications'&&!noticeRouteId())document.getElementById('notification-refresh')?.click();else await refresh();indicator.textContent=offline?'İnternet bağlantısı yok':'Güncellendi'}catch{indicator.textContent='Yenilenemedi'}finally{setTimeout(()=>{reset();busy=false},700)}},{passive:true})})();
+(()=>{let start=null,busy=false;const indicator=E('div','pull-refresh','Yenilemek için aşağı çekin');indicator.setAttribute('role','status');document.body.append(indicator);const reset=()=>{start=null;indicator.classList.remove('visible');indicator.style.transform=''};document.addEventListener('touchstart',e=>{reset();if(busy||e.touches.length!==1||window.scrollY>2||['admin','store','membership','polls','messages','kayai'].includes(page)||e.target.closest('input,textarea,select,dialog'))return;start={x:e.touches[0].clientX,y:e.touches[0].clientY,d:0}},{passive:true});document.addEventListener('touchmove',e=>{if(!start)return;const t=e.touches[0],dy=t.clientY-start.y,dx=t.clientX-start.x;if(Math.abs(dx)>Math.abs(dy)||dy<0||window.scrollY>2){reset();return}start.d=dy;if(dy>20){if(e.cancelable)e.preventDefault();indicator.classList.add('visible');indicator.textContent=dy>=85?'Yenilemek için bırakın':'Yenilemek için aşağı çekin';indicator.style.transform='translate(-50%,'+Math.min(65,dy*.55)+'px)'}},{passive:false});document.addEventListener('touchcancel',reset,{passive:true});document.addEventListener('touchend',async()=>{if(!start||start.d<85){reset();return}start=null;busy=true;indicator.textContent='Yenileniyor…';try{if(document.visibilityState==='visible'&&page==='notifications'&&!noticeRouteId())document.getElementById('notification-refresh')?.click();else await refresh();indicator.textContent=offline?'İnternet bağlantısı yok':'Güncellendi'}catch{indicator.textContent='Yenilenemedi'}finally{setTimeout(()=>{reset();busy=false},700)}},{passive:true})})();
