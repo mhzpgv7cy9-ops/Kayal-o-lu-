@@ -1,3 +1,4 @@
+import {validateReceipt,validOrderRef,RECEIPT_TTL} from '../lib/store-receipt.js';
 import {initializeStore,orderLines,CATALOG_VERSION} from '../public/store-core.js';
 import {sanitizeAppearance} from '../public/appearance.js';
 import {orderNotice} from './push.js';
@@ -41,13 +42,22 @@ export default async function handler(req,res){
    const {type,base64}=JSON.parse(raw);res.setHeader('Content-Type',type);res.setHeader('Cache-Control','public, max-age=31536000, immutable');return res.status(200).send(Buffer.from(base64,'base64'))
   }
   if(req.method==='GET'&&action===''){if(req.query?.public==='1')res.setHeader('Cache-Control','public, max-age=0, s-maxage=5, stale-while-revalidate=5');return configured()?send(200,{data:await current(),configured:authConfigured()}):send(200,{data:blank(),configured:false})}
-  if(req.method==='POST'&&action==='order'){
+  if(req.method==='POST'&&(action==='order'||action==='orderCheckout')){
    if(!configured()||!sameOrigin(req))return send(403,{error:'Geçersiz istek.'});
-   const {name,phone,address}=req.body||{};
+   const {name,phone,address,reference}=req.body||{};const checkout=action==='orderCheckout';
+   let receipt=null;if(checkout){if(!validOrderRef(reference))return send(400,{error:'Sipariş numarası geçersiz.'});try{receipt=validateReceipt(req.body?.receipt)}catch(e){return send(400,{error:e.message})}}
    if(typeof name!=='string'||name.trim().length<2||name.length>100||typeof phone!=='string'||!/^[+0-9 ()-]{10,25}$/.test(phone)||typeof address!=='string'||address.trim().length<12||address.length>500)return send(400,{error:'Sipariş bilgilerini kontrol edin.'});
    let order;try{order=orderLines(req.body,(await current()).store)}catch(e){return send(400,{error:e.message})}
    const rate='ks:order:rate:'+hash(String(req.headers['x-real-ip']||req.headers['x-forwarded-for']||'unknown').split(',')[0]);const n=await redis('EVAL',"local n=redis.call('INCR',KEYS[1]); if n==1 then redis.call('EXPIRE',KEYS[1],3600) end; return n",1,rate);if(n>10)return send(429,{error:'Daha sonra tekrar deneyin.'});
-   const id='KS-'+randomBytes(8).toString('hex').toUpperCase();const row={id,product:order.items.map(i=>i.product+' ('+i.size+' × '+i.quantity+')').join(' + '),size:order.items.length===1?order.items[0].size:'Karışık',quantity:order.quantity,items:order.items,total:order.total,name:name.trim(),phone,address:address.trim(),created:new Date().toISOString(),status:'Onay bekliyor'};await redis('LPUSH','ks:store:orders',JSON.stringify(row));try{await orderNotice(id,row.total)}catch{}return send(200,{id,total:row.total,items:order.items})
+   const id=checkout?reference:'KS-'+randomBytes(8).toString('hex').toUpperCase();const row={id,product:order.items.map(i=>i.product+' ('+i.size+' × '+i.quantity+')').join(' + '),size:order.items.length===1?order.items[0].size:'Karışık',quantity:order.quantity,items:order.items,total:order.total,name:name.trim(),phone,address:address.trim(),created:new Date().toISOString(),status:checkout?'Dekont alındı · Ödeme onayı bekliyor':'Onay bekliyor'};
+   if(checkout){row.hasReceipt=true;row.receiptExpiresAt=new Date(Date.now()+RECEIPT_TTL*1000).toISOString();
+    const digest=hash(JSON.stringify([row.name,row.phone,row.address,order.items,receipt]));const result=await redis('EVAL',"local prior=redis.call('GET',KEYS[1]); if prior then if prior==ARGV[1] then return 2 else return 0 end end; redis.call('SET',KEYS[1],ARGV[1],'EX',ARGV[4]); redis.call('SET',KEYS[2],ARGV[2],'EX',ARGV[4]); redis.call('LPUSH',KEYS[3],ARGV[3]); return 1",3,'ks:store:checkout:'+id,'ks:store:receipt:'+id,'ks:store:orders',digest,JSON.stringify(receipt),JSON.stringify(row),String(RECEIPT_TTL));
+    if(result===0)return send(409,{error:'Bu sipariş numarası farklı bir işlem için kullanılmış. Sepeti yeniden açın.'});
+    if(result!==1&&result!==2)throw Error('Storage unavailable');
+    if(result===1)try{await orderNotice(id,row.total,true)}catch{}
+    return send(200,{id,total:row.total,items:order.items,receiptReceived:true});
+   }
+   await redis('LPUSH','ks:store:orders',JSON.stringify(row));try{await orderNotice(id,row.total)}catch{}return send(200,{id,total:row.total,items:order.items})
   }
   if(!authConfigured())return send(503,{error:'Yönetim altyapısı henüz kurulmadı.'});
   if(req.method==='GET'&&action==='session'){const t=cookie(req);return send(200,{authenticated:!!(t&&await redis('GET',tokenKey(t)))})}
@@ -65,6 +75,7 @@ export default async function handler(req,res){
   const t=cookie(req);if(!t||!await redis('GET',tokenKey(t)))return send(401,{error:'Oturum açmalısın.'});
   if(action==='fanMembers'){const cursor=String(req.body?.cursor||'0');if(!/^\d{1,24}$/.test(cursor))return send(400,{error:'Geçersiz sayfa.'});const phase=req.body?.phase==='legacy'?'legacy':'account';const result=await redis('SCAN',cursor,'MATCH',phase==='legacy'?'ks:fan:member:*':'ks:fan:account:*','COUNT',100);const keys=result[1];const rows=keys.length?await redis('MGET',...keys):[];const members=rows.filter(Boolean).map(x=>JSON.parse(x)).filter(m=>m.id).map(m=>({id:m.id,fullName:m.fullName||'',name:m.name||'',joined:m.joined||'',secured:!!m.passwordHash}));return send(200,{members,cursor:String(result[0]),phase})}
   if(action==='orders'){const rows=await redis('LRANGE','ks:store:orders',0,199);return send(200,{orders:rows.map(x=>JSON.parse(x))})}
+  if(action==='orderReceipt'){const id=req.body?.id;if(!validOrderRef(id))return send(400,{error:'Geçersiz sipariş.'});const raw=await redis('GET','ks:store:receipt:'+id);if(!raw)return send(404,{error:'Dekont bulunamadı veya saklama süresi doldu.'});return send(200,{receipt:JSON.parse(raw)})}
   if(action==='logout'){await redis('DEL',tokenKey(t));setCookie(res,'',0);return send(200,{ok:true})}
   if(action==='uploadAudioPart'){
    const {id,index,total,base64}=req.body||{};if(typeof id!=='string'||!/^[a-f0-9-]{36}$/.test(id)||!Number.isInteger(index)||!Number.isInteger(total)||total<1||total>32||index<0||index>=total||typeof base64!=='string'||base64.length>480000||!/^[A-Za-z0-9+/]+={0,2}$/.test(base64))return send(400,{error:'Geçersiz ses parçası.'});

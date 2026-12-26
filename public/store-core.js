@@ -34,3 +34,8 @@ export function orderLines(input,catalog){
  }
  return {items:[...cart.values()],total,quantity:count};
 }
+
+// The existing, club-designated bank account. Payment is always external and manually verified.
+export const SHOP_BANK=Object.freeze({recipient:'Kayalıoğlu Spor Kulübü',iban:'TR900011100000000134326040'});
+export const RECEIPT_MAX=2000000;
+export const RECEIPT_TYPES=['image/jpeg','image/png','image/webp','application/pdf'];
