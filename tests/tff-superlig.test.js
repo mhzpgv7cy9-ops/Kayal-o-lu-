@@ -26,5 +26,5 @@ test('charset-aware official fetch uses fixed source, no personal data or AI ser
 test('official answer bypasses web provider, quota and fan auth without exposing other data; failure is explicit',async()=>{
  const call=async(table)=>{const handler=createHandler({env:{},now,leagueTable:async()=>table,db:async()=>assert.fail('no db'),generate:async()=>assert.fail('no provider')});const res={setHeader(){},status(n){this.code=n;return this},json(body){this.body=body;return this}};await handler({method:'POST',headers:{origin:'https://example.test',host:'example.test','sec-fetch-site':'same-origin'},body:{question:'Trendyol süper ligte kim liser'}},res);return res};
  const ok=await call(parseSuperLig(fixture(),now()));assert.equal(ok.code,200);assert.equal(ok.body.mode,'official');assert.match(ok.body.answer,/Galatasaray, 39 puanla/);
- const fail=await call(null);assert.equal(fail.code,200);assert.match(fail.body.answer,/doğrulayamadım/);assert.doesNotMatch(fail.body.answer,/Galatasaray/);
+ const fail=await call(null);assert.equal(fail.code,200);assert.match(fail.body.answer,/resmî tablo/);assert.doesNotMatch(fail.body.answer,/Galatasaray/);
 });

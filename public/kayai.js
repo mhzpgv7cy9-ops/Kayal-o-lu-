@@ -1,3 +1,4 @@
+import {ruleAnswer} from './kayai-rules.js';
 import {leagueIntent,externalLeagueContext} from './kayai-league.js';
 const officialStandings='https://manisaaskf.com.tr/puan-durumlari?group=28&league=4&season=1';
 const officialFixtures='https://manisaaskf.com.tr/fikstur?group=28&league=4&season=1';
@@ -10,6 +11,7 @@ const local=(answer,sources)=>({mode:'club',answer,sources});
 const appSource=(title,page)=>source(title,'https://kayaliogluspor.vercel.app/#'+page);
 export function localAnswer(question,{matches=[],standings=[],official,news=[],roster=[],sponsors=[],academy=[],store=[],youtube={},now=Date.now()}={}){
  const raw=normalize(question).trim().replace(/[?!.]+$/,'').trim();
+ const rules=ruleAnswer(question);if(rules)return rules;
  if(externalLeagueContext(raw))return null;
  const aliases=[
   [/^(?:tek|tekni|teknik|teknik dir(?:ekt(?:o(?:r)?)?)?|antr(?:en(?:o(?:r)?)?)?)$/,'teknik direktor kim'],
@@ -120,7 +122,7 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
  }
  void refreshKnowledge();
  function renderAnswer(result,notice='',login=false){
-  const label=result.mode==='web'?'WEB ARAŞTIRMASI · TAVILY + GROQ':result.mode==='tavily'?'WEB ARAŞTIRMASI · TAVILY YAPAY ZEKÂ ÖZETİ':result.mode==='web-results'?'WEB ARAMASI · KAYNAK ALINTILARI':result.mode==='official'?'TFF · RESMÎ PUAN CETVELİ':result.mode==='memory'?'KAYAI HAFIZASI · KULÜP ONAYLI BİLGİ':'KULÜP KAYITLARI · WEB ARAMASI DEĞİL';
+  const label=result.mode==='web'?'WEB ARAŞTIRMASI · TAVILY + GROQ':result.mode==='tavily'?'WEB ARAŞTIRMASI · TAVILY YAPAY ZEKÂ ÖZETİ':result.mode==='web-results'?'WEB ARAMASI · KAYNAK ALINTILARI':result.mode==='official-rule'?'IFAB · FUTBOL OYUN KURALLARI':result.mode==='official'?'TFF · RESMÎ PUAN CETVELİ':result.mode==='memory'?'KAYAI HAFIZASI · KULÜP ONAYLI BİLGİ':'KULÜP KAYITLARI · WEB ARAMASI DEĞİL';
   const refs=(Array.isArray(result.sources)?result.sources:[]).slice(0,4).map(s=>{try{const u=new URL(s.url);if(u.protocol!=='https:'||u.username||u.password)return null;return link(s.title||u.hostname,u.href)}catch{return null}}).filter(Boolean);
   const details=E('details','kayai-answer-details',E('summary','','Kaynak ve ayrıntılar'),E('span','meta kayai-mode',label),result.mode==='tavily'?E('p','meta','Tavily’nin otomatik özeti. Kaynakları ayrıca kontrol edin.'):null,result.checkedAt?E('p','meta','Kontrol: '+new Date(result.checkedAt).toLocaleString('tr-TR',{timeZone:'Europe/Istanbul'})):null,refs.length?E('div','kayai-sources',...refs):null);
   const card=E('article','kayai-answer',E('p','kayai-text',result.answer),details);
@@ -144,7 +146,7 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
    const recalled=recalledAnswer(q,knowledge);if(recalled){renderAnswer(recalled,fresh?'':'Kulüp hafızasının son kayıtlı yanıtı.');feedback.textContent='Yanıt hazır ✓';return}
    if(localResult){renderAnswer(localResult,fresh?'':'Kulüp hafızası şu anda yenilenemedi.');feedback.textContent='Yanıt hazır ✓';return}
    if(q.length<3){feedback.textContent='Bir iki harf daha yazarsan yardımcı olabilirim.';output.replaceChildren();return}
-   if(!available&&!leagueIntent(q)){fallback('Web yapay zekâsı henüz etkin değil.');return}
+   if(!available&&!leagueIntent(q)){fallback('Bu soruyu yanıtlamak için internet araştırması gerekiyor. Kulüp bilgileri ve ilgili resmî kaynaklara buradan ulaşabilirsin.');return}
    submit.textContent='Araştırılıyor…';
    const r=await fetcher('/api/kayai',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:q}),cache:'no-store',signal:AbortSignal.timeout(26000)});const j=await r.json();
    if(!r.ok){
@@ -152,7 +154,7 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
     fallback(j.error||'Web araştırması yapılamadı.',r.status===401);return
    }
    renderAnswer(j);
-  }catch{fallback('Web araştırması yapılamadı. Daha sonra yeniden deneyin.')}finally{submit.disabled=false;submit.textContent='Sor';if(feedback.textContent==='Soru alındı…')feedback.textContent='İşlem tamamlandı.';bringAnswer()}
+  }catch{fallback('Web araştırması yapılamadı. Daha sonra yeniden deneyin.')}finally{submit.disabled=false;submit.textContent='Sor';if(feedback.textContent==='Soru alındı…')feedback.textContent='Yanıt hazır ✓';bringAnswer()}
  };
  // Real click works for keyboard and mouse; touchend handles iPhone taps directly.
  // A gesture that moves or lasts too long is not a tap. Suppress the synthesized click.
@@ -178,6 +180,9 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
 export function kayaiMemoryAdmin({E,button,toast,fetcher=fetch}){
  const box=E('section','card kayai-card',E('h2','','kayAI öğrenme ve hafıza'),E('p','meta','Yalnızca kamuya açık ve doğrulanmış bilgiler yayımlayın. Onaylanan yanıt aynı soruda uygulama ve web sonuçlarından önce gösterilir. Güncel maç ve kadro verilerini ilgili yönetim bölümünden de düzeltin. Bekleyen öneriler 30 gün sonra inceleme listesinden çıkar.'));
  const notice=E('p','kayai-feedback');notice.setAttribute('role','status');const pendingBox=E('div',''),publishedBox=E('div','');
+ const diagnostic=E('p','kayai-feedback');diagnostic.setAttribute('role','status');
+ const testConnection=button('Yapay zekâ bağlantısını kontrol et',async()=>{if(testConnection.disabled)return;testConnection.disabled=true;diagnostic.textContent='Bağlantı kontrol ediliyor…';try{const r=await fetcher('/api/kayai?memory=diagnostics',{credentials:'same-origin',cache:'no-store',signal:AbortSignal.timeout(10000)}),j=await r.json();if(!r.ok)throw Error(j.error||'Kontrol gerçekleştirilemedi.');const g=j.groq||{};diagnostic.textContent=!g.configured?'Groq bağlantısı henüz yapılandırılmamış.':g.http===401||g.http===403?'Groq API anahtarı kabul edilmedi (HTTP '+g.http+').':g.http===200&&g.modelAvailable?'Groq bağlantısı ve model erişimi doğrulandı.':g.http===200?'Groq bağlantısı açık; seçili model erişilebilir değil.':'Groq bağlantısı şu anda doğrulanamadı (HTTP '+(g.http||'bağlantı')+').';if(!j.freeVerified)diagnostic.textContent+=' Ücretsiz kullanım onayı da kontrol edilmeli.'}catch(e){diagnostic.textContent=e.message}finally{testConnection.disabled=false}},'outline');box.append(testConnection,diagnostic);
+
  const request=async(action,fields={})=>{const r=await fetcher('/api/kayai'+(action?'':'?memory=admin'),{method:action?'POST':'GET',credentials:'same-origin',cache:'no-store',...(action?{headers:{'Content-Type':'application/json'},body:JSON.stringify({action,...fields})}:{}),signal:AbortSignal.timeout(12000)});const j=await r.json();if(!r.ok)throw Error(j.error||'Hafıza işlemi başarısız.');return j};
  const act=async(action,fields)=>{try{await request(action,fields);toast('kayAI hafızası güncellendi.');await load()}catch(e){notice.textContent=e.message}};
  function editor(row={},pending=false){const question=E('textarea','kayai-learning-input'),answer=E('textarea','kayai-learning-input'),src=E('input','kayai-learning-input');question.value=row.question||'';answer.value=row.answer||'';src.value=row.source||'';question.placeholder='Onaylanacak soru';question.maxLength=300;question.rows=2;answer.placeholder='Doğrulanmış Türkçe yanıt';answer.maxLength=1000;answer.rows=4;src.type='url';src.placeholder='Resmî kaynak HTTPS bağlantısı (isteğe bağlı)';
