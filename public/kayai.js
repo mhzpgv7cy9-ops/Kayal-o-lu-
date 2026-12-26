@@ -1,4 +1,4 @@
-import {fixtureIntent} from './kayai-fixtures.js';
+import {fixtureIntent} from './kayai-fixtures.js?v=125';
 import {ruleAnswer} from './kayai-rules.js';
 import {leagueIntent,externalLeagueContext} from './kayai-league.js';
 const officialStandings='https://manisaaskf.com.tr/puan-durumlari?group=28&league=4&season=1';
@@ -47,6 +47,10 @@ export function localAnswer(question,{matches=[],standings=[],official,news=[],r
  if(/(youtube|kayaliogluspor tv|canli yayin)/.test(q)&&youtube.channel)return local('Kayalıoğluspor TV yayınlarına kulüp uygulamasının TV bölümünden ulaşabilirsin.',[appSource('Kayalıoğluspor TV','tv'),source('YouTube kanalı',youtube.channel)]);
 
  if(/(kurulus|kuruldu|kos? kac yil|tarihce|renkleri|arma)/.test(q)&&/(kayalioglu|kulup|takim)/.test(q))return local('Kayalıoğluspor 1956 yılında kuruldu. Kulübümüzün renkleri sarı ve kırmızıdır.',[source('beIN SPORTS · kulüp tarihi',clubSource)]);
+ if(/(rakip|diger takim|gruptaki|akhisar grubu|grubun)/.test(q)&&/(puan|siralama|lider|kacinci|kimler|rakiplerimiz kim)/.test(q)&&standings.length){
+  const rows=standings.filter(r=>r.team&&(!/rakip|diger takim/.test(q)||!club(r.team)));
+  return local('Manisa 1. Amatör Lig · Akhisar grubu:\n'+rows.map(r=>r.team+(Number.isFinite(r.points)?' · '+r.points+' puan':'')).join('\n'),[source('Manisa ASKF · Puan durumu',officialStandings)]);
+ }
  if(/(puan|siralama|kacinci|lider)/.test(q)&&!/(gecmis|202[0-5]|hafta\s*\d)/.test(q)){
   const rows=standings.filter(r=>r.team),i=rows.findIndex(r=>club(r.team));if(i<0)return null;
   const r=rows[i],federation=official?.standings||[],officialIdx=federation.findIndex(r=>club(r.team)),fresh=official?.standingsAvailable&&official.standingsUpdatedAt&&officialIdx===i&&federation[officialIdx]?.points===r.points;
@@ -149,7 +153,7 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
   submit.disabled=true;submit.textContent='…';
   const fallback=(notice,login=false)=>{
    if(localResult){renderAnswer(reply,localResult,notice,login);return}
-   reply.replaceChildren(...[E('p','kayai-text',notice),login?button('Taraftar hesabına giriş',()=>go('membership'),'outline'):null,link('Manisa ASKF',officialFixtures),link('TFF','https://www.tff.org/'),link('IFAB · Futbol oyun kuralları','https://www.theifab.com/laws/latest/')].filter(Boolean));
+   reply.replaceChildren(...[E('p','kayai-text',notice),login?button('Taraftar hesabına giriş',()=>go('membership'),'outline'):null,link('Manisa ASKF',officialFixtures),link('Manisa’dan','https://manisadan.com/')].filter(Boolean));
   };
   try{
    // Every question refreshes the approved database, even if a club answer already exists.
