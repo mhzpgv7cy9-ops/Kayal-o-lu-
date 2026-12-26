@@ -51,3 +51,5 @@ test('all group fixtures remain separate from the club-only fixture list',()=>{
  assert.equal(a.groupFixtures[0].away,'Karabulutspor');
  assert.equal(a.groupFixtures[0].date,'2026-12-26T13:00');
 });
+
+test('ASKF official H notation is preserved and not silently dropped',()=>{const html=fixtures(10).replace('—','0(H) - 3').replace('Planlandı','Oynandı');const row=parseOfficialFixtures(html,10).groupFixtures[0];assert.equal(row.homeScore,0);assert.equal(row.awayScore,3);assert.equal(row.administrativeResult,true);assert.equal(row.officialScoreLabel,'0(H) - 3')});

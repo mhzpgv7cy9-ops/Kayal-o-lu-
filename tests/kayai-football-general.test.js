@@ -19,10 +19,7 @@ test('recognizes international football names and denies unrelated or English ge
  const rows=[{id:1,title:'IFAB',url:'https://www.theifab.com/',content:'Example content for football laws.'}];
  assert.equal(verifiedOutput({rows,text:JSON.stringify({answer:'The player is in an offside position when the ball is played to them.',sources:[1]})}),null);
 });
-test('if Tavily summary is English, show a short relevant Turkish source statement instead, not a nonanswer',()=>{
- const source={rows:[{id:1,title:'Örnek haber',url:'https://www.tff.org/',content:'Bursaspor, ligde 45 puanla birinci sırada yer aldı. Puan durumu güncellendi.'}],allTrusted:true,tavilySummary:'The sources do not provide information about the team.',question:'Bursaspor kaç puan'};
- const r=fallbackOutput(source);assert.equal(r.mode,'web-results');assert.match(r.answer,/Bursaspor, ligde 45 puanla/);assert.doesNotMatch(r.answer,/Türkçe otomatik özet/);assert.equal(r.sources[0].url,'https://www.tff.org/');
-});
+test('without a verified answer no arbitrary source snippet is returned',()=>{assert.equal(fallbackOutput({rows:[{id:1,title:'Örnek haber',url:'https://manisadan.com/',content:'Bursaspor, ligde 45 puanla birinci sırada yer aldı.'}],allTrusted:true,tavilySummary:'The sources do not provide information.',question:'Bursaspor kaç puan'}),null)});
 test('Groq credential diagnostic reports only status and model; protected behind admin session',async()=>{
  const env={KAYAI_GROQ_KEY:'gsk_mock_secret_for_test'};
  const status=await groqConnection(env,async(_url,opts)=>{assert.match(opts.headers.Authorization,/gsk_mock/);return {ok:false,status:401}});assert.equal(status.http,401);assert.doesNotMatch(JSON.stringify(status),/gsk_mock/);

@@ -1,4 +1,4 @@
-import {fixtureIntent} from './kayai-fixtures.js?v=126';
+import {fixtureIntent,NO_ANSWER,matchTeams} from './kayai-fixtures.js?v=127';
 import {ruleAnswer} from './kayai-rules.js';
 import {leagueIntent,externalLeagueContext} from './kayai-league.js';
 const officialStandings='https://manisaaskf.com.tr/puan-durumlari?group=28&league=4&season=1';
@@ -14,7 +14,7 @@ export function localAnswer(question,{matches=[],standings=[],official,news=[],r
  if(fixtureIntent(question))return null;
  const raw=normalize(question).trim().replace(/[?!.]+$/,'').trim();
  const rules=ruleAnswer(question);if(rules)return rules;
- if(externalLeagueContext(raw))return null;
+ if(externalLeagueContext(raw)||matchTeams(raw).some(t=>t!=='kayalioglu')||matchTeams(raw).length&&/\d{1,2}\s+(ocak|subat|mart|nisan|mayis|haziran|temmuz|agustos|eylul|ekim|kasim|aralik)/.test(raw))return null;
  const aliases=[
   [/^(?:tek|tekni|teknik|teknik dir(?:ekt(?:o(?:r)?)?)?|antr(?:en(?:o(?:r)?)?)?)$/,'teknik direktor kim'],
   [/^(?:sir|sira|siradaki|sonraki|gelecek|mac|maci|fikstur|fikst|ne zaman)$/,'siradaki mac ne zaman'],
@@ -161,15 +161,15 @@ export function kayaiView({E,button,link,go,getPublicData,fetcher=fetch}){
    const recalled=fixtureIntent(q)?null:recalledAnswer(q,knowledge);if(recalled){renderAnswer(reply,recalled,fresh?'':'Kulüp hafızasının son kayıtlı yanıtı.');feedback.textContent='Yanıt hazır ✓';return}
    if(localResult){renderAnswer(reply,localResult,fresh?'':'Kulüp hafızası şu anda yenilenemedi.');feedback.textContent='Yanıt hazır ✓';return}
    if(q.length<3){feedback.textContent='Bir iki harf daha yazarsan yardımcı olabilirim.';reply.replaceChildren(E('p','kayai-text','Bir iki harf daha yazarsan yardımcı olabilirim.'));return}
-   if(!available&&!leagueIntent(q)&&!fixtureIntent(q)){fallback('Bu soruyu yanıtlamak için internet araştırması gerekiyor. Kulüp bilgileri ve ilgili resmî kaynaklara buradan ulaşabilirsin.');return}
+   if(!available&&!leagueIntent(q)&&!fixtureIntent(q)){fallback(NO_ANSWER);return}
    submit.textContent='…';
    const r=await fetcher('/api/kayai',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:q}),cache:'no-store',signal:AbortSignal.timeout(26000)});const j=await r.json();
    if(!r.ok){
     if(j.code==='MONTHLY_QUOTA'){const alert=E('p','kayai-quota-alert','Aylık ücretsiz kotanızı doldurdunuz.');alert.setAttribute('role','alert');reply.replaceChildren(alert);if(localResult)renderAnswer(reply,localResult,'Aylık ücretsiz kotanızı doldurdunuz.');return}
-    fallback(j.error||'Web araştırması yapılamadı.',r.status===401);return
+    fallback(NO_ANSWER,r.status===401);return
    }
    renderAnswer(reply,j);
-  }catch{fallback('Web araştırması yapılamadı. Daha sonra yeniden deneyin.')}finally{submit.disabled=false;submit.textContent='Sor';if(feedback.textContent==='Soru alındı…')feedback.textContent='Yanıt hazır ✓';bringAnswer()}
+  }catch{fallback(NO_ANSWER)}finally{submit.disabled=false;submit.textContent='Sor';if(feedback.textContent==='Soru alındı…')feedback.textContent='Yanıt hazır ✓';bringAnswer()}
  };
  // Real click works for keyboard and mouse; touchend handles iPhone taps directly.
  // A gesture that moves or lasts too long is not a tap. Suppress the synthesized click.
