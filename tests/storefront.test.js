@@ -41,3 +41,14 @@ test('public order endpoint stores correct product/size/line totals, denies tamp
  assert.equal((await call({...base,items:[{...base.items[0],size:'S'}]})).code,400);assert.equal(stored.length,1);
  }finally{global.fetch=real;for(const k in env)delete process.env[k]}
 });
+
+test('Mağaza1956 replaces the prior default store banner without changing other slides',async()=>{
+ const {defaultAppearance,safeAppearance}=await import('../public/appearance.js');const d=defaultAppearance();
+ const before=structuredClone(d);before.banners[1]={title:'KAYALIOĞLU',subtitle:'STORE.',description:'Sarı kırmızı renkleri üzerinde taşı.',button:'Store’a git',target:'store',image:''};
+ const after=safeAppearance(before);
+ assert.equal(after.banners[1].title,'Mağaza1956');assert.equal(after.banners[1].button,'Mağazayı keşfet');
+ assert.deepEqual(after.banners[0],d.banners[0]);assert.deepEqual(after.banners[2],d.banners[2]);
+ const fs=await import('node:fs');const app=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8'),view=fs.readFileSync(new URL('../public/storefront.js',import.meta.url),'utf8'),sw=fs.readFileSync(new URL('../public/sw.js',import.meta.url),'utf8');
+ assert.match(app,/\['store','◇','Mağaza1956'\]/);assert.match(app,/store-forma-sari-2026','store-forma-cubuklu-2026/);assert.match(app,/magaza-banner-products/);assert.match(view,/logo.alt='Mağaza1956'/);
+ assert.match(sw,/magaza1956-logo.webp/);assert.match(sw,/store-forma-sari.webp/);assert.match(sw,/store-forma-cubuklu.webp/);
+});

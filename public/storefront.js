@@ -1,4 +1,4 @@
-import {normalizeSizes,productPrice,formatPrice,orderLines} from './store-core.js?v=128';
+import {normalizeSizes,productPrice,formatPrice,orderLines} from './store-core.js?v=129';
 export function createStorefront({E,button,link,photo,submitOrder,onPayment,notify=()=>{},getProducts,isOnline=()=>true,onPending=()=>{}}){
  const cart=new Map();let category='',query='',sort='featured',busy=false;
  const rows=()=>getProducts()||[];
@@ -39,7 +39,7 @@ export function createStorefront({E,button,link,photo,submitOrder,onPayment,noti
  }
  function view(){
   const products=rows(),categories=[...new Set(products.map(r=>r.category||'Kulüp Ürünleri'))];if(category&&!categories.includes(category))category='';
-  const list=E('div','store-product-grid'),filters=E('div','store-categories'),search=E('input','store-search'),sorter=E('select','store-sort');search.type='search';search.placeholder='Ürün ara…';search.setAttribute('aria-label','Store ürün ara');search.value=query;sorter.setAttribute('aria-label','Ürünleri sırala');
+  const list=E('div','store-product-grid'),filters=E('div','store-categories'),search=E('input','store-search'),sorter=E('select','store-sort');search.type='search';search.placeholder='Ürün ara…';search.setAttribute('aria-label','Mağaza1956 ürün ara');search.value=query;sorter.setAttribute('aria-label','Ürünleri sırala');
   for(const [v,t] of [['featured','Öne çıkanlar'],['low','Fiyat artan'],['high','Fiyat azalan']]){const o=E('option','',t);o.value=v;sorter.append(o)}sorter.value=sort;
   const label=E('p','store-result-count');
   const renderList=()=>{let visible=products.filter(p=>(!category||(p.category||'Kulüp Ürünleri')===category)&&(!query||clean(p.title+' '+p.body+' '+p.category).includes(clean(query))));if(sort==='low'||sort==='high')visible.sort((a,b)=>sort==='high'?(productPrice(b.price)||0)-(productPrice(a.price)||0):(productPrice(a.price)??Infinity)-(productPrice(b.price)??Infinity));else visible.sort((a,b)=>Number(b.id.startsWith('store-forma-'))-Number(a.id.startsWith('store-forma-')));
@@ -47,7 +47,7 @@ export function createStorefront({E,button,link,photo,submitOrder,onPayment,noti
   const renderFilters=()=>filters.replaceChildren(...['',...categories].map(c=>{const b=button(c||'Tüm ürünler',()=>{category=c;renderFilters();renderList()},'store-filter'+(category===c?' selected':''));b.setAttribute('aria-pressed',String(category===c));return b}));
   search.addEventListener('input',()=>{query=search.value;renderList()});sorter.addEventListener('change',()=>{sort=sorter.value;renderList()});
   displayCartButton=button('',showCart,'store-cart-button');displayCartButton.setAttribute('aria-label','Alışveriş sepetim');updateCount();renderFilters();renderList();
-  return E('div','storefront',E('section','store-hero',E('div','',E('p','store-eyebrow','1956 • RESMÎ KULÜP MAĞAZASI'),E('h1','','Kayalıoğluspor Store'),E('p','','Renklerimizi giy, kulübüne destek ol.')),displayCartButton),E('div','store-benefits',E('span','','● Resmî kulüp ürünleri'),E('span','','● Havale / EFT'),E('span','','● Stok ve teslimat teyidi')),E('section','store-catalog',filters,E('div','store-tools',search,sorter),label,list))
+  const logo=E('img','magaza-store-logo');logo.src='/media/magaza1956-logo.webp';logo.alt='Mağaza1956';return E('div','storefront',E('section','store-hero magaza-store-hero',E('div','',E('p','store-eyebrow','RESMÎ KULÜP MAĞAZASI'),E('h1','',logo),E('p','','1956’dan beri aynı renkler.')),displayCartButton),E('div','store-benefits',E('span','','● Resmî kulüp ürünleri'),E('span','','● Havale / EFT'),E('span','','● Stok ve teslimat teyidi')),E('section','store-catalog',filters,E('div','store-tools',search,sorter),label,list))
  }
  return {view,showCart};
 }

@@ -1,4 +1,4 @@
-import {fixtureIntent,NO_ANSWER,matchTeams} from './kayai-fixtures.js?v=128';
+import {fixtureIntent,NO_ANSWER,matchTeams} from './kayai-fixtures.js?v=129';
 import {ruleAnswer} from './kayai-rules.js';
 import {leagueIntent,externalLeagueContext} from './kayai-league.js';
 const officialStandings='https://manisaaskf.com.tr/puan-durumlari?group=28&league=4&season=1';
@@ -43,7 +43,7 @@ export function localAnswer(question,{matches=[],standings=[],official,news=[],r
  }
  if(/sponsor/.test(q)&&sponsors.length)return local('Kulüp uygulamasında kayıtlı sponsorlar:\n'+sponsors.map(r=>r.name).filter(Boolean).join('\n'),[appSource('Sponsorlar','sponsors')]);
  if(/(akademi|futbol okulu)/.test(q)&&academy.length)return local('Kayıtlı futbol akademisi programları:\n'+academy.map(r=>[r.title,r.schedule,r.venue].filter(Boolean).join(' · ')).join('\n'),[appSource('Futbol akademisi','academy')]);
- if(/(forma|store|magaza|urun)/.test(q)&&!/(forma no|forma numara|giy|giydi|giye|forma ile|formayla|formasi ile|formayla|mac|karsilas)/.test(q)&&(/^(forma|formalar)$/.test(q)||/(store|magaza|urun|fiyat|satin|stok|beden|siparis)/.test(q))&&store.length)return local('Kulüp mağazasındaki ürünler:\n'+store.map(r=>[r.title,r.price].filter(Boolean).join(' · ')).join('\n'),[appSource('Store','store')]);
+ if(/(forma|store|magaza|urun)/.test(q)&&!/(forma no|forma numara|giy|giydi|giye|forma ile|formayla|formasi ile|formayla|mac|karsilas)/.test(q)&&(/^(forma|formalar)$/.test(q)||/(store|magaza|urun|fiyat|satin|stok|beden|siparis)/.test(q))&&store.length)return local('Kulüp mağazasındaki ürünler:\n'+store.map(r=>[r.title,r.price].filter(Boolean).join(' · ')).join('\n'),[appSource('Mağaza1956','store')]);
  if(/(youtube|kayaliogluspor tv|canli yayin)/.test(q)&&youtube.channel)return local('Kayalıoğluspor TV yayınlarına kulüp uygulamasının TV bölümünden ulaşabilirsin.',[appSource('Kayalıoğluspor TV','tv'),source('YouTube kanalı',youtube.channel)]);
 
  if(/(kurulus|kuruldu|kos? kac yil|tarihce|renkleri|arma)/.test(q)&&/(kayalioglu|kulup|takim)/.test(q))return local('Kayalıoğluspor 1956 yılında kuruldu. Kulübümüzün renkleri sarı ve kırmızıdır.',[source('beIN SPORTS · kulüp tarihi',clubSource)]);
