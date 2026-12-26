@@ -170,3 +170,6 @@ table .team-crest{width:25px;height:25px;flex-basis:25px}
 /* Preserve the complete official application name on narrow mobile displays. */
 @media(max-width:650px){.header{height:auto;min-height:65px;padding-block:9px 10px}.header .brand{align-items:center}.header .brand small{font-size:10px;letter-spacing:0;margin-top:3px;white-space:normal}.header .brand span{overflow:visible}.header #menu{flex:none}}
 @media(max-width:360px){.header{padding-inline:10px;gap:5px}.header .brand{gap:6px}.header .brand img{width:36px;height:36px}.header .brand small{font-size:9px;line-height:1.2}}
+
+/* Match centre supporter artwork: preserve the complete uncropped original. */
+.match-supporter-banner{display:flex;justify-content:center;align-items:center;margin:4px 0 16px;padding:7px 8px 0;background:transparent}.match-supporter-banner-image{display:block;width:min(100%,720px);height:auto;object-fit:contain;aspect-ratio:3/1;max-width:100%}@media(max-width:650px){.match-supporter-banner{margin:0 0 12px;padding:2px 0}}

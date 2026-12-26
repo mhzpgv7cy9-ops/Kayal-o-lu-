@@ -1,23 +1,23 @@
-import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=117';
-import {clubInboxView,adminInboxView} from './club-inbox.js?v=117';
-import {mediaStudioView} from './media-studio.js?v=117';
-import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=117';
-import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=117';
-import {academyView} from './academy.js?v=117';
-import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=117';
-import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=117';
-import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=117';
-import {clubMemoryView,memoryModerationView} from './club-memory.js?v=117';
-import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=117';
-import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=117';
-import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=117';
-import {magazineCard,magazinePagesField} from './magazine-reader.js?v=117';
-import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=117';
-import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=117';
-import './notice-badge.js?v=117';
-import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=117';
-import {crestFor,canonicalTeamKey} from './team-crests.js?v=117';
-import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=117';
+import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=118';
+import {clubInboxView,adminInboxView} from './club-inbox.js?v=118';
+import {mediaStudioView} from './media-studio.js?v=118';
+import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=118';
+import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=118';
+import {academyView} from './academy.js?v=118';
+import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=118';
+import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=118';
+import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=118';
+import {clubMemoryView,memoryModerationView} from './club-memory.js?v=118';
+import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=118';
+import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=118';
+import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=118';
+import {magazineCard,magazinePagesField} from './magazine-reader.js?v=118';
+import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=118';
+import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=118';
+import './notice-badge.js?v=118';
+import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=118';
+import {crestFor,canonicalTeamKey} from './team-crests.js?v=118';
+import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=118';
 const incomingNotice=new URLSearchParams(location.search).get('notice');if(incomingNotice){const safe=/^[a-zA-Z0-9-]{1,128}$/.test(incomingNotice)&&incomingNotice!=='latest'?'/'+incomingNotice:'';history.replaceState(null,'','/#notifications'+safe);}
 async function straightenTff(image){
  if(!window.cv?.Mat){await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://docs.opencv.org/4.10.0/opencv.js';s.onload=resolve;s.onerror=reject;document.head.append(s)});if(window.cv?.then)window.cv=await window.cv;else if(!window.cv?.Mat)await new Promise((resolve,reject)=>{const start=Date.now();const timer=setInterval(()=>{if(window.cv?.Mat){clearInterval(timer);resolve()}else if(Date.now()-start>20000){clearInterval(timer);reject(Error('Belge düzeltme motoru yüklenemedi'))}},100)})}
@@ -128,7 +128,8 @@ function home(){
  const quick=E('div','grid three',menu.filter(x=>['news','standings','players','tv','fans','sponsors','polls','archive','travel','academy','messages','kayai'].includes(x[0])).map(([k,i,t])=>{const b=button('',()=>go(k),'quick');b.append(E('span','',i),t);return b}));
  return [hero,smartMatchday(),m?section(matchTitle,matchCard(m),'matches'):null,leaguePanel(),section('Kulüp',quick),section('Son haberler',grid(sortDate(publicNews()).slice(0,2),article),'news')]
 }
-function matches(){const filtered=publicMatches().filter(m=>matchFilter==='all'||m.status===matchFilter);return [heading('Maç merkezi','Fikstür, sonuçlar, canlı skor ve ilk 11.',calendarFixtures(publicMatches()).length?button('Tüm yaklaşan maçları takvime ekle',()=>shareMatchCalendar(publicMatches(),{toast}),'outline'):null),smartMatchday(),E('p','muted',officialFixtureLabel(liveFeed.official,liveFeed.available)),link('Resmî fikstür',ASKF_FIXTURES_URL),E('div','tabs',[['all','Tümü'],['live','Canlı'],['scheduled','Fikstür'],['finished','Sonuçlar']].map(([v,t])=>button(t,()=>{matchFilter=v;render()},matchFilter===v?'active':''))),grid(sortDate(filtered),matchCard),leaguePanel()]}
+function matchSupporterBanner(){const image=E('img','match-supporter-banner-image');image.src='/media/sadece-kayaliogluspor.webp';image.alt='Sadece Kayalıoğluspor';image.width=1440;image.height=480;image.decoding='async';return E('div','match-supporter-banner',image)}
+function matches(){const filtered=publicMatches().filter(m=>matchFilter==='all'||m.status===matchFilter);return [heading('Maç merkezi','Fikstür, sonuçlar, canlı skor ve ilk 11.',calendarFixtures(publicMatches()).length?button('Tüm yaklaşan maçları takvime ekle',()=>shareMatchCalendar(publicMatches(),{toast}),'outline'):null),matchSupporterBanner(),smartMatchday(),E('p','muted',officialFixtureLabel(liveFeed.official,liveFeed.available)),link('Resmî fikstür',ASKF_FIXTURES_URL),E('div','tabs',[['all','Tümü'],['live','Canlı'],['scheduled','Fikstür'],['finished','Sonuçlar']].map(([v,t])=>button(t,()=>{matchFilter=v;render()},matchFilter===v?'active':''))),grid(sortDate(filtered),matchCard),leaguePanel()]}
 const initialStandings=[{"id":"league-2026-0","team":"Akhisar 1922 Spor","played":7,"won":6,"drawn":1,"lost":0,"gf":17,"ga":7,"points":19},{"id":"league-2026-1","team":"Kayalıoğluspor","played":8,"won":6,"drawn":0,"lost":2,"gf":18,"ga":10,"points":18},{"id":"league-2026-2","team":"Karakurt Gençlikspor","played":8,"won":5,"drawn":1,"lost":2,"gf":19,"ga":10,"points":16},{"id":"league-2026-3","team":"Karabulutspor","played":8,"won":3,"drawn":0,"lost":5,"gf":16,"ga":15,"points":9},{"id":"league-2026-4","team":"Kırkağaç Altay","played":8,"won":2,"drawn":1,"lost":5,"gf":11,"ga":23,"points":7},{"id":"league-2026-5","team":"Turgutalp Gençlikspor","played":8,"won":2,"drawn":0,"lost":6,"gf":8,"ga":16,"points":6},{"id":"league-2026-6","team":"Gölmarmaraspor","played":7,"won":1,"drawn":1,"lost":5,"gf":10,"ga":18,"points":4}];
 function leagueRows(){return officialLeagueRows(data.standings,initialStandings,liveFeed.official)}
 function leagueTable(compact=false){const rows=leagueRows();return E('div','table-wrap',E('table','',E('thead','',E('tr','',(compact?['#','Takım','O','AV','P']:['#','Takım','O','G','B','M','A','Y','AV','P']).map(t=>E('th','',t)))),E('tbody','',rows.map((r,i)=>E('tr','',(compact?[i+1,r.team,r.played,r.gf-r.ga,r.points]:[i+1,r.team,r.played,r.won,r.drawn,r.lost,r.gf,r.ga,r.gf-r.ga,r.points]).map((v,col)=>{const content=col===1?teamIdentity(v):v;return E('td','',r.team.toLocaleLowerCase('tr')==='kayalıoğluspor'?E('strong','',content):content)}))))))}
