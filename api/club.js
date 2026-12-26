@@ -1,3 +1,4 @@
+import {initializeStore,orderLines,CATALOG_VERSION} from '../public/store-core.js';
 import {sanitizeAppearance} from '../public/appearance.js';
 import {orderNotice} from './push.js';
 import {randomBytes,createHash,scryptSync,timingSafeEqual} from 'node:crypto';
@@ -20,7 +21,7 @@ const cookie=req=>(req.headers.cookie||'').match(/(?:^|;\s*)ks_session=([a-f0-9]
 const setCookie=(res,t,max)=>res.setHeader('Set-Cookie','ks_session='+t+'; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age='+max);
 function sameOrigin(req){try{return new URL(req.headers.origin).host===req.headers.host&&new URL(req.headers.origin).protocol==='https:'}catch{return false}}
 function passwordOk(v){if(typeof v!=='string'||v.length>200)return false;if(validHash()){const [salt,key]=process.env.ADMIN_PASSWORD_HASH.split(':');return timingSafeEqual(scryptSync(v,salt,64),Buffer.from(key,'hex'))}if(!validPassword())return false;return timingSafeEqual(Buffer.from(hash(v),'hex'),Buffer.from(hash(process.env.ADMIN_PASSWORD),'hex'))}
-async function current(){const raw=await redis('GET',KEY);return raw?JSON.parse(raw):blank()}
+async function current(){const raw=await redis('GET',KEY);return initializeStore(raw?JSON.parse(raw):blank())}
 function audioType(b){if(b.length<12)return null;if(b.toString('ascii',0,3)==='ID3')return 'audio/mpeg';if(b.toString('ascii',0,4)==='RIFF'&&b.toString('ascii',8,12)==='WAVE')return 'audio/wav';if(b.toString('ascii',4,8)==='ftyp')return 'audio/mp4';if(b.toString('ascii',0,4)==='OggS')return 'audio/ogg';if(b.toString('ascii',0,4)==='fLaC')return 'audio/flac';if(b[0]===255&&(b[1]&246)===240)return 'audio/aac';if(b[0]===255&&(b[1]&224)===224)return 'audio/mpeg';return null}
 export default async function handler(req,res){
  res.setHeader('Cache-Control','no-store');res.setHeader('Content-Type','application/json; charset=utf-8');
@@ -42,10 +43,11 @@ export default async function handler(req,res){
   if(req.method==='GET'&&action===''){if(req.query?.public==='1')res.setHeader('Cache-Control','public, max-age=0, s-maxage=5, stale-while-revalidate=5');return configured()?send(200,{data:await current(),configured:authConfigured()}):send(200,{data:blank(),configured:false})}
   if(req.method==='POST'&&action==='order'){
    if(!configured()||!sameOrigin(req))return send(403,{error:'Geçersiz istek.'});
-   const {size,quantity,name,phone,address}=req.body||{};
-   if(size!=='L'||!Number.isInteger(quantity)||quantity<1||quantity>10||typeof name!=='string'||name.trim().length<2||name.length>100||typeof phone!=='string'||!/^[+0-9 ()-]{10,25}$/.test(phone)||typeof address!=='string'||address.trim().length<12||address.length>500)return send(400,{error:'Sipariş bilgilerini kontrol edin.'});
+   const {name,phone,address}=req.body||{};
+   if(typeof name!=='string'||name.trim().length<2||name.length>100||typeof phone!=='string'||!/^[+0-9 ()-]{10,25}$/.test(phone)||typeof address!=='string'||address.trim().length<12||address.length>500)return send(400,{error:'Sipariş bilgilerini kontrol edin.'});
+   let order;try{order=orderLines(req.body,(await current()).store)}catch(e){return send(400,{error:e.message})}
    const rate='ks:order:rate:'+hash(String(req.headers['x-real-ip']||req.headers['x-forwarded-for']||'unknown').split(',')[0]);const n=await redis('EVAL',"local n=redis.call('INCR',KEYS[1]); if n==1 then redis.call('EXPIRE',KEYS[1],3600) end; return n",1,rate);if(n>10)return send(429,{error:'Daha sonra tekrar deneyin.'});
-   const id='KS-'+randomBytes(8).toString('hex').toUpperCase();const row={id,product:'Kırmızı Kayalıoğluspor tişörtü',size,quantity,unitPrice:1000,total:quantity*1000,name:name.trim(),phone,address:address.trim(),created:new Date().toISOString(),status:'Onay bekliyor'};await redis('LPUSH','ks:store:orders',JSON.stringify(row));try{await orderNotice(id,row.total)}catch{}return send(200,{id,total:row.total})
+   const id='KS-'+randomBytes(8).toString('hex').toUpperCase();const row={id,product:order.items.map(i=>i.product+' ('+i.size+' × '+i.quantity+')').join(' + '),size:order.items.length===1?order.items[0].size:'Karışık',quantity:order.quantity,items:order.items,total:order.total,name:name.trim(),phone,address:address.trim(),created:new Date().toISOString(),status:'Onay bekliyor'};await redis('LPUSH','ks:store:orders',JSON.stringify(row));try{await orderNotice(id,row.total)}catch{}return send(200,{id,total:row.total,items:order.items})
   }
   if(!authConfigured())return send(503,{error:'Yönetim altyapısı henüz kurulmadı.'});
   if(req.method==='GET'&&action==='session'){const t=cookie(req);return send(200,{authenticated:!!(t&&await redis('GET',tokenKey(t)))})}
@@ -91,6 +93,17 @@ export default async function handler(req,res){
    if(Array.isArray(candidate?.matches)&&candidate.matches.some(row=>row&&typeof row==='object'&&!Object.hasOwn(row,'weatherForecast'))){
     const old=await current(),prior=new Map((old.matches||[]).map(m=>[m.id,m.weatherForecast]));
     candidate={...candidate,matches:candidate.matches.map(row=>row&&typeof row==='object'&&!Object.hasOwn(row,'weatherForecast')&&prior.has(row.id)?{...row,weatherForecast:prior.get(row.id)??''}:row)};
+   }
+   if(candidate?.storeCatalogVersion!==CATALOG_VERSION){
+    const old=await current(),byId=new Map((old.store||[]).map(r=>[r.id,r]));
+    const rows=Array.isArray(candidate?.store)?candidate.store:[];
+    const preserved=rows.map(r=>({...r,category:r.category??byId.get(r.id)?.category??'',sizes:r.sizes??byId.get(r.id)?.sizes??''}));
+    // Old app versions could not deliberately remove the newly introduced kit records.
+    const ids=new Set(preserved.map(r=>r.id));candidate={...candidate,storeCatalogVersion:CATALOG_VERSION,store:[...preserved,...old.store.filter(r=>r.id.startsWith('store-forma-')&&!ids.has(r.id))]};
+   }
+   if(Array.isArray(candidate?.store)&&candidate.store.some(r=>!Object.hasOwn(r,'category')||!Object.hasOwn(r,'sizes'))){
+    const byId=new Map((await current()).store.map(r=>[r.id,r]));
+    candidate={...candidate,store:candidate.store.map(r=>({...r,category:r.category??byId.get(r.id)?.category??'',sizes:r.sizes??byId.get(r.id)?.sizes??''}))};
    }
    if(!Object.hasOwn(candidate||{},'academy'))candidate={...candidate,academy:(await current()).academy||[]};
    let next;try{next=sanitize(candidate)}catch(e){return send(400,{error:e.message})}

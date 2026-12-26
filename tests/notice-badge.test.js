@@ -44,8 +44,8 @@ test('app shell has accessible bell and same cache version as service worker',()
  const html=readFileSync(new URL('../public/index.html',import.meta.url),'utf8'),app=readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
  assert.match(html,/id="notice-bell"[^>]+aria-label="Bildirimler"/);
  assert.match(html,/id="notice-count" hidden/);
- assert.match(app,/notice-badge\.js\?v=127/);
- assert.match(sw,/notice-badge\.js\?v=127/);
+ assert.match(app,/notice-badge\.js\?v=128/);
+ assert.match(sw,/notice-badge\.js\?v=128/);
  assert.match(app,/type:'readThrough',at:readAt/);
 });
 

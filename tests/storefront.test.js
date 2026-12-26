@@ -1,0 +1,43 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {initializeStore,orderLines,LEGACY_ID,SEED,productPrice} from '../public/store-core.js';
+import {blank,sanitize} from '../lib/model.js';
+import handler from '../api/club.js';
+const legacy={id:LEGACY_ID,title:'Diadora üst yuvarlak yaka',body:'Mevcut beden L',price:'1000',image:'',website:''};
+test('seed two distinct categories, both M/L/XL and set price 1500, preserve existing shirt, do not resurrect deleted kit',()=>{
+ const data=initializeStore({...blank(),store:[legacy]});
+ assert.equal(data.store.length,3);assert.equal(data.store[0].sizes,'L');
+ for(const row of data.store.slice(1)){assert.equal(row.price,'1500');assert.equal(row.sizes,'M,L,XL');assert.match(row.body,/Alt ve üst birlikte/);}
+ assert.equal(new Set(data.store.slice(1).map(r=>r.category)).size,2);
+ assert.ok(!data.store.some(r=>r.id==='store-forma-kirmizi-2026'));
+ const removed=sanitize({...data,store:data.store.filter(r=>r.id!==SEED[0].id)});
+ assert.equal(initializeStore(removed).store.length,2);
+ assert.throws(()=>sanitize({...data,store:[{...SEED[0],sizes:'M,INVALID'}]}));
+});
+test('cart validates product, sizes and server price; mixed order totals 3000, legacy shirt remains 1000 L only',()=>{
+ const catalog=initializeStore({...blank(),store:[legacy]}).store;
+ const items=[{productId:SEED[0].id,size:'M',quantity:1,expectedPrice:1500},{productId:SEED[1].id,size:'XL',quantity:1,expectedPrice:1500}];
+ const order=orderLines({items},catalog);assert.equal(order.total,3000);assert.equal(order.quantity,2);
+ assert.equal(orderLines({items:[{...items[0],quantity:2}]},catalog).total,3000);
+ assert.equal(orderLines({size:'L',quantity:1},catalog).total,1000);
+ for(const m of [{...items[0],expectedPrice:100},{...items[0],productId:'red'},{...items[0],size:'S'},{...items[0],quantity:-1}])assert.throws(()=>orderLines({items:[m]},catalog));
+ assert.throws(()=>orderLines({size:'M',quantity:1},catalog));assert.throws(()=>orderLines({items:[items[0]]},catalog.filter(r=>r.id!==SEED[0].id)));assert.equal(productPrice('0'),null);
+});
+test('public order endpoint stores correct product/size/line totals, denies tampered values and invalid or discontinued items, never sends real order',async()=>{
+ const real=global.fetch,env={UPSTASH_REDIS_REST_URL:'https://mock-store.invalid',UPSTASH_REDIS_REST_TOKEN:'mock',ADMIN_PASSWORD:'test-only-password-for-store'};
+ Object.assign(process.env,env);let stored=[],rate=0;
+ global.fetch=async(url,o)=>{assert.equal(url,env.UPSTASH_REDIS_REST_URL);const [cmd,...args]=JSON.parse(o.body);let result=null;
+ if(cmd==='GET'&&args[0]==='kayaliogluspor:content:v1')result=JSON.stringify({...blank(),store:[legacy]});
+ if(cmd==='EVAL')result=++rate;
+ if(cmd==='LPUSH'&&args[0]==='ks:store:orders'){stored.push(JSON.parse(args[1]));result=1;}
+ return {ok:true,json:async()=>({result})}};
+ const call=async(body,origin='https://ks.test')=>{const res={setHeader(){},status(n){this.code=n;return this},json(v){this.body=v;return this}};await handler({method:'POST',query:{action:'order'},body,headers:{host:'ks.test',origin}},res);return res};
+ const base={name:'Test Müşteri',phone:'00000000000',address:'Test örnek teslimat adresi',items:[{productId:SEED[0].id,size:'L',quantity:1,expectedPrice:1500},{productId:SEED[1].id,size:'XL',quantity:2,expectedPrice:1500}]};
+ try{
+ assert.equal((await call(base,'https://bad.test')).code,403);
+ assert.equal((await call({...base,items:[{...base.items[0],expectedPrice:1}]})).code,400);
+ assert.equal(stored.length,0);
+ const r=await call(base);assert.equal(r.code,200);assert.equal(r.body.total,4500);assert.equal(stored.length,1);assert.equal(stored[0].items[1].total,3000);assert.equal(stored[0].items[1].size,'XL');
+ assert.equal((await call({...base,items:[{...base.items[0],size:'S'}]})).code,400);assert.equal(stored.length,1);
+ }finally{global.fetch=real;for(const k in env)delete process.env[k]}
+});

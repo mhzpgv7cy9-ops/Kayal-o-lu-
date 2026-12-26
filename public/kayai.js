@@ -1,4 +1,4 @@
-import {fixtureIntent,NO_ANSWER,matchTeams} from './kayai-fixtures.js?v=127';
+import {fixtureIntent,NO_ANSWER,matchTeams} from './kayai-fixtures.js?v=128';
 import {ruleAnswer} from './kayai-rules.js';
 import {leagueIntent,externalLeagueContext} from './kayai-league.js';
 const officialStandings='https://manisaaskf.com.tr/puan-durumlari?group=28&league=4&season=1';
