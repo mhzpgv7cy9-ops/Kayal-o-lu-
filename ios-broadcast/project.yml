@@ -1,0 +1,41 @@
+name: KayalioglusporTV
+options:
+  bundleIdPrefix: tr.kayaliogluspor
+  deploymentTarget:
+    iOS: "16.0"
+packages:
+  HaishinKit:
+    url: https://github.com/HaishinKit/HaishinKit.swift.git
+    exactVersion: 2.3.2
+targets:
+  KayalioglusporTV:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+      - path: Resources
+        buildPhase: resources
+    dependencies:
+      - package: HaishinKit
+        product: HaishinKit
+      - package: HaishinKit
+        product: RTMPHaishinKit
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: "Kayalıoğluspor TV"
+        NSCameraUsageDescription: "Maç yayınını hazırlamak için kameraya erişim gerekir."
+        NSMicrophoneUsageDescription: "Maçın saha sesini yayına eklemek için mikrofon gerekir."
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationLandscapeRight
+          - UIInterfaceOrientationLandscapeLeft
+        UILaunchScreen: {}
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: tr.kayaliogluspor.tv.studio
+        SWIFT_VERSION: "5.0"
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+    scheme:
+      testTargets: []
