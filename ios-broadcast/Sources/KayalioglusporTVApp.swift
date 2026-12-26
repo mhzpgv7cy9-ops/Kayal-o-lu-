@@ -12,6 +12,7 @@ struct StudioView: View {
     @State private var password = ""
     @State private var streamKey = ""
     @State private var testConfirmed = false
+    @State private var minute = ""
     private let gold = Color(red: 1, green: 0.8, blue: 0.15)
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
@@ -42,11 +43,47 @@ struct StudioView: View {
                     }.frame(maxWidth: .infinity, maxHeight: .infinity)
                     ScrollView {
                         VStack(alignment: .leading, spacing: 8) {
+                            Picker("Yayın kalitesi", selection: $model.quality) { ForEach(StudioQuality.allCases) { Text($0.rawValue).tag($0) } }.disabled(model.preview || model.busy)
                             Picker("Maç", selection: $model.selectedID) {
                                 Text("Maç seç").tag("")
                                 ForEach(model.matches) { Text($0.home + " – " + $0.away).tag($0.id) }
                             }
-                            Text(model.match?.score ?? "– : –").font(.title2.weight(.black))
+                            Text(model.effectiveMatch?.score ?? "– : –").font(.title2.weight(.black))
+                            Toggle("Yerel skor / kronometre", isOn: $model.manualMode)
+                            Text(model.manualMode ? "Yalnızca yayın grafiği; kulüp maç kaydı değişmez." : "Kulübün maç kaydı otomatik okunur.").font(.caption).foregroundStyle(.secondary)
+                            if model.manualMode {
+                                Text(model.localClock).font(.title3.monospacedDigit().weight(.bold)).foregroundStyle(gold)
+                                Button(model.local.running ? "⏸ Duraklat" : "▶ Kronometre") { Task { await model.toggleClock() } }.buttonStyle(.bordered)
+                                HStack {
+                                    TextField("Dakika", text: $minute).keyboardType(.numberPad).textFieldStyle(.roundedBorder)
+                                    Button("Ayarla") { if let n = Int(minute) { Task { await model.setMinute(n) }; minute = "" } }.buttonStyle(.bordered)
+                                }
+                                HStack {
+                                    Button("İlk yarı") { Task { await model.setPhase(.first) } }
+                                    Button("Devre") { Task { await model.setPhase(.half) } }
+                                }.buttonStyle(.bordered)
+                                HStack {
+                                    Button("2. yarı") { Task { await model.setPhase(.second) } }
+                                    Button("Maç sonu") { Task { await model.setPhase(.end) } }
+                                }.buttonStyle(.bordered)
+                                ForEach(["home", "away"], id: \.self) { side in
+                                    Text(side == "home" ? (model.match?.home ?? "Ev sahibi") : (model.match?.away ?? "Deplasman")).font(.caption.weight(.bold))
+                                    HStack {
+                                        Button("⚽ Gol +") { Task { await model.changeGoal(side, by: 1) } }.tint(.red)
+                                        Button("− Düzelt") { Task { await model.changeGoal(side, by: -1) } }
+                                    }.buttonStyle(.bordered)
+                                    HStack {
+                                        Button("🟨") { Task { await model.event(side, "Sarı kart") } }
+                                        Button("🟥") { Task { await model.event(side, "Kırmızı kart") } }
+                                        Button("⇄") { Task { await model.event(side, "Oyuncu değişikliği") } }
+                                    }.buttonStyle(.bordered)
+                                }
+                                ForEach(Array(model.local.events.prefix(6))) { event in
+                                    Text(event.minute + " • " + event.label + (event.side.map { $0 == "home" ? " · Ev sahibi" : " · Deplasman" } ?? "")).font(.caption2)
+                                }
+                            }
+                            Button(model.micMuted ? "🎙 Mikrofonu aç" : "🎙 Mikrofonu kapat") { Task { await model.toggleMicrophone() } }.buttonStyle(.bordered)
+
                             Picker("Sahne", selection: $model.scene) { ForEach(StudioScene.allCases) { Text($0.rawValue).tag($0) } }
                             Picker("Sponsor", selection: $model.selectedSponsor) { Text("Yok").tag(""); ForEach(model.sponsors) { Text($0.name).tag($0.id) } }
                             Toggle("Skor tabelası", isOn: $model.showScore)
@@ -68,7 +105,8 @@ struct StudioView: View {
             }
             Text(model.message).font(.caption).foregroundStyle(.secondary).lineLimit(2)
         }.padding(12)
-        .onChange(of: model.selectedID) { _ in Task { await model.updateOverlay() } }
+        .onChange(of: model.selectedID) { _ in Task { await model.resetLocal() } }
+        .onChange(of: model.manualMode) { _ in Task { if model.manualMode { await model.resetLocal() } else { await model.updateOverlay() } } }
         .onChange(of: model.selectedSponsor) { _ in Task { await model.changeSponsor() } }
         .onChange(of: model.scene) { _ in Task { await model.updateOverlay() } }
         .onChange(of: model.showScore) { _ in Task { await model.updateOverlay() } }

@@ -16,9 +16,9 @@ enum StudioGraphics {
         Bundle.main.url(forResource: name, withExtension: "png").flatMap { UIImage(contentsOfFile: $0.path) }
     }
     static func make(match: ClubMatch?, scene: StudioScene, showScore: Bool, showLogo: Bool,
-                     sponsorName: String, sponsorData: Data?, rehearsal: Bool) -> Data? {
+                     sponsorName: String, sponsorData: Data?, rehearsal: Bool, goalSide: String? = nil, renderScale: CGFloat = 1) -> Data? {
         let format = UIGraphicsImageRendererFormat()
-        format.scale = 1
+        format.scale = renderScale
         format.opaque = false
         let burgundy = UIColor(red: 0.64, green: 0.05, blue: 0.16, alpha: 1)
         let gold = UIColor(red: 1, green: 0.8, blue: 0.14, alpha: 1)
@@ -72,6 +72,11 @@ enum StudioGraphics {
                 image(im, in: CGRect(x: 931, y: 600, width: 155, height: 72))
                 title(sponsorName, CGRect(x: im == nil ? 937 : 1093, y: 622, width: im == nil ? 300 : 150, height: 36), 20, burgundy, centered: im == nil)
             }
+            if let goalSide, scene == .camera {
+                box(CGRect(x: 32, y: 148, width: 638, height: 78), burgundy)
+                box(CGRect(x: 32, y: 148, width: 10, height: 78), gold)
+                title("GOL!  " + (goalSide == "home" ? match?.home ?? "" : match?.away ?? ""), CGRect(x: 56, y: 163, width: 600, height: 60), 36)
+            }
             if rehearsal {
                 box(CGRect(x: 32, y: 653, width: 272, height: 35), burgundy)
                 title("DENEME • YAYIN YOK", CGRect(x: 44, y: 657, width: 260, height: 32), 20)
@@ -84,14 +89,15 @@ enum StudioGraphics {
 func setBroadcastOverlay(_ data: Data, mixer: MediaMixer) async throws {
     guard let image = CIImage(data: data) else { throw StudioError.invalidResponse }
     let screen = await mixer.screen
-    screen.size = CGSize(width: 1280, height: 720)
+    screen.size = image.extent.size
     let id = "club-operator-overlay"
     if let existing = screen.findById(id) as? ImageScreenObject {
+        existing.size = image.extent.size
         existing.ciImage = image
         return
     }
     let overlay = ImageScreenObject(id: id)
-    overlay.size = CGSize(width: 1280, height: 720)
+    overlay.size = image.extent.size
     overlay.horizontalAlignment = .left
     overlay.verticalAlignment = .top
     overlay.ciImage = image

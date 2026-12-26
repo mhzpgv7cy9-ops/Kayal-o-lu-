@@ -4,6 +4,14 @@ import RTMPHaishinKit
 import SwiftUI
 import VideoToolbox
 
+enum StudioQuality: String, CaseIterable, Identifiable, Sendable {
+    case hd = "720p / 30", fullHD = "1080p / 30"
+    var id: String { rawValue }
+    var dimensions: CGSize { self == .hd ? CGSize(width: 1280, height: 720) : CGSize(width: 1920, height: 1080) }
+    var bitrate: Int { self == .hd ? 4_000_000 : 8_000_000 }
+    var renderScale: CGFloat { self == .hd ? 1 : 1.5 }
+    var preset: AVCaptureSession.Preset { self == .hd ? .hd1280x720 : .hd1920x1080 }
+}
 @MainActor
 final class StudioModel: ObservableObject {
     @Published var authenticated = false
@@ -18,6 +26,13 @@ final class StudioModel: ObservableObject {
     @Published var scene: StudioScene = .camera
     @Published var showScore = true
     @Published var showLogo = true
+    @Published var quality: StudioQuality = .hd
+    @Published var manualMode = false
+    @Published private(set) var local = FootballBroadcastControl()
+    @Published private(set) var localClock = "00:00"
+    @Published private(set) var micMuted = false
+    private var ticker: Task<Void, Never>?
+    private var lastOverlayState = ""
     private var sponsorData: Data?
     private let client = ClubClient()
     private let mixer = MediaMixer()
@@ -28,6 +43,40 @@ final class StudioModel: ObservableObject {
     private var refreshTask: Task<Void, Never>?
     private var operation = 0
     var match: ClubMatch? { matches.first { $0.id == selectedID } }
+    var effectiveMatch: ClubMatch? { manualMode ? local.overlay(match) : match }
+    func resetLocal() async {
+        local.reset(match)
+        localClock = local.clock
+        await updateOverlay()
+    }
+    func changeGoal(_ side: String, by delta: Int) async {
+        guard manualMode else { return }
+        local.adjust(side, delta: delta); await updateOverlay()
+    }
+    func toggleClock() async {
+        guard manualMode else { return }
+        local.toggle(); localClock = local.clock; await updateOverlay()
+    }
+    func setMinute(_ value: Int) async {
+        guard manualMode else { return }
+        local.setMinute(value); localClock = local.clock; await updateOverlay()
+    }
+    func setPhase(_ phase: FootballBroadcastControl.Phase) async {
+        guard manualMode else { return }
+        local.setPhase(phase); localClock = local.clock
+        scene = phase == .half ? .half : phase == .end ? .end : .camera
+        await updateOverlay()
+    }
+    func event(_ side: String, _ label: String) async {
+        guard manualMode else { return }
+        local.log(label, side: side); await updateOverlay()
+    }
+    func toggleMicrophone() async {
+        micMuted.toggle()
+        var settings = await mixer.audioMixerSettings
+        settings.isMuted = micMuted
+        await mixer.setAudioMixerSettings(settings)
+    }
 
     func login(_ password: String) async {
         guard !busy else { return }
@@ -63,9 +112,9 @@ final class StudioModel: ObservableObject {
         await updateOverlay()
     }
     func updateOverlay(rehearsalOverride: Bool? = nil) async {
-        guard preview, let data = StudioGraphics.make(match: match, scene: scene, showScore: showScore,
+        guard preview, let data = StudioGraphics.make(match: effectiveMatch, scene: scene, showScore: showScore,
             showLogo: showLogo, sponsorName: sponsors.first { $0.id == selectedSponsor }?.name ?? "",
-            sponsorData: sponsorData, rehearsal: rehearsalOverride ?? !sending) else { return }
+            sponsorData: sponsorData, rehearsal: rehearsalOverride ?? !sending, goalSide: manualMode ? local.activeGoal : nil, renderScale: quality.renderScale) else { return }
         do { try await setBroadcastOverlay(data, mixer: mixer) }
         catch { message = "Yayın grafiği hazırlanamadı." }
     }
@@ -87,6 +136,7 @@ final class StudioModel: ObservableObject {
             settings.mode = .offscreen
             await mixer.setVideoMixerSettings(settings)
             await mixer.setVideoOrientation(.landscapeRight)
+            await mixer.setSessionPreset(quality.preset)
             try await mixer.setFrameRate(30)
             try await mixer.attachVideo(camera, track: 0)
             try await mixer.attachAudio(AVCaptureDevice.default(for: .audio))
@@ -94,9 +144,28 @@ final class StudioModel: ObservableObject {
             if let view = previewView { await mixer.addOutput(view) }
             await mixer.startRunning()
             preview = true
+            var audioSettings = await mixer.audioMixerSettings
+            audioSettings.isMuted = micMuted
+            await mixer.setAudioMixerSettings(audioSettings)
             UIApplication.shared.isIdleTimerDisabled = true
             await updateOverlay()
             message = "DENEME • Kamera ve mikrofon açık. YouTube’a gönderim yok."
+            ticker?.cancel()
+            ticker = Task { [weak self] in
+                while !Task.isCancelled {
+                    try? await Task.sleep(nanoseconds: 250_000_000)
+                    guard !Task.isCancelled, let self else { break }
+                    let clock = self.local.clock
+                    if self.manualMode {
+                        self.localClock = clock
+                        let version = clock + (self.local.activeGoal ?? "")
+                        if version != self.lastOverlayState {
+                            self.lastOverlayState = version
+                            await self.updateOverlay()
+                        }
+                    }
+                }
+            }
             refreshTask?.cancel()
             refreshTask = Task { [weak self] in
                 while !Task.isCancelled {
@@ -124,8 +193,8 @@ final class StudioModel: ObservableObject {
             let output = RTMPStream(connection: conn)
             connection = conn; stream = output
             var video = await output.videoSettings
-            video.videoSize = CGSize(width: 1280, height: 720)
-            video.bitRate = 4_000_000
+            video.videoSize = quality.dimensions
+            video.bitRate = quality.bitrate
             video.profileLevel = kVTProfileLevel_H264_Main_AutoLevel as String
             video.maxKeyFrameIntervalDuration = 2
             video.expectedFrameRate = 30
@@ -172,6 +241,7 @@ final class StudioModel: ObservableObject {
     func closePreview() async {
         await stopYouTube()
         refreshTask?.cancel(); refreshTask = nil
+        ticker?.cancel(); ticker = nil
         preview = false
         await mixer.stopRunning()
         try? await mixer.attachVideo(nil)
