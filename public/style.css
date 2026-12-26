@@ -186,8 +186,8 @@ table .team-crest{width:25px;height:25px;flex-basis:25px}
 .hero.hero-carousel.magaza-collection .hero-content p,.hero.hero-carousel.magaza-collection .eyebrow{color:#35151b}
 .magaza-banner-heading{margin:8px 0 14px;line-height:1;overflow:visible}.magaza-banner-logo{display:block;width:100%;max-width:400px;max-height:95px;object-fit:contain;object-position:left center}
 .magaza-banner-products{grid-area:products;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;min-width:0;align-items:center;z-index:1}
-.magaza-banner-product{margin:0;aspect-ratio:2/3;max-height:280px;overflow:hidden;border:2px solid #fff9;border-radius:12px;background:#d3d0cf;box-shadow:0 10px 28px #66102422}
-.magaza-banner-product img{height:100%;width:100%;display:block;object-fit:cover;object-position:center 40%}
+.magaza-banner-product{margin:0;width:100%;max-width:187px;justify-self:center;aspect-ratio:2/3;overflow:hidden;border:2px solid #fff9;border-radius:12px;background:#d3d0cf;box-shadow:0 10px 28px #66102422}
+.magaza-banner-product img{height:100%;width:100%;display:block;object-fit:contain;object-position:center}
 .hero.hero-carousel.magaza-collection .hero-dots{grid-area:dots;justify-self:center;position:static}
 .store-hero.magaza-store-hero{background:linear-gradient(115deg,#fff8e5,#fffdf9);border-color:#e7ce90;color:#451820}
 .store-hero.magaza-store-hero .store-eyebrow{color:#a80d29}.store-hero.magaza-store-hero h1{margin:8px 0}.store-hero.magaza-store-hero p{color:#451820}
@@ -195,8 +195,7 @@ table .team-crest{width:25px;height:25px;flex-basis:25px}
 .store-hero.magaza-store-hero .store-cart-button{background:#a80d29;color:white}
 @media(max-width:650px){.hero.hero-carousel.magaza-collection{grid-template-columns:minmax(0,1fr);grid-template-areas:"products" "copy" "dots";padding:13px 16px;gap:10px;min-height:340px}
  .magaza-banner-products{max-width:360px;width:100%;margin:0 auto;gap:8px}
- .magaza-banner-product{aspect-ratio:1;max-height:147px;border-radius:10px}
- .magaza-banner-product img{object-position:center 31%}
+ .magaza-banner-product{aspect-ratio:2/3;max-width:176px;border-radius:10px}
  .magaza-banner-logo{width:min(100%,280px);max-height:56px}
  .hero.hero-carousel.magaza-collection .hero-content .eyebrow{font-size:10px}
  .magaza-banner-heading{margin:4px 0 5px}

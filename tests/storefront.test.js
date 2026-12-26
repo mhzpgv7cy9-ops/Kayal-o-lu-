@@ -68,3 +68,11 @@ test('bottom shortcuts use home icon, larger ball and original TV logo while kee
  assert.match(app,/bottom-home-icon/);assert.match(app,/bottom-ball-icon/);assert.match(app,/bottom-tv-logo/);assert.match(app,/logo.src='\/media\/ks-tv-nav-logo.webp'/);
  assert.match(css,/bottom-ball-icon\{[^}]*font-size:26px/);assert.match(sw,/ks-tv-nav-logo.webp/);assert.ok(fs.existsSync(new URL('../public/media/ks-tv-nav-logo.webp',import.meta.url)));
 });
+
+test('shop banner preserves full portrait photos on desktop and mobile, without square crop',async()=>{
+ const fs=await import('node:fs'),css=fs.readFileSync(new URL('../public/style.css',import.meta.url),'utf8');
+ assert.match(css,/\.magaza-banner-product\{[^}]*aspect-ratio:2\/3/);
+ assert.match(css,/\.magaza-banner-product img\{[^}]*object-fit:contain/);
+ assert.ok(!/\.magaza-banner-product\{[^}]*aspect-ratio:1(?:;|\})/.test(css));
+ assert.ok(!/\.magaza-banner-product img\{[^}]*object-fit:cover/.test(css));
+});
