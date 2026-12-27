@@ -27,7 +27,7 @@ enum StudioGraphics {
         Bundle.main.url(forResource: name, withExtension: "png").flatMap { UIImage(contentsOfFile: $0.path) }
     }
     static func make(match: ClubMatch?, scene: StudioScene, showScore: Bool, showLogo: Bool,
-                     sponsorName: String, sponsorData: Data?, rehearsal: Bool, goalSide: String? = nil, renderScale: CGFloat = 1, director: DirectorState? = nil, directorTime: Int64 = 0, clockOverride: String? = nil, homeCrestData: Data? = nil, awayCrestData: Data? = nil) -> Data? {
+                     sponsorName: String, sponsorData: Data?, rehearsal: Bool, goalSide: String? = nil, renderScale: CGFloat = 1, director: DirectorState? = nil, directorTime: Int64 = 0, clockOverride: String? = nil, announcement: Bool = false, homeCrestData: Data? = nil, awayCrestData: Data? = nil) -> Data? {
         let format = UIGraphicsImageRendererFormat()
         format.scale = renderScale
         format.opaque = false
@@ -73,7 +73,7 @@ enum StudioGraphics {
             im.draw(in: CGRect(x: rect.midX - w / 2, y: rect.midY - h / 2, width: w, height: h))
         }
         return UIGraphicsImageRenderer(size: size, format: format).pngData { context in
-            if scene != .camera {
+            if scene != .camera && !announcement {
                 box(CGRect(origin: .zero, size: size), burgundy)
                 box(CGRect(x: 0, y: 0, width: 1280, height: 8), gold)
                 if showLogo && scene != .sponsor { image(asset("club-logo"), in: CGRect(x: 540, y: 130, width: 200, height: 122)) }
@@ -98,7 +98,7 @@ enum StudioGraphics {
                     }
                 } else { title((match?.home ?? "Ev sahibi") + " – " + (match?.away ?? "Deplasman"), CGRect(x: 60, y: 365, width: 1160, height: 60), 37, .white, centered: true) }
             }
-            if showScore {
+            if showScore && !announcement {
                 box(CGRect(x: 32, y: 28, width: 135, height: 48), homeColor)
                 box(CGRect(x: 167, y: 28, width: 132, height: 48), light ? UIColor(white: 0.96, alpha: 1) : purple)
                 box(CGRect(x: 299, y: 28, width: 135, height: 48), awayColor)
@@ -113,7 +113,7 @@ enum StudioGraphics {
                 let clock = clockOverride ?? match?.clock ?? "MAÇ SEÇİN"
                 title(clock, CGRect(x: 170, y: 81, width: 126, height: 25), clock.count > 10 ? 13 : 17, .white, centered: true)
             }
-            if showLogo {
+            if showLogo || announcement || scene == .sponsor {
                 let logoRect = CGRect(x: 1170, y: 24, width: 76, height: 76)
                 context.cgContext.saveGState()
                 context.cgContext.addEllipse(in: logoRect.insetBy(dx: 1.52, dy: 1.52))
@@ -121,10 +121,12 @@ enum StudioGraphics {
                 image(asset("tv-logo"), in: logoRect)
                 context.cgContext.restoreGState()
             }
-            if !sponsorName.isEmpty, scene != .sponsor, scene != .lineup, let sponsorData, let sponsor = UIImage(data: sponsorData) {
+            if !announcement, !sponsorName.isEmpty, scene != .sponsor, scene != .lineup, let sponsorData, let sponsor = UIImage(data: sponsorData) {
                 image(sponsor, in: CGRect(x: 926, y: 572, width: 322, height: 110))
+                box(CGRect(x: 1138, y: 548, width: 110, height: 24), UIColor(white: 0.08, alpha: 0.85))
+                title(rehearsal ? "REKLAM" : "SPONSOR", CGRect(x: 1144, y: 551, width: 98, height: 22), 15, .white, centered: true)
             }
-            if let goalSide, ["home", "away"].contains(goalSide), scene == .camera {
+            if !announcement, let goalSide, ["home", "away"].contains(goalSide), scene == .camera {
                 let goalColor = goalSide == "home" ? homeColor : awayColor
                 let goalTeam = goalSide == "home" ? match?.home ?? "" : match?.away ?? ""
                 let label = director.flatMap { $0.goalText.isEmpty ? nil : $0.goalText } ?? ("GOL! · " + goalTeam)
@@ -133,7 +135,7 @@ enum StudioGraphics {
                 box(CGRect(x: 32, y: 158, width: 402, height: 39), purple)
                 title((match?.score ?? "– : –") + " • " + goalTeam, CGRect(x: 47, y: 165, width: 372, height: 30), 21)
             }
-            if let director, scene == .camera {
+            if !announcement, let director, scene == .camera {
                 if director.eventActive(at: directorTime), !director.eventText.isEmpty, goalSide != "home", goalSide != "away" {
                     box(CGRect(x: 32, y: 116, width: 510, height: 54), purple)
                     box(CGRect(x: 32, y: 116, width: 7, height: 54), gold)
@@ -143,6 +145,13 @@ enum StudioGraphics {
                     box(CGRect(x: 32, y: 578, width: 860, height: 62), panel)
                     title(director.lowerThird, CGRect(x: 52, y: 591, width: 820, height: 48), 29, foreground)
                 }
+            }
+            if announcement {
+                box(CGRect(x: 32, y: 28, width: 200, height: 34), UIColor(white: 0.08, alpha: 0.85))
+                title("KULÜP DUYURUSU", CGRect(x: 39, y: 34, width: 186, height: 26), 17, .white, centered: true)
+            } else if scene == .sponsor, !sponsorName.isEmpty, sponsorData != nil {
+                box(CGRect(x: 1120, y: 106, width: 126, height: 26), UIColor(white: 0.08, alpha: 0.85))
+                title("REKLAM", CGRect(x: 1126, y: 109, width: 114, height: 22), 15, .white, centered: true)
             }
             if rehearsal {
                 box(CGRect(x: 32, y: 653, width: 272, height: 35), burgundy)

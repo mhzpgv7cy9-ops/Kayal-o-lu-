@@ -1,6 +1,7 @@
 import SwiftUI
 import HaishinKit
 import UIKit
+import UniformTypeIdentifiers
 
 @main
 struct KayalioglusporTVApp: App {
@@ -14,6 +15,10 @@ struct StudioView: View {
     @State private var password = ""
     @State private var visibility: BroadcastVisibility = .privateVideo
     @State private var showPublishConfirmation = false
+    @State private var showAutoConfirmation = false
+    @State private var confirmClipRights = false
+    @State private var showClipImporter = false
+    @State private var confirmClipPlayback = false
     @State private var minute = ""
     @State private var fullMonitor = false
     @State private var roomCode = ""
@@ -32,7 +37,7 @@ struct StudioView: View {
             .onChange(of: model.showLogo) { _ in Task { await model.updateOverlay() } }
             .onChange(of: phase) { value in
                 if value == .background {
-                    showPublishConfirmation = false; visibility = .privateVideo; fullMonitor = false
+                    showPublishConfirmation = false; showAutoConfirmation = false; confirmClipPlayback = false; visibility = .privateVideo; fullMonitor = false
                     Task { await model.closePreview(); await model.disconnectDirector(); model.disconnectYouTubeAccount() }
                 }
             }
@@ -88,7 +93,7 @@ struct StudioView: View {
             HStack {
                 Button(fullMonitor ? "Kontroller" : "Tam ekran") { fullMonitor.toggle() }
                     .buttonStyle(.bordered)
-                Button(model.preview ? "Kamerayı kapat" : "Kamera provasını aç") {
+                Button(model.preview ? "Kamerayı kapat" : model.autoPrivateArmed ? "Kamera + Gizli yayın" : "Kamera provasını aç") {
                     Task {
                         if model.preview { await model.closePreview() }
                         else { await model.openPreview() }
@@ -111,6 +116,7 @@ struct StudioView: View {
                 if model.manualMode && !model.directorLocked { manualControls }
 
                 graphicControls
+                announcementControls
                 if !model.sending { publishControls }
                 Button("Kulüp verilerini yenile") { Task { await model.refresh() } }
                     .buttonStyle(.bordered)
@@ -213,7 +219,7 @@ struct StudioView: View {
         VStack(alignment: .leading, spacing: 8) {
             Button(model.micMuted ? "🎙 Mikrofonu aç" : "🎙 Mikrofonu kapat") {
                 Task { await model.toggleMicrophone() }
-            }.buttonStyle(.bordered)
+            }.buttonStyle(.bordered).disabled(model.announcementPlaying)
             Picker("Sahne", selection: $model.scene) {
                 ForEach(StudioScene.allCases) { Text($0.rawValue).tag($0) }
             }
@@ -223,8 +229,50 @@ struct StudioView: View {
                 ForEach(model.sponsors) { Text($0.name).tag($0.id) }
             }
             .disabled(model.directorLocked)
+            Button("Sponsor grafiğini kaldır") { model.selectedSponsor = "" }
+                .buttonStyle(.bordered).disabled(model.directorLocked || model.selectedSponsor.isEmpty)
+            Text("YouTube’da sponsor logo ve bildirimi yalnızca küçük statik grafik olarak görünür.")
+                .font(.caption2).foregroundStyle(.secondary)
             Toggle("Skor tabelası", isOn: $model.showScore).disabled(model.directorLocked)
             Toggle("TV logosu", isOn: $model.showLogo).disabled(model.directorLocked)
+        }
+    }
+
+    private var announcementControls: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Text("Kulüp duyurusu videosu").font(.headline)
+            Text("Yalnızca kulübün kendi editoryal görüntüsü. Reklamverenin sağladığı video reklamları / ticari araları YouTube’a eklemeyin. Video sessiz oynatılır; TV logosu kalır.")
+                .font(.caption2).foregroundStyle(.secondary)
+            Toggle("Kulüp kendi görüntüsünün tüm haklarına sahip; bu bir reklam videosu değil.", isOn: $confirmClipRights)
+                .font(.caption2).disabled(model.announcementPlaying || model.busy)
+            Button("Telefondan video seç") { showClipImporter = true }
+                .buttonStyle(.bordered)
+                .disabled(!confirmClipRights || model.announcementPlaying || model.busy)
+                .fileImporter(isPresented: $showClipImporter, allowedContentTypes: [.movie]) { result in
+                    let confirmed = confirmClipRights
+                    confirmClipRights = false
+                    if case .success(let url) = result {
+                        Task { await model.importAnnouncement(url, rightsConfirmed: confirmed) }
+                    }
+                }
+            if let clip = model.announcement {
+                Text(clip.name).font(.caption).lineLimit(2)
+                if model.announcementPlaying {
+                    Button("Duyuruyu bitir, kameraya dön") { Task { await model.stopAnnouncement() } }
+                        .buttonStyle(.borderedProminent)
+                } else {
+                    Button("Kulüp duyurusunu oynat") { confirmClipPlayback = true }
+                        .buttonStyle(.borderedProminent).disabled(!model.preview || model.busy)
+                        .confirmationDialog("Duyuru görüntüsü gösterilsin mi?", isPresented: $confirmClipPlayback, titleVisibility: .visible) {
+                            Button("Oynat • Kulüp duyurusu") { Task { await model.playAnnouncement(confirmed: true) } }
+                            Button("Vazgeç", role: .cancel) {}
+                        } message: {
+                            Text(model.sending ? "Video mevcut YouTube yayınına sessiz olarak eklenecek; mikrofon geçici kapanacak." : "Video yalnızca kamera provasında gösterilecek.")
+                        }
+                    Button("Videoyu kaldır") { model.removeAnnouncement() }.buttonStyle(.bordered)
+                        .disabled(model.busy)
+                }
+            }
         }
     }
 
@@ -238,6 +286,20 @@ struct StudioView: View {
                 Text("Kanal: " + channel.snippet.title).font(.caption.weight(.bold))
                 Button("Google bağlantısını kaldır") { model.disconnectYouTubeAccount(); visibility = .privateVideo }
                     .buttonStyle(.bordered).disabled(model.busy)
+                if model.autoPrivateArmed {
+                    Button("Otomatik Gizli yayını iptal et") { model.disarmPrivateCameraStart() }
+                        .buttonStyle(.bordered)
+                } else {
+                    Button("Kamera açılınca Gizli yayın başlat") { showAutoConfirmation = true }
+                        .buttonStyle(.bordered)
+                        .disabled(model.preview || model.busy || model.effectiveMatch == nil || model.directorConnecting)
+                        .confirmationDialog("Bir sonraki kamera açılışı Gizli yayın başlatsın mı?", isPresented: $showAutoConfirmation, titleVisibility: .visible) {
+                            Button("Bir kez izin ver • Gizli") { model.armPrivateCameraStart(confirmed: true) }
+                            Button("Vazgeç", role: .cancel) {}
+                        } message: {
+                            Text(channel.snippet.title + " kanalında yalnızca bu kez kamera açıldığında Gizli YouTube yayını oluşturulur. Görünürlük YouTube’dan doğrulanır.")
+                        }
+                }
                 Picker("Görünürlük", selection: $visibility) {
                     ForEach(BroadcastVisibility.allCases) { Text($0.title).tag($0) }
                 }.disabled(model.busy)

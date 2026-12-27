@@ -103,6 +103,7 @@ final class StudioModel: ObservableObject {
         directorReceivedAt = wallMillis
         directorStatus = "Reji bağlı • v\(snapshot.revision) • Salt okunur"
         if snapshot.revision != directorRevision || directorState == nil {
+            if autoPrivateArmed, effectiveMatch?.id != snapshot.state.match?.id { cameraLaunchIntent.cancel() }
             directorRevision = snapshot.revision
             directorState = snapshot.state
             if directorSponsorSource != snapshot.state.sponsorImage {
@@ -148,6 +149,7 @@ final class StudioModel: ObservableObject {
     }
     func resetLocal() async {
         guard !directorLocked else { return }
+        cameraLaunchIntent.cancel()
         local.reset(match)
         localClock = local.clock
         await updateOverlay()
@@ -175,6 +177,7 @@ final class StudioModel: ObservableObject {
         local.log(label, side: side); await updateOverlay()
     }
     func toggleMicrophone() async {
+        guard !announcementPlaying else { return }
         micMuted.toggle()
         var settings = await mixer.audioMixerSettings
         settings.isMuted = micMuted
@@ -215,6 +218,73 @@ final class StudioModel: ObservableObject {
         sponsorData = data
         await updateOverlay()
     }
+    @Published private(set) var announcement: StudioAnnouncement?
+    @Published private(set) var announcementPlaying = false
+    private var announcementTask: Task<Void, Never>?
+    private var announcementGeneration = 0
+    func importAnnouncement(_ url: URL, rightsConfirmed: Bool) async {
+        guard rightsConfirmed, authenticated, !busy, !announcementPlaying else { return }
+        let generation = announcementGeneration
+        busy = true
+        defer { if generation == announcementGeneration { busy = false } }
+        do {
+            let clip = try await StudioAnnouncement.load(url)
+            guard generation == announcementGeneration else { clip.remove(); return }
+            announcement?.remove()
+            announcement = clip
+            message = "Kulüp duyurusu hazır. Sessiz görüntü yalnızca açıkça oynatıldığında yayına eklenir."
+        } catch {
+            guard generation == announcementGeneration else { return }
+            message = "Video alınamadı. MP4/MOV, en fazla 100 MB ve 2 dakika kullanın."
+        }
+    }
+    func removeAnnouncement() {
+        guard !announcementPlaying, !busy else { return }
+        announcement?.remove(); announcement = nil
+    }
+    func playAnnouncement(confirmed: Bool) async {
+        guard confirmed, authenticated, preview, !busy, !announcementPlaying,
+              let clip = announcement else { return }
+        announcementGeneration += 1
+        let generation = announcementGeneration
+        announcementPlaying = true
+        // The clip is video-only. Mute the field microphone temporarily, never leak live speech.
+        var settings = await mixer.audioMixerSettings
+        settings.isMuted = true
+        await mixer.setAudioMixerSettings(settings)
+        do {
+            try await startAnnouncementVideo(clip.url, mixer: mixer)
+            guard generation == announcementGeneration, preview, announcementPlaying else {
+                await stopAnnouncementVideo(mixer: mixer); return
+            }
+            await updateOverlay()
+            message = "Kulüp duyurusu • Sessiz video. TV logosu görünür."
+            announcementTask = Task { [weak self] in
+                let deadline = ProcessInfo.processInfo.systemUptime + clip.duration
+                while !Task.isCancelled, ProcessInfo.processInfo.systemUptime < deadline {
+                    try? await Task.sleep(nanoseconds: 250_000_000)
+                    guard !Task.isCancelled, let self, generation == self.announcementGeneration else { return }
+                    if !(await announcementVideoReading(mixer: self.mixer)) { break }
+                }
+                guard !Task.isCancelled, let self, generation == self.announcementGeneration else { return }
+                await self.stopAnnouncement()
+            }
+        } catch {
+            guard generation == announcementGeneration else { return }
+            await stopAnnouncement()
+            message = "Kulüp duyurusu oynatılamadı."
+        }
+    }
+    func stopAnnouncement() async {
+        announcementGeneration += 1
+        announcementTask?.cancel(); announcementTask = nil
+        announcementPlaying = false
+        await stopAnnouncementVideo(mixer: mixer)
+        var settings = await mixer.audioMixerSettings
+        settings.isMuted = micMuted
+        await mixer.setAudioMixerSettings(settings)
+        await updateOverlay()
+    }
     private var crestKey = ""
     private var crestTask: Task<Void, Never>?
     private var homeCrestData: Data?
@@ -253,18 +323,22 @@ final class StudioModel: ObservableObject {
         guard preview else { return }
         let remote = directorConnected ? directorState : nil
         scheduleCrests(effectiveMatch, remote: remote)
-        let selectedScene = remote.flatMap { StudioScene.director($0.scene) } ?? scene
+        let requestedScene = remote.flatMap { StudioScene.director($0.scene) } ?? scene
+        let onYouTube = sending || preparingYouTube || rehearsalOverride == false
+        // Full-screen sponsor breaks are never transmitted to YouTube; permitted
+        // static sponsor disclosure is shown over editorial content instead.
+        let selectedScene = requestedScene == .sponsor && StudioEditorialPolicy.scene("sponsor", onYouTube: onYouTube) == "camera" ? .camera : requestedScene
         let selectedSponsorName = remote.map { $0.showSponsor ? $0.sponsorName : "" } ?? (sponsors.first { $0.id == selectedSponsor }?.name ?? "")
         let goal: String?
         if let remote { goal = remote.eventActive(at: directorTime) ? remote.goalSide : nil }
         else { goal = manualMode ? local.activeGoal : nil }
         guard let data = StudioGraphics.make(match: effectiveMatch, scene: selectedScene,
-            showScore: remote?.score ?? showScore, showLogo: remote?.showLogo ?? showLogo,
+            showScore: remote?.score ?? showScore, showLogo: requestedScene == .sponsor || (remote?.showLogo ?? showLogo),
             sponsorName: selectedSponsorName, sponsorData: remote != nil ? directorSponsorData : sponsorData,
             rehearsal: rehearsalOverride ?? !sending,
             goalSide: goal,
             renderScale: quality.renderScale, director: remote, directorTime: directorTime,
-            clockOverride: remote?.clock(at: directorTime), homeCrestData: homeCrestData, awayCrestData: awayCrestData) else { return }
+            clockOverride: remote?.clock(at: directorTime), announcement: announcementPlaying, homeCrestData: homeCrestData, awayCrestData: awayCrestData) else { return }
         do { try await setBroadcastOverlay(data, mixer: mixer) }
         catch { message = "Yayın grafiği hazırlanamadı." }
     }
@@ -272,8 +346,18 @@ final class StudioModel: ObservableObject {
         if AVCaptureDevice.authorizationStatus(for: kind) == .authorized { return true }
         return await AVCaptureDevice.requestAccess(for: kind)
     }
+    @Published private var cameraLaunchIntent = CameraLaunchIntent()
+    var autoPrivateArmed: Bool { cameraLaunchIntent.isArmed }
+    func armPrivateCameraStart(confirmed: Bool) {
+        guard confirmed, authenticated, youtubeConfigured, youtubeChannel != nil, youtubeToken != nil,
+              effectiveMatch != nil, !busy, !sending, !preview, !directorConnecting else { return }
+        cameraLaunchIntent.arm(confirmed: confirmed, configured: youtubeConfigured, account: youtubeChannel != nil && youtubeToken != nil, cameraClosed: !preview)
+        message = "Bir sonraki kamera açılışı Gizli YouTube yayını başlatacak."
+    }
+    func disarmPrivateCameraStart() { cameraLaunchIntent.cancel() }
     func openPreview() async {
         guard authenticated, !busy, !preview else { return }
+        let autoPrivate = cameraLaunchIntent.consume()
         busy = true; operation += 1; let current = operation
         defer { if current == operation { busy = false } }
         do {
@@ -332,6 +416,11 @@ final class StudioModel: ObservableObject {
                     await self.refresh()
                 }
             }
+            // Explicit, local, one-shot permission; no background or remote start.
+            if autoPrivate, current == operation, preview {
+                busy = false
+                await startYouTube(visibility: .privateVideo, confirmed: true)
+            }
         } catch {
             await mixer.stopRunning()
             try? await mixer.attachVideo(nil)
@@ -343,6 +432,7 @@ final class StudioModel: ObservableObject {
     @Published private(set) var activeVisibility: BroadcastVisibility?
     private let googleAuth = GoogleYouTubeAuth()
     private var youtubeToken: String?
+    private var preparingYouTube = false
     private var youtubeVerifyTask: Task<Void, Never>?
     var youtubeConfigured: Bool { GoogleYouTubeAuth.configured }
     func connectYouTubeAccount() async {
@@ -369,13 +459,14 @@ final class StudioModel: ObservableObject {
         googleAuth.cancel()
         youtubeToken = nil
         youtubeChannel = nil
+        cameraLaunchIntent.cancel()
         message = "Google bağlantısı kapatıldı."
     }
     func startYouTube(visibility: BroadcastVisibility, confirmed: Bool) async {
-        guard confirmed, authenticated, preview, !busy, !sending, let match = effectiveMatch, !directorConnecting,
+        guard confirmed, authenticated, preview, !busy, !sending, !announcementPlaying, let match = effectiveMatch, !directorConnecting,
               let token = youtubeToken, let channel = youtubeChannel, youtubeConfigured else { return }
-        busy = true; operation += 1; let current = operation
-        defer { if current == operation { busy = false } }
+        busy = true; preparingYouTube = true; operation += 1; let current = operation
+        defer { if current == operation { busy = false; preparingYouTube = false } }
         do {
             guard try await client.authenticated(), current == operation else { throw StudioError.auth }
             message = "YouTube’da \(visibility.title) yayın oluşturuluyor…"
@@ -446,9 +537,11 @@ final class StudioModel: ObservableObject {
     }
     func stopYouTube() async {
         operation += 1
+        cameraLaunchIntent.cancel()
         statusTask?.cancel(); statusTask = nil
         youtubeVerifyTask?.cancel(); youtubeVerifyTask = nil
         sending = false
+        preparingYouTube = false
         activeVisibility = nil
         googleAuth.cancel()
         if let stream { await mixer.removeOutput(stream); _ = try? await stream.close() }
@@ -458,7 +551,9 @@ final class StudioModel: ObservableObject {
         message = "YouTube gönderimi durdu. Kamera prova modunda."
     }
     func closePreview() async {
+        cameraLaunchIntent.cancel()
         await stopYouTube()
+        if announcementPlaying { await stopAnnouncement() }
         refreshTask?.cancel(); refreshTask = nil
         ticker?.cancel(); ticker = nil
         preview = false
@@ -477,6 +572,7 @@ final class StudioModel: ObservableObject {
         await disconnectDirector()
         await client.logout()
         youtubeToken = nil; youtubeChannel = nil
+        announcementGeneration += 1; announcement?.remove(); announcement = nil
         authenticated = false
         message = "Yönetici oturumu kapatıldı."
     }

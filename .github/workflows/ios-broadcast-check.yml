@@ -28,6 +28,8 @@ jobs:
           /tmp/director-check
           swiftc Sources/YouTubeLiveAPI.swift Tests/YouTubeLiveCheck.swift -o /tmp/youtube-live-check
           /tmp/youtube-live-check
+          swiftc Sources/StudioLaunchPolicy.swift Tests/StudioLaunchPolicyCheck.swift -o /tmp/studio-launch-check
+          /tmp/studio-launch-check
       - name: Generate project
         working-directory: ios-broadcast
         run: |
