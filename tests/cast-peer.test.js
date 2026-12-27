@@ -46,9 +46,13 @@ export function storage(clock=Date.now){
  put(roomKey,JSON.stringify({owner:director,expiresAt:clock()+4*3600*1000,revision:1,state:{updatedAt:clock()}}),4*3600);
  return {redis,db,expires,commands,get,put,del,roomKey,peerKey};
 }
-test('SDP bounded video-only offer/answer, rejects media/mic/data/invalid direction',()=>{
+test('SDP bounded send-only video, optional audio and one control channel',()=>{
  assert.equal(validatePeerSDP(SDP('sendonly'),'offer'),SDP('sendonly'));
  assert.equal(validatePeerSDP(SDP('recvonly'),'answer'),SDP('recvonly'));
+ const audio=SDP('sendonly')+'m=audio 9 UDP/TLS/RTP/SAVPF 111\r\na=sendonly\r\na=rtpmap:111 opus/48000/2\r\n';
+ const control=audio+'m=application 9 UDP/DTLS/SCTP webrtc-datachannel\r\na=sctp-port:5000\r\n';
+ assert.equal(validatePeerSDP(control,'offer'),control);
+ assert.throws(()=>validatePeerSDP(control+'m=application 9 UDP/DTLS/SCTP webrtc-datachannel\r\na=sctp-port:5001\r\n','offer'),{status:400});
  for(const invalid of [SDP('recvonly'),SDP('sendrecv'),SDP('sendonly')+'m=audio 9 UDP/TLS/RTP/SAVPF 111\r\n',SDP('sendonly').replace('typ host','typ relay'),SDP('sendonly').replace(/a=candidate:.*\r\n/,''),SDP('sendonly').replace('a=fingerprint:sha-256','a=fingerprint:sha-1'),SDP('sendonly')+'a=x:'+ 'x'.repeat(20000)])
   assert.throws(()=>validatePeerSDP(invalid,'offer'),{status:400});
 });

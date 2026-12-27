@@ -19,7 +19,7 @@ function storage(clock=Date.now){
   if(cmd==='EVAL'){
    const [script,length,...rest]=args,keys=rest.slice(0,length),v=rest.slice(length);
    if(script===CAST_CREATE){if(!get(keys[1]))return -1;if(rate(keys[2],600)>8)return -2;if(get(keys[0])!==null)return 0;put(keys[0],v[0],v[1]);return 1}
-   if(script===CAST_UPDATE){if(!get(keys[1]))return -1;const raw=get(keys[0]);if(!raw)return -3;const r=JSON.parse(raw);if(r.expiresAt<=Number(v[2]))return -3;if(r.owner!==v[0]){if(!get('kayaliogluspor:session:'+r.owner))return -5;let allowed=r.cameraController===v[0];for(const b of Object.values(r.cameraSlots||{}))if(b.owner===v[0]&&b.expiresAt>Number(v[2])){allowed=true;b.expiresAt=Number(v[2])+120000}if(!allowed)return -5;}if(r.revision!==Number(v[1]))return -4;if(rate(keys[2],60)>240)return -2;r.revision++;r.state=JSON.parse(v[3]);const result=JSON.stringify(r);db.set(keys[0],result);return result}
+   if(script===CAST_UPDATE){if(!get(keys[1]))return -1;const raw=get(keys[0]);if(!raw)return -3;const r=JSON.parse(raw);if(r.expiresAt<=Number(v[2]))return -3;if(r.owner!==v[0])return -5;if(r.revision!==Number(v[1]))return -4;if(rate(keys[2],60)>240)return -2;r.revision++;r.state=JSON.parse(v[3]);const result=JSON.stringify(r);db.set(keys[0],result);return result}
    if(script===CAST_JOIN){if(!get(keys[1]))return -1;const raw=get(keys[0]);if(!raw)return -3;const r=JSON.parse(raw);if(r.expiresAt<=Number(v[1])||!get('kayaliogluspor:session:'+r.owner))return -3;if(rate(keys[2],60)>30)return -2;const slot=v[2]||'1';if(slot==='1'){if(r.cameraController&&r.cameraController!==v[0]&&get('kayaliogluspor:session:'+r.cameraController))return -5;r.cameraController=v[0]}else{const b=r.cameraSlots?.[slot],p=JSON.parse(get(keys[3])||'null');if(p&&p.camera!==v[0]&&get('kayaliogluspor:session:'+p.camera))return -5;if(b&&b.owner!==v[0]&&b.expiresAt>Number(v[1])&&get('kayaliogluspor:session:'+b.owner))return -5;r.cameraSlots??={};r.cameraSlots[slot]={owner:v[0],expiresAt:Number(v[1])+120000}};const next=JSON.stringify(r);db.set(keys[0],next);return next}
    if(script===CAST_LEAVE){if(!get(keys[1]))return -1;const raw=get(keys[0]);if(!raw)return -3;const r=JSON.parse(raw);const slot=v[1]||'1';if(slot==='1'){if(r.cameraController!==v[0])return -5;delete r.cameraController}else{if(r.cameraSlots?.[slot]?.owner!==v[0])return -5;delete r.cameraSlots[slot]};db.set(keys[0],JSON.stringify(r));return 1}
    if(script===CAST_CLOSE){if(!get(keys[1]))return -1;const raw=get(keys[0]);if(!raw)return -3;const r=JSON.parse(raw);if(r.expiresAt<=Number(v[1]))return -3;if(r.owner!==v[0])return -5;del(keys[0]);return 1}
@@ -123,33 +123,24 @@ test('HTTP club endpoint: public GET capability only, CSRF/admin guard, wrong re
  }finally{global.fetch=real;for(const [k,v] of Object.entries(old)){if(v===undefined)delete process.env[k];else process.env[k]=v}}
 });
 
-test('paired camera and director share a CAS-protected scoreboard; public read never exposes control session',async()=>{
+test('paired camera is capture-only; director retains CAS',async()=>{
  const {svc}=harness(),created=await svc.create(session,{state});
  await assert.rejects(svc.join('invalid',{room:created.room}),{status:401});
+ const joined=await svc.join(second,{room:created.room});assert.equal(joined.revision,1);
  await assert.rejects(svc.update(second,{room:created.room,revision:1,state}),{status:403});
- const joined=await svc.join(second,{room:created.room});assert.equal(joined.revision,1);assert.equal(joined.cameraController,undefined);
- const camera=await svc.update(second,{room:created.room,revision:1,state:{...state,addedMinutes:4}});
- assert.equal(camera.state.addedMinutes,4);assert.equal(camera.revision,2);
+ const director=await svc.update(session,{room:created.room,revision:1,state:{...state,addedMinutes:5}});
+ assert.equal(director.state.addedMinutes,5);assert.equal(director.revision,2);
  await assert.rejects(svc.update(session,{room:created.room,revision:1,state}),{status:409});
- const director=await svc.update(session,{room:created.room,revision:2,state:{...camera.state,addedMinutes:5}});
- assert.equal(director.state.addedMinutes,5);assert.equal(director.revision,3);
- assert.equal((await svc.read(created.room)).state.addedMinutes,5);
- await svc.leave(second,{room:created.room});await assert.rejects(svc.update(second,{room:created.room,revision:3,state}),{status:403});
- assert.throws(()=>sanitizeCastState({...state,addedMinutes:31},stamp),{status:400});
+ await svc.leave(second,{room:created.room});assert.equal((await svc.read(created.room)).state.addedMinutes,5);
 });
-
-test('four slot registrations are isolated, authorized shared CAS, leases and slot leave',async()=>{
+test('four capture slots are isolated; only director may update room',async()=>{
  const h=harness(),{svc}=h;const made=await svc.create(session,{state}),room=made.room;
  const third='c'.repeat(64),fourth='d'.repeat(64),fifth='e'.repeat(64);
  for(const owner of [third,fourth,fifth])h.put('kayaliogluspor:session:'+owner,'1');
  await svc.join(second,{room,slot:1});await svc.join(third,{room,slot:2});await svc.join(fourth,{room,slot:3});await svc.join(fifth,{room,slot:4});
- await assert.rejects(svc.join(fourth,{room,slot:2}),{status:403});await assert.rejects(svc.join(fifth,{room,slot:5}),{status:400});
- const changed=await svc.update(third,{room,revision:1,state:{...state,seconds:1}});assert.equal(changed.revision,2);
- await assert.rejects(svc.update(fourth,{room,revision:1,state}),{status:409});
+ for(const owner of [second,third,fourth,fifth])await assert.rejects(svc.update(owner,{room,revision:1,state}),{status:403});
+ await assert.rejects(svc.join(fourth,{room,slot:2}),{status:403});
  await assert.rejects(svc.leave(fifth,{room,slot:2}),{status:403});
- await svc.leave(third,{room,slot:2});await assert.rejects(svc.update(third,{room,revision:2,state}),{status:403});
- assert.equal((await svc.update(fourth,{room,revision:2,state})).revision,3);
+ await svc.leave(third,{room,slot:2});assert.equal((await svc.update(session,{room,revision:1,state})).revision,2);
  assert.equal((await svc.read(room)).cameraSlots,undefined);
- h.setTime(stamp+121000);await svc.join(third,{room,slot:2});
- assert.equal((await svc.update(third,{room,revision:3,state})).revision,4);
 });

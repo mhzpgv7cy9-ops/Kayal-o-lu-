@@ -1,0 +1,83 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {createCastYouTubeHandler} from '../api/cast-youtube.js';
+import {castYouTubeAuthUrl} from '../public/cast-youtube.js';
+const domain='kayaliogluspor.vercel.app',origin='https://'+domain,admin='a'.repeat(64),other='b'.repeat(64),owner=createHash('sha256').update(admin).digest('hex'),owner2=createHash('sha256').update(other).digest('hex');
+const channel='UC'+'c'.repeat(22),foreign='UC'+'d'.repeat(22),scope='https://www.googleapis.com/auth/youtube.readonly';
+const env={GOOGLE_YOUTUBE_CLIENT_ID:'123-abc.apps.googleusercontent.com',GOOGLE_YOUTUBE_CLIENT_SECRET:'example-test-secret-not-real',GOOGLE_YOUTUBE_REDIRECT_URI:origin+'/api/cast-youtube'};
+const token='fake-google-access-token-for-test',streamKey='fake-stream-key-test-only',streamId='stream-owned';
+function mock(){
+ const data=new Map([['kayaliogluspor:session:'+owner,'1'],['kayaliogluspor:session:'+owner2,'1']]),requests=[];
+ async function redis(cmd,...args){
+  if(cmd==='GET')return data.get(args[0])??null;
+  if(cmd==='DEL'){for(const k of args)data.delete(k);return 1}
+  if(cmd==='EVAL'){
+   const [script,n,...tail]=args,keys=tail.slice(0,n),argv=tail.slice(n);
+   if(script.startsWith('-- ks-yt-rate'))return 1;
+   if(script.startsWith('-- ks-yt-start')){if(!data.get(keys[0]))return 0;data.set(keys[1],argv[0]);data.set(keys[2],argv[1]);data.delete(keys[3]);return 1}
+   if(script.startsWith('-- ks-yt-consume')){if(data.get(keys[0])!==argv[0]||data.get(keys[1])!==argv[1]||!data.get(keys[2]))return 0;data.delete(keys[0]);return 1}
+   if(script.startsWith('-- ks-yt-finish')){if(data.get(keys[0])!==argv[0]||!data.get(keys[1]))return 0;data.set(keys[2],argv[1]);data.delete(keys[0]);data.delete(keys[3]);return 1}
+   if(script.startsWith('-- ks-yt-failure')){if(data.get(keys[0])!==argv[0])return 0;data.delete(keys[0]);data.set(keys[1],argv[1]);return 1}
+  }throw Error('Unexpected Redis command '+cmd)
+ }
+ async function fetchImpl(value,options){
+  const u=new URL(value),form=typeof options.body==='string'?new URLSearchParams(options.body):null;
+  requests.push({url:u,options,form});
+  let result;
+  if(u.origin==='https://oauth2.googleapis.com'){assert.equal(form.get('client_secret'),env.GOOGLE_YOUTUBE_CLIENT_SECRET);assert.equal(form.get('grant_type'),'authorization_code');result={access_token:token,expires_in:3600,scope};}
+  else if(u.pathname.endsWith('/channels')){assert.equal(options.headers.Authorization,'Bearer '+token);assert.equal(u.searchParams.get('mine'),'true');result={items:[{id:channel,snippet:{title:'Club TV'}}]}}
+  else if(u.pathname.endsWith('/liveStreams')){
+   assert.equal(options.headers.Authorization,'Bearer '+token);
+   const item=(id,channelId,key)=>({id,snippet:{title:'Match stream',channelId},cdn:{ingestionType:'rtmp',ingestionInfo:{rtmpsIngestionAddress:'rtmps://a.rtmps.youtube.com:443/live2',streamName:key}},status:{streamStatus:'ready'}});
+   if(u.searchParams.has('mine')){assert.equal(u.searchParams.get('mine'),'true');assert.ok(!u.searchParams.get('fields').includes('streamName'));result={items:[item(streamId,channel,streamKey),item('foreign',foreign,'foreign-key')]}}
+   else{assert.ok(u.searchParams.get('fields').includes('streamName'));result={items:[u.searchParams.get('id')==='foreign'?item('foreign',foreign,'foreign-key'):item(streamId,channel,streamKey)]}}
+  }else throw Error('Unexpected external request');
+  return {ok:true,status:200,json:async()=>result}
+ }
+ const handler=createCastYouTubeHandler({env,redis,fetchImpl,now:()=>1234567890000});
+ async function invoke(action,{tokenValue=admin,requestOrigin=origin,method='POST',flowCookie='',query={},body={}}={}){
+  const req={method,query:{...(action?{action}:{}),...query},headers:{host:domain,...(requestOrigin?{origin:requestOrigin}:{}),cookie:[tokenValue?'ks_session='+tokenValue:'',flowCookie].filter(Boolean).join('; ')},body};
+  const result={status:0,headers:{},data:null},res={setHeader(k,v){result.headers[k]=v},status(n){result.status=n;return this},json(data){result.data=data;return this},end(){return this}};
+  await handler(req,res);return result
+ }
+ const begin=async()=>{const response=await invoke('start'),url=new URL(response.data.authorizationUrl),flowCookie=response.headers['Set-Cookie'].split(';')[0];return {response,url,state:url.searchParams.get('state'),flowCookie}};
+ const finish=async(flow,overrides={})=>invoke('',{method:'GET',tokenValue:'',requestOrigin:'',flowCookie:flow.flowCookie,query:{state:flow.state,code:'authorization-test-code'},...overrides});
+ return {data,requests,invoke,begin,finish,redis,fetchImpl}
+}
+test('OAuth least-scope setup URL and strict origin; callback owner works without Strict cookie',async()=>{
+ const m=mock();
+ assert.equal((await m.invoke('start',{tokenValue:''})).status,401);
+ assert.equal((await m.invoke('start',{requestOrigin:'https://evil.invalid'})).status,403);
+ const flow=await m.begin();assert.equal(flow.response.status,200);assert.equal(castYouTubeAuthUrl(flow.url.href),flow.url.href);
+ assert.equal(flow.url.searchParams.get('scope'),scope);assert.equal(flow.url.searchParams.get('access_type'),'online');assert.equal(flow.url.searchParams.get('code_challenge_method'),'S256');assert.match(flow.response.headers['Set-Cookie'],/HttpOnly; Secure; SameSite=Lax/);
+ assert.equal(flow.url.searchParams.get('redirect_uri'),env.GOOGLE_YOUTUBE_REDIRECT_URI);
+ const bad=await m.finish(flow,{flowCookie:'ks_youtube_flow='+'0'.repeat(64)});assert.equal(bad.status,303);assert.equal(m.requests.length,0);
+ const callback=await m.finish(flow);assert.equal(callback.status,303);assert.equal(callback.headers.Location,'/cast-youtube-result.html');assert.match(callback.headers['Cache-Control'],/no-store/);
+ const exchange=m.requests.find(x=>x.form);assert.equal(createHash('sha256').update(exchange.form.get('code_verifier')).digest('base64url'),flow.url.searchParams.get('code_challenge'));
+ const calls=m.requests.length;await m.finish(flow);assert.equal(m.requests.length,calls);
+ const status=await m.invoke('status');assert.equal(status.status,200);assert.equal(status.data.connected,true);assert.deepEqual(status.data.channels,[{id:channel,title:'Club TV'}]);assert.ok(!JSON.stringify(status).includes(token));
+ assert.ok(!JSON.stringify([...m.data]).includes(token));assert.ok(!JSON.stringify([...m.data]).includes(streamKey));
+ assert.equal((await m.invoke('status',{tokenValue:other})).data.connected,false)
+});
+test('owned stream list is sanitized; exact stream key retrieval private and explicit only',async()=>{
+ const m=mock();await m.finish(await m.begin());
+ assert.equal((await m.invoke('streams',{tokenValue:other})).status,401);
+ const list=await m.invoke('streams');assert.equal(list.status,200);assert.deepEqual(list.data.streams.map(r=>r.id),[streamId]);assert.ok(!JSON.stringify(list).includes(streamKey));
+ assert.equal((await m.invoke('key',{body:{streamId:'foreign'}})).status,404);
+ assert.equal((await m.invoke('key',{body:{streamId:'../../bad'}})).status,400);
+ const key=await m.invoke('key',{body:{streamId}});assert.equal(key.status,200);assert.equal(key.data.streamKey,streamKey);assert.equal(key.data.ingestionAddress,'rtmps://a.rtmps.youtube.com:443/live2');assert.match(key.headers['Cache-Control'],/private, no-store/);
+ assert.ok(!JSON.stringify([...m.data]).includes(streamKey));
+ await m.invoke('disconnect');assert.equal((await m.invoke('status')).data.connected,false);assert.equal((await m.invoke('key',{body:{streamId}})).status,401);
+});
+test('disconnect cancels pending flow and revoked admin session blocks callback token exchange',async()=>{
+ const m=mock();const f=await m.begin();await m.invoke('disconnect');await m.finish(f);assert.equal(m.requests.length,0);
+ const flow=await m.begin();m.data.delete('kayaliogluspor:session:'+owner);await m.finish(flow);assert.equal(m.requests.length,0);
+});
+test('unsupported configuration returns explicit status and no auth URL; phishing link rejected',async()=>{
+ const m=mock(),handler=createCastYouTubeHandler({env:{},redis:m.redis,fetchImpl:m.fetchImpl});
+ let result;const res={setHeader(){},status(n){this.code=n;return this},json(v){result=v;return this}};
+ await handler({method:'POST',query:{action:'status'},headers:{host:domain,origin,cookie:'ks_session='+admin}},res);
+ assert.deepEqual(result,{configured:false,connected:false});
+ assert.equal(castYouTubeAuthUrl('https://evil.invalid/o/oauth2/v2/auth'),'');assert.equal(castYouTubeAuthUrl('https://accounts.google.com/other'),'')
+});

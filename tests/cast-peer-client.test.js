@@ -94,3 +94,58 @@ test('multi director receives separate camera slots and stops them independently
   await director.stop();assert.equal(incoming.get(1),null);assert.equal(incoming.get(3),null);
  }finally{await cam1.stop();await cam3.stop();await director.stop()}
 });
+
+
+// Paired fake RTC data channel tests the actual client command/ack path without a network.
+class FakeDataChannel {
+ constructor(label){this.label=label;this.readyState='connecting';this.peer=null}
+ send(text){if(this.readyState!=='open'||this.peer?.readyState!=='open')throw Error('closed');const receiver=this.peer;queueMicrotask(()=>receiver.onmessage?.({data:text}))}
+ close(){this.readyState='closed'}
+ open(){this.readyState='open';this.onopen?.()}
+}
+class ControlPeer extends FakePeer {
+ static sender=null;
+ createDataChannel(label){this.control=new FakeDataChannel(label);ControlPeer.sender=this;return this.control}
+ async setRemoteDescription(d){
+  await super.setRemoteDescription(d);
+  if(d.type==='offer'&&ControlPeer.sender?.control){
+   const sender=ControlPeer.sender,local=sender.control,remote=new FakeDataChannel(local.label);local.peer=remote;remote.peer=local;
+   this.ondatachannel?.({channel:remote});remote.open();local.open();
+   if(sender.tracks.some(t=>t.kind==='audio'))this.ontrack?.({track:new FakeTrack('audio')});
+  }
+ }
+}
+test('remote bounded commands acknowledge actual camera state; consent revocation refuses next command; audio opt-in only',async()=>{
+ let active='',offer='',answer='',seen=0;
+ const api=async(action,body)=>{
+  if(action==='castPeerOffer'){active=body.peer;offer=body.sdp;return {peer:active}}
+  if(action==='castPeerDirector'){seen=Date.now();return {peer:active,offer:body.knownPeer===active?'':offer}}
+  if(action==='castPeerAnswer'){answer=body.sdp;return {ok:true}}
+  if(action==='castPeerCamera')return {peer:active,answer:body.hasAnswer?'':answer,directorSeen:seen};
+  if(action==='castPeerLeave'||action==='castPeerClose'){active='';return {ok:true}}
+  throw Error('Unknown action')
+ };
+ let state={remote:true,audio:true,video:true,mic:false,facing:'environment',zoom:1,min:.5,max:10};const observed=[],commands=[],streams=[];
+ const opts={api,PeerConnection:ControlPeer,MediaStreamClass:FakeStream,iceServers:[],pollMs:10};
+ const director=createCastPeer({...opts,onDeviceState:(s,a)=>observed.push({s,a}),onStream:s=>streams.push(s)});
+ const camera=createCastPeer({...opts,getDeviceState:()=>state,onCommand:async c=>{commands.push(c);if(c.type==='zoom'){state={...state,zoom:c.value};return true}if(c.type==='mic'){state={...state,mic:c.value};return true}return false}});
+ const source=new FakeStream([new FakeTrack('video'),new FakeTrack('audio')]);
+ try{
+  await director.startDirector(room);await camera.startCamera(room,source,{remote:true,audio:true});
+  await eventually(()=>observed.some(v=>v.s?.remote)&&streams.some(s=>s?.getAudioTracks().length===1));
+  assert.equal(ControlPeer.sender.tracks.length,2);
+  assert.equal(director.command({type:'zoom',value:21}),false);
+  assert.equal(director.command({type:'unknown',value:true}),false);
+  assert.equal(director.command({type:'zoom',value:3}),true);
+  await eventually(()=>observed.some(v=>v.a?.ok&&v.s?.zoom===3));
+  assert.deepEqual(commands,[{type:'zoom',value:3}]);
+  assert.equal(director.command({type:'mic',value:true}),true);
+  await eventually(()=>observed.some(v=>v.a?.ok&&v.s?.mic===true));
+  state={...state,remote:false};camera.pushState();
+  await eventually(()=>observed.at(-1)?.s?.remote===false);
+  assert.equal(director.command({type:'zoom',value:4}),true);
+  await eventually(()=>observed.some(v=>v.a?.ok===false&&v.s?.remote===false));
+  assert.equal(state.zoom,3);assert.equal(commands.length,2);
+  await camera.stop();assert.equal(source.getAudioTracks()[0].stopCalled,false);
+ }finally{await camera.stop();await director.stop()}
+});
