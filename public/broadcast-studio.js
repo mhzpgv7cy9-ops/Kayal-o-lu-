@@ -1,5 +1,5 @@
-import {castOverlayURL,makeLocalClip,youtubeVideoID} from './cast-tools.js?v=146';
-import {FootballBroadcastControl} from './broadcast-control.js?v=146';
+import {castOverlayURL,makeLocalClip,youtubeVideoID} from './cast-tools.js?v=147';
+import {FootballBroadcastControl} from './broadcast-control.js?v=147';
 // Local rehearsal only. The browser never receives a YouTube key or sends media.
 export function broadcastScore(match,now=Date.now()){
  const score=v=>v===null||v===undefined||v===''?'–':Number.isInteger(Number(v))&&Number(v)>=0?String(v):'–';

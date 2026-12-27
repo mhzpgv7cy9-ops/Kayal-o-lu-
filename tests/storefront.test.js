@@ -50,7 +50,7 @@ test('Mağaza1956 replaces the prior default store banner without changing other
  assert.deepEqual(after.banners[0],d.banners[0]);assert.deepEqual(after.banners[2],d.banners[2]);
  const fs=await import('node:fs');const app=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8'),view=fs.readFileSync(new URL('../public/storefront.js',import.meta.url),'utf8'),sw=fs.readFileSync(new URL('../public/sw.js',import.meta.url),'utf8');
  assert.match(app,/\['store','◇','Mağaza1956'\]/);assert.match(app,/store-forma-sari-2026','store-forma-cubuklu-2026/);assert.match(app,/magaza-banner-products/);assert.match(view,/logo.alt='Mağaza1956'/);
- assert.match(sw,/magaza1956-logo.webp/);assert.match(sw,/store-forma-sari.webp/);assert.match(sw,/store-forma-cubuklu.webp/);
+ assert.match(sw,/magaza1956-logo.webp/);assert.match(sw,/store-forma-sari-product.svg/);assert.match(sw,/store-forma-cubuklu-product.svg/);
 });
 
 test('mobile nav replaces only the News shortcut, preserving the News menu and all four bottom destinations',async()=>{
@@ -71,7 +71,7 @@ test('bottom shortcuts use home icon, larger ball and original TV logo while kee
 
 test('shop banner preserves full portrait photos on desktop and mobile, without square crop',async()=>{
  const fs=await import('node:fs'),css=fs.readFileSync(new URL('../public/style.css',import.meta.url),'utf8');
- assert.match(css,/\.magaza-banner-product\{[^}]*aspect-ratio:2\/3/);
+ assert.match(css,/\.magaza-banner-product\{[^}]*aspect-ratio:4\/5/);
  assert.match(css,/\.magaza-banner-product img\{[^}]*object-fit:contain/);
  assert.ok(!/\.magaza-banner-product\{[^}]*aspect-ratio:1(?:;|\})/.test(css));
  assert.ok(!/\.magaza-banner-product img\{[^}]*object-fit:cover/.test(css));
@@ -80,7 +80,7 @@ test('shop banner preserves full portrait photos on desktop and mobile, without 
 test('carousel shares fixed mobile height, places unclipped photo subjects behind foreground text',async()=>{
  const fs=await import('node:fs'),css=fs.readFileSync(new URL('../public/style.css',import.meta.url),'utf8'),app=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
  assert.match(css,/\.hero\.hero-carousel,\.hero\.hero-carousel\.magaza-collection\{height:clamp\(260px,70vw,320px\);min-height:clamp\(260px,70vw,320px\);max-height:clamp\(260px,70vw,320px\)/);
- assert.match(css,/\[data-kit=yellow\] img\{clip-path:polygon\(/);assert.match(css,/\[data-kit=striped\] img\{clip-path:polygon\(/);
+ assert.doesNotMatch(css,/\[data-kit=(yellow|striped)\] img\{clip-path:polygon\(/);
  assert.match(css,/\.magaza-collection \.hero-content\{position:relative;z-index:3/);assert.match(app,/figure.dataset.kit/);
 });
 
@@ -88,3 +88,5 @@ test('home banner uses uploaded stacked brand mark separately from store masthea
  const fs=await import('node:fs'),app=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8'),view=fs.readFileSync(new URL('../public/storefront.js',import.meta.url),'utf8'),sw=fs.readFileSync(new URL('../public/sw.js',import.meta.url),'utf8');
  assert.match(app,/logo.src='\/media\/magaza1956-banner-logo.webp'/);assert.match(view,/logo.src='\/media\/magaza1956-logo.webp'/);assert.match(sw,/magaza1956-banner-logo.webp/);assert.ok(fs.existsSync(new URL('../public/media/magaza1956-banner-logo.webp',import.meta.url)));
 });
+
+test('legacy training top replaces only original portrait and preserves later admin photo',()=>{const original='https://kayaliogluspor.vercel.app/api/club?action=image&id=241fd3bb5ad3812701d3c71ff64014f1151cf549fe9fe23ea9ddb18961ace055';const old={...legacy,image:original};const data=initializeStore({...blank(),store:[old]});assert.match(data.store[0].image,/store-diadora-top-product.svg$/);assert.equal(data.store[0].price,legacy.price);const custom={...data,store:[{...data.store[0],image:'https://example.com/new.png'}]};assert.equal(initializeStore(custom).store[0].image,'https://example.com/new.png');});
