@@ -32,6 +32,9 @@ struct DirectorState: Decodable, Sendable {
     let lowerThird: String
     let graphic: String
     let updatedAt: Int64
+    let homeCrest: String?
+    let awayCrest: String?
+    let youtubePrivacy: String? // requested by director; never authorizes or changes a native broadcast
 
     func elapsed(at timestamp: Int64) -> Int {
         guard running, phase != "half", phase != "end" else { return min(10800, max(0, seconds)) }
@@ -83,6 +86,32 @@ enum CastTeam {
         for (key, abbreviation) in aliases where normalized.contains(key) { return abbreviation }
         let fallback = String(value.filter { !$0.isWhitespace }.prefix(3)).uppercased(with: locale)
         return fallback.isEmpty ? "—" : fallback
+    }
+    static func safeCrest(_ raw: String?) -> String? {
+        guard let raw, !raw.isEmpty, raw.count <= 1200,
+              let root = URL(string: "https://kayaliogluspor.vercel.app"),
+              let url = URL(string: raw, relativeTo: root)?.absoluteURL,
+              url.scheme == "https", url.host == root.host, url.port == nil,
+              url.user == nil, url.password == nil, url.fragment == nil else { return nil }
+        if url.path == "/club-logo.png", url.query == nil { return url.path }
+        if url.path.range(of: "^/(crests|media)/[A-Za-z0-9_.-]+$", options: .regularExpression) != nil,
+           !url.path.contains(".."), url.query == nil { return url.path }
+        if url.path == "/api/club", let query = url.query,
+           query.range(of: "^action=image&id=[a-f0-9]{64}$", options: .regularExpression) != nil {
+            return url.path + "?" + query
+        }
+        return nil
+    }
+    static func knownCrest(_ name: String?) -> String? {
+        let value = name ?? ""
+        let locale = Locale(identifier: "tr_TR")
+        let normalized = value.lowercased(with: locale).folding(options: .diacriticInsensitive, locale: locale)
+            .replacingOccurrences(of: "ı", with: "i").filter { $0.isLetter || $0.isNumber }
+        let paths = [("kayalioglu","/club-logo.png"),("karabulut","/crests/karabulut.png"),
+                     ("karakurt","/crests/karakurt.png"),("akhisar1922","/crests/akhisar1922.png"),
+                     ("kirkagac","/crests/kirkagac-altay.png"),("turgutalp","/crests/turgutalp.png"),
+                     ("golmarmara","/crests/golmarmara.png")]
+        return paths.first(where: { normalized.contains($0.0) })?.1
     }
     static func contrast(_ r: Double, _ g: Double, _ b: Double) -> Bool {
         func linear(_ x: Double) -> Double { x <= 0.04045 ? x / 12.92 : pow((x + 0.055) / 1.055, 2.4) }

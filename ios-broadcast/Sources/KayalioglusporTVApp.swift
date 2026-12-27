@@ -12,8 +12,8 @@ struct StudioView: View {
     @StateObject private var model = StudioModel()
     @Environment(\.scenePhase) private var phase
     @State private var password = ""
-    @State private var streamKey = ""
-    @State private var testConfirmed = false
+    @State private var visibility: BroadcastVisibility = .privateVideo
+    @State private var showPublishConfirmation = false
     @State private var minute = ""
     @State private var fullMonitor = false
     @State private var roomCode = ""
@@ -32,8 +32,8 @@ struct StudioView: View {
             .onChange(of: model.showLogo) { _ in Task { await model.updateOverlay() } }
             .onChange(of: phase) { value in
                 if value == .background {
-                    streamKey = ""; testConfirmed = false; fullMonitor = false
-                    Task { await model.closePreview(); await model.disconnectDirector() }
+                    showPublishConfirmation = false; visibility = .privateVideo; fullMonitor = false
+                    Task { await model.closePreview(); await model.disconnectDirector(); model.disconnectYouTubeAccount() }
                 }
             }
     }
@@ -52,7 +52,7 @@ struct StudioView: View {
         HStack {
             Text("KAYALICAST PRO").font(.title2.weight(.black)).foregroundStyle(gold)
             Spacer()
-            Text(model.sending ? "YOUTUBE GÖNDERİMİ" : "PROVA")
+            Text(model.sending ? "YOUTUBE • " + (model.activeVisibility?.title.uppercased() ?? "") : "PROVA")
                 .font(.caption.weight(.bold)).padding(8)
                 .background(model.sending ? Color.red : Color.gray.opacity(0.3))
                 .clipShape(Capsule())
@@ -115,7 +115,7 @@ struct StudioView: View {
                 Button("Kulüp verilerini yenile") { Task { await model.refresh() } }
                     .buttonStyle(.bordered)
                 Button("Çıkış yap") {
-                    streamKey = ""; Task { await model.logout() }
+                    visibility = .privateVideo; Task { await model.logout() }
                 }.disabled(model.sending || model.busy)
             }.padding(.vertical, 4)
         }.frame(width: 290)
@@ -230,18 +230,38 @@ struct StudioView: View {
 
     private var publishControls: some View {
         VStack(alignment: .leading, spacing: 8) {
-            SecureField("YouTube yayın anahtarı", text: $streamKey)
-                .textContentType(.password).textFieldStyle(.roundedBorder)
-                .autocorrectionDisabled().textInputAutocapitalization(.never)
-            Text("Önce YouTube Studio’da liste dışı yayın oluştur. Anahtar sadece telefonda kalır.")
-                .font(.caption).foregroundStyle(.secondary)
-            Toggle("Liste dışı yayın ayarını kontrol ettim", isOn: $testConfirmed).font(.caption)
-            Button("YouTube’a gönder") {
-                let key = streamKey
-                streamKey = ""; testConfirmed = false
-                Task { await model.startYouTube(key: key) }
-            }.buttonStyle(.borderedProminent).tint(.red)
-                .disabled(!model.preview || model.busy || model.effectiveMatch == nil || model.directorConnecting || streamKey.isEmpty || !testConfirmed)
+            Text("YouTube otomatik yayın").font(.headline)
+            if !model.youtubeConfigured {
+                Text("Google iOS OAuth yapılandırması eksik. Otomatik yayın kapalı; kulüp yetkilisinin Xcode yapılandırması gerekir.")
+                    .font(.caption).foregroundStyle(.secondary)
+            } else if let channel = model.youtubeChannel {
+                Text("Kanal: " + channel.snippet.title).font(.caption.weight(.bold))
+                Button("Google bağlantısını kaldır") { model.disconnectYouTubeAccount(); visibility = .privateVideo }
+                    .buttonStyle(.bordered).disabled(model.busy)
+                Picker("Görünürlük", selection: $visibility) {
+                    ForEach(BroadcastVisibility.allCases) { Text($0.title).tag($0) }
+                }.disabled(model.busy)
+                Text(visibility == .privateVideo ? "Gizli: YouTube görünürlüğü doğrulanmadan görüntü gönderilmez." : visibility == .unlisted ? "Liste dışı: bağlantısı olanlar izleyebilir." : "Herkese açık: tüm izleyiciler görebilir.")
+                    .font(.caption).foregroundStyle(.secondary)
+                Button("Yayını başlat") { showPublishConfirmation = true }
+                    .buttonStyle(.borderedProminent).tint(.red)
+                    .disabled(!model.preview || model.busy || model.effectiveMatch == nil || model.directorConnecting)
+                    .confirmationDialog("YouTube yayını başlatılsın mı?", isPresented: $showPublishConfirmation, titleVisibility: .visible) {
+                        Button(visibility.title + " yayını oluştur ve gönder", role: visibility == .publicVideo ? .destructive : nil) {
+                            let selected = visibility
+                            visibility = .privateVideo
+                            Task { await model.startYouTube(visibility: selected, confirmed: true) }
+                        }
+                        Button("Vazgeç", role: .cancel) {}
+                    } message: {
+                        Text(channel.snippet.title + " kanalında " + visibility.title + " yayın oluşturulacak. Kamera ve mikrofon YouTube’a gönderilecek.")
+                    }
+            } else {
+                Button("Google / YouTube hesabını bağla") { Task { await model.connectYouTubeAccount() } }
+                    .buttonStyle(.borderedProminent).disabled(model.busy)
+                Text("Google izin ekranı açılır. Hesabı bağlamak tek başına video göndermez.")
+                    .font(.caption).foregroundStyle(.secondary)
+            }
         }
     }
 }

@@ -2,6 +2,7 @@ import AVFoundation
 import HaishinKit
 import RTMPHaishinKit
 import SwiftUI
+import UIKit
 import VideoToolbox
 
 enum StudioQuality: String, CaseIterable, Identifiable, Sendable {
@@ -214,9 +215,44 @@ final class StudioModel: ObservableObject {
         sponsorData = data
         await updateOverlay()
     }
+    private var crestKey = ""
+    private var crestTask: Task<Void, Never>?
+    private var homeCrestData: Data?
+    private var awayCrestData: Data?
+    private var crestCache: [String: Data] = [:]
+    private func loadCrest(_ preferred: String?, fallback: String?) async -> Data? {
+        for path in [CastTeam.safeCrest(preferred), fallback].compactMap({ $0 }) {
+            if let cached = crestCache[path] { return cached }
+            guard !Task.isCancelled else { return nil }
+            if let data = await client.directorSponsor(path), UIImage(data: data) != nil {
+                if crestCache.count >= 24 { crestCache.removeAll(keepingCapacity: true) }
+                crestCache[path] = data
+                return data
+            }
+        }
+        return nil
+    }
+    private func scheduleCrests(_ match: ClubMatch?, remote: DirectorState?) {
+        let home = CastTeam.safeCrest(remote?.homeCrest), away = CastTeam.safeCrest(remote?.awayCrest)
+        let homeFallback = CastTeam.knownCrest(match?.home), awayFallback = CastTeam.knownCrest(match?.away)
+        let key = [home,away,homeFallback,awayFallback].map { $0 ?? "" }.joined(separator:"|")
+        guard key != crestKey else { return }
+        crestKey = key
+        crestTask?.cancel()
+        homeCrestData = nil; awayCrestData = nil
+        crestTask = Task { [weak self] in
+            guard let self else { return }
+            let h = await self.loadCrest(home, fallback:homeFallback)
+            let a = await self.loadCrest(away, fallback:awayFallback)
+            guard !Task.isCancelled, self.crestKey == key else { return }
+            self.homeCrestData = h; self.awayCrestData = a
+            await self.updateOverlay()
+        }
+    }
     func updateOverlay(rehearsalOverride: Bool? = nil) async {
         guard preview else { return }
         let remote = directorConnected ? directorState : nil
+        scheduleCrests(effectiveMatch, remote: remote)
         let selectedScene = remote.flatMap { StudioScene.director($0.scene) } ?? scene
         let selectedSponsorName = remote.map { $0.showSponsor ? $0.sponsorName : "" } ?? (sponsors.first { $0.id == selectedSponsor }?.name ?? "")
         let goal: String?
@@ -228,7 +264,7 @@ final class StudioModel: ObservableObject {
             rehearsal: rehearsalOverride ?? !sending,
             goalSide: goal,
             renderScale: quality.renderScale, director: remote, directorTime: directorTime,
-            clockOverride: remote?.clock(at: directorTime)) else { return }
+            clockOverride: remote?.clock(at: directorTime), homeCrestData: homeCrestData, awayCrestData: awayCrestData) else { return }
         do { try await setBroadcastOverlay(data, mixer: mixer) }
         catch { message = "Yayın grafiği hazırlanamadı." }
     }
@@ -303,14 +339,50 @@ final class StudioModel: ObservableObject {
             message = "Kamera / mikrofon açılamadı. İzinleri kontrol edin."
         }
     }
-    func startYouTube(key: String) async {
-        guard authenticated, preview, !busy, !sending, effectiveMatch != nil, !directorConnecting else { return }
-        let cleaned = key.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard (8...128).contains(cleaned.count), cleaned.range(of: "^[A-Za-z0-9_-]+$", options: .regularExpression) != nil else { message = "YouTube yayın anahtarını kontrol edin."; return }
+    @Published private(set) var youtubeChannel: YouTubeChannel?
+    @Published private(set) var activeVisibility: BroadcastVisibility?
+    private let googleAuth = GoogleYouTubeAuth()
+    private var youtubeToken: String?
+    private var youtubeVerifyTask: Task<Void, Never>?
+    var youtubeConfigured: Bool { GoogleYouTubeAuth.configured }
+    func connectYouTubeAccount() async {
+        guard authenticated, !busy, !sending, youtubeConfigured else { return }
+        busy = true
+        operation += 1; let current = operation
+        defer { if current == operation { busy = false } }
+        do {
+            let token = try await googleAuth.authorize()
+            guard current == operation else { return }
+            let channel = try await YouTubeLiveAPI(token: token).channel()
+            guard current == operation else { return }
+            youtubeToken = token
+            youtubeChannel = channel
+            message = "YouTube kanalı bağlı. Kanalı ve görünürlüğü kontrol edip yayın düğmesine basın."
+        } catch {
+            guard current == operation else { return }
+            youtubeToken = nil; youtubeChannel = nil
+            message = (error as? YouTubeLiveError)?.errorDescription ?? "Google hesabına bağlanılamadı."
+        }
+    }
+    func disconnectYouTubeAccount() {
+        guard !sending, !busy else { return }
+        googleAuth.cancel()
+        youtubeToken = nil
+        youtubeChannel = nil
+        message = "Google bağlantısı kapatıldı."
+    }
+    func startYouTube(visibility: BroadcastVisibility, confirmed: Bool) async {
+        guard confirmed, authenticated, preview, !busy, !sending, let match = effectiveMatch, !directorConnecting,
+              let token = youtubeToken, let channel = youtubeChannel, youtubeConfigured else { return }
         busy = true; operation += 1; let current = operation
         defer { if current == operation { busy = false } }
         do {
             guard try await client.authenticated(), current == operation else { throw StudioError.auth }
+            message = "YouTube’da \(visibility.title) yayın oluşturuluyor…"
+            let prepared = try await YouTubeLiveAPI(token: token).prepare(
+                title: match.home + " - " + match.away + " | Kayalıoğluspor TV", channelID: channel.id,
+                visibility: visibility, resolution: quality == .hd ? "720p" : "1080p")
+            guard current == operation, preview, prepared.visibility == visibility else { return }
             let conn = RTMPConnection()
             let output = RTMPStream(connection: conn)
             connection = conn; stream = output
@@ -327,14 +399,35 @@ final class StudioModel: ObservableObject {
             try await output.setAudioSettings(audio)
             await mixer.addOutput(output)
             message = "YouTube RTMPS bağlantısı kuruluyor…"
-            _ = try await conn.connect("rtmps://a.rtmps.youtube.com:443/live2")
+            _ = try await conn.connect(prepared.ingestionURL)
             guard current == operation else { try? await conn.close(); return }
             // Stream key is kept only in process memory and never logged/stored/uploaded to the club app.
             await updateOverlay(rehearsalOverride: false)
-            _ = try await output.publish(cleaned)
+            _ = try await output.publish(prepared.streamKey)
             guard current == operation else { _ = try? await output.close(); try? await conn.close(); return }
             sending = true
-            message = "YouTube’a görüntü gönderiliyor. Yayın durumunu YouTube Studio’dan doğrulayın."
+            activeVisibility = visibility
+            message = "YouTube’a \(visibility.title) görüntü gönderiliyor. Canlı durum doğrulanıyor…"
+            youtubeVerifyTask?.cancel()
+            youtubeVerifyTask = Task { [weak self] in
+                for _ in 0..<15 {
+                    try? await Task.sleep(nanoseconds: 3_000_000_000)
+                    guard !Task.isCancelled, let self, self.sending, self.operation == current else { return }
+                    do {
+                        let life = try await YouTubeLiveAPI(token: token).broadcastStatus(id: prepared.id, channelID: channel.id, visibility: visibility)
+                        guard self.sending, self.operation == current else { return }
+                        if life == "live" { self.message = "YouTube CANLI • \(visibility.title) • Görünürlük doğrulandı."; return }
+                        if life == "complete" || life == "revoked" { await self.stopYouTube(); self.message = "YouTube yayını kapandı."; return }
+                    } catch YouTubeLiveError.privacyMismatch {
+                        await self.stopYouTube()
+                        self.message = "YouTube görünürlüğü değişti; güvenlik için görüntü gönderimi durduruldu."
+                        return
+                    } catch { /* Network/authorization failure never claims a live broadcast. */ }
+                }
+                if let self, self.sending, self.operation == current {
+                    self.message = "Görüntü gönderiliyor; YouTube canlı durumu doğrulanamadı. Studio’dan kontrol edin."
+                }
+            }
             statusTask = Task { [weak self] in
                 for await status in await conn.status {
                     if Task.isCancelled { break }
@@ -346,14 +439,18 @@ final class StudioModel: ObservableObject {
                 }
             }
         } catch {
+            guard current == operation else { return }
             await stopYouTube()
-            message = "YouTube bağlantısı kurulamadı. Anahtarı, yayın ayarlarını ve interneti kontrol edin."
+            message = (error as? YouTubeLiveError)?.errorDescription ?? "YouTube gönderimi başlatılamadı. Oluşturulmuş yayın varsa YouTube Studio’dan kontrol edin."
         }
     }
     func stopYouTube() async {
         operation += 1
         statusTask?.cancel(); statusTask = nil
+        youtubeVerifyTask?.cancel(); youtubeVerifyTask = nil
         sending = false
+        activeVisibility = nil
+        googleAuth.cancel()
         if let stream { await mixer.removeOutput(stream); _ = try? await stream.close() }
         if let connection { try? await connection.close() }
         stream = nil; connection = nil; busy = false
@@ -365,6 +462,8 @@ final class StudioModel: ObservableObject {
         refreshTask?.cancel(); refreshTask = nil
         ticker?.cancel(); ticker = nil
         preview = false
+        crestTask?.cancel(); crestTask = nil; crestKey = ""
+        homeCrestData = nil; awayCrestData = nil
         await mixer.stopRunning()
         try? await mixer.attachVideo(nil)
         try? await mixer.attachAudio(nil)
@@ -377,6 +476,7 @@ final class StudioModel: ObservableObject {
         await closePreview()
         await disconnectDirector()
         await client.logout()
+        youtubeToken = nil; youtubeChannel = nil
         authenticated = false
         message = "Yönetici oturumu kapatıldı."
     }

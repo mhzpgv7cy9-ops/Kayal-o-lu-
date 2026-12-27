@@ -24,6 +24,11 @@ targets:
       path: Info.plist
       properties:
         CFBundleDisplayName: "Kayalıoğluspor TV"
+        # Placeholder values fail closed until official iOS OAuth registration.
+        GoogleIOSOAuthClientID: "$(GOOGLE_IOS_OAUTH_CLIENT_ID)"
+        CFBundleURLTypes:
+          - CFBundleURLSchemes:
+              - "$(GOOGLE_IOS_OAUTH_REVERSED_CLIENT_ID)"
         NSCameraUsageDescription: "Maç yayınını hazırlamak için kameraya erişim gerekir."
         NSMicrophoneUsageDescription: "Maçın saha sesini yayına eklemek için mikrofon gerekir."
         UISupportedInterfaceOrientations:
@@ -34,6 +39,8 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: tr.kayaliogluspor.tv.studio
         SWIFT_VERSION: "5.0"
+        GOOGLE_IOS_OAUTH_CLIENT_ID: "UNCONFIGURED"
+        GOOGLE_IOS_OAUTH_REVERSED_CLIENT_ID: "unconfigured"
         MARKETING_VERSION: "0.1.0"
         CURRENT_PROJECT_VERSION: "1"
         TARGETED_DEVICE_FAMILY: "1"

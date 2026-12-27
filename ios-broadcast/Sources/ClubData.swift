@@ -77,7 +77,7 @@ actor ClubClient {
             url.scheme == "https", url.host == "kayaliogluspor.vercel.app", url.user == nil, url.password == nil else { return nil }
         guard let (data, response) = try? await directorSession.data(from: url),
               let http = response as? HTTPURLResponse, http.statusCode == 200,
-              http.url?.host == "kayaliogluspor.vercel.app", data.count <= 1_000_000 else { return nil }
+              http.url?.host == "kayaliogluspor.vercel.app", data.count <= 5_000_000 else { return nil }
         return data
     }
     private func get(_ path: String) async throws -> Data {
@@ -103,11 +103,11 @@ actor ClubClient {
         try JSONDecoder().decode(ClubResponse.self, from: await get("/api/club?public=1")).data
     }
     func sponsorImage(_ source: String?) async -> Data? {
-        guard let source, let url = URL(string: source), url.scheme == "https",
+        guard let source, let url = URL(string: source, relativeTo: URL(string: Self.origin))?.absoluteURL, url.scheme == "https",
               url.host == "kayaliogluspor.vercel.app" else { return nil }
         let result = try? await session.data(from: url)
-        guard let (data, response) = result, (response as? HTTPURLResponse)?.statusCode == 200,
-              data.count <= 1_000_000 else { return nil }
+        guard let (data, response) = result, let http = response as? HTTPURLResponse, http.statusCode == 200,
+              http.url?.host == "kayaliogluspor.vercel.app", data.count <= 5_000_000 else { return nil }
         return data
     }
     func logout() async {

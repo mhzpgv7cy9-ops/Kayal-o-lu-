@@ -27,7 +27,7 @@ enum StudioGraphics {
         Bundle.main.url(forResource: name, withExtension: "png").flatMap { UIImage(contentsOfFile: $0.path) }
     }
     static func make(match: ClubMatch?, scene: StudioScene, showScore: Bool, showLogo: Bool,
-                     sponsorName: String, sponsorData: Data?, rehearsal: Bool, goalSide: String? = nil, renderScale: CGFloat = 1, director: DirectorState? = nil, directorTime: Int64 = 0, clockOverride: String? = nil) -> Data? {
+                     sponsorName: String, sponsorData: Data?, rehearsal: Bool, goalSide: String? = nil, renderScale: CGFloat = 1, director: DirectorState? = nil, directorTime: Int64 = 0, clockOverride: String? = nil, homeCrestData: Data? = nil, awayCrestData: Data? = nil) -> Data? {
         let format = UIGraphicsImageRendererFormat()
         format.scale = renderScale
         format.opaque = false
@@ -72,12 +72,12 @@ enum StudioGraphics {
             let w = im.size.width * scale, h = im.size.height * scale
             im.draw(in: CGRect(x: rect.midX - w / 2, y: rect.midY - h / 2, width: w, height: h))
         }
-        return UIGraphicsImageRenderer(size: size, format: format).pngData { _ in
+        return UIGraphicsImageRenderer(size: size, format: format).pngData { context in
             if scene != .camera {
                 box(CGRect(origin: .zero, size: size), burgundy)
                 box(CGRect(x: 0, y: 0, width: 1280, height: 8), gold)
-                if showLogo { image(asset("club-logo"), in: CGRect(x: 540, y: 130, width: 200, height: 122)) }
-                title(scene.rawValue.uppercased(with: Locale(identifier: "tr_TR")), CGRect(x: 0, y: 266, width: 1280, height: 76), 52, gold, centered: true)
+                if showLogo && scene != .sponsor { image(asset("club-logo"), in: CGRect(x: 540, y: 130, width: 200, height: 122)) }
+                if scene != .sponsor { title(scene.rawValue.uppercased(with: Locale(identifier: "tr_TR")), CGRect(x: 0, y: 266, width: 1280, height: 76), 52, gold, centered: true) }
                 if scene == .lineup {
                     let rows = (match?.lineup ?? "").split(separator: "\n").prefix(11)
                     let substitutes = (director?.match?.substitutes ?? "").split(separator: "\n").prefix(11)
@@ -93,9 +93,8 @@ enum StudioGraphics {
                         }
                     }
                 } else if scene == .sponsor {
-                    if !sponsorName.isEmpty {
-                        image(sponsorData.flatMap { UIImage(data: $0) }, in: CGRect(x: 390, y: 355, width: 500, height: 180))
-                        title(sponsorName, CGRect(x: 60, y: 555, width: 1160, height: 65), 36, .white, centered: true)
+                    if !sponsorName.isEmpty, let sponsorData, let sponsor = UIImage(data: sponsorData) {
+                        image(sponsor, in: CGRect(x: 120, y: 120, width: 1040, height: 480))
                     }
                 } else { title((match?.home ?? "Ev sahibi") + " – " + (match?.away ?? "Deplasman"), CGRect(x: 60, y: 365, width: 1160, height: 60), 37, .white, centered: true) }
             }
@@ -103,21 +102,27 @@ enum StudioGraphics {
                 box(CGRect(x: 32, y: 28, width: 135, height: 48), homeColor)
                 box(CGRect(x: 167, y: 28, width: 132, height: 48), light ? UIColor(white: 0.96, alpha: 1) : purple)
                 box(CGRect(x: 299, y: 28, width: 135, height: 48), awayColor)
-                title(CastTeam.short(match?.home), CGRect(x: 36, y: 36, width: 127, height: 36), 27, ink(homeColor), centered: true)
+                let homeCrest = homeCrestData.flatMap { UIImage(data: $0) } ?? (CastTeam.knownCrest(match?.home) == "/club-logo.png" ? asset("club-logo") : nil)
+                let awayCrest = awayCrestData.flatMap { UIImage(data: $0) } ?? (CastTeam.knownCrest(match?.away) == "/club-logo.png" ? asset("club-logo") : nil)
+                if let homeCrest { image(homeCrest, in: CGRect(x: 38, y: 32, width: 40, height: 40)) }
+                title(CastTeam.short(match?.home), CGRect(x: homeCrest == nil ? 36 : 82, y: 36, width: homeCrest == nil ? 127 : 78, height: 36), homeCrest == nil ? 27 : 25, ink(homeColor), centered: true)
                 title(match?.score ?? "– : –", CGRect(x: 170, y: 34, width: 126, height: 40), 30, foreground, centered: true)
-                title(CastTeam.short(match?.away), CGRect(x: 303, y: 36, width: 127, height: 36), 27, ink(awayColor), centered: true)
+                title(CastTeam.short(match?.away), CGRect(x: 303, y: 36, width: awayCrest == nil ? 127 : 78, height: 36), awayCrest == nil ? 27 : 25, ink(awayColor), centered: true)
+                if let awayCrest { image(awayCrest, in: CGRect(x: 388, y: 32, width: 40, height: 40)) }
                 box(CGRect(x: 167, y: 76, width: 132, height: 30), purple)
                 let clock = clockOverride ?? match?.clock ?? "MAÇ SEÇİN"
                 title(clock, CGRect(x: 170, y: 81, width: 126, height: 25), clock.count > 10 ? 13 : 17, .white, centered: true)
             }
             if showLogo {
-                image(asset("tv-logo"), in: CGRect(x: 1170, y: 24, width: 76, height: 76))
+                let logoRect = CGRect(x: 1170, y: 24, width: 76, height: 76)
+                context.cgContext.saveGState()
+                context.cgContext.addEllipse(in: logoRect.insetBy(dx: 1.52, dy: 1.52))
+                context.cgContext.clip()
+                image(asset("tv-logo"), in: logoRect)
+                context.cgContext.restoreGState()
             }
-            if !sponsorName.isEmpty && scene != .sponsor && scene != .lineup {
-                box(CGRect(x: 924, y: 592, width: 326, height: 90), .white)
-                let im = sponsorData.flatMap { UIImage(data: $0) }
-                image(im, in: CGRect(x: 931, y: 600, width: 155, height: 72))
-                title(sponsorName, CGRect(x: im == nil ? 937 : 1093, y: 622, width: im == nil ? 300 : 150, height: 36), 20, burgundy, centered: im == nil)
+            if !sponsorName.isEmpty, scene != .sponsor, scene != .lineup, let sponsorData, let sponsor = UIImage(data: sponsorData) {
+                image(sponsor, in: CGRect(x: 926, y: 572, width: 322, height: 110))
             }
             if let goalSide, ["home", "away"].contains(goalSide), scene == .camera {
                 let goalColor = goalSide == "home" ? homeColor : awayColor

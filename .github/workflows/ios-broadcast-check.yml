@@ -26,6 +26,8 @@ jobs:
         run: |
           swiftc Sources/RemoteDirector.swift Tests/RemoteDirectorCheck.swift -o /tmp/director-check
           /tmp/director-check
+          swiftc Sources/YouTubeLiveAPI.swift Tests/YouTubeLiveCheck.swift -o /tmp/youtube-live-check
+          /tmp/youtube-live-check
       - name: Generate project
         working-directory: ios-broadcast
         run: |
