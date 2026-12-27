@@ -7,21 +7,51 @@
 .broadcast-rotate-hint{font-size:.8rem;color:var(--muted);margin-right:auto}
 .broadcast-settings-panel{display:grid;gap:12px;min-width:0}
 .broadcast-settings-panel>p.meta{margin:0}
-@media(min-width:900px){.broadcast-studio:not(.broadcast-fullscreen){grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:start}.broadcast-studio:not(.broadcast-fullscreen)>h2,.broadcast-studio:not(.broadcast-fullscreen)>.broadcast-note{grid-column:1/-1}.broadcast-studio:not(.broadcast-fullscreen)>.broadcast-canvas,.broadcast-studio:not(.broadcast-fullscreen)>.broadcast-fullscreen-toolbar{grid-column:1}.broadcast-studio:not(.broadcast-fullscreen)>.broadcast-settings-panel{grid-column:2;grid-row:3/span 2}}
-/* Entire installed PWA viewport, including the landscape iPhone safe area.
-   Do not rotate the canvas or request unsupported Safari orientation locks. */
+/* Preview and operation controls share the same screen; no hidden drawer. */
+.broadcast-monitor{display:grid;gap:8px;min-width:0;align-content:start}
+.broadcast-monitor .broadcast-scene-bar{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.broadcast-monitor .cast-camera-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.cast-scene-active{background:#a7112f!important;color:#fff;border-color:#ffcd27!important}
+.broadcast-fullscreen-toolbar{justify-content:flex-start}
+.broadcast-fullscreen-toolbar .cast-camera-chip:first-child{margin-right:0}
+.broadcast-fullscreen-toolbar .broadcast-rotate-hint{margin-right:auto}
+@media(min-width:900px){.broadcast-studio:not(.broadcast-fullscreen){grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:start}.broadcast-studio:not(.broadcast-fullscreen)>h2,.broadcast-studio:not(.broadcast-fullscreen)>.broadcast-note,.broadcast-studio:not(.broadcast-fullscreen)>.broadcast-fullscreen-toolbar{grid-column:1/-1}}
 body.broadcast-fullscreen-active{overflow:hidden;overscroll-behavior:none}
-.card.broadcast-studio.broadcast-fullscreen{position:fixed;inset:0;width:100%;height:100vh;height:100dvh;max-width:none;max-height:none;z-index:8000;display:block;isolation:isolate;border:0;border-radius:0;background:#000;margin:0;padding:0;overflow:hidden}
+.card.broadcast-studio.broadcast-fullscreen{position:fixed;inset:0;width:100%;height:100vh;height:100dvh;max-width:none;max-height:none;z-index:8000;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:8px;isolation:isolate;border:0;border-radius:0;background:#101114;color:#fff;margin:0;padding:calc(6px + env(safe-area-inset-top,0px)) calc(8px + env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px)) calc(8px + env(safe-area-inset-left,0px));overflow:hidden}
 .broadcast-fullscreen>h2,.broadcast-fullscreen>.broadcast-note{display:none}
-.broadcast-fullscreen>.broadcast-canvas{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:0;object-fit:contain;aspect-ratio:auto}
-.broadcast-fullscreen>.broadcast-fullscreen-toolbar{position:absolute;z-index:2;bottom:calc(8px + env(safe-area-inset-bottom,0px));right:calc(8px + env(safe-area-inset-right,0px));left:calc(8px + env(safe-area-inset-left,0px));gap:6px;justify-content:flex-end;flex-wrap:nowrap;pointer-events:none}
-.broadcast-fullscreen>.broadcast-fullscreen-toolbar button{pointer-events:auto;background:#121318dc;color:#fff;border:1px solid #ffffff60;border-radius:10px;padding:9px 12px;font-size:13px;min-height:44px}
-.broadcast-fullscreen .broadcast-rotate-hint{color:#fff;background:#101114bf;padding:6px 8px;border-radius:6px}
-.broadcast-fullscreen>.broadcast-settings-panel{display:none}
-.broadcast-fullscreen.broadcast-controls-open>.broadcast-settings-panel{position:absolute;display:grid;z-index:1;top:env(safe-area-inset-top,0px);bottom:0;right:0;width:min(390px,94vw);padding:12px calc(12px + env(safe-area-inset-right,0px)) calc(68px + env(safe-area-inset-bottom,0px)) 12px;align-content:start;overflow:auto;overscroll-behavior:contain;background:#15161bf5;color:#fff;border-left:1px solid #ffffff26;box-shadow:-10px 0 30px #0007}
-@media(orientation:landscape){.broadcast-rotate-hint{display:none}}
+.broadcast-fullscreen>.broadcast-fullscreen-toolbar{grid-column:1/-1;grid-row:1;display:flex;align-items:center;gap:6px;flex-wrap:nowrap;min-width:0}
+.broadcast-fullscreen>.broadcast-fullscreen-toolbar button{background:#23252b;color:#fff;border:1px solid #ffffff35;border-radius:8px;padding:6px 10px;font-size:12px;min-height:40px}
+.broadcast-fullscreen>.broadcast-monitor{grid-column:1;grid-row:2;min-height:0;overflow:auto;overscroll-behavior:contain;display:grid;grid-template-rows:minmax(90px,1fr) auto auto;align-content:stretch;gap:5px}
+.broadcast-fullscreen .broadcast-canvas{width:100%;height:100%;min-height:0;border:1px solid #ffffff25;border-radius:8px;object-fit:contain;aspect-ratio:auto;background:black}
+.broadcast-fullscreen .broadcast-monitor button{min-height:40px;padding:4px;font-size:12px;line-height:1.15}
+.broadcast-fullscreen>.broadcast-settings-panel{grid-column:2;grid-row:2;display:grid;min-height:0;min-width:0;align-content:start;overflow:auto;overscroll-behavior:contain;gap:7px;padding:0 3px 3px 0;scrollbar-width:thin;--bg:#15161b;--ink:#fff;--muted:#b7bac4;--line:#393b44;--yellow:#ffcd27}
+.broadcast-fullscreen .broadcast-operator{padding:7px;gap:6px}
+.broadcast-fullscreen .broadcast-operator-score{padding:5px;gap:4px;position:sticky;top:0;z-index:1}
+.broadcast-fullscreen .broadcast-operator-score strong{font-size:11px}
+.broadcast-fullscreen .broadcast-operator-score strong:nth-child(2){font-size:24px}
+.broadcast-fullscreen .broadcast-operator-clock{font-size:19px}
+.broadcast-fullscreen .broadcast-manual-controls{gap:5px}
+.broadcast-fullscreen .broadcast-control-actions{grid-template-columns:repeat(4,minmax(0,1fr))}
+.broadcast-fullscreen .broadcast-team-actions{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.broadcast-fullscreen .broadcast-control-actions button,.broadcast-fullscreen .broadcast-team-actions button,.broadcast-fullscreen .broadcast-minute-row button{font-size:11px;min-height:40px;padding:4px;line-height:1.15;overflow-wrap:anywhere}
+.broadcast-fullscreen .broadcast-operator label,.broadcast-fullscreen .broadcast-operator .meta{font-size:11px;line-height:1.25}
+.broadcast-fullscreen .broadcast-operator select{min-height:40px;padding:5px;font-size:16px}
+.broadcast-fullscreen .broadcast-minute-row{grid-template-columns:minmax(0,1fr) 58px minmax(0,1fr)}
+.broadcast-fullscreen .broadcast-minute-row input{min-width:0;padding:4px;font-size:16px}
+.broadcast-fullscreen .cast-section{padding:8px;gap:6px}
+.broadcast-fullscreen .broadcast-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+/* Only the studio rotates as a fallback for iOS/portrait-locked browsers. No media rotation. */
+.card.broadcast-studio.broadcast-fullscreen.broadcast-virtual-landscape{inset:auto;top:50%;left:50%;width:100vh;width:100dvh;height:100vw;transform:translate(-50%,-50%) rotate(90deg);padding:calc(6px + env(safe-area-inset-left,0px)) calc(8px + env(safe-area-inset-bottom,0px)) calc(6px + env(safe-area-inset-right,0px)) calc(8px + env(safe-area-inset-top,0px))}
 @media(max-width:480px) and (orientation:portrait){.broadcast-fullscreen .broadcast-rotate-hint{display:none}}
-
-.cast-camera-chip{display:inline-flex;align-items:center;white-space:nowrap;font-size:11px;font-weight:800;color:white;background:#23252bdf;padding:8px;border-radius:8px}.cast-camera-chip.active{background:#155e42de}.broadcast-fullscreen-toolbar .cast-camera-chip:first-child{margin-right:auto}.cast-section{display:grid;gap:8px;background:var(--bg);border:1px solid var(--line);padding:12px;border-radius:12px;min-width:0}.cast-section h3{margin:0;color:var(--yellow);font-size:.86rem;letter-spacing:.05em}.cast-section button,.cast-section a{min-height:44px}.cast-section input{width:100%;box-sizing:border-box}.cast-section .cast-link-row{display:grid;gap:7px}.cast-link-row>a,.cast-section>a{display:grid;place-items:center;padding:10px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:8px}.cast-section [hidden]{display:none!important}.cast-clip-preview{width:100%;max-height:190px;background:black}
+.cast-camera-chip{display:inline-flex;align-items:center;white-space:nowrap;font-size:11px;font-weight:800;color:white;background:#23252bdf;padding:8px;border-radius:8px}.cast-camera-chip.active{background:#155e42de}.broadcast-fullscreen-toolbar .cast-camera-chip:first-child{margin-right:0}.cast-section{display:grid;gap:8px;background:var(--bg);border:1px solid var(--line);padding:12px;border-radius:12px;min-width:0}.cast-section h3{margin:0;color:var(--yellow);font-size:.86rem;letter-spacing:.05em}.cast-section button,.cast-section a{min-height:44px}.cast-section input{width:100%;box-sizing:border-box}.cast-section .cast-link-row{display:grid;gap:7px}.cast-link-row>a,.cast-section>a{display:grid;place-items:center;padding:10px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:8px}.cast-section [hidden]{display:none!important}.cast-clip-preview{width:100%;max-height:190px;background:black}
 @media(max-width:700px) and (orientation:landscape){.cast-camera-chip{font-size:9px;padding:6px}.broadcast-fullscreen>.broadcast-fullscreen-toolbar button{padding:7px;font-size:11px}}
-@media(max-width:480px) and (orientation:portrait){.broadcast-fullscreen .cast-camera-chip{display:none}}
+/* Compact on-air console: controls stay readable in both club themes. */
+.broadcast-fullscreen{--ink:#fff;--muted:#c0c2ca;--line:#393b44;--bg:#15161b;--surface:#15161b;--yellow:#ffcd27;color-scheme:dark}
+.broadcast-fullscreen .broadcast-monitor .outline,.broadcast-fullscreen .broadcast-settings-panel .outline{color:#fff!important;background:#202228;border-color:#555760}
+.broadcast-fullscreen .broadcast-monitor button:disabled{color:#a8aab2!important}
+.broadcast-fullscreen .broadcast-rotate-hint{color:#c0c2ca}
+.broadcast-fullscreen .broadcast-operator>h3{display:none}
+.broadcast-fullscreen .broadcast-operator>.field{grid-template-columns:74px minmax(0,1fr);align-items:center;gap:4px}
+.broadcast-fullscreen .broadcast-operator>.field select{font-size:12px;min-height:40px}
+.broadcast-fullscreen .broadcast-team-actions b{font-size:11px;line-height:1.1}
+.broadcast-fullscreen .broadcast-operator .meta{margin-top:0}
