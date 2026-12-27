@@ -282,3 +282,25 @@ dialog.cast-reji-dialog .cast-room-input:focus{outline:2px solid #ffcd27;outline
 .cast-desk-full.broadcast-fullscreen.cast-camera-role>.broadcast-monitor{display:flex;flex-direction:column;align-items:stretch;min-height:0;gap:3px;overflow:hidden}
 .cast-desk-full.broadcast-fullscreen.cast-camera-role>.broadcast-monitor>.broadcast-canvas{display:block;flex:1 1 0%;height:0;min-height:0;max-height:100%;width:100%;object-fit:contain;aspect-ratio:auto}
 .cast-desk-full.broadcast-fullscreen.cast-camera-role>.broadcast-monitor>:not(.broadcast-canvas){flex:0 0 auto;min-height:0}
+
+/* The fallback top layer is also keyboard-safe on browsers without the dialog
+   API (older Safari). It must be above the rotated studio rather than under it. */
+.cast-dialog-backdrop{position:fixed;inset:0;z-index:8999;background:#000b;touch-action:none}
+.cast-dialog-backdrop[hidden]{display:none!important}
+.cast-tool-dialog.cast-dialog-fallback[open],dialog.cast-reji-dialog.cast-dialog-fallback[open]{position:fixed;z-index:9000;max-height:85vh;max-height:85dvh;overflow:auto;display:block}
+.cast-camera-actions [hidden]{display:none!important}
+.cast-device-controls>.cast-peer-status{flex:1 1 100%;min-width:0;overflow-wrap:anywhere}
+.cast-camera-role.cast-camera-active .cast-device-controls>.cast-peer-status{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* Keep the entire desk usable when browser chrome, keyboard/small displays,
+   or unavailable container queries reduce space. Overflow scrolls *inside*
+   the desk, not the surrounding app; no rendered control becomes clipped. */
+.cast-desk-full.broadcast-fullscreen>.broadcast-monitor{overflow-y:auto;overflow-x:hidden}
+.cast-desk-full.broadcast-fullscreen>.broadcast-settings-panel{overflow-y:auto;overflow-x:hidden}
+.cast-desk-full .cast-two-teams .broadcast-team-actions{overflow-y:auto;overflow-x:hidden}
+.cast-desk-full .cast-two-teams .cast-event-buttons{grid-auto-rows:minmax(21px,1fr)}
+.cast-desk-full.cast-director-role>.broadcast-monitor{grid-template-rows:minmax(85px,1fr) auto auto auto auto auto auto}
+.cast-desk-full:not(.cast-director-role):not(.cast-camera-role)>.broadcast-monitor{grid-template-rows:minmax(85px,1fr) auto auto auto auto auto auto}
+.cast-desk-full.broadcast-fullscreen.cast-camera-role>.broadcast-monitor{overflow-y:auto;overflow-x:hidden}
+.cast-desk-full.broadcast-fullscreen.cast-camera-role>.broadcast-monitor>.broadcast-canvas{min-height:85px}
+.cast-desk-full .cast-director-devices{overflow-y:auto;max-height:170px}
+@media(max-height:440px){.cast-desk-full.broadcast-fullscreen>.broadcast-fullscreen-toolbar{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}}

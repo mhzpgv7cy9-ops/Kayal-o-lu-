@@ -4,17 +4,21 @@ import {createHash} from 'node:crypto';
 import {createCastYouTubeHandler} from '../api/cast-youtube.js';
 import {castYouTubeAuthUrl} from '../public/cast-youtube.js';
 const domain='kayaliogluspor.vercel.app',origin='https://'+domain,admin='a'.repeat(64),other='b'.repeat(64),owner=createHash('sha256').update(admin).digest('hex'),owner2=createHash('sha256').update(other).digest('hex');
-const channel='UC'+'c'.repeat(22),foreign='UC'+'d'.repeat(22),scope='https://www.googleapis.com/auth/youtube.readonly';
+const channel='UC5hDAWoPiNP-qc9fmiwo7CA',foreign='UC'+'d'.repeat(22),scope='https://www.googleapis.com/auth/youtube.force-ssl';
 const env={GOOGLE_YOUTUBE_CLIENT_ID:'123-abc.apps.googleusercontent.com',GOOGLE_YOUTUBE_CLIENT_SECRET:'example-test-secret-not-real',GOOGLE_YOUTUBE_REDIRECT_URI:origin+'/api/cast-youtube'};
 const token='fake-google-access-token-for-test',streamKey='fake-stream-key-test-only',streamId='stream-owned';
 function mock(){
- const data=new Map([['kayaliogluspor:session:'+owner,'1'],['kayaliogluspor:session:'+owner2,'1']]),requests=[];
+ let live='ready',streamState='ready',privacy='private',bound='',clock=1234567890000,failBind=false;const data=new Map([['kayaliogluspor:session:'+owner,'1'],['kayaliogluspor:session:'+owner2,'1']]),requests=[];
  async function redis(cmd,...args){
   if(cmd==='GET')return data.get(args[0])??null;
+  if(cmd==='SET'){if(args.includes('NX')&&data.has(args[0]))return null;data.set(args[0],args[1]);return 'OK'}
   if(cmd==='DEL'){for(const k of args)data.delete(k);return 1}
   if(cmd==='EVAL'){
    const [script,n,...tail]=args,keys=tail.slice(0,n),argv=tail.slice(n);
    if(script.startsWith('-- ks-yt-rate'))return 1;
+   if(script.startsWith('-- ks-yt-dash-promote'))return data.get(keys[0])===argv[0]?1:0;
+   if(script.startsWith('-- ks-yt-unlock')){if(data.get(keys[0])!==argv[0])return 0;data.delete(keys[0]);return 1}
+   if(script.startsWith('-- ks-yt-refresh')){if(data.get(keys[0])!==argv[0])return 0;data.set(keys[0],argv[1]);return 1}
    if(script.startsWith('-- ks-yt-start')){if(!data.get(keys[0]))return 0;data.set(keys[1],argv[0]);data.set(keys[2],argv[1]);data.delete(keys[3]);return 1}
    if(script.startsWith('-- ks-yt-consume')){if(data.get(keys[0])!==argv[0]||data.get(keys[1])!==argv[1]||!data.get(keys[2]))return 0;data.delete(keys[0]);return 1}
    if(script.startsWith('-- ks-yt-finish')){if(data.get(keys[0])!==argv[0]||!data.get(keys[1]))return 0;data.set(keys[2],argv[1]);data.delete(keys[0]);data.delete(keys[3]);return 1}
@@ -25,8 +29,15 @@ function mock(){
   const u=new URL(value),form=typeof options.body==='string'?new URLSearchParams(options.body):null;
   requests.push({url:u,options,form});
   let result;
-  if(u.origin==='https://oauth2.googleapis.com'){assert.equal(form.get('client_secret'),env.GOOGLE_YOUTUBE_CLIENT_SECRET);assert.equal(form.get('grant_type'),'authorization_code');result={access_token:token,expires_in:3600,scope};}
+  if(u.origin==='https://oauth2.googleapis.com'){assert.equal(form.get('client_secret'),env.GOOGLE_YOUTUBE_CLIENT_SECRET);assert.ok(['authorization_code','refresh_token'].includes(form.get('grant_type')));result={access_token:token,refresh_token:'fake-refresh-token-test-only',expires_in:3600,scope};}
   else if(u.pathname.endsWith('/channels')){assert.equal(options.headers.Authorization,'Bearer '+token);assert.equal(u.searchParams.get('mine'),'true');result={items:[{id:channel,snippet:{title:'Club TV'}}]}}
+  else if(u.hostname==='upload.youtube.com'){assert.equal(u.protocol,'https:');assert.equal(options.method,'PUT');assert.equal(options.redirect,'error');assert.ok(Buffer.isBuffer(options.body));streamState='active';return {ok:true,status:200,json:async()=>({})}}
+  else if(options.method==='DELETE'&&['/youtube/v3/liveBroadcasts','/youtube/v3/liveStreams'].includes(u.pathname)){assert.ok(['broadcast-owned','dash-owned'].includes(u.searchParams.get('id')));return {ok:true,status:204,json:async()=>null}}
+  else if(u.pathname.endsWith('/liveBroadcasts/bind')){if(failBind)return {ok:false,status:400,json:async()=>({error:{errors:[]}})};bound=u.searchParams.get('streamId');result={id:'broadcast-owned',contentDetails:{boundStreamId:bound}}}
+  else if(u.pathname.endsWith('/liveBroadcasts/transition')){live=u.searchParams.get('broadcastStatus');result={id:'broadcast-owned',status:{lifeCycleStatus:live,privacyStatus:privacy}}}
+  else if(u.pathname.endsWith('/liveBroadcasts')){if(options.method==='POST'){const p=JSON.parse(options.body);privacy=p.status.privacyStatus;assert.equal(p.contentDetails.enableAutoStart,false);result={id:'broadcast-owned',snippet:{channelId:channel},status:{privacyStatus:privacy}}}else result={items:[{id:'broadcast-owned',snippet:{channelId:channel},status:{privacyStatus:privacy,lifeCycleStatus:live},contentDetails:{boundStreamId:bound}}]}}
+  else if(u.pathname.endsWith('/liveStreams')&&options.method==='POST'){const p=JSON.parse(options.body);assert.equal(p.cdn.ingestionType,'dash');assert.equal(p.contentDetails.isReusable,false);result={id:'dash-owned',snippet:{channelId:channel},cdn:{ingestionType:'dash',ingestionInfo:{ingestionAddress:'http://upload.youtube.com/dash_upload?cid=opaque-secret-id&copy=0&file='}}}}
+  else if(u.pathname.endsWith('/liveStreams')&&u.searchParams.get('id')==='dash-owned'){result={items:[{id:'dash-owned',snippet:{channelId:channel},status:{streamStatus:streamState,healthStatus:{status:'good'}},contentDetails:{isReusable:false}}]}}
   else if(u.pathname.endsWith('/liveStreams')){
    assert.equal(options.headers.Authorization,'Bearer '+token);
    const item=(id,channelId,key)=>({id,snippet:{title:'Match stream',channelId},cdn:{ingestionType:'rtmp',ingestionInfo:{rtmpsIngestionAddress:'rtmps://a.rtmps.youtube.com:443/live2',streamName:key}},status:{streamStatus:'ready'}});
@@ -35,7 +46,7 @@ function mock(){
   }else throw Error('Unexpected external request');
   return {ok:true,status:200,json:async()=>result}
  }
- const handler=createCastYouTubeHandler({env,redis,fetchImpl,now:()=>1234567890000});
+ const handler=createCastYouTubeHandler({env,redis,fetchImpl,now:()=>clock});
  async function invoke(action,{tokenValue=admin,requestOrigin=origin,method='POST',flowCookie='',query={},body={}}={}){
   const req={method,query:{...(action?{action}:{}),...query},headers:{host:domain,...(requestOrigin?{origin:requestOrigin}:{}),cookie:[tokenValue?'ks_session='+tokenValue:'',flowCookie].filter(Boolean).join('; ')},body};
   const result={status:0,headers:{},data:null},res={setHeader(k,v){result.headers[k]=v},status(n){result.status=n;return this},json(data){result.data=data;return this},end(){return this}};
@@ -43,14 +54,14 @@ function mock(){
  }
  const begin=async()=>{const response=await invoke('start'),url=new URL(response.data.authorizationUrl),flowCookie=response.headers['Set-Cookie'].split(';')[0];return {response,url,state:url.searchParams.get('state'),flowCookie}};
  const finish=async(flow,overrides={})=>invoke('',{method:'GET',tokenValue:'',requestOrigin:'',flowCookie:flow.flowCookie,query:{state:flow.state,code:'authorization-test-code'},...overrides});
- return {data,requests,invoke,begin,finish,redis,fetchImpl}
+ return {data,requests,invoke,begin,finish,redis,fetchImpl,advance:ms=>clock+=ms,setLifecycle:v=>live=v,failBinding:()=>failBind=true}
 }
 test('OAuth least-scope setup URL and strict origin; callback owner works without Strict cookie',async()=>{
  const m=mock();
  assert.equal((await m.invoke('start',{tokenValue:''})).status,401);
  assert.equal((await m.invoke('start',{requestOrigin:'https://evil.invalid'})).status,403);
  const flow=await m.begin();assert.equal(flow.response.status,200);assert.equal(castYouTubeAuthUrl(flow.url.href),flow.url.href);
- assert.equal(flow.url.searchParams.get('scope'),scope);assert.equal(flow.url.searchParams.get('access_type'),'online');assert.equal(flow.url.searchParams.get('code_challenge_method'),'S256');assert.match(flow.response.headers['Set-Cookie'],/HttpOnly; Secure; SameSite=Lax/);
+ assert.equal(flow.url.searchParams.get('scope'),scope);assert.equal(flow.url.searchParams.get('access_type'),'offline');assert.equal(flow.url.searchParams.get('code_challenge_method'),'S256');assert.match(flow.response.headers['Set-Cookie'],/HttpOnly; Secure; SameSite=Lax/);
  assert.equal(flow.url.searchParams.get('redirect_uri'),env.GOOGLE_YOUTUBE_REDIRECT_URI);
  const bad=await m.finish(flow,{flowCookie:'ks_youtube_flow='+'0'.repeat(64)});assert.equal(bad.status,303);assert.equal(m.requests.length,0);
  const callback=await m.finish(flow);assert.equal(callback.status,303);assert.equal(callback.headers.Location,'/cast-youtube-result.html');assert.match(callback.headers['Cache-Control'],/no-store/);
@@ -80,4 +91,39 @@ test('unsupported configuration returns explicit status and no auth URL; phishin
  await handler({method:'POST',query:{action:'status'},headers:{host:domain,origin,cookie:'ks_session='+admin}},res);
  assert.deepEqual(result,{configured:false,connected:false});
  assert.equal(castYouTubeAuthUrl('https://evil.invalid/o/oauth2/v2/auth'),'');assert.equal(castYouTubeAuthUrl('https://accounts.google.com/other'),'')
+});
+
+test('private DASH prepare, segment bounds, active gate, refresh, owner stop',async()=>{
+ const m=mock();await m.finish(await m.begin());
+ const params={channelId:channel,title:'Test match',confirm:true,container:'webm',codecs:'vp8,opus'};
+ assert.equal((await m.invoke('dashPrepare',{body:{...params,confirm:false}})).status,400);
+ assert.equal((await m.invoke('dashPrepare',{body:{...params,channelId:foreign}})).status,400);
+ const made=await m.invoke('dashPrepare',{body:params});assert.equal(made.status,200);const id=made.data.sessionId;assert.match(id,/^[a-f0-9]{64}$/);assert.equal(made.data.privacy,'private');assert.ok(!JSON.stringify(made).includes('opaque-secret-id'));
+ assert.equal((await m.invoke('dashStart',{body:{sessionId:id,confirm:true}})).status,409);
+ assert.equal((await m.invoke('dashUpload',{tokenValue:other,body:{sessionId:id,kind:'init',base64:'AQID'}})).status,404);
+ assert.equal((await m.invoke('dashUpload',{body:{sessionId:id,kind:'media',number:-1,base64:'AQID'}})).status,400);
+ assert.equal((await m.invoke('dashUpload',{body:{sessionId:id,kind:'init',base64:'?bad'}})).status,400);
+ assert.equal((await m.invoke('dashUpload',{body:{sessionId:id,kind:'init',base64:'AQID'}})).status,200);
+ assert.equal((await m.invoke('dashUpload',{body:{sessionId:id,kind:'manifest',startNumber:1}})).status,200);
+ assert.equal((await m.invoke('dashUpload',{body:{sessionId:id,kind:'media',number:1,base64:Buffer.alloc(1024*1024,1).toString('base64')}})).status,200);
+ assert.equal((await m.invoke('dashStatus',{body:{sessionId:id}})).data.canStart,true);
+ assert.equal((await m.invoke('dashStart',{body:{sessionId:id,confirm:true}})).data.status,'live');
+ m.advance(3700000);assert.equal((await m.invoke('dashStatus',{body:{sessionId:id}})).status,200);
+ assert.ok(m.requests.some(x=>x.form?.get('grant_type')==='refresh_token'));
+ assert.equal((await m.invoke('disconnect')).status,409);
+ const status=await m.invoke('status');assert.equal(status.data.activeDash.sessionId,id);assert.equal(status.data.activeDash.privacy,'private');assert.ok(!JSON.stringify(status).includes('opaque-secret-id'));assert.equal((await m.invoke('status',{tokenValue:other})).data.activeDash,null);
+ m.setLifecycle('liveStarting');assert.equal((await m.invoke('dashStop',{body:{sessionId:id}})).data.status,'stopping');assert.equal((await m.invoke('dashUpload',{body:{sessionId:id,kind:'media',number:2,base64:'AQID'}})).status,409);
+ m.setLifecycle('completeStarting');assert.equal((await m.invoke('dashStop',{body:{sessionId:id}})).data.status,'stopping');m.setLifecycle('complete');
+ assert.equal((await m.invoke('dashStop',{body:{sessionId:id}})).data.status,'stopped');assert.equal((await m.invoke('dashStop',{body:{sessionId:id}})).data.status,'stopped');assert.equal((await m.invoke('dashStatus',{body:{sessionId:id}})).data.status,'stopped');
+ assert.equal((await m.invoke('dashUpload',{body:{sessionId:id,kind:'media',number:2,base64:'AQID'}})).status,404);
+ assert.ok(!JSON.stringify([...m.data]).includes('opaque-secret-id'));
+});
+
+test('prepare failure deletes only freshly created verified non-live resources',async()=>{
+ const m=mock();await m.finish(await m.begin());m.failBinding();
+ const result=await m.invoke('dashPrepare',{body:{channelId:channel,title:'Bind failure',confirm:true}});
+ assert.notEqual(result.status,200);
+ const deleted=m.requests.filter(x=>x.options.method==='DELETE').map(x=>x.url.searchParams.get('id'));
+ assert.deepEqual(deleted,['broadcast-owned','dash-owned']);
+ assert.equal((await m.invoke('status')).data.activeDash,null);
 });

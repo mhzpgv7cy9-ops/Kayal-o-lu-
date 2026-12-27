@@ -1,7 +1,7 @@
-// Admin-session-only Google OAuth for YouTube read access. No broadcast writes,
-// media upload, payment, password collection, or public token/key storage.
+// Admin-session-only Google OAuth and bounded HTTPS DASH ingestion. No public credentials or media storage.
 import {randomBytes,createHash,createCipheriv,createDecipheriv,hkdfSync,timingSafeEqual} from 'node:crypto';
-const SCOPE='https://www.googleapis.com/auth/youtube.readonly';
+const SCOPE='https://www.googleapis.com/auth/youtube.force-ssl';
+const DASH_TTL=6*3600,DASH_MAX_BYTES=2900000;
 const AUTH='https://accounts.google.com/o/oauth2/v2/auth';
 const TOKEN='https://oauth2.googleapis.com/token';
 const YT='https://youtube.googleapis.com/youtube/v3/';
@@ -86,6 +86,35 @@ async function getOwnedKey(fetchImpl,record,id){
  if(!item||!record.channels.some(x=>x.id===item.snippet?.channelId)||item.cdn?.ingestionType!=='rtmp'||!address||typeof key!=='string'||!key.trim()||key.length>256||/[\s\u0000-\u001f\u007f]/.test(key))throw new YtError(404,'Bu hesaba ait güvenli RTMPS yayın anahtarı bulunamadı.');
  return {streamKey:key,ingestionAddress:address}
 }
+
+function dashBase(value){
+ try{const u=new URL(value);if(!['http:','https:'].includes(u.protocol)||u.hostname!=='upload.youtube.com'||u.pathname!=='/dash_upload'||u.port||u.username||u.password||u.hash)return '';
+  if([...u.searchParams.keys()].some(k=>!['cid','copy','file','staging'].includes(k))||u.searchParams.getAll('cid').length!==1||!/^[A-Za-z0-9_-]{4,256}$/.test(u.searchParams.get('cid')||'')||u.searchParams.getAll('file').length!==1||u.searchParams.get('file')!==''||u.searchParams.getAll('copy').length!==1||!['0','1'].includes(u.searchParams.get('copy')))return '';
+  if(u.searchParams.has('staging')&&(u.searchParams.getAll('staging').length!==1||u.searchParams.get('staging')!=='1'))return '';
+  u.protocol='https:';return u.href;
+ }catch{return ''}
+}
+const dashKey=(owner,id)=>'ks:yt:dash:'+owner+':'+id;
+const dashActive=owner=>'ks:yt:dash-active:'+owner;
+const dashStopped=(owner,id)=>'ks:yt:dash-stopped:'+owner+':'+id;
+function dashURL(base,file){const u=new URL(base);u.searchParams.set('file',file);return u.href}
+function dashPayload(value,max){
+ if(typeof value!=='string'||value.length>Math.ceil(max/3)*4||value.length%4!==0||!/^[A-Za-z0-9+/]*={0,2}$/.test(value))throw new YtError(400,'Medya parçası geçersiz.');
+ const bytes=Buffer.from(value,'base64');if(bytes.toString('base64')!==value||!bytes.length||bytes.length>max)throw new YtError(413,'Medya parçası çok büyük.');return bytes
+}
+function dashManifest(r,b,stamp){
+ const start=Number(b.startNumber??1);
+ const time=new Date(b.availabilityStartTime??r.createdAt);
+ if(!Number.isSafeInteger(start)||start<1||start>20000||!Number.isFinite(time.getTime())||time.getTime()<r.createdAt-60000||time.getTime()>stamp+10000)throw new YtError(400,'DASH zaman bilgisi geçersiz.');
+ const relative=x=>{const u=new URL(x);return (u.pathname+u.search).replace(/&/g,'&amp;').replace(/"/g,'&quot;')};
+ const initURL=dashURL(r.base,'init.'+r.ext),mediaURL=dashURL(r.base,'mediaPLACEHOLDER.'+r.ext).replace('PLACEHOLDER','$Number$');
+ return Buffer.from('<?xml version="1.0" encoding="UTF-8"?><MPD xmlns="urn:mpeg:dash:schema:mpd:2011" type="dynamic" profiles="urn:mpeg:dash:profile:isoff-live:2011" minimumUpdatePeriod="PT30S" minBufferTime="PT12S" availabilityStartTime="'+time.toISOString()+'"><Period start="PT0S" id="1"><AdaptationSet mimeType="video/'+r.ext+'" codecs="'+r.codecs+'"><ContentComponent contentType="video" id="1"/><ContentComponent contentType="audio" id="2"/><SegmentTemplate timescale="1000" duration="2000" startNumber="'+start+'" initialization="'+relative(initURL)+'" media="'+relative(mediaURL)+'"/><Representation id="1" width="'+r.width+'" height="'+r.height+'" bandwidth="1600000" frameRate="'+r.frameRate+'"><SubRepresentation contentComponent="1"/><SubRepresentation contentComponent="2"/></Representation></AdaptationSet></Period></MPD>');
+}
+function ytPost(fetchImpl,access,resource,params,body){
+ const u=new URL(resource,YT);for(const [k,v] of Object.entries(params))u.searchParams.set(k,v);
+ return jsonRequest(fetchImpl,u.href,{method:'POST',headers:{Authorization:'Bearer '+access,Accept:'application/json','Content-Type':'application/json'},...(body?{body:JSON.stringify(body)}:{})})
+}
+
 export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.fetch,redis:provided,now=Date.now}={}){
  async function redis(...cmd){
   if(provided)return provided(...cmd);
@@ -98,9 +127,142 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
  async function requireAdmin(req){const owner=adminOwner(req);if(!owner||!await redis('GET',sessionKey(owner)))throw new YtError(401,'Yönetici oturumu gerekli.');return owner}
  async function recordFor(owner,cfg){
   const raw=await redis('GET',tokenKey(owner)),record=unseal(cfg.secret,owner,raw);
-  if(!record||typeof record.access!=='string'||record.expiresAt<=now()+5000||!Array.isArray(record.channels))return null;
-  return {raw,record}
+  if(!record||typeof record.access!=='string'||!Array.isArray(record.channels))return null;
+  if(record.expiresAt>now()+60000)return {raw,record};
+  if(!record.refresh)return record.expiresAt>now()+5000?{raw,record}:null;
+  const lock='ks:yt:refresh-lock:'+owner,lease=randomBytes(16).toString('hex');
+  if(!await redis('SET',lock,lease,'NX','EX',20))throw new YtError(429,'Google oturumu yenileniyor; yeniden deneyin.');
+  try{
+   const params=new URLSearchParams({client_id:cfg.client,client_secret:cfg.secret,refresh_token:record.refresh,grant_type:'refresh_token'});
+   const token=await jsonRequest(fetchImpl,TOKEN,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded',Accept:'application/json'},body:params.toString()});
+   const ttl=Math.min(MAX_TOKEN_TTL,Math.floor(Number(token?.expires_in)));
+   if(typeof token?.access_token!=='string'||!token.access_token||token.access_token.length>4096||!Number.isFinite(ttl)||ttl<30)throw new YtError(401,'Google hesabını yeniden bağlayın.');
+   const next={...record,access:token.access_token,refresh:typeof token.refresh_token==='string'&&token.refresh_token.length<=4096?token.refresh_token:record.refresh,expiresAt:now()+ttl*1000};
+   const encrypted=seal(cfg.secret,owner,next);
+   if(!await redis('EVAL',"-- ks-yt-refresh\nif redis.call('GET',KEYS[1])~=ARGV[1] then return 0 end;redis.call('SET',KEYS[1],ARGV[2],'EX',ARGV[3]);return 1",1,tokenKey(owner),raw,encrypted,String(DASH_TTL)))throw new YtError(401,'YouTube oturumu sona erdi.');
+   return {raw:encrypted,record:next};
+  }finally{await unlock(lock,lease)}
+
  }
+
+ async function unlock(key,lease){try{await redis('EVAL',"-- ks-yt-unlock\nif redis.call('GET',KEYS[1])==ARGV[1] then return redis.call('DEL',KEYS[1]) end;return 0",1,key,lease)}catch{}}
+ async function dashRecord(owner,cfg,id){
+  if(typeof id!=='string'||!HEX.test(id)||await redis('GET',dashActive(owner))!==id)throw new YtError(404,'Yayın oturumu bulunamadı.');
+  const raw=await redis('GET',dashKey(owner,id)),r=unseal(cfg.secret,owner+id,raw);
+  if(!r||!dashBase(r.base)||r.expiresAt<=now())throw new YtError(404,'Yayın oturumu sona erdi.');return r
+ }
+ async function saveDash(owner,cfg,id,r){const ttl=Math.max(1,Math.floor((r.expiresAt-now())/1000));await redis('SET',dashKey(owner,id),seal(cfg.secret,owner+id,r),'EX',ttl)}
+ async function health(access,r,stopOnly=false){
+  const streams=await ytGet(fetchImpl,access,'liveStreams',{part:'id,snippet,status',id:r.streamId});
+  const broadcasts=await ytGet(fetchImpl,access,'liveBroadcasts',{part:'id,snippet,status,contentDetails',id:r.broadcastId});
+  const stream=streams?.items?.find(x=>x.id===r.streamId),broadcast=broadcasts?.items?.find(x=>x.id===r.broadcastId);
+  if(stream?.snippet?.channelId!==r.channelId||broadcast?.snippet?.channelId!==r.channelId||(!stopOnly&&broadcast?.status?.privacyStatus!==r.privacy)||broadcast?.contentDetails?.boundStreamId!==r.streamId)throw new YtError(409,'YouTube kanal, yayın bağlantısı veya görünürlüğü doğrulanamadı.');
+  const streamStatus=text(stream.status?.streamStatus),lifecycleStatus=text(broadcast.status?.lifeCycleStatus),healthStatus=text(stream.status?.healthStatus?.status);
+  return {streamStatus,lifecycleStatus,healthStatus,canStart:streamStatus==='active'&&['ready','testing'].includes(lifecycleStatus),privacy:r.privacy,broadcastId:r.broadcastId};
+ }
+ async function safelyDeleteNew(access,channelId,broadcastId,streamId){
+  // Only resources created by this prepare call, still owned by its channel
+  // and verified not live, may be deleted. Ambiguous Google responses leave
+  // resources alone for operator review in Studio.
+  async function remove(resource,id){
+   const u=new URL(resource,YT);u.searchParams.set('id',id);
+   const res=await fetchImpl(u.href,{method:'DELETE',headers:{Authorization:'Bearer '+access},redirect:'error',signal:AbortSignal.timeout(5000),cache:'no-store'});
+   return res.ok&&res.status===204
+  }
+  try{
+   if(broadcastId){
+    const rows=await ytGet(fetchImpl,access,'liveBroadcasts',{part:'id,snippet,status',id:broadcastId});
+    const row=rows?.items?.find(x=>x.id===broadcastId);
+    if(!row||row.snippet?.channelId!==channelId||!['created','ready'].includes(row.status?.lifeCycleStatus))return;
+    if(!await remove('liveBroadcasts',broadcastId))return;
+   }
+   if(streamId){
+    const rows=await ytGet(fetchImpl,access,'liveStreams',{part:'id,snippet,status,contentDetails',id:streamId});
+    const row=rows?.items?.find(x=>x.id===streamId);
+    if(row?.snippet?.channelId===channelId&&row?.contentDetails?.isReusable===false&&['created','ready','inactive'].includes(row.status?.streamStatus))await remove('liveStreams',streamId)
+   }
+  }catch{/* Fail closed; never delete an unverified resource or leak upstream details. */}
+ }
+ async function handleDash(owner,cfg,action,b){
+  if(action==='dashPrepare'){
+   await rate(owner,action,3,3600);
+   const e=await recordFor(owner,cfg);if(!e?.record.refresh)throw new YtError(401,'Uzun yayın için Google hesabını yeniden bağlayın ve çevrimdışı erişime izin verin.');
+   const {record}=e,channelId=b.channelId,privacy=b.privacy??'private',ext=b.container??'webm',title=text(b.title),width=b.width??1280,height=b.height??720,frameRate=b.frameRate??30,codecs=b.codecs??'vp8,opus';
+   if(b.confirm!==true||channelId!=='UC5hDAWoPiNP-qc9fmiwo7CA'||!record.channels.some(c=>c.id===channelId)||!['private','unlisted','public'].includes(privacy)||!title||!['webm','mp4'].includes(ext)||width!==1280||height!==720||frameRate!==30||!(ext==='webm'?/^(?:vp8|vp9|vp09[.0-9]+),opus$/:/^avc1\.[0-9a-fA-F]{6},mp4a\.40\.2$/).test(codecs))throw new YtError(400,'Kanal, yayın başlığı, görünürlük, codec ve açık onay gerekli.');
+   const id=randomBytes(32).toString('hex'),createdAt=now();
+   if(!await redis('SET',dashActive(owner),id,'NX','EX',120))throw new YtError(409,'Bu oturumda başka bir yayın açık. Önce durdurun.');
+   let madeBroadcast='',madeStream='';
+   try{
+    const broadcast=await ytPost(fetchImpl,record.access,'liveBroadcasts',{part:'id,snippet,status,contentDetails'},{snippet:{title,scheduledStartTime:new Date(createdAt+60000).toISOString()},status:{privacyStatus:privacy},contentDetails:{enableAutoStart:false,enableAutoStop:true,monitorStream:{enableMonitorStream:false}}});
+    if(ID.test(broadcast?.id||'')&&broadcast?.snippet?.channelId===channelId)madeBroadcast=broadcast.id;
+    if(!ID.test(broadcast?.id||'')||broadcast?.snippet?.channelId!==channelId||broadcast?.status?.privacyStatus!==privacy)throw new YtError(409,'Yayın kanalı veya görünürlüğü doğrulanamadı.');
+    const stream=await ytPost(fetchImpl,record.access,'liveStreams',{part:'id,snippet,cdn,contentDetails'},{snippet:{title},cdn:{ingestionType:'dash',resolution:'720p',frameRate:'30fps'},contentDetails:{isReusable:false}});
+    if(ID.test(stream?.id||'')&&stream?.snippet?.channelId===channelId)madeStream=stream.id;
+    const base=dashBase(stream?.cdn?.ingestionInfo?.ingestionAddress);
+    if(!ID.test(stream?.id||'')||stream?.snippet?.channelId!==channelId||stream?.cdn?.ingestionType!=='dash'||!base)throw new YtError(409,'Güvenli YouTube DASH adresi doğrulanamadı.');
+    const bound=await ytPost(fetchImpl,record.access,'liveBroadcasts/bind',{part:'id,snippet,status,contentDetails',id:broadcast.id,streamId:stream.id});
+    if(bound?.id!==broadcast.id||bound?.contentDetails?.boundStreamId!==stream.id)throw new YtError(409,'Yayın akışı bağlanamadı.');
+    const r={channelId,privacy,ext,title,width,height,frameRate,codecs,streamId:stream.id,broadcastId:broadcast.id,base,createdAt,expiresAt:createdAt+DASH_TTL*1000,phase:'prepared'};
+    const verified=await health(record.access,r);await saveDash(owner,cfg,id,r);
+    if(!await redis('EVAL',"-- ks-yt-dash-promote\nif redis.call('GET',KEYS[1])~=ARGV[1] then return 0 end;redis.call('SET',KEYS[1],ARGV[1],'EX',ARGV[2]);return 1",1,dashActive(owner),id,String(DASH_TTL)))throw new YtError(409,'Yayın açılışı sona erdi.');
+    return {sessionId:id,broadcastId:broadcast.id,privacy,status:'prepared',...verified}
+   }catch(e){await safelyDeleteNew(record.access,channelId,madeBroadcast,madeStream);await unlock(dashActive(owner),id);throw e}
+  }
+  const id=b.sessionId;
+  if(['dashStatus','dashStop'].includes(action)&&typeof id==='string'&&HEX.test(id)){
+   const stopped=unseal(cfg.secret,owner+id,await redis('GET',dashStopped(owner,id)));
+   if(stopped?.status==='stopped')return stopped
+  }
+  const r=await dashRecord(owner,cfg,id);
+  if(action==='dashUpload'){
+   await rate(owner,'dash-upload',42,60);
+   if(!['prepared','live'].includes(r.phase)||!await redis('GET',tokenKey(owner)))throw new YtError(409,'Yayın artık medya kabul etmiyor.');
+   let file,data;
+   if(b.kind==='manifest'){file='dash.mpd';data=dashManifest(r,b,now())}
+   else if(b.kind==='init'){file='init.'+r.ext;data=dashPayload(b.base64,100000)}
+   else if(b.kind==='media'&&Number.isSafeInteger(b.number)&&b.number>=1&&b.number<=20000){file='media'+b.number+'.'+r.ext;data=dashPayload(b.base64,DASH_MAX_BYTES)}
+   else throw new YtError(400,'Geçersiz DASH parçası.');
+   let response;try{response=await fetchImpl(dashURL(r.base,file),{method:'PUT',body:data,headers:{'Content-Type':file.endsWith('.mpd')?'application/dash+xml':'video/'+r.ext},redirect:'error',signal:AbortSignal.timeout(6500),cache:'no-store'})}catch{throw new YtError(502,'YouTube medya yüklemesi başarısız; parçayı yeniden deneyin.')}
+   if(![200,202].includes(response.status))throw new YtError(response.status===409?409:502,'YouTube medya yüklemesini kabul etmedi ('+response.status+').');
+   return {ok:true,upstreamStatus:response.status}
+  }
+  await rate(owner,action,action==='dashStatus'?12:8,60);
+  const e=await recordFor(owner,cfg);if(!e?.record.channels.some(x=>x.id===r.channelId))throw new YtError(401,'YouTube hesabını yeniden bağlayın.');
+  const access=e.record.access;
+  if(action==='dashStatus')return {...await health(access,r),sessionId:id,status:r.phase};
+  const lock=dashKey(owner,id)+':lock',lease=randomBytes(16).toString('hex');
+  if(!await redis('SET',lock,lease,'NX','EX',30))throw new YtError(409,'Yayın işlemi sürüyor; tekrar deneyin.');
+  try{
+   const current=await dashRecord(owner,cfg,id),h=await health(access,current,action==='dashStop');
+   if(action==='dashStart'){
+    if(b.confirm!==true)throw new YtError(400,'Yayını başlatma onayı gerekli.');
+    if(h.lifecycleStatus==='live'){current.phase='live';await saveDash(owner,cfg,id,current);return {...h,status:'live'};}
+    if(!h.canStart||current.phase!=='prepared')throw new YtError(409,'YouTube akışı aktif ve yayın hazır olmalı.');
+    const result=await ytPost(fetchImpl,access,'liveBroadcasts/transition',{part:'id,status',id:current.broadcastId,broadcastStatus:'live'});
+    if(result?.id!==current.broadcastId||result?.status?.privacyStatus!==current.privacy)throw new YtError(409,'YouTube görünürlüğü doğrulanamadı.');
+    current.phase='live';await saveDash(owner,cfg,id,current);return {...h,lifecycleStatus:text(result.status.lifeCycleStatus),status:result.status.lifeCycleStatus==='live'?'live':'starting'};
+   }
+   if(action==='dashStop'){
+    current.phase='stopping';await saveDash(owner,cfg,id,current);
+
+    let life=h.lifecycleStatus;
+    if(['liveStarting','testStarting','completeStarting'].includes(life)){
+     return {...h,ok:false,status:'stopping',canStart:false,message:'YouTube geçişi sürüyor. Medya durduruldu; yeniden durum kontrolü ve durdurma gerekiyor.'}
+    }
+    if(['live','testing'].includes(life)){
+     const result=await ytPost(fetchImpl,access,'liveBroadcasts/transition',{part:'id,status',id:current.broadcastId,broadcastStatus:'complete'});
+     life=result?.status?.lifeCycleStatus;
+     if(result?.id!==current.broadcastId||!['complete','completeStarting'].includes(life))throw new YtError(409,'YouTube yayını sonlandırmayı doğrulamadı.');
+     if(life==='completeStarting')return {...h,lifecycleStatus:life,ok:false,status:'stopping',canStart:false,message:'YouTube yayını sonlandırıyor. Tekrar kontrol edin.'};
+    }else if(!['ready','created','complete'].includes(life))throw new YtError(409,'YouTube yayın durumunu kontrol edin.');
+    const result={ok:true,status:'stopped',lifecycleStatus:life,canStart:false,broadcastId:current.broadcastId,privacy:current.privacy,sessionId:id};
+    await redis('SET',dashStopped(owner,id),seal(cfg.secret,owner+id,result),'EX',3600);
+    await redis('DEL',dashKey(owner,id));await unlock(dashActive(owner),id);return result;
+   }
+   throw new YtError(400,'Geçersiz işlem.');
+  }finally{await unlock(lock,lease)}
+ }
+
  async function fail(owner,stateHash,error){await redis('EVAL',FAILURE,2,activeKey(owner),resultKey(owner),stateHash,error)}
  async function callback(req,res,cfg){
   flowCookie(res,'',0);
@@ -119,8 +281,9 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
    if(typeof access!=='string'||!access||access.length>4096||!Number.isFinite(ttl)||ttl<30||String(token.scope||'').split(/\s+/).indexOf(SCOPE)===-1)throw Error('invalid token');
    const channels=await channelList(fetchImpl,access);
    if(!channels.length){await fail(owner,stateHash,'channel');return callbackDone(res)}
-   const encrypted=seal(cfg.secret,owner,{access,expiresAt:now()+ttl*1000,channels});
-   await redis('EVAL',FINISH,4,activeKey(owner),sessionKey(owner),tokenKey(owner),resultKey(owner),stateHash,encrypted,String(ttl));
+   const refresh=typeof token?.refresh_token==='string'&&token.refresh_token.length<=4096?token.refresh_token:'';
+   const encrypted=seal(cfg.secret,owner,{access,refresh,expiresAt:now()+ttl*1000,channels});
+   await redis('EVAL',FINISH,4,activeKey(owner),sessionKey(owner),tokenKey(owner),resultKey(owner),stateHash,encrypted,String(refresh?DASH_TTL:ttl));
   }catch{await fail(owner,stateHash,'authorization')}
   return callbackDone(res)
  }
@@ -129,16 +292,22 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
   try{
    if(req.method==='GET'&&(!action||action==='callback'))return await callback(req,res,cfg);
    if(req.method!=='POST'||!sameOrigin(req,cfg))return send(res,403,{error:'Geçersiz kaynak.'});
-   if(!['status','start','streams','key','disconnect'].includes(action))return send(res,404,{error:'İşlem bulunamadı.'});
+   if(!['status','start','streams','key','disconnect','dashPrepare','dashUpload','dashStatus','dashStart','dashStop'].includes(action))return send(res,404,{error:'İşlem bulunamadı.'});
    const owner=await requireAdmin(req);
    if(action==='disconnect'){
+    if(await redis('GET',dashActive(owner)))throw new YtError(409,'Önce açık YouTube yayınını durdurun.');
     await redis('DEL',tokenKey(owner),activeKey(owner),resultKey(owner));flowCookie(res,'',0);
     return send(res,200,{connected:false,configured:!!cfg})
    }
    if(action==='status'){
     if(!cfg)return send(res,200,{configured:false,connected:false});
-    const entry=await recordFor(owner,cfg),result=await redis('GET',resultKey(owner));
-    return send(res,200,{configured:true,connected:!!entry,channels:entry?.record.channels||[],expiresAt:entry?.record.expiresAt||null,message:ERRORS[result]||''})
+
+    const id=await redis('GET',dashActive(owner));let activeDash=null;
+    if(typeof id==='string'&&HEX.test(id)){try{const r=await dashRecord(owner,cfg,id);activeDash={sessionId:id,broadcastId:r.broadcastId,privacy:r.privacy,status:r.phase}}catch{}}
+    let entry=null;try{entry=await recordFor(owner,cfg)}catch(e){if(!activeDash)throw e}
+    const result=await redis('GET',resultKey(owner));
+    return send(res,200,{configured:true,connected:!!entry,channels:entry?.record.channels||[],expiresAt:entry?.record.expiresAt||null,message:ERRORS[result]||'',activeDash})
+
    }
    if(!cfg)return send(res,503,{error:'Google OAuth henüz yapılandırılmadı.',configured:false});
    if(action==='start'){
@@ -147,9 +316,10 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
     const encrypted=seal(cfg.secret,sha(state),{owner,nonceHash:sha(nonce),verifier,expiresAt:now()+FLOW_TTL*1000});
     if(!Number(await redis('EVAL',START,4,sessionKey(owner),flowKey(state),activeKey(owner),resultKey(owner),encrypted,sha(state),String(FLOW_TTL))))throw new YtError(401,'Yönetici oturumu gerekli.');
     flowCookie(res,nonce,FLOW_TTL);
-    const url=new URL(AUTH);for(const [k,v] of Object.entries({client_id:cfg.client,redirect_uri:cfg.redirect,response_type:'code',scope:SCOPE,state,access_type:'online',prompt:'select_account',include_granted_scopes:'false',code_challenge:challenge(verifier),code_challenge_method:'S256'}))url.searchParams.set(k,v);
+    const url=new URL(AUTH);for(const [k,v] of Object.entries({client_id:cfg.client,redirect_uri:cfg.redirect,response_type:'code',scope:SCOPE,state,access_type:'offline',prompt:'consent select_account',include_granted_scopes:'false',code_challenge:challenge(verifier),code_challenge_method:'S256'}))url.searchParams.set(k,v);
     return send(res,200,{authorizationUrl:url.href})
    }
+   if(action.startsWith('dash'))return send(res,200,await handleDash(owner,cfg,action,req.body||{}));
    await rate(owner,action,action==='key'?10:30,60);
    const entry=await recordFor(owner,cfg);if(!entry)throw new YtError(401,'YouTube hesabını Google ile bağlayın.');
    const result=action==='streams'?await listOwnedStreams(fetchImpl,entry.record):await getOwnedKey(fetchImpl,entry.record,req.body?.streamId);

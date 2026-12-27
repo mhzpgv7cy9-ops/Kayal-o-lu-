@@ -1,3 +1,4 @@
+import {createCastLiveControl} from './cast-live-control.js?v=160';
 // Google chooses and authenticates the YouTube channel. The app never asks for
 // a Google password, stores an OAuth token, or sends a stream key to a room.
 const STUDIO='https://studio.youtube.com/';
@@ -6,11 +7,11 @@ const API_ENABLE='https://console.cloud.google.com/apis/library/youtube.googleap
 const GOOGLE_PERMISSIONS='https://myaccount.google.com/permissions';
 const make=(doc,tag,cls,text)=>{const el=doc.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el};
 export function castYouTubeAuthUrl(value){try{const u=new URL(value);return u.origin==='https://accounts.google.com'&&u.pathname==='/o/oauth2/v2/auth'&&!u.username&&!u.password?u.href:''}catch{return ''}}
-export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=globalThis.fetch,origin=globalThis.location?.origin||'',windowRef=doc.defaultView||globalThis.window}={}){
+export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=globalThis.fetch,origin=globalThis.location?.origin||'',windowRef=doc.defaultView||globalThis.window,getProgramCanvas,getProgramAudioTrack,isProgramReady,getPrivacy,onLiveStatus=()=>{}}={}){
  const root=make(doc,'section','broadcast-operator cast-youtube');
  const title=make(doc,'h3','','YOUTUBE HESABI');
  const status=make(doc,'p','broadcast-status','YouTube bağlantısı kontrol ediliyor…');status.setAttribute('role','status');
- const note=make(doc,'p','broadcast-note','Google hesabıyla YouTube kanalını bağla. Yalnızca kanal ve mevcut yayın anahtarlarını okuma izni istenir; yayın otomatik başlatılmaz. Gerçek yayın için RTMPS kodlayıcısı gerekir.');
+ const note=make(doc,'p','broadcast-note','Google hesabınla YouTube kanalını bağla. Ardından reji görüntüsü, grafikler ve sesi doğrudan gönderebilirsin. Yayın yalnızca başlatma düğmesine bastığında açılır.');
  const help=make(doc,'div','cast-youtube-help');help.hidden=true;
  const setup=make(doc,'p','broadcast-note','Kurulum gerekli: Google Cloud’da YouTube Data API v3 etkinleştirilir, OAuth Web uygulaması oluşturulur ve üretim yönlendirme adresi tanımlanır. Yönetici, OAuth istemci kimliğini ve sırrını Vercel sunucu ayarlarına ekler.');
  function link(label,href){const a=make(doc,'a','outline',label);a.href=href;a.target='_blank';a.rel='noopener noreferrer';return a}
@@ -24,7 +25,7 @@ export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=glob
  const disconnect=btn('Bağlantıyı kaldır',()=>void clearConnection());
  const authLink=link('Google hesabında izin ver', '#');authLink.hidden=true;
  const studio=link('YouTube Studio’yu aç',STUDIO);
- const permissions=link('Google izinlerini yönet',GOOGLE_PERMISSIONS);
+ const permissions=link('Google izinlerini yönet',GOOGLE_PERMISSIONS);const dataPolicy=link('YouTube veri ve gizlilik bildirimi',origin+'/youtube-privacy.html');
  const channel=make(doc,'p','broadcast-note','');const streamRow=make(doc,'div','broadcast-grid');streamRow.hidden=true;
  const selectLabel=make(doc,'label','field','Mevcut yayın anahtarı');const select=make(doc,'select','');selectLabel.append(select);
  const keyButton=make(doc,'button','outline','Yayın anahtarını kopyala');keyButton.type='button';keyButton.disabled=true;
@@ -37,15 +38,17 @@ export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=glob
  const dismiss=make(doc,'button','outline','Temizle');dismiss.type='button';
  secretActions.append(reveal,copyFallback,dismiss);secretBox.append(secretLabel,secretActions,make(doc,'p','broadcast-note','Anahtar 30 saniye sonra bu ekrandan silinir. Paylaşmayın; yalnızca kodlayıcınıza yapıştırın.'));
  streamRow.append(selectLabel,keyButton);
- root.append(title,status,note,actions,authLink,channel,streamRow,address,secretBox,studio,permissions,help);
+ root.append(title,status,note,dataPolicy,actions,authLink,channel,help,streamRow,address,secretBox,studio,permissions);
+ const direct=getProgramCanvas?createCastLiveControl(doc,{request,getProgramCanvas,getProgramAudioTrack,isProgramReady,getPrivacy,windowRef,onLiveStatus:p=>{onLiveStatus(p);Promise.resolve().then(()=>{if(!disposed)updateButtons()})}}):null;
+ if(direct)root.insertBefore(direct.element,streamRow);
  let connected=false,configured=false,busy=false,generation=0,streamLoaded=false,clearTimer=null,disposed=false;
  function clearSecret(){clearTimeout(clearTimer);clearTimer=null;secret.value='';secret.type='password';secretBox.hidden=true;address.textContent='';address.hidden=true}
- function updateButtons(){connect.disabled=busy||!configured;reload.disabled=busy;disconnect.disabled=busy||!connected;keyButton.disabled=busy||!connected||!select.value;select.disabled=busy||!connected;streamRow.hidden=!connected;help.hidden=configured}
+ function updateButtons(){const live=!!direct?.isActive();connect.disabled=busy||!configured||(live&&!direct.canReconnect());reload.disabled=busy||(live&&!direct.canReconnect());disconnect.disabled=busy||!connected||live;keyButton.disabled=busy||!connected||!select.value||live;select.disabled=busy||!connected||live;streamRow.hidden=!connected;help.hidden=configured}
  function busyState(v){busy=v;root.setAttribute('aria-busy',String(v));updateButtons()}
  async function request(action,body={}){
-  const response=await fetchImpl('/api/cast-youtube?action='+encodeURIComponent(action),{method:'POST',credentials:'same-origin',cache:'no-store',redirect:'error',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+  const controller=typeof AbortController==='function'?new AbortController():null;const timeout=setTimeout(()=>controller?.abort(),action==='dashPrepare'?70000:action==='dashUpload'?14000:35000);let response;try{response=await fetchImpl('/api/cast-youtube?action='+encodeURIComponent(action),{method:'POST',credentials:'same-origin',cache:'no-store',redirect:'error',keepalive:action==='dashStop',signal:controller?.signal,headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})}catch{throw Error('YouTube sunucusundan yanıt alınamadı.')}finally{clearTimeout(timeout)}
   let data;try{data=await response.json()}catch{throw Error('YouTube bağlantısı yanıt vermedi.')}
-  if(!response.ok)throw Error(typeof data.error==='string'?data.error:'YouTube isteği tamamlanamadı.');
+  if(!response.ok)throw Object.assign(Error(typeof data.error==='string'?data.error:'YouTube isteği tamamlanamadı.'),{status:response.status,permanent:response.status>=400&&response.status<500&&response.status!==408&&response.status!==429});
   return data
  }
  function setStatus(text){status.textContent=text}
@@ -62,19 +65,19 @@ export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=glob
   updateButtons();return true
  }
  async function refresh(force=false){
-  if(disposed||busy)return false;
+  if(disposed||busy||(direct?.isActive()&&!direct.canReconnect()))return false;
   const gen=++generation;busyState(true);clearSecret();
   try{
    const data=await request('status');if(disposed||gen!==generation)return false;
    const wasConnected=connected;configured=!!data.configured;connected=!!data.connected;
-   const channels=Array.isArray(data.channels)?data.channels:[];
+   const channels=Array.isArray(data.channels)?data.channels:[];direct?.setConnection(data);
    channel.textContent=connected?'Bağlı YouTube kanalı: '+channels.map(c=>c.title).join(', '):'';
-   if(!configured){resetStreams();setStatus('Google OAuth kurulumu henüz yapılmadı. Şimdilik YouTube Studio bağlantısını kullanabilirsiniz.');return false}
+   if(!configured){resetStreams();setStatus('Google OAuth kurulumu gerekli. Kurulum bağlantıları aşağıda.');return false}
    if(!connected){resetStreams();setStatus(data.message||'Google hesabınızı bağlayın.');return false}
    authLink.hidden=true;authLink.href='#';setStatus('YouTube kanalı bağlı.');
    if(force||!wasConnected||!streamLoaded){try{await loadStreams(gen,channels)}catch(e){if(gen===generation&&!disposed){resetStreams();setStatus(e.message||'Kanal bağlı; yayın anahtarları okunamadı.')}}}
    return true
-  }catch(e){if(gen===generation&&!disposed){connected=false;resetStreams();setStatus(e.message||'YouTube bağlantısı kontrol edilemedi.')}return false}
+  }catch(e){if(gen===generation&&!disposed){connected=false;direct?.setConnection({connected:false});resetStreams();setStatus(e.message||'YouTube bağlantısı kontrol edilemedi.')}return false}
   finally{if(gen===generation&&!disposed)busyState(false)}
  }
  async function start(){
@@ -94,8 +97,8 @@ export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=glob
   finally{if(gen===generation&&!disposed)busyState(false)}
  }
  async function clearConnection(){
-  if(busy||disposed)return;const gen=++generation;clearSecret();busyState(true);
-  try{await request('disconnect');if(disposed||gen!==generation)return;connected=false;channel.textContent='';authLink.hidden=true;authLink.href='#';resetStreams();setStatus('YouTube bağlantısı bu yönetici oturumundan kaldırıldı.')}
+  if(busy||disposed||direct?.isActive())return;const gen=++generation;clearSecret();busyState(true);
+  try{await request('disconnect');if(disposed||gen!==generation)return;connected=false;direct?.setConnection({connected:false});channel.textContent='';authLink.hidden=true;authLink.href='#';resetStreams();setStatus('YouTube bağlantısı bu yönetici oturumundan kaldırıldı.')}
   catch(e){if(gen===generation&&!disposed)setStatus(e.message||'Bağlantı kaldırılamadı.')}
   finally{if(gen===generation&&!disposed)busyState(false)}
  }
@@ -119,7 +122,7 @@ export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=glob
  const focus=()=>{if(!disposed&&root.isConnected&&!busy)void refresh(false)};
  const visibility=()=>{if(doc.hidden)clearSecret();else focus()};
  windowRef?.addEventListener?.('focus',focus);doc.addEventListener?.('visibilitychange',visibility);
- function dispose(){disposed=true;generation++;clearSecret();windowRef?.removeEventListener?.('focus',focus);doc.removeEventListener?.('visibilitychange',visibility);authLink.href='#';authLink.hidden=true}
+ function dispose(){direct?.dispose();disposed=true;generation++;clearSecret();windowRef?.removeEventListener?.('focus',focus);doc.removeEventListener?.('visibilitychange',visibility);authLink.href='#';authLink.hidden=true}
  updateButtons();void refresh(false);
- return {element:root,refresh,dispose,clearSecret}
+ return {element:root,refresh,dispose,clearSecret,syncPrivacy:()=>direct?.syncPrivacy(),isPublishing:()=>!!direct?.isActive(),stopPublishing:()=>direct?.stop()}
 }

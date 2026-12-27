@@ -2,7 +2,7 @@ import test from 'node:test';import assert from 'node:assert/strict';import {rea
 test('score only reflects actual match; null is not a fabricated zero',()=>{assert.equal(broadcastScore({home:'Karabulut',away:'Kayalıoğlu',status:'scheduled',homeScore:null,awayScore:null}).score,'–  :  –');assert.equal(broadcastScore({home:'A',away:'B',status:'live',homeScore:1,awayScore:0,minute:'75'}).score,'1  :  0');assert.equal(broadcastScore({status:'finished'}).time,'MAÇ SONU')});
 test('camera requested only with device-appropriate 720p/1080p and tracks stop',()=>{assert.equal(localCameraConstraints().video.width.ideal,1280);assert.equal(localCameraConstraints('1080').video.width.ideal,1920);let stopped=0;stopMedia({getTracks:()=>[{stop(){stopped++}},{stop(){stopped++}}]});assert.equal(stopped,2)});
 test('video canvas draws score and test indicator; no fake stream or invented lineup',()=>{const outputs=[];const ctx={save(){},restore(){},scale(){},fillRect(){},fillText(v){outputs.push(v)},drawImage(){}};drawBroadcastFrame({width:1280,height:720,getContext:()=>ctx},{scene:'lineup',match:{home:'A',away:'B',status:'scheduled'}});assert.ok(outputs.includes('DENEME • YAYIN YOK'));assert.ok(outputs.includes('Onaylı ilk 11 henüz girilmedi'));assert.ok(outputs.includes('–  :  –'))});
-test('UI is admin gated and local camera; shell caches studio, microphone permission same origin only',()=>{const get=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');assert.match(get('public/app.js'),/if\(editGroup==='broadcast'\).*broadcastStudioView/);assert.match(get('public/sw.js'),/broadcast-studio\.js\?v=159/);assert.match(get('vercel.json'),/microphone=\(self\)/);assert.doesNotMatch(get('public/broadcast-studio.js'),/MediaRecorder|RTMPConnection/)});
+test('UI is admin gated and local camera; shell caches studio, microphone permission same origin only',()=>{const get=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');assert.match(get('public/app.js'),/if\(editGroup==='broadcast'\).*broadcastStudioView/);assert.match(get('public/sw.js'),/broadcast-studio\.js\?v=160/);assert.match(get('vercel.json'),/microphone=\(self\)/);assert.doesNotMatch(get('public/broadcast-studio.js'),/MediaRecorder|RTMPConnection/)});
 test('only mobile studio auto-opens in landscape, portrait-lock fallback and manual exit persist',async()=>{
  const {studioLayout}=await import('../public/broadcast-studio.js');
  let state=studioLayout({}, {type:'enter',phone:true,landscape:false});
@@ -38,14 +38,14 @@ test('ad videos stay local, are bounded and cannot be included in remote graphic
  const js=readFileSync(new URL('../public/broadcast-studio.js',import.meta.url),'utf8');
  assert.match(js,/adFiles\.length>=5\|\|file\.size>50_000_000/);
  assert.match(js,/URL\.createObjectURL\(file\)/);
- assert.match(js,/async function beginAd\(\)\{if\(role!=='local'\)/);
+ assert.match(js,/async function beginAd\(\)\{if\(yt\?\.isPublishing\?\.\(\)\)/);assert.match(js,/if\(role!=='local'\)\{adStatus/);
  assert.match(js,/adMode:role==='local'&&!isReplay\?adMode:''/);
  const snapshot=js.slice(js.indexOf('function snapshot()'),js.indexOf('function signature('));
  assert.doesNotMatch(snapshot,/adVideo|adFiles|adMode|blob:/);
 });
 test('reji pairing has an editable native dialog input, generated code is output not an input',()=>{
  const js=readFileSync(new URL('../public/broadcast-studio.js',import.meta.url),'utf8'),css=readFileSync(new URL('../public/broadcast-studio.css',import.meta.url),'utf8');
- assert.match(js,/roomDialog=node\(doc,'dialog','cast-reji-dialog'\)/);assert.match(js,/roomDialog\.showModal\(\)/);
+ assert.match(js,/roomDialog=node\(doc,'dialog','cast-reji-dialog'\)/);assert.match(js,/showCastDialog\(roomDialog\)/);assert.match(js,/dialog\.showModal\(\)/);
  assert.match(js,/roomInput\.focus\(\{preventScroll:true\}\)/);assert.match(js,/roomCodeBox=node\(doc,'output'/);assert.doesNotMatch(js,/roomInput\.readOnly/);
  assert.match(js,/navigator\.clipboard\.readText\(\)/);assert.match(css,/dialog\.cast-reji-dialog\{[^}]*transform:none/);assert.match(css,/\.cast-room-input\{[^}]*font-size:16px/);
 });
@@ -53,7 +53,7 @@ test('QR pairing verifies room before joining, preview shares only after explici
  const js=readFileSync(new URL('../public/broadcast-studio.js',import.meta.url),'utf8'),sw=readFileSync(new URL('../public/sw.js',import.meta.url),'utf8');
  assert.match(js,/media\.getUserMedia\(\{audio:false,video:\{facingMode:\{ideal:'environment'\}/);assert.match(js,/scanCastQrFrame\(qrPreview,qrFrame/);assert.doesNotMatch(js,/qrFile|qrGallery|scanCastQrPhoto/);assert.match(js,/await connectCameraRoom\(code\)/);assert.match(js,/const verified=await readRoomVerified\(code\)/);assert.match(js,/roomApi\('castJoin',\{room:code,slot\}\)/);
  assert.match(js,/peerPreview.startCamera\(room,stream,cameraNumber,\{remote:remoteConsent.e.checked,audio:audioConsent.e.checked\}\)/);assert.match(js,/peerPreview.startDirector\(room\)/);assert.match(js,/video:liveReady\?live:null/);
- assert.match(sw,/cast-qr-vendor\.min\.js\?v=159/);assert.match(sw,/cast-peer\.js\?v=159/);
+ assert.match(sw,/cast-qr-vendor\.min\.js\?v=160/);assert.match(sw,/cast-peer\.js\?v=160/);
 });
 test('independent director monitor uses the local received stream, no new transport; all match keys retained',()=>{
  const js=readFileSync(new URL('../public/broadcast-studio.js',import.meta.url),'utf8'),css=readFileSync(new URL('../public/broadcast-studio.css',import.meta.url),'utf8');
