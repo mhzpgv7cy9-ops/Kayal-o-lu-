@@ -122,13 +122,25 @@ async function getOwnedKey(fetchImpl,record,id){
  return {streamKey:key,ingestionAddress:address}
 }
 
-function dashBase(value){
- try{const u=new URL(value);if(!['http:','https:'].includes(u.protocol)||u.hostname!=='upload.youtube.com'||u.pathname!=='/dash_upload'||u.port||u.username||u.password||u.hash)return '';
-  if([...u.searchParams.keys()].some(k=>!['cid','copy','file','staging'].includes(k))||u.searchParams.getAll('cid').length!==1||!/^[A-Za-z0-9_-]{4,256}$/.test(u.searchParams.get('cid')||'')||u.searchParams.getAll('file').length!==1||u.searchParams.get('file')!==''||u.searchParams.getAll('copy').length!==1||!['0','1'].includes(u.searchParams.get('copy')))return '';
-  if(u.searchParams.has('staging')&&(u.searchParams.getAll('staging').length!==1||u.searchParams.get('staging')!=='1'))return '';
-  u.protocol='https:';return u.href;
- }catch{return ''}
+// Google operates both the original upload host and lettered ingestion hosts.
+ // Accept only Youtube's fixed DASH endpoint, supplied by an owned stream API result.
+ // Do not allow arbitrary destination hosts, redirect targets, paths or credential disclosure.
+function dashBaseInfo(value,streamName=''){
+ try{
+  const u=new URL(value);
+  if(!['http:','https:'].includes(u.protocol)||!['upload.youtube.com','a.upload.youtube.com','b.upload.youtube.com'].includes(u.hostname)||u.port||u.username||u.password||u.hash)return {reason:'sunucu'};
+  if(u.pathname!=='/dash_upload')return {reason:'adres yolu'};
+  const q=u.searchParams,validKey=x=>typeof x==='string'&&/^[A-Za-z0-9_.~-]{4,256}$/.test(x);
+  if([...q.keys()].some(k=>!['cid','copy','file','staging'].includes(k))||['cid','copy','file','staging'].some(k=>q.getAll(k).length>1))return {reason:'adres parametreleri'};
+  if(!q.get('cid')&&validKey(streamName))q.set('cid',streamName);
+  if(!validKey(q.get('cid')))return {reason:'yayın anahtarı'};
+  if(!q.has('copy'))q.set('copy','0');
+  if(!['0','1'].includes(q.get('copy'))||q.has('staging')&&!['0','1'].includes(q.get('staging')))return {reason:'adres parametreleri'};
+  if(q.has('file')&&q.get('file')!=='')return {reason:'dosya şablonu'};
+  q.set('file','');u.protocol='https:';return {base:u.href}
+ }catch{return {reason:'adres eksik'}}
 }
+function dashBase(value){return dashBaseInfo(value).base||''}
 const dashKey=(owner,id)=>'ks:yt:dash:'+owner+':'+id;
 const dashActive=owner=>'ks:yt:dash-active:'+owner;
 const dashStopped=(owner,id)=>'ks:yt:dash-stopped:'+owner+':'+id;
@@ -220,7 +232,7 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
  }
  async function handleDash(owner,cfg,action,b){
   if(action==='dashPrepare'){
-   await rate(owner,action,3,3600);
+   await rate(owner,action,10,3600);
    const e=await recordFor(owner,cfg);if(!e?.record.refresh)throw new YtError(401,'Uzun yayın için Google hesabını yeniden bağlayın ve çevrimdışı erişime izin verin.');
    const {record}=e,channelId=b.channelId,privacy=b.privacy??'private',ext=b.container??'webm',title=text(b.title),width=b.width??1280,height=b.height??720,frameRate=b.frameRate??30,codecs=b.codecs??'vp8,opus';
    if(b.confirm!==true||channelId!=='UC5hDAWoPiNP-qc9fmiwo7CA'||!record.channels.some(c=>c.id===channelId)||!['private','unlisted','public'].includes(privacy)||!title||!['webm','mp4'].includes(ext)||width!==1280||height!==720||frameRate!==30||!(ext==='webm'?/^(?:vp8|vp9|vp09[.0-9]+),opus$/:/^avc1\.[0-9a-fA-F]{6},mp4a\.40\.2$/).test(codecs))throw new YtError(400,'Kanal, yayın başlığı, görünürlük, codec ve açık onay gerekli.');
@@ -233,8 +245,11 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
     if(!ID.test(broadcast?.id||'')||broadcast?.snippet?.channelId!==channelId||broadcast?.status?.privacyStatus!==privacy)throw new YtError(409,'Yayın kanalı veya görünürlüğü doğrulanamadı.');
     const stream=await ytPost(fetchImpl,record.access,'liveStreams',{part:'id,snippet,cdn,contentDetails'},{snippet:{title},cdn:{ingestionType:'dash',resolution:'720p',frameRate:'30fps'},contentDetails:{isReusable:false}});
     if(ID.test(stream?.id||'')&&stream?.snippet?.channelId===channelId)madeStream=stream.id;
-    const base=dashBase(stream?.cdn?.ingestionInfo?.ingestionAddress);
-    if(!ID.test(stream?.id||'')||stream?.snippet?.channelId!==channelId||stream?.cdn?.ingestionType!=='dash'||!base)throw new YtError(409,'Güvenli YouTube DASH adresi doğrulanamadı.');
+    if(!ID.test(stream?.id||''))throw new YtError(409,'YouTube yayın akışı kimliği doğrulanamadı.');
+    if(stream?.snippet?.channelId!==channelId)throw new YtError(409,'YouTube yayın akışı kanalı doğrulanamadı.');
+    if(stream?.cdn?.ingestionType!=='dash')throw new YtError(409,'YouTube DASH yayın türünü doğrulamadı.');
+    const ingest=dashBaseInfo(stream?.cdn?.ingestionInfo?.ingestionAddress,stream?.cdn?.ingestionInfo?.streamName),base=ingest.base;
+    if(!base)throw new YtError(409,'Güvenli YouTube DASH adresi doğrulanamadı ('+ingest.reason+').');
     const bound=await ytPost(fetchImpl,record.access,'liveBroadcasts/bind',{part:'id,snippet,status,contentDetails',id:broadcast.id,streamId:stream.id});
     if(bound?.id!==broadcast.id||bound?.contentDetails?.boundStreamId!==stream.id)throw new YtError(409,'Yayın akışı bağlanamadı.');
     const r={channelId,privacy,ext,title,width,height,frameRate,codecs,streamId:stream.id,broadcastId:broadcast.id,base,createdAt,expiresAt:createdAt+DASH_TTL*1000,phase:'prepared'};
