@@ -21,6 +21,11 @@ jobs:
           persist-credentials: false
       - name: Select Xcode 26.3 (iOS 26.2 SDK)
         run: sudo xcode-select -s /Applications/Xcode_26.3.app/Contents/Developer && xcodebuild -version
+      - name: Verify remote director data and scoreboard logic
+        working-directory: ios-broadcast
+        run: |
+          swiftc Sources/RemoteDirector.swift Tests/RemoteDirectorCheck.swift -o /tmp/director-check
+          /tmp/director-check
       - name: Generate project
         working-directory: ios-broadcast
         run: |

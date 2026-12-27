@@ -53,6 +53,33 @@ actor ClubClient {
         configuration.requestCachePolicy = .reloadIgnoringLocalCacheData
         return URLSession(configuration: configuration)
     }()
+    private let directorSession: URLSession = {
+        let configuration = URLSessionConfiguration.ephemeral
+        configuration.httpShouldSetCookies = false
+        configuration.httpCookieStorage = nil
+        configuration.timeoutIntervalForRequest = 8
+        configuration.requestCachePolicy = .reloadIgnoringLocalCacheData
+        return URLSession(configuration: configuration)
+    }()
+    func directorRoom(_ code: String) async throws -> DirectorSnapshot {
+        guard DirectorRoomCode.normalized(code) == code,
+              let url = URL(string: Self.origin + "/api/club?action=castRead&room=" + code) else { throw DirectorReadError.invalid }
+        let (data, response) = try await directorSession.data(from: url)
+        guard let http = response as? HTTPURLResponse, http.url?.host == "kayaliogluspor.vercel.app" else { throw DirectorReadError.invalid }
+        if http.statusCode == 404 { throw DirectorReadError.expired }
+        guard http.statusCode == 200, data.count <= 32_000 else { throw DirectorReadError.invalid }
+        let snapshot = try JSONDecoder().decode(DirectorSnapshot.self, from: data)
+        guard snapshot.valid(for: code) else { throw DirectorReadError.invalid }
+        return snapshot
+    }
+    func directorSponsor(_ source: String) async -> Data? {
+        guard !source.isEmpty, let url = URL(string: source, relativeTo: URL(string: Self.origin))?.absoluteURL,
+            url.scheme == "https", url.host == "kayaliogluspor.vercel.app", url.user == nil, url.password == nil else { return nil }
+        guard let (data, response) = try? await directorSession.data(from: url),
+              let http = response as? HTTPURLResponse, http.statusCode == 200,
+              http.url?.host == "kayaliogluspor.vercel.app", data.count <= 1_000_000 else { return nil }
+        return data
+    }
     private func get(_ path: String) async throws -> Data {
         let (data, response) = try await session.data(from: URL(string: Self.origin + path)!)
         guard (response as? HTTPURLResponse)?.statusCode == 200 else { throw StudioError.invalidResponse }

@@ -16,6 +16,7 @@ struct StudioView: View {
     @State private var testConfirmed = false
     @State private var minute = ""
     @State private var fullMonitor = false
+    @State private var roomCode = ""
     private let gold = Color(red: 1, green: 0.8, blue: 0.15)
 
     var body: some View {
@@ -32,7 +33,7 @@ struct StudioView: View {
             .onChange(of: phase) { value in
                 if value == .background {
                     streamKey = ""; testConfirmed = false; fullMonitor = false
-                    Task { await model.closePreview() }
+                    Task { await model.closePreview(); await model.disconnectDirector() }
                 }
             }
     }
@@ -105,8 +106,10 @@ struct StudioView: View {
     private var controls: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 8) {
+                directorControls
                 matchControls
-                if model.manualMode { manualControls }
+                if model.manualMode && !model.directorLocked { manualControls }
+
                 graphicControls
                 if !model.sending { publishControls }
                 Button("Kulüp verilerini yenile") { Task { await model.refresh() } }
@@ -118,6 +121,26 @@ struct StudioView: View {
         }.frame(width: 290)
     }
 
+    private var directorControls: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Text("UZAK REJİ • SALT OKUNUR").font(.caption.weight(.bold)).foregroundStyle(gold)
+            if !model.directorLocked {
+                SecureField("32 karakterli oda kodu", text: $roomCode)
+                    .textFieldStyle(.roundedBorder).autocorrectionDisabled().textInputAutocapitalization(.never)
+                Button("Rejiye bağlan") {
+                    let code = roomCode; roomCode = ""
+                    Task { await model.connectDirector(code) }
+                }.buttonStyle(.borderedProminent).disabled(DirectorRoomCode.normalized(roomCode) == nil || model.busy)
+            } else {
+                Button("Rejiden ayrıl • Yerel kontrol") {
+                    Task { await model.disconnectDirector() }
+                }.buttonStyle(.bordered)
+            }
+            Text(model.directorStatus).font(.caption2).foregroundStyle(.secondary)
+            Text("Oda yalnızca yayın grafiklerini okur. Kamera, mikrofon ve YouTube gönderimi bu iPhone’dan yönetilir.")
+                .font(.caption2).foregroundStyle(.secondary)
+        }
+    }
     private var matchControls: some View {
         VStack(alignment: .leading, spacing: 8) {
             Picker("Yayın kalitesi", selection: $model.quality) {
@@ -127,9 +150,10 @@ struct StudioView: View {
                 Text("Maç seç").tag("")
                 ForEach(model.matches) { Text($0.home + " – " + $0.away).tag($0.id) }
             }
+            .disabled(model.directorLocked)
             Text(model.effectiveMatch?.score ?? "– : –").font(.title2.weight(.black))
-            Toggle("Yerel skor / kronometre", isOn: $model.manualMode)
-            Text(model.manualMode ? "Yalnızca yayın grafiği; kulüp maç kaydı değişmez." : "Kulübün maç kaydı otomatik okunur.")
+            Toggle("Yerel skor / kronometre", isOn: $model.manualMode).disabled(model.directorLocked)
+            Text(model.directorLocked ? "Skor ve grafikler uzaktaki rejiden okunur." : model.manualMode ? "Yalnızca yayın grafiği; kulüp maç kaydı değişmez." : "Kulübün maç kaydı otomatik okunur.")
                 .font(.caption).foregroundStyle(.secondary)
         }
     }
@@ -193,12 +217,14 @@ struct StudioView: View {
             Picker("Sahne", selection: $model.scene) {
                 ForEach(StudioScene.allCases) { Text($0.rawValue).tag($0) }
             }
+            .disabled(model.directorLocked)
             Picker("Sponsor", selection: $model.selectedSponsor) {
                 Text("Yok").tag("")
                 ForEach(model.sponsors) { Text($0.name).tag($0.id) }
             }
-            Toggle("Skor tabelası", isOn: $model.showScore)
-            Toggle("TV logosu", isOn: $model.showLogo)
+            .disabled(model.directorLocked)
+            Toggle("Skor tabelası", isOn: $model.showScore).disabled(model.directorLocked)
+            Toggle("TV logosu", isOn: $model.showLogo).disabled(model.directorLocked)
         }
     }
 
@@ -215,7 +241,7 @@ struct StudioView: View {
                 streamKey = ""; testConfirmed = false
                 Task { await model.startYouTube(key: key) }
             }.buttonStyle(.borderedProminent).tint(.red)
-                .disabled(!model.preview || model.busy || model.match == nil || streamKey.isEmpty || !testConfirmed)
+                .disabled(!model.preview || model.busy || model.effectiveMatch == nil || model.directorConnecting || streamKey.isEmpty || !testConfirmed)
         }
     }
 }

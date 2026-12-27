@@ -31,6 +31,100 @@ final class StudioModel: ObservableObject {
     @Published private(set) var local = FootballBroadcastControl()
     @Published private(set) var localClock = "00:00"
     @Published private(set) var micMuted = false
+    @Published private(set) var directorConnected = false
+    @Published private(set) var directorConnecting = false
+    @Published private(set) var directorStatus = ""
+    @Published private(set) var directorState: DirectorState?
+    private var directorTask: Task<Void, Never>?
+    private var directorRevision = 0
+    private var directorLastSuccess: TimeInterval = 0
+    private var directorReceivedAt: Int64 = 0
+    private var directorSponsorData: Data?
+    private var directorSponsorSource = ""
+    private var directorGeneration = 0
+    var directorLocked: Bool { directorConnected || directorConnecting }
+    private var wallMillis: Int64 { Int64(Date().timeIntervalSince1970 * 1000) }
+    private var directorTime: Int64 {
+        if ProcessInfo.processInfo.systemUptime - directorLastSuccess > 12 {
+            return min(wallMillis, directorReceivedAt + 12_000)
+        }
+        return wallMillis
+    }
+    func connectDirector(_ raw: String) async {
+        guard authenticated, !directorLocked, let code = DirectorRoomCode.normalized(raw) else {
+            directorStatus = "32 karakterli reji oda kodunu kontrol edin."; return
+        }
+        directorGeneration += 1; let generation = directorGeneration
+        directorConnecting = true
+        directorStatus = "Rejiye bağlanılıyor…"
+        do {
+            let snapshot = try await client.directorRoom(code)
+            guard generation == directorGeneration else { return }
+            directorConnected = true; directorConnecting = false
+            await applyDirector(snapshot, generation: generation)
+            guard generation == directorGeneration else { return }
+            runDirectorPolling(generation: generation, code: code)
+        } catch {
+            guard generation == directorGeneration else { return }
+            directorConnecting = false
+            directorStatus = "Oda açılamadı. Kodu ve interneti kontrol edin."
+        }
+    }
+    private func runDirectorPolling(generation: Int, code: String) {
+        directorTask?.cancel()
+        directorTask = Task { [weak self] in
+            while !Task.isCancelled {
+                guard let self else { break }
+                try? await Task.sleep(nanoseconds: self.preview ? 3_000_000_000 : 12_000_000_000)
+                guard !Task.isCancelled, generation == self.directorGeneration else { break }
+                do {
+                    let snapshot = try await self.client.directorRoom(code)
+                    guard !Task.isCancelled, generation == self.directorGeneration else { break }
+                    await self.applyDirector(snapshot, generation: generation)
+                } catch DirectorReadError.expired {
+                    guard generation == self.directorGeneration else { break }
+                    self.directorStatus = "Reji odası kapandı. Son grafik korunuyor; yerel kontrole dönmek için bağlantıyı kesin."
+                    self.directorReceivedAt = self.directorTime - 12_000
+                    self.directorLastSuccess = 0
+                    await self.updateOverlay()
+                    break
+                } catch {
+                    guard generation == self.directorGeneration else { break }
+                    self.directorStatus = "Reji bağlantısı kesintili. Son grafik korunuyor."
+                    await self.updateOverlay()
+                }
+            }
+        }
+    }
+    private func applyDirector(_ snapshot: DirectorSnapshot, generation: Int) async {
+        guard generation == directorGeneration, snapshot.revision >= directorRevision else { return }
+        directorLastSuccess = ProcessInfo.processInfo.systemUptime
+        directorReceivedAt = wallMillis
+        directorStatus = "Reji bağlı • v\(snapshot.revision) • Salt okunur"
+        if snapshot.revision != directorRevision || directorState == nil {
+            directorRevision = snapshot.revision
+            directorState = snapshot.state
+            if directorSponsorSource != snapshot.state.sponsorImage {
+                directorSponsorSource = snapshot.state.sponsorImage
+                directorSponsorData = nil
+                await updateOverlay()
+                let image = await client.directorSponsor(snapshot.state.sponsorImage)
+                guard generation == directorGeneration, directorSponsorSource == snapshot.state.sponsorImage else { return }
+                directorSponsorData = image
+            }
+            await updateOverlay()
+        }
+    }
+    func disconnectDirector() async {
+        directorGeneration += 1
+        directorTask?.cancel(); directorTask = nil
+        directorState = nil; directorRevision = 0
+        directorConnected = false; directorConnecting = false
+        directorSponsorData = nil; directorSponsorSource = ""
+        directorStatus = "Reji bağlantısı kapalı. Yerel kontroller etkin."
+        if manualMode { local.reset(match); localClock = local.clock }
+        await updateOverlay()
+    }
     private var ticker: Task<Void, Never>?
     private var lastOverlayState = ""
     private var sponsorData: Data?
@@ -43,32 +137,40 @@ final class StudioModel: ObservableObject {
     private var refreshTask: Task<Void, Never>?
     private var operation = 0
     var match: ClubMatch? { matches.first { $0.id == selectedID } }
-    var effectiveMatch: ClubMatch? { manualMode ? local.overlay(match) : match }
+    var effectiveMatch: ClubMatch? {
+        if directorConnected {
+            guard let m = directorState?.match else { return nil }
+            return ClubMatch(id: m.id, home: m.home, away: m.away, date: "", status: m.status,
+                             homeScore: m.homeScore, awayScore: m.awayScore, minute: m.minute, lineup: m.lineup)
+        }
+        return manualMode ? local.overlay(match) : match
+    }
     func resetLocal() async {
+        guard !directorLocked else { return }
         local.reset(match)
         localClock = local.clock
         await updateOverlay()
     }
     func changeGoal(_ side: String, by delta: Int) async {
-        guard manualMode else { return }
+        guard manualMode, !directorLocked else { return }
         local.adjust(side, delta: delta); await updateOverlay()
     }
     func toggleClock() async {
-        guard manualMode else { return }
+        guard manualMode, !directorLocked else { return }
         local.toggle(); localClock = local.clock; await updateOverlay()
     }
     func setMinute(_ value: Int) async {
-        guard manualMode else { return }
+        guard manualMode, !directorLocked else { return }
         local.setMinute(value); localClock = local.clock; await updateOverlay()
     }
     func setPhase(_ phase: FootballBroadcastControl.Phase) async {
-        guard manualMode else { return }
+        guard manualMode, !directorLocked else { return }
         local.setPhase(phase); localClock = local.clock
         scene = phase == .half ? .half : phase == .end ? .end : .camera
         await updateOverlay()
     }
     func event(_ side: String, _ label: String) async {
-        guard manualMode else { return }
+        guard manualMode, !directorLocked else { return }
         local.log(label, side: side); await updateOverlay()
     }
     func toggleMicrophone() async {
@@ -105,6 +207,7 @@ final class StudioModel: ObservableObject {
         } catch { message = "Kulüp verisi alınamadı; mevcut grafik korunuyor." }
     }
     func changeSponsor() async {
+        guard !directorLocked else { return }
         let id = selectedSponsor
         let data = await client.sponsorImage(sponsors.first { $0.id == id }?.image)
         guard selectedSponsor == id else { return }
@@ -112,9 +215,20 @@ final class StudioModel: ObservableObject {
         await updateOverlay()
     }
     func updateOverlay(rehearsalOverride: Bool? = nil) async {
-        guard preview, let data = StudioGraphics.make(match: effectiveMatch, scene: scene, showScore: showScore,
-            showLogo: showLogo, sponsorName: sponsors.first { $0.id == selectedSponsor }?.name ?? "",
-            sponsorData: sponsorData, rehearsal: rehearsalOverride ?? !sending, goalSide: manualMode ? local.activeGoal : nil, renderScale: quality.renderScale) else { return }
+        guard preview else { return }
+        let remote = directorConnected ? directorState : nil
+        let selectedScene = remote.flatMap { StudioScene.director($0.scene) } ?? scene
+        let selectedSponsorName = remote.map { $0.showSponsor ? $0.sponsorName : "" } ?? (sponsors.first { $0.id == selectedSponsor }?.name ?? "")
+        let goal: String?
+        if let remote { goal = remote.eventActive(at: directorTime) ? remote.goalSide : nil }
+        else { goal = manualMode ? local.activeGoal : nil }
+        guard let data = StudioGraphics.make(match: effectiveMatch, scene: selectedScene,
+            showScore: remote?.score ?? showScore, showLogo: remote?.showLogo ?? showLogo,
+            sponsorName: selectedSponsorName, sponsorData: remote != nil ? directorSponsorData : sponsorData,
+            rehearsal: rehearsalOverride ?? !sending,
+            goalSide: goal,
+            renderScale: quality.renderScale, director: remote, directorTime: directorTime,
+            clockOverride: remote?.clock(at: directorTime)) else { return }
         do { try await setBroadcastOverlay(data, mixer: mixer) }
         catch { message = "Yayın grafiği hazırlanamadı." }
     }
@@ -156,7 +270,15 @@ final class StudioModel: ObservableObject {
                     try? await Task.sleep(nanoseconds: 250_000_000)
                     guard !Task.isCancelled, let self else { break }
                     let clock = self.local.clock
-                    if self.manualMode {
+                    if self.directorConnected {
+                        let stamp = self.directorTime
+                        let remote = self.directorState
+                        let version = (remote?.clock(at: stamp) ?? "") + "|" + String(remote?.eventActive(at: stamp) ?? false)
+                        if version != self.lastOverlayState {
+                            self.lastOverlayState = version
+                            await self.updateOverlay()
+                        }
+                    } else if self.manualMode {
                         self.localClock = clock
                         let version = clock + (self.local.activeGoal ?? "")
                         if version != self.lastOverlayState {
@@ -182,7 +304,7 @@ final class StudioModel: ObservableObject {
         }
     }
     func startYouTube(key: String) async {
-        guard authenticated, preview, !busy, !sending, match != nil else { return }
+        guard authenticated, preview, !busy, !sending, effectiveMatch != nil, !directorConnecting else { return }
         let cleaned = key.trimmingCharacters(in: .whitespacesAndNewlines)
         guard (8...128).contains(cleaned.count), cleaned.range(of: "^[A-Za-z0-9_-]+$", options: .regularExpression) != nil else { message = "YouTube yayın anahtarını kontrol edin."; return }
         busy = true; operation += 1; let current = operation
@@ -253,6 +375,7 @@ final class StudioModel: ObservableObject {
     }
     func logout() async {
         await closePreview()
+        await disconnectDirector()
         await client.logout()
         authenticated = false
         message = "Yönetici oturumu kapatıldı."
