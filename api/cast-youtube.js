@@ -123,13 +123,14 @@ async function getOwnedKey(fetchImpl,record,id){
 }
 
 // Google operates both the original upload host and lettered ingestion hosts.
- // Accept only Youtube's fixed DASH endpoint, supplied by an owned stream API result.
+ // Accept only YouTube upload hosts and the safe path supplied by the verified owned DASH stream API response.
+ // Endpoint path is provider-defined (older documentation used /dash_upload); do not manufacture a path.
  // Do not allow arbitrary destination hosts, redirect targets, paths or credential disclosure.
 function dashBaseInfo(value,streamName=''){
  try{
   const u=new URL(value);
   if(!['http:','https:'].includes(u.protocol)||!['upload.youtube.com','a.upload.youtube.com','b.upload.youtube.com'].includes(u.hostname)||u.port||u.username||u.password||u.hash)return {reason:'sunucu'};
-  if(u.pathname!=='/dash_upload')return {reason:'adres yolu'};
+  if(!/^\/(?:[A-Za-z0-9_-]{1,64}\/){0,3}[A-Za-z0-9_-]{1,64}\/?$/.test(u.pathname)||/hls/i.test(u.pathname))return {reason:'adres yolu'};
   const q=u.searchParams,validKey=x=>typeof x==='string'&&/^[A-Za-z0-9_.~-]{4,256}$/.test(x);
   if([...q.keys()].some(k=>!['cid','copy','file','staging'].includes(k))||['cid','copy','file','staging'].some(k=>q.getAll(k).length>1))return {reason:'adres parametreleri'};
   if(!q.get('cid')&&validKey(streamName))q.set('cid',streamName);
