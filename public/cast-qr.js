@@ -1,30 +1,36 @@
 // Local-only QR pairing. Neither live camera pixels nor pairing codes are sent
 // to a QR service; only the existing room verification uses the detected code.
-import {qrDecoder,qrGenerator} from './vendor/cast-qr-vendor.min.js?v=156';
+import {qrDecoder,qrGenerator} from './vendor/cast-qr-vendor.min.js?v=157';
 const CODE=/^[a-f0-9]{32}$/i;
 const MAX_BYTES=25*1024*1024;
 const MAX_EDGE=2300;
 const trError=(message)=>new Error(message);
 const getOrigin=()=>globalThis.location?.origin||'';
-export function castPairingCode(value,origin=getOrigin()){
- const raw=String(value??'').trim();
- if(CODE.test(raw))return raw.toLowerCase();
- if(!origin||raw.length>300)return '';
- try {
+export function castPairingTarget(value,origin=getOrigin()){
+ const raw=String(value??'').trim(),match=/^([a-f0-9]{32})(?::([1-4]))?$/i.exec(raw);
+ if(match)return {room:match[1].toLowerCase(),slot:match[2]?Number(match[2]):null};
+ if(!origin||raw.length>300)return null;
+ try{
   const u=new URL(raw),o=new URL(origin);
-  if(u.origin!==o.origin||!['http:','https:'].includes(u.protocol)||u.username||u.password||!['/','/cast-overlay.html'].includes(u.pathname))return '';
-  const hash=new URLSearchParams(u.hash.slice(1)),rooms=hash.getAll('room');
-  return rooms.length===1&&CODE.test(rooms[0])?rooms[0].toLowerCase():'';
- }catch{return ''}
+  if(u.origin!==o.origin||!['http:','https:'].includes(u.protocol)||u.username||u.password||!['/','/cast-overlay.html'].includes(u.pathname))return null;
+  const hash=new URLSearchParams(u.hash.slice(1)),rooms=hash.getAll('room'),slots=hash.getAll('slot');
+  if(rooms.length!==1||!CODE.test(rooms[0])||slots.length>1||slots.length===1&&!/^[1-4]$/.test(slots[0]))return null;
+  return {room:rooms[0].toLowerCase(),slot:slots.length?Number(slots[0]):null};
+ }catch{return null}
 }
-export function castQrMatrix(value,{origin=getOrigin()}={}){
- const code=castPairingCode(value,origin);
+export function castPairingCode(value,origin=getOrigin()){return castPairingTarget(value,origin)?.room||''}
+export function castPairingPayload(value,{origin=getOrigin(),slot=null}={}){
+ const target=castPairingTarget(value,origin);if(!target)return '';
+ const s=slot??target.slot;return s!==null&&/^[1-4]$/.test(String(s))?target.room+':'+s:target.room;
+}
+export function castQrMatrix(value,{origin=getOrigin(),slot=null}={}){
+ const code=castPairingPayload(value,{origin,slot});
  if(!code)throw trError('Geçerli bir yayın odası oluşturun.');
  const qr=qrGenerator(0,'H');qr.addData(code,'Byte');qr.make();
  return Array.from({length:qr.getModuleCount()},(_,y)=>Array.from({length:qr.getModuleCount()},(_,x)=>qr.isDark(y,x)));
 }
-export function drawCastQr(canvas,value,{origin=getOrigin(),pixels=256}={}){
- const code=castPairingCode(value,origin),matrix=castQrMatrix(code,{origin});
+export function drawCastQr(canvas,value,{origin=getOrigin(),pixels=256,slot=null}={}){
+ const code=castPairingPayload(value,{origin,slot}),matrix=castQrMatrix(code,{origin});
  const size=matrix.length+8,requested=Math.max(196,Math.min(640,Math.floor(Number(pixels)||256)));
  const scale=Math.max(1,Math.floor(requested/size)),edge=scale*size;
  canvas.width=edge;canvas.height=edge;
@@ -36,10 +42,10 @@ export function drawCastQr(canvas,value,{origin=getOrigin(),pixels=256}={}){
  matrix.forEach((row,y)=>row.forEach((dark,x)=>{if(dark)ctx.fillRect((x+4)*scale,(y+4)*scale,scale,scale)}));
  return code;
 }
-export function decodeCastQrPixels(data,width,height,{origin=getOrigin()}={}){
+export function decodeCastQrPixels(data,width,height,{origin=getOrigin(),includeSlot=false}={}){
  if(!(data instanceof Uint8ClampedArray)||!Number.isInteger(width)||!Number.isInteger(height)||width<1||height<1||width>MAX_EDGE||height>MAX_EDGE||data.length!==width*height*4)return '';
  let result;try{result=qrDecoder(data,width,height,{inversionAttempts:'attemptBoth'})}catch{return ''}
- return castPairingCode(result?.data,origin);
+ return includeSlot?castPairingPayload(result?.data,{origin}):castPairingCode(result?.data,origin);
 }
 async function loadPhoto(file,doc){
  // ImageBitmap normally respects EXIF orientation. Safari versions without it
@@ -80,7 +86,7 @@ export async function scanCastQrPhoto(file,{origin=getOrigin(),doc=globalThis.do
 }
 
 // Scan actual video frames locally; scale wide frames but retain enough detail for distant codes.
-export function scanCastQrFrame(video,canvas,{origin=getOrigin(),maxEdge=1280}={}){
+export function scanCastQrFrame(video,canvas,{origin=getOrigin(),maxEdge=1280,includeSlot=false}={}){
  const w=video?.videoWidth,h=video?.videoHeight;
  if(!w||!h||video.readyState<2||!canvas)return '';
  const ratio=Math.min(1,Math.min(MAX_EDGE,maxEdge)/Math.max(w,h));
@@ -90,5 +96,5 @@ export function scanCastQrFrame(video,canvas,{origin=getOrigin(),maxEdge=1280}={
  const ctx=canvas.getContext('2d',{willReadFrequently:true});
  if(!ctx)return '';
  ctx.drawImage(video,0,0,width,height);
- return decodeCastQrPixels(ctx.getImageData(0,0,width,height).data,width,height,{origin});
+ return decodeCastQrPixels(ctx.getImageData(0,0,width,height).data,width,height,{origin,includeSlot});
 }

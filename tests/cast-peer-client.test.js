@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {createCastPeer} from '../public/cast-peer.js';
+import {createCastPeer,createCastMultiPeer} from '../public/cast-peer.js';
 class FakeTrack extends EventTarget {
  constructor(kind='video'){super();this.kind=kind;this.readyState='live';this.stopCalled=false}
  stop(){this.stopCalled=true;this.readyState='ended';this.dispatchEvent(new Event('ended'))}
@@ -67,4 +67,30 @@ test('rejects missing camera and invalid room before signal; API errors fail vis
  assert.equal(await client.startCamera(room,new FakeStream([new FakeTrack()])),false);
  assert.equal(states.at(-1)[1],'failed');assert.equal(client.active,false);assert.ok(calls.includes('castPeerOffer'));
  await client.stop();
+});
+
+test('multi director receives separate camera slots and stops them independently',async()=>{
+ const records=new Map(),incoming=new Map(),connected=new Set(),calls=[];
+ const api=async(action,body)=>{
+  const slot=body.slot;assert.ok(slot>=1&&slot<=4);calls.push([slot,action]);const record=records.get(slot);
+  if(action==='castPeerOffer'){records.set(slot,{peer:body.peer,offer:body.sdp,answer:''});return {peer:body.peer}}
+  if(action==='castPeerDirector'){return {peer:record?.peer||'',offer:record&&body.knownPeer!==record.peer?record.offer:''}}
+  if(action==='castPeerAnswer'){assert.equal(record.peer,body.peer);record.answer=body.sdp;return {ok:true}}
+  if(action==='castPeerCamera'){return {peer:record.peer,answer:body.hasAnswer?'':record.answer,directorSeen:Date.now()}}
+  if(action==='castPeerClose'||action==='castPeerLeave'){if(record?.peer===body.peer)records.delete(slot);return {ok:true}}
+  throw Error('Unexpected signal');
+ };
+ const options={api,PeerConnection:FakePeer,MediaStreamClass:FakeStream,pollMs:10,idlePollMs:10,iceServers:[]};
+ const director=createCastMultiPeer({...options,onStream:(stream,slot)=>incoming.set(slot,stream),onStatus:(m,k,slot)=>{if(k==='connected')connected.add(slot)}});
+ const cam1=createCastMultiPeer(options),cam3=createCastMultiPeer(options),v1=new FakeTrack(),v3=new FakeTrack();
+ try{
+  assert.equal(await director.startDirector(room),true);
+  assert.equal(await cam1.startCamera(room,new FakeStream([v1]),1),true);
+  assert.equal(await cam3.startCamera(room,new FakeStream([v3]),3),true);
+  await eventually(()=>connected.has(1)&&connected.has(3)&&incoming.get(1)&&incoming.get(3));
+  assert.notEqual(incoming.get(1),incoming.get(3));
+  assert.equal(records.size,2);
+  await cam1.stop();assert.equal(records.has(1),false);assert.equal(records.has(3),true);assert.equal(v1.stopCalled,false);assert.equal(v3.stopCalled,false);
+  await director.stop();assert.equal(incoming.get(1),null);assert.equal(incoming.get(3),null);
+ }finally{await cam1.stop();await cam3.stop();await director.stop()}
 });

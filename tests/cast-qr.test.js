@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {castPairingCode,castQrMatrix,drawCastQr,decodeCastQrPixels,scanCastQrPhoto,scanCastQrFrame} from '../public/cast-qr.js';
+import {castPairingCode,castPairingTarget,castPairingPayload,castQrMatrix,drawCastQr,decodeCastQrPixels,scanCastQrPhoto,scanCastQrFrame} from '../public/cast-qr.js';
 const code='0123456789abcdef0123456789abcdef',origin='https://kayaliogluspor.vercel.app',options={origin};
 test('pairing codes and exact-origin links only',()=>{
  assert.equal(castPairingCode(code.toUpperCase(),origin),code);
@@ -43,3 +43,5 @@ test('live video frame is decoded directly and unready video is ignored',()=>{
  assert.equal(scanCastQrFrame(video,canvas,options),code);assert.equal(drawn,1);
  assert.equal(scanCastQrFrame({...video,readyState:1},canvas,options),'');assert.equal(drawn,1);
 });
+
+test('slot-specific QR auto-pairs the intended camera; legacy room code still accepted',()=>{const slot=3,raw=code+':3',target=castPairingTarget(raw,origin);assert.deepEqual(target,{room:code,slot});assert.equal(castPairingPayload(code,{origin,slot}),raw);assert.deepEqual(castPairingTarget(code,origin),{room:code,slot:null});assert.equal(castPairingTarget(code+':9',origin),null);assert.equal(castPairingTarget(origin+'/#room='+code+'&slot=2&slot=3',origin),null);const bits=drawPixels(null,castQrMatrix(raw,options));assert.equal(decodeCastQrPixels(bits.data,bits.width,bits.height,{origin,includeSlot:true}),raw);assert.equal(decodeCastQrPixels(bits.data,bits.width,bits.height,{origin}),code);const video={videoWidth:bits.width,videoHeight:bits.height,readyState:2};const canvas={getContext(){return {drawImage(){},getImageData(){return {data:bits.data}}}}};assert.equal(scanCastQrFrame(video,canvas,{origin,includeSlot:true}),raw)});

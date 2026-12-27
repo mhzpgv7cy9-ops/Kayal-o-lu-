@@ -15,7 +15,7 @@ export function storage(clock=Date.now){
  async function redis(cmd,...args){
   commands.push([cmd,...args]);if(cmd==='GET')return get(args[0]);if(cmd==='DEL')return del(args[0]);
   assert.equal(cmd,'EVAL');const [script,n,...rest]=args;assert.equal(script,CAST_PEER_SCRIPT);assert.equal(n,4);
-  const [roomKey,session,peerKey,rateKey,requester,action,peer,stampStr,sdp,ttl,known]=rest,stamp=Number(stampStr);
+  const [roomKey,session,peerKey,rateKey,requester,action,peer,stampStr,sdp,ttl,known,slot='1']=rest,stamp=Number(stampStr);
   if(!get(session))return -1;
   const raw=get(roomKey);if(!raw)return -3;const r=JSON.parse(raw);
   if(r.expiresAt<=stamp||!get('kayaliogluspor:session:'+r.owner))return -3;
@@ -24,16 +24,20 @@ export function storage(clock=Date.now){
   if(rate(rateKey)>90)return -2;
   let record=JSON.parse(get(peerKey)||'null');
   if(record&&!get('kayaliogluspor:session:'+record.camera)){del(peerKey);record=null}
+  if(record&&slot!=='1'&&r.cameraSlots?.[slot]?.owner!==record.camera){del(peerKey);record=null}
   const json=JSON.stringify;
   function save(){put(peerKey,json(record),Math.min(Number(ttl),Math.ceil((r.expiresAt-stamp)/1000)))}
   if(action==='castPeerOffer'){
+   if(slot==='1'&&r.cameraController&&r.cameraController!==requester&&get('kayaliogluspor:session:'+r.cameraController))return -5;
+   if(slot!=='1'){const b=r.cameraSlots?.[slot];if(!b||b.owner!==requester||(b.expiresAt<=stamp&&!record))return -5}
+
    if(record&&(record.camera!==requester||record.peer!==peer||record.offer!==sdp))return -4;
    if(!record)record={camera:requester,peer,offer:sdp,answer:'',directorSeen:0};save();return json({ok:true,peer});
   }
   if(action==='castPeerDirector'){if(!record)return json({peer:'',offer:''});record.directorSeen=stamp;db.set(peerKey,json(record));return json({peer:record.peer,offer:known!==record.peer?record.offer:''})}
   if(!record)return -3;if(record.peer!==peer)return -4;if(!isDirector&&record.camera!==requester)return -5;
   if(action==='castPeerAnswer'){if(record.answer&&record.answer!==sdp)return -4;record.answer=sdp;record.directorSeen=stamp;db.set(peerKey,json(record));return json({ok:true,peer})}
-  if(action==='castPeerCamera'){save();return json({peer,answer:known==='yes'?'':record.answer,directorSeen:record.directorSeen})}
+  if(action==='castPeerCamera'){if(slot==='1'&&r.cameraController&&r.cameraController!==requester)return -5;if(slot!=='1'){const b=r.cameraSlots?.[slot];if(!b||b.owner!==requester)return -5;b.expiresAt=stamp+120000;db.set(roomKey,json(r))}save();return json({peer,answer:known==='yes'?'':record.answer,directorSeen:record.directorSeen})}
   if(['castPeerClose','castPeerLeave'].includes(action)){del(peerKey);return json({ok:true})}
   return -6;
  }
@@ -113,4 +117,24 @@ test('real API auth/origin POST guard; public graphics response has no SDP',asyn
   assert.equal((await request('POST','castPeerDirector',{room},otherToken)).code,403);
   const own=await request('POST','castPeerDirector',{room},directorToken);assert.equal(own.code,200);assert.equal(own.body.offer,SDP('sendonly'));assert.equal(own.headers['Cache-Control'],'private, no-store');
  }finally{global.fetch=previousFetch;for(const [k,v] of Object.entries(old)){if(v===undefined)delete process.env[k];else process.env[k]=v}}
+});
+
+test('multi-camera slots isolate SDP, join authorization, answers and cleanup',async()=>{
+ let now=Date.now();const mem=storage(()=>now),svc=createCastPeerService({redis:mem.redis,now:()=>now});
+ const r=JSON.parse(mem.get(mem.roomKey));r.cameraController=camera;r.cameraSlots={'2':{owner:other,expiresAt:now+120000}};mem.put(mem.roomKey,JSON.stringify(r),3600);
+ const signal=(owner,action,data)=>svc.signal(owner,action,{room,...data});
+ await signal(camera,'castPeerOffer',{peer,sdp:SDP('sendonly'),slot:1});
+ await assert.rejects(signal(camera,'castPeerOffer',{peer:peer2,sdp:SDP('sendonly'),slot:2}),{status:403});
+ await signal(other,'castPeerOffer',{peer:peer2,sdp:SDP('sendonly'),slot:2});
+ assert.equal((await signal(director,'castPeerDirector',{slot:1})).peer,peer);
+ assert.equal((await signal(director,'castPeerDirector',{slot:2})).peer,peer2);
+ await assert.rejects(signal(camera,'castPeerCamera',{peer:peer2,slot:2}),{status:403});
+ await assert.rejects(signal(director,'castPeerAnswer',{peer,slot:2,sdp:SDP('recvonly')}),{status:409});
+ await signal(director,'castPeerAnswer',{peer:peer2,slot:2,sdp:SDP('recvonly')});
+ assert.equal((await signal(other,'castPeerCamera',{peer:peer2,slot:2})).answer,SDP('recvonly'));
+ assert.equal((await signal(camera,'castPeerCamera',{peer,slot:1})).answer,'');
+ await signal(other,'castPeerLeave',{peer:peer2,slot:2});
+ assert.equal((await signal(director,'castPeerDirector',{slot:2})).peer,'');
+ assert.equal((await signal(director,'castPeerDirector',{slot:1})).peer,peer);
+ await assert.rejects(signal(camera,'castPeerOffer',{peer,sdp:SDP('sendonly'),slot:5}),{status:400});
 });

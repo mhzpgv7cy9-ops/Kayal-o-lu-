@@ -212,3 +212,30 @@ dialog.cast-reji-dialog .cast-room-input:focus{outline:2px solid #ffcd27;outline
 
 /* Both authenticated operators can operate the shared desk. */
 .cast-desk-full.cast-camera-role>.broadcast-settings-panel{display:grid}.cast-desk-full.cast-camera-role>.broadcast-monitor{grid-column:1;grid-template-rows:minmax(0,1fr) auto auto auto auto auto}.cast-desk-full.cast-camera-role .broadcast-scene-bar{display:grid}.broadcast-operator-clock{display:flex;align-items:center;justify-content:center;gap:4px;flex-wrap:wrap}.cast-added-badge{display:inline-block;background:#ffcd27;color:#24132a;border-radius:4px;padding:2px 5px;font-size:.8em;font-weight:900;white-space:nowrap}.cast-added-badge[hidden]{display:none!important}
+/* Four independent angles. Selected source becomes the program; camera numbers stay visible. */
+.cast-camera-switch,.cast-replay-dock{display:grid;gap:4px;min-width:0}
+.cast-camera-switch{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cast-camera-switch[hidden],.cast-replay-dock[hidden],.cast-room-panel .field[hidden]{display:none!important}
+.cast-angle-button{display:grid!important;grid-template-rows:minmax(0,1fr) auto;align-content:center;gap:2px;min-height:0!important;min-width:0;padding:3px!important;background:#1a1d25;color:white;border:1px solid #4d5360;border-radius:6px;overflow:hidden}
+.cast-angle-preview{width:100%;height:52px;object-fit:contain;background:#08090b;border-radius:3px;display:block;pointer-events:none}
+.cast-angle-caption{font-size:10px;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
+.cast-angle-live{border-color:#45bb77!important}.cast-angle-program{border:2px solid #ffce27!important;background:#702031!important}
+.cast-replay-dock{grid-template-columns:1.2fr 1fr auto;align-items:center}
+.cast-replay-dock button{min-height:33px;padding:4px;font-size:12px;line-height:1.05}
+.cast-replay-indicator{min-width:0;font-size:11px;color:#ffcd27;white-space:nowrap;text-align:center}
+.cast-replay-playing .cast-replay-indicator{color:#ffdf44}
+.cast-desk-full.broadcast-fullscreen>.broadcast-monitor{grid-template-rows:minmax(0,1fr) auto auto auto auto auto auto auto}
+.cast-desk-full.cast-director-role>.broadcast-monitor{grid-template-rows:minmax(0,1fr) auto auto auto auto auto}
+.cast-desk-full.cast-camera-role>.broadcast-monitor{grid-template-rows:minmax(0,1fr) auto auto auto auto auto}
+.cast-desk-full:not(.cast-director-role):not(.cast-camera-role)>.broadcast-monitor{grid-template-rows:minmax(0,1fr) auto auto auto auto auto auto}
+.cast-desk-full:not(.cast-camera-active):not(.cast-director-role):not(.cast-camera-role)>.broadcast-monitor{grid-template-rows:minmax(0,1fr) auto auto auto auto}
+.cast-desk-full .cast-replay-dock button{min-height:30px;height:30px;font-size:11px}
+.cast-desk-full .cast-camera-slot{font-size:16px}
+@container (max-height:440px){
+ .cast-angle-preview{height:26px}
+ .cast-angle-button{padding:1px!important;gap:1px}
+ .cast-angle-caption{font-size:8px}
+ .cast-desk-full .cast-replay-dock button{height:25px;min-height:25px;font-size:9px}
+ .cast-replay-indicator{font-size:9px}
+ .cast-desk-full.cast-director-role>.broadcast-monitor{gap:3px}
+}

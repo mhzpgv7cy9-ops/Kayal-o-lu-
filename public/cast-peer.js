@@ -28,7 +28,9 @@ function assertDescription(pc,type){
  if(!d||d.type!==type||!d.sdp||!d.sdp.includes('a=candidate:'))throw new Error('Doğrudan bağlantı adayı bulunamadı. Aynı Wi-Fi ağında tekrar deneyin.');
  return d.sdp;
 }
-export function createCastPeer({api=castPeerApi,onStatus=()=>{},onStream=()=>{},PeerConnection=globalThis.RTCPeerConnection,MediaStreamClass=globalThis.MediaStream,iceServers=DEFAULT_ICE,crypto=globalThis.crypto,pollMs=WAIT_MS,now=Date.now}={}){
+export function createCastPeer({api=castPeerApi,onStatus=()=>{},onStream=()=>{},PeerConnection=globalThis.RTCPeerConnection,MediaStreamClass=globalThis.MediaStream,iceServers=DEFAULT_ICE,crypto=globalThis.crypto,pollMs=WAIT_MS,idlePollMs=pollMs,slot=1,now=Date.now}={}){
+ if(!Number.isInteger(slot)||slot<1||slot>4)throw new Error('Kamera numarası 1–4 olmalıdır.');
+ const request=(action,body)=>api(action,{...body,slot});
  let cameraRegistered=false,mode='',room='',peer='',pc=null,timer=null,generation=0,track=null,ended=null,hasAnswer=false,connected=false,answerAt=0,lastSuccess=0,lastDirector=0,lastDirectorStamp=0,disconnectAt=0,receivedStream=null;
  let queuedStatus='';
  const status=(message,kind)=>{const signature=kind+'|'+message;if(signature!==queuedStatus){queuedStatus=signature;onStatus(message,kind)}};
@@ -43,7 +45,7 @@ export function createCastPeer({api=castPeerApi,onStatus=()=>{},onStream=()=>{},
  async function stop(send=true,quiet=false){
   const old={mode,room,peer,cameraRegistered};cameraRegistered=false;const stoppedGeneration=++generation;mode='';room='';peer='';clearTimeout(timer);timer=null;clearConnection();
   if(!quiet)status('Reji görüntü bağlantısı kapalı.','stopped');
-  if(send&&old.room&&old.peer&&(old.mode!=='camera'||old.cameraRegistered))try{await api(old.mode==='camera'?'castPeerLeave':'castPeerClose',{room:old.room,peer:old.peer})}catch{}
+  if(send&&old.room&&old.peer&&(old.mode!=='camera'||old.cameraRegistered))try{await request(old.mode==='camera'?'castPeerLeave':'castPeerClose',{room:old.room,peer:old.peer})}catch{}
   return stoppedGeneration;
  }
  function newPC(g){
@@ -66,7 +68,7 @@ export function createCastPeer({api=castPeerApi,onStatus=()=>{},onStream=()=>{},
  async function cameraPoll(g){
   if(!alive(g)||mode!=='camera'||!peer||!pc)return;
   try{
-   const data=await api('castPeerCamera',{room,peer,hasAnswer});
+   const data=await request('castPeerCamera',{room,peer,hasAnswer});
    if(!alive(g)||mode!=='camera')return;
    lastSuccess=now();
    if(Number.isFinite(data.directorSeen)&&data.directorSeen>0&&data.directorSeen!==lastDirectorStamp){lastDirectorStamp=data.directorSeen;lastDirector=now()}
@@ -98,8 +100,8 @@ export function createCastPeer({api=castPeerApi,onStatus=()=>{},onStream=()=>{},
    pc.addTransceiver(track,{direction:'sendonly',sendEncodings:[{maxBitrate:1500000}]});
    const offer=await pc.createOffer();if(!alive(g))return false;await pc.setLocalDescription(offer);
    await gather(pc);if(!alive(g))return false;
-   const result=await api('castPeerOffer',{room:localRoom,peer:localPeer,sdp:assertDescription(pc,'offer')});
-   if(!alive(g)){try{await api('castPeerLeave',{room:localRoom,peer:localPeer})}catch{}return false}
+   const result=await request('castPeerOffer',{room:localRoom,peer:localPeer,sdp:assertDescription(pc,'offer')});
+   if(!alive(g)){try{await request('castPeerLeave',{room:localRoom,peer:localPeer})}catch{}return false}
    if(result.peer!==peer)throw new Error('Kamera bağlantısı doğrulanamadı.');
    cameraRegistered=true;
    answerAt=now();lastSuccess=now();lastDirector=0;lastDirectorStamp=0;
@@ -110,7 +112,7 @@ export function createCastPeer({api=castPeerApi,onStatus=()=>{},onStream=()=>{},
  async function directorPoll(g){
   if(!alive(g)||mode!=='director')return;
   try{
-   const data=await api('castPeerDirector',{room,knownPeer:peer});
+   const data=await request('castPeerDirector',{room,knownPeer:peer});
    if(!alive(g))return;
    lastSuccess=now();
    if(!data.peer){
@@ -128,23 +130,23 @@ export function createCastPeer({api=castPeerApi,onStatus=()=>{},onStream=()=>{},
     for(const transceiver of p.getTransceivers())transceiver.direction='recvonly';
     await p.setLocalDescription(await p.createAnswer());if(!alive(g)||pc!==p)return;
     await gather(p);if(!alive(g)||pc!==p)return;
-    await api('castPeerAnswer',{room,peer,sdp:assertDescription(p,'answer')});
+    await request('castPeerAnswer',{room,peer,sdp:assertDescription(p,'answer')});
     if(!alive(g)||pc!==p)return;
     answerAt=now();
    }
   }catch(e){
    if(!alive(g))return;
    if([401,403,404,429].includes(e.status)||now()-lastSuccess>30000){await stop(false,true);status(e.message||'Reji görüntü sinyali kesildi.','failed');return}
-   if(peer&&pc&&!answerAt){const old=peer;clearConnection();peer='';try{await api('castPeerClose',{room,peer:old})}catch{}}
+   if(peer&&pc&&!answerAt){const old=peer;clearConnection();peer='';try{await request('castPeerClose',{room,peer:old})}catch{}}
    status(e.message||'Telefon bağlantısı alınamadı.','failed');
   }
   if(!alive(g))return;
   if(pc&&((!connected&&answerAt&&now()-answerAt>CONNECT_TIMEOUT)||(disconnectAt&&now()-disconnectAt>8000))){
-   const old=peer;clearConnection();peer='';try{await api('castPeerClose',{room,peer:old})}catch{}
+   const old=peer;clearConnection();peer='';try{await request('castPeerClose',{room,peer:old})}catch{}
    if(!alive(g))return;
    status('Doğrudan video ulaşılamıyor. Kamerayı yeniden bağlayın; aynı Wi-Fi önerilir.','failed');
   }
-  schedule(g,directorPoll,connected?Math.max(pollMs,CONNECTED_POLL_MS):pollMs);
+  schedule(g,directorPoll,connected?Math.max(pollMs,CONNECTED_POLL_MS):!peer?idlePollMs:pollMs);
  }
  async function startDirector(roomCode){
   const stopped=await stop(true,true);
@@ -155,4 +157,17 @@ export function createCastPeer({api=castPeerApi,onStatus=()=>{},onStream=()=>{},
   status('Telefon kamerasının görüntü paylaşımı bekleniyor.','waiting');schedule(g,directorPoll,0);return true;
  }
  return {startCamera,startDirector,stop,get active(){return !!mode},get role(){return mode}};
+}
+
+
+// Independent RTCPeerConnection per bounded camera slot; no video relay.
+export const CAST_CAMERA_SLOTS=4;
+export function createCastMultiPeer(options={}){
+ const {onStatus=()=>{},onStream=()=>{},...rest}=options;
+ const peers=Array.from({length:CAST_CAMERA_SLOTS},(_,n)=>createCastPeer({...rest,slot:n+1,idlePollMs:rest.idlePollMs??12000,onStatus:(m,k)=>onStatus(m,k,n+1),onStream:s=>onStream(s,n+1)}));
+ let role='',generation=0;
+ async function stop(){const stopped=++generation;role='';await Promise.all(peers.map(p=>p.stop()));return stopped;}
+ async function startDirector(room){const stopped=await stop();if(stopped!==generation)return false;const g=++generation;role='director';const results=await Promise.all(peers.map(p=>p.startDirector(room)));if(g!==generation)return false;return results.every(Boolean)}
+ async function startCamera(room,stream,slot=1){if(!Number.isInteger(slot)||slot<1||slot>CAST_CAMERA_SLOTS)return false;const stopped=await stop();if(stopped!==generation)return false;const g=++generation;role='camera';const result=await peers[slot-1].startCamera(room,stream);if(g!==generation)return false;if(!result)role='';return result}
+ return {startDirector,startCamera,stop,get active(){return peers.some(p=>p.active)},get role(){return role}};
 }
