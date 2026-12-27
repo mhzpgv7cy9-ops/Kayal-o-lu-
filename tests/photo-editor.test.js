@@ -34,7 +34,7 @@ test('main upload and saved image re-edit route through editor; magazine and stu
  const get=name=>readFileSync(new URL('../public/'+name,import.meta.url),'utf8'),app=get('app.js'),reader=get('magazine-reader.js'),studio=get('media-studio.js');
  assert.match(app,/Mevcut fotoğrafı düzenle/);assert.match(app,/await editPhoto\(bitmap\);if\(!canvas\)/);assert.match(app,/encodeEditedPhoto\(canvas\)/);
  assert.match(reader,/if\(adjust.checked\)/);assert.match(studio,/Fotoğrafı kırp \/ sığdır/);
- assert.match(get('sw.js'),/\/photo-editor\.js/);assert.match(get('index.html'),/photo-editor\.css\?v=144/);
+ assert.match(get('sw.js'),/\/photo-editor\.js/);assert.match(get('index.html'),/photo-editor\.css\?v=145/);
 });
 
 class Element{

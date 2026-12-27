@@ -1,28 +1,29 @@
-import {broadcastStudioView} from './broadcast-studio.js?v=144';
+import {youtubeVideoID} from './cast-tools.js?v=145';
+import {broadcastStudioView} from './broadcast-studio.js?v=145';
 import {loadPhotoSource,editPhoto,encodeEditedPhoto,photoDisplayFit} from './photo-editor.js';
-import {createInstallTracker,installConsentCard,installStatsView} from './install-stats.js?v=144';
+import {createInstallTracker,installConsentCard,installStatsView} from './install-stats.js?v=145';
 const installTracker=createInstallTracker();
-import {createStorefront} from './storefront.js?v=144';
-import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=144';
-import {clubInboxView,adminInboxView} from './club-inbox.js?v=144';
-import {mediaStudioView} from './media-studio.js?v=144';
-import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=144';
-import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=144';
-import {academyView} from './academy.js?v=144';
-import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=144';
-import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=144';
-import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=144';
-import {clubMemoryView,memoryModerationView} from './club-memory.js?v=144';
-import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=144';
-import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=144';
-import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=144';
-import {magazineCard,magazinePagesField} from './magazine-reader.js?v=144';
-import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=144';
-import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=144';
-import './notice-badge.js?v=144';
-import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=144';
-import {crestFor,canonicalTeamKey} from './team-crests.js?v=144';
-import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=144';
+import {createStorefront} from './storefront.js?v=145';
+import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=145';
+import {clubInboxView,adminInboxView} from './club-inbox.js?v=145';
+import {mediaStudioView} from './media-studio.js?v=145';
+import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=145';
+import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=145';
+import {academyView} from './academy.js?v=145';
+import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=145';
+import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=145';
+import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=145';
+import {clubMemoryView,memoryModerationView} from './club-memory.js?v=145';
+import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=145';
+import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=145';
+import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=145';
+import {magazineCard,magazinePagesField} from './magazine-reader.js?v=145';
+import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=145';
+import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=145';
+import './notice-badge.js?v=145';
+import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=145';
+import {crestFor,canonicalTeamKey} from './team-crests.js?v=145';
+import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=145';
 const incomingNotice=new URLSearchParams(location.search).get('notice');if(incomingNotice){const safe=/^[a-zA-Z0-9-]{1,128}$/.test(incomingNotice)&&incomingNotice!=='latest'?'/'+incomingNotice:'';history.replaceState(null,'','/#notifications'+safe);}
 async function straightenTff(image){
  if(!window.cv?.Mat){await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://docs.opencv.org/4.10.0/opencv.js';s.onload=resolve;s.onerror=reject;document.head.append(s)});if(window.cv?.then)window.cv=await window.cv;else if(!window.cv?.Mat)await new Promise((resolve,reject)=>{const start=Date.now();const timer=setInterval(()=>{if(window.cv?.Mat){clearInterval(timer);resolve()}else if(Date.now()-start>20000){clearInterval(timer);reject(Error('Belge düzeltme motoru yüklenemedi'))}},100)})}
@@ -48,7 +49,7 @@ const schemas={
  archive:[['title','Başlık','text',1],['date','Tarih','date'],['body','Arşiv metni','textarea',1],['image','Görsel','url'],['imageCaption','Fotoğraf açıklaması / kaynak']],
  academy:[['title','Program adı','text',1],['ageGroup','Yaş/gelişim grubu (isteğe bağlı)'],['coach','Antrenör (duyurulmuş yetişkin yetkili)'],['schedule','Antrenman zamanı'],['venue','Antrenman yeri'],['body','Program ve gelişim hedefleri','textarea',1]],
  sponsors:[['name','Sponsor adı','text',1],['description','Açıklama','textarea'],['image','Logo HTTPS adresi','url'],['website','Web sitesi HTTPS adresi','url']],
- youtube:[['channel','YouTube kanalının HTTPS adresi','url'],['video','Canlı yayın / video kimliği (11 karakter)']]
+ youtube:[['channel','YouTube kanalının HTTPS adresi','url'],['video','Canlı yayın bağlantısı veya 11 karakterli video kimliği']]
 };
 const statuses={scheduled:'Yaklaşan',live:'CANLI',finished:'Maç sonu'};
 function E(tag,cls,...children){const el=document.createElement(tag);if(cls)el.className=cls;for(const c of children.flat()){if(c!==null&&c!==undefined)el.append(c instanceof Node?c:document.createTextNode(String(c)))}return el}
@@ -277,7 +278,7 @@ function adminView(){
  if(editGroup==='community')return [heading('Yönetim paneli','QR damgaları ve taraftar içerikleri.',logout),tabs,adminCommunityPanel({E,button,matches:publicMatches(),request:fanRequest,origin:location.origin}),memoryModerationView({loadPending:()=>fanRequest({action:'moderationQueue'}),reviewStory:(id,decision)=>fanRequest({action:'moderate',id,decision}),notify:toast})];
  if(editGroup==='kayaiMemory')return [heading('Yönetim paneli','kayAI öğrenme ve bilgi onayı.',logout),tabs,kayaiMemoryAdmin({E,button,toast})];
  if(editGroup==='inbox')return [heading('Yönetim paneli','Taraftarların özel mesajları ve kulüp yanıtları.',logout),tabs,adminInboxView({E,button,toast})];
- if(editGroup==='broadcast')return [heading('Yönetim paneli','Yayın provası · kamera ve grafikler',logout),tabs,broadcastStudioView({matches:publicMatches(),getMatches:publicMatches,crestFor:name=>crestFor(name,currentAppearance().crests),sponsors:data.sponsors||[]})];
+ if(editGroup==='broadcast')return [heading('Yönetim paneli','KayalıCast Pro · profesyonel yayın masası',logout),tabs,broadcastStudioView({matches:publicMatches(),getMatches:publicMatches,crestFor:name=>crestFor(name,currentAppearance().crests),sponsors:data.sponsors||[],videoID:data.youtube?.video,openTVSettings:()=>{editGroup='youtube';editId=null;render()}})];
  if(editGroup==='mediaStudio')return [heading('Yönetim paneli','Kulüp grafikleri hazırlama ve dışa aktarma.',logout),tabs,mediaStudioView({matches:publicMatches(),crestFor:name=>crestFor(name,[]),toast})];
  if(editGroup==='installStats')return [heading('Yönetim paneli','Yaklaşık kurulum ve kullanım ölçümleri.',logout),tabs,installStatsView({E,button})];
  if(editGroup==='sponsorAnalytics')return [heading('Yönetim paneli','Sponsorların anonim toplu istatistikleri.',logout),tabs,sponsorAnalyticsView({E,button,sponsors:data.sponsors||[]})];
@@ -289,7 +290,7 @@ function adminView(){
   if(editGroup==='magazine'&&f.querySelector('.magazine-admin-field[aria-busy="true"]'))return toast('Sayfa yüklemesinin bitmesini bekleyin.');
   if(editGroup==='magazine'&&!confirm('Bu dergi tüm ziyaretçilere yayımlansın mı? Yalnız onaylanan sayılar için devam edin.'))return;
   const next=structuredClone(data);
-  if(editGroup==='youtube')next.youtube=values;else{const id=editId||crypto.randomUUID();const row={id,...values};next[editGroup]=[...next[editGroup].filter(r=>r.id!==id),row]}
+  if(editGroup==='youtube'){const id=youtubeVideoID(values.video);if(values.video&&!id){toast('Geçerli YouTube video bağlantısı veya 11 karakterli kimlik gir.');return}next.youtube={...values,video:id};}else{const id=editId||crypto.randomUUID();const row={id,...values};next[editGroup]=[...next[editGroup].filter(r=>r.id!==id),row]}
   await saveContent(next)
  },editGroup==='youtube'?'Yayın ayarlarını kaydet':editId?'Değişiklikleri yayınla':'Yeni kayıt yayınla');
  const bulk=editGroup==='standings'?button('Resmî son tabloyu yükle',async()=>{const rows=liveFeed.official?.standings?.length?liveFeed.official.standings:initialStandings;if(!confirm('Mevcut puan tablosu son doğrulanan ASKF tablosuyla değiştirilsin mi?'))return;try{const next=structuredClone(data);next.standings=rows.map(({rank,...r})=>r);await saveContent(next)}catch(e){toast(e.message)}},'outline'):editGroup==='players'?button('Teyitli 2026/27 kadrosunu güncelle',async()=>{if(!confirm('Teyitli 25 futbolcu ve teknik ekip kayıtları eklensin, eski doğrulanamayan kayıtlar ayıklansın mı? Güncel yönetim düzenlemeleri korunur.'))return;try{const next=structuredClone(data);next.players=upgradeLegacyRoster(data.players);await saveContent(next)}catch(e){toast(e.message)}},'outline'):null;

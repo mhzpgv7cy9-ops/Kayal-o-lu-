@@ -13,13 +13,16 @@ struct StudioView: View {
     @State private var streamKey = ""
     @State private var testConfirmed = false
     @State private var minute = ""
+    @State private var fullMonitor = false
     private let gold = Color(red: 1, green: 0.8, blue: 0.15)
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
+            if !fullMonitor || !model.authenticated {
             HStack {
-                Text("KAYALIOĞLUSPOR TV").font(.title2.weight(.black)).foregroundStyle(gold)
+                Text("KAYALICAST PRO").font(.title2.weight(.black)).foregroundStyle(gold)
                 Spacer()
                 Text(model.sending ? "YOUTUBE GÖNDERİMİ" : "PROVA").font(.caption.weight(.bold)).padding(8).background(model.sending ? Color.red : Color.gray.opacity(0.3)).clipShape(Capsule())
+            }
             }
             if !model.authenticated {
                 VStack(spacing: 12) {
@@ -35,12 +38,14 @@ struct StudioView: View {
                         MTHKViewRepresentable(previewSource: model).aspectRatio(16/9, contentMode: .fit)
                             .background(Color.black).clipShape(RoundedRectangle(cornerRadius: 10))
                         HStack {
+                            Button(fullMonitor ? "Kontroller" : "Tam ekran") { fullMonitor.toggle() }.buttonStyle(.bordered)
                             Button(model.preview ? "Kamerayı kapat" : "Kamera provasını aç") {
                                 Task { if model.preview { await model.closePreview() } else { await model.openPreview() } }
                             }.buttonStyle(.bordered).disabled(model.busy || model.sending)
                             if model.sending { Button("Gönderimi bitir", role: .destructive) { Task { await model.stopYouTube() } }.buttonStyle(.borderedProminent) }
                         }
                     }.frame(maxWidth: .infinity, maxHeight: .infinity)
+                    if !fullMonitor {
                     ScrollView {
                         VStack(alignment: .leading, spacing: 8) {
                             Picker("Yayın kalitesi", selection: $model.quality) { ForEach(StudioQuality.allCases) { Text($0.rawValue).tag($0) } }.disabled(model.preview || model.busy)
@@ -101,9 +106,10 @@ struct StudioView: View {
                             Button("Çıkış yap") { streamKey = ""; Task { await model.logout() } }.disabled(model.sending || model.busy)
                         }.padding(.vertical, 4)
                     }.frame(width: 290)
+                    }
                 }
             }
-            Text(model.message).font(.caption).foregroundStyle(.secondary).lineLimit(2)
+            Text(model.message).font(.caption).foregroundStyle(.secondary).lineLimit(fullMonitor ? 1 : 2)
         }.padding(12)
         .onChange(of: model.selectedID) { _ in Task { await model.resetLocal() } }
         .onChange(of: model.manualMode) { _ in Task { if model.manualMode { await model.resetLocal() } else { await model.updateOverlay() } } }
@@ -111,6 +117,6 @@ struct StudioView: View {
         .onChange(of: model.scene) { _ in Task { await model.updateOverlay() } }
         .onChange(of: model.showScore) { _ in Task { await model.updateOverlay() } }
         .onChange(of: model.showLogo) { _ in Task { await model.updateOverlay() } }
-        .onChange(of: phase) { value in if value == .background { streamKey = ""; testConfirmed = false; Task { await model.closePreview() } } }
+        .onChange(of: phase) { value in if value == .background { streamKey = ""; testConfirmed = false; fullMonitor = false; Task { await model.closePreview() } } }
     }
 }
