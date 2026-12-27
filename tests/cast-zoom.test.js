@@ -1,0 +1,53 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {cameraZoomRange,cameraZoomPresets,cameraZoomActual,zoomTarget,CastCameraZoom} from '../public/cast-zoom.js';
+function mockTrack({min=1,max=5,step=.1,actual=1,ignore=false,readback=true,error=false,gate=null}={}){
+ let current=actual,active=0,maxActive=0;
+ const listeners=new Map(),calls=[];
+ const track={kind:'video',readyState:'live',calls,
+  getCapabilities(){return {zoom:{min,max,step}}},
+  getSettings(){return readback?{zoom:current}:{}},
+  getConstraints(){return {width:{ideal:1920},height:{ideal:1080},frameRate:{max:30},facingMode:'environment',zoom:2,advanced:[{pan:3,zoom:2}]}},
+  async applyConstraints(c){calls.push(c);active++;maxActive=Math.max(active,maxActive);
+   try{if(gate)await gate();if(error)throw Error('constraint');if(!ignore)current=c.advanced.at(-1).zoom;}finally{active--}},
+  addEventListener(name,fn){listeners.set(name,fn)},removeEventListener(name,fn){if(listeners.get(name)===fn)listeners.delete(name)},
+  end(){this.readyState='ended';listeners.get('ended')?.()},
+  get maxActive(){return maxActive}
+ };return track;
+}
+const stream=track=>({getVideoTracks:()=>track?[track]:[]});
+test('capability bounds, exact supported presets, actionable step and unsupported range',()=>{
+ assert.equal(cameraZoomRange(null),null);
+ assert.equal(cameraZoomRange({kind:'video',readyState:'live',getCapabilities:()=>({}),applyConstraints(){}}),null);
+ assert.equal(cameraZoomRange(mockTrack({min:2,max:2})),null);
+ assert.deepEqual(cameraZoomRange(mockTrack({min:.5,max:40,step:.1})),{min:.5,max:20,step:.1,base:.5});
+ const r=cameraZoomRange(mockTrack({min:1,max:4,step:.3}));
+ assert.deepEqual(cameraZoomPresets(r),[1]);
+ assert.equal(zoomTarget(2,r),1.9);
+ assert.equal(zoomTarget(.5,r),null);assert.equal(zoomTarget(20,r),null);
+ assert.deepEqual(cameraZoomPresets(cameraZoomRange(mockTrack({min:.5,max:20,step:.1}))),[.5,1,2,3,5,10,20]);
+});
+test('real camera constraints and readback, unsupported presets never applied',async()=>{
+ const track=mockTrack(),control=new CastCameraZoom();
+ control.attach(stream(track));
+ assert.equal(await control.request(.5),false);assert.equal(track.calls.length,0);
+ assert.equal(await control.request(3),true);assert.equal(cameraZoomActual(track),3);assert.equal(control.state().actual,3);
+ assert.deepEqual(track.calls[0],{width:{ideal:1920},height:{ideal:1080},frameRate:{max:30},facingMode:'environment',advanced:[{pan:3},{zoom:3}]});
+ assert.equal(await control.request(20),false);assert.equal(track.calls.length,1);
+});
+test('ignored or rejected constraints never pretend to apply requested value',async()=>{
+ for(const props of [{ignore:true},{error:true},{readback:false}]){
+  const track=mockTrack(props),control=new CastCameraZoom();control.attach(stream(track));
+  assert.equal(await control.request(3),false);assert.equal(control.state().actual,props.readback===false?null:1);
+  assert.match(control.state().message,/uygulamadı|kabul etmedi|doğrulanamadı/);assert.equal(control.state().busy,false)
+ }
+});
+test('requests serialize and changes completing on old track do not affect new stream',async()=>{
+ const releases=[];const slow=mockTrack({gate:()=>new Promise(r=>releases.push(r))});const control=new CastCameraZoom();
+ control.attach(stream(slow));const p1=control.request(2),p2=control.request(3);
+ await new Promise(r=>setImmediate(r));assert.equal(slow.calls.length,1);
+ releases.shift()();await p1;await new Promise(r=>setImmediate(r));assert.equal(slow.calls.length,2);assert.equal(slow.maxActive,1);
+ const fresh=mockTrack({actual:1});control.attach(stream(fresh));assert.equal(await control.request(4),true);
+ releases.shift()();assert.equal(await p2,false);assert.equal(control.state().actual,4);
+ fresh.end();assert.equal(control.state().range,null);assert.equal(control.state().hasCamera,false)
+});
