@@ -26,3 +26,19 @@ test('legacy helpers are loaded before entry scripts and by the worker',()=>{
  }
  const sw=readFileSync(new URL('../public/sw.js',import.meta.url),'utf8');assert.match(sw,/importScripts\('\/legacy-browser\.js\?v=\d+/);assert.match(sw,/SHELL=\['\/legacy-browser\.js\?v=\d+/)
 });
+test('all app JavaScript including the academy filter is parseable on Safari 15: no lookbehind syntax',()=>{
+ const fs=readFileSync(new URL('../public/academy.js',import.meta.url),'utf8');
+ assert.doesNotMatch(fs,/\(\?<([=!])/);
+ const home=readFileSync(new URL('../public/index.html',import.meta.url),'utf8');
+ assert.match(home,/href="\/camera\.html"/);
+ const camera=readFileSync(new URL('../public/camera.html',import.meta.url),'utf8');
+ const js=readFileSync(new URL('../public/camera-station.js',import.meta.url),'utf8');
+ assert.match(camera,/camera-station\.js\?v=\d+/);assert.doesNotMatch(camera,/app\.js|splash\.js/);
+ assert.match(js,/request\('session'\)/);assert.match(js,/request\('login',\{password:input.value\}\)/);
+ assert.match(js,/cameraOnly:true/);
+});
+test('service worker imports only classic scripts, not the ESM YouTube client',()=>{
+ const sw=readFileSync(new URL('../public/sw.js',import.meta.url),'utf8');
+ assert.match(sw,/^importScripts\('\/legacy-browser\.js\?v=\d+','\/notice-badge\.js\?v=\d+'\);/);
+ assert.match(sw,/SHELL=.*?'\/camera\.html'/);
+});

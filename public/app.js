@@ -1,29 +1,29 @@
-import {youtubeVideoID} from './cast-tools.js?v=158';
-import {broadcastStudioView} from './broadcast-studio.js?v=158';
+import {youtubeVideoID} from './cast-tools.js?v=159';
+import {broadcastStudioView} from './broadcast-studio.js?v=159';
 import {loadPhotoSource,editPhoto,encodeEditedPhoto,photoDisplayFit} from './photo-editor.js';
-import {createInstallTracker,installConsentCard,installStatsView} from './install-stats.js?v=158';
+import {createInstallTracker,installConsentCard,installStatsView} from './install-stats.js?v=159';
 const installTracker=createInstallTracker();
-import {createStorefront} from './storefront.js?v=158';
-import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=158';
-import {clubInboxView,adminInboxView} from './club-inbox.js?v=158';
-import {mediaStudioView} from './media-studio.js?v=158';
-import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=158';
-import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=158';
-import {academyView} from './academy.js?v=158';
-import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=158';
-import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=158';
-import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=158';
-import {clubMemoryView,memoryModerationView} from './club-memory.js?v=158';
-import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=158';
-import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=158';
-import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=158';
-import {magazineCard,magazinePagesField} from './magazine-reader.js?v=158';
-import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=158';
-import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=158';
-import './notice-badge.js?v=158';
-import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=158';
-import {crestFor,canonicalTeamKey} from './team-crests.js?v=158';
-import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=158';
+import {createStorefront} from './storefront.js?v=159';
+import {kayaiView,kayaiMemoryAdmin} from './kayai.js?v=159';
+import {clubInboxView,adminInboxView} from './club-inbox.js?v=159';
+import {mediaStudioView} from './media-studio.js?v=159';
+import {instrumentSponsorCard,sponsorAnalyticsView} from './sponsor-centre.js?v=159';
+import {awayTravelView,awayTravelAdmin} from './away-travel.js?v=159';
+import {academyView} from './academy.js?v=159';
+import {calendarFixtures,shareMatchCalendar} from './match-calendar.js?v=159';
+import {renderSmartMatchday,selectMatchdayMatch} from './smart-matchday.js?v=159';
+import {readWeatherForecast,weatherForecastField} from './weather-forecast.js?v=159';
+import {clubMemoryView,memoryModerationView} from './club-memory.js?v=159';
+import {communityPanel,adminCommunityPanel,parseStamp} from './fan-community.js?v=159';
+import {rosterProfiles,upgradeLegacyRoster,playerProfileSource} from './player-profiles.js?v=159';
+import {officialMatchRows,officialLeagueRows,officialFixtureLabel,officialStandingsLabel,ASKF_STANDINGS_URL,ASKF_FIXTURES_URL,formatOfficialTime} from './official-scores-ui.js?v=159';
+import {magazineCard,magazinePagesField} from './magazine-reader.js?v=159';
+import {EVENT_LABELS,phaseOf,permits,minuteValue,clockText,clockMinute,elapsedSeconds,recordedCards} from './live-operator.js?v=159';
+import {newsMedia,matchMedia,archiveMedia} from './club-media.js?v=159';
+import './notice-badge.js?v=159';
+import {defaultAppearance,safeAppearance,sanitizeAppearance,BANNER_TARGETS,contrastText} from './appearance.js?v=159';
+import {crestFor,canonicalTeamKey} from './team-crests.js?v=159';
+import {mergeFixtures,featuredMatch,activeWindow,matchHash,eventRows} from './match-core.js?v=159';
 const incomingNotice=new URLSearchParams(location.search).get('notice');if(incomingNotice){const safe=/^[a-zA-Z0-9-]{1,128}$/.test(incomingNotice)&&incomingNotice!=='latest'?'/'+incomingNotice:'';history.replaceState(null,'','/#notifications'+safe);}
 async function straightenTff(image){
  if(!window.cv?.Mat){await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://docs.opencv.org/4.10.0/opencv.js';s.onload=resolve;s.onerror=reject;document.head.append(s)});if(window.cv?.then)window.cv=await window.cv;else if(!window.cv?.Mat)await new Promise((resolve,reject)=>{const start=Date.now();const timer=setInterval(()=>{if(window.cv?.Mat){clearInterval(timer);resolve()}else if(Date.now()-start>20000){clearInterval(timer);reject(Error('Belge düzeltme motoru yüklenemedi'))}},100)})}
@@ -125,7 +125,7 @@ function grid(rows,renderRow,cls='grid'){return rows.length?E('div',cls,rows.map
 const initialMatches=[{"id":"fixture-2026-1","competition":"Manisa 1. Amatör Lig · 1. Hafta","date":"2026-10-24T15:00","home":"Kayalıoğluspor","away":"Turgutalp Gençlikspor","homeScore":3,"awayScore":0,"venue":"Kayalıoğlu Sahası","status":"finished","minute":"","lineup":"","substitutes":"","events":""},{"id":"fixture-2026-2","competition":"Manisa 1. Amatör Lig · 2. Hafta","date":"2026-10-31T14:00","home":"Gölmarmaraspor","away":"Kayalıoğluspor","homeScore":3,"awayScore":1,"venue":"","status":"finished","minute":"","lineup":"","substitutes":"","events":""},{"id":"fixture-2026-4","competition":"Manisa 1. Amatör Lig · 4. Hafta","date":"2026-11-15T14:00","home":"Kayalıoğluspor","away":"Karabulutspor","homeScore":3,"awayScore":0,"venue":"Kayalıoğlu Sahası","status":"finished","minute":"","lineup":"","substitutes":"","events":""},{"id":"fixture-2026-5","competition":"Manisa 1. Amatör Lig · 5. Hafta","date":"2026-11-21T14:00","home":"Karakurt Gençlikspor","away":"Kayalıoğluspor","homeScore":1,"awayScore":2,"venue":"","status":"finished","minute":"","lineup":"","substitutes":"","events":""},{"id":"fixture-2026-6","competition":"Manisa 1. Amatör Lig · 6. Hafta","date":"2026-11-28T14:00","home":"Kayalıoğluspor","away":"Akhisar 1922 Spor","homeScore":0,"awayScore":4,"venue":"Kayalıoğlu Sahası","status":"finished","minute":"","lineup":"","substitutes":"","events":""},{"id":"fixture-2026-7","competition":"Manisa 1. Amatör Lig · 7. Hafta","date":"2026-12-06T14:00","home":"Kırkağaç Altay","away":"Kayalıoğluspor","homeScore":2,"awayScore":4,"venue":"Gördes","status":"finished","minute":"","lineup":"","substitutes":"","events":""},{"id":"fixture-2026-8","competition":"Manisa 1. Amatör Lig · 8. Hafta","date":"2026-12-13T12:00","home":"Turgutalp Gençlikspor","away":"Kayalıoğluspor","homeScore":0,"awayScore":1,"venue":"Soma Atatürk","status":"finished","minute":"","lineup":"","substitutes":"","events":""},{"id":"fixture-2026-9","competition":"Manisa 1. Amatör Lig · 9. Hafta","date":"2026-12-19T14:00","home":"Kayalıoğluspor","away":"Gölmarmaraspor","homeScore":4,"awayScore":0,"venue":"Kayalıoğlu Sahası","status":"finished","minute":"","lineup":"","substitutes":"","events":""},{"id":"fixture-2026-11","competition":"Manisa 1. Amatör Lig · 11. Hafta","date":"2027-01-10T13:00","home":"Karabulutspor","away":"Kayalıoğluspor","homeScore":null,"awayScore":null,"venue":"Kovalık","status":"scheduled","minute":"Planlanan tarih","lineup":"","substitutes":"","events":""},{"id":"fixture-2026-12","competition":"Manisa 1. Amatör Lig · 12. Hafta","date":"2027-01-17T14:00","home":"Kayalıoğluspor","away":"Karakurt Gençlikspor","homeScore":null,"awayScore":null,"venue":"Kayalıoğlu Sahası","status":"scheduled","minute":"Planlanan tarih","lineup":"","substitutes":"","events":""},{"id":"fixture-2026-13","competition":"Manisa 1. Amatör Lig · 13. Hafta","date":"2027-01-23T14:00","home":"Akhisar 1922 Spor","away":"Kayalıoğluspor","homeScore":null,"awayScore":null,"venue":"","status":"scheduled","minute":"Planlanan tarih","lineup":"","substitutes":"","events":""},{"id":"fixture-2026-14","competition":"Manisa 1. Amatör Lig · 14. Hafta","date":"2027-01-30T14:00","home":"Kayalıoğluspor","away":"Kırkağaç Altay","homeScore":null,"awayScore":null,"venue":"Kayalıoğlu Sahası","status":"scheduled","minute":"Planlanan tarih","lineup":"","substitutes":"","events":""}];
 let liveFeed={available:false,rows:[]};
 let feedChecked=0;
-async function refreshLive(){if(Date.now()-feedChecked<120000)return;feedChecked=Date.now();try{const r=await fetch('/api/live',{cache:'default',signal:AbortSignal.timeout(11000)});const j=await r.json();if(r.ok&&j.official&&Array.isArray(j.official.standings)&&Array.isArray(j.official.fixtureRows)){liveFeed=j;return}}catch{}liveFeed={...liveFeed,available:false,official:liveFeed.official?{...liveFeed.official,standingsAvailable:false,fixturesAvailable:false,available:false}:undefined}}
+async function refreshLive(){if(Date.now()-feedChecked<120000)return;feedChecked=Date.now();try{const r=await fetch('/api/live',{cache:'default',signal:AbortSignal.timeout(11000)});const j=await r.json();if(r.ok&&j.official&&Array.isArray(j.official.standings)&&Array.isArray(j.official.fixtureRows)){liveFeed={...j,rows:Array.isArray(j.rows)?j.rows:[]};return}}catch{}liveFeed={...liveFeed,available:false,official:liveFeed.official?{...liveFeed.official,standingsAvailable:false,fixturesAvailable:false,available:false}:undefined}}
 
 const archivedTurgutalpLineup="1 Mustafa Çakıcı\n3 Emrecan Alkan\n5 Yunus Emre Güngör\n7 Fırat Aydan\n8 Hamitcan Duman\n9 Osman Çakır\n10 Haktan Morgül\n15 Halil Akman\n16 Emre Aydoğan\n20 Erol Bican\n21 Rasim Akaslan",archivedTurgutalpSubs="2 Servet Can Hasırcı\n4 Süleyman Kazak\n6 Mert Ayber\n11 Mehmet Koray Uslu\n12 Nurittin Efe Dengiz\n13 Batuhan Berke Aksu\n14 Furkan Okka\n17 Ege Naymancı\n18 Burak Küçükyaşar\n19 Muhammed Tanışman";
 function publicMatches(){return officialMatchRows(mergeFixtures(data.matches,initialMatches,liveFeed.rows),liveFeed.official).map(m=>{if(m.date.slice(0,10)==='2026-12-13'&&/turgutalp/i.test(m.home))return {...m,lineup:m.lineup||archivedTurgutalpLineup,substitutes:m.substitutes||archivedTurgutalpSubs};return m})}

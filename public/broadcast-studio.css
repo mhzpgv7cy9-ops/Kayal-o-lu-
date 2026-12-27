@@ -277,3 +277,8 @@ dialog.cast-reji-dialog .cast-room-input:focus{outline:2px solid #ffcd27;outline
 .cast-device-row>button:nth-child(2),.cast-device-row>button:nth-child(3),.cast-device-row>button:nth-child(4){grid-column:span 2}
 .cast-device-row input[type=range]{grid-column:span 2;height:24px;min-height:0}
 .cast-device-row>span{grid-column:span 1;align-self:center}
+/* Safari 15/16 grid treats canvas intrinsic height differently. Use a simple
+   flexible column in a capture station: picture above controls, never behind. */
+.cast-desk-full.broadcast-fullscreen.cast-camera-role>.broadcast-monitor{display:flex;flex-direction:column;align-items:stretch;min-height:0;gap:3px;overflow:hidden}
+.cast-desk-full.broadcast-fullscreen.cast-camera-role>.broadcast-monitor>.broadcast-canvas{display:block;flex:1 1 0%;height:0;min-height:0;max-height:100%;width:100%;object-fit:contain;aspect-ratio:auto}
+.cast-desk-full.broadcast-fullscreen.cast-camera-role>.broadcast-monitor>:not(.broadcast-canvas){flex:0 0 auto;min-height:0}

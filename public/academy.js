@@ -5,7 +5,7 @@ export const ACADEMY_LIMITS=Object.freeze({title:120,ageGroup:100,coach:120,sche
 const ALLOWED_KEYS=Object.keys(ACADEMY_LIMITS);
 const REQUIRED_KEYS=['title','body'];
 const ID=/^[a-zA-Z0-9-]{1,80}$/;
-const CONTACT=/(?:https?:\/\/|www\.|mailto:|(?:^|\s)@[\p{L}\p{N}_.-]{2,}|[\p{L}\p{N}_.%+-]+@[\p{L}\p{N}.-]+\.[\p{L}]{2,}|(?<!\d)(?:\+?\d[\s().-]*){9,}(?!\d))/iu;
+const CONTACT=/(?:https?:\/\/|www\.|mailto:|(?:^|\s)@[\p{L}\p{N}_.-]{2,}|[\p{L}\p{N}_.%+-]+@[\p{L}\p{N}.-]+\.[\p{L}]{2,}|(?:^|[^\d])(?:\+?\d[\s().-]*){9,}(?!\d))/iu;
 function contactText(value){
  // Preserve scheduled training date/time text. Strip common calendar/time formats only when
  // testing for a contact/identification number, not when storing or displaying the source.

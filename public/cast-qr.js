@@ -1,6 +1,6 @@
 // Local-only QR pairing. Neither live camera pixels nor pairing codes are sent
 // to a QR service; only the existing room verification uses the detected code.
-import {qrDecoder,qrGenerator} from './vendor/cast-qr-vendor.min.js?v=158';
+import {qrDecoder,qrGenerator} from './vendor/cast-qr-vendor.min.js?v=159';
 const CODE=/^[a-f0-9]{32}$/i;
 const MAX_BYTES=25*1024*1024;
 const MAX_EDGE=2300;
