@@ -1,4 +1,5 @@
 import {createCastRoomService,CastRoomError} from '../lib/cast-room.js';
+import {validateCastSponsor,CAST_SPONSOR_TTL} from '../lib/cast-sponsor.js';
 import {validateReceipt,validOrderRef,RECEIPT_TTL} from '../lib/store-receipt.js';
 import {initializeStore,orderLines,CATALOG_VERSION} from '../public/store-core.js';
 import {sanitizeAppearance} from '../public/appearance.js';
@@ -47,7 +48,7 @@ export default async function handler(req,res){
   if(req.method==='GET'&&action==='image'){
    const id=req.query?.id;if(typeof id!=='string'||!/^[a-f0-9]{64}$/.test(id)||!configured())return send(404,{error:'Görsel bulunamadı.'});
    const raw=await redis('GET','kayaliogluspor:image:'+id);if(!raw)return send(404,{error:'Görsel bulunamadı.'});
-   const {type,base64}=JSON.parse(raw);res.setHeader('Content-Type',type);res.setHeader('Cache-Control','public, max-age=31536000, immutable');return res.status(200).send(Buffer.from(base64,'base64'))
+   const {type,base64,temporary}=JSON.parse(raw);res.setHeader('Content-Type',type);res.setHeader('Cache-Control',temporary?'public, max-age=300':'public, max-age=31536000, immutable');return res.status(200).send(Buffer.from(base64,'base64'))
   }
   if(req.method==='GET'&&action===''){if(req.query?.public==='1')res.setHeader('Cache-Control','public, max-age=0, s-maxage=5, stale-while-revalidate=5');return configured()?send(200,{data:await current(),configured:authConfigured()}):send(200,{data:blank(),configured:false})}
   if(req.method==='POST'&&(action==='order'||action==='orderCheckout')){
@@ -81,6 +82,14 @@ export default async function handler(req,res){
    const t=randomBytes(32).toString('hex');await redis('SET',tokenKey(t),'1','EX',28800);await redis('DEL',rate);setCookie(res,t,28800);return send(200,{authenticated:true})
   }
   const t=cookie(req);if(!t||!await redis('GET',tokenKey(t)))return send(401,{error:'Oturum açmalısın.'});
+  if(action==='castSponsorUpload'){
+   let image;try{image=validateCastSponsor(req.body)}catch(e){return send(400,{error:e.message})}
+   const rate='ks:cast:sponsor-rate:'+hash(t),n=await redis('EVAL',"local n=redis.call('INCR',KEYS[1]); if n==1 then redis.call('EXPIRE',KEYS[1],3600) end; return n",1,rate);
+   if(n>20)return send(429,{error:'Saatlik yayın görseli yükleme sınırı doldu.'});
+   const id=randomBytes(32).toString('hex');
+   await redis('SET','kayaliogluspor:image:'+id,JSON.stringify({...image,temporary:true}),'EX',CAST_SPONSOR_TTL);
+   return send(200,{id,expiresAt:Date.now()+CAST_SPONSOR_TTL*1000});
+  }
   if(['castCreate','castUpdate','castClose'].includes(action)){
    res.setHeader('Cache-Control','private, no-store');res.setHeader('Referrer-Policy','no-referrer');
    const owner=hash(t);
