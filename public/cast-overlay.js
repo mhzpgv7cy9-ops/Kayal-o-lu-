@@ -1,8 +1,8 @@
-import {sameFixture,mergeFixtures} from './match-core.js?v=149';
-import {officialMatchRows} from './official-scores-ui.js?v=149';
-import {canonicalTeamKey,crestFor} from './team-crests.js?v=149';
-import {teamShort,safeKitColor,kitTextColor} from './cast-match.js?v=149';
-import {broadcastScore} from './broadcast-studio.js?v=149';
+import {sameFixture,mergeFixtures} from './match-core.js?v=150';
+import {officialMatchRows} from './official-scores-ui.js?v=150';
+import {canonicalTeamKey,crestFor} from './team-crests.js?v=150';
+import {teamShort,safeKitColor,kitTextColor} from './cast-match.js?v=150';
+import {broadcastScore} from './broadcast-studio.js?v=150';
 export function selectCastMatch(saved,feed,params){
  const rows=officialMatchRows(mergeFixtures(saved||[],[],feed?.rows||[]),feed?.official);
  const id=params.get('match')||'';
@@ -32,6 +32,9 @@ export function remoteDisplay(state,now=Date.now(),lostAt=0){
 export function imageURL(value,origin){if(typeof value!=='string'||!value.trim())return '';try{const u=new URL(value,origin);return u.origin===origin&&/^https?:$/.test(u.protocol)&&!u.username&&!u.password?u.href:''}catch{return ''}}
 export function teamCrestURL(name,explicit,origin){return imageURL(explicit,origin)||imageURL(crestFor(name),origin)}
 export function sponsorOnly(state,origin){return state?.showSponsor?imageURL(state.sponsorImage,origin):''}
+// The browser source may feed a third-party platform: do not transmit commercial
+// clips or full-screen ad cards. Sponsor integrations remain small and static.
+export function outputScene(value){return ['camera','ready','lineup','half','end'].includes(value)?value:'camera'}
 
 if(typeof document!=='undefined'&&document.getElementById('stage')){
  const q=new URLSearchParams(location.search),room=remoteRoom(location.hash),$=id=>document.getElementById(id);
@@ -56,19 +59,17 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
  }
  function paintRemote(){
   const v=remoteDisplay(state,Date.now(),lostAt);if(!v){hideAll();return}
-  const m=state.match,requested=state.scene||'camera',sponsorURL=sponsorOnly(state,location.origin),sponsorScene=requested==='sponsor'&&setImage($('sceneSponsor'),sponsorURL),scene=requested==='sponsor'&&!sponsorScene?'camera':requested,titles={ready:'BİRAZDAN',lineup:'İLK 11',half:'DEVRE ARASI',end:'MAÇ SONU'};
-  $('scene').hidden=!sponsorScene&&!titles[scene];$('scene').classList.toggle('sponsor-only',!!sponsorScene);$('sceneClubLogo').hidden=!!sponsorScene;$('sceneTitle').hidden=!!sponsorScene;$('sceneTeams').hidden=!!sponsorScene;$('sceneTitle').textContent=sponsorScene?'':titles[scene]||'';$('sceneTeams').textContent=sponsorScene?'':m?m.home+' – '+m.away:'';
-  $('sceneLineup').hidden=!!sponsorScene;
-  if(!sponsorScene)$('sceneSponsor').hidden=true;
+  const m=state.match,scene=outputScene(state.scene),sponsorURL=sponsorOnly(state,location.origin),titles={ready:'BİRAZDAN',lineup:'İLK 11',half:'DEVRE ARASI',end:'MAÇ SONU'};
+  $('scene').hidden=!titles[scene];$('sceneTitle').textContent=titles[scene]||'';$('sceneTeams').textContent=m?m.home+' – '+m.away:'';
   $('sceneLineup').replaceChildren();
   if(scene==='lineup'){const list=String(m?.lineup||'').split('\n').filter(Boolean).slice(0,22);for(let i=0;i<list.length;i+=11){const p=document.createElement('p');p.textContent=list.slice(i,i+11).join('\n');$('sceneLineup').append(p)}}
   
-  paintScore(v,m,state.homeColor,state.awayColor,v.stale,state.homeCrest,state.awayCrest);$('points').style.backgroundColor=state.graphic==='light'?'#f5f5f5':'#3d174f';$('points').style.color=state.graphic==='light'?'#222':'#fff';$('score').hidden=!state.score||!m||!!sponsorScene;
-  $('tv').hidden=!state.showLogo||!!sponsorScene;
+  paintScore(v,m,state.homeColor,state.awayColor,v.stale,state.homeCrest,state.awayCrest);$('points').style.backgroundColor=state.graphic==='light'?'#f5f5f5':'#3d174f';$('points').style.color=state.graphic==='light'?'#222':'#fff';$('score').hidden=!state.score||!m;
+  $('tv').hidden=!state.showLogo;
   const text=v.goal||v.event;$('event').hidden=!text||scene!=='camera';
   $('eventTitle').textContent=v.goal?'GOL!  '+v.score:'MAÇ OLAYI';$('eventText').textContent=v.goal?(text.replace(/^GOL[! ]*·\s*/i,'')+' • '+(state.goalSide==='home'?m?.home||'':m?.away||'')):text;
   $('lowerThird').hidden=!state.lowerThird||scene!=='camera';$('lowerThird').textContent=state.lowerThird||'';
-  $('sponsor').hidden=scene!=='camera'||!setImage($('sponsorLogo'),sponsorURL);
+  const sponsorVisible=!lostAt&&scene==='camera'&&setImage($('sponsorLogo'),sponsorURL);$('sponsor').hidden=!sponsorVisible;if(sponsorVisible)$('tv').hidden=false;$('tv').classList.toggle('sponsor-visible',sponsorVisible);
  }
  async function updateRemote(){
   if(busy)return;busy=true;

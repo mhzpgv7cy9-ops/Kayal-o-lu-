@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {remoteRoom,shortTeam,kitColor,readableKitText,remoteClock,remoteDisplay,teamCrestURL,sponsorOnly,imageURL} from '../public/cast-overlay.js';
+import {remoteRoom,shortTeam,kitColor,readableKitText,remoteClock,remoteDisplay,teamCrestURL,sponsorOnly,imageURL,outputScene} from '../public/cast-overlay.js';
 const room='0123456789abcdef0123456789abcdef';
 test('remote viewer accepts high entropy room fragment only',()=>{
  assert.equal(remoteRoom('#room='+room),room);assert.equal(remoteRoom('#room=<bad>'),'');assert.equal(remoteRoom('#room=1234'),'');
@@ -34,4 +34,9 @@ test('sponsor is image only and requires a same-origin logo',()=>{
  assert.equal(sponsorOnly({showSponsor:false,sponsorImage:'/media/logo.png'},origin),'');
  assert.equal(sponsorOnly({showSponsor:true,sponsorImage:'https://external.test/logo.png'},origin),'');
  assert.equal(sponsorOnly({showSponsor:true,sponsorImage:'/api/club?action=image&id=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'},origin),origin+'/api/club?action=image&id=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa');
+});
+
+test('public OBS output keeps an integrated static logo; advertiser scenes and videos fall back to live camera',()=>{
+ for(const value of ['sponsor','video','ad','commercial','unknown',null])assert.equal(outputScene(value),'camera');
+ for(const value of ['ready','lineup','half','end','camera'])assert.equal(outputScene(value),value);
 });

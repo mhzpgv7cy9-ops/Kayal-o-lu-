@@ -2,7 +2,7 @@ import test from 'node:test';import assert from 'node:assert/strict';import {rea
 test('score only reflects actual match; null is not a fabricated zero',()=>{assert.equal(broadcastScore({home:'Karabulut',away:'Kayalıoğlu',status:'scheduled',homeScore:null,awayScore:null}).score,'–  :  –');assert.equal(broadcastScore({home:'A',away:'B',status:'live',homeScore:1,awayScore:0,minute:'75'}).score,'1  :  0');assert.equal(broadcastScore({status:'finished'}).time,'MAÇ SONU')});
 test('camera requested only with device-appropriate 720p/1080p and tracks stop',()=>{assert.equal(localCameraConstraints().video.width.ideal,1280);assert.equal(localCameraConstraints('1080').video.width.ideal,1920);let stopped=0;stopMedia({getTracks:()=>[{stop(){stopped++}},{stop(){stopped++}}]});assert.equal(stopped,2)});
 test('video canvas draws score and test indicator; no fake stream or invented lineup',()=>{const outputs=[];const ctx={save(){},restore(){},scale(){},fillRect(){},fillText(v){outputs.push(v)},drawImage(){}};drawBroadcastFrame({width:1280,height:720,getContext:()=>ctx},{scene:'lineup',match:{home:'A',away:'B',status:'scheduled'}});assert.ok(outputs.includes('DENEME • YAYIN YOK'));assert.ok(outputs.includes('Onaylı ilk 11 henüz girilmedi'));assert.ok(outputs.includes('–  :  –'))});
-test('UI is admin gated and local camera; shell caches studio, microphone permission same origin only',()=>{const get=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');assert.match(get('public/app.js'),/if\(editGroup==='broadcast'\).*broadcastStudioView/);assert.match(get('public/sw.js'),/broadcast-studio\.js\?v=149/);assert.match(get('vercel.json'),/microphone=\(self\)/);assert.doesNotMatch(get('public/broadcast-studio.js'),/MediaRecorder|RTMPConnection/)});
+test('UI is admin gated and local camera; shell caches studio, microphone permission same origin only',()=>{const get=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');assert.match(get('public/app.js'),/if\(editGroup==='broadcast'\).*broadcastStudioView/);assert.match(get('public/sw.js'),/broadcast-studio\.js\?v=150/);assert.match(get('vercel.json'),/microphone=\(self\)/);assert.doesNotMatch(get('public/broadcast-studio.js'),/MediaRecorder|RTMPConnection/)});
 test('only mobile studio auto-opens in landscape, portrait-lock fallback and manual exit persist',async()=>{
  const {studioLayout}=await import('../public/broadcast-studio.js');
  let state=studioLayout({}, {type:'enter',phone:true,landscape:false});
@@ -22,9 +22,24 @@ test('full live workspace retains all controls; portrait preference and orientat
  assert.match(css,/broadcast-fullscreen>\.broadcast-settings-panel\{[^}]*display:grid/);
  assert.doesNotMatch(css,/broadcast-fullscreen>\.broadcast-settings-panel\{[^}]*display:none/);
  assert.match(js,/monitor\.append\(canvas,cameraActions,sceneBar\)/);
- assert.match(js,/panel\.append\(board,roomPanel,privacyPanel,msg,grid,sponsorPanel,settings,clips,destination/);
+ assert.match(js,/panel\.append\(board,roomPanel,privacyPanel,msg,grid,sponsorPanel,adPanel,settings,clips,destination/);
  assert.match(js,/screenOrientation\.lock\('landscape'\)/);
  assert.match(js,/active=false;releaseOrientation\(\);closeCamera\(\)/);
  assert.equal(JSON.parse(get('public/manifest.webmanifest')).orientation,'portrait-primary');
  assert.match(get('public/style.css'),/body:not\(\.broadcast-fullscreen-active\) main\{max-width:520px/);
+});
+test('local ad frames retain a transparent TV logo, a distinct label and rehearsal watermark',()=>{
+ const images=[],outputs=[];const ctx={globalAlpha:1,save(){},restore(){},scale(){},fillRect(){},fillText(v){outputs.push(v)},drawImage(img){images.push([img,this.globalAlpha])}};const logo={width:100,height:100},sponsor={width:300,height:100};
+ drawBroadcastFrame({width:1280,height:720,getContext:()=>ctx},{adMode:'media',logo,sponsor});
+ assert.ok(outputs.includes('REKLAM'));assert.ok(outputs.includes('DENEME • YAYIN YOK'));assert.ok(images.some(([i,a])=>i===logo&&a===.45));assert.ok(images.some(([i])=>i===sponsor));
+ assert.ok(!outputs.some(v=>v.includes('–  :  –')));
+});
+test('ad videos stay local, are bounded and cannot be included in remote graphics',()=>{
+ const js=readFileSync(new URL('../public/broadcast-studio.js',import.meta.url),'utf8');
+ assert.match(js,/adFiles\.length>=5\|\|file\.size>50_000_000/);
+ assert.match(js,/URL\.createObjectURL\(file\)/);
+ assert.match(js,/async function beginAd\(\)\{if\(role!=='local'\)/);
+ assert.match(js,/adMode:role==='local'\?adMode:''/);
+ const snapshot=js.slice(js.indexOf('function snapshot()'),js.indexOf('function signature('));
+ assert.doesNotMatch(snapshot,/adVideo|adFiles|adMode|blob:/);
 });

@@ -90,3 +90,6 @@ body.broadcast-fullscreen-active{overflow:hidden;overscroll-behavior:none}
 .cast-sponsor-thumbs img{display:block;width:100%;height:100%;object-fit:contain}
 .cast-sponsor-thumbs .cast-sponsor-selected{border:2px solid #edc521;background:#ffffff14}
 .broadcast-fullscreen .cast-privacy-choices button,.broadcast-fullscreen .cast-sponsor-panel button{font-size:11px;padding:4px;min-height:39px}
+
+.cast-media-card{display:grid;gap:4px;min-width:0}.cast-media-card>button:last-child{font-size:.75rem;min-height:32px;padding:4px;color:inherit}.cast-ad-panel{display:grid;gap:8px}.cast-ad-panel select{width:100%;min-height:44px}.cast-ad-panel button{min-height:44px}.cast-ad-panel video{pointer-events:none}
+.cast-sponsor-thumbs .cast-media-card>button:last-child{height:32px;min-height:32px}
