@@ -1,4 +1,4 @@
-import {DASH_FORMAT,openCastAudio,loadCastEncoder,createCastLiveEncoder} from './cast-live-encoder.js?v=160';
+import {DASH_FORMAT,openCastAudio,loadCastEncoder,createCastLiveEncoder} from './cast-live-encoder.js?v=162';
 const make=(doc,tag,text)=>{const e=doc.createElement(tag);if(text!=null)e.textContent=text;return e};
 const pause=ms=>new Promise(r=>setTimeout(r,ms));
 const CLUB_CHANNEL='UC5hDAWoPiNP-qc9fmiwo7CA';

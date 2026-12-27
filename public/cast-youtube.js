@@ -1,4 +1,4 @@
-import {createCastLiveControl} from './cast-live-control.js?v=160';
+import {createCastLiveControl} from './cast-live-control.js?v=162';
 // Google chooses and authenticates the YouTube channel. The app never asks for
 // a Google password, stores an OAuth token, or sends a stream key to a room.
 const STUDIO='https://studio.youtube.com/';
@@ -23,7 +23,7 @@ export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=glob
  const connect=btn('Google ile YouTube hesabına bağlan',()=>void start());
  const reload=btn('Bağlantıyı yenile',()=>void refresh(true));
  const disconnect=btn('Bağlantıyı kaldır',()=>void clearConnection());
- const authLink=link('Google hesabında izin ver', '#');authLink.hidden=true;
+ const authLink=link('Google izin ekranına git', '#');authLink.target='_self';authLink.hidden=true;
  const studio=link('YouTube Studio’yu aç',STUDIO);
  const permissions=link('Google izinlerini yönet',GOOGLE_PERMISSIONS);const dataPolicy=link('YouTube veri ve gizlilik bildirimi',origin+'/youtube-privacy.html');
  const channel=make(doc,'p','broadcast-note','');const streamRow=make(doc,'div','broadcast-grid');streamRow.hidden=true;
@@ -83,17 +83,17 @@ export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=glob
  async function start(){
   if(busy||!configured||disposed)return;
   clearSecret();authLink.hidden=true;
-  // Open only after the explicit Google button click. Never navigate the live
-  // studio itself; a blocked popup instead presents an exact official link.
-  let popup;try{popup=windowRef?.open?.('about:blank','_blank');if(popup)popup.opener=null}catch{}
-  const gen=++generation;busyState(true);
+  // Use the current top-level browser tab. Installed PWA and Safari can
+  // block popups or open them in a different cookie context.
+  const gen=++generation;busyState(true);setStatus('Google izin ekranı hazırlanıyor…');
   try{
    const data=await request('start'),href=castYouTubeAuthUrl(data.authorizationUrl);
-   if(disposed||gen!==generation||!href){try{popup?.close()}catch{}if(!href)throw Error('Google yetkilendirme adresi geçersiz.');return}
+   if(disposed||gen!==generation)return;
+   if(!href)throw Error('Google yetkilendirme adresi geçersiz.');
    authLink.href=href;authLink.hidden=false;
-   try{if(popup&&!popup.closed)popup.location.replace(href)}catch{}
-   setStatus('Google hesabınızı seçin ve izin verin. İşlem bitince bu stüdyoya dönüp bağlantıyı yenileyin.');
-  }catch(e){try{popup?.close()}catch{}if(gen===generation&&!disposed)setStatus(e.message||'Google bağlantısı açılamadı.')}
+   setStatus('Google izin ekranına gidiliyor. Açılmazsa aşağıdaki Google izin ekranına git bağlantısına basın.');
+   try{windowRef.location.assign(href)}catch{setStatus('Google izin ekranına git bağlantısına basın.')}
+  }catch(e){if(gen===generation&&!disposed)setStatus(e.message||'Google bağlantısı açılamadı.')}
   finally{if(gen===generation&&!disposed)busyState(false)}
  }
  async function clearConnection(){

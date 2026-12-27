@@ -1,14 +1,14 @@
-import {createCastYouTubeControl} from './cast-youtube.js?v=160';
-import {createCastZoomControl} from './cast-zoom.js?v=160';
-import {drawCastQr,scanCastQrFrame,castPairingTarget,castPairingPayload} from './cast-qr.js?v=160';
-import {createCastMultiPeer} from './cast-peer.js?v=160';
-import {createCastReplay} from './cast-replay.js?v=160';
-import {CAST_CAMERA_SLOTS,cameraSlot,selectProgramCamera,sourceReady,drawCleanCamera} from './cast-program.js?v=160';
-import {readEsamePhoto,normalizeKnownEsame} from './cast-lineup-ocr.js?v=160';
-import {castOverlayURL,makeLocalClip,youtubeVideoID} from './cast-tools.js?v=160';
-import {FootballBroadcastControl} from './broadcast-control.js?v=160';
-import {PRIVACY_OPTIONS,privacyMode,safeCastCrest,prepareCastSponsor} from './cast-media.js?v=160';
-import {CAST_EVENTS,safeKitColor,kitTextColor,teamShort,clubSide,parseRoster,playerName,rosterForMatch,substituteRoster,roomCode} from './cast-match.js?v=160';
+import {createCastYouTubeControl} from './cast-youtube.js?v=162';
+import {createCastZoomControl} from './cast-zoom.js?v=162';
+import {drawCastQr,scanCastQrFrame,castPairingTarget,castPairingPayload} from './cast-qr.js?v=162';
+import {createCastMultiPeer} from './cast-peer.js?v=162';
+import {createCastReplay} from './cast-replay.js?v=162';
+import {CAST_CAMERA_SLOTS,cameraSlot,selectProgramCamera,sourceReady,drawCleanCamera} from './cast-program.js?v=162';
+import {readEsamePhoto,normalizeKnownEsame} from './cast-lineup-ocr.js?v=162';
+import {castOverlayURL,makeLocalClip,youtubeVideoID} from './cast-tools.js?v=162';
+import {FootballBroadcastControl} from './broadcast-control.js?v=162';
+import {PRIVACY_OPTIONS,privacyMode,safeCastCrest,prepareCastSponsor} from './cast-media.js?v=162';
+import {CAST_EVENTS,safeKitColor,kitTextColor,teamShort,clubSide,parseRoster,playerName,rosterForMatch,substituteRoster,roomCode} from './cast-match.js?v=162';
 // Program preview and authenticated cameras; explicit YouTube control encodes the composed program.
 export function broadcastScore(match,now=Date.now()){
  const score=v=>v===null||v===undefined||v===''?'–':Number.isInteger(Number(v))&&Number(v)>=0?String(v):'–';
@@ -172,7 +172,7 @@ export function broadcastStudioView({document:doc=globalThis.document,matches=[]
  function programWindowOpen(){return !!(detachedWindow&&!detachedWindow.closed)}
  function syncDetachedMonitor(){if(!programWindowOpen())return;if(detachedNote){const st=replay.status();detachedNote.textContent=st.mode==='replay'?'PROGRAM · POZİSYON TEKRARI':role==='director'&&selectedCamera?'PROGRAM · KAMERA '+selectedCamera:'PROGRAM · Kamera bekleniyor'}}
  function closeDetachedMonitor(){const win=detachedWindow;try{if(win&&!win.closed&&detachedAnimation)win.cancelAnimationFrame(detachedAnimation)}catch{}detachedAnimation=0;detachedWindow=detachedVideo=detachedNote=null;try{if(win&&!win.closed)win.close()}catch{}}
- function openDetachedMonitor(){if(programWindowOpen()){detachedWindow.focus();return}if(role!=='director'){msg.textContent='Bağımsız program penceresi önce reji odası oluşturulduğunda kullanılabilir.';return}try{const win=doc.defaultView?.open('', '_blank','popup,width=960,height=600');if(!win)throw Error('Tarayıcı ayrı pencereyi engelledi. Reji görüntüsü çalışmaya devam eder.');detachedWindow=win;win.addEventListener('pagehide',()=>{if(detachedWindow===win){detachedWindow=detachedVideo=detachedNote=null;detachedAnimation=0;if(doc.hidden&&active)visibility()}},{once:true});const d=win.document;d.title='KayalıCast • Program monitörü';const stylesheet=d.createElement('link');stylesheet.rel='stylesheet';stylesheet.href=new URL('/broadcast-monitor-window.css?v=160',origin).href;d.head.append(stylesheet);const wrapper=d.createElement('main');wrapper.className='cast-independent-monitor';detachedNote=d.createElement('div');detachedNote.className='cast-independent-monitor__status';detachedVideo=d.createElement('canvas');detachedVideo.className='cast-independent-monitor__video';detachedVideo.width=canvas.width;detachedVideo.height=canvas.height;wrapper.append(detachedNote,detachedVideo);d.body.replaceChildren(wrapper);const mirror=()=>{if(!active||!programWindowOpen())return;if(doc.hidden)renderProgramFrame(performance.now());if(detachedVideo.width!==canvas.width||detachedVideo.height!==canvas.height){detachedVideo.width=canvas.width;detachedVideo.height=canvas.height}detachedVideo.getContext('2d')?.drawImage(canvas,0,0);syncDetachedMonitor();detachedAnimation=win.requestAnimationFrame(mirror)};detachedAnimation=win.requestAnimationFrame(mirror);syncDetachedMonitor();win.focus()}catch(e){msg.textContent=e.message||'Ayrı görüntü penceresi bu cihazda desteklenmiyor.';closeDetachedMonitor()}}
+ function openDetachedMonitor(){if(programWindowOpen()){detachedWindow.focus();return}if(role!=='director'){msg.textContent='Bağımsız program penceresi önce reji odası oluşturulduğunda kullanılabilir.';return}try{const win=doc.defaultView?.open('', '_blank','popup,width=960,height=600');if(!win)throw Error('Tarayıcı ayrı pencereyi engelledi. Reji görüntüsü çalışmaya devam eder.');detachedWindow=win;win.addEventListener('pagehide',()=>{if(detachedWindow===win){detachedWindow=detachedVideo=detachedNote=null;detachedAnimation=0;if(doc.hidden&&active)visibility()}},{once:true});const d=win.document;d.title='KayalıCast • Program monitörü';const stylesheet=d.createElement('link');stylesheet.rel='stylesheet';stylesheet.href=new URL('/broadcast-monitor-window.css?v=162',origin).href;d.head.append(stylesheet);const wrapper=d.createElement('main');wrapper.className='cast-independent-monitor';detachedNote=d.createElement('div');detachedNote.className='cast-independent-monitor__status';detachedVideo=d.createElement('canvas');detachedVideo.className='cast-independent-monitor__video';detachedVideo.width=canvas.width;detachedVideo.height=canvas.height;wrapper.append(detachedNote,detachedVideo);d.body.replaceChildren(wrapper);const mirror=()=>{if(!active||!programWindowOpen())return;if(doc.hidden)renderProgramFrame(performance.now());if(detachedVideo.width!==canvas.width||detachedVideo.height!==canvas.height){detachedVideo.width=canvas.width;detachedVideo.height=canvas.height}detachedVideo.getContext('2d')?.drawImage(canvas,0,0);syncDetachedMonitor();detachedAnimation=win.requestAnimationFrame(mirror)};detachedAnimation=win.requestAnimationFrame(mirror);syncDetachedMonitor();win.focus()}catch(e){msg.textContent=e.message||'Ayrı görüntü penceresi bu cihazda desteklenmiyor.';closeDetachedMonitor()}}
  const toolbar=node(doc,'div','broadcast-fullscreen-toolbar');
  const cameraStatus=node(doc,'span','cast-camera-chip','KAMERA KAPALI');
  let roomMatch=null,room='',revision=0,role='local',youtubePrivacy='private',remoteState=null,remoteSeen=0,readTimer=null,publishTimer=null,writeBusy=false,publishPaused=false,retryAfter=0,lastSignature='',remoteOperation=0;
