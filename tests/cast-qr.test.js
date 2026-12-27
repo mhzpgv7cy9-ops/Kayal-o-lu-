@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {castPairingCode,castQrMatrix,drawCastQr,decodeCastQrPixels,scanCastQrPhoto} from '../public/cast-qr.js';
+import {castPairingCode,castQrMatrix,drawCastQr,decodeCastQrPixels,scanCastQrPhoto,scanCastQrFrame} from '../public/cast-qr.js';
 const code='0123456789abcdef0123456789abcdef',origin='https://kayaliogluspor.vercel.app',options={origin};
 test('pairing codes and exact-origin links only',()=>{
  assert.equal(castPairingCode(code.toUpperCase(),origin),code);
@@ -34,4 +34,12 @@ test('invalid, oversized and nonphoto input rejected without opening a photo',as
  await assert.rejects(scanCastQrPhoto(undefined,{origin}),/fotoğrafını seçin/);
  await assert.rejects(scanCastQrPhoto({size:26*1024*1024,type:'image/jpeg'},{origin}),/çok büyük/);
  await assert.rejects(scanCastQrPhoto({size:1024,type:'image/svg+xml'},{origin}),/fotoğraf seçin/);
+});
+
+test('live video frame is decoded directly and unready video is ignored',()=>{
+ const bits=drawPixels(null,castQrMatrix(code,options));
+ const video={videoWidth:bits.width,videoHeight:bits.height,readyState:2};let drawn=0;
+ const canvas={getContext(){return {drawImage(v){assert.equal(v,video);drawn++},getImageData(){return {data:bits.data}}}}};
+ assert.equal(scanCastQrFrame(video,canvas,options),code);assert.equal(drawn,1);
+ assert.equal(scanCastQrFrame({...video,readyState:1},canvas,options),'');assert.equal(drawn,1);
 });

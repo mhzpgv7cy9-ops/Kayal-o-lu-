@@ -107,8 +107,10 @@ dialog.cast-reji-dialog .cast-room-input:focus{outline:2px solid #ffcd27;outline
 .cast-room-output{font:700 16px ui-monospace,monospace;background:#242630;padding:12px;border:1px solid #555;border-radius:9px;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
 .cast-room-entry button{min-height:44px}
 
-.cast-room-qr{display:block;width:min(100%,256px);height:auto;aspect-ratio:1;margin:0 auto;background:white;border-radius:8px;image-rendering:pixelated}
+.cast-room-qr{display:block;width:min(100%,320px);height:auto;aspect-ratio:1;margin:0 auto;background:white;border-radius:8px;image-rendering:pixelated}
 .cast-peer-status{font-size:13px;line-height:1.35;color:var(--muted);margin:0}
 .broadcast-fullscreen-toolbar .cast-camera-chip:nth-child(3){min-width:0;max-width:125px;overflow:hidden;text-overflow:ellipsis}
 
 @media(max-width:750px),(max-height:500px){.broadcast-fullscreen-toolbar .cast-peer-chip{display:none}}
+
+.cast-qr-preview{display:block;width:100%;max-height:240px;aspect-ratio:4/3;object-fit:contain;background:#111;border-radius:10px;margin:0 auto}.cast-qr-preview[hidden],.cast-room-qr[hidden]{display:none!important}

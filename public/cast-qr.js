@@ -1,6 +1,5 @@
-// Local-only QR pairing. Photos, capability codes and pixels are NEVER sent to a
-// QR service or external server; only the existing room connection uses the
-// returned capability when its caller explicitly connects.
+// Local-only QR pairing. Neither live camera pixels nor pairing codes are sent
+// to a QR service; only the existing room verification uses the detected code.
 import {qrDecoder,qrGenerator} from './vendor/cast-qr-vendor.min.js?v=153';
 const CODE=/^[a-f0-9]{32}$/i;
 const MAX_BYTES=25*1024*1024;
@@ -78,4 +77,18 @@ export async function scanCastQrPhoto(file,{origin=getOrigin(),doc=globalThis.do
   }
   throw trError('Geçerli yayın QR kodu bulunamadı. Yakından, ışığı yansıtmadan tekrar çekin veya oda kodunu girin.');
  }finally{decoded.close();if(canvas){canvas.width=1;canvas.height=1}}
+}
+
+// Scan actual video frames locally; scale wide frames but retain enough detail for distant codes.
+export function scanCastQrFrame(video,canvas,{origin=getOrigin(),maxEdge=1280}={}){
+ const w=video?.videoWidth,h=video?.videoHeight;
+ if(!w||!h||video.readyState<2||!canvas)return '';
+ const ratio=Math.min(1,Math.min(MAX_EDGE,maxEdge)/Math.max(w,h));
+ const width=Math.max(1,Math.round(w*ratio)),height=Math.max(1,Math.round(h*ratio));
+ if(canvas.width!==width)canvas.width=width;
+ if(canvas.height!==height)canvas.height=height;
+ const ctx=canvas.getContext('2d',{willReadFrequently:true});
+ if(!ctx)return '';
+ ctx.drawImage(video,0,0,width,height);
+ return decodeCastQrPixels(ctx.getImageData(0,0,width,height).data,width,height,{origin});
 }
