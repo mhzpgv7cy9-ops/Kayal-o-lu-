@@ -89,7 +89,7 @@ test('unsupported configuration returns explicit status and no auth URL; phishin
  const m=mock(),handler=createCastYouTubeHandler({env:{},redis:m.redis,fetchImpl:m.fetchImpl});
  let result;const res={setHeader(){},status(n){this.code=n;return this},json(v){result=v;return this}};
  await handler({method:'POST',query:{action:'status'},headers:{host:domain,origin,cookie:'ks_session='+admin}},res);
- assert.deepEqual(result,{configured:false,connected:false});
+ assert.equal(res.code,422);assert.equal(result.configured,false);assert.equal(result.connected,false);assert.match(result.error,/GOOGLE_YOUTUBE_CLIENT_ID eksik/);
  assert.equal(castYouTubeAuthUrl('https://evil.invalid/o/oauth2/v2/auth'),'');assert.equal(castYouTubeAuthUrl('https://accounts.google.com/other'),'')
 });
 
@@ -127,3 +127,5 @@ test('prepare failure deletes only freshly created verified non-live resources',
  assert.deepEqual(deleted,['broadcast-owned','dash-owned']);
  assert.equal((await m.invoke('status')).data.activeDash,null);
 });
+
+test('invalid OAuth values are diagnosed only to admins without including secret values',async()=>{const m=mock(),bad='not-a-client-id-exposed-test',handler=createCastYouTubeHandler({env:{...env,GOOGLE_YOUTUBE_CLIENT_ID:bad},redis:m.redis,fetchImpl:m.fetchImpl});let result;const res={setHeader(){},status(n){this.code=n;return this},json(v){result=v;return this}};await handler({method:'POST',query:{action:'status'},headers:{host:domain,origin,cookie:'ks_session='+admin}},res);assert.equal(res.code,422);assert.match(result.error,/GOOGLE_YOUTUBE_CLIENT_ID biçimi hatalı/);assert.doesNotMatch(JSON.stringify(result),new RegExp(bad));await handler({method:'POST',query:{action:'status'},headers:{host:domain,origin,cookie:''}},res);assert.equal(res.code,401);assert.doesNotMatch(JSON.stringify(result),/GOOGLE_YOUTUBE_CLIENT_ID/)});

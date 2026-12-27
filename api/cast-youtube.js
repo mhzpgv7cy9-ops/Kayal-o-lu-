@@ -19,9 +19,20 @@ const cookie=(req,name)=>String(req.headers?.cookie||'').match(new RegExp('(?:^|
 const flowCookie=(res,value,max)=>res.setHeader('Set-Cookie','ks_youtube_flow='+value+'; Path=/api/cast-youtube; HttpOnly; Secure; SameSite=Lax; Max-Age='+max);
 const text=x=>typeof x==='string'?x.replace(/[\u0000-\u001f\u007f]/g,'').slice(0,160):'';
 class YtError extends Error{constructor(status,message){super(message);this.status=status}}
+function configFields(env){
+ const client=String(env.GOOGLE_YOUTUBE_CLIENT_ID||'').trim(),secret=String(env.GOOGLE_YOUTUBE_CLIENT_SECRET||'').trim(),redirect=String(env.GOOGLE_YOUTUBE_REDIRECT_URI||'').trim();
+ const issues=[];
+ if(!client)issues.push('GOOGLE_YOUTUBE_CLIENT_ID eksik.');
+ else if(!/^\d+-[A-Za-z0-9_-]+\.apps\.googleusercontent\.com$/.test(client))issues.push('GOOGLE_YOUTUBE_CLIENT_ID biçimi hatalı. Google Clients ekranından .apps.googleusercontent.com ile biten tam Client ID’yi kopyalayın.');
+ if(!secret)issues.push('GOOGLE_YOUTUBE_CLIENT_SECRET eksik.');
+ else if(secret.length<12||/\s/.test(secret))issues.push('GOOGLE_YOUTUBE_CLIENT_SECRET biçimi hatalı. Google’ın Client Secret değerini yeniden kopyalayın.');
+ if(!redirect)issues.push('GOOGLE_YOUTUBE_REDIRECT_URI eksik.');
+ else {try{const u=new URL(redirect);if(u.href!=='https://kayaliogluspor.vercel.app/api/cast-youtube'||u.username||u.password)throw Error('redirect')}catch{issues.push('GOOGLE_YOUTUBE_REDIRECT_URI biçimi hatalı. Tam /api/cast-youtube yönlendirme adresini girin.')}}
+ return {client,secret,redirect,issues};
+}
 function config(env){
- const client=env.GOOGLE_YOUTUBE_CLIENT_ID||'',secret=env.GOOGLE_YOUTUBE_CLIENT_SECRET||'',redirect=env.GOOGLE_YOUTUBE_REDIRECT_URI||'';
- if(!/^\d+-[A-Za-z0-9_-]+\.apps\.googleusercontent\.com$/.test(client)||!secret||secret.length<12)return null;
+ const {client,secret,redirect,issues}=configFields(env);
+ if(issues.length)return null;
  try{const u=new URL(redirect);if(u.protocol!=='https:'||u.username||u.password||u.search||u.hash||u.pathname!=='/api/cast-youtube'||u.port)return null;return {client,secret,redirect:u.href,origin:u.origin,host:u.host}}
  catch{return null}
 }
@@ -300,7 +311,7 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
     return send(res,200,{connected:false,configured:!!cfg})
    }
    if(action==='status'){
-    if(!cfg)return send(res,200,{configured:false,connected:false});
+    if(!cfg){const {issues}=configFields(env);return send(res,422,{configured:false,connected:false,error:issues.join(' ')+' Düzeltip Production için yeniden dağıtın.'});}
 
     const id=await redis('GET',dashActive(owner));let activeDash=null;
     if(typeof id==='string'&&HEX.test(id)){try{const r=await dashRecord(owner,cfg,id);activeDash={sessionId:id,broadcastId:r.broadcastId,privacy:r.privacy,status:r.phase}}catch{}}
