@@ -1,4 +1,4 @@
-import {createCastLiveControl} from './cast-live-control.js?v=162';
+import {createCastLiveControl} from './cast-live-control.js?v=167';
 // Google chooses and authenticates the YouTube channel. The app never asks for
 // a Google password, stores an OAuth token, or sends a stream key to a room.
 const STUDIO='https://studio.youtube.com/';
@@ -39,7 +39,7 @@ export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=glob
  secretActions.append(reveal,copyFallback,dismiss);secretBox.append(secretLabel,secretActions,make(doc,'p','broadcast-note','Anahtar 30 saniye sonra bu ekrandan silinir. Paylaşmayın; yalnızca kodlayıcınıza yapıştırın.'));
  streamRow.append(selectLabel,keyButton);
  root.append(title,status,note,dataPolicy,actions,authLink,channel,help,streamRow,address,secretBox,studio,permissions);
- const direct=getProgramCanvas?createCastLiveControl(doc,{request,getProgramCanvas,getProgramAudioTrack,isProgramReady,getPrivacy,windowRef,onLiveStatus:p=>{onLiveStatus(p);Promise.resolve().then(()=>{if(!disposed)updateButtons()})}}):null;
+ const direct=getProgramCanvas?createCastLiveControl(doc,{request,getProgramCanvas,getProgramAudioTrack,isProgramReady,getPrivacy,windowRef,onLiveStatus:(p,detail)=>{onLiveStatus(p,detail);Promise.resolve().then(()=>{if(!disposed)updateButtons()})}}):null;
  if(direct)root.insertBefore(direct.element,streamRow);
  let connected=false,configured=false,busy=false,generation=0,streamLoaded=false,clearTimer=null,disposed=false;
  function clearSecret(){clearTimeout(clearTimer);clearTimer=null;secret.value='';secret.type='password';secretBox.hidden=true;address.textContent='';address.hidden=true}

@@ -37,7 +37,7 @@ export async function createCastLiveEncoder({doc=globalThis.document,media,audio
   let last;for(let i=0;i<3;i++){try{return await upload(body)}catch(e){last=e;if(e?.permanent||stopped&&!closed)throw e;await delay(100*(2**i))}}throw last||Error('YouTube medya aktarımı başarısız.');
  }
  function enqueue(fn){if(stopped||failed)return;if(++pending>4){pending--;fail(Error('Yayın yükleme hızı yetersiz; medya kuyruğu doldu.'));return}queue=queue.then(async()=>{if(!failed)await fn()}).catch(e=>fail(e)).finally(()=>pending--)}
- async function manifest(number){const start=Math.max(1,number-3);await send({kind:'init',base64:encodeBase64(init)});await send({kind:'manifest',startNumber:start,availabilityStartTime:new Date(initialWall+(start-1)*2000).toISOString()});lastManifest=now()}
+ async function manifest(number){const start=Math.max(1,number-3);await send({kind:'manifest',initialization:encodeBase64(init),startNumber:start,availabilityStartTime:new Date(initialWall+(start-1)*2000).toISOString()});lastManifest=now()}
  const format=new media.WebMOutputFormat({appendOnly:true,minimumClusterDuration:1.8,
   onEbmlHeader(data){header=new Uint8Array(data)},
   onSegmentHeader(data){if(!header){fail(Error('WebM başlığı eksik.'));return}init=joinBytes(header,new Uint8Array(data));if(init.length>75_000)fail(Error('Yayın başlığı izin verilen boyutu aşıyor.'))},

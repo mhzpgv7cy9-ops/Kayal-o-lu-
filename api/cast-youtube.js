@@ -156,7 +156,8 @@ function dashManifest(r,b,stamp){
  if(!Number.isSafeInteger(start)||start<1||start>20000||!Number.isFinite(time.getTime())||time.getTime()<r.createdAt-60000||time.getTime()>stamp+10000)throw new YtError(400,'DASH zaman bilgisi geçersiz.');
  const relative=x=>{const u=new URL(x);return (u.pathname+u.search).replace(/&/g,'&amp;').replace(/"/g,'&quot;')};
  const initURL=dashURL(r.base,'init.'+r.ext),mediaURL=dashURL(r.base,'mediaPLACEHOLDER.'+r.ext).replace('PLACEHOLDER','$Number$');
- return Buffer.from('<?xml version="1.0" encoding="UTF-8"?><MPD xmlns="urn:mpeg:dash:schema:mpd:2011" type="dynamic" profiles="urn:mpeg:dash:profile:isoff-live:2011" minimumUpdatePeriod="PT30S" minBufferTime="PT12S" availabilityStartTime="'+time.toISOString()+'"><Period start="PT0S" id="1"><AdaptationSet mimeType="video/'+r.ext+'" codecs="'+r.codecs+'"><ContentComponent contentType="video" id="1"/><ContentComponent contentType="audio" id="2"/><SegmentTemplate timescale="1000" duration="2000" startNumber="'+start+'" initialization="'+relative(initURL)+'" media="'+relative(mediaURL)+'"/><Representation id="1" width="'+r.width+'" height="'+r.height+'" bandwidth="1600000" frameRate="'+r.frameRate+'"><SubRepresentation contentComponent="1"/><SubRepresentation contentComponent="2"/></Representation></AdaptationSet></Period></MPD>');
+ const initValue=b.initialization==null?relative(initURL):'data:video/'+r.ext+';base64,'+dashPayload(b.initialization,75000).toString('base64');
+ return Buffer.from('<?xml version="1.0" encoding="UTF-8"?><MPD xmlns="urn:mpeg:dash:schema:mpd:2011" type="dynamic" profiles="urn:mpeg:dash:profile:isoff-live:2011" minimumUpdatePeriod="PT30S" minBufferTime="PT12S" availabilityStartTime="'+time.toISOString()+'"><Period start="PT0S" id="1"><AdaptationSet mimeType="video/'+r.ext+'" codecs="'+r.codecs+'"><ContentComponent contentType="video" id="1"/><ContentComponent contentType="audio" id="2"/><SegmentTemplate timescale="1000" duration="2000" startNumber="'+start+'" initialization="'+initValue+'" media="'+relative(mediaURL)+'"/><Representation id="1" width="'+r.width+'" height="'+r.height+'" bandwidth="2100000" frameRate="'+r.frameRate+'"><SubRepresentation contentComponent="1"/><SubRepresentation contentComponent="2"/></Representation></AdaptationSet></Period></MPD>');
 }
 function ytPost(fetchImpl,access,resource,params,body){
  const u=new URL(resource,YT);for(const [k,v] of Object.entries(params))u.searchParams.set(k,v);
@@ -206,7 +207,9 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
   const stream=streams?.items?.find(x=>x.id===r.streamId),broadcast=broadcasts?.items?.find(x=>x.id===r.broadcastId);
   if(stream?.snippet?.channelId!==r.channelId||broadcast?.snippet?.channelId!==r.channelId||(!stopOnly&&broadcast?.status?.privacyStatus!==r.privacy)||broadcast?.contentDetails?.boundStreamId!==r.streamId)throw new YtError(409,'YouTube kanal, yayın bağlantısı veya görünürlüğü doğrulanamadı.');
   const streamStatus=text(stream.status?.streamStatus),lifecycleStatus=text(broadcast.status?.lifeCycleStatus),healthStatus=text(stream.status?.healthStatus?.status);
-  return {streamStatus,lifecycleStatus,healthStatus,canStart:streamStatus==='active'&&['ready','testing'].includes(lifecycleStatus),privacy:r.privacy,broadcastId:r.broadcastId};
+  const signalReady=streamStatus==='active'&&['good','ok'].includes(healthStatus);
+  const issues=(Array.isArray(stream.status?.healthStatus?.configurationIssues)?stream.status.healthStatus.configurationIssues:[]).filter(x=>typeof x?.type==='string'&&/^[A-Za-z][A-Za-z0-9_]{0,63}$/.test(x.type)).map(x=>x.type).slice(0,5);
+  return {streamStatus,lifecycleStatus,healthStatus,signalReady,issues,canStart:signalReady&&['ready','testing'].includes(lifecycleStatus),privacy:r.privacy,broadcastId:r.broadcastId};
  }
  async function safelyDeleteNew(access,channelId,broadcastId,streamId){
   // Only resources created by this prepare call, still owned by its channel
@@ -229,6 +232,7 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
     const row=rows?.items?.find(x=>x.id===streamId);
     if(row?.snippet?.channelId===channelId&&row?.contentDetails?.isReusable===false&&['created','ready','inactive'].includes(row.status?.streamStatus))await remove('liveStreams',streamId)
    }
+   return true;
   }catch{/* Fail closed; never delete an unverified resource or leak upstream details. */}
  }
  async function handleDash(owner,cfg,action,b){
@@ -267,7 +271,7 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
   const r=await dashRecord(owner,cfg,id);
   if(action==='dashUpload'){
    await rate(owner,'dash-upload',42,60);
-   if(!['prepared','live'].includes(r.phase)||!await redis('GET',tokenKey(owner)))throw new YtError(409,'Yayın artık medya kabul etmiyor.');
+   if(!['prepared','starting','live'].includes(r.phase)||!await redis('GET',tokenKey(owner)))throw new YtError(409,'Yayın artık medya kabul etmiyor.');
    let file,data;
    if(b.kind==='manifest'){file='dash.mpd';data=dashManifest(r,b,now())}
    else if(b.kind==='init'){file='init.'+r.ext;data=dashPayload(b.base64,100000)}
@@ -280,23 +284,24 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
   await rate(owner,action,action==='dashStatus'?12:8,60);
   const e=await recordFor(owner,cfg);if(!e?.record.channels.some(x=>x.id===r.channelId))throw new YtError(401,'YouTube hesabını yeniden bağlayın.');
   const access=e.record.access;
-  if(action==='dashStatus')return {...await health(access,r),sessionId:id,status:r.phase};
+  if(action==='dashStatus'){const h=await health(access,r);return {...h,sessionId:id,status:h.lifecycleStatus==='live'&&h.signalReady?'live':r.phase==='live'?'starting':r.phase}}
   const lock=dashKey(owner,id)+':lock',lease=randomBytes(16).toString('hex');
   if(!await redis('SET',lock,lease,'NX','EX',30))throw new YtError(409,'Yayın işlemi sürüyor; tekrar deneyin.');
   try{
    const current=await dashRecord(owner,cfg,id),h=await health(access,current,action==='dashStop');
    if(action==='dashStart'){
     if(b.confirm!==true)throw new YtError(400,'Yayını başlatma onayı gerekli.');
-    if(h.lifecycleStatus==='live'){current.phase='live';await saveDash(owner,cfg,id,current);return {...h,status:'live'};}
+    if(h.lifecycleStatus==='live'){current.phase=h.signalReady?'live':'starting';await saveDash(owner,cfg,id,current);return {...h,status:current.phase};}
+    if(h.lifecycleStatus==='liveStarting')return {...h,status:'starting'};
     if(!h.canStart||current.phase!=='prepared')throw new YtError(409,'YouTube akışı aktif ve yayın hazır olmalı.');
     const result=await ytPost(fetchImpl,access,'liveBroadcasts/transition',{part:'id,status',id:current.broadcastId,broadcastStatus:'live'});
     if(result?.id!==current.broadcastId||result?.status?.privacyStatus!==current.privacy)throw new YtError(409,'YouTube görünürlüğü doğrulanamadı.');
-    current.phase='live';await saveDash(owner,cfg,id,current);return {...h,lifecycleStatus:text(result.status.lifeCycleStatus),status:result.status.lifeCycleStatus==='live'?'live':'starting'};
+    current.phase=result.status.lifeCycleStatus==='live'&&h.signalReady?'live':'starting';await saveDash(owner,cfg,id,current);return {...h,lifecycleStatus:text(result.status.lifeCycleStatus),status:current.phase};
    }
    if(action==='dashStop'){
     current.phase='stopping';await saveDash(owner,cfg,id,current);
 
-    let life=h.lifecycleStatus;
+    let life=h.lifecycleStatus,draftRemaining=false;
     if(['liveStarting','testStarting','completeStarting'].includes(life)){
      return {...h,ok:false,status:'stopping',canStart:false,message:'YouTube geçişi sürüyor. Medya durduruldu; yeniden durum kontrolü ve durdurma gerekiyor.'}
     }
@@ -305,8 +310,11 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
      life=result?.status?.lifeCycleStatus;
      if(result?.id!==current.broadcastId||!['complete','completeStarting'].includes(life))throw new YtError(409,'YouTube yayını sonlandırmayı doğrulamadı.');
      if(life==='completeStarting')return {...h,lifecycleStatus:life,ok:false,status:'stopping',canStart:false,message:'YouTube yayını sonlandırıyor. Tekrar kontrol edin.'};
-    }else if(!['ready','created','complete'].includes(life))throw new YtError(409,'YouTube yayın durumunu kontrol edin.');
-    const result={ok:true,status:'stopped',lifecycleStatus:life,canStart:false,broadcastId:current.broadcastId,privacy:current.privacy,sessionId:id};
+    }else if(['ready','created'].includes(life)){
+     const cleared=await safelyDeleteNew(access,current.channelId,current.broadcastId,current.streamId);
+     if(cleared)life='cancelled';else draftRemaining=true;
+    }else if(life!=='complete')throw new YtError(409,'YouTube yayın durumunu kontrol edin.');
+    const result={ok:true,status:'stopped',lifecycleStatus:life,draftRemaining,canStart:false,broadcastId:current.broadcastId,privacy:current.privacy,sessionId:id};
     await redis('SET',dashStopped(owner,id),seal(cfg.secret,owner+id,result),'EX',3600);
     await redis('DEL',dashKey(owner,id));await unlock(dashActive(owner),id);return result;
    }

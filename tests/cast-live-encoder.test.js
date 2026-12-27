@@ -17,5 +17,5 @@ test('program output contains live graphics without false rehearsal watermark',(
 test('direct broadcast is restricted to club channel and explicit private-default action',()=>{
  const control=readFileSync(new URL('../public/cast-live-control.js',import.meta.url),'utf8'),studio=readFileSync(new URL('../public/broadcast-studio.js',import.meta.url),'utf8');
  assert.match(control,/UC5hDAWoPiNP-qc9fmiwo7CA/);assert.match(control,/option\(privacy,'private'/);assert.match(control,/isProgramReady\?\.\(\)/);assert.match(control,/state\.canStart&&segments>0/);assert.match(control,/state\.lifecycleStatus==='live'/);
- assert.match(studio,/getProgramCanvas:\(\)=>canvas/);assert.match(studio,/getProgramAudioTrack:/);assert.match(studio,/test:!\['buffering','starting','live'\]/);
+ assert.match(studio,/getProgramCanvas:\(\)=>\{if\(doc.hidden\)renderProgramFrame/);assert.match(studio,/getProgramAudioTrack:/);assert.match(studio,/test:!\['buffering','starting','live'\]/);
 });
