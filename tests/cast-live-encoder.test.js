@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {DASH_FORMAT,encodeBase64,joinBytes} from '../public/cast-live-encoder.js';
+import {DASH_FORMAT,encodeBase64,joinBytes,createCastUploadQueue} from '../public/cast-live-encoder.js';
 import {drawBroadcastFrame} from '../public/broadcast-studio.js';
 test('DASH client encodes bounded binary segments without corrupting bytes',()=>{
  const data=Uint8Array.from({length:1048576},(_,i)=>i%256);
@@ -19,3 +19,11 @@ test('direct broadcast is restricted to club channel and explicit private-defaul
  assert.match(control,/UC5hDAWoPiNP-qc9fmiwo7CA/);assert.match(control,/option\(privacy,'private'/);assert.match(control,/isProgramReady\?\.\(\)/);assert.match(control,/state\.canStart&&segments>0/);assert.match(control,/state\.lifecycleStatus==='live'/);
  assert.match(studio,/getProgramCanvas:\(\)=>\{if\(doc.hidden\)renderProgramFrame/);assert.match(studio,/getProgramAudioTrack:/);assert.match(studio,/test:!\['buffering','starting','live'\]/);
 });
+
+test('slow or failed uploads are parallel, bounded and skip old media without ending the broadcast',async()=>{
+ const wait=ms=>new Promise(r=>setTimeout(r,ms));let active=0,peak=0,warnings=0,fatal=0,accepted=[];
+ const queue=createCastUploadQueue({parallel:3,limit:4,send:async item=>{active++;peak=Math.max(peak,active);await wait(12);active--;if(item.number===2)throw Object.assign(Error('slow'),{status:502});return {upstreamStatus:200}},onSegment:it=>accepted.push(it.number),onWarning:()=>warnings++,onFatal:()=>fatal++});
+ for(let i=1;i<=20;i++)queue.push({number:i,bytes:Uint8Array.of(i)});
+ await wait(100);assert.equal(peak,3);assert.ok(queue.state.dropped>0);assert.ok(accepted.includes(20));assert.ok(warnings>0);assert.equal(fatal,0);await queue.close()
+});
+test('fatal authorization failure closes the bounded queue once',async()=>{const wait=ms=>new Promise(r=>setTimeout(r,ms));let fatal=0;const q=createCastUploadQueue({send:async()=>{throw Object.assign(Error('expired'),{status:410,permanent:true})},onFatal:()=>fatal++});q.push({number:1,bytes:Uint8Array.of(1)});await wait(30);assert.equal(fatal,1);await q.close()});

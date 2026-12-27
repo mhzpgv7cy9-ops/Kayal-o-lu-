@@ -2,7 +2,7 @@
 // director's controls. Audio is routed from the selected, consenting camera,
 // with silence during replay, or when there is no authorised microphone.
 // Media is sent via bounded HTTPS requests; no persistent server process.
-const WIDTH=1280,HEIGHT=720,FPS=30,MAX_MEDIA=2_900_000;
+const WIDTH=1280,HEIGHT=720,FPS=30,MAX_MEDIA=2_900_000,VIDEO_BITRATE=1_200_000;
 export const DASH_FORMAT={container:'webm',width:WIDTH,height:HEIGHT,frameRate:FPS,codecs:'vp8,opus'};
 export function encodeBase64(bytes){
  let string='';for(let i=0;i<bytes.length;i+=16384)string+=String.fromCharCode(...bytes.subarray(i,i+16384));return btoa(string);
@@ -25,33 +25,68 @@ export function openCastAudio(doc=globalThis.document){
 export async function loadCastEncoder(){
  if(!globalThis.VideoEncoder||!globalThis.AudioEncoder||!globalThis.MediaStreamTrack||!globalThis.HTMLCanvasElement?.prototype?.captureStream)throw Error('Doğrudan YouTube yayını için güncel masaüstü Chrome kullanın. iPhone 7 ek kamera olarak çalışabilir.');
  const media=await import('./vendor/cast/mediabunny.mjs');
- if(!await media.canEncodeVideo('vp8',{width:WIDTH,height:HEIGHT,bitrate:2_000_000})||!await media.canEncodeAudio('opus',{numberOfChannels:2,sampleRate:48000,bitrate:96_000}))throw Error('Bu cihaz VP8/Opus yayın kodlamasını desteklemiyor. Güncel Chrome ile tekrar deneyin.');
+ if(!await media.canEncodeVideo('vp8',{width:WIDTH,height:HEIGHT,bitrate:VIDEO_BITRATE})||!await media.canEncodeAudio('opus',{numberOfChannels:2,sampleRate:48000,bitrate:96_000}))throw Error('Bu cihaz VP8/Opus yayın kodlamasını desteklemiyor. Güncel Chrome ile tekrar deneyin.');
  return media;
 }
-export async function createCastLiveEncoder({doc=globalThis.document,media,audio,getCanvas,getAudioTrack,upload,onSegment=()=>{},onError=()=>{},now=Date.now}){
+// DASH supports overlapping HTTP PUTs. Keep the stream near real time even
+// when a slow request stalls: bounded queue, recent segments first, no unbounded RAM.
+export function createCastUploadQueue({send,onSegment=()=>{},onWarning=()=>{},onFatal=()=>{},now=Date.now,limit=10,parallel=3}){
+ let waiting=[],running=new Set(),closed=false,dropped=0,lastWarning=0,failed=false;
+ const warn=(message)=>{if(now()-lastWarning>=3000||!lastWarning){lastWarning=now();onWarning({message,dropped,queued:waiting.length,active:running.size})}};
+ function pump(){
+  if(closed||failed)return;
+  while(running.size<parallel&&waiting.length){
+   const item=waiting.shift();
+   // Long-delayed segments no longer help live viewers. Drop a stale unsent segment
+   // instead of failing the entire broadcast; fresh closed GOPs remain decodable.
+   if(now()-item.created>20000){dropped++;warn('Aktarım yavaşladı; güncel görüntü korunuyor.');continue}
+   let job;job=Promise.resolve().then(()=>send(item)).then(result=>{if(!closed)onSegment({number:item.number,bytes:item.bytes.length,timestamp:item.timestamp,upstreamStatus:result?.upstreamStatus,dropped,queued:waiting.length})}).catch(e=>{
+    if(closed)return;
+    if(e?.permanent&&![409,429].includes(e.status)){failed=true;waiting=[];onFatal(e);return}
+    dropped++;warn('Aktarım gecikti; yayın yeni görüntülerle devam ediyor.');
+   }).finally(()=>{running.delete(job);pump()});
+   running.add(job)
+  }
+ }
+ return {push(item){if(closed||failed)return;while(waiting.length>=limit){waiting.shift();dropped++;warn('Aktarım kuyruğu doldu; en güncel görüntüyle devam ediliyor.')}waiting.push({...item,created:now()});pump()},
+  get state(){return {queued:waiting.length,active:running.size,dropped}},
+  async close(){closed=true;waiting=[];await Promise.race([Promise.allSettled([...running]),delay(4000)])}
+ }
+}
+export async function createCastLiveEncoder({doc=globalThis.document,media,audio,getCanvas,getAudioTrack,upload,onSegment=()=>{},onWarning=()=>{},onError=()=>{},now=Date.now}){
  const target=doc.createElement('canvas');target.width=WIDTH;target.height=HEIGHT;
  const ctx=target.getContext('2d',{alpha:false});if(!ctx)throw Error('Yayın görüntüsü hazırlanamadı.');
- const Quality=media.Quality;let stopped=false,failed=false,closed=false,timer=0,videoStream=null,out=null,header=null,init=null,seq=0,pending=0,lastManifest=0,queue=Promise.resolve(),initialWall=0;
+ const Quality=media.Quality;let stopped=false,failed=false,closed=false,timer=0,videoStream=null,out=null,header=null,init=null,seq=0,lastManifest=0,manifestPromise=null,initialWall=0;
  function fail(error){if(failed||stopped)return;failed=true;onError(error instanceof Error?error:Error(String(error)))}
  async function send(body){
-  let last;for(let i=0;i<3;i++){try{return await upload(body)}catch(e){last=e;if(e?.permanent||stopped&&!closed)throw e;await delay(100*(2**i))}}throw last||Error('YouTube medya aktarımı başarısız.');
+  let last;for(let i=0;i<3;i++){if(stopped)throw Object.assign(Error('Yayın durduruldu.'),{permanent:true});try{return await upload(body)}catch(e){last=e;if(e?.permanent||stopped)throw e;if(i<2)await delay(250*(2**i))}}throw last||Error('YouTube medya aktarımı başarısız.');
  }
- function enqueue(fn){if(stopped||failed)return;if(++pending>4){pending--;fail(Error('Yayın yükleme hızı yetersiz; medya kuyruğu doldu.'));return}queue=queue.then(async()=>{if(!failed)await fn()}).catch(e=>fail(e)).finally(()=>pending--)}
- async function manifest(number){const start=Math.max(1,number-3);await send({kind:'manifest',initialization:encodeBase64(init),startNumber:start,availabilityStartTime:new Date(initialWall+(start-1)*2000).toISOString()});lastManifest=now()}
+ function manifest(number,force=false){
+  if(manifestPromise)return manifestPromise;
+  if(!force&&lastManifest&&now()-lastManifest<30000)return Promise.resolve();
+  const start=Math.max(1,number-3);
+  manifestPromise=send({kind:'manifest',initialization:encodeBase64(init),startNumber:start,availabilityStartTime:new Date(initialWall+(start-1)*2000).toISOString()}).then(()=>{lastManifest=now()}).finally(()=>{manifestPromise=null});
+  return manifestPromise
+ }
+ const queue=createCastUploadQueue({now,onSegment,onWarning,onFatal:fail,send:async item=>{
+  await manifest(item.number);
+  const body={kind:'media',number:item.number,base64:encodeBase64(item.bytes)};
+  try{return await send(body)}catch(e){if(e?.status!==409)throw e;await manifest(item.number,true);return send(body)}
+ }});
  const format=new media.WebMOutputFormat({appendOnly:true,minimumClusterDuration:1.8,
   onEbmlHeader(data){header=new Uint8Array(data)},
   onSegmentHeader(data){if(!header){fail(Error('WebM başlığı eksik.'));return}init=joinBytes(header,new Uint8Array(data));if(init.length>75_000)fail(Error('Yayın başlığı izin verilen boyutu aşıyor.'))},
-  onCluster(data,_position,timestamp){if(!init){fail(Error('Yayın başlangıç dosyası eksik.'));return}const bytes=new Uint8Array(data);if(bytes.length>MAX_MEDIA){fail(Error('Yayın parçası çok büyük.'));return}const number=++seq;if(!initialWall)initialWall=now()-Math.round((timestamp||0)*1000)-2000;enqueue(async()=>{if(number===1||now()-lastManifest>30000)await manifest(number);const body={kind:'media',number,base64:encodeBase64(bytes)};let result;try{result=await send(body)}catch(e){if(e?.status!==409)throw e;await manifest(number);result=await send(body)}onSegment({number,bytes:bytes.length,timestamp,upstreamStatus:result?.upstreamStatus})})}
+  onCluster(data,_position,timestamp){if(!init){fail(Error('Yayın başlangıç dosyası eksik.'));return}const bytes=new Uint8Array(data);if(bytes.length>MAX_MEDIA){onWarning({message:'Bir görüntü parçası fazla büyük; güncel görüntüyle devam ediliyor.',dropped:1});return}const number=++seq;if(!initialWall)initialWall=now()-Math.round((timestamp||0)*1000)-2000;queue.push({number,bytes,timestamp})}
  });
  function frame(){if(stopped||failed)return;try{const source=getCanvas();if(!source?.width||!source?.height)throw Error('Program görüntüsü yok.');ctx.drawImage(source,0,0,WIDTH,HEIGHT);audio.select(getAudioTrack?.())}catch(e){fail(e)}}
  try{
   await audio.ready();frame();if(failed)throw Error('Program görüntüsü okunamadı.');
   videoStream=target.captureStream(FPS);const videoTrack=videoStream.getVideoTracks()[0],audioTrack=audio.destination.stream.getAudioTracks()[0];if(!videoTrack||!audioTrack)throw Error('Görüntü veya ses kanalı oluşturulamadı.');
   out=new media.Output({format,target:new media.NullTarget()});
-  const v=new media.MediaStreamVideoTrackSource(videoTrack,{codec:'vp8',quality:new Quality({bitrate:2_000_000}),keyFrameInterval:2,latencyMode:'realtime',hardwareAcceleration:'prefer-software'},{frameRate:FPS});
+  const v=new media.MediaStreamVideoTrackSource(videoTrack,{codec:'vp8',quality:new Quality({bitrate:VIDEO_BITRATE}),keyFrameInterval:2,latencyMode:'realtime',hardwareAcceleration:'prefer-software'},{frameRate:FPS});
   const a=new media.MediaStreamAudioTrackSource(audioTrack,{codec:'opus',quality:new Quality({bitrate:96_000})});
   v.errorPromise.catch(fail);a.errorPromise.catch(fail);out.addVideoTrack(v,{frameRate:FPS});out.addAudioTrack(a);
   await out.start();timer=setInterval(frame,1000/FPS);
  }catch(e){stopped=true;clearInterval(timer);try{await out?.cancel()}catch{}videoStream?.getTracks().forEach(t=>t.stop());await audio.close();throw e}
- return {async stop(){if(closed)return;closed=true;stopped=true;clearInterval(timer);try{await out.cancel()}catch{}videoStream.getTracks().forEach(t=>t.stop());await audio.close();await Promise.race([queue,delay(4000)])},get segments(){return seq}};
+ return {async stop(){if(closed)return;closed=true;stopped=true;clearInterval(timer);try{await out.cancel()}catch{}videoStream.getTracks().forEach(t=>t.stop());await audio.close();await queue.close()},get segments(){return seq}};
 }

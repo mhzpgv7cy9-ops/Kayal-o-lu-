@@ -1,4 +1,4 @@
-import {createCastYouTubeControl} from './cast-youtube.js?v=167';
+import {createCastYouTubeControl} from './cast-youtube.js?v=168';
 import {createCastZoomControl} from './cast-zoom.js?v=162';
 import {drawCastQr,scanCastQrFrame,castPairingTarget,castPairingPayload} from './cast-qr.js?v=162';
 import {createCastMultiPeer} from './cast-peer.js?v=162';
@@ -453,13 +453,13 @@ export function broadcastStudioView({document:doc=globalThis.document,matches=[]
  const grid=node(doc,'div','broadcast-grid');grid.append(label(doc,'Karşılaşma',select),label(doc,'Skor kaynağı',mode),label(doc,'Kamera kalitesi',quality),label(doc,'Yayın sahnesi',scene),label(doc,'Sponsor',sponsorSelect),score.l,logoToggle.l,sponsorToggle.l,sourceNote);
  const ytStatus=node(doc,'p','broadcast-status','');ytStatus.setAttribute('role','status');ytStatus.hidden=true;
  const ytStop=button(doc,'■ YouTube durdur',()=>void yt?.stopPublishing?.());ytStop.hidden=true;ytStop.setAttribute('aria-label','YouTube yayınını durdur');toolbar.insertBefore(ytStop,exit);let autoClosed=false;
- yt=cameraOnly?{element:node(doc,'div'),refresh:()=>{},dispose:()=>{},clearSecret:()=>{}}:createCastYouTubeControl(doc,{getProgramCanvas:()=>{if(doc.hidden)renderProgramFrame(performance.now());return canvas},getProgramAudioTrack:()=>{if(role==='camera'||replay.status().active||adMode)return null;if(role==='director'&&statesBySlot[selectedCamera]?.mic!==true)return null;return (role==='director'?directorVideos[selectedCamera]:video)?.srcObject?.getAudioTracks?.().find(t=>t.enabled&&t.readyState==='live')||null},isProgramReady:()=>active&&role!=='camera'&&sourceReady(currentVideo())&&!adMode,getPrivacy:()=>youtubePrivacy,onLiveStatus:(p,detail)=>{
+ yt=cameraOnly?{element:node(doc,'div'),refresh:()=>{},dispose:()=>{},clearSecret:()=>{}}:createCastYouTubeControl(doc,{getProgramCanvas:()=>{if(doc.hidden)renderProgramFrame(performance.now());return canvas},getProgramAudioTrack:()=>{if(role==='camera'||replay.status().active||adMode)return null;if(role==='director'&&statesBySlot[selectedCamera]?.mic!==true)return null;return (role==='director'?directorVideos[selectedCamera]:video)?.srcObject?.getAudioTracks?.().find(t=>t.enabled&&t.readyState==='live')||null},isProgramReady:()=>active&&role!=='camera'&&!adMode,getPrivacy:()=>youtubePrivacy,onLiveStatus:(p,detail)=>{
   const prior=livePhase;livePhase=p;root.classList.toggle('cast-youtube-onair',p==='live');
   if(ytTool)ytTool.textContent=p==='live'?'🔴 YouTube':p==='idle'?'YouTube':'YouTube •';
   ytStop.hidden=p==='idle';ytStop.disabled=p==='stopping';ytStatus.textContent=detail||'';
   ytStatus.title=detail||'';ytStatus.hidden=p==='idle'&&prior==='idle';msg.hidden=!ytStatus.hidden;
   if(p==='idle')autoClosed=false;
-  if(p==='live'&&!autoClosed){autoClosed=true;if(castDialogOpen(toolDialog)&&!toolsById.youtube?.shell.hidden)closeToolDialog()}
+  if((p==='preparing'||p==='live')&&!autoClosed){autoClosed=true;if(castDialogOpen(toolDialog)&&!toolsById.youtube?.shell.hidden)closeToolDialog()}
  }});ytTool=addTool('youtube','Google ile YouTube hesabı ve yayın',yt.element,'YouTube');
  addTool('setup','Maç / kamera ayarları',grid,'Ayar');addTool('connection','Reji görüntü bağlantısı',roomEntry,'Bağlantı');addTool('privacy','YouTube yayın görünürlüğü',privacyPanel,'Gizlilik');addTool('sponsor','Sponsor logoları',sponsorPanel,'Sponsor');addTool('ad','Reklam / video masası',adPanel,'Reklam');addTool('graphics','Grafik ve alt yazı',settings,'Grafik');addTool('clips','Klip ve kare',clips,'Kayıt');addTool('destination','OBS / yayın çıkışı',destination,'OBS');addTool('log','Maç olayları',log,'Olaylar');addTool('rosterHome','Ev sahibi esame ve kadro',teamUI.home.rosterEdit,'Ev kadro');addTool('rosterAway','Deplasman esame ve kadro',teamUI.away.rosterEdit,'Rakip kadro');
  const zoomDock=node(doc,'div','cast-zoom-dock');zoomDock.append(zoom.element);

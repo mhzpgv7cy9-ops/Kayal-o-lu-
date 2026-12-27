@@ -157,7 +157,7 @@ function dashManifest(r,b,stamp){
  const relative=x=>{const u=new URL(x);return (u.pathname+u.search).replace(/&/g,'&amp;').replace(/"/g,'&quot;')};
  const initURL=dashURL(r.base,'init.'+r.ext),mediaURL=dashURL(r.base,'mediaPLACEHOLDER.'+r.ext).replace('PLACEHOLDER','$Number$');
  const initValue=b.initialization==null?relative(initURL):'data:video/'+r.ext+';base64,'+dashPayload(b.initialization,75000).toString('base64');
- return Buffer.from('<?xml version="1.0" encoding="UTF-8"?><MPD xmlns="urn:mpeg:dash:schema:mpd:2011" type="dynamic" profiles="urn:mpeg:dash:profile:isoff-live:2011" minimumUpdatePeriod="PT30S" minBufferTime="PT12S" availabilityStartTime="'+time.toISOString()+'"><Period start="PT0S" id="1"><AdaptationSet mimeType="video/'+r.ext+'" codecs="'+r.codecs+'"><ContentComponent contentType="video" id="1"/><ContentComponent contentType="audio" id="2"/><SegmentTemplate timescale="1000" duration="2000" startNumber="'+start+'" initialization="'+initValue+'" media="'+relative(mediaURL)+'"/><Representation id="1" width="'+r.width+'" height="'+r.height+'" bandwidth="2100000" frameRate="'+r.frameRate+'"><SubRepresentation contentComponent="1"/><SubRepresentation contentComponent="2"/></Representation></AdaptationSet></Period></MPD>');
+ return Buffer.from('<?xml version="1.0" encoding="UTF-8"?><MPD xmlns="urn:mpeg:dash:schema:mpd:2011" type="dynamic" profiles="urn:mpeg:dash:profile:isoff-live:2011" minimumUpdatePeriod="PT30S" minBufferTime="PT12S" availabilityStartTime="'+time.toISOString()+'"><Period start="PT0S" id="1"><AdaptationSet mimeType="video/'+r.ext+'" codecs="'+r.codecs+'"><ContentComponent contentType="video" id="1"/><ContentComponent contentType="audio" id="2"/><SegmentTemplate timescale="1000" duration="2000" startNumber="'+start+'" initialization="'+initValue+'" media="'+relative(mediaURL)+'"/><Representation id="1" width="'+r.width+'" height="'+r.height+'" bandwidth="1300000" frameRate="'+r.frameRate+'"><SubRepresentation contentComponent="1"/><SubRepresentation contentComponent="2"/></Representation></AdaptationSet></Period></MPD>');
 }
 function ytPost(fetchImpl,access,resource,params,body){
  const u=new URL(resource,YT);for(const [k,v] of Object.entries(params))u.searchParams.set(k,v);
@@ -270,15 +270,15 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
   }
   const r=await dashRecord(owner,cfg,id);
   if(action==='dashUpload'){
-   await rate(owner,'dash-upload',42,60);
+   await rate(owner,'dash-upload',80,60);
    if(!['prepared','starting','live'].includes(r.phase)||!await redis('GET',tokenKey(owner)))throw new YtError(409,'Yayın artık medya kabul etmiyor.');
    let file,data;
    if(b.kind==='manifest'){file='dash.mpd';data=dashManifest(r,b,now())}
    else if(b.kind==='init'){file='init.'+r.ext;data=dashPayload(b.base64,100000)}
    else if(b.kind==='media'&&Number.isSafeInteger(b.number)&&b.number>=1&&b.number<=20000){file='media'+b.number+'.'+r.ext;data=dashPayload(b.base64,DASH_MAX_BYTES)}
    else throw new YtError(400,'Geçersiz DASH parçası.');
-   let response;try{response=await fetchImpl(dashURL(r.base,file),{method:'PUT',body:data,headers:{'Content-Type':file.endsWith('.mpd')?'application/dash+xml':'video/'+r.ext},redirect:'error',signal:AbortSignal.timeout(6500),cache:'no-store'})}catch{throw new YtError(502,'YouTube medya yüklemesi başarısız; parçayı yeniden deneyin.')}
-   if(![200,202].includes(response.status))throw new YtError(response.status===409?409:502,'YouTube medya yüklemesini kabul etmedi ('+response.status+').');
+   let response;try{response=await fetchImpl(dashURL(r.base,file),{method:'PUT',body:data,headers:{'Content-Type':file.endsWith('.mpd')?'application/dash+xml':'video/'+r.ext},redirect:'error',signal:AbortSignal.timeout(12000),cache:'no-store'})}catch{throw new YtError(502,'YouTube medya yüklemesi başarısız; parçayı yeniden deneyin.')}
+   if(![200,202].includes(response.status))throw new YtError(response.status===409?409:[401,403,404,410].includes(response.status)?410:502,'YouTube medya yüklemesini kabul etmedi ('+response.status+').');
    return {ok:true,upstreamStatus:response.status}
   }
   await rate(owner,action,action==='dashStatus'?12:8,60);
