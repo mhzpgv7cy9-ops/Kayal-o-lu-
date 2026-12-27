@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {remoteRoom,shortTeam,kitColor,readableKitText,remoteClock,remoteDisplay,teamCrestURL,sponsorOnly,imageURL,outputScene} from '../public/cast-overlay.js';
+import {remoteRoom,shortTeam,kitColor,readableKitText,remoteClock,remoteDisplay,teamCrestURL,sponsorOnly,imageURL,outputScene,clubGoalActive,lineupColumns} from '../public/cast-overlay.js';
 const room='0123456789abcdef0123456789abcdef';
 test('remote viewer accepts high entropy room fragment only',()=>{
  assert.equal(remoteRoom('#room='+room),room);assert.equal(remoteRoom('#room=<bad>'),'');assert.equal(remoteRoom('#room=1234'),'');
@@ -39,4 +39,28 @@ test('sponsor is image only and requires a same-origin logo',()=>{
 test('public OBS output keeps an integrated static logo; advertiser scenes and videos fall back to live camera',()=>{
  for(const value of ['sponsor','video','ad','commercial','unknown',null])assert.equal(outputScene(value),'camera');
  for(const value of ['ready','lineup','half','end','camera'])assert.equal(outputScene(value),value);
+});
+
+test('only confirmed Kayalıoğlu side goals celebrate; first five seconds, then ordinary scorer',()=>{
+ const match={home:'Kayalıoğlu Spor Kulübü',away:'Karabulutspor',homeScore:1,awayScore:0,status:'live'};
+ const s={match,goalSide:'home',goalText:'GOL · Fırat Aydan',eventUntil:107000};
+ assert.equal(clubGoalActive(s,100000),true);
+ assert.equal(clubGoalActive(s,104999),true);
+ assert.equal(clubGoalActive(s,105000),false);
+ assert.equal(remoteDisplay(s,106999).goal,s.goalText);
+ assert.equal(remoteDisplay(s,107000).goal,'');
+ assert.equal(clubGoalActive({...s,goalSide:'away'},100000),false);
+ assert.equal(clubGoalActive({...s,goalSide:'',eventText:'PENALTI',goalText:''},100000),false);
+ assert.equal(clubGoalActive({...s,goalText:''},100000),false);
+ assert.equal(clubGoalActive({...s,match:{home:'Karabulutspor',away:'Kayalıoğluspor'},goalSide:'away'},100000),true);
+ assert.equal(clubGoalActive({...s,match:{home:'Kayalıoğlu Akademi',away:'Karabulutspor'}},100000),false);
+ assert.equal(clubGoalActive(s,100000,99000),false);
+});
+test('lineup has both explicit teams, legacy club-only roster stays on correct side',()=>{
+ const match={home:'Karabulutspor',away:'Kayalıoğluspor',lineup:'1 Ali\n2 Bora'};
+ assert.deepEqual(lineupColumns(match).map(t=>t.players),[[],['1 Ali','2 Bora']]);
+ assert.deepEqual(lineupColumns({...match,homeLineup:'1 Kemal',awayLineup:'2 Deniz'}).map(t=>t.players),[['1 Kemal'],['2 Deniz']]);
+ assert.deepEqual(lineupColumns({...match,homeLineup:'',awayLineup:''}).map(t=>t.players),[[],[]]);
+ assert.deepEqual(lineupColumns({home:'Kayalıoğluspor',away:'Karabulutspor',lineup:'3 Deniz'}).map(t=>t.players),[['3 Deniz'],[]]);
+ assert.equal(lineupColumns({homeLineup:Array.from({length:14},(_,i)=>'Oyuncu '+i).join('\n')})[0].players.length,11);
 });

@@ -93,3 +93,5 @@ body.broadcast-fullscreen-active{overflow:hidden;overscroll-behavior:none}
 
 .cast-media-card{display:grid;gap:4px;min-width:0}.cast-media-card>button:last-child{font-size:.75rem;min-height:32px;padding:4px;color:inherit}.cast-ad-panel{display:grid;gap:8px}.cast-ad-panel select{width:100%;min-height:44px}.cast-ad-panel button{min-height:44px}.cast-ad-panel video{pointer-events:none}
 .cast-sponsor-thumbs .cast-media-card>button:last-child{height:32px;min-height:32px}
+
+.cast-roster-editor p.meta{margin:5px 0;line-height:1.35;white-space:normal}.cast-roster-editor button{min-height:40px}.cast-roster-editor textarea{min-height:85px}

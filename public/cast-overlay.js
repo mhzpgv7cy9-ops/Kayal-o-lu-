@@ -1,8 +1,8 @@
-import {sameFixture,mergeFixtures} from './match-core.js?v=150';
-import {officialMatchRows} from './official-scores-ui.js?v=150';
-import {canonicalTeamKey,crestFor} from './team-crests.js?v=150';
-import {teamShort,safeKitColor,kitTextColor} from './cast-match.js?v=150';
-import {broadcastScore} from './broadcast-studio.js?v=150';
+import {sameFixture,mergeFixtures} from './match-core.js?v=151';
+import {officialMatchRows} from './official-scores-ui.js?v=151';
+import {canonicalTeamKey,crestFor} from './team-crests.js?v=151';
+import {teamShort,safeKitColor,kitTextColor,parseRoster} from './cast-match.js?v=151';
+import {broadcastScore} from './broadcast-studio.js?v=151';
 export function selectCastMatch(saved,feed,params){
  const rows=officialMatchRows(mergeFixtures(saved||[],[],feed?.rows||[]),feed?.official);
  const id=params.get('match')||'';
@@ -29,6 +29,14 @@ export function remoteDisplay(state,now=Date.now(),lostAt=0){
  const v=broadcastScore(match);
  return {...v,home:shortTeam(match?.home),away:shortTeam(match?.away),time:lostAt?remoteClock(state,lostAt):remoteClock(state,now),stale:!!lostAt,goal:!lostAt&&Number(state.eventUntil)>now?state.goalText||'':'',event:!lostAt&&Number(state.eventUntil)>now?state.eventText||'':''};
 }
+export function clubGoalActive(state,now=Date.now(),lostAt=0){
+ if(lostAt||!state?.goalText||!['home','away'].includes(state.goalSide)||Number(state.eventUntil)-2000<=now||!Number.isFinite(Number(state.eventUntil)))return false;
+ return canonicalTeamKey(state.match?.[state.goalSide])==='kayalioglu';
+}
+export function lineupColumns(match){
+ const legacySide=canonicalTeamKey(match?.away)==='kayalioglu'&&canonicalTeamKey(match?.home)!=='kayalioglu'?'away':'home';
+ return ['home','away'].map(side=>({side,team:match?.[side]||'',players:parseRoster(match?.[side+'Lineup']??(side===legacySide?match?.lineup:'')).slice(0,11)}));
+}
 export function imageURL(value,origin){if(typeof value!=='string'||!value.trim())return '';try{const u=new URL(value,origin);return u.origin===origin&&/^https?:$/.test(u.protocol)&&!u.username&&!u.password?u.href:''}catch{return ''}}
 export function teamCrestURL(name,explicit,origin){return imageURL(explicit,origin)||imageURL(crestFor(name),origin)}
 export function sponsorOnly(state,origin){return state?.showSponsor?imageURL(state.sponsorImage,origin):''}
@@ -40,7 +48,7 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
  const q=new URLSearchParams(location.search),room=remoteRoom(location.hash),$=id=>document.getElementById(id);
  const scale=()=>{$('stage').style.transform='scale('+Math.min(innerWidth/1280,innerHeight/720)+')'};
  scale();addEventListener('resize',scale);
- let saved=[],feed={},lastFeed=0,lastSuccess=0,lastMatch=null,busy=false,first=true,state=null,lostAt=0,revision=-1;
+ let saved=[],feed={},lastFeed=0,lastSuccess=0,lastMatch=null,busy=false,first=true,state=null,lostAt=0,revision=-1,lastLineup='',lastGoal='';
  const imageFailures=new WeakMap();
  const setImage=(el,url,fallback='')=>{let failed=imageFailures.get(el);if(!failed){failed=new Set();imageFailures.set(el,failed)}
   const valid=[imageURL(url,location.origin),imageURL(fallback,location.origin)].find(u=>u&&!failed.has(u));
@@ -49,7 +57,7 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
   el.hidden=false;return true
  };
  function colorTeam(id,c){const el=$(id);el.style.backgroundColor=c;el.style.color=readableKitText(c)}
- function hideAll(){for(const id of ['score','tv','event','scene','sponsor','lowerThird'])$(id).hidden=true}
+ function hideAll(){for(const id of ['score','tv','event','scene','sponsor','lowerThird','clubGoal'])$(id).hidden=true;lastGoal=''}
  function paintScore(v,m,homeColor,awayColor,stale=false,homeCrest='',awayCrest=''){
   $('score').hidden=false;$('home').textContent=shortTeam(m?.home);$('away').textContent=shortTeam(m?.away);$('points').textContent=v.score;$('time').textContent=v.time;$('time').classList.toggle('long-time',String(v.time||'').length>6);
   $('quality').textContent=stale?'BAĞLANTI YOK':'';
@@ -57,17 +65,32 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
   $('home').title=m?.home||'';$('away').title=m?.away||'';
   setImage($('homeLogo'),teamCrestURL(m?.home,homeCrest,location.origin),crestFor(m?.home));setImage($('awayLogo'),teamCrestURL(m?.away,awayCrest,location.origin),crestFor(m?.away));
  }
+ function renderLineup(match,state,scene){
+  const holder=$('sceneLineup'),lineup=scene==='lineup';
+  $('scene').classList.toggle('lineup-scene',lineup);$('sceneClubLogo').hidden=lineup;$('sceneTeams').hidden=lineup;holder.hidden=!lineup;
+  if(!lineup){lastLineup='';holder.replaceChildren();return}
+  const columns=lineupColumns(match),signature=JSON.stringify([columns,state.homeCrest,state.awayCrest]);
+  if(signature===lastLineup)return;lastLineup=signature;holder.replaceChildren();
+  for(const column of columns){const card=document.createElement('article'),header=document.createElement('header'),img=document.createElement('img'),name=document.createElement('span');card.className='lineup-card';img.alt='';name.textContent=column.team||'Kadro';
+   setImage(img,teamCrestURL(column.team,state[column.side+'Crest'],location.origin),crestFor(column.team));header.append(img,name);card.append(header);
+   if(column.players.length){const list=document.createElement('ol');for(const player of column.players){const li=document.createElement('li');li.textContent=player;list.append(li)}card.append(list)}
+   else{const p=document.createElement('p');p.textContent='Kadro henüz girilmedi';card.append(p)}holder.append(card);
+  }
+ }
  function paintRemote(){
   const v=remoteDisplay(state,Date.now(),lostAt);if(!v){hideAll();return}
   const m=state.match,scene=outputScene(state.scene),sponsorURL=sponsorOnly(state,location.origin),titles={ready:'BİRAZDAN',lineup:'İLK 11',half:'DEVRE ARASI',end:'MAÇ SONU'};
   $('scene').hidden=!titles[scene];$('sceneTitle').textContent=titles[scene]||'';$('sceneTeams').textContent=m?m.home+' – '+m.away:'';
-  $('sceneLineup').replaceChildren();
-  if(scene==='lineup'){const list=String(m?.lineup||'').split('\n').filter(Boolean).slice(0,22);for(let i=0;i<list.length;i+=11){const p=document.createElement('p');p.textContent=list.slice(i,i+11).join('\n');$('sceneLineup').append(p)}}
-  
+  renderLineup(m,state,scene);
   paintScore(v,m,state.homeColor,state.awayColor,v.stale,state.homeCrest,state.awayCrest);$('points').style.backgroundColor=state.graphic==='light'?'#f5f5f5':'#3d174f';$('points').style.color=state.graphic==='light'?'#222':'#fff';$('score').hidden=!state.score||!m;
   $('tv').hidden=!state.showLogo;
+  const clubGoal=scene==='camera'&&clubGoalActive(state,Date.now(),lostAt),goalKey=clubGoal?[state.goalSide,state.eventUntil,state.goalText,v.score].join('|'):'';
+  $('clubGoal').hidden=!clubGoal;
+  if(goalKey&&goalKey!==lastGoal){$('clubGoal').style.animation='none';void $('clubGoal').offsetWidth;$('clubGoal').style.animation=''}
+  lastGoal=goalKey;$('event').classList.toggle('club-goal-event',clubGoal);
+
   const text=v.goal||v.event;$('event').hidden=!text||scene!=='camera';
-  $('eventTitle').textContent=v.goal?'GOL!  '+v.score:'MAÇ OLAYI';$('eventText').textContent=v.goal?(text.replace(/^GOL[! ]*·\s*/i,'')+' • '+(state.goalSide==='home'?m?.home||'':m?.away||'')):text;
+  $('eventTitle').textContent=v.goal?(clubGoal?'GOOOOOL  ':'GOL!  ')+v.score:'MAÇ OLAYI';$('eventText').textContent=v.goal?(text.replace(/^GOL[! ]*·\s*/i,'')+' • '+(state.goalSide==='home'?m?.home||'':m?.away||'')):text;
   $('lowerThird').hidden=!state.lowerThird||scene!=='camera';$('lowerThird').textContent=state.lowerThird||'';
   const sponsorVisible=!lostAt&&scene==='camera'&&setImage($('sponsorLogo'),sponsorURL);$('sponsor').hidden=!sponsorVisible;if(sponsorVisible)$('tv').hidden=false;$('tv').classList.toggle('sponsor-visible',sponsorVisible);
  }
@@ -80,7 +103,7 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
    state=body.state;revision=body.revision;lostAt=0;paintRemote();
   }catch{if(!lostAt)lostAt=Date.now();paintRemote()}finally{busy=false}
  }
- const draw=(m,stale=false)=>{if(!m){$('score').hidden=true;return}const c=n=>canonicalTeamKey(n)==='kayalioglu'?'#b21131':'#3d174f';paintScore(broadcastScore(m),m,c(m.home),c(m.away),stale)};
+ const draw=(m,stale=false)=>{$('clubGoal').hidden=true;if(!m){$('score').hidden=true;return}const c=n=>canonicalTeamKey(n)==='kayalioglu'?'#b21131':'#3d174f';paintScore(broadcastScore(m),m,c(m.home),c(m.away),stale)};
  async function update(){
   if(busy)return;busy=true;
   try{
