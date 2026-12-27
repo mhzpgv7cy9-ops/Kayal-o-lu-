@@ -92,6 +92,7 @@ struct StudioView: View {
             MTHKViewRepresentable(previewSource: model)
                 .aspectRatio(16.0 / 9.0, contentMode: .fit)
                 .background(Color.black).clipShape(RoundedRectangle(cornerRadius: 10))
+            if model.preview { cameraZoomControls }
             HStack {
                 Button(fullMonitor ? "Kontroller" : "Tam ekran") { fullMonitor.toggle() }
                     .buttonStyle(.bordered)
@@ -108,6 +109,31 @@ struct StudioView: View {
                 }
             }
         }.frame(maxWidth: .infinity, maxHeight: .infinity)
+    }
+
+    private var cameraZoomControls: some View {
+        VStack(spacing: 3) {
+            HStack(spacing: 8) {
+                Text(String(format: "%.1f×", model.cameraZoom)).font(.caption.monospacedDigit().weight(.bold))
+                if model.cameraHasUltraWide && model.cameraZoomMinimum < 0.95 {
+                    Button(String(format: "%.1f×", model.cameraZoomMinimum)) { model.setCameraZoom(model.cameraZoomMinimum) }
+                        .buttonStyle(.bordered)
+                }
+                Button("1×") { model.setCameraZoom(1) }.buttonStyle(.bordered)
+                    .disabled(model.cameraZoomMinimum > 1 || model.cameraZoomMaximum < 1)
+                if model.cameraZoomMaximum > model.cameraZoomMinimum + 0.01 {
+                    Slider(value: Binding(get: { model.cameraZoom }, set: { model.setCameraZoom($0) }),
+                           in: model.cameraZoomMinimum...model.cameraZoomMaximum)
+                        .accessibilityLabel("Kamera yakınlaştırması")
+                }
+                Text(String(format: "En çok %.1f×", model.cameraZoomMaximum)).font(.caption)
+            }.disabled(model.busy)
+            Text(model.cameraZoom > model.cameraZoomUpscale
+                 ? "Sensör görüntüsü büyütülüyor; kalite kaybı olabilir."
+                 : "Donanım aralığı • Optik/kayıpsız yakınlaştırma garanti edilmez.")
+                .font(.caption2).foregroundStyle(.secondary)
+            if !model.cameraHasUltraWide { Text("Bu kamera yapılandırmasında 0,5× yok.").font(.caption2).foregroundStyle(.secondary) }
+        }
     }
 
     private var controls: some View {

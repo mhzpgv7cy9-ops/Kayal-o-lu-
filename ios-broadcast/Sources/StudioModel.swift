@@ -358,6 +358,73 @@ final class StudioModel: ObservableObject {
         message = "Bir sonraki kamera açılışı Gizli YouTube yayını başlatacak."
     }
     func disarmPrivateCameraStart() { cameraLaunchIntent.cancel() }
+    // Zoom is applied to the captured AVCaptureDevice, never the encoded canvas.
+    @Published private(set) var cameraZoom = 1.0
+    @Published private(set) var cameraZoomMinimum = 1.0
+    @Published private(set) var cameraZoomMaximum = 1.0
+    @Published private(set) var cameraZoomUpscale = 1.0
+    @Published private(set) var cameraHasUltraWide = false
+    private var captureCamera: AVCaptureDevice?
+    private var cameraZoomDisplayMultiplier = 1.0
+
+    private func preferredCaptureCamera() -> AVCaptureDevice? {
+        let types: [AVCaptureDevice.DeviceType] = [.builtInTripleCamera, .builtInDualWideCamera, .builtInDualCamera, .builtInWideAngleCamera]
+        for type in types {
+            if let camera = AVCaptureDevice.default(type, for: .video, position: .back) { return camera }
+        }
+        return nil
+    }
+
+    private func configureCameraZoom(_ camera: AVCaptureDevice) {
+        captureCamera = camera
+        let constituents = camera.constituentDevices
+        let factors = camera.virtualDeviceSwitchOverVideoZoomFactors
+        let wideIndex = constituents.firstIndex { $0.deviceType == .builtInWideAngleCamera }
+        var wideFactor = 1.0
+        if let wideIndex, wideIndex > 0, wideIndex - 1 < factors.count {
+            wideFactor = max(1.0, factors[wideIndex - 1].doubleValue)
+        }
+        cameraHasUltraWide = constituents.contains { $0.deviceType == .builtInUltraWideCamera } && wideIndex != nil
+        cameraZoomDisplayMultiplier = 1.0 / wideFactor
+        refreshCameraZoomRange(camera)
+        // Start at the normal wide camera's field of view, not the virtual device minimum.
+        applyCameraZoom(1.0)
+    }
+
+    private func refreshCameraZoomRange(_ camera: AVCaptureDevice) {
+        let low = max(1.0, Double(camera.minAvailableVideoZoomFactor))
+        let high = max(low, min(Double(camera.maxAvailableVideoZoomFactor), Double(camera.activeFormat.videoMaxZoomFactor), 20.0 / cameraZoomDisplayMultiplier))
+        cameraZoomMinimum = low * cameraZoomDisplayMultiplier
+        cameraZoomMaximum = high * cameraZoomDisplayMultiplier
+        cameraZoomUpscale = Double(camera.activeFormat.videoZoomFactorUpscaleThreshold) * cameraZoomDisplayMultiplier
+        cameraZoom = Double(camera.videoZoomFactor) * cameraZoomDisplayMultiplier
+    }
+
+    private func applyCameraZoom(_ displayed: Double) {
+        guard let camera = captureCamera, displayed.isFinite else { return }
+        do {
+            try camera.lockForConfiguration()
+            defer { camera.unlockForConfiguration() }
+            let low = max(1.0, Double(camera.minAvailableVideoZoomFactor))
+            let high = max(low, min(Double(camera.maxAvailableVideoZoomFactor), Double(camera.activeFormat.videoMaxZoomFactor), 20.0 / cameraZoomDisplayMultiplier))
+            let target = min(high, max(low, displayed / cameraZoomDisplayMultiplier))
+            camera.videoZoomFactor = CGFloat(target)
+            refreshCameraZoomRange(camera)
+        } catch { message = "Kamera yakınlaştırması değiştirilemedi." }
+    }
+
+    func setCameraZoom(_ displayed: Double) {
+        guard preview, !busy else { return }
+        applyCameraZoom(displayed)
+    }
+
+    private func clearCameraZoom() {
+        captureCamera = nil
+        cameraZoomDisplayMultiplier = 1
+        cameraZoom = 1; cameraZoomMinimum = 1; cameraZoomMaximum = 1; cameraZoomUpscale = 1
+        cameraHasUltraWide = false
+    }
+
     func openPreview() async {
         guard authenticated, !busy, !preview else { return }
         let autoPrivate = cameraLaunchIntent.consume()
@@ -365,7 +432,7 @@ final class StudioModel: ObservableObject {
         defer { if current == operation { busy = false } }
         do {
             guard await permission(.video), await permission(.audio), current == operation,
-                  let camera = AVCaptureDevice.default(.builtInWideAngleCamera, for: .video, position: .back) else { throw StudioError.noCamera }
+                  let preferred = preferredCaptureCamera() else { throw StudioError.noCamera }
             let audio = AVAudioSession.sharedInstance()
             try audio.setCategory(.playAndRecord, mode: .videoRecording, options: [.defaultToSpeaker])
             try audio.setActive(true)
@@ -375,12 +442,20 @@ final class StudioModel: ObservableObject {
             await mixer.setVideoOrientation(.landscapeRight)
             await mixer.setSessionPreset(quality.preset)
             try await mixer.setFrameRate(30)
-            try await mixer.attachVideo(camera, track: 0)
+            var camera = preferred
+            do { try await mixer.attachVideo(camera, track: 0) }
+            catch {
+                guard camera.deviceType != .builtInWideAngleCamera,
+                      let wide = AVCaptureDevice.default(.builtInWideAngleCamera, for: .video, position: .back) else { throw error }
+                camera = wide
+                try await mixer.attachVideo(camera, track: 0)
+            }
             try await mixer.attachAudio(AVCaptureDevice.default(for: .audio))
             guard current == operation else { await mixer.stopRunning(); return }
             if let view = previewView { await mixer.addOutput(view) }
             await mixer.startRunning()
             preview = true
+            configureCameraZoom(camera)
             var audioSettings = await mixer.audioMixerSettings
             audioSettings.isMuted = micMuted
             await mixer.setAudioMixerSettings(audioSettings)
@@ -428,6 +503,7 @@ final class StudioModel: ObservableObject {
             await mixer.stopRunning()
             try? await mixer.attachVideo(nil)
             try? await mixer.attachAudio(nil)
+            clearCameraZoom()
             message = "Kamera / mikrofon açılamadı. İzinleri kontrol edin."
         }
     }
@@ -560,6 +636,7 @@ final class StudioModel: ObservableObject {
         refreshTask?.cancel(); refreshTask = nil
         ticker?.cancel(); ticker = nil
         preview = false
+        clearCameraZoom()
         crestTask?.cancel(); crestTask = nil; crestKey = ""
         homeCrestData = nil; awayCrestData = nil
         await mixer.stopRunning()
