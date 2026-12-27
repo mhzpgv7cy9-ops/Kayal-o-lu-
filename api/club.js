@@ -1,4 +1,5 @@
 import {createCastRoomService,CastRoomError} from '../lib/cast-room.js';
+import {CAST_PEER_ACTIONS,createCastPeerService} from '../lib/cast-peer.js';
 import {validateCastSponsor,CAST_SPONSOR_TTL} from '../lib/cast-sponsor.js';
 import {validateReceipt,validOrderRef,RECEIPT_TTL} from '../lib/store-receipt.js';
 import {initializeStore,orderLines,CATALOG_VERSION} from '../public/store-core.js';
@@ -21,6 +22,7 @@ async function redis(...cmd){
  const j=await res.json();if(j.error)throw Error('Storage unavailable');return j.result
 }
 const castRooms=createCastRoomService({redis});
+const castPeers=createCastPeerService({redis});
 const cookie=req=>(req.headers.cookie||'').match(/(?:^|;\s*)ks_session=([a-f0-9]{64})(?:;|$)/)?.[1];
 const setCookie=(res,t,max)=>res.setHeader('Set-Cookie','ks_session='+t+'; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age='+max);
 function sameOrigin(req){try{return new URL(req.headers.origin).host===req.headers.host&&new URL(req.headers.origin).protocol==='https:'}catch{return false}}
@@ -89,6 +91,10 @@ export default async function handler(req,res){
    const id=randomBytes(32).toString('hex');
    await redis('SET','kayaliogluspor:image:'+id,JSON.stringify({...image,temporary:true}),'EX',CAST_SPONSOR_TTL);
    return send(200,{id,expiresAt:Date.now()+CAST_SPONSOR_TTL*1000});
+  }
+  if(CAST_PEER_ACTIONS.includes(action)){
+   res.setHeader('Cache-Control','private, no-store');res.setHeader('Referrer-Policy','no-referrer');
+   return send(200,await castPeers.signal(hash(t),action,req.body));
   }
   if(['castCreate','castUpdate','castClose'].includes(action)){
    res.setHeader('Cache-Control','private, no-store');res.setHeader('Referrer-Policy','no-referrer');

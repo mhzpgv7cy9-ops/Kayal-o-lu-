@@ -1,0 +1,70 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {createCastPeer} from '../public/cast-peer.js';
+class FakeTrack extends EventTarget {
+ constructor(kind='video'){super();this.kind=kind;this.readyState='live';this.stopCalled=false}
+ stop(){this.stopCalled=true;this.readyState='ended';this.dispatchEvent(new Event('ended'))}
+}
+class FakeStream {
+ constructor(tracks=[]){this.tracks=tracks}
+ getVideoTracks(){return this.tracks.filter(t=>t.kind==='video')}
+ getAudioTracks(){return this.tracks.filter(t=>t.kind==='audio')}
+}
+class FakePeer extends EventTarget {
+ static connections=[];
+ constructor(config){super();this.config=config;this.connectionState='new';this.iceConnectionState='new';this.iceGatheringState='complete';this.tracks=[];this.transceivers=[];FakePeer.connections.push(this)}
+ addTransceiver(track,opts){this.tracks.push(track);this.transceivers.push({direction:opts.direction});return this.transceivers.at(-1)}
+ createOffer(){return {type:'offer',sdp:'v=0\r\na=candidate:mock\r\na=sendonly\r\n'}}
+ createAnswer(){return {type:'answer',sdp:'v=0\r\na=candidate:mock\r\na=recvonly\r\n'}}
+ getTransceivers(){return this.transceivers}
+ async setLocalDescription(d){this.localDescription=d;if(d.type==='answer')this.connected()}
+ async setRemoteDescription(d){
+  this.remoteDescription=d;
+  if(d.type==='offer'){this.transceivers.push({direction:'recvonly'});this.ontrack?.({track:new FakeTrack()})}
+  else this.connected();
+ }
+ connected(){this.connectionState='connected';this.iceConnectionState='connected';this.onconnectionstatechange?.()}
+ close(){this.connectionState='closed'}
+}
+const room='1'.repeat(32);
+const eventually=async(fn)=>{for(let i=0;i<100;i++){if(fn())return;await new Promise(r=>setTimeout(r,10))}throw Error('Condition was not reached')};
+test('explicit camera start sends only video and director receives; peer stop leaves source tracks intact',async()=>{
+ const calls=[],states=[[],[]],streams=[];let offer=null,answer=null,active='',seen=0;
+ function api(role){return async(action,body)=>{
+  calls.push({role,action,body});
+  assert.equal(body.room,room);
+  if(action==='castPeerOffer'){assert.equal(role,'camera');active=body.peer;offer=body.sdp;return {peer:active}}
+  if(action==='castPeerDirector'){assert.equal(role,'director');seen=Date.now();return {peer:active,offer:body.knownPeer===active?'':offer||''}}
+  if(action==='castPeerAnswer'){assert.equal(role,'director');answer=body.sdp;return {peer:active}}
+  if(action==='castPeerCamera'){assert.equal(role,'camera');return {peer:active,answer:body.hasAnswer?'':answer||'',directorSeen:seen}}
+  if(action==='castPeerLeave'||action==='castPeerClose'){active='';offer=null;answer=null;return {ok:true}}
+  throw Error('Unexpected signal')
+ }}
+ const mk=(role,i)=>createCastPeer({api:api(role),PeerConnection:FakePeer,MediaStreamClass:FakeStream,pollMs:10,iceServers:[],onStatus:(m,k)=>states[i].push(k),onStream:s=>streams.push(s)});
+ const dir=mk('director',0),cam=mk('camera',1);
+ const v=new FakeTrack('video'),audio=new FakeTrack('audio'),stream=new FakeStream([v,audio]);
+ try{
+  assert.equal(calls.length,0);
+  assert.equal(await dir.startDirector(room),true);
+  assert.equal(await cam.startCamera(room,stream),true);
+  await eventually(()=>states[0].includes('connected')&&states[1].includes('connected'));
+  assert.equal(FakePeer.connections.find(p=>p.tracks.length).tracks.length,1);
+  assert.equal(FakePeer.connections.find(p=>p.tracks.length).tracks[0],v);
+  assert.equal(streams.find(Boolean).getVideoTracks().length,1);
+  assert.equal(streams.find(Boolean).getAudioTracks().length,0);
+  await cam.stop();
+  assert.equal(v.stopCalled,false);assert.equal(audio.stopCalled,false);
+  assert.equal(calls.at(-1).action,'castPeerLeave');
+  await dir.stop();
+  assert.equal(streams.at(-1),null);
+ }finally{await cam.stop();await dir.stop()}
+});
+test('rejects missing camera and invalid room before signal; API errors fail visibly',async()=>{
+ const states=[],calls=[];
+ const client=createCastPeer({api:async(action,body)=>{calls.push(action);const e=Error('Yetkisiz bağlantı');e.status=403;throw e},PeerConnection:FakePeer,MediaStreamClass:FakeStream,iceServers:[],pollMs:10,onStatus:(m,k)=>states.push([m,k])});
+ assert.equal(await client.startCamera(room,new FakeStream()),false);assert.equal(calls.length,0);
+ assert.equal(await client.startDirector('invalid'),false);assert.equal(calls.length,0);
+ assert.equal(await client.startCamera(room,new FakeStream([new FakeTrack()])),false);
+ assert.equal(states.at(-1)[1],'failed');assert.equal(client.active,false);assert.ok(calls.includes('castPeerOffer'));
+ await client.stop();
+});
