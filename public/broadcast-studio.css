@@ -95,3 +95,14 @@ body.broadcast-fullscreen-active{overflow:hidden;overscroll-behavior:none}
 .cast-sponsor-thumbs .cast-media-card>button:last-child{height:32px;min-height:32px}
 
 .cast-roster-editor p.meta{margin:5px 0;line-height:1.35;white-space:normal}.cast-roster-editor button{min-height:40px}.cast-roster-editor textarea{min-height:85px}
+
+/* Keyboard-safe browser top-layer pairing window. It is never CSS-rotated. */
+dialog.cast-reji-dialog{position:fixed;inset:0;margin:auto;width:min(92vw,520px);max-width:calc(100vw - 16px);max-height:85dvh;overflow:auto;overscroll-behavior:contain;padding:0;border:1px solid #b92a40;border-radius:16px;background:#16171d;color:white;transform:none;isolation:isolate;color-scheme:dark;--ink:#fff;--muted:#c5c8d0;--bg:#16171d;--surface:#22242c;--line:#454852;--yellow:#ffcd27}
+dialog.cast-reji-dialog:not([open]){display:none}
+dialog.cast-reji-dialog::backdrop{background:#000a}
+dialog.cast-reji-dialog .cast-room-panel{border:0;padding:16px;display:grid;gap:10px}
+dialog.cast-reji-dialog .cast-room-panel button{min-height:44px;font-size:15px}
+dialog.cast-reji-dialog .cast-room-input{width:100%;min-height:48px;font-size:16px!important;color:#fff;background:#242630;border:2px solid #ffcd27;user-select:text;-webkit-user-select:text;touch-action:manipulation}
+dialog.cast-reji-dialog .cast-room-input:focus{outline:2px solid #ffcd27;outline-offset:2px}
+.cast-room-output{font:700 16px ui-monospace,monospace;background:#242630;padding:12px;border:1px solid #555;border-radius:9px;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
+.cast-room-entry button{min-height:44px}
