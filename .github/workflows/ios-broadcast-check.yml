@@ -1,7 +1,7 @@
 name: iPhone studio build check (unsigned)
 on:
   push:
-    branches: [main]
+    branches: [main, native-build]
     paths:
       - 'ios-broadcast/**'
       - '.github/workflows/ios-broadcast-check.yml'
@@ -19,6 +19,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - name: Select Xcode 26.3 (iOS 26.2 SDK)
+        run: sudo xcode-select -s /Applications/Xcode_26.3.app/Contents/Developer && xcodebuild -version
       - name: Generate project
         working-directory: ios-broadcast
         run: |
