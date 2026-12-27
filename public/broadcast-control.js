@@ -11,11 +11,12 @@ export class FootballBroadcastControl{
  get running(){return this.startedAt!==null}
  get clock(){return this.phase==='half'?'DEVRE ARASI':this.phase==='end'?'MAÇ SONU':studioClock(this.time)}
  event(label,side){const item={minute:studioClock(this.time),label,side};this.events.unshift(item);if(this.events.length>80)this.events.pop();return item}
- adjust(side,delta){if(!['home','away'].includes(side)||![-1,1].includes(delta))return false;const prior=this[side],next=cap(prior+delta,0,99);if(next===prior)return false;this[side]=next;this.event(delta===1?'Gol':'Gol düzeltildi',side);this.goal=delta===1?{side,until:this.now()+3500}:null;return true}
+ adjust(side,delta,player="",label="Gol"){if(!['home','away'].includes(side)||![-1,1].includes(delta))return false;const prior=this[side],next=cap(prior+delta,0,99);if(next===prior)return false;this[side]=next;this.event(delta===1?label+(player?' • '+player:''):'Gol düzeltildi',side);this.goal=delta===1?{side,player,label,until:this.now()+7000}:null;return true}
  toggle(){if(this.phase==='half'||this.phase==='end')return false;if(this.running){this.base=this.time;this.startedAt=null}else{if(this.phase==='ready')this.phase='first';this.startedAt=this.now()}return true}
  setMinute(minute){if(!Number.isFinite(Number(minute))||Number(minute)<0||Number(minute)>180)return false;this.base=cap(Number(minute)*60,0,MAX_MATCH_SECONDS);if(this.running)this.startedAt=this.now();return true}
  setPhase(phase){if(!['first','half','second','end'].includes(phase))return;const prior=this.time;this.goal=null;this.startedAt=null;this.phase=phase;if(phase==='first'){this.base=0;this.startedAt=this.now()}else if(phase==='half')this.base=Math.max(45*60,prior);else if(phase==='second'){this.base=45*60;this.startedAt=this.now()}else this.base=Math.max(90*60,prior);this.event({first:'İlk yarı başladı',half:'Devre arası',second:'İkinci yarı başladı',end:'Maç sonu'}[phase])}
  card(side,type){if(['home','away'].includes(side)&&['Sarı kart','Kırmızı kart','Oyuncu değişikliği'].includes(type))this.event(type,side)}
+ activeGoalDetail(){return this.goal&&this.now()<this.goal.until?this.goal:null}
  activeGoal(){return this.goal&&this.now()<this.goal.until?this.goal.side:null}
  overlay(match){return match?{...match,homeScore:this.home,awayScore:this.away,minute:this.clock,status:this.phase==='end'?'finished':this.phase==='ready'?'scheduled':'live'}:null}
 }

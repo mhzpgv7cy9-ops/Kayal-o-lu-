@@ -1,3 +1,4 @@
+import {createCastRoomService,CastRoomError} from '../lib/cast-room.js';
 import {validateReceipt,validOrderRef,RECEIPT_TTL} from '../lib/store-receipt.js';
 import {initializeStore,orderLines,CATALOG_VERSION} from '../public/store-core.js';
 import {sanitizeAppearance} from '../public/appearance.js';
@@ -18,6 +19,7 @@ async function redis(...cmd){
  if(!res.ok)throw Error('Storage unavailable');
  const j=await res.json();if(j.error)throw Error('Storage unavailable');return j.result
 }
+const castRooms=createCastRoomService({redis});
 const cookie=req=>(req.headers.cookie||'').match(/(?:^|;\s*)ks_session=([a-f0-9]{64})(?:;|$)/)?.[1];
 const setCookie=(res,t,max)=>res.setHeader('Set-Cookie','ks_session='+t+'; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age='+max);
 function sameOrigin(req){try{return new URL(req.headers.origin).host===req.headers.host&&new URL(req.headers.origin).protocol==='https:'}catch{return false}}
@@ -29,6 +31,12 @@ export default async function handler(req,res){
  const send=(s,v)=>res.status(s).json(v);
  const action=typeof req.query?.action==='string'?req.query.action:'';
  try{
+  if(action==='castRead'){
+   res.setHeader('Cache-Control','private, no-store');res.setHeader('Referrer-Policy','no-referrer');
+   if(req.method!=='GET')return send(405,{error:'Yayın odası okuma bağlantısı salt okunurdur.'});
+   if(!configured())return send(503,{error:'Yayın odası altyapısı kullanılamıyor.'});
+   return send(200,await castRooms.read(req.query?.room));
+  }
   if(req.method==='GET'&&action==='audio'){
    const id=req.query?.id;if(typeof id!=='string'||!/^[a-f0-9]{64}$/.test(id)||!configured())return send(404,{error:'Ses bulunamadı.'});
    let raw=await redis('GET','kayaliogluspor:audio:'+id);if(!raw){const n=Number(await redis('GET','kayaliogluspor:audio-count:'+id));if(!Number.isInteger(n)||n<1||n>32)return send(404,{error:'Ses bulunamadı.'});const parts=await Promise.all(Array.from({length:n},(_,i)=>redis('GET','kayaliogluspor:audio-part:'+id+':'+i)));if(parts.some(p=>!p))return send(404,{error:'Ses bulunamadı.'});raw=parts.join('')}
@@ -73,6 +81,12 @@ export default async function handler(req,res){
    const t=randomBytes(32).toString('hex');await redis('SET',tokenKey(t),'1','EX',28800);await redis('DEL',rate);setCookie(res,t,28800);return send(200,{authenticated:true})
   }
   const t=cookie(req);if(!t||!await redis('GET',tokenKey(t)))return send(401,{error:'Oturum açmalısın.'});
+  if(['castCreate','castUpdate','castClose'].includes(action)){
+   res.setHeader('Cache-Control','private, no-store');res.setHeader('Referrer-Policy','no-referrer');
+   const owner=hash(t);
+   const result=action==='castCreate'?await castRooms.create(owner,req.body):action==='castUpdate'?await castRooms.update(owner,req.body):await castRooms.close(owner,req.body);
+   return send(200,result);
+  }
   if(action==='fanMembers'){const cursor=String(req.body?.cursor||'0');if(!/^\d{1,24}$/.test(cursor))return send(400,{error:'Geçersiz sayfa.'});const phase=req.body?.phase==='legacy'?'legacy':'account';const result=await redis('SCAN',cursor,'MATCH',phase==='legacy'?'ks:fan:member:*':'ks:fan:account:*','COUNT',100);const keys=result[1];const rows=keys.length?await redis('MGET',...keys):[];const members=rows.filter(Boolean).map(x=>JSON.parse(x)).filter(m=>m.id).map(m=>({id:m.id,fullName:m.fullName||'',name:m.name||'',joined:m.joined||'',secured:!!m.passwordHash}));return send(200,{members,cursor:String(result[0]),phase})}
   if(action==='orders'){const rows=await redis('LRANGE','ks:store:orders',0,199);return send(200,{orders:rows.map(x=>JSON.parse(x))})}
   if(action==='orderReceipt'){const id=req.body?.id;if(!validOrderRef(id))return send(400,{error:'Geçersiz sipariş.'});const raw=await redis('GET','ks:store:receipt:'+id);if(!raw)return send(404,{error:'Dekont bulunamadı veya saklama süresi doldu.'});return send(200,{receipt:JSON.parse(raw)})}
@@ -126,5 +140,5 @@ export default async function handler(req,res){
    return send(200,{data:next})
   }
   return send(404,{error:'İşlem bulunamadı.'})
- }catch{res.setHeader('Cache-Control','no-store');return send(503,{error:'Sunucuya ulaşılamadı. Daha sonra tekrar dene.'})}
+ }catch(e){if(e instanceof CastRoomError)return send(e.status,{error:e.message});res.setHeader('Cache-Control','no-store');return send(503,{error:'Sunucuya ulaşılamadı. Daha sonra tekrar dene.'})}
 }
