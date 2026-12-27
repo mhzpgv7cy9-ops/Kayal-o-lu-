@@ -20,7 +20,7 @@ test('launch assets exist at exact iOS native dimensions and shell caches video 
  }
  assert.equal([...html.matchAll(/rel="apple-touch-startup-image"/g)].length,10);
  assert.match(html,/id="club-splash" aria-hidden="true"/);assert.match(html,/id="club-intro-video" muted playsinline/);
- assert.match(sw,/\/splash\.css\?v=155/);assert.match(sw,/\/splash\.js\?v=155/);
+ assert.match(sw,/\/splash\.css\?v=156/);assert.match(sw,/\/splash\.js\?v=156/);
  assert.match(sw,/\/splash\/tribun-intro\.mp4/);assert.match(sw,/\/splash\/tribun-poster\.jpg/);
 });
 test('normal opening plays muted inline and waits for started clip to complete',()=>{

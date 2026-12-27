@@ -96,10 +96,10 @@ export default async function handler(req,res){
    res.setHeader('Cache-Control','private, no-store');res.setHeader('Referrer-Policy','no-referrer');
    return send(200,await castPeers.signal(hash(t),action,req.body));
   }
-  if(['castCreate','castUpdate','castClose'].includes(action)){
+  if(['castCreate','castUpdate','castClose','castJoin','castLeave'].includes(action)){
    res.setHeader('Cache-Control','private, no-store');res.setHeader('Referrer-Policy','no-referrer');
    const owner=hash(t);
-   const result=action==='castCreate'?await castRooms.create(owner,req.body):action==='castUpdate'?await castRooms.update(owner,req.body):await castRooms.close(owner,req.body);
+   const result=action==='castCreate'?await castRooms.create(owner,req.body):action==='castUpdate'?await castRooms.update(owner,req.body):action==='castJoin'?await castRooms.join(owner,req.body):action==='castLeave'?await castRooms.leave(owner,req.body):await castRooms.close(owner,req.body);
    return send(200,result);
   }
   if(action==='fanMembers'){const cursor=String(req.body?.cursor||'0');if(!/^\d{1,24}$/.test(cursor))return send(400,{error:'Geçersiz sayfa.'});const phase=req.body?.phase==='legacy'?'legacy':'account';const result=await redis('SCAN',cursor,'MATCH',phase==='legacy'?'ks:fan:member:*':'ks:fan:account:*','COUNT',100);const keys=result[1];const rows=keys.length?await redis('MGET',...keys):[];const members=rows.filter(Boolean).map(x=>JSON.parse(x)).filter(m=>m.id).map(m=>({id:m.id,fullName:m.fullName||'',name:m.name||'',joined:m.joined||'',secured:!!m.passwordHash}));return send(200,{members,cursor:String(result[0]),phase})}

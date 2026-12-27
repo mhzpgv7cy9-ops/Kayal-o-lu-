@@ -42,3 +42,6 @@ html,body{width:100%;height:100%;margin:0;overflow:hidden;background:transparent
 .lineup-card ol{padding:0;margin:0;list-style:none;text-align:left;display:grid;gap:3px}
 .lineup-card li{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:23px}
 .lineup-card p{font-size:23px;color:#ffdf9a}
+
+#addedTime{background:#ffcd27;color:#24132a;font-weight:900;padding:3px 7px;border-radius:3px;margin-left:5px;font-size:18px}#addedTime[hidden]{display:none!important}
+#clock{flex-direction:row;justify-content:center;position:relative;gap:4px;padding:3px 4px 5px}#addedTime{font-size:16px;padding:2px 4px;margin-left:0}#quality:empty{display:none}#quality:not(:empty){position:absolute;top:100%;left:0;right:0;background:#3d174f}

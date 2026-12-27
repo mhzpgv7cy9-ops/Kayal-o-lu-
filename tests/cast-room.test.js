@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {CAST_CREATE,CAST_UPDATE,CAST_CLOSE,CAST_TTL_SECONDS,createCastRoomService,sanitizeCastState} from '../lib/cast-room.js';
+import {CAST_CREATE,CAST_UPDATE,CAST_CLOSE,CAST_JOIN,CAST_LEAVE,CAST_TTL_SECONDS,createCastRoomService,sanitizeCastState} from '../lib/cast-room.js';
 const hash=value=>createHash('sha256').update(value).digest('hex');
 const director='a'.repeat(64),other='b'.repeat(64),session=hash(director),second=hash(other);
 const roomToken='4'.repeat(32);
@@ -19,7 +19,9 @@ function storage(clock=Date.now){
   if(cmd==='EVAL'){
    const [script,length,...rest]=args,keys=rest.slice(0,length),v=rest.slice(length);
    if(script===CAST_CREATE){if(!get(keys[1]))return -1;if(rate(keys[2],600)>8)return -2;if(get(keys[0])!==null)return 0;put(keys[0],v[0],v[1]);return 1}
-   if(script===CAST_UPDATE){if(!get(keys[1]))return -1;const raw=get(keys[0]);if(!raw)return -3;const r=JSON.parse(raw);if(r.expiresAt<=Number(v[2]))return -3;if(r.owner!==v[0])return -5;if(r.revision!==Number(v[1]))return -4;if(rate(keys[2],60)>240)return -2;r.revision++;r.state=JSON.parse(v[3]);const result=JSON.stringify(r);db.set(keys[0],result);return result}
+   if(script===CAST_UPDATE){if(!get(keys[1]))return -1;const raw=get(keys[0]);if(!raw)return -3;const r=JSON.parse(raw);if(r.expiresAt<=Number(v[2]))return -3;if(r.owner!==v[0]&&(r.cameraController!==v[0]||!get('kayaliogluspor:session:'+r.owner)))return -5;if(r.revision!==Number(v[1]))return -4;if(rate(keys[2],60)>240)return -2;r.revision++;r.state=JSON.parse(v[3]);const result=JSON.stringify(r);db.set(keys[0],result);return result}
+   if(script===CAST_JOIN){if(!get(keys[1]))return -1;const raw=get(keys[0]);if(!raw)return -3;const r=JSON.parse(raw);if(r.expiresAt<=Number(v[1])||!get('kayaliogluspor:session:'+r.owner))return -3;if(rate(keys[2],60)>30)return -2;if(r.cameraController&&r.cameraController!==v[0]&&get('kayaliogluspor:session:'+r.cameraController))return -5;r.cameraController=v[0];const next=JSON.stringify(r);db.set(keys[0],next);return next}
+   if(script===CAST_LEAVE){if(!get(keys[1]))return -1;const raw=get(keys[0]);if(!raw)return -3;const r=JSON.parse(raw);if(r.cameraController!==v[0])return -5;delete r.cameraController;db.set(keys[0],JSON.stringify(r));return 1}
    if(script===CAST_CLOSE){if(!get(keys[1]))return -1;const raw=get(keys[0]);if(!raw)return -3;const r=JSON.parse(raw);if(r.expiresAt<=Number(v[1]))return -3;if(r.owner!==v[0])return -5;del(keys[0]);return 1}
   }
   if(cmd==='DEL')return del(args[0]);
@@ -109,6 +111,8 @@ test('HTTP club endpoint: public GET capability only, CSRF/admin guard, wrong re
   assert.equal((await request('POST','castRead',{room,revision,state})).code,405);
   assert.equal((await request('POST','castUpdate',{room,revision,state})).code,401);
   assert.equal((await request('POST','castUpdate',{room,revision,state},c2)).code,403);
+  assert.equal((await request('POST','castJoin',{room})).code,401);
+  assert.equal((await request('POST','castJoin',{room},c2,{},'https://evil.test')).code,403);
   assert.equal((await request('POST','castUpdate',{room,revision:revision+1,state},c)).code,409);
   assert.equal((await request('POST','castUpdate',{room,revision,state:{...state,seconds:2600}},c)).body.revision,2);
   assert.equal((await request('GET','castRead',{},'',{room})).body.state.seconds,2600);
@@ -117,4 +121,19 @@ test('HTTP club endpoint: public GET capability only, CSRF/admin guard, wrong re
   assert.equal((await request('POST','castClose',{room},c)).code,200);
   assert.equal((await request('GET','castRead',{},'',{room})).code,404);
  }finally{global.fetch=real;for(const [k,v] of Object.entries(old)){if(v===undefined)delete process.env[k];else process.env[k]=v}}
+});
+
+test('paired camera and director share a CAS-protected scoreboard; public read never exposes control session',async()=>{
+ const {svc}=harness(),created=await svc.create(session,{state});
+ await assert.rejects(svc.join('invalid',{room:created.room}),{status:401});
+ await assert.rejects(svc.update(second,{room:created.room,revision:1,state}),{status:403});
+ const joined=await svc.join(second,{room:created.room});assert.equal(joined.revision,1);assert.equal(joined.cameraController,undefined);
+ const camera=await svc.update(second,{room:created.room,revision:1,state:{...state,addedMinutes:4}});
+ assert.equal(camera.state.addedMinutes,4);assert.equal(camera.revision,2);
+ await assert.rejects(svc.update(session,{room:created.room,revision:1,state}),{status:409});
+ const director=await svc.update(session,{room:created.room,revision:2,state:{...camera.state,addedMinutes:5}});
+ assert.equal(director.state.addedMinutes,5);assert.equal(director.revision,3);
+ assert.equal((await svc.read(created.room)).state.addedMinutes,5);
+ await svc.leave(second,{room:created.room});await assert.rejects(svc.update(second,{room:created.room,revision:3,state}),{status:403});
+ assert.throws(()=>sanitizeCastState({...state,addedMinutes:31},stamp),{status:400});
 });

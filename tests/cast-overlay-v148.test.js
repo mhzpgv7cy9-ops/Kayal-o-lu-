@@ -64,3 +64,4 @@ test('lineup has both explicit teams, legacy club-only roster stays on correct s
  assert.deepEqual(lineupColumns({home:'Kayalıoğluspor',away:'Karabulutspor',lineup:'3 Deniz'}).map(t=>t.players),[['3 Deniz'],[]]);
  assert.equal(lineupColumns({homeLineup:Array.from({length:14},(_,i)=>'Oyuncu '+i).join('\n')})[0].players.length,11);
 });
+test('OBS graphic retains announced added time independently of the running clock',()=>{const s={match:{home:'A',away:'B',homeScore:1,awayScore:0,status:'live'},updatedAt:100000,seconds:5400,running:true,phase:'second',addedMinutes:5};assert.equal(remoteDisplay(s,103000).time,'90:03');assert.equal(remoteDisplay(s,103000).addedMinutes,5);assert.equal(remoteDisplay({...s,addedMinutes:0,phase:'half'},104000).addedMinutes,0)});

@@ -1,8 +1,8 @@
-import {sameFixture,mergeFixtures} from './match-core.js?v=155';
-import {officialMatchRows} from './official-scores-ui.js?v=155';
-import {canonicalTeamKey,crestFor} from './team-crests.js?v=155';
-import {teamShort,safeKitColor,kitTextColor,parseRoster} from './cast-match.js?v=155';
-import {broadcastScore} from './broadcast-studio.js?v=155';
+import {sameFixture,mergeFixtures} from './match-core.js?v=156';
+import {officialMatchRows} from './official-scores-ui.js?v=156';
+import {canonicalTeamKey,crestFor} from './team-crests.js?v=156';
+import {teamShort,safeKitColor,kitTextColor,parseRoster} from './cast-match.js?v=156';
+import {broadcastScore} from './broadcast-studio.js?v=156';
 export function selectCastMatch(saved,feed,params){
  const rows=officialMatchRows(mergeFixtures(saved||[],[],feed?.rows||[]),feed?.official);
  const id=params.get('match')||'';
@@ -27,7 +27,7 @@ export function remoteDisplay(state,now=Date.now(),lostAt=0){
  if(!state||lostAt&&now-lostAt>=15000)return null;
  const match=state.match;
  const v=broadcastScore(match);
- return {...v,home:shortTeam(match?.home),away:shortTeam(match?.away),time:lostAt?remoteClock(state,lostAt):remoteClock(state,now),stale:!!lostAt,goal:!lostAt&&Number(state.eventUntil)>now?state.goalText||'':'',event:!lostAt&&Number(state.eventUntil)>now?state.eventText||'':''};
+ return {...v,home:shortTeam(match?.home),away:shortTeam(match?.away),addedMinutes:Math.max(0,Math.min(30,Math.floor(Number(state.addedMinutes)||0))),time:lostAt?remoteClock(state,lostAt):remoteClock(state,now),stale:!!lostAt,goal:!lostAt&&Number(state.eventUntil)>now?state.goalText||'':'',event:!lostAt&&Number(state.eventUntil)>now?state.eventText||'':''};
 }
 export function clubGoalActive(state,now=Date.now(),lostAt=0){
  if(lostAt||!state?.goalText||!['home','away'].includes(state.goalSide)||Number(state.eventUntil)-2000<=now||!Number.isFinite(Number(state.eventUntil)))return false;
@@ -59,7 +59,7 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
  function colorTeam(id,c){const el=$(id);el.style.backgroundColor=c;el.style.color=readableKitText(c)}
  function hideAll(){for(const id of ['score','tv','event','scene','sponsor','lowerThird','clubGoal'])$(id).hidden=true;lastGoal=''}
  function paintScore(v,m,homeColor,awayColor,stale=false,homeCrest='',awayCrest=''){
-  $('score').hidden=false;$('home').textContent=shortTeam(m?.home);$('away').textContent=shortTeam(m?.away);$('points').textContent=v.score;$('time').textContent=v.time;$('time').classList.toggle('long-time',String(v.time||'').length>6);
+  $('score').hidden=false;$('home').textContent=shortTeam(m?.home);$('away').textContent=shortTeam(m?.away);$('points').textContent=v.score;$('time').textContent=v.time;const add=Number(v.addedMinutes||m?.addedMinutes)||0;$('addedTime').hidden=add<=0;$('addedTime').textContent=add>0?'+'+add:'';$('time').classList.toggle('long-time',String(v.time||'').length>6);
   $('quality').textContent=stale?'BAĞLANTI YOK':'';
   colorTeam('homeTeam',kitColor(homeColor));colorTeam('awayTeam',kitColor(awayColor));
   $('home').title=m?.home||'';$('away').title=m?.away||'';

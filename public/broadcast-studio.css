@@ -208,4 +208,7 @@ dialog.cast-reji-dialog .cast-room-input:focus{outline:2px solid #ffcd27;outline
  .cast-desk-full .cast-two-teams .cast-player-selection input,.cast-desk-full .cast-two-teams .cast-player-selection select,.cast-desk-full .cast-two-teams .cast-sub-row select{font-size:10px}
 }
 @container (max-width:720px){.cast-desk-full .cast-two-teams .cast-event-buttons button::after{font-size:8px}.cast-desk-full .cast-tool-dock button{font-size:8px}}
-.cast-desk-full.cast-camera-role .cast-tool-dock button:is([data-tool="rosterHome"],[data-tool="rosterAway"],[data-tool="sponsor"],[data-tool="ad"],[data-tool="graphics"],[data-tool="log"]){display:none}
+
+
+/* Both authenticated operators can operate the shared desk. */
+.cast-desk-full.cast-camera-role>.broadcast-settings-panel{display:grid}.cast-desk-full.cast-camera-role>.broadcast-monitor{grid-column:1;grid-template-rows:minmax(0,1fr) auto auto auto auto auto}.cast-desk-full.cast-camera-role .broadcast-scene-bar{display:grid}.broadcast-operator-clock{display:flex;align-items:center;justify-content:center;gap:4px;flex-wrap:wrap}.cast-added-badge{display:inline-block;background:#ffcd27;color:#24132a;border-radius:4px;padding:2px 5px;font-size:.8em;font-weight:900;white-space:nowrap}.cast-added-badge[hidden]{display:none!important}
