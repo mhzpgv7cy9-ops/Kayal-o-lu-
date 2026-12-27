@@ -18,7 +18,7 @@ const constantEqual=(a,b)=>typeof a==='string'&&typeof b==='string'&&a.length===
 const cookie=(req,name)=>String(req.headers?.cookie||'').match(new RegExp('(?:^|;\\s*)'+name+'=([a-f0-9]{64})(?:;|$)'))?.[1]||'';
 const flowCookie=(res,value,max)=>res.setHeader('Set-Cookie','ks_youtube_flow='+value+'; Path=/api/cast-youtube; HttpOnly; Secure; SameSite=Lax; Max-Age='+max);
 const text=x=>typeof x==='string'?x.replace(/[\u0000-\u001f\u007f]/g,'').slice(0,160):'';
-class YtError extends Error{constructor(status,message){super(message);this.status=status}}
+class YtError extends Error{constructor(status,message,diagnostic=''){super(message);this.status=status;this.diagnostic=diagnostic}}
 function configFields(env){
  const client=String(env.GOOGLE_YOUTUBE_CLIENT_ID||'').trim(),secret=String(env.GOOGLE_YOUTUBE_CLIENT_SECRET||'').trim(),redirect=String(env.GOOGLE_YOUTUBE_REDIRECT_URI||'').trim();
  const issues=[];
@@ -67,10 +67,24 @@ const START="-- ks-yt-start\nif not redis.call('GET',KEYS[1]) then return 0 end;
 const CONSUME="-- ks-yt-consume\nif redis.call('GET',KEYS[1])~=ARGV[1] or redis.call('GET',KEYS[2])~=ARGV[2] or not redis.call('GET',KEYS[3]) then return 0 end;redis.call('DEL',KEYS[1]);return 1";
 const FINISH="-- ks-yt-finish\nif redis.call('GET',KEYS[1])~=ARGV[1] or not redis.call('GET',KEYS[2]) then return 0 end;redis.call('SET',KEYS[3],ARGV[2],'EX',ARGV[3]);redis.call('DEL',KEYS[1],KEYS[4]);return 1";
 const FAILURE="-- ks-yt-failure\nif redis.call('GET',KEYS[1])~=ARGV[1] then return 0 end;redis.call('DEL',KEYS[1]);redis.call('SET',KEYS[2],ARGV[2],'EX',600);return 1";
-const ERRORS={denied:'Google erişimine izin verilmedi.',authorization:'Google bağlantısı tamamlanamadı. Yeniden deneyin.',channel:'Bu Google hesabında erişilebilen YouTube kanalı bulunamadı.',cancelled:'Bağlantı iptal edildi.'};
+const ERRORS={denied:'Google erişimine izin verilmedi.',authorization:'Google bağlantısı tamamlanamadı. Yeniden deneyin.',channel:'Bu Google hesabında erişilebilen YouTube kanalı bulunamadı.',cancelled:'Bağlantı iptal edildi.',
+ client_invalid:'Google istemci kimliğini veya gizli anahtarı kabul etmedi (invalid_client). Vercel’de Client Secret değerini Google Clients ekranındaki güncel gizli anahtarla değiştirin; Production redeploy yapın.',
+ grant_invalid:'Google yetkilendirme kodunu kabul etmedi (invalid_grant). Yönetim paneline dönüp yeni bağlantı başlatın.',
+ redirect_invalid:'Google yönlendirme adresini kabul etmedi (redirect_uri_mismatch). Google ve Vercel adreslerinin tam eşleştiğini kontrol edin.',
+ token_request:'Google erişim belirtecini veremedi. Google OAuth istemci ayarlarını kontrol edin.',
+ token_scope:'Google beklenen YouTube yayın yönetimi iznini vermedi. Data Access bölümünde youtube.force-ssl kapsamını ve onay ekranını kontrol edin.',
+ token_format:'Google erişim belirteci eksik veya geçersiz döndü. Yeniden bağlanın.',
+ token_refresh:'Google yenileme belirtecini vermedi. Google hesap izinlerinden KayalıCast bağlantısını kaldırıp tekrar bağlayın.',
+ channel_api:'Google izni alındı fakat YouTube kanal listesi okunamadı. YouTube Data API v3 etkinliğini ve hesabı kontrol edin.',
+ channel_forbidden:'Google izni alındı fakat YouTube API kanal bilgisine erişimi reddetti. YouTube Data API v3 ve kanal yönetici hesabını kontrol edin.',
+ channel_quota:'Google izni alındı fakat YouTube API kotası dolu. Daha sonra tekrar deneyin.',
+ storage:'Google bağlantısı alındı ancak yönetim oturumuna kaydedilemedi. Yönetimden tekrar giriş yapıp bağlanın.'};
 async function jsonRequest(fetchImpl,url,options={}){
  let response,body;try{response=await fetchImpl(url,{...options,redirect:'error',signal:AbortSignal.timeout(10000),cache:'no-store'});body=await response.json()}catch{throw new YtError(502,'Google veya YouTube şu anda yanıt vermiyor.')}
  if(!response.ok){const reason=body?.error?.errors?.[0]?.reason;
+  if(url===TOKEN){const code=body?.error;const diagnostic=({invalid_client:'client_invalid',unauthorized_client:'client_invalid',invalid_grant:'grant_invalid',redirect_uri_mismatch:'redirect_invalid'})[code]||'token_request';throw new YtError(502,ERRORS[diagnostic],diagnostic)}
+  if(reason==='quotaExceeded'||reason==='dailyLimitExceeded')throw new YtError(429,ERRORS.channel_quota,'channel_quota');
+  if(['accessNotConfigured','insufficientPermissions','forbidden','youtubeSignupRequired'].includes(reason)||response.status===403)throw new YtError(403,ERRORS.channel_forbidden,'channel_forbidden');
   if(response.status===401)throw new YtError(401,'YouTube oturumu sona erdi. Google hesabını yeniden bağlayın.');
   if(reason==='liveStreamingNotEnabled'||reason==='insufficientLivePermissions')throw new YtError(403,'Bu kanalda canlı yayın izinleri etkin değil. YouTube Studio’dan kontrol edin.');
   throw new YtError(502,'YouTube isteği tamamlanamadı. Kanal izinlerini ve kota durumunu kontrol edin.')
@@ -285,17 +299,18 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
   const consumed=Number(await redis('EVAL',CONSUME,3,key,activeKey(owner),sessionKey(owner),raw,stateHash));
   if(!consumed)return callbackDone(res);
   if(req.query?.error||typeof req.query?.code!=='string'||!req.query.code||req.query.code.length>2048){await fail(owner,stateHash,'denied');return callbackDone(res)}
-  try{
+  let stage='token_request';try{
    const params=new URLSearchParams({client_id:cfg.client,client_secret:cfg.secret,code:req.query.code,code_verifier:saved.verifier,grant_type:'authorization_code',redirect_uri:cfg.redirect});
    const token=await jsonRequest(fetchImpl,TOKEN,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded',Accept:'application/json'},body:params.toString()});
    const access=token?.access_token,ttl=Math.min(MAX_TOKEN_TTL,Math.floor(Number(token?.expires_in)));
-   if(typeof access!=='string'||!access||access.length>4096||!Number.isFinite(ttl)||ttl<30||String(token.scope||'').split(/\s+/).indexOf(SCOPE)===-1)throw Error('invalid token');
-   const channels=await channelList(fetchImpl,access);
+   if(typeof access!=='string'||!access||access.length>4096||!Number.isFinite(ttl)||ttl<30){await fail(owner,stateHash,'token_format');return callbackDone(res)}
+   if(token.scope&&String(token.scope).split(/\s+/).indexOf(SCOPE)===-1){await fail(owner,stateHash,'token_scope');return callbackDone(res)}
+   stage='channel_api';const channels=await channelList(fetchImpl,access);
    if(!channels.length){await fail(owner,stateHash,'channel');return callbackDone(res)}
    const refresh=typeof token?.refresh_token==='string'&&token.refresh_token.length<=4096?token.refresh_token:'';
-   const encrypted=seal(cfg.secret,owner,{access,refresh,expiresAt:now()+ttl*1000,channels});
-   await redis('EVAL',FINISH,4,activeKey(owner),sessionKey(owner),tokenKey(owner),resultKey(owner),stateHash,encrypted,String(refresh?DASH_TTL:ttl));
-  }catch{await fail(owner,stateHash,'authorization')}
+   stage='storage';const encrypted=seal(cfg.secret,owner,{access,refresh,expiresAt:now()+ttl*1000,channels});
+   const stored=await redis('EVAL',FINISH,4,activeKey(owner),sessionKey(owner),tokenKey(owner),resultKey(owner),stateHash,encrypted,String(refresh?DASH_TTL:ttl));if(!stored)throw Error('storage');
+  }catch(e){await fail(owner,stateHash,Object.prototype.hasOwnProperty.call(ERRORS,e?.diagnostic)?e.diagnostic:stage)}
   return callbackDone(res)
  }
  return async function handler(req,res){

@@ -8,7 +8,7 @@ const channel='UC5hDAWoPiNP-qc9fmiwo7CA',foreign='UC'+'d'.repeat(22),scope='http
 const env={GOOGLE_YOUTUBE_CLIENT_ID:'123-abc.apps.googleusercontent.com',GOOGLE_YOUTUBE_CLIENT_SECRET:'example-test-secret-not-real',GOOGLE_YOUTUBE_REDIRECT_URI:origin+'/api/cast-youtube'};
 const token='fake-google-access-token-for-test',streamKey='fake-stream-key-test-only',streamId='stream-owned';
 function mock(){
- let live='ready',streamState='ready',privacy='private',bound='',clock=1234567890000,failBind=false;const data=new Map([['kayaliogluspor:session:'+owner,'1'],['kayaliogluspor:session:'+owner2,'1']]),requests=[];
+ let live='ready',streamState='ready',privacy='private',bound='',clock=1234567890000,failBind=false,tokenError=null;const data=new Map([['kayaliogluspor:session:'+owner,'1'],['kayaliogluspor:session:'+owner2,'1']]),requests=[];
  async function redis(cmd,...args){
   if(cmd==='GET')return data.get(args[0])??null;
   if(cmd==='SET'){if(args.includes('NX')&&data.has(args[0]))return null;data.set(args[0],args[1]);return 'OK'}
@@ -29,7 +29,7 @@ function mock(){
   const u=new URL(value),form=typeof options.body==='string'?new URLSearchParams(options.body):null;
   requests.push({url:u,options,form});
   let result;
-  if(u.origin==='https://oauth2.googleapis.com'){assert.equal(form.get('client_secret'),env.GOOGLE_YOUTUBE_CLIENT_SECRET);assert.ok(['authorization_code','refresh_token'].includes(form.get('grant_type')));result={access_token:token,refresh_token:'fake-refresh-token-test-only',expires_in:3600,scope};}
+  if(u.origin==='https://oauth2.googleapis.com'){if(tokenError)return {ok:false,status:401,json:async()=>({error:tokenError,error_description:'private secret must not be revealed'})};assert.equal(form.get('client_secret'),env.GOOGLE_YOUTUBE_CLIENT_SECRET);assert.ok(['authorization_code','refresh_token'].includes(form.get('grant_type')));result={access_token:token,refresh_token:'fake-refresh-token-test-only',expires_in:3600,scope};}
   else if(u.pathname.endsWith('/channels')){assert.equal(options.headers.Authorization,'Bearer '+token);assert.equal(u.searchParams.get('mine'),'true');result={items:[{id:channel,snippet:{title:'Club TV'}}]}}
   else if(u.hostname==='upload.youtube.com'){assert.equal(u.protocol,'https:');assert.equal(options.method,'PUT');assert.equal(options.redirect,'error');assert.ok(Buffer.isBuffer(options.body));streamState='active';return {ok:true,status:200,json:async()=>({})}}
   else if(options.method==='DELETE'&&['/youtube/v3/liveBroadcasts','/youtube/v3/liveStreams'].includes(u.pathname)){assert.ok(['broadcast-owned','dash-owned'].includes(u.searchParams.get('id')));return {ok:true,status:204,json:async()=>null}}
@@ -54,7 +54,7 @@ function mock(){
  }
  const begin=async()=>{const response=await invoke('start'),url=new URL(response.data.authorizationUrl),flowCookie=response.headers['Set-Cookie'].split(';')[0];return {response,url,state:url.searchParams.get('state'),flowCookie}};
  const finish=async(flow,overrides={})=>invoke('',{method:'GET',tokenValue:'',requestOrigin:'',flowCookie:flow.flowCookie,query:{state:flow.state,code:'authorization-test-code'},...overrides});
- return {data,requests,invoke,begin,finish,redis,fetchImpl,advance:ms=>clock+=ms,setLifecycle:v=>live=v,failBinding:()=>failBind=true}
+ return {data,requests,invoke,begin,finish,redis,fetchImpl,advance:ms=>clock+=ms,setLifecycle:v=>live=v,failBinding:()=>failBind=true,failToken:v=>tokenError=v}
 }
 test('OAuth least-scope setup URL and strict origin; callback owner works without Strict cookie',async()=>{
  const m=mock();
@@ -129,3 +129,5 @@ test('prepare failure deletes only freshly created verified non-live resources',
 });
 
 test('invalid OAuth values are diagnosed only to admins without including secret values',async()=>{const m=mock(),bad='not-a-client-id-exposed-test',handler=createCastYouTubeHandler({env:{...env,GOOGLE_YOUTUBE_CLIENT_ID:bad},redis:m.redis,fetchImpl:m.fetchImpl});let result;const res={setHeader(){},status(n){this.code=n;return this},json(v){result=v;return this}};await handler({method:'POST',query:{action:'status'},headers:{host:domain,origin,cookie:'ks_session='+admin}},res);assert.equal(res.code,422);assert.match(result.error,/GOOGLE_YOUTUBE_CLIENT_ID biçimi hatalı/);assert.doesNotMatch(JSON.stringify(result),new RegExp(bad));await handler({method:'POST',query:{action:'status'},headers:{host:domain,origin,cookie:''}},res);assert.equal(res.code,401);assert.doesNotMatch(JSON.stringify(result),/GOOGLE_YOUTUBE_CLIENT_ID/)});
+
+test('Google callback reports exact safe provider category without exposing credentials or Google description',async()=>{const m=mock();m.failToken('invalid_client');await m.finish(await m.begin());const result=await m.invoke('status');assert.equal(result.data.connected,false);assert.match(result.data.message,/invalid_client/);assert.doesNotMatch(JSON.stringify(result),/private secret must not be revealed|example-test-secret|authorization-test-code/);const otherStatus=await m.invoke('status',{tokenValue:other});assert.equal(otherStatus.data.message,'')});
