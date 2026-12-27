@@ -11,6 +11,15 @@ struct ClubMatch: Decodable, Identifiable, Sendable {
     let awayScore: Int?
     let minute: String?
     let lineup: String?
+    let substitutes: String?
+    let homeLineup: String?
+    let homeSubstitutes: String?
+    let awayLineup: String?
+    let awaySubstitutes: String?
+    var rosters: CastLineups {
+        CastLineups.resolve(awayTeam: away, legacyLineup: lineup, legacySubs: substitutes, homeLineup: homeLineup,
+                            homeSubs: homeSubstitutes, awayLineup: awayLineup, awaySubs: awaySubstitutes)
+    }
     var score: String { "\(homeScore.map(String.init) ?? "–") : \(awayScore.map(String.init) ?? "–")" }
     var clock: String {
         switch status {

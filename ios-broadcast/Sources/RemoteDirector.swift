@@ -11,6 +11,10 @@ struct DirectorMatch: Decodable, Sendable {
     let status: String
     let lineup: String
     let substitutes: String
+    let homeLineup: String?
+    let homeSubstitutes: String?
+    let awayLineup: String?
+    let awaySubstitutes: String?
 }
 struct DirectorState: Decodable, Sendable {
     let match: DirectorMatch?
@@ -49,6 +53,12 @@ struct DirectorState: Decodable, Sendable {
         return String(format: "%02d:%02d", n / 60, n % 60)
     }
     func eventActive(at timestamp: Int64) -> Bool { eventUntil > timestamp && eventUntil <= updatedAt + 10_000 }
+    func goalAnimationProgress(at timestamp: Int64) -> Double? {
+        guard eventActive(at: timestamp), ["home","away"].contains(goalSide),
+              let match, CastTeam.isClubTeam(goalSide == "home" ? match.home : match.away) else { return nil }
+        let deadline = max(0, eventUntil - 2_000)
+        return CastGoalAnimation.progress(deadline: Double(deadline) / 1000, now: Double(timestamp) / 1000)
+    }
     var valid: Bool {
         (0...10800).contains(seconds) && updatedAt > 0 &&
         updatedAt < 10_000_000_000_000 && eventUntil >= 0 &&
@@ -76,6 +86,7 @@ enum DirectorRoomCode {
 
 // Match the web broadcast scoreboard abbreviations, independent of UIKit.
 enum CastTeam {
+    static func isClubTeam(_ name: String?) -> Bool { knownCrest(name) == "/club-logo.png" }
     static func short(_ name: String?) -> String {
         let locale = Locale(identifier: "tr_TR")
         let value = name ?? ""
@@ -117,5 +128,38 @@ enum CastTeam {
         func linear(_ x: Double) -> Double { x <= 0.04045 ? x / 12.92 : pow((x + 0.055) / 1.055, 2.4) }
         let luminance = 0.2126 * linear(r) + 0.7152 * linear(g) + 0.0722 * linear(b)
         return luminance > 0.179
+    }
+}
+
+
+// Pure timing utility: bounded 5-second, no restart on unrelated revisions.
+enum CastGoalAnimation {
+    static let duration = 5.0
+    static func progress(deadline: Double, now: Double) -> Double? {
+        guard deadline.isFinite, now.isFinite, deadline > now, deadline - now <= duration else { return nil }
+        return max(0, min(1, 1 - (deadline - now) / duration))
+    }
+    static func frame(_ progress: Double?) -> String {
+        progress.map { String(Int($0 * 20)) } ?? ""
+    }
+}
+
+
+// v151 explicitly names home/away; older snapshots used lineup for the club itself.
+struct CastLineups {
+    let home: String
+    let homeSubs: String
+    let away: String
+    let awaySubs: String
+    static func resolve(awayTeam: String?, legacyLineup: String?, legacySubs: String?,
+                        homeLineup: String?, homeSubs: String?, awayLineup: String?, awaySubs: String?) -> Self {
+        let oldAway = homeLineup == nil && awayLineup == nil && CastTeam.isClubTeam(awayTeam)
+        return Self(home: homeLineup ?? (oldAway ? "" : legacyLineup ?? ""),
+                    homeSubs: homeSubs ?? (oldAway ? "" : legacySubs ?? ""),
+                    away: awayLineup ?? (oldAway ? legacyLineup ?? "" : ""),
+                    awaySubs: awaySubs ?? (oldAway ? legacySubs ?? "" : ""))
+    }
+    static func rows(_ text: String) -> [String] {
+        text.split(whereSeparator: \.isNewline).map { String($0).trimmingCharacters(in: .whitespacesAndNewlines) }.filter { !$0.isEmpty }.prefix(11).map { String($0.prefix(100)) }
     }
 }

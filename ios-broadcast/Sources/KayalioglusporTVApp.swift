@@ -20,6 +20,8 @@ struct StudioView: View {
     @State private var showClipImporter = false
     @State private var confirmClipPlayback = false
     @State private var minute = ""
+    @State private var homeScorer = ""
+    @State private var awayScorer = ""
     @State private var fullMonitor = false
     @State private var roomCode = ""
     private let gold = Color(red: 1, green: 0.8, blue: 0.15)
@@ -203,8 +205,14 @@ struct StudioView: View {
         VStack(alignment: .leading, spacing: 5) {
             Text(side == "home" ? (model.match?.home ?? "Ev sahibi") : (model.match?.away ?? "Deplasman"))
                 .font(.caption.weight(.bold))
+            TextField("Golcü (isteğe bağlı)", text: side == "home" ? $homeScorer : $awayScorer)
+                .textFieldStyle(.roundedBorder)
             HStack {
-                Button("⚽ Gol +") { Task { await model.changeGoal(side, by: 1) } }.tint(.red)
+                Button("⚽ Gol +") {
+                    let scorer = side == "home" ? homeScorer : awayScorer
+                    if side == "home" { homeScorer = "" } else { awayScorer = "" }
+                    Task { await model.changeGoal(side, by: 1, scorer: scorer) }
+                }.tint(.red)
                 Button("− Düzelt") { Task { await model.changeGoal(side, by: -1) } }
             }.buttonStyle(.bordered)
             HStack {

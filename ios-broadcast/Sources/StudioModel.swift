@@ -143,7 +143,7 @@ final class StudioModel: ObservableObject {
         if directorConnected {
             guard let m = directorState?.match else { return nil }
             return ClubMatch(id: m.id, home: m.home, away: m.away, date: "", status: m.status,
-                             homeScore: m.homeScore, awayScore: m.awayScore, minute: m.minute, lineup: m.lineup)
+                             homeScore: m.homeScore, awayScore: m.awayScore, minute: m.minute, lineup: m.lineup, substitutes: m.substitutes, homeLineup: m.homeLineup, homeSubstitutes: m.homeSubstitutes, awayLineup: m.awayLineup, awaySubstitutes: m.awaySubstitutes)
         }
         return manualMode ? local.overlay(match) : match
     }
@@ -154,9 +154,10 @@ final class StudioModel: ObservableObject {
         localClock = local.clock
         await updateOverlay()
     }
-    func changeGoal(_ side: String, by delta: Int) async {
+    func changeGoal(_ side: String, by delta: Int, scorer: String = "") async {
         guard manualMode, !directorLocked else { return }
-        local.adjust(side, delta: delta); await updateOverlay()
+        let clubGoal = CastTeam.isClubTeam(side == "home" ? match?.home : match?.away)
+        local.adjust(side, delta: delta, scorer: scorer, clubGoal: clubGoal); await updateOverlay()
     }
     func toggleClock() async {
         guard manualMode, !directorLocked else { return }
@@ -332,11 +333,13 @@ final class StudioModel: ObservableObject {
         let goal: String?
         if let remote { goal = remote.eventActive(at: directorTime) ? remote.goalSide : nil }
         else { goal = manualMode ? local.activeGoal : nil }
+        let goalProgress = remote != nil ? remote?.goalAnimationProgress(at: directorTime) : (manualMode ? local.goalAnimationProgress : nil)
+        let goalText = remote?.goalText ?? (manualMode ? local.activeGoalText : nil) ?? ""
         guard let data = StudioGraphics.make(match: effectiveMatch, scene: selectedScene,
             showScore: remote?.score ?? showScore, showLogo: requestedScene == .sponsor || (remote?.showLogo ?? showLogo),
             sponsorName: selectedSponsorName, sponsorData: remote != nil ? directorSponsorData : sponsorData,
             rehearsal: rehearsalOverride ?? !sending,
-            goalSide: goal,
+            goalSide: goal, goalProgress: goalProgress, goalLabel: goalText,
             renderScale: quality.renderScale, director: remote, directorTime: directorTime,
             clockOverride: remote?.clock(at: directorTime), announcement: announcementPlaying, homeCrestData: homeCrestData, awayCrestData: awayCrestData) else { return }
         do { try await setBroadcastOverlay(data, mixer: mixer) }
@@ -393,14 +396,14 @@ final class StudioModel: ObservableObject {
                     if self.directorConnected {
                         let stamp = self.directorTime
                         let remote = self.directorState
-                        let version = (remote?.clock(at: stamp) ?? "") + "|" + String(remote?.eventActive(at: stamp) ?? false)
+                        let version = (remote?.clock(at: stamp) ?? "") + "|" + String(remote?.eventActive(at: stamp) ?? false) + "|" + CastGoalAnimation.frame(remote?.goalAnimationProgress(at: stamp))
                         if version != self.lastOverlayState {
                             self.lastOverlayState = version
                             await self.updateOverlay()
                         }
                     } else if self.manualMode {
                         self.localClock = clock
-                        let version = clock + (self.local.activeGoal ?? "")
+                        let version = clock + (self.local.activeGoal ?? "") + "|" + CastGoalAnimation.frame(self.local.goalAnimationProgress)
                         if version != self.lastOverlayState {
                             self.lastOverlayState = version
                             await self.updateOverlay()

@@ -14,7 +14,7 @@ struct FootballBroadcastControl: Sendable {
     var baseSeconds = 0
     var startedAt: TimeInterval?
     var events: [Event] = []
-    var goal: (side: String, until: TimeInterval)?
+    var goal: (side: String, until: TimeInterval, scorer: String, celebrationUntil: TimeInterval)?
     var now: TimeInterval { ProcessInfo.processInfo.systemUptime }
     var running: Bool { startedAt != nil }
     var seconds: Int { min(10800, max(0, baseSeconds + Int(startedAt.map { max(0, now - $0) } ?? 0))) }
@@ -40,14 +40,24 @@ struct FootballBroadcastControl: Sendable {
         events.insert(Event(minute: String(format: "%02d:%02d", seconds / 60, seconds % 60), label: name, side: side), at: 0)
         if events.count > 80 { events.removeLast() }
     }
-    mutating func adjust(_ side: String, delta: Int) {
+    var activeGoalText: String? {
+        guard let goal, now < goal.until, !goal.scorer.isEmpty else { return nil }
+        return "GOL! · " + goal.scorer
+    }
+    var goalAnimationProgress: Double? {
+        guard let goal, now < goal.until else { return nil }
+        return CastGoalAnimation.progress(deadline: goal.celebrationUntil, now: now)
+    }
+    mutating func adjust(_ side: String, delta: Int, scorer: String = "", clubGoal: Bool = false) {
         guard ["home", "away"].contains(side), [-1, 1].contains(delta) else { return }
         let old = side == "home" ? home : away
         let score = min(99, max(0, old + delta))
         guard score != old else { return }
         if side == "home" { home = score } else { away = score }
-        log(delta > 0 ? "Gol" : "Gol düzeltildi", side: side)
-        goal = delta > 0 ? (side, now + 3.5) : nil
+        let name = String(scorer.trimmingCharacters(in: .whitespacesAndNewlines).prefix(100))
+        log(delta > 0 ? (name.isEmpty ? "Gol" : "Gol · " + name) : "Gol düzeltildi", side: side)
+        let stamp = now
+        goal = delta > 0 ? (side, stamp + (clubGoal ? 7 : 3.5), name, clubGoal ? stamp + 5 : 0) : nil
     }
     mutating func toggle() {
         guard phase != .half, phase != .end else { return }
@@ -76,6 +86,6 @@ struct FootballBroadcastControl: Sendable {
         guard let match else { return nil }
         return ClubMatch(id: match.id, home: match.home, away: match.away, date: match.date,
             status: phase == .end ? "finished" : phase == .ready ? "scheduled" : "live",
-            homeScore: home, awayScore: away, minute: clock, lineup: match.lineup)
+            homeScore: home, awayScore: away, minute: clock, lineup: match.lineup, substitutes: match.substitutes, homeLineup: match.homeLineup, homeSubstitutes: match.homeSubstitutes, awayLineup: match.awayLineup, awaySubstitutes: match.awaySubstitutes)
     }
 }

@@ -27,7 +27,7 @@ enum StudioGraphics {
         Bundle.main.url(forResource: name, withExtension: "png").flatMap { UIImage(contentsOfFile: $0.path) }
     }
     static func make(match: ClubMatch?, scene: StudioScene, showScore: Bool, showLogo: Bool,
-                     sponsorName: String, sponsorData: Data?, rehearsal: Bool, goalSide: String? = nil, renderScale: CGFloat = 1, director: DirectorState? = nil, directorTime: Int64 = 0, clockOverride: String? = nil, announcement: Bool = false, homeCrestData: Data? = nil, awayCrestData: Data? = nil) -> Data? {
+                     sponsorName: String, sponsorData: Data?, rehearsal: Bool, goalSide: String? = nil, goalProgress: Double? = nil, goalLabel: String = "", renderScale: CGFloat = 1, director: DirectorState? = nil, directorTime: Int64 = 0, clockOverride: String? = nil, announcement: Bool = false, homeCrestData: Data? = nil, awayCrestData: Data? = nil) -> Data? {
         let format = UIGraphicsImageRendererFormat()
         format.scale = renderScale
         format.opaque = false
@@ -76,21 +76,28 @@ enum StudioGraphics {
             if scene != .camera && !announcement {
                 box(CGRect(origin: .zero, size: size), burgundy)
                 box(CGRect(x: 0, y: 0, width: 1280, height: 8), gold)
-                if showLogo && scene != .sponsor { image(asset("club-logo"), in: CGRect(x: 540, y: 130, width: 200, height: 122)) }
-                if scene != .sponsor { title(scene.rawValue.uppercased(with: Locale(identifier: "tr_TR")), CGRect(x: 0, y: 266, width: 1280, height: 76), 52, gold, centered: true) }
+                if showLogo && scene != .sponsor && scene != .lineup { image(asset("club-logo"), in: CGRect(x: 540, y: 130, width: 200, height: 122)) }
+                if scene != .sponsor && scene != .lineup { title(scene.rawValue.uppercased(with: Locale(identifier: "tr_TR")), CGRect(x: 0, y: 266, width: 1280, height: 76), 52, gold, centered: true) }
                 if scene == .lineup {
-                    let rows = (match?.lineup ?? "").split(separator: "\n").prefix(11)
-                    let substitutes = (director?.match?.substitutes ?? "").split(separator: "\n").prefix(11)
-                    if rows.isEmpty { title("Onaylı ilk 11 henüz girilmedi", CGRect(x: 0, y: 380, width: 1280, height: 50), 28, .white, centered: true) }
-                    if !substitutes.isEmpty {
-                        title("İLK 11", CGRect(x: 70, y: 328, width: 550, height: 30), 24, gold)
-                        title("YEDEKLER", CGRect(x: 680, y: 328, width: 550, height: 30), 24, gold)
-                        for (index, row) in rows.enumerated() { title(String(row), CGRect(x: 70, y: 360 + index * 26, width: 550, height: 27), 20) }
-                        for (index, row) in substitutes.enumerated() { title(String(row), CGRect(x: 680, y: 360 + index * 26, width: 550, height: 27), 20) }
-                    } else {
-                        for (index, row) in rows.enumerated() {
-                            title(String(row), CGRect(x: 80 + (index / 6) * 620, y: 346 + (index % 6) * 49, width: 580, height: 45), 25)
-                        }
+                    title("İLK 11 ve YEDEKLER", CGRect(x: 0, y: 118, width: 1280, height: 60), 37, gold, centered: true)
+                    let rosters = match?.rosters ?? CastLineups(home: "", homeSubs: "", away: "", awaySubs: "")
+                    let sides = [(match?.home ?? "Ev sahibi", rosters.home, rosters.homeSubs, homeColor, homeCrestData),
+                                 (match?.away ?? "Deplasman", rosters.away, rosters.awaySubs, awayColor, awayCrestData)]
+                    for (index, side) in sides.enumerated() {
+                        let x = CGFloat(36 + index * 614)
+                        let crest = side.4.flatMap { UIImage(data: $0) } ?? (CastTeam.isClubTeam(side.0) ? asset("club-logo") : nil)
+                        box(CGRect(x: x, y: 183, width: 598, height: 46), side.3)
+                        if let crest { image(crest, in: CGRect(x: x + 6, y: 186, width: 40, height: 40)) }
+                        title(side.0, CGRect(x: x + (crest == nil ? 12 : 56), y: 190, width: crest == nil ? 574 : 530, height: 36), 26, ink(side.3))
+                        box(CGRect(x: x, y: 230, width: 598, height: 392), UIColor(white: 0.08, alpha: 0.82))
+                        box(CGRect(x: x + 304, y: 240, width: 1, height: 368), UIColor(white: 0.6, alpha: 0.4))
+                        title("İLK 11", CGRect(x: x + 10, y: 241, width: 284, height: 30), 22, gold)
+                        title("YEDEKLER", CGRect(x: x + 315, y: 241, width: 273, height: 30), 22, gold)
+                        let first = CastLineups.rows(side.1), bench = CastLineups.rows(side.2)
+                        if first.isEmpty { title("Henüz açıklanmadı", CGRect(x: x + 10, y: 280, width: 284, height: 38), 18, .white) }
+                        if bench.isEmpty { title("Henüz açıklanmadı", CGRect(x: x + 315, y: 280, width: 273, height: 38), 18, .white) }
+                        for (i, row) in first.enumerated() { title(row, CGRect(x: x + 10, y: CGFloat(276 + i * 30), width: 284, height: 29), 18) }
+                        for (i, row) in bench.enumerated() { title(row, CGRect(x: x + 315, y: CGFloat(276 + i * 30), width: 273, height: 29), 18) }
                     }
                 } else if scene == .sponsor {
                     if !sponsorName.isEmpty, let sponsorData, let sponsor = UIImage(data: sponsorData) {
@@ -112,6 +119,25 @@ enum StudioGraphics {
                 box(CGRect(x: 167, y: 76, width: 132, height: 30), purple)
                 let clock = clockOverride ?? match?.clock ?? "MAÇ SEÇİN"
                 title(clock, CGRect(x: 170, y: 81, width: 126, height: 25), clock.count > 10 ? 13 : 17, .white, centered: true)
+                // Gentle one-directional red/gold sweep; no flashing or strobe.
+                if scene == .camera, let progress = goalProgress, let side = goalSide,
+                   CastTeam.isClubTeam(side == "home" ? match?.home : match?.away) {
+                    let rect = CGRect(x: 32, y: 28, width: 402, height: 48)
+                    context.cgContext.saveGState()
+                    context.cgContext.clip(to: rect)
+                    box(rect, burgundy)
+                    let left = 32 + CGFloat(progress) * 402
+                    box(CGRect(x: left - 118, y: 28, width: 118, height: 48), gold)
+                    box(CGRect(x: left - 127, y: 28, width: 9, height: 48), UIColor(white: 1, alpha: 0.8))
+                    box(CGRect(x: 32, y: 28, width: 402, height: 6), gold)
+                    box(CGRect(x: 32, y: 70, width: 402, height: 6), gold)
+                    // Contrast plaque keeps the moving sweep out of the text.
+                    box(CGRect(x: 112, y: 34, width: 242, height: 36), UIColor(red: 0.48, green: 0.02, blue: 0.10, alpha: 0.95))
+                    title("GOOOOOL!", CGRect(x: 116, y: 35, width: 234, height: 35), 28, gold, centered: true)
+                    context.cgContext.restoreGState()
+                    box(CGRect(x: 167, y: 76, width: 132, height: 30), purple)
+                    title(match?.score ?? "– : –", CGRect(x: 170, y: 80, width: 126, height: 25), 20, .white, centered: true)
+                }
             }
             if showLogo || announcement || scene == .sponsor {
                 let logoRect = CGRect(x: 1170, y: 24, width: 76, height: 76)
@@ -126,10 +152,10 @@ enum StudioGraphics {
                 box(CGRect(x: 1138, y: 548, width: 110, height: 24), UIColor(white: 0.08, alpha: 0.85))
                 title(rehearsal ? "REKLAM" : "SPONSOR", CGRect(x: 1144, y: 551, width: 98, height: 22), 15, .white, centered: true)
             }
-            if !announcement, let goalSide, ["home", "away"].contains(goalSide), scene == .camera {
+            if !announcement, let goalSide, ["home", "away"].contains(goalSide), scene == .camera, !showScore || goalProgress == nil {
                 let goalColor = goalSide == "home" ? homeColor : awayColor
                 let goalTeam = goalSide == "home" ? match?.home ?? "" : match?.away ?? ""
-                let label = director.flatMap { $0.goalText.isEmpty ? nil : $0.goalText } ?? ("GOL! · " + goalTeam)
+                let label = !goalLabel.isEmpty ? goalLabel : ("GOL! · " + goalTeam)
                 box(CGRect(x: 32, y: 116, width: 402, height: 42), goalColor)
                 title(label, CGRect(x: 47, y: 124, width: 372, height: 34), 23, ink(goalColor))
                 box(CGRect(x: 32, y: 158, width: 402, height: 39), purple)

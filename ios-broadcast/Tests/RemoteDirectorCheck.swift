@@ -34,11 +34,30 @@ struct RemoteDirectorCheck {
         precondition(snapshot.state.clock(at: 1800000002500) == "50:02")
         precondition(snapshot.state.eventActive(at: 1800000004999))
         precondition(!snapshot.state.eventActive(at: 1800000005000))
+        // First five seconds use club-only animation; last two show scorer.
+        let goalPayload = payload.replacingOccurrences(of: "1800000005000", with: "1800000007000")
+        let goal = try JSONDecoder().decode(DirectorSnapshot.self, from: Data(goalPayload.utf8)).state
+        precondition(goal.goalAnimationProgress(at: 1800000000000) == 0)
+        precondition(abs((goal.goalAnimationProgress(at: 1800000004000) ?? -1) - 0.8) < 0.0001)
+        precondition(goal.goalAnimationProgress(at: 1800000005000) == nil)
+        precondition(goal.eventActive(at: 1800000006999))
+        precondition(goal.goalText == "GOL · Fırat Aydan")
+        let repeatPayload = goalPayload.replacingOccurrences(of: #""updatedAt":1800000000000"#, with: #""updatedAt":1800000003000"#)
+        let repeated = try JSONDecoder().decode(DirectorSnapshot.self, from: Data(repeatPayload.utf8)).state
+        precondition(repeated.goalAnimationProgress(at: 1800000004000) == goal.goalAnimationProgress(at: 1800000004000))
+        let awayGoal = try JSONDecoder().decode(DirectorSnapshot.self, from: Data(goalPayload.replacingOccurrences(of: #""goalSide":"home""#, with: #""goalSide":"away""#).utf8)).state
+        precondition(awayGoal.goalAnimationProgress(at: 1800000000000) == nil)
+        let legacy = CastLineups.resolve(awayTeam: "Kayalıoğluspor", legacyLineup: "Kayalı oyuncu", legacySubs: "Kayalı yedek", homeLineup: nil, homeSubs: nil, awayLineup: nil, awaySubs: nil)
+        precondition(legacy.home.isEmpty && legacy.away == "Kayalı oyuncu" && legacy.awaySubs == "Kayalı yedek")
+        let explicit = CastLineups.resolve(awayTeam: "Kayalıoğluspor", legacyLineup: "Ev", legacySubs: "Ev yedek", homeLineup: "Ev", homeSubs: "Ev yedek", awayLineup: "Kayalı", awaySubs: "Kayalı yedek")
+        precondition(explicit.home == "Ev" && explicit.away == "Kayalı" && explicit.homeSubs == "Ev yedek" && explicit.awaySubs == "Kayalı yedek")
+        let bounded = CastLineups.rows(Array(repeating:"Oyuncu",count:20).joined(separator:"\n"))
+        precondition(bounded.count == 11)
         let ready = try JSONDecoder().decode(DirectorSnapshot.self, from: Data(payload.replacingOccurrences(of: #""phase":"second""#, with: #""phase":"ready""#).utf8))
         precondition(ready.state.clock(at: 1800000002500) == "MAÇ ÖNCESİ")
         let invalid = payload.replacingOccurrences(of: #""scene":"camera""#, with: #""scene":"startYouTube""#)
         let bad = try JSONDecoder().decode(DirectorSnapshot.self, from: Data(invalid.utf8))
         precondition(!bad.valid(for: code))
-        print("Remote director decoding, capability, clock, event and scene checks passed.")
+        print("Remote director decoding, capability, clock, goal timing, both-side rosters, event and scene checks passed.")
     }
 }
