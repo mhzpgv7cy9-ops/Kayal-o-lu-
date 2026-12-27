@@ -30,6 +30,15 @@ function configFields(env){
  else {try{const u=new URL(redirect);if(u.href!=='https://kayaliogluspor.vercel.app/api/cast-youtube'||u.username||u.password)throw Error('redirect')}catch{issues.push('GOOGLE_YOUTUBE_REDIRECT_URI biçimi hatalı. Tam /api/cast-youtube yönlendirme adresini girin.')}}
  return {client,secret,redirect,issues};
 }
+// This runs only for a signed-in administrator after Google's client-auth failure.
+ // Show the same four-character mask as Google's client screen; never expose a whole credential,
+ // arbitrary env value, OAuth code, provider description, or Redis record.
+function clientFailureDetail(cfg){
+ const modern=/^GOCSPX-[A-Za-z0-9_-]{20,100}$/.test(cfg.secret);
+ if(!modern)return ' Vercel’de çalışan Client Secret, yeni Google OAuth gizli anahtarı (GOCSPX- ile başlayan) biçiminde değil. Doğru anahtarı Production değişkenine girin.';
+ const suffix=cfg.secret.slice(-4);
+ return ' Vercel’de çalışan gizli anahtar sonu: ****'+suffix+'. Google Clients ekranında Enabled olan yeni anahtarın son dört hanesiyle karşılaştırın. Eşleşiyorsa Google değişikliğinin etkinleşmesini bekleyin; eşleşmiyorsa Production gizli anahtarını güncelleyin.';
+}
 function config(env){
  const {client,secret,redirect,issues}=configFields(env);
  if(issues.length)return null;
@@ -68,7 +77,8 @@ const CONSUME="-- ks-yt-consume\nif redis.call('GET',KEYS[1])~=ARGV[1] or redis.
 const FINISH="-- ks-yt-finish\nif redis.call('GET',KEYS[1])~=ARGV[1] or not redis.call('GET',KEYS[2]) then return 0 end;redis.call('SET',KEYS[3],ARGV[2],'EX',ARGV[3]);redis.call('DEL',KEYS[1],KEYS[4]);return 1";
 const FAILURE="-- ks-yt-failure\nif redis.call('GET',KEYS[1])~=ARGV[1] then return 0 end;redis.call('DEL',KEYS[1]);redis.call('SET',KEYS[2],ARGV[2],'EX',600);return 1";
 const ERRORS={denied:'Google erişimine izin verilmedi.',authorization:'Google bağlantısı tamamlanamadı. Yeniden deneyin.',channel:'Bu Google hesabında erişilebilen YouTube kanalı bulunamadı.',cancelled:'Bağlantı iptal edildi.',
- client_invalid:'Google istemci kimliğini veya gizli anahtarı kabul etmedi (invalid_client). Vercel’de Client Secret değerini Google Clients ekranındaki güncel gizli anahtarla değiştirin; Production redeploy yapın.',
+ client_invalid:'Google istemci kimliğini veya gizli anahtarı kabul etmedi (invalid_client).',
+ client_unauthorized:'Google bu OAuth istemcisine yetkilendirme kodu değişimi izni vermedi (unauthorized_client). Web uygulaması türünü ve Google Auth Platform istemci ayarlarını kontrol edin.',
  grant_invalid:'Google yetkilendirme kodunu kabul etmedi (invalid_grant). Yönetim paneline dönüp yeni bağlantı başlatın.',
  redirect_invalid:'Google yönlendirme adresini kabul etmedi (redirect_uri_mismatch). Google ve Vercel adreslerinin tam eşleştiğini kontrol edin.',
  token_request:'Google erişim belirtecini veremedi. Google OAuth istemci ayarlarını kontrol edin.',
@@ -82,7 +92,7 @@ const ERRORS={denied:'Google erişimine izin verilmedi.',authorization:'Google b
 async function jsonRequest(fetchImpl,url,options={}){
  let response,body;try{response=await fetchImpl(url,{...options,redirect:'error',signal:AbortSignal.timeout(10000),cache:'no-store'});body=await response.json()}catch{throw new YtError(502,'Google veya YouTube şu anda yanıt vermiyor.')}
  if(!response.ok){const reason=body?.error?.errors?.[0]?.reason;
-  if(url===TOKEN){const code=body?.error;const diagnostic=({invalid_client:'client_invalid',unauthorized_client:'client_invalid',invalid_grant:'grant_invalid',redirect_uri_mismatch:'redirect_invalid'})[code]||'token_request';throw new YtError(502,ERRORS[diagnostic],diagnostic)}
+  if(url===TOKEN){const code=body?.error;const diagnostic=({invalid_client:'client_invalid',unauthorized_client:'client_unauthorized',invalid_grant:'grant_invalid',redirect_uri_mismatch:'redirect_invalid'})[code]||'token_request';throw new YtError(502,ERRORS[diagnostic],diagnostic)}
   if(reason==='quotaExceeded'||reason==='dailyLimitExceeded')throw new YtError(429,ERRORS.channel_quota,'channel_quota');
   if(['accessNotConfigured','insufficientPermissions','forbidden','youtubeSignupRequired'].includes(reason)||response.status===403)throw new YtError(403,ERRORS.channel_forbidden,'channel_forbidden');
   if(response.status===401)throw new YtError(401,'YouTube oturumu sona erdi. Google hesabını yeniden bağlayın.');
@@ -332,7 +342,7 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
     if(typeof id==='string'&&HEX.test(id)){try{const r=await dashRecord(owner,cfg,id);activeDash={sessionId:id,broadcastId:r.broadcastId,privacy:r.privacy,status:r.phase}}catch{}}
     let entry=null;try{entry=await recordFor(owner,cfg)}catch(e){if(!activeDash)throw e}
     const result=await redis('GET',resultKey(owner));
-    return send(res,200,{configured:true,connected:!!entry,channels:entry?.record.channels||[],expiresAt:entry?.record.expiresAt||null,message:ERRORS[result]||'',activeDash})
+    return send(res,200,{configured:true,connected:!!entry,channels:entry?.record.channels||[],expiresAt:entry?.record.expiresAt||null,message:(ERRORS[result]||'')+(result==='client_invalid'?clientFailureDetail(cfg):''),activeDash})
 
    }
    if(!cfg)return send(res,503,{error:'Google OAuth henüz yapılandırılmadı.',configured:false});
