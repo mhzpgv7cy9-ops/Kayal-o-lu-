@@ -8,3 +8,5 @@ ios-broadcast/Info.plist
 ios-broadcast/build/
 
 /public/vendor/cast/
+
+/public/vendor/ocr/

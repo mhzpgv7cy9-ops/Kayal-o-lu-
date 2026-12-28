@@ -20,12 +20,12 @@ export function openCastAudio(doc=globalThis.document){
  if(!Context)throw Error('Bu tarayıcı yayın sesini işlemeyi desteklemiyor. Güncel Chrome kullanın.');
  const ctx=new Context({sampleRate:48000}),destination=ctx.createMediaStreamDestination(),silence=ctx.createConstantSource();
  silence.offset.value=0;silence.connect(destination);silence.start();
- let source=null,track=null,closed=false;
+ let source=null,track=null,closed=false,lastResume=0;const resume=()=>{if(closed||doc.hidden||ctx.state==='running'||Date.now()-lastResume<2000)return;lastResume=Date.now();void ctx.resume().catch(()=>{})};doc.addEventListener?.('visibilitychange',resume);
  // Resume directly in the click gesture, before any network operation.
  const resumed=ctx.resume();
  return {destination,async ready(){await resumed;if(ctx.state!=='running')throw Error('Yayın sesi başlatılamadı. Tarayıcı izinlerini kontrol edin.')},
-  select(next){const chosen=next&&next.kind==='audio'&&next.readyState==='live'&&next.enabled&&!next.muted?next:null;if(chosen===track)return;try{source?.disconnect()}catch{}source=null;track=chosen;if(track){source=ctx.createMediaStreamSource(new MediaStream([track]));source.connect(destination)}},
-  async close(){if(closed)return;closed=true;try{source?.disconnect();silence.stop();silence.disconnect();destination.stream.getTracks().forEach(t=>t.stop());await ctx.close()}catch{}}
+  select(next){resume();const chosen=next&&next.kind==='audio'&&next.readyState==='live'&&next.enabled&&!next.muted?next:null;if(chosen===track)return;try{source?.disconnect()}catch{}source=null;track=chosen;if(track){source=ctx.createMediaStreamSource(new MediaStream([track]));source.connect(destination)}},
+  async close(){if(closed)return;closed=true;doc.removeEventListener?.('visibilitychange',resume);try{source?.disconnect();silence.stop();silence.disconnect();destination.stream.getTracks().forEach(t=>t.stop());await ctx.close()}catch{}}
  };
 }
 export async function loadCastEncoder(profile=dashProfile('720p30')){

@@ -304,3 +304,12 @@ dialog.cast-reji-dialog .cast-room-input:focus{outline:2px solid #ffcd27;outline
 .cast-desk-full.broadcast-fullscreen.cast-camera-role>.broadcast-monitor>.broadcast-canvas{min-height:85px}
 .cast-desk-full .cast-director-devices{overflow-y:auto;max-height:170px}
 @media(max-height:440px){.cast-desk-full.broadcast-fullscreen>.broadcast-fullscreen-toolbar{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}}
+
+/* Important incidents: local review; never replaces the live program. */
+.cast-event-archive{display:grid;gap:8px;margin-top:14px;padding-top:12px;border-top:1px solid #505158;min-width:0}
+.cast-event-archive select,.cast-event-archive input[type=range]{width:100%;min-width:0;max-width:100%}
+.cast-event-preview{width:100%;max-height:43vh;object-fit:contain;background:#111;aspect-ratio:16/9;border-radius:6px}
+.cast-event-review-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.cast-event-review-controls button{min-height:36px;font-size:12px}
+.cast-event-time{text-align:center;font-variant-numeric:tabular-nums;color:#ffcd27}
+.cast-event-archive [hidden]{display:none!important}

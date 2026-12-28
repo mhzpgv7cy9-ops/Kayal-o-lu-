@@ -144,3 +144,15 @@ test('Full HD output is declared to YouTube and MPD at actual 1080p60; arbitrary
 
 test('stop idempotently verifies completed owned broadcast after YouTube detaches and removes stream',async()=>{const m=mock();await m.finish(await m.begin());const made=await m.invoke('dashPrepare',{body:{channelId:channel,title:'Stop detached test',confirm:true}});const sessionId=made.data.sessionId;m.setLifecycle('complete');m.setBound('');m.setMissingStream(true);assert.equal((await m.invoke('dashStatus',{body:{sessionId}})).status,409);const stopped=await m.invoke('dashStop',{body:{sessionId}});assert.equal(stopped.status,200);assert.equal(stopped.data.status,'stopped');assert.equal(stopped.data.lifecycleStatus,'complete');assert.equal((await m.invoke('dashStop',{body:{sessionId}})).data.status,'stopped');assert.equal((await m.invoke('status')).data.activeDash,null)});
 test('explicit stop can complete exact owned live broadcast even if media no longer bound; foreign channel stays protected',async()=>{const m=mock();await m.finish(await m.begin());const made=await m.invoke('dashPrepare',{body:{channelId:channel,title:'Stop live detached test',confirm:true}});const sessionId=made.data.sessionId;m.setLifecycle('live');m.setBound('');m.setMissingStream(true);m.setBroadcastChannel(foreign);assert.equal((await m.invoke('dashStop',{body:{sessionId}})).status,409);assert.equal(m.requests.filter(x=>x.url.pathname.endsWith('/transition')).length,0);m.setBroadcastChannel(channel);assert.equal((await m.invoke('dashStop',{body:{sessionId}})).data.status,'stopped');const transitions=m.requests.filter(x=>x.url.pathname.endsWith('/transition'));assert.equal(transitions.length,1);assert.equal(transitions[0].url.searchParams.get('id'),'broadcast-owned');assert.equal(transitions[0].url.searchParams.get('broadcastStatus'),'complete')});
+
+test('OAuth and Studio never replace a running camera document',async()=>{
+ const {readFileSync}=await import('node:fs');
+ const s=readFileSync(new URL('../public/cast-youtube.js',import.meta.url),'utf8'),result=readFileSync(new URL('../public/cast-youtube-result.js',import.meta.url),'utf8');
+ assert.match(s,/windowRef\.open\('about:blank','_blank'/);
+ assert.match(s,/popup\.opener=null/);
+ assert.match(s,/popup\.location\.replace\(href\)/);
+ assert.doesNotMatch(s,/windowRef\.location\.assign/);
+ assert.match(s,/if\(direct\?\.isActive\(\)\|\|isCameraOpen\(\)\)/);
+ assert.match(result,/ks-youtube-auth-popup/);
+ assert.match(result,/window\.close\(\)/);
+});

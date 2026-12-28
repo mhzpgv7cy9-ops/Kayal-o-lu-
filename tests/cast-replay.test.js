@@ -32,3 +32,36 @@ test('unattached controller cannot start a fake replay; attach and detach do not
  assert.equal(calls,0);replay.detach();assert.equal(replay.status().durationMs,0);assert.equal(replay.status().active,false);
  assert.throws(()=>replay.attach(replay.canvas),/yeniden kaydedilemez/);
 });
+
+import {EventReplayArchive,IMPORTANT_CAST_EVENTS} from '../public/cast-replay.js';
+const realFrame=(at,size=128)=>({at,blob:new Blob([new Uint8Array(size)],{type:'image/jpeg'}),width:854,height:480});
+test('important match actions preserve pre-event and post-event camera images for review',()=>{
+ let at=30000;const archive=new EventReplayArchive({now:()=>at,wallNow:()=>1234});
+ const prior=Array.from({length:301},(_,i)=>realFrame(i*100));
+ assert.ok(IMPORTANT_CAST_EVENTS.has('goal')&&IMPORTANT_CAST_EVENTS.has('save')&&IMPORTANT_CAST_EVENTS.has('red'));
+ assert.ok(!IMPORTANT_CAST_EVENTS.has('throwIn'));
+ assert.ok(archive.mark({label:'GOL',match:'Kayalıoğluspor – Rakip',minute:'22:13'},prior));
+ assert.equal(archive.clips.length,0);
+ for(;at<=40000;at+=100)archive.frame(realFrame(at));
+ assert.equal(archive.pending.length,0);assert.equal(archive.clips.length,1);
+ const clip=archive.clips[0];assert.equal(clip.label,'GOL');assert.equal(clip.frames[0].at,0);assert.equal(clip.eventMs,20000);assert.equal(clip.durationMs,30000);assert.ok(clip.frames.length<=151);assert.ok(clip.frames.at(-1).at>=29800);
+ const restored=new EventReplayArchive();restored.restore([clip]);assert.equal(restored.clips[0].durationMs,30000);assert.equal(restored.remove(clip.id),true);assert.equal(restored.clips.length,0);
+});
+test('loss of live video truncates an incident honestly; no initial frames means no saved clip',()=>{
+ let at=1000;const archive=new EventReplayArchive({now:()=>at,wallNow:()=>1234});
+ assert.equal(archive.mark({label:'GOL'},[]),null);const prior=[0,200,400,600,800,1000].map(x=>realFrame(x));
+ assert.ok(archive.mark({label:'GOL'},prior));at=1500;archive.frame(realFrame(at));at=2500;archive.frame(realFrame(at));
+ assert.equal(archive.pending.length,0);assert.equal(archive.clips.length,1);assert.equal(archive.clips[0].durationMs,1600);assert.match(archive.message,/kaydedildi/);
+});
+test('incident archive bounds stored clips and validates restored frames',()=>{
+ let at=1000;const archive=new EventReplayArchive({now:()=>at,wallNow:()=>at,maxCount:2,maxBytes:1500,clipBytes:800});
+ for(let i=0;i<4;i++){at+=10000;archive.mark({label:'KART '+i},[at-1000,at-800,at-600,at-400,at-200,at].map(t=>realFrame(t,250)));archive.finishAll()}
+ assert.ok(archive.clips.length<=2);assert.ok(archive.clips.reduce((n,c)=>n+c.bytes,0)<=1500);assert.ok(archive.clips.every(c=>c.bytes<=800));assert.equal(archive.clips[0].label,'KART 3');
+ archive.restore([{id:'bad',createdAt:1,frames:[{at:0,blob:{size:100}}]}]);assert.ok(!archive.clips.some(c=>c.id==='bad'));
+});
+test('goal clips survive later unprioritized shots and cards until goal capacity itself fills',()=>{
+ let at=1000;const archive=new EventReplayArchive({now:()=>at,wallNow:()=>at,maxCount:2});
+ const mark=(label,priority=false)=>{at+=10000;archive.mark({label,priority},[at-1000,at-800,at-600,at-400,at-200,at].map(t=>realFrame(t)));archive.finishAll()};
+ mark('GOL',true);for(let i=0;i<5;i++)mark('ŞUT '+i);assert.ok(archive.clips.some(c=>c.label==='GOL'));assert.ok(archive.clips.some(c=>c.label==='ŞUT 4'));
+ mark('GOL 2',true);assert.ok(archive.clips.every(c=>c.priority));mark('GOL 3',true);assert.equal(archive.clips[0].label,'GOL 3');assert.equal(archive.clips[1].label,'GOL 2');
+});

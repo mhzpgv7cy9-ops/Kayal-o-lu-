@@ -68,7 +68,7 @@ function drawContained(canvas,decoded){
  const ratio=Math.min(canvas.width/decoded.width,canvas.height/decoded.height),w=decoded.width*ratio,h=decoded.height*ratio;
  ctx.fillStyle='#000';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.drawImage(decoded.image,(canvas.width-w)/2,(canvas.height-h)/2,w,h)
 }
-export function createCastReplay({doc=globalThis.document,now=nowDefault,onChange=()=>{},continueCaptureDuringReplay=false}={}){
+export function createCastReplay({doc=globalThis.document,now=nowDefault,onChange=()=>{},continueCaptureDuringReplay=false,onFrame=()=>{},onDetach=()=>{}}={}){
  const capture=doc.createElement('canvas'),canvas=doc.createElement('canvas');
  capture.width=capture.height=canvas.width=canvas.height=1;
  const ring=new RollingReplayFrames();
@@ -86,6 +86,7 @@ export function createCastReplay({doc=globalThis.document,now=nowDefault,onChang
   mode=source?'buffering':'idle';message=reason;emit(true);return true
  }
  function detach(){
+  if(source)try{onDetach()}catch{}
   sourceGen++;source=null;captureJob=null;lastCaptureAttempt=-Infinity;if(captureTimer!==null)clearInterval(captureTimer);captureTimer=null;
   clearPlayback();ring.clear();capture.width=capture.height=1;mode='idle';message='Canlı görüntü gelince son 30 saniye yerel bellekte tutulur.';emit(true)
  }
@@ -118,7 +119,8 @@ export function createCastReplay({doc=globalThis.document,now=nowDefault,onChang
    if(blob.size>budget)blob=await jpeg(capture,.25);
    if(blob.size>budget&&width>640){const ratio=640/width;width=640;height=Math.max(1,Math.round(height*ratio));capture.width=width;capture.height=height;ctx.drawImage(activeSource,0,0,width,height);blob=await jpeg(capture,.36)}
    if(gen!==sourceGen||activeSource!==source||captureJob!==job||(!continueCaptureDuringReplay&&mode!=='buffering'))return false;
-   if(!ring.append({at,blob,width,height}))return false;
+   const frame={at,blob,width,height};if(!ring.append(frame))return false;
+   try{onFrame(frame)}catch{};
    if(mode==='buffering')message=ring.duration()>=29000?'Son yaklaşık 30 saniye hazır.':ring.duration()>=MIN_READY_MS?'Mevcut son görüntüler hazır; tampon doluyor.':'Son 30 saniye için tampon doluyor…';
    emit();return true
   }catch(e){
@@ -158,5 +160,67 @@ export function createCastReplay({doc=globalThis.document,now=nowDefault,onChang
   }catch{if(gen===playGen)stop('Tekrar karesi açılamadı; canlı görüntüye dönüldü.')}
   finally{decoded?.close();if(decodeJob===job)decodeJob=null}
  }
- return {canvas,attach,detach,dispose:detach,play,stop,status,captureNow:captureFrame}
+ return {canvas,attach,detach,dispose:detach,play,stop,status,captureNow:captureFrame,snapshot:()=>{const t=now();return ring.frames.length&&t-ring.frames[ring.frames.length-1].at<=MAX_GAP_MS?ring.snapshot(t):[]}}
+}
+
+// Event archive: a quiet, separate review player, never part of the on-air program.
+export const EVENT_PRE_MS=20000,EVENT_POST_MS=10000,EVENT_FRAME_MS=190;
+export const EVENT_MAX_COUNT=12,EVENT_MAX_BYTES=48*1024*1024,EVENT_CLIP_BYTES=5*1024*1024;
+export const IMPORTANT_CAST_EVENTS=new Set(['goal','penaltyGoal','ownGoal','disallowed','yellow','secondYellow','red','penalty','penaltyMissed','penaltySaved','shotOn','blockedShot','post','save','injury','review']);
+const validArchiveFrame=f=>f&&Number.isFinite(f.at)&&f.blob instanceof Blob&&f.blob.size>0&&f.blob.size<=EVENT_CLIP_BYTES;
+const archiveDuration=frames=>frames.length<2?0:Math.min(EVENT_PRE_MS+EVENT_POST_MS,frames[frames.length-1].at-frames[0].at+100);
+export class EventReplayArchive{
+ constructor({now=nowDefault,wallNow=Date.now,onChange=()=>{},preMs=EVENT_PRE_MS,postMs=EVENT_POST_MS,maxBytes=EVENT_MAX_BYTES,maxCount=EVENT_MAX_COUNT,clipBytes=EVENT_CLIP_BYTES}={}){Object.assign(this,{now,wallNow,onChange,preMs,postMs,maxBytes,maxCount,clipBytes});this.clips=[];this.pending=[];this.sequence=0;this.message='';this.lastFrameAt=-Infinity}
+ emit(){this.onChange(this)}
+ addFrame(clip,frame){if(!validArchiveFrame(frame)||frame.blob.size>this.clipBytes)return false;const last=clip.frames[clip.frames.length-1];if(last&&frame.at-last.at<EVENT_FRAME_MS)return false;clip.frames.push(frame);clip.bytes+=frame.blob.size;while(clip.frames.length>1&&clip.bytes>this.clipBytes)clip.bytes-=clip.frames.shift().blob.size;return true}
+ mark({label,match='',minute='',priority=false}={},prior=[]){const at=this.now();if(!prior.length||at-prior[prior.length-1].at>MAX_GAP_MS){this.message='Önemli an kaydı için canlı kamera görüntüsü gerekiyor.';this.emit();return null}
+  if(this.pending.length>=3)this.finish(this.pending.find(c=>!c.priority)||this.pending[0]);
+  const createdAt=this.wallNow(),clip={id:createdAt.toString(36)+'-'+(++this.sequence)+'-'+Math.random().toString(36).slice(2,8),createdAt,priority:priority===true,label:String(label||'ÖNEMLİ AN').slice(0,180),match:String(match).slice(0,180),minute:String(minute).slice(0,24),eventAt:at,endAt:at+this.postMs,frames:[],bytes:0};
+  for(const f of prior)if(f.at>=at-this.preMs&&f.at<=at)this.addFrame(clip,f);
+  this.lastFrameAt=prior[prior.length-1].at;this.pending.push(clip);this.message='Olay kaydı alınıyor · sonraki 10 saniye de eklenecek.';this.emit();return clip.id
+ }
+ frame(frame){if(!this.pending.length||!validArchiveFrame(frame))return;
+  if(frame.at-this.lastFrameAt>MAX_GAP_MS){this.finishAll();return}this.lastFrameAt=frame.at;
+  for(const clip of [...this.pending]){if(frame.at<=clip.endAt)this.addFrame(clip,frame);if(frame.at>=clip.endAt)this.finish(clip)}
+ }
+ tick(){for(const clip of [...this.pending])if(this.now()>=clip.endAt+MAX_GAP_MS)this.finish(clip)}
+ finish(clip){if(!this.pending.includes(clip))return;this.pending=this.pending.filter(x=>x!==clip);const duration=archiveDuration(clip.frames);
+  if(duration<500){this.message='Kayıt için yeterli kamera görüntüsü alınamadı.';this.emit();return}
+  // Normalize monotonic timestamps per clip, so clips remain seekable after a restart.
+  const first=clip.frames[0].at,frames=clip.frames.map(f=>({...f,at:f.at-first})),saved={id:clip.id,createdAt:clip.createdAt,priority:clip.priority,label:clip.label,match:clip.match,minute:clip.minute,frames,bytes:clip.bytes,durationMs:duration,eventMs:Math.max(0,Math.min(duration,clip.eventAt-first))};this.clips.unshift(saved);this.prune();this.message='Olay kaydedildi · önizleme yayını etkilemez.';this.emit()
+ }
+ finishAll(){for(const clip of [...this.pending])this.finish(clip)}
+ prune(){this.clips.sort((a,b)=>b.createdAt-a.createdAt);while(this.clips.length>this.maxCount||this.clips.reduce((sum,c)=>sum+c.bytes,0)>this.maxBytes){let i=this.clips.length-1;while(i>=0&&this.clips[i].priority===true)i--;this.clips.splice(i<0?this.clips.length-1:i,1)}}
+ restore(rows){for(const row of Array.isArray(rows)?rows:[]){if(!row||typeof row.id!=='string'||this.clips.some(c=>c.id===row.id)||!Number.isFinite(row.createdAt)||!Array.isArray(row.frames)||row.frames.length>200||!row.frames.every(validArchiveFrame)||row.frames.some((f,i)=>i&&f.at<=row.frames[i-1].at))continue;const bytes=row.frames.reduce((n,f)=>n+f.blob.size,0),durationMs=archiveDuration(row.frames);if(bytes>this.clipBytes||durationMs<500)continue;this.clips.push({...row,priority:row.priority===true,bytes,durationMs,label:String(row.label||'ÖNEMLİ AN').slice(0,180),eventMs:Math.max(0,Math.min(durationMs,Number(row.eventMs)||0))})}this.prune();this.emit()}
+ remove(id){const before=this.clips.length;this.clips=this.clips.filter(c=>c.id!==id);if(this.clips.length!==before){this.message='Seçilen olay kaydı silindi.';this.emit();return true}return false}
+}
+function openEventDB(indexedDB){return new Promise((resolve,reject)=>{if(!indexedDB){reject(Error('Yerel depolama desteklenmiyor.'));return}const req=indexedDB.open('ks-cast-event-replays',1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('clips'))req.result.createObjectStore('clips',{keyPath:'id'})};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);req.onblocked=()=>reject(Error('Yerel arşiv açılamadı.'))})}
+function readEventDB(db){return new Promise((resolve,reject)=>{const tx=db.transaction('clips','readonly'),r=tx.objectStore('clips').getAll();r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);tx.onabort=()=>reject(tx.error)})}
+function saveEventDB(db,clips){return new Promise((resolve,reject)=>{const tx=db.transaction('clips','readwrite'),s=tx.objectStore('clips');s.clear();for(const c of clips)s.put(c);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error)})}
+export function createEventReplayPanel({doc=globalThis.document,indexedDB=globalThis.indexedDB,enabled=true,now=nowDefault,snapshot=()=>[],getMeta=()=>({}),onStatus=()=>{}}={}){
+ const make=(tag,cls,text)=>{const e=doc.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
+ const element=make('section','cast-event-archive'),title=make('h3','','ÖNEMLİ ANLAR'),status=make('p','meta','Gol ve önemli olay tuşları otomatik kayıt alır.'),storage=make('p','meta','Kamera görüntüsü: önceki 20 + sonraki 10 sn; ses kaydedilmez. Bu cihazda en fazla 12 klip / 48 MB; goller öncelikli saklanır.'),items=make('select',''),preview=make('canvas','cast-event-preview'),timeline=make('input',''),timeLabel=make('output','cast-event-time'),controls=make('div','cast-event-review-controls');
+ items.setAttribute('aria-label','Kaydedilen önemli an');preview.width=854;preview.height=480;preview.setAttribute('aria-label','Yerel olay kaydı önizlemesi');timeline.type='range';timeline.min='0';timeline.max='0';timeline.step='100';timeline.value='0';timeline.setAttribute('aria-label','Olay kaydını ileri geri sar');status.setAttribute('role','status');
+ const btn=(title,fn)=>{const b=make('button','outline',title);b.type='button';b.addEventListener('click',fn);return b};
+ let selected='',position=0,playing=false,lastTick=0,playTimer=null,decodeToken=0,closed=false,db=null,loading=true,saving=false,dirty=false,persistedSignature='',loadError=false;
+ const archive=new EventReplayArchive({now,onChange:changed});
+ const markButton=btn('● Bu anı sakla',()=>mark({...getMeta(),label:'ÖNEMLİ AN'})),back=btn('◀ 5 sn',()=>seek(position-5000)),play=btn('▶ Oynat',()=>{if(playing)pause();else start()}),forward=btn('5 sn ▶',()=>seek(position+5000)),eventJump=btn('Olay anı',()=>{const c=current();if(c)seek(c.eventMs)}),remove=btn('Kaydı sil',()=>{pause();if(archive.remove(selected)){selected='';position=0;paint()}});
+ controls.append(back,play,forward,eventJump,remove);element.append(title,storage,markButton,status,items,preview,timeline,timeLabel,controls);
+ function current(){return archive.clips.find(c=>c.id===selected)}
+ function pause(){playing=false;if(playTimer!=null)clearInterval(playTimer);playTimer=null;play.textContent='▶ Oynat';decodeToken++}
+ const fmt=ms=>{const s=Math.floor(Math.max(0,ms)/1000);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
+ async function render(){const clip=current(),token=++decodeToken;timeline.value=String(position);timeLabel.textContent=fmt(position)+' / '+fmt(clip?.durationMs||0);if(!clip)return;const f=clip.frames[frameAt(clip.frames,position)];let decoded;try{decoded=await openFrame(f.blob,doc);if(token===decodeToken&&!closed)drawContained(preview,decoded)}catch{if(token===decodeToken)status.textContent='Kayıt karesi görüntülenemedi.'}finally{decoded?.close()}}
+ function seek(value){const c=current();if(!c)return;position=Math.max(0,Math.min(c.durationMs,Number(value)||0));lastTick=now();void render()}
+ function start(){const c=current();if(!c)return;if(position>=c.durationMs)position=0;playing=true;play.textContent='⏸ Duraklat';lastTick=now();playTimer=setInterval(()=>{const clip=current();if(!clip){pause();return}const t=now();position=Math.min(clip.durationMs,position+Math.max(0,t-lastTick));lastTick=t;void render();if(position>=clip.durationMs){playing=false;clearInterval(playTimer);playTimer=null;play.textContent='▶ Oynat'}},200);void render()}
+ function paint(){const keep=selected;items.replaceChildren(...archive.clips.map(c=>{const o=make('option','',[c.minute,c.label,c.match,'('+Math.round(c.durationMs/1000)+' sn)'].filter(Boolean).join(' · '));o.value=c.id;return o}));if(!archive.clips.length){const o=make('option','','Henüz olay kaydı yok');o.value='';items.append(o)}selected=archive.clips.some(c=>c.id===keep)?keep:(archive.clips[0]?.id||'');items.value=selected;const c=current();if(keep!==selected){pause();position=0}items.disabled=!c;preview.hidden=timeline.hidden=timeLabel.hidden=controls.hidden=!c;timeline.max=String(c?.durationMs||0);if(c){position=Math.min(position,c.durationMs);void render()}}
+ function changed(){if(closed)return;status.textContent=archive.message||'Gol ve önemli olay tuşları otomatik kayıt alır.';if(archive.pending.length)status.textContent+=' ('+archive.pending.length+' kayıt)';onStatus(archive.clips.length,archive.pending.length);paint();void persist()}
+ function fingerprint(){return archive.clips.map(c=>c.id).join('|')}
+ async function persist(){if(loading||!db||loadError)return;const signature=fingerprint();if(signature===persistedSignature)return;dirty=true;if(saving)return;saving=true;try{while(dirty){dirty=false;const snap=archive.clips.slice(),sig=fingerprint();await saveEventDB(db,snap);persistedSignature=sig;if(fingerprint()!==sig)dirty=true}}catch{loadError=true;storage.textContent='Cihaz depolama kaydı yapılamadı. Bu oturumda görüntüleyebilirsin.'}finally{saving=false;if(closed)db?.close()}}
+ if(enabled)void (async()=>{try{db=await openEventDB(indexedDB);if(closed){db.close();return}const rows=await readEventDB(db);archive.restore(rows);persistedSignature=(rows||[]).map(c=>c.id).join('|')}catch{loadError=true;storage.textContent='Yerel depolama kullanılamıyor; klipler yalnızca bu oturumda kalır.'}finally{loading=false;if(!closed)void persist()}})();else loading=false;
+ function mark(meta){if(!enabled||closed)return false;return !!archive.mark(meta,snapshot())}
+ const frame=f=>{if(enabled&&!closed)archive.frame(f)},finish=()=>{if(enabled&&!closed)archive.finishAll()};
+ items.addEventListener('change',()=>{pause();selected=items.value;position=0;timeline.max=String(current()?.durationMs||0);void render()});timeline.addEventListener('input',()=>seek(timeline.value));
+ const tick=enabled?setInterval(()=>archive.tick(),500):null;paint();
+ function dispose(){if(closed)return;finish();pause();closed=true;clearInterval(tick);if(!saving)db?.close()}
+ return {element,mark,frame,finish,pause,dispose,archive,open:()=>paint()}
 }
