@@ -45,3 +45,23 @@ html,body{width:100%;height:100%;margin:0;overflow:hidden;background:transparent
 
 #addedTime{background:#ffcd27;color:#24132a;font-weight:900;padding:3px 7px;border-radius:3px;margin-left:5px;font-size:18px}#addedTime[hidden]{display:none!important}
 #clock{flex-direction:row;justify-content:center;position:relative;gap:4px;padding:3px 4px 5px}#addedTime{font-size:16px;padding:2px 4px;margin-left:0}#quality:empty{display:none}#quality:not(:empty){position:absolute;top:100%;left:0;right:0;background:#3d174f}
+
+/* Match-day graphic: transparent canvas behind two animated side panels. */
+#scene.lineup-scene{background:transparent;border:0;display:block;padding:0;pointer-events:none}
+#scene.lineup-scene h1{position:absolute;left:480px;top:32px;width:320px;height:46px;margin:0;display:grid;place-items:center;background:#0e1119d1;border-left:5px solid #ffcd27;font-size:26px;color:#fff;box-sizing:border-box;animation:lineup-fade .42s ease-out both}
+#scene.lineup-scene #sceneLineup{position:absolute;inset:126px 32px auto;display:grid;grid-template-columns:540px 540px;justify-content:space-between;width:auto;gap:0;font-size:21px;overflow:visible}
+.lineup-card{height:500px;box-sizing:border-box;padding:0;min-width:0;background:#0c0f17bd;border:0;text-align:left;animation:lineup-slide .42s cubic-bezier(.2,.75,.25,1) both}
+.lineup-card.lineup-home{grid-column:1;--slide:-85px}.lineup-card.lineup-away{grid-column:2;--slide:85px}
+.lineup-card header{box-sizing:border-box;background:var(--kit,#ad142e);border-left:5px solid #ffcd27;border-bottom:0;height:54px;margin:0;padding:5px 10px;gap:12px;font-size:25px;overflow:hidden}
+.lineup-card header img{width:44px;height:44px}
+.lineup-inner{padding:10px 12px;display:grid;grid-template-columns:302px 200px;gap:14px}
+.lineup-inner section{min-width:0}.lineup-inner h3{font-size:17px;color:#ffda4b;margin:0 0 8px;white-space:nowrap}
+.lineup-inner ol{display:grid;gap:4px}
+.lineup-inner li{background:#293246ac;padding:4px 7px;box-sizing:border-box;height:32px;font-size:21px;line-height:24px;animation:lineup-fade .38s ease-out var(--row-delay) both}
+.lineup-inner li:nth-child(even){background:#1e2534ac}
+.lineup-inner .lineup-bench li{height:22px;font-size:15.5px;line-height:18px;padding:2px 5px}
+.lineup-inner .lineup-bench ol{gap:3px}
+.lineup-inner p{font-size:16px;margin:5px 0;color:white}
+@keyframes lineup-slide{from{transform:translateX(var(--slide));opacity:0}to{transform:translateX(0);opacity:1}}
+@keyframes lineup-fade{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){#scene.lineup-scene h1,.lineup-card,.lineup-inner li{animation:none}}

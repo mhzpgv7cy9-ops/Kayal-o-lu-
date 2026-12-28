@@ -35,3 +35,18 @@ export function substituteRoster(roster,outgoing,incoming){if(!outgoing||!incomi
 // Server time anchors a remote clock; local monotonic time remains separate.
 export function remoteMatch(state,now=Date.now()){if(!state?.match)return null;const s=Math.max(0,Math.min(10800,Math.floor((Number(state.seconds)||0)+(state.running?Math.max(0,now-(Number(state.updatedAt)||now))/1000:0))));const time=state.phase==='half'?'DEVRE ARASI':state.phase==='end'?'MAÇ SONU':state.phase==='ready'?'MAÇ ÖNCESİ':String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');return {...state.match,minute:time,addedMinutes:Math.max(0,Math.min(30,Math.floor(Number(state.addedMinutes)||0))),status:state.phase==='end'?'finished':state.phase==='ready'?'scheduled':'live'}}
 export function roomCode(value){const s=String(value||'').trim().replace(/[\u200B-\u200D\uFEFF]/g,'');const compact=s.replace(/[\s-]/g,'');if(/^[a-f0-9]{32}$/i.test(compact))return compact.toLowerCase();try{const u=new URL(s);const id=new URLSearchParams(u.hash.slice(1)).get('room');return /^[a-f0-9]{32}$/i.test(id||'')?id.toLowerCase():''}catch{return ''}}
+
+// Data shared by composed camera and transparent OBS overlay. No fabricated names.
+export function lineupGraphicColumns(match){
+ const fallback=clubSide(match?.away)&&!clubSide(match?.home)?'away':'home';
+ return ['home','away'].map(side=>({side,team:match?.[side]||'',players:parseRoster(match?.[side+'Lineup']??(side===fallback?match?.lineup:'')).slice(0,11),bench:parseRoster(match?.[side+'Substitutes']??(side===fallback?match?.substitutes:'')).slice(0,40)}));
+}
+export function lineupVisibleColumns(match){
+ const cols=lineupGraphicColumns(match),filled=cols.filter(c=>c.players.length||c.bench.length);
+ return filled.length?filled:cols;
+}
+export function lineupHeading(match){return lineupVisibleColumns(match).every(c=>c.players.length===11)?'İLK 11':'KADRO BİLGİSİ'}
+export function lineupBenchPage(bench,elapsed=0){
+ const size=16,total=Math.max(1,Math.ceil(bench.length/size)),page=Math.floor(Math.max(0,elapsed-1000)/6500)%total;
+ return {players:bench.slice(page*size,(page+1)*size),page:page+1,total};
+}

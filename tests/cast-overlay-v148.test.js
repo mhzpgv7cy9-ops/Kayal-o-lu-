@@ -65,3 +65,12 @@ test('lineup has both explicit teams, legacy club-only roster stays on correct s
  assert.equal(lineupColumns({homeLineup:Array.from({length:14},(_,i)=>'Oyuncu '+i).join('\n')})[0].players.length,11);
 });
 test('OBS graphic retains announced added time independently of the running clock',()=>{const s={match:{home:'A',away:'B',homeScore:1,awayScore:0,status:'live'},updatedAt:100000,seconds:5400,running:true,phase:'second',addedMinutes:5};assert.equal(remoteDisplay(s,103000).time,'90:03');assert.equal(remoteDisplay(s,103000).addedMinutes,5);assert.equal(remoteDisplay({...s,addedMinutes:0,phase:'half'},104000).addedMinutes,0)});
+test('lineup graphic omits unfilled rival, keeps confirmed reserves and pages without inventing lineup',async()=>{
+ const {lineupVisibleColumns,lineupHeading,lineupBenchPage}=await import('../public/cast-match.js');
+ const starting=Array.from({length:11},(_,i)=>(i+1)+' Oyuncu '+i).join('\n'),bench=Array.from({length:20},(_,i)=>(12+i)+' Yedek '+i);
+ const match={home:'Rakipspor',away:'Kayalıoğluspor',awayLineup:starting,awaySubstitutes:bench.join('\n')};
+ assert.equal(lineupVisibleColumns(match).length,1);assert.equal(lineupHeading(match),'İLK 11');
+ assert.deepEqual(lineupVisibleColumns(match)[0].bench,bench);
+ assert.deepEqual(lineupBenchPage(bench,2000).players,bench.slice(0,16));assert.deepEqual(lineupBenchPage(bench,8000).players,bench.slice(16));
+ assert.equal(lineupHeading({...match,awayLineup:'1 Oyuncu'}),'KADRO BİLGİSİ');
+});

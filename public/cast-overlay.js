@@ -1,8 +1,8 @@
 import {sameFixture,mergeFixtures} from './match-core.js?v=162';
 import {officialMatchRows} from './official-scores-ui.js?v=162';
 import {canonicalTeamKey,crestFor} from './team-crests.js?v=162';
-import {teamShort,safeKitColor,kitTextColor,parseRoster} from './cast-match.js?v=177';
-import {broadcastScore} from './broadcast-studio.js?v=178';
+import {teamShort,safeKitColor,kitTextColor,parseRoster,lineupVisibleColumns,lineupHeading,lineupBenchPage} from './cast-match.js?v=179';
+import {broadcastScore} from './broadcast-studio.js?v=179';
 export function selectCastMatch(saved,feed,params){
  const rows=officialMatchRows(mergeFixtures(saved||[],[],feed?.rows||[]),feed?.official);
  const id=params.get('match')||'';
@@ -48,7 +48,7 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
  const q=new URLSearchParams(location.search),room=remoteRoom(location.hash),$=id=>document.getElementById(id);
  const scale=()=>{$('stage').style.transform='scale('+Math.min(innerWidth/1280,innerHeight/720)+')'};
  scale();addEventListener('resize',scale);
- let saved=[],feed={},lastFeed=0,lastSuccess=0,lastMatch=null,busy=false,first=true,state=null,lostAt=0,revision=-1,lastLineup='',lastGoal='';
+ let saved=[],feed={},lastFeed=0,lastSuccess=0,lastMatch=null,busy=false,first=true,state=null,lostAt=0,revision=-1,lastLineup='',lastGoal='',lineupSince=0;
  const imageFailures=new WeakMap();
  const setImage=(el,url,fallback='')=>{let failed=imageFailures.get(el);if(!failed){failed=new Set();imageFailures.set(el,failed)}
   const valid=[imageURL(url,location.origin),imageURL(fallback,location.origin)].find(u=>u&&!failed.has(u));
@@ -68,18 +68,20 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
  function renderLineup(match,state,scene){
   const holder=$('sceneLineup'),lineup=scene==='lineup';
   $('scene').classList.toggle('lineup-scene',lineup);$('sceneClubLogo').hidden=lineup;$('sceneTeams').hidden=lineup;holder.hidden=!lineup;
-  if(!lineup){lastLineup='';holder.replaceChildren();return}
-  const columns=lineupColumns(match),signature=JSON.stringify([columns,state.homeCrest,state.awayCrest]);
+  if(!lineup){lastLineup='';lineupSince=0;holder.replaceChildren();return}if(!lineupSince)lineupSince=Date.now();
+  const columns=lineupVisibleColumns(match),elapsed=Date.now()-lineupSince,pages=columns.map(c=>lineupBenchPage(c.bench,elapsed)),signature=JSON.stringify([columns,pages,state.homeCrest,state.awayCrest,state.homeColor,state.awayColor]);
   if(signature===lastLineup)return;lastLineup=signature;holder.replaceChildren();
-  for(const column of columns){const card=document.createElement('article'),header=document.createElement('header'),img=document.createElement('img'),name=document.createElement('span');card.className='lineup-card';img.alt='';name.textContent=column.team||'Kadro';
-   setImage(img,teamCrestURL(column.team,state[column.side+'Crest'],location.origin),crestFor(column.team));header.append(img,name);card.append(header);
-   if(column.players.length){const list=document.createElement('ol');for(const player of column.players){const li=document.createElement('li');li.textContent=player;list.append(li)}card.append(list);if(column.players.length<11){const p=document.createElement('p');p.textContent=column.players.length+'/11 · EKSİK KADRO';card.append(p)}}
-   else{const p=document.createElement('p');p.textContent='Kadro henüz girilmedi';card.append(p)}holder.append(card);
+  for(const [index,column] of columns.entries()){const card=document.createElement('article'),header=document.createElement('header'),img=document.createElement('img'),name=document.createElement('span'),grid=document.createElement('div'),starters=document.createElement('section'),bench=document.createElement('section');
+   card.className='lineup-card lineup-'+column.side;card.style.setProperty('--kit',kitColor(state[column.side+'Color']));header.style.color=readableKitText(kitColor(state[column.side+'Color']));img.alt='';name.textContent=column.team||'Kadro';
+   setImage(img,teamCrestURL(column.team,state[column.side+'Crest'],location.origin),crestFor(column.team));header.append(img,name);card.append(header);grid.className='lineup-inner';starters.className='lineup-starters';bench.className='lineup-bench';
+   const group=(el,title,rows,empty)=>{const h=document.createElement('h3');h.textContent=title;el.append(h);const list=document.createElement('ol');for(const [i,player] of rows.entries()){const li=document.createElement('li');li.textContent=player;li.style.setProperty('--row-delay',i*28+'ms');list.append(li)}if(rows.length)el.append(list);else{const p=document.createElement('p');p.textContent=empty;el.append(p)}};
+   group(starters,column.players.length===11?'İLK 11':column.players.length+'/11 · EKSİK KADRO',column.players,'Kadro henüz girilmedi');
+   const page=pages[index];group(bench,'YEDEKLER'+(page.total>1?' '+page.page+'/'+page.total:''),page.players,'Henüz girilmedi');grid.append(starters,bench);card.append(grid);holder.append(card);
   }
  }
  function paintRemote(){
-  const v=remoteDisplay(state,Date.now(),lostAt);if(!v){hideAll();return}
-  const m=state.match,scene=outputScene(state.scene),sponsorURL=sponsorOnly(state,location.origin),titles={ready:'BİRAZDAN',lineup:lineupColumns(m).every(c=>c.players.length===11)?'İLK 11':'KADRO BİLGİSİ',half:'DEVRE ARASI',end:'MAÇ SONU'};
+  const v=remoteDisplay(state,Date.now(),lostAt);if(!v){hideAll();lastLineup='';lineupSince=0;return}
+  const m=state.match,scene=outputScene(state.scene),sponsorURL=sponsorOnly(state,location.origin),titles={ready:'BİRAZDAN',lineup:lineupHeading(m),half:'DEVRE ARASI',end:'MAÇ SONU'};
   $('scene').hidden=!titles[scene];$('sceneTitle').textContent=titles[scene]||'';$('sceneTeams').textContent=m?m.home+' – '+m.away:'';
   renderLineup(m,state,scene);
   paintScore(v,m,state.homeColor,state.awayColor,v.stale,state.homeCrest,state.awayCrest);$('points').style.backgroundColor=state.graphic==='light'?'#f5f5f5':'#3d174f';$('points').style.color=state.graphic==='light'?'#222':'#fff';$('score').hidden=!state.score||!m;

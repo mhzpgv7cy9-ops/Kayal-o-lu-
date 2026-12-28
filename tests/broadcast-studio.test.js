@@ -2,7 +2,7 @@ import test from 'node:test';import assert from 'node:assert/strict';import {rea
 test('score only reflects actual match; null is not a fabricated zero',()=>{assert.equal(broadcastScore({home:'Karabulut',away:'Kayalıoğlu',status:'scheduled',homeScore:null,awayScore:null}).score,'–  :  –');assert.equal(broadcastScore({home:'A',away:'B',status:'live',homeScore:1,awayScore:0,minute:'75'}).score,'1  :  0');assert.equal(broadcastScore({status:'finished'}).time,'MAÇ SONU')});
 test('camera requested only with device-appropriate 720p/1080p and tracks stop',()=>{assert.equal(localCameraConstraints().video.width.ideal,1280);assert.equal(localCameraConstraints('1080').video.width.ideal,1920);let stopped=0;stopMedia({getTracks:()=>[{stop(){stopped++}},{stop(){stopped++}}]});assert.equal(stopped,2)});
 test('video canvas draws score and test indicator; no fake stream or invented lineup',()=>{const outputs=[];const ctx={save(){},restore(){},scale(){},fillRect(){},fillText(v){outputs.push(v)},drawImage(){}};drawBroadcastFrame({width:1280,height:720,getContext:()=>ctx},{scene:'lineup',match:{home:'A',away:'B',status:'scheduled'}});assert.ok(outputs.includes('DENEME • YAYIN YOK'));assert.ok(outputs.includes('Onaylı ilk 11 henüz girilmedi'));assert.ok(outputs.includes('–  :  –'))});
-test('UI is admin gated and local camera; shell caches studio, microphone permission same origin only',()=>{const get=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');assert.match(get('public/app.js'),/if\(editGroup==='broadcast'\).*broadcastStudioView/);assert.match(get('public/sw.js'),/broadcast-studio\.js\?v=178/);assert.match(get('vercel.json'),/microphone=\(self\)/);assert.doesNotMatch(get('public/broadcast-studio.js'),/MediaRecorder|RTMPConnection/)});
+test('UI is admin gated and local camera; shell caches studio, microphone permission same origin only',()=>{const get=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');assert.match(get('public/app.js'),/if\(editGroup==='broadcast'\).*broadcastStudioView/);assert.match(get('public/sw.js'),/broadcast-studio\.js\?v=179/);assert.match(get('vercel.json'),/microphone=\(self\)/);assert.doesNotMatch(get('public/broadcast-studio.js'),/MediaRecorder|RTMPConnection/)});
 test('only mobile studio auto-opens in landscape, portrait-lock fallback and manual exit persist',async()=>{
  const {studioLayout}=await import('../public/broadcast-studio.js');
  let state=studioLayout({}, {type:'enter',phone:true,landscape:false});
@@ -75,4 +75,17 @@ test('partial lineup shows only supplied players and explicitly identifies missi
  const rows=Array.from({length:11},(_,i)=>(i+1)+' Oyuncu '+i).join('\n');labels.length=0;
  drawBroadcastFrame({width:1280,height:720,getContext:()=>ctx},{scene:'lineup',match:{home:'A',away:'B',homeLineup:rows,awayLineup:rows}});
  assert.ok(labels.includes('İLK 11'));assert.ok(!labels.some(x=>x.includes('EKSİK KADRO')));
+});
+test('lineup animates over actual video with visible small reserves rather than replacing the camera',()=>{
+ const commands=[],ctx={globalAlpha:1,save(){},restore(){},scale(){},fillRect(...a){commands.push(['rect',this.fillStyle,this.globalAlpha,...a])},fillText(v,x,y,w){commands.push(['text',v,this.font,this.globalAlpha,x,y,w])},drawImage(...a){commands.push(['image',...a])}};
+ const camera={readyState:4,videoWidth:1280,videoHeight:720},match={home:'Rakip',away:'Kayalıoğluspor',awayLineup:Array.from({length:11},(_,i)=>'Oyuncu '+i).join('\n'),awaySubstitutes:Array.from({length:13},(_,i)=>'Yedek '+i).join('\n')};
+ drawBroadcastFrame({width:1280,height:720,getContext:()=>ctx},{match,video:camera,scene:'lineup',lineupElapsed:2000,test:false});
+ const cameraIndex=commands.findIndex(c=>c[0]==='image'&&c[1]===camera);
+ const transparentIndex=commands.findIndex(c=>c[0]==='rect'&&c[1]==='rgba(12,15,23,.74)');
+ assert.ok(cameraIndex>=0&&transparentIndex>cameraIndex);
+ assert.ok(commands.find(c=>c[0]==='text'&&c[1]==='Yedek 12'&&c[2].includes('15.5px')));
+ assert.ok(commands.find(c=>c[0]==='text'&&c[1]==='Oyuncu 10'&&c[2].includes('21px')));
+ assert.ok(!commands.find(c=>c[0]==='text'&&c[1]==='Rakip'));
+ commands.length=0;drawBroadcastFrame({width:1280,height:720,getContext:()=>ctx},{match,video:camera,scene:'lineup',lineupElapsed:120,test:false});
+ assert.ok(commands.find(c=>c[0]==='text'&&c[1]==='Oyuncu 10'&&c[3]===0));
 });
