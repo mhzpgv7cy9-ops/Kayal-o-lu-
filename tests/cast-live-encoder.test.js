@@ -17,7 +17,7 @@ test('program output contains live graphics without false rehearsal watermark',(
 test('direct broadcast is restricted to club channel and explicit private-default action',()=>{
  const control=readFileSync(new URL('../public/cast-live-control.js',import.meta.url),'utf8'),studio=readFileSync(new URL('../public/broadcast-studio.js',import.meta.url),'utf8');
  assert.match(control,/UC5hDAWoPiNP-qc9fmiwo7CA/);assert.match(control,/option\(privacy,'private'/);assert.match(control,/isProgramReady\?\.\(\)/);assert.match(control,/state\.canStart&&segments>0/);assert.match(control,/state\.lifecycleStatus==='live'/);
- assert.match(studio,/getProgramCanvas:\(\)=>\{if\(doc.hidden\)renderProgramFrame/);assert.match(studio,/getProgramAudioTrack:/);assert.match(studio,/test:!\['buffering','starting','live'\]/);
+ assert.match(studio,/getProgramCanvas:\(\)=>\{renderProgramFrame/);assert.match(studio,/getProgramAudioTrack:/);assert.match(studio,/test:!\['buffering','starting','live'\]/);
 });
 
 test('slow or failed uploads are parallel, bounded and skip old media without ending the broadcast',async()=>{
@@ -29,3 +29,18 @@ test('slow or failed uploads are parallel, bounded and skip old media without en
 test('fatal authorization failure closes the bounded queue once',async()=>{const wait=ms=>new Promise(r=>setTimeout(r,ms));let fatal=0;const q=createCastUploadQueue({send:async()=>{throw Object.assign(Error('expired'),{status:410,permanent:true})},onFatal:()=>fatal++});q.push({number:1,bytes:Uint8Array.of(1)});await wait(30);assert.equal(fatal,1);await q.close()});
 
 test('Full HD mode selects real 1920×1080 at 60 FPS and keeps stable 720p mode available',()=>{const high=dashProfile('1080p60');assert.equal(high.width,1920);assert.equal(high.height,1080);assert.equal(high.frameRate,60);assert.equal(high.bitrate,5000000);assert.equal(dashProfile('720p30').frameRate,30);assert.equal(dashProfile('constructor').height,720)});
+
+test('remote/stale YouTube session is never stopped by automatic page disposal',()=>{
+ const control=readFileSync(new URL('../public/cast-live-control.js',import.meta.url),'utf8');
+ assert.match(control,/localPublisher=true;segments=0/);
+ assert.match(control,/if\(localPublisher&&active\(\)\)void finish\(\)/);
+ assert.match(control,/isLocalPublisher:\(\)=>localPublisher&&active\(\)/);
+});
+test('joining director during direct publishing preserves existing camera, encoder and audio',()=>{
+ const studio=readFileSync(new URL('../public/broadcast-studio.js',import.meta.url),'utf8');
+ assert.match(studio,/if\(stream&&!keepPublisher\)closeCamera\(\);publishingCamera=keepPublisher/);
+ assert.match(studio,/role==='camera'&&!publishingCamera/);
+ assert.match(studio,/previewOnly:true/);
+ assert.match(studio,/if\(role==='camera'&&!publishingCamera\)closeCamera\(\);publishingCamera=false/);
+ assert.match(studio,/now-lastCleanDraw>=95/);
+});

@@ -1,4 +1,4 @@
-import {DASH_FORMAT,dashProfile,openCastAudio,loadCastEncoder,createCastLiveEncoder} from './cast-live-encoder.js?v=191';
+import {DASH_FORMAT,dashProfile,openCastAudio,loadCastEncoder,createCastLiveEncoder} from './cast-live-encoder.js?v=193';
 const make=(doc,tag,text)=>{const e=doc.createElement(tag);if(text!=null)e.textContent=text;return e};
 const pause=ms=>new Promise(r=>setTimeout(r,ms));
 const CLUB_CHANNEL='UC5hDAWoPiNP-qc9fmiwo7CA';
@@ -15,7 +15,7 @@ export function createCastLiveControl(doc,{request,getProgramCanvas,getProgramAu
  const actions=make(doc,'div');actions.className='broadcast-actions';const start=make(doc,'button','● YouTube yayını başlat'),stop=make(doc,'button','■ Yayını durdur');start.type=stop.type='button';actions.append(start,stop);
  const watch=make(doc,'button','Yayın bağlantısını kopyala');watch.type='button';watch.hidden=true;watch.addEventListener('click',async()=>{if(!videoId)return;try{await windowRef.navigator.clipboard.writeText('https://www.youtube.com/watch?v='+videoId);status.textContent='Yayın bağlantısı kopyalandı. İzlemek için başka cihaz kullanın.'}catch{status.textContent='Yayın bağlantısı: https://www.youtube.com/watch?v='+videoId}});
  element.append(heading,note,row,actions,status,watch);
- let connected=false,channels=[],sessionId='',encoder=null,audio=null,phase='idle',generation=0,segments=0,polling=false,disposed=false,stopping=false,stopPromise=null,videoId='',lastUpload=0,started=false,selectedPrivacy='private',terminalMessage='',verifiedOnce=false,prepareStarted=0,lastWarn='',dropped=0;
+ let connected=false,channels=[],sessionId='',encoder=null,audio=null,phase='idle',generation=0,segments=0,polling=false,disposed=false,stopping=false,stopPromise=null,videoId='',lastUpload=0,started=false,selectedPrivacy='private',terminalMessage='',verifiedOnce=false,prepareStarted=0,lastWarn='',dropped=0,localPublisher=false;
  const active=()=>phase!=='idle';
  function setPhase(p,text){phase=p;if(text)status.textContent=text;start.disabled=active()||!connected||!channel.value||!getProgramCanvas;stop.disabled=!active()||stopping;channel.disabled=active()||!connected;title.disabled=privacy.disabled=videoQuality.disabled=active();onLiveStatus(p,status.textContent);element.setAttribute('data-live-phase',p)}
  function setConnection(data){connected=!!data?.connected;const prior=channel.value;channels=(Array.isArray(data?.channels)?data.channels:[]).filter(c=>c.id===CLUB_CHANNEL);if(!active()){channel.replaceChildren();option(channel,'','Kanal seçin');for(const c of channels)option(channel,c.id,c.title);if(channels.some(c=>c.id===prior))channel.value=prior;else if(channels.length===1)channel.value=channels[0].id;status.textContent=terminalMessage|| (connected?(channels.length?'Kayalıoğluspor TV bağlı. Kamerayı açıp yayın başlatabilirsiniz.':'Kayalıoğluspor TV bu Google hesabına bağlı değil. Doğru hesabı seçin.'):'Önce Google hesabınızı bağlayın.');setPhase('idle');if(data?.activeDash?.sessionId&&/^[a-f0-9]{64}$/.test(data.activeDash.sessionId)){sessionId=data.activeDash.sessionId;videoId=data.activeDash.broadcastId||'';watch.hidden=true;setPhase('stop-error','Önceki yayın oturumu açık kaldı. Yayını durdurup yeni yayın başlatın.')}}}
@@ -25,7 +25,7 @@ export function createCastLiveControl(doc,{request,getProgramCanvas,getProgramAu
   if(polling||!sessionId||stopping||gen!==generation)return;polling=true;
   try{
    while(sessionId&&!stopping&&!disposed&&gen===generation){
-    await pause(5000);if(!sessionId||stopping||disposed||gen!==generation)break;
+    await pause(7000);if(!sessionId||stopping||disposed||gen!==generation)break;
     let state;try{state=await request('dashStatus',{sessionId})}catch(e){if([401,403,404,410].includes(e?.status))throw e;setPhase('buffering','YouTube bağlantısı geçici olarak yavaşladı; yeniden deneniyor.');await pause(3000);continue}if(gen!==generation||stopping)break;
     if(state.lifecycleStatus==='complete'||state.lifecycleStatus==='revoked')throw Error('YouTube yayını sona erdi.');
     if(lastUpload&&Date.now()-lastUpload>20000){setPhase('buffering','Görüntü aktarımı yavaş; yeniden deneniyor. Yayın durdurulmadı.');continue;}
@@ -47,7 +47,7 @@ export function createCastLiveControl(doc,{request,getProgramCanvas,getProgramAu
   if(stopPromise)return stopPromise;
   stopping=true;const old=++generation,session=sessionId;setPhase('stopping','Yayın durduruluyor…');
   const task=(async()=>{
-   const enc=encoder;encoder=null;try{await enc?.stop()}catch{}try{await audio?.close()}catch{}audio=null;
+   const enc=encoder;encoder=null;try{await enc?.stop()}catch{}try{await audio?.close()}catch{}audio=null;localPublisher=false;
    if(session){try{let result;for(let i=0;i<5;i++){result=await request('dashStop',{sessionId:session});if(result.ok===true&&result.status!=='stopping')break;if(i<4)await pause(3500)}if(result?.ok!==true||result.status==='stopping')throw Error('YouTube yayını hâlâ sonlandırıyor.');if(result.draftRemaining)message+=' YouTube Studio’da başlamamış bir taslak kalmış olabilir.';}catch(e){if(!disposed&&old===generation){stopping=false;setPhase('stop-error','Görüntü gönderimi durdu ancak YouTube kapanışı doğrulanamadı. '+(e.message||'')+' Durdur’a tekrar basın.');}return}}
    sessionId='';started=false;segments=0;lastUpload=0;stopping=false;watch.hidden=!verifiedOnce;terminalMessage=message;
    if(!disposed&&old===generation){onProfile(null);setPhase('idle',message);}
@@ -60,7 +60,7 @@ export function createCastLiveControl(doc,{request,getProgramCanvas,getProgramAu
   const name=title.value.trim();if(!name){status.textContent='Yayın başlığını yazın.';return}
   selectedPrivacy=privacy.value;const profile=dashProfile(videoQuality.value);
   if(selectedPrivacy==='public'&&!windowRef.confirm('Bu yayın herkese açık olacaktır. Canlı yayını başlatmak istediğinize emin misiniz?'))return;
-  const gen=++generation;segments=0;started=false;lastUpload=0;terminalMessage='';verifiedOnce=false;prepareStarted=Date.now();lastWarn='';dropped=0;watch.hidden=true;setPhase('preparing','Yayın kodlayıcısı hazırlanıyor…');
+  const gen=++generation;localPublisher=true;segments=0;started=false;lastUpload=0;terminalMessage='';verifiedOnce=false;prepareStarted=Date.now();lastWarn='';dropped=0;watch.hidden=true;setPhase('preparing','Yayın kodlayıcısı hazırlanıyor…');
   try{
    audio=openCastAudio(doc);onProfile(profile);const media=await loadCastEncoder(profile);assertCurrent(gen);await audio.ready();assertCurrent(gen);
    const prepared=await request('dashPrepare',{channelId:channel.value,title:name,privacy:selectedPrivacy,confirm:true,container:profile.container,width:profile.width,height:profile.height,frameRate:profile.frameRate,codecs:profile.codecs});
@@ -84,7 +84,7 @@ export function createCastLiveControl(doc,{request,getProgramCanvas,getProgramAu
  channel.addEventListener('change',()=>setPhase(phase));start.addEventListener('click',()=>void begin());stop.addEventListener('click',()=>void finish());
  const hidden=()=>{if(doc.hidden&&active()){status.textContent='Reji arka planda. Tarayıcı aktarımı yavaşlatabilir; rejiyi ön planda tutun.';onLiveStatus(phase,status.textContent)}};
  doc.addEventListener('visibilitychange',hidden);
- function dispose(){if(disposed)return;disposed=true;doc.removeEventListener('visibilitychange',hidden);if(active())void finish()}
+ function dispose(){if(disposed)return;disposed=true;doc.removeEventListener('visibilitychange',hidden);if(localPublisher&&active())void finish()}
  setPhase('idle');
- return {element,setConnection,syncPrivacy,isActive:active,canReconnect:()=>phase==='stop-error',dispose,stop:finish};
+ return {element,setConnection,syncPrivacy,isActive:active,isLocalPublisher:()=>localPublisher&&active(),canReconnect:()=>phase==='stop-error',dispose,stop:finish};
 }

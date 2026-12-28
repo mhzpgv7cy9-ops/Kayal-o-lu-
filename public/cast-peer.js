@@ -127,7 +127,8 @@ export function createCastPeer({api=castPeerApi,onStatus=()=>{},onStream=()=>{},
   status('Reji görüntü bağlantısı hazırlanıyor…','connecting');
   try{
    const connection=await newPC(g);if(!connection||!alive(g))return false;pc=connection;track=sourceTrack;ended=()=>void failCamera(g,'Telefon kamerası kapatıldı.');track.addEventListener?.('ended',ended,{once:true});
-   pc.addTransceiver(track,{direction:'sendonly',sendEncodings:[{maxBitrate:castCameraBitrate(track)}]});
+   const encoding=permissions.previewOnly?{maxBitrate:600000,scaleResolutionDownBy:2,maxFramerate:15}:{maxBitrate:castCameraBitrate(track)};
+   pc.addTransceiver(track,{direction:'sendonly',sendEncodings:[encoding]});
    const audio=audioEnabled?source.getAudioTracks?.().find(t=>t.readyState==='live'):null;
    if(audio)pc.addTransceiver(audio,{direction:'sendonly'});
    if(typeof pc.createDataChannel==='function')bindChannel(pc.createDataChannel('cast-control',{ordered:true}),g);
