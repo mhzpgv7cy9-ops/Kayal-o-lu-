@@ -39,3 +39,8 @@ test('OCR accepts mobile camera JPEG/HEIC, including iOS files with empty MIME, 
 test('OCR handles adjacent punctuation and table row prefixes without retaining license data',()=>{
  assert.deepEqual(parseEsameRows('1. 9 Osman Çakır 12345678901\n16|Emrecan Alkan\n6:Furkan Okka\n7 Çetin Örnek 01/01/2000'),['9 Osman Çakır','16 Emrecan Alkan','6 Furkan Okka','7 Çetin Örnek']);
 });
+
+test('whole esame OCR ranks full squad, rather than truncating to eleven',()=>{
+ const all=Array.from({length:20},(_,i)=>(i+1)+' Ali Örnek'+String.fromCharCode(65+i)).join('\n');
+ assert.equal(bestEsameResult([{text:all,confidence:70},{text:all.split('\n').slice(0,11).join('\n'),confidence:99}],'all').length,20);
+});

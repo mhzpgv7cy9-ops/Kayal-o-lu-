@@ -1,6 +1,6 @@
 import {youtubeVideoID} from './cast-tools.js?v=162';
-import {readEsamePhoto,readKnownRosterPhoto,normalizeKnownEsame} from './cast-lineup-ocr.js?v=175';
-import {broadcastStudioView} from './broadcast-studio.js?v=176';
+import {readEsamePhoto,readKnownRosterPhoto,normalizeKnownEsame} from './cast-lineup-ocr.js?v=177';
+import {broadcastStudioView} from './broadcast-studio.js?v=177';
 import {loadPhotoSource,editPhoto,encodeEditedPhoto,photoDisplayFit} from './photo-editor.js';
 import {createInstallTracker,installConsentCard,installStatsView} from './install-stats.js?v=162';
 const installTracker=createInstallTracker();
@@ -273,7 +273,7 @@ function adminView(){
  if(editGroup==='community')return [heading('Yönetim paneli','QR damgaları ve taraftar içerikleri.',logout),tabs,adminCommunityPanel({E,button,matches:publicMatches(),request:fanRequest,origin:location.origin}),memoryModerationView({loadPending:()=>fanRequest({action:'moderationQueue'}),reviewStory:(id,decision)=>fanRequest({action:'moderate',id,decision}),notify:toast})];
  if(editGroup==='kayaiMemory')return [heading('Yönetim paneli','kayAI öğrenme ve bilgi onayı.',logout),tabs,kayaiMemoryAdmin({E,button,toast})];
  if(editGroup==='inbox')return [heading('Yönetim paneli','Taraftarların özel mesajları ve kulüp yanıtları.',logout),tabs,adminInboxView({E,button,toast})];
- if(editGroup==='broadcast')return [heading('Yönetim paneli','KayalıCast Pro · profesyonel yayın masası',logout),tabs,broadcastStudioView({matches:publicMatches(),getMatches:publicMatches,crestFor:name=>crestFor(name,currentAppearance().crests),sponsors:data.sponsors||[],players:data.players||[],videoID:data.youtube?.video,openTVSettings:()=>{editGroup='youtube';editId=null;render()},onExit:()=>{editGroup='live';editId=null;render()}})];
+ if(editGroup==='broadcast')return [heading('Yönetim paneli','KayalıCast Pro · profesyonel yayın masası',logout),tabs,broadcastStudioView({matches:publicMatches(),getMatches:publicMatches,crestFor:name=>crestFor(name,currentAppearance().crests),sponsors:data.sponsors||[],players:currentRoster().filter(p=>!p.coach),videoID:data.youtube?.video,openTVSettings:()=>{editGroup='youtube';editId=null;render()},onExit:()=>{editGroup='live';editId=null;render()}})];
  if(editGroup==='mediaStudio')return [heading('Yönetim paneli','Kulüp grafikleri hazırlama ve dışa aktarma.',logout),tabs,mediaStudioView({matches:publicMatches(),crestFor:name=>crestFor(name,[]),toast})];
  if(editGroup==='installStats')return [heading('Yönetim paneli','Yaklaşık kurulum ve kullanım ölçümleri.',logout),tabs,installStatsView({E,button})];
  if(editGroup==='sponsorAnalytics')return [heading('Yönetim paneli','Sponsorların anonim toplu istatistikleri.',logout),tabs,sponsorAnalyticsView({E,button,sponsors:data.sponsors||[]})];

@@ -14,6 +14,13 @@ const slug=v=>String(v||'').toLocaleLowerCase('tr-TR').normalize('NFD').replace(
 export function clubSide(name){return slug(name).includes('kayalioglu')}
 export function teamShort(name){const s=slug(name);for(const [key,abbr] of [['kayalioglu','KAY'],['karabulut','KAR'],['karakurt','KRT'],['akhisar1922','AKH'],['kirkagac','KIR'],['turgutalp','TUR'],['golmarmara','GÖL']])if(s.includes(key))return abbr;return (String(name||'').trim().replace(/\s+/g,'').slice(0,3)||'—').toLocaleUpperCase('tr-TR')}
 export function parseRoster(text){return [...new Set(String(text||'').split(/\r?\n|;/).map(x=>clip(x,80)).filter(Boolean))].slice(0,40)}
+export function rosterIdentity(line){return slug(playerName(line))}
+export function mergeRosterPool(...lists){
+ const rows=new Map();
+ for(const list of lists)for(const row of list){const k=rosterIdentity(row);if(k&&!rows.has(k))rows.set(k,row)}
+ return [...rows.values()].slice(0,80);
+}
+export function splitFullEsame(rows){const all=mergeRosterPool(rows);return {field:all.slice(0,11),bench:all.slice(11)}}
 export function playerName(line){return clip(line,80).replace(/^\d{1,3}\s*[.\-) ]\s*/,'')}
 export function rosterForMatch(match,side,players=[]){
  const explicitLineup=match?.[side+'Lineup'],explicitSubs=match?.[side+'Substitutes'];
@@ -21,8 +28,8 @@ export function rosterForMatch(match,side,players=[]){
  const field=parseRoster(explicitLineup??(own?match?.lineup:''));
  const bench=parseRoster(explicitSubs??(own?match?.substitutes:''));
  // Published club squad is a selectable pool, not a fabricated starting XI.
- const pool=own?players.map(p=>clip([p.number,p.name].filter(Boolean).join(' '),80)).filter(Boolean):[];
- return {field,bench,pool:[...new Set([...field,...bench,...pool])]};
+ const pool=own?players.filter(p=>!p.coach&&!/(?:teknik|antrenör|hoca)/i.test(String(p.position||''))).map(p=>clip([p.number,p.name].filter(Boolean).join(' '),80)).filter(Boolean):[];
+ return {field,bench,pool:mergeRosterPool(field,bench,pool)};
 }
 export function substituteRoster(roster,outgoing,incoming){if(!outgoing||!incoming||outgoing===incoming||!roster.field.includes(outgoing)||!roster.bench.includes(incoming))return null;return {...roster,field:roster.field.map(p=>p===outgoing?incoming:p),bench:roster.bench.filter(p=>p!==incoming),pool:[...new Set([...roster.pool,outgoing,incoming])]}}
 // Server time anchors a remote clock; local monotonic time remains separate.
