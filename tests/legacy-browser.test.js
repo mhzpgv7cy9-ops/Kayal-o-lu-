@@ -30,7 +30,7 @@ test('all app JavaScript including the academy filter is parseable on Safari 15:
  const fs=readFileSync(new URL('../public/academy.js',import.meta.url),'utf8');
  assert.doesNotMatch(fs,/\(\?<([=!])/);
  const home=readFileSync(new URL('../public/index.html',import.meta.url),'utf8');
- assert.match(home,/href="\/camera\.html"/);
+ assert.doesNotMatch(home,/href="\/camera\.html"/);assert.match(home,/aria-label="Kayalıoğluspor ana sayfası"/);
  const camera=readFileSync(new URL('../public/camera.html',import.meta.url),'utf8');
  const js=readFileSync(new URL('../public/camera-station.js',import.meta.url),'utf8');
  assert.match(camera,/camera-station\.js\?v=\d+/);assert.doesNotMatch(camera,/app\.js|splash\.js/);

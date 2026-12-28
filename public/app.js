@@ -1,6 +1,7 @@
 import {youtubeVideoID} from './cast-tools.js?v=162';
 import {readEsamePhoto,readKnownRosterPhoto,normalizeKnownEsame} from './cast-lineup-ocr.js?v=178';
-import {broadcastStudioView} from './broadcast-studio.js?v=181';
+// The large broadcast studio is loaded only when an administrator opens it.
+let broadcastStudioView=null,broadcastLoading=null,broadcastError='';
 import {loadPhotoSource,editPhoto,encodeEditedPhoto,photoDisplayFit} from './photo-editor.js';
 import {createInstallTracker,installConsentCard,installStatsView} from './install-stats.js?v=162';
 const installTracker=createInstallTracker();
@@ -30,7 +31,8 @@ const $=s=>document.querySelector(s);
 const main=$('#main');
 const clonePlainContent=value=>typeof globalThis.structuredClone==='function'?globalThis.structuredClone(value):JSON.parse(JSON.stringify(value));
 const empty=()=>({version:0,news:[],matches:[],standings:[],players:[],fans:[],magazine:[],store:[],archive:[],sponsors:[],academy:[],youtube:{channel:'',video:''},appearance:defaultAppearance()});
-let data=empty(),configured=false,offline=false,loaded=false,page='home',admin=false,editGroup='live',editId=null,matchFilter='all',installPrompt=null;
+let data=empty(),configured=false,offline=false,loaded=false,page='home',admin=false,adminSessionPending=true,authEpoch=0,editGroup='live',editId=null,matchFilter='all',installPrompt=null;
+try{const saved=JSON.parse(localStorage.getItem('ks-public-v1')||'null');if(saved&&typeof saved==='object'&&Array.isArray(saved.matches))data={...empty(),...saved}}catch{}
 const menu=[['home','⌂','Ana sayfa'],['kayai','✦','kayAI'],['matches','⚽','Maç merkezi'],['news','▤','Haberler'],['standings','▥','Puan durumu'],['players','♟','Oyuncular'],['tv','▶','Kayalıoğluspor TV'],['fans','⚑','Özmacırlar'],['sponsors','◇','Sponsorlar'],['membership','♟','Taraftar üyeliği'],['messages','✉','Kulübe mesaj'],['polls','✓','Dijital tribün'],['magazine','▤','Maç günü dergisi'],['store','◇','Mağaza1956'],['notifications','♧','Bildirimler'],['instagram','◎','Instagram'],['archive','◷','Kulüp hafızası'],['travel','↗','Deplasman organizasyonu'],['academy','⚽','Futbol akademisi'],['install','↓','Uygulamayı yükle'],['admin','⚙','Yönetim']];
 const titles={news:'Haberler',matches:'Maç merkezi',standings:'Puan durumu',players:'Takım kadrosu',fans:'Özmacırlar',sponsors:'Sponsorlar',magazine:'Maç günü dergisi',store:'Mağaza1956',archive:'Kulüp arşivi',academy:'Futbol akademisi',youtube:'Kayalıoğluspor TV'};
 const schemas={
@@ -254,10 +256,12 @@ function appearancePanel(){
 }
 
 function adminView(){
- if(!loaded||offline||!configured)return [heading('Yönetim paneli','Yetkili kulüp yöneticileri için.'),E('div','notice',offline?'Sunucuya bağlantı yok.':'Yönetim panelini etkinleştirmek için Vercel üzerinde veri tabanı ve yönetici parolası yapılandırılmalıdır.'),button('Bağlantıyı yeniden dene',async()=>{await refresh();render()},'outline')];
- if(!admin){const f=submitForm([field('password','Yönetici parolası','password',true)],async v=>{await api('login',v);admin=true;render();toast('Oturum açıldı.')},'Giriş yap');return [heading('Yönetim paneli','Yetkili kulüp yöneticileri için.'),E('div','card login-card',f)]}
+ if(!loaded&&!offline)return [heading('Yönetim paneli','Yetkili kulüp yöneticileri için.'),E('p','meta','Kulüp bağlantısı kuruluyor…')];
+ if(offline||!configured)return [heading('Yönetim paneli','Yetkili kulüp yöneticileri için.'),E('div','notice',offline?'Sunucuya bağlantı yok.':'Yönetim panelini etkinleştirmek için Vercel üzerinde veri tabanı ve yönetici parolası yapılandırılmalıdır.'),button('Bağlantıyı yeniden dene',async()=>{await refresh();render()},'outline')];
+ if(!admin&&adminSessionPending)return [heading('Yönetim paneli','Yetkili kulüp yöneticileri için.'),E('p','meta','Oturum kontrol ediliyor…')];
+ if(!admin){const f=submitForm([field('password','Yönetici parolası','password',true)],async v=>{await api('login',v);authEpoch++;admin=true;render();toast('Oturum açıldı.')},'Giriş yap');return [heading('Yönetim paneli','Yetkili kulüp yöneticileri için.'),E('div','card login-card',f)]}
  const liveTab=button('Canlı maç',()=>{editGroup='live';editId=null;render()},editGroup==='live'?'active':'');const tabs=E('div','tabs',liveTab,Object.keys(schemas).map(k=>button(titles[k],()=>{editGroup=k;editId=null;render()},editGroup===k?'active':'')));
- const logout=button('Çıkış yap',async()=>{try{await api('logout',{});admin=false;render()}catch(e){toast(e.message)}},'outline');
+ const logout=button('Çıkış yap',async()=>{try{await api('logout',{});authEpoch++;admin=false;render()}catch(e){toast(e.message)}},'outline');
  tabs.append(button('kayAI hafızası',()=>{editGroup='kayaiMemory';editId=null;render()},editGroup==='kayaiMemory'?'active':''));
  tabs.append(button('Mesaj kutusu',()=>{editGroup='inbox';editId=null;render()},editGroup==='inbox'?'active':''));
  tabs.append(button('Taraftar üyeleri',()=>{editGroup='fanMembers';editId=null;render()},editGroup==='fanMembers'?'active':''));
@@ -273,6 +277,10 @@ function adminView(){
  if(editGroup==='community')return [heading('Yönetim paneli','QR damgaları ve taraftar içerikleri.',logout),tabs,adminCommunityPanel({E,button,matches:publicMatches(),request:fanRequest,origin:location.origin}),memoryModerationView({loadPending:()=>fanRequest({action:'moderationQueue'}),reviewStory:(id,decision)=>fanRequest({action:'moderate',id,decision}),notify:toast})];
  if(editGroup==='kayaiMemory')return [heading('Yönetim paneli','kayAI öğrenme ve bilgi onayı.',logout),tabs,kayaiMemoryAdmin({E,button,toast})];
  if(editGroup==='inbox')return [heading('Yönetim paneli','Taraftarların özel mesajları ve kulüp yanıtları.',logout),tabs,adminInboxView({E,button,toast})];
+ if(editGroup==='broadcast'&&!broadcastStudioView){
+  if(!broadcastLoading&&!broadcastError)broadcastLoading=import('./broadcast-studio.js?v=181').then(mod=>{broadcastStudioView=mod.broadcastStudioView;broadcastError=''}).catch(()=>{broadcastError='Yayın stüdyosu yüklenemedi. Bağlantıyı kontrol et.'}).finally(()=>{broadcastLoading=null;if(page==='admin'&&editGroup==='broadcast')render()});
+  return [heading('Yönetim paneli','KayalıCast Pro · profesyonel yayın masası',logout),tabs,E('section','card',E('p','meta',broadcastError||'Yayın stüdyosu hazırlanıyor…'),broadcastError?button('Tekrar dene',()=>{broadcastError='';render()},'outline'):null)];
+ }
  if(editGroup==='broadcast')return [heading('Yönetim paneli','KayalıCast Pro · profesyonel yayın masası',logout),tabs,broadcastStudioView({matches:publicMatches(),getMatches:publicMatches,crestFor:name=>crestFor(name,currentAppearance().crests),sponsors:data.sponsors||[],players:currentRoster().filter(p=>!p.coach),videoID:data.youtube?.video,openTVSettings:()=>{editGroup='youtube';editId=null;render()},onExit:()=>{editGroup='live';editId=null;render()}})];
  if(editGroup==='mediaStudio')return [heading('Yönetim paneli','Kulüp grafikleri hazırlama ve dışa aktarma.',logout),tabs,mediaStudioView({matches:publicMatches(),crestFor:name=>crestFor(name,[]),toast})];
  if(editGroup==='installStats')return [heading('Yönetim paneli','Yaklaşık kurulum ve kullanım ölçümleri.',logout),tabs,installStatsView({E,button})];
@@ -367,8 +375,11 @@ $('.brand').addEventListener('click',()=>go('home'));$('#install').addEventListe
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;$('#install').hidden=false;if(page==='install')render()});
 window.addEventListener('appinstalled',()=>{installPrompt=null;$('#install').hidden=true;toast('Uygulama yüklendi.')});
 window.addEventListener('online',refresh);window.addEventListener('offline',()=>{offline=true;$('#connection').textContent=' · Çevrimdışı';});
-notificationRoute();syncNoticeBadge();recoverNoticeOnWake();
-(async()=>{try{await refresh()}finally{window.KSSplash?.finish()}if(configured)try{admin=(await api('session')).authenticated}catch{}if(page==='admin')render()})();
+notificationRoute();syncNoticeBadge();recoverNoticeOnWake();window.KSSplash?.finish();
+// Home is rendered before any network reads; auth/session never redirects the
+// public launch. Preserve the cookie and check it in parallel with club data.
+(async()=>{const epoch=authEpoch;try{const r=await fetch('/api/club?action=session',{credentials:'same-origin',cache:'no-store',signal:AbortSignal.timeout(9000)});if(r.ok){const session=await r.json();if(epoch===authEpoch&&typeof session.authenticated==='boolean')admin=session.authenticated}}catch{}finally{adminSessionPending=false;if(page==='admin'&&!main.querySelector('.broadcast-studio'))render()}})();
+(async()=>{await refresh();if(page==='admin'&&!main.querySelector('.broadcast-studio'))render()})();
 let lastAutoRefresh=0;
 function liveRefresh(force=false){if(document.visibilityState!=='visible'||!navigator.onLine)return;const urgent=['home','matches'].includes(page)&&activeWindow(publicMatches());if(force!==true&&Date.now()-lastAutoRefresh<(urgent?15000:120000))return;lastAutoRefresh=Date.now();if(page==='notifications'){document.getElementById('notification-refresh')?.click();return}if(page!=='admin')refresh()}
 setInterval(liveRefresh,15000);setInterval(drainNoticeOpen,15000);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){recoverNoticeOnWake();syncNoticeBadge();liveRefresh(true);navigator.serviceWorker?.getRegistration().then(r=>r?.update()).catch(()=>{})}});window.addEventListener('pageshow',()=>{recoverNoticeOnWake();syncNoticeBadge();liveRefresh()});window.addEventListener('focus',recoverNoticeOnWake);navigator.serviceWorker?.addEventListener('message',e=>{if(e.data?.type==='NOTICE_BADGE_CHANGED'){syncNoticeBadge();if(document.visibilityState==='visible'&&page==='notifications'&&!noticeRouteId())document.getElementById('notification-refresh')?.click()}if(e.data?.type==='CONTENT_CHANGED')liveRefresh(true)});

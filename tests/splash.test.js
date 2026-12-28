@@ -5,13 +5,13 @@ import {runInNewContext} from 'node:vm';
 const html=readFileSync(new URL('../public/index.html',import.meta.url),'utf8');
 const source=readFileSync(new URL('../public/splash.js',import.meta.url),'utf8');
 const sw=readFileSync(new URL('../public/sw.js',import.meta.url),'utf8');
-function simulate({search='',hash='',reduced=false,blocked=false}={}){
+function simulate({search='',hash='',reduced=false,blocked=false,installed=false,network='',saveData=false}={}){
  const classes=new Set(),timers=[],events={},media={},splashEvents={},docEvents={};let time=0,played=0,paused=0;
  const splash={classList:{add:c=>classes.add(c)},addEventListener:(n,f)=>splashEvents[n]=f};
  const video={play:()=>{played++;return blocked?Promise.reject(Error('autoplay')):Promise.resolve()},pause:()=>paused++,addEventListener:(n,f)=>media[n]=f};
  const doc={getElementById:id=>id==='club-splash'?splash:video,addEventListener:(n,f)=>docEvents[n]=f,visibilityState:'visible'};
- const context={document:doc,window:{matchMedia:()=>({matches:reduced}),addEventListener:(n,f)=>events[n]=f},performance:{now:()=>time},location:{search,hash},URLSearchParams,setTimeout:(f,t)=>timers.push({f,t})};
- runInNewContext(source,context);return {classes,timers,events,media,video,splashEvents,docEvents,doc,played:()=>played,paused:()=>paused,finish:context.window.KSSplash.finish,advance:t=>{time=t}};
+ const location={search,hash};const changes=[];const context={document:doc,window:{matchMedia:q=>({matches:q.includes('standalone')?installed:reduced}),addEventListener:(n,f)=>events[n]=f},navigator:{standalone:installed,connection:{effectiveType:network,saveData}},history:{replaceState:(_,__,url)=>{changes.push(url);location.hash=''}},performance:{now:()=>time},location,URLSearchParams,setTimeout:(f,t)=>timers.push({f,t})};
+ runInNewContext(source,context);return {changes,classes,timers,events,media,video,splashEvents,docEvents,doc,played:()=>played,paused:()=>paused,finish:context.window.KSSplash.finish,advance:t=>{time=t}};
 }
 test('launch assets exist at exact iOS native dimensions and shell caches video and static poster',()=>{
  for(const m of html.matchAll(/apple-touch-startup-image" href="\/splash\/launch-(\d+)x(\d+)\.png"/g)){
@@ -20,7 +20,7 @@ test('launch assets exist at exact iOS native dimensions and shell caches video 
  }
  assert.equal([...html.matchAll(/rel="apple-touch-startup-image"/g)].length,10);
  assert.match(html,/id="club-splash" aria-hidden="true"/);assert.match(html,/id="club-intro-video" muted playsinline/);
- assert.match(sw,/\/splash\.css\?v=162/);assert.match(sw,/\/splash\.js\?v=162/);
+ assert.match(sw,/\/splash\.css\?v=162/);assert.match(sw,/\/splash\.js\?v=182/);
  assert.match(sw,/\/splash\/tribun-intro\.mp4/);assert.match(sw,/\/splash\/tribun-poster\.jpg/);
 });
 test('normal opening plays muted inline and waits for started clip to complete',()=>{
@@ -46,4 +46,12 @@ test('cached MP4 supports iOS byte ranges, suffixes and rejects invalid ranges',
  assert.equal(res.status,206);assert.equal(res.headers.get('content-range'),'bytes 0-1/5');assert.deepEqual([...new Uint8Array(await res.arrayBuffer())],[1,2]);
  const suffix=await c.introVideoResponse(new Request('https://example.test/splash/tribun-intro.mp4',{headers:{range:'bytes=-2'}}));assert.equal(suffix.status,206);assert.equal(suffix.headers.get('content-range'),'bytes 3-4/5');
  const invalid=await c.introVideoResponse(new Request('https://example.test/splash/tribun-intro.mp4',{headers:{range:'bytes=6-9'}}));assert.equal(invalid.status,416);
+});
+
+test('cold standalone ordinary routes go home, explicit notice/match/QR routes survive, slow network skips video',()=>{
+ const admin=simulate({installed:true,hash:'#admin'});assert.deepEqual(admin.changes,['/']);
+ const fan=simulate({installed:true,hash:'#matches'});assert.deepEqual(fan.changes,['/']);
+ for(const hash of ['#notifications/hello','#matches/fixture-1','#polls/stamp/xyz','#room=test'])assert.equal(simulate({installed:true,hash}).changes.length,0);
+ assert.equal(simulate({installed:false,hash:'#admin'}).changes.length,0);
+ const slow=simulate({installed:true,network:'3g'});assert(slow.classes.has('is-skipped'));assert.equal(slow.played(),0);
 });
