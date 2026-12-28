@@ -402,3 +402,33 @@ dialog.cast-reji-dialog .cast-room-input:focus{outline:2px solid #ffcd27;outline
 .cast-desk-full.cast-director-role>.broadcast-monitor{grid-template-rows:minmax(115px,1fr) auto auto auto auto auto auto}
 .cast-desk-full:not(.cast-director-role):not(.cast-camera-role)>.broadcast-monitor{grid-template-rows:minmax(115px,1fr) auto auto auto auto auto auto}
 .cast-desk-full.broadcast-fullscreen.cast-camera-role>.broadcast-monitor>.cast-preview-frame{min-height:115px}
+
+/* Full program monitor is edge-to-edge; the following controls are local DOM
+   only and are never drawn into the encoded program canvas. Cover may crop
+   local preview edges on ultrawide screens; Sığdır restores every pixel. */
+.cast-preview-stage.cast-preview-expanded{display:block}
+.cast-preview-stage.cast-preview-expanded .cast-preview-picture{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.cast-preview-stage.cast-preview-expanded .broadcast-canvas{object-fit:cover}
+.cast-preview-stage.cast-preview-expanded.cast-preview-fit .broadcast-canvas{object-fit:contain}
+.cast-preview-stage.cast-preview-expanded .cast-preview-controls{position:absolute;z-index:3;top:8px;left:50%;right:auto;transform:translateX(-50%);background:transparent;padding:2px;gap:6px}
+.cast-preview-stage.cast-preview-expanded .cast-preview-controls button{background:#111c!important;border:1px solid #ffffff60;min-height:36px;height:36px}
+.cast-preview-hud[hidden],.cast-preview-hud [hidden]{display:none!important}
+.cast-preview-hud{position:absolute;inset:0;z-index:2;pointer-events:none;color:#fff}
+.cast-preview-hud button{pointer-events:auto;min-width:38px;min-height:40px;height:40px;padding:4px 10px;border-radius:22px;color:#fff!important;background:#15171bd9!important;border:1px solid #fff6;font-weight:800;font-size:12px;white-space:nowrap;touch-action:manipulation}
+.cast-preview-hud button:disabled{opacity:.4;pointer-events:none}
+.cast-preview-match-hud{position:absolute;left:12px;right:12px;bottom:12px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:end;gap:8px}
+.cast-preview-team-hud{display:grid;grid-template-columns:auto auto;justify-content:start;gap:5px;padding:7px;background:#15171b80;border-radius:16px;justify-self:start}
+.cast-preview-team-hud:last-child{justify-self:end;background:#7e172d80}
+.cast-preview-team-label{grid-column:1/-1;text-align:center;font-size:12px;white-space:nowrap;text-shadow:0 1px 2px #000}
+.cast-preview-team-hud button:last-child{background:#a71935e0!important}
+.cast-preview-middle-hud{display:flex;align-items:center;justify-content:center;gap:5px;flex-wrap:wrap;max-width:320px;background:#15171b80;padding:6px;border-radius:14px}
+.cast-preview-clock-text{font-weight:900;font-size:16px;font-variant-numeric:tabular-nums;text-shadow:0 1px 2px #000;min-width:48px;text-align:center}
+.cast-preview-camera-hud{position:absolute;right:12px;top:24%;display:flex;flex-direction:column;gap:8px}
+.cast-preview-hud-status{position:absolute;left:12px;top:52px;font-size:11px;background:#15171bba;padding:5px 8px;border-radius:5px}
+@media(max-width:440px) and (orientation:portrait),(max-height:440px) and (orientation:landscape){
+ .cast-preview-match-hud{left:8px;right:8px;bottom:8px;gap:4px}
+ .cast-preview-team-hud{padding:5px;gap:4px}
+ .cast-preview-hud button{min-height:36px;height:36px;min-width:32px;padding:3px 7px;font-size:11px}
+ .cast-preview-middle-hud{max-width:200px;gap:3px;padding:4px}
+ .cast-preview-camera-hud{right:8px;top:25%;gap:5px}
+}

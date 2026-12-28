@@ -454,7 +454,7 @@ export function broadcastStudioView({document:doc=globalThis.document,matches=[]
  const correction=button(doc,'− Skor düzelt',()=>{if(manual&&control.adjust(side,-1)){flashEvent(side,'SKOR DÜZELTİLDİ');updateBoard()}});eventButtons.append(correction);for(const [i,b] of [...eventButtons.children].entries()){b.dataset.short=shortLabels[i]??(i===shortLabels.length?'Golcü düz.':'Skor −');b.dataset.micro=microLabels[i]??(i===shortLabels.length?'G.Düz.':'Skor−');b.title=b.textContent;b.setAttribute('aria-label',b.textContent)}
  const subBtn=subRow.querySelector('button');subBtn.dataset.micro='⇄ Değiş';subBtn.setAttribute('aria-label',subBtn.textContent);subBtn.title=subBtn.textContent;
  const rosterOpen=button(doc,'📋 Esame / kadro',()=>openTool(side==='home'?'rosterHome':'rosterAway'));rosterEdit.open=true;
- group.append(node(doc,'b','',index?'Deplasman':'Ev sahibi'),selection,eventButtons,subRow,rosterOpen);teamUI[side]={player,out,incoming,first,subs,rosterEdit,poolSelect,poolInfo,loadAll,syncSheets};return group;
+ group.append(node(doc,'b','',index?'Deplasman':'Ev sahibi'),selection,eventButtons,subRow,rosterOpen);teamUI[side]={player,out,incoming,first,subs,rosterEdit,poolSelect,poolInfo,loadAll,syncSheets,goalButton:eventButtons.firstElementChild,correction};return group;
  });
  function fillSelect(sel,rows,title){const old=sel.value;sel.replaceChildren(option(doc,'',title),...rows.map(p=>option(doc,p,p)));if(rows.includes(old))sel.value=old}
  function populateRoster(side){const ui=teamUI[side],r=rosters[side];fillSelect(ui.player,mergeRosterPool(r.field,r.bench,r.pool),'Oyuncu seç (isteğe bağlı)');fillSelect(ui.poolSelect,r.pool,'Futbolcu seç');ui.poolInfo.textContent=r.pool.length+' oyuncu kayıtlı · '+r.field.length+'/11 sahada · '+r.bench.length+' yedek';ui.loadAll.hidden=!clubSide(currentMatch()?.[side]);ui.syncSheets();fillSelect(ui.out,r.field,'Çıkan oyuncu');fillSelect(ui.incoming,r.bench,'Giren oyuncu')}
@@ -508,7 +508,7 @@ export function broadcastStudioView({document:doc=globalThis.document,matches=[]
   if(!active)return;if(detachedWindow?.closed)closeDetachedMonitor();if(adMode&&control.running)stopAd(true);
   const m=currentOverlay();for(const b of sceneBar.querySelectorAll('button'))b.classList.toggle('cast-scene-active',b.textContent===scene.options[scene.selectedIndex]?.textContent);
   sceneStatus.textContent=(livePhase==='live'?'🔴 YOUTUBE CANLI · ':livePhase!=='idle'?'YOUTUBE · ':'')+(replay.status().mode==='replay'?'TEKRAR · ':'')+(adMode?'REKLAM PROVASI · ':'')+(clip?'KAYIT · ':role==='director'?(selectedCamera?'KAMERA '+selectedCamera+' · ':'REJİ · '):role==='camera'?'KAMERA '+cameraNumber+'/REJİ · ':'PROVA · ')+(scene.options[scene.selectedIndex]?.textContent||'');
-  renderProgramFrame(now);
+  renderProgramFrame(now);if(previewFull)paintPreviewHUD();
   const display=broadcastScore(m),clock=(manual?control.clock:display.time)+'|'+display.score+'|'+(display.addedMinutes||0);if(clock!==lastClock){lastClock=clock;updateBoard()}animation=requestAnimationFrame(draw)
  }
  // Reji room: registered authenticated cameras and director share CAS-protected controls. OBS reads a
@@ -625,15 +625,43 @@ export function broadcastStudioView({document:doc=globalThis.document,matches=[]
  const previewFrame=node(doc,'div','cast-preview-frame'),previewStage=node(doc,'div','cast-preview-stage'),previewPicture=node(doc,'div','cast-preview-picture'),previewControls=node(doc,'div','cast-preview-controls');
  const previewSizes=[65,85,100];let previewSize=1,previewFull=false;
  const previewSizeLabel=node(doc,'span','cast-preview-size','85%');
+ const previewFit=button(doc,'Sığdır',()=>{const fit=previewStage.classList.toggle('cast-preview-fit');previewFit.textContent=fit?'Doldur':'Sığdır';previewFit.setAttribute('aria-pressed',String(fit))});previewFit.hidden=true;previewFit.setAttribute('aria-label','Tam ekran görüntüyü sığdır veya doldur');previewFit.setAttribute('aria-pressed','false');
+ const previewHUD=node(doc,'div','cast-preview-hud'),hudMatch=node(doc,'div','cast-preview-match-hud'),hudHome=node(doc,'div','cast-preview-team-hud'),hudAway=node(doc,'div','cast-preview-team-hud'),hudMiddle=node(doc,'div','cast-preview-middle-hud'),hudCamera=node(doc,'div','cast-preview-camera-hud');
+ const hudHomeLabel=node(doc,'strong','cast-preview-team-label','EV'),hudAwayLabel=node(doc,'strong','cast-preview-team-label','RAKİP'),hudClockText=node(doc,'span','cast-preview-clock-text','00:00'),hudStatus=node(doc,'span','cast-preview-hud-status','');
+ const mayControlMatch=()=>role!=='camera'&&!cameraOnly&&manual&&!!currentMatch();
+ // Route the HUD through the actual match buttons. This preserves score,
+ // celebration, replay capture, clock state and remote revision publishing.
+ const hudGoal=side=>button(doc,'+ Gol',()=>{if(mayControlMatch()&&control.phase!=='end')teamUI[side].goalButton.click()});
+ const hudUndo=side=>button(doc,'−',()=>{if(mayControlMatch())teamUI[side].correction.click()});
+ const hudHomeGoal=hudGoal('home'),hudAwayGoal=hudGoal('away'),hudHomeUndo=hudUndo('home'),hudAwayUndo=hudUndo('away');
+ hudHomeGoal.setAttribute('aria-label','Tam ekran ev sahibi golü');hudAwayGoal.setAttribute('aria-label','Tam ekran rakip golü');hudHomeUndo.setAttribute('aria-label','Tam ekran ev sahibi skor düzelt');hudAwayUndo.setAttribute('aria-label','Tam ekran rakip skor düzelt');
+ const hudClock=button(doc,'▶ Kronometre',()=>{if(mayControlMatch()&&!clockBtn.disabled)clockBtn.click()});hudClock.setAttribute('aria-label','Tam ekran kronometre başlat veya duraklat');
+ const hudNextHalf=button(doc,'2. yarı',()=>{if(mayControlMatch()&&control.phase==='half')actions.querySelectorAll('button')[2].click()});hudNextHalf.hidden=true;
+ const hudReplay=button(doc,'↶ Tekrar',()=>{if(role!=='camera'&&!replayButton.disabled)replayButton.click()});
+ const hudLive=button(doc,'▶ Canlı',()=>{if(role!=='camera')returnLive.click()});
+ const hudMic=button(doc,'🎙 Mikrofon',()=>{if(role!=='director'&&!mute.disabled)mute.click()}),hudVideo=button(doc,'Kamera',()=>{if(role!=='director'&&!videoToggle.disabled)videoToggle.click()});
+ hudMic.setAttribute('aria-label','Tam ekranda mikrofonu aç veya kapat');hudVideo.setAttribute('aria-label','Tam ekranda kamerayı aç veya kapat');
+ hudHome.append(hudHomeLabel,hudHomeUndo,hudHomeGoal);hudAway.append(hudAwayLabel,hudAwayUndo,hudAwayGoal);hudMiddle.append(hudClockText,hudClock,hudNextHalf,hudReplay,hudLive);hudMatch.append(hudHome,hudMiddle,hudAway);hudCamera.append(hudMic,hudVideo);previewHUD.append(hudMatch,hudCamera,hudStatus);previewHUD.hidden=true;
+ function paintPreviewHUD(){
+  const m=currentOverlay(),v=broadcastScore(m),change=(el,t)=>{if(el.textContent!==t)el.textContent=t};
+  const can=mayControlMatch(),cameraRole=role==='camera'||cameraOnly;hudMatch.hidden=cameraRole;hudCamera.hidden=role==='director';hudStatus.hidden=can||cameraRole;
+  change(hudStatus,can||cameraRole?'':'Maç kontrolü için karşılaşma ve yerel yayın modu seç.');
+  change(hudHomeLabel,teamShort(v.home)+' · '+(m?.homeScore??'–'));change(hudAwayLabel,teamShort(v.away)+' · '+(m?.awayScore??'–'));
+  change(hudClockText,(manual?control.clock:v.time)+(v.addedMinutes?' +'+v.addedMinutes:''));change(hudClock,control.running?'⏸ Duraklat':'▶ Kronometre');
+  hudHomeGoal.disabled=hudAwayGoal.disabled=!can||control.phase==='end';hudHomeUndo.disabled=!can||!control.home;hudAwayUndo.disabled=!can||!control.away;hudClock.disabled=!can||clockBtn.disabled;
+  hudNextHalf.hidden=!can||control.phase!=='half';hudReplay.disabled=replayButton.disabled||cameraRole;hudLive.hidden=!replay.status().active;
+  hudMic.disabled=mute.disabled;hudVideo.disabled=videoToggle.disabled;change(hudMic,muted?'🎙 Ses aç':'🎙 Ses kapat');change(hudVideo,videoEnabled?'Kamera kapat':'Kamera aç');
+ }
+
  previewSizeLabel.setAttribute('aria-live','polite');
  const previewMinus=button(doc,'−',()=>setPreviewSize(previewSize-1)),previewPlus=button(doc,'+',()=>setPreviewSize(previewSize+1));
  previewMinus.setAttribute('aria-label','Yayın önizlemesini küçült');previewPlus.setAttribute('aria-label','Yayın önizlemesini büyüt');
  const previewExpand=button(doc,'⛶ Tam ekran',()=>setPreviewFull(!previewFull));
  previewExpand.setAttribute('aria-label','Yayın önizlemesini tam ekran yap');
  function setPreviewSize(size){previewSize=Math.max(0,Math.min(previewSizes.length-1,size));previewStage.style.setProperty('--cast-preview-scale',previewSizes[previewSize]+'%');previewSizeLabel.textContent=previewSizes[previewSize]+'%';previewMinus.disabled=previewSize===0;previewPlus.disabled=previewSize===previewSizes.length-1}
- function setPreviewFull(full){previewFull=!!full;previewStage.classList.toggle('cast-preview-expanded',previewFull);root.classList.toggle('cast-preview-full-active',previewFull);previewExpand.textContent=previewFull?'✕ Normal görünüm':'⛶ Tam ekran';previewExpand.setAttribute('aria-label',previewFull?'Yayın önizlemesini normal görünüme döndür':'Yayın önizlemesini tam ekran yap');previewExpand.setAttribute('aria-pressed',String(previewFull));previewMinus.hidden=previewPlus.hidden=previewSizeLabel.hidden=previewFull;previewExpand.focus()}
+ function setPreviewFull(full){previewFull=!!full;previewStage.classList.toggle('cast-preview-expanded',previewFull);root.classList.toggle('cast-preview-full-active',previewFull);previewExpand.textContent=previewFull?'✕ Normal görünüm':'⛶ Tam ekran';previewExpand.setAttribute('aria-label',previewFull?'Yayın önizlemesini normal görünüme döndür':'Yayın önizlemesini tam ekran yap');previewExpand.setAttribute('aria-pressed',String(previewFull));previewMinus.hidden=previewPlus.hidden=previewSizeLabel.hidden=previewFull;previewFit.hidden=previewHUD.hidden=!previewFull;if(previewFull)paintPreviewHUD();previewExpand.focus()}
  previewControls.setAttribute('aria-label','Yayın önizleme boyutu');
- previewControls.append(previewMinus,previewSizeLabel,previewPlus,previewExpand);previewPicture.append(canvas);previewStage.append(previewControls,previewPicture);previewFrame.append(previewStage);setPreviewSize(previewSize);previewExpand.setAttribute('aria-pressed','false');
+ previewControls.append(previewMinus,previewSizeLabel,previewPlus,previewFit,previewExpand);previewPicture.append(canvas);previewStage.append(previewControls,previewPicture,previewHUD);previewFrame.append(previewStage);setPreviewSize(previewSize);previewExpand.setAttribute('aria-pressed','false');
  const cameraActions=node(doc,'div','broadcast-actions cast-camera-actions');cameraActions.append(start,stop,flipBtn,videoToggle,mute,resumeVideo);cameraDevicePanel.append(remoteConsent.l,audioConsent.l,cameraRetry,cameraPeerStatus,node(doc,'p','broadcast-note','İzinler yalnızca bu bağlantı içindir. İzni değiştirmek için kamerayı kapatıp yeniden açın.'));remoteConsent.e.addEventListener('change',()=>{if(stream&&role==='camera'){if(!remoteConsent.e.checked)publishDeviceState();else msg.textContent='Reji kontrolünü etkinleştirmek için kamerayı yeniden bağla.'}});audioConsent.e.addEventListener('change',()=>{if(stream&&role==='camera'){if(!audioConsent.e.checked){setLocalMic(false);publishDeviceState();msg.textContent='Ses paylaşımı kapatıldı. Yeniden açmak için izin verip kamerayı yeniden başlatın.'}else msg.textContent='Sesi paylaşmak için kamerayı yeniden bağla.'}});paintLocalDevice();
  const quickTools=node(doc,'div','cast-tool-dock');const toolsById={},toolDialog=node(doc,'dialog','cast-tool-dialog');toolDialog.setAttribute('aria-label','Reji ayarları');
  const toolHeading=node(doc,'h3','','KONTROL'),toolClose=button(doc,'✕ Kapat',closeToolDialog),toolHeader=node(doc,'div','cast-tool-dialog-head');toolHeader.append(toolHeading,toolClose);toolDialog.append(toolHeader);
