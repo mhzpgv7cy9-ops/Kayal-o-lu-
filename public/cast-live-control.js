@@ -2,7 +2,7 @@ import {DASH_FORMAT,dashProfile,openCastAudio,loadCastEncoder,createCastLiveEnco
 const make=(doc,tag,text)=>{const e=doc.createElement(tag);if(text!=null)e.textContent=text;return e};
 const pause=ms=>new Promise(r=>setTimeout(r,ms));
 const CLUB_CHANNEL='UC5hDAWoPiNP-qc9fmiwo7CA';
-export function createCastLiveControl(doc,{request,getProgramCanvas,getProgramAudioTrack,getProgramAudioGain,isProgramReady,getPrivacy=()=> 'private',onLiveStatus=()=>{},onProfile=()=>{},windowRef=doc.defaultView}={}){
+export function createCastLiveControl(doc,{request,getProgramCanvas,getProgramAudioTrack,getProgramAudioGain,isProgramReady,getProgramBlockReason=()=> 'Önce reji ekranını aç. Reklam provası kapalı olmalıdır.',getPrivacy=()=> 'private',onLiveStatus=()=>{},onProfile=()=>{},windowRef=doc.defaultView}={}){
  const element=make(doc,'section');element.className='broadcast-operator cast-live-control';
  const heading=make(doc,'h3','DOĞRUDAN YOUTUBE YAYINI'),note=make(doc,'p','OBS gerekmez. Reji görüntüsü, ses ve grafikler tarayıcıdan gönderilir. Deneme için Gizli seçin. 1080p60 seçeneği güçlü cihaz ve bağlantı ister; kameranın da 60 FPS üretmesi gerekir. Yayın boyunca reji sekmesini açık ve ön planda tutun. YouTube Studio’yu başka cihazdan kontrol edin.');note.className='broadcast-note';
  const status=make(doc,'p','Önce Google hesabınızı bağlayın.');status.className='broadcast-status';status.setAttribute('role','status');
@@ -14,7 +14,7 @@ export function createCastLiveControl(doc,{request,getProgramCanvas,getProgramAu
  option(privacy,'private','Gizli (deneme)');option(privacy,'unlisted','Liste dışı');option(privacy,'public','Herkese açık');
  const actions=make(doc,'div');actions.className='broadcast-actions';const start=make(doc,'button','● YouTube yayını başlat'),stop=make(doc,'button','■ Yayını durdur');start.type=stop.type='button';actions.append(start,stop);
  const watch=make(doc,'button','Yayın bağlantısını kopyala');watch.type='button';watch.hidden=true;watch.addEventListener('click',async()=>{if(!videoId)return;try{await windowRef.navigator.clipboard.writeText('https://www.youtube.com/watch?v='+videoId);status.textContent='Yayın bağlantısı kopyalandı. İzlemek için başka cihaz kullanın.'}catch{status.textContent='Yayın bağlantısı: https://www.youtube.com/watch?v='+videoId}});
- element.append(heading,note,row,actions,status,watch);
+ element.append(heading,actions,status,row,note,watch);
  let connected=false,channels=[],sessionId='',encoder=null,audio=null,phase='idle',generation=0,segments=0,polling=false,disposed=false,stopping=false,stopPromise=null,videoId='',lastUpload=0,started=false,selectedPrivacy='private',terminalMessage='',verifiedOnce=false,prepareStarted=0,lastWarn='',dropped=0,localPublisher=false;
  const active=()=>phase!=='idle';
  function setPhase(p,text){phase=p;if(text)status.textContent=text;start.disabled=active()||!connected||!channel.value||!getProgramCanvas;stop.disabled=!active()||stopping;channel.disabled=active()||!connected;title.disabled=privacy.disabled=videoQuality.disabled=active();onLiveStatus(p,status.textContent);element.setAttribute('data-live-phase',p)}
@@ -56,7 +56,7 @@ export function createCastLiveControl(doc,{request,getProgramCanvas,getProgramAu
  }
  async function begin(){
   if(active()||disposed||!connected||!channel.value)return;
-  if(!isProgramReady?.()){status.textContent='Önce reji ekranını aç. Reklam provası kapalı olmalıdır.';return}
+  if(!isProgramReady?.()){status.textContent=getProgramBlockReason();return}
   const name=title.value.trim();if(!name){status.textContent='Yayın başlığını yazın.';return}
   selectedPrivacy=privacy.value;const profile=dashProfile(videoQuality.value);
   if(selectedPrivacy==='public'&&!windowRef.confirm('Bu yayın herkese açık olacaktır. Canlı yayını başlatmak istediğinize emin misiniz?'))return;

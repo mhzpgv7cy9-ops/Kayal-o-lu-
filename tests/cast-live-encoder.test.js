@@ -41,6 +41,6 @@ test('joining director during direct publishing preserves existing camera, encod
  assert.match(studio,/if\(stream&&!keepPublisher&&!hybrid\)closeCamera\(\);hybridRoom=hybrid;publishingCamera=keepPublisher\|\|hybrid/);
  assert.match(studio,/role==='camera'&&!publishingCamera/);
  assert.match(studio,/previewOnly:true/);
- assert.match(studio,/if\(role==='camera'&&!publishingCamera\)closeCamera\(\);const keepLocal=hybridPhone\(\);publishingCamera=false/);
+ assert.match(studio,/if\(role==='camera'&&!publishingCamera\)closeCamera\(\);const keepLocal=role==='camera'&&publishingCamera,keepMatch=hybridRoom\|\|keepLocal\?currentMatch\(\):null;.*publishingCamera=false/);
  assert.match(studio,/now-lastCleanDraw>=95/);
 });
