@@ -1,6 +1,6 @@
 import {createCastYouTubeControl} from './cast-youtube.js?v=169';
 import {createCastZoomControl} from './cast-zoom.js?v=162';
-import {drawCastQr,scanCastQrFrame,castPairingTarget,castPairingPayload} from './cast-qr.js?v=170';
+import {drawCastQr,scanCastQrFrame,castPairingTarget,castPairingPayload} from './cast-qr.js?v=171';
 import {createCastMultiPeer} from './cast-peer.js?v=162';
 import {createCastReplay} from './cast-replay.js?v=162';
 import {CAST_CAMERA_SLOTS,cameraSlot,selectProgramCamera,sourceReady,drawCleanCamera} from './cast-program.js?v=162';
@@ -361,7 +361,7 @@ export function broadcastStudioView({document:doc=globalThis.document,matches=[]
  const roomQr=node(doc,'canvas','cast-room-qr'),qrHelp=node(doc,'p','meta','Kamera telefonunda Reji → QR kodu okut. Kodu kameraya göster; fotoğraf çekmene gerek yok.');roomQr.setAttribute('aria-label','Reji bağlantısı QR kodu');roomQr.hidden=true;qrHelp.hidden=true;
  const slotSelect=node(doc,'select','cast-camera-slot');for(const slot of CAST_CAMERA_SLOTS)slotSelect.append(option(doc,String(slot),'Kamera '+slot));const slotLabel=label(doc,'Kamera numarası',slotSelect);
  const qrSlotSelect=node(doc,'select','cast-camera-slot');for(const slot of CAST_CAMERA_SLOTS)qrSlotSelect.append(option(doc,String(slot),'Kamera '+slot+' QR kodu'));const qrSlotLabel=label(doc,'Bu QR kodunun kamera numarası',qrSlotSelect);qrSlotLabel.hidden=true;
- function paintRoomQr(){if(role!=='director'||!room)return;const slot=cameraSlot(qrSlotSelect.value);roomCodeBox.textContent=castPairingPayload(room,{origin,slot});cameraLink.href=new URL('/camera.html#room='+room+'&slot='+slot,origin).href;cameraLink.textContent='Kamera '+slot+' bağlantısını aç / paylaş';try{drawCastQr(roomQr,room,{origin,pixels:384,slot});roomQr.hidden=false;qrHelp.textContent='Kamera '+slot+' için bu QR kodunu okut. Her telefon için farklı kamera numarasını seç. Diğer kameralar aynı odada kalır.'}catch{roomQr.hidden=true;qrHelp.textContent='QR oluşturulamadı, numaralı kodu kopyalayabilirsin.'}}
+ function paintRoomQr(){if(role!=='director'||!room)return;const slot=cameraSlot(qrSlotSelect.value);roomCodeBox.textContent=castPairingPayload(room,{origin,slot});cameraLink.href=new URL('/camera.html#room='+room+'&slot='+slot,origin).href;cameraLink.textContent='Kamera '+slot+' bağlantısını aç / paylaş';try{drawCastQr(roomQr,room,{origin,pixels:640,slot,nativeLink:true});roomQr.hidden=false;qrHelp.textContent='Kamera '+slot+' için bu QR kodunu KayalıCast veya telefonun normal Kamera uygulamasıyla okut. Her telefon için farklı kamera numarası seç.'}catch{roomQr.hidden=true;qrHelp.textContent='QR oluşturulamadı, numaralı kodu kopyalayabilirsin.'}}
  qrSlotSelect.addEventListener('change',paintRoomQr);
  const qrPreview=node(doc,'video','cast-qr-preview'),qrFrame=doc.createElement('canvas');qrPreview.autoplay=true;qrPreview.muted=true;qrPreview.playsInline=true;qrPreview.setAttribute('playsinline','');qrPreview.setAttribute('aria-label','Canlı QR tarama kamerası');qrPreview.hidden=true;
  let scanning=false,pairing=false,qrToken=0,qrStream=null,qrTimer=null,qrOwnsStream=false;
@@ -373,22 +373,26 @@ export function broadcastStudioView({document:doc=globalThis.document,matches=[]
   scanning=true;const token=++qrToken;scanQrBtn.textContent='✕ Taramayı durdur';roomStatus.textContent='Kamera açılıyor…';
   try{
    const existing=stream?.getVideoTracks?.().some(t=>t.readyState==='live')?stream:null;
-   const incoming=existing||await media.getUserMedia({audio:false,video:{facingMode:{ideal:'environment'},width:{ideal:1280},height:{ideal:720}}});
+   const incoming=existing||await media.getUserMedia({audio:false,video:{facingMode:{ideal:'environment'},width:{ideal:1920},height:{ideal:1080}}});
    if(!active||token!==qrToken||role!=='local'){if(!existing)stopMedia(incoming);return}
    qrStream=incoming;qrOwnsStream=!existing;qrPreview.srcObject=incoming;qrPreview.hidden=false;await qrPreview.play();
    if(token!==qrToken)return;
    roomStatus.textContent='QR kodunu kameraya göster. Okunduğunda otomatik bağlanacak.';
-   let frameCount=0;
+   let frameCount=0;let nativeDetector=null;try{if(typeof globalThis.BarcodeDetector==='function')nativeDetector=new globalThis.BarcodeDetector({formats:['qr_code']})}catch{}
    async function tick(){
     if(!active||token!==qrToken||role!=='local'||doc.hidden){if(token===qrToken)stopQrScan();return}
-    let code='';try{code=scanCastQrFrame(qrPreview,qrFrame,{origin,maxEdge:++frameCount%3===0?1800:1000,includeSlot:true})}catch{}
+    let code='';const frame=++frameCount;
+    if(nativeDetector&&frame%3===1&&qrPreview.readyState>=2)try{const found=await nativeDetector.detect(qrPreview);for(const v of found){code=castPairingPayload(v.rawValue,{origin});if(code)break}}catch{}
+    if(!code)try{code=scanCastQrFrame(qrPreview,qrFrame,{origin,maxEdge:frame%3===0?2300:1600,centerCrop:frame%3===2,includeSlot:true})}catch{}
+    if(!active||token!==qrToken||role!=='local')return;
+    if(!code&&frame===20)roomStatus.textContent='QR kodunu ekranın ortasına al, biraz yaklaş veya uzaklaş. Telefonun normal Kamerasıyla da okutabilirsin.';
     if(code){
      stopQrScan();roomInput.value=code;roomStatus.textContent='QR okundu. Otomatik bağlanılıyor…';
      const connected=await connectCameraRoom(code);
      if(connected&&active&&role==='camera')closeRoomDialog();
      return
     }
-    qrTimer=setTimeout(tick,180);
+    qrTimer=setTimeout(tick,240);
    }
    void tick();
   }catch(e){if(token===qrToken){stopQrScan();roomStatus.textContent='QR kamerası açılamadı. Kamera iznini kontrol et veya oda kodunu gir.'}}

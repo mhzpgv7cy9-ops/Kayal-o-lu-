@@ -23,14 +23,16 @@ export function castPairingPayload(value,{origin=getOrigin(),slot=null}={}){
  const target=castPairingTarget(value,origin);if(!target)return '';
  const s=slot??target.slot;return s!==null&&/^[1-4]$/.test(String(s))?target.room+':'+s:target.room;
 }
-export function castQrMatrix(value,{origin=getOrigin(),slot=null}={}){
+export function castQrMatrix(value,{origin=getOrigin(),slot=null,nativeLink=false}={}){
  const code=castPairingPayload(value,{origin,slot});
  if(!code)throw trError('Geçerli bir yayın odası oluşturun.');
- const qr=qrGenerator(0,'H');qr.addData(code,'Byte');qr.make();
+ const target=castPairingTarget(code,origin);
+ const payload=nativeLink&&origin?new URL('/camera.html#room='+target.room+'&slot='+(target.slot||1),origin).href:code;
+ const qr=qrGenerator(0,nativeLink?'M':'H');qr.addData(payload,'Byte');qr.make();
  return Array.from({length:qr.getModuleCount()},(_,y)=>Array.from({length:qr.getModuleCount()},(_,x)=>qr.isDark(y,x)));
 }
-export function drawCastQr(canvas,value,{origin=getOrigin(),pixels=256,slot=null}={}){
- const code=castPairingPayload(value,{origin,slot}),matrix=castQrMatrix(code,{origin});
+export function drawCastQr(canvas,value,{origin=getOrigin(),pixels=256,slot=null,nativeLink=false}={}){
+ const code=castPairingPayload(value,{origin,slot}),matrix=castQrMatrix(code,{origin,nativeLink});
  const size=matrix.length+8,requested=Math.max(196,Math.min(640,Math.floor(Number(pixels)||256)));
  const scale=Math.max(1,Math.floor(requested/size)),edge=scale*size;
  canvas.width=edge;canvas.height=edge;
@@ -86,15 +88,18 @@ export async function scanCastQrPhoto(file,{origin=getOrigin(),doc=globalThis.do
 }
 
 // Scan actual video frames locally; scale wide frames but retain enough detail for distant codes.
-export function scanCastQrFrame(video,canvas,{origin=getOrigin(),maxEdge=1280,includeSlot=false}={}){
+export function scanCastQrFrame(video,canvas,{origin=getOrigin(),maxEdge=1280,includeSlot=false,centerCrop=false}={}){
  const w=video?.videoWidth,h=video?.videoHeight;
  if(!w||!h||video.readyState<2||!canvas)return '';
- const ratio=Math.min(1,Math.min(MAX_EDGE,maxEdge)/Math.max(w,h));
- const width=Math.max(1,Math.round(w*ratio)),height=Math.max(1,Math.round(h*ratio));
+ const size=centerCrop?Math.round(Math.min(w,h)*0.78):0;
+ const sw=size||w,sh=size||h;
+ const ratio=Math.min(1,Math.min(MAX_EDGE,maxEdge)/Math.max(sw,sh));
+ const width=Math.max(1,Math.round(sw*ratio)),height=Math.max(1,Math.round(sh*ratio));
  if(canvas.width!==width)canvas.width=width;
  if(canvas.height!==height)canvas.height=height;
  const ctx=canvas.getContext('2d',{willReadFrequently:true});
  if(!ctx)return '';
- ctx.drawImage(video,0,0,width,height);
+ if(centerCrop)ctx.drawImage(video,Math.round((w-sw)/2),Math.round((h-sh)/2),sw,sh,0,0,width,height);
+ else ctx.drawImage(video,0,0,width,height);
  return decodeCastQrPixels(ctx.getImageData(0,0,width,height).data,width,height,{origin,includeSlot});
 }
