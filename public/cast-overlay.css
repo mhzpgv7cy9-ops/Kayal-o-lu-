@@ -68,3 +68,20 @@ html,body{width:100%;height:100%;margin:0;overflow:hidden;background:transparent
 
 /* The shared program timeline controls entrance and the exact reverse exit. */
 #scene.lineup-scene h1,.lineup-card,.lineup-inner li{animation:none!important}
+
+/* Three original, translucent, lower-third event bumpers. The rest of the
+   video canvas remains fully transparent for the underlying live camera. */
+#phaseGraphic{position:absolute;left:120px;top:490px;width:1040px;height:150px;box-sizing:border-box;border-block:4px solid var(--phase-accent,#ffcd27);background:#090d18d1;color:#fff;isolation:isolate;animation:phase-enter .56s cubic-bezier(.2,.75,.25,1) both}
+.phase-head{height:38px;box-sizing:border-box;background:#101626c2;display:flex;align-items:center;justify-content:space-between;padding:0 12px 0 26px;position:relative}
+.phase-head::before{content:"";position:absolute;left:6px;top:8px;width:8px;height:21px;background:var(--phase-accent)}
+.phase-head strong{font-size:22px;font-weight:900}.phase-head span{font-size:16px;font-weight:800}
+.phase-main{display:grid;grid-template-columns:338px 320px 338px;gap:10px;padding:12px}
+.phase-team{display:flex;align-items:center;gap:10px;box-sizing:border-box;height:81px;padding:8px 10px;background:var(--kit,#ad142e);background:color-mix(in srgb,var(--kit,#ad142e) 80%,transparent);font-size:26px;font-weight:900;min-width:0}
+.phase-team img{width:65px;height:65px;flex:none;object-fit:contain}.phase-team span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.phase-home{animation:phase-home-in .6s .09s ease-out both}.phase-away{justify-content:flex-end;animation:phase-away-in .6s .09s ease-out both}
+#phaseScore{height:81px;box-sizing:border-box;border-top:4px solid var(--phase-accent);background:#0c101deb;display:grid;place-items:center;font-size:53px;letter-spacing:.035em;font-variant-numeric:tabular-nums;animation:phase-enter .45s .25s ease-out both}
+#phaseScore.phase-vs{font-size:36px}
+@keyframes phase-enter{from{transform:translateY(85px);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes phase-home-in{from{transform:translateX(-45px);opacity:0}to{transform:translateX(0);opacity:1}}
+@keyframes phase-away-in{from{transform:translateX(45px);opacity:0}to{transform:translateX(0);opacity:1}}
+@media(prefers-reduced-motion:reduce){#phaseGraphic,.phase-team,#phaseScore{animation:none}}

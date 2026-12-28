@@ -39,7 +39,35 @@ function naturalImage(url,ImageClass,origin){
 }
 function contain(ctx,img,x,y,w,h){if(!img)return;const iw=img.naturalWidth||img.width,ih=img.naturalHeight||img.height;if(!iw||!ih)return;const ratio=Math.min(w/iw,h/ih);ctx.drawImage(img,x+(w-iw*ratio)/2,y+(h-ih*ratio)/2,iw*ratio,ih*ratio)}
 function text(ctx,str,x,y,size,color='#fff',align='left',maxWidth=1000){ctx.font='800 '+size+'px system-ui, sans-serif';ctx.fillStyle=color;ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillText(String(str||''),x,y,maxWidth)}
-export function drawBroadcastFrame(canvas,{video,match,logo,sponsor,scene='camera',score=true,showSponsor=true,showLogo=true,sponsorName='',test=true,goal='',homeCrest=null,awayCrest=null,eventBanner='',lowerThird='',graphic='classic',homeColor='#a91c37',awayColor='#efc523',goalText='',adMode='',adVideo=null,goalRemaining=0,previewLabel='',replayFrame=null,lineupElapsed=2000,lineupAnimationMs=lineupElapsed}={}){
+// Original TV-style phase bumper, independent from the lineup and all camera controls.
+export function matchPhaseGraphic(scene,match){
+ const phases={ready:{title:'MAÇ ÖNCESİ',caption:'KARŞILAŞMA BAŞLAMAK ÜZERE',accent:'#ffcd27'},half:{title:'DEVRE ARASI',caption:'İLK YARI SKORU',accent:'#ffcd27'},end:{title:'MAÇ SONU',caption:'KARŞILAŞMA SONUCU',accent:'#e94b58'}};
+ const phase=phases[scene];if(!phase)return null;
+ const v=broadcastScore(match);
+ return {...phase,home:v.home,away:v.away,score:scene==='ready'?'VS':v.score,ready:scene==='ready'};
+}
+export function drawMatchPhaseGraphic(ctx,graphic,{homeCrest,awayCrest,homeColor,awayColor,elapsed=2000}={}){
+ if(!graphic)return;
+ const enter=lineupEase(elapsed/560),teams=lineupEase((elapsed-90)/540),result=lineupEase((elapsed-250)/450),y=490+Math.round((1-enter)*90);
+ const hc=safeKitColor(homeColor),ac=safeKitColor(awayColor);
+ // The cards occupy only the lower quarter of the live picture.
+ ctx.globalAlpha=enter;ctx.fillStyle='rgba(9,13,24,.82)';ctx.fillRect(120,y,1040,150);
+ ctx.fillStyle=graphic.accent;ctx.fillRect(120,y,1040,4);ctx.fillRect(120,y+146,1040,4);
+ ctx.fillStyle='rgba(16,22,38,.76)';ctx.fillRect(120,y+4,1040,38);
+ ctx.fillStyle=graphic.accent;ctx.fillRect(126,y+12,8,21);text(ctx,graphic.title,146,y+23,22,'#fff','left',368);
+ text(ctx,graphic.caption,1147,y+23,16,'#f1f1f1','right',420);
+ // Team ribbons slide from the two sides into the score block.
+ const hx=132-Math.round((1-teams)*45),ax=810+Math.round((1-teams)*45);
+ ctx.globalAlpha=.80*teams;ctx.fillStyle=hc;ctx.fillRect(hx,y+54,338,81);ctx.fillStyle=ac;ctx.fillRect(ax,y+54,338,81);
+ ctx.globalAlpha=teams;contain(ctx,homeCrest,hx+10,y+62,65,65);contain(ctx,awayCrest,ax+263,y+62,65,65);
+ text(ctx,graphic.home,hx+(homeCrest?85:15),y+94,26,kitTextColor(hc),'left',homeCrest?243:310);
+ text(ctx,graphic.away,ax+(awayCrest?253:322),y+94,26,kitTextColor(ac),'right',awayCrest?243:310);
+ ctx.globalAlpha=.94*result;ctx.fillStyle='rgba(12,16,29,.93)';ctx.fillRect(480,y+54,320,81);
+ ctx.globalAlpha=result;ctx.fillStyle=graphic.accent;ctx.fillRect(480,y+54,320,4);
+ text(ctx,graphic.score,640,y+96,graphic.ready?36:53,'#fff','center',300);
+ ctx.globalAlpha=1;
+}
+export function drawBroadcastFrame(canvas,{video,match,logo,sponsor,scene='camera',score=true,showSponsor=true,showLogo=true,sponsorName='',test=true,goal='',homeCrest=null,awayCrest=null,eventBanner='',lowerThird='',graphic='classic',homeColor='#a91c37',awayColor='#efc523',goalText='',adMode='',adVideo=null,goalRemaining=0,previewLabel='',replayFrame=null,lineupElapsed=2000,lineupAnimationMs=lineupElapsed,phaseElapsed=2000}={}){
  const ctx=canvas.getContext('2d');if(!ctx)return;const w=canvas.width,h=canvas.height,s=w/1280;ctx.save();ctx.scale(s,s);ctx.fillStyle='#15171a';ctx.fillRect(0,0,1280,720);
  // Traditional ad breaks are confined to the local rehearsal. Never sent to the room.
  if(adMode){
@@ -52,9 +80,10 @@ export function drawBroadcastFrame(canvas,{video,match,logo,sponsor,scene='camer
  }
  if(replayFrame){scene='camera';goal='';eventBanner='';lowerThird=''}
  if(scene==='sponsor')scene='camera';
+ const phaseGraphic=matchPhaseGraphic(scene,match);
  if(replayFrame){const rw=replayFrame.width,rh=replayFrame.height,f=Math.min(1280/rw,720/rh);if(rw&&rh)ctx.drawImage(replayFrame,(1280-rw*f)/2,(720-rh*f)/2,rw*f,rh*f)}
- else if((scene==='camera'||scene==='lineup')&&video?.readyState>=2&&video.videoWidth&&video.videoHeight){const f=Math.min(1280/video.videoWidth,720/video.videoHeight),vw=video.videoWidth*f,vh=video.videoHeight*f;ctx.drawImage(video,(1280-vw)/2,(720-vh)/2,vw,vh)}
- else if(scene==='lineup'){text(ctx,previewLabel||'KAMERA BEKLENİYOR',640,360,30,'#d8dbe4','center')}
+ else if((scene==='camera'||scene==='lineup'||phaseGraphic)&&video?.readyState>=2&&video.videoWidth&&video.videoHeight){const f=Math.min(1280/video.videoWidth,720/video.videoHeight),vw=video.videoWidth*f,vh=video.videoHeight*f;ctx.drawImage(video,(1280-vw)/2,(720-vh)/2,vw,vh)}
+ else if(scene==='lineup'||phaseGraphic){text(ctx,previewLabel||'KAMERA BEKLENİYOR',640,360,30,'#d8dbe4','center')}
 
  else{ctx.fillStyle='#631023';ctx.fillRect(0,0,1280,720);ctx.fillStyle='#eec527';ctx.fillRect(0,0,1280,9);ctx.fillRect(0,711,1280,9);contain(ctx,logo,530,104,220,150);text(ctx,scene==='half'?'DEVRE ARASI':scene==='end'?'MAÇ SONU':scene==='ready'?'BİRAZDAN':(previewLabel||'KAMERA ÖNİZLEMESİ'),640,310,54,'#ffcd27','center',1100);text(ctx,match?match.home+'  –  '+match.away:'Maç seçin',640,385,34,'#fff','center',1120)}
  if(scene==='lineup'){
@@ -79,7 +108,8 @@ export function drawBroadcastFrame(canvas,{video,match,logo,sponsor,scene='camer
   }
   ctx.globalAlpha=1;
  }
- if(score){
+ if(phaseGraphic)drawMatchPhaseGraphic(ctx,phaseGraphic,{homeCrest,awayCrest,homeColor,awayColor,elapsed:phaseElapsed});
+ if(score&&!phaseGraphic){
   const v=broadcastScore(match),hc=safeKitColor(homeColor),ac=safeKitColor(awayColor),purple=graphic==='light'?'#f5f5f5':'#39144c',ink=graphic==='light'?'#222':'#fff';
   ctx.fillStyle=hc;ctx.fillRect(32,28,135,48);ctx.fillStyle=purple;ctx.fillRect(167,28,132,48);ctx.fillStyle=ac;ctx.fillRect(299,28,135,48);
   contain(ctx,homeCrest,38,32,40,40);text(ctx,teamShort(v.home),homeCrest?121:99,52,25,kitTextColor(hc),'center',homeCrest?78:126);text(ctx,v.score,233,52,30,ink,'center',125);text(ctx,teamShort(v.away),awayCrest?342:366,52,25,kitTextColor(ac),'center',awayCrest?78:126);contain(ctx,awayCrest,388,32,40,40);
@@ -368,7 +398,7 @@ export function broadcastStudioView({document:doc=globalThis.document,matches=[]
  async function loadCrests(){const id=select.value,m=currentMatch();homeCrest=awayCrest=null;if(!m)return;const [home,away]=await Promise.all([naturalImage(crestFor(m.home),ImageClass,origin),naturalImage(crestFor(m.away),ImageClass,origin)]);if(select.value===id){homeCrest=home;awayCrest=away}}
  select.addEventListener('change',()=>{replay.detach();cleanAttached=false;control.reset(currentMatch());resetRosters();updateBoard();void loadCrests()});
  mode.addEventListener('change',()=>{manual=mode.value==='manual';if(manual){control.reset(currentMatch());resetRosters();msg.textContent='Yerel yayın kontrolleri etkin.'}else msg.textContent='Kulüpten otomatik skor seçildi. Maç tuşları için Ayar → Yayın kontrolü.';updateBoard()});
- let lastCameraPaint=0,lineupStartedAt=0,lineupCloseAt=0;
+ let lastCameraPaint=0,lineupStartedAt=0,lineupCloseAt=0,lastPhaseGraphic='',phaseGraphicStartedAt=0;
  function syncLineup(now=Date.now()){
   if(scene.value!=='lineup'){lineupStartedAt=lineupCloseAt=0;return null}
   if(!lineupStartedAt)lineupStartedAt=now;
@@ -392,7 +422,8 @@ export function broadcastStudioView({document:doc=globalThis.document,matches=[]
   }}else if(cleanAttached){if(replay.status().active){if(cleanCanvas.width)cleanCanvas.width=cleanCanvas.height=0}else{replay.detach();cleanAttached=false}}
   const rs=replay.status(),isReplay=role!=='camera'&&rs.mode==='replay';
   const motion=syncLineup(),remoteFresh=role==='local'||Date.now()-remoteSeen<15000,programScene=remoteFresh?scene.value:'camera';
-  drawBroadcastFrame(canvas,{test:!['buffering','starting','live'].includes(livePhase),video:liveReady?live:null,replayFrame:isReplay?replay.canvas:null,previewLabel:role==='director'&&!liveReady?'REJİ KAMERA BEKLENİYOR':'',match:m,logo,sponsor,adMode:role==='local'&&!isReplay?adMode:'',adVideo:adSource==='video'?adVideo:null,scene:programScene,lineupElapsed:motion?.elapsed||0,lineupAnimationMs:motion?.animationMs||0,score:remoteFresh&&score.e.checked,showLogo:remoteFresh&&logoToggle.e.checked,showSponsor:remoteFresh&&sponsorToggle.e.checked,sponsorName:remoteFresh?sponsorName:'',goal:!isReplay&&manual&&Date.now()<goalDeadline?control.activeGoal():'',goalText,goalRemaining:Math.max(0,goalDeadline-Date.now()),homeCrest,awayCrest,eventBanner:!isReplay&&Date.now()<eventUntil?eventBanner:'',lowerThird:remoteFresh?lowerThird:'',graphic:graphic.value,homeColor:homeColor.value,awayColor:awayColor.value});
+  if(programScene!==lastPhaseGraphic){lastPhaseGraphic=programScene;phaseGraphicStartedAt=now}
+  drawBroadcastFrame(canvas,{test:!['buffering','starting','live'].includes(livePhase),video:liveReady?live:null,replayFrame:isReplay?replay.canvas:null,previewLabel:role==='director'&&!liveReady?'REJİ KAMERA BEKLENİYOR':'',match:m,logo,sponsor,adMode:role==='local'&&!isReplay?adMode:'',adVideo:adSource==='video'?adVideo:null,scene:programScene,lineupElapsed:motion?.elapsed||0,lineupAnimationMs:motion?.animationMs||0,phaseElapsed:Math.max(0,now-phaseGraphicStartedAt),score:remoteFresh&&score.e.checked,showLogo:remoteFresh&&logoToggle.e.checked,showSponsor:remoteFresh&&sponsorToggle.e.checked,sponsorName:remoteFresh?sponsorName:'',goal:!isReplay&&manual&&Date.now()<goalDeadline?control.activeGoal():'',goalText,goalRemaining:Math.max(0,goalDeadline-Date.now()),homeCrest,awayCrest,eventBanner:!isReplay&&Date.now()<eventUntil?eventBanner:'',lowerThird:remoteFresh?lowerThird:'',graphic:graphic.value,homeColor:homeColor.value,awayColor:awayColor.value});
  }
  function draw(now=0){
   if(root.isConnected&&!loaded){loaded=true;doc.body.append(fallbackBackdrop,roomDialog,toolDialog);applyLayout({type:'enter',phone:!!phoneMedia?.matches,landscape:!!landscapeMedia?.matches&&!!phoneMedia?.matches});if(!layout.full)applyLayout({type:'toggle'});if(cameraOnly){openRoomDialog();if(initialPairing){const code=initialPairing;initialPairing='';void connectCameraRoom(code).then(ok=>{if(ok)closeRoomDialog()})}}}

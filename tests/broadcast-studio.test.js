@@ -2,7 +2,7 @@ import test from 'node:test';import assert from 'node:assert/strict';import {rea
 test('score only reflects actual match; null is not a fabricated zero',()=>{assert.equal(broadcastScore({home:'Karabulut',away:'Kayalıoğlu',status:'scheduled',homeScore:null,awayScore:null}).score,'–  :  –');assert.equal(broadcastScore({home:'A',away:'B',status:'live',homeScore:1,awayScore:0,minute:'75'}).score,'1  :  0');assert.equal(broadcastScore({status:'finished'}).time,'MAÇ SONU')});
 test('camera requested only with device-appropriate 720p/1080p and tracks stop',()=>{assert.equal(localCameraConstraints().video.width.ideal,1280);assert.equal(localCameraConstraints('1080').video.width.ideal,1920);let stopped=0;stopMedia({getTracks:()=>[{stop(){stopped++}},{stop(){stopped++}}]});assert.equal(stopped,2)});
 test('video canvas draws score and test indicator; no fake stream or invented lineup',()=>{const outputs=[];const ctx={save(){},restore(){},scale(){},fillRect(){},fillText(v){outputs.push(v)},drawImage(){}};drawBroadcastFrame({width:1280,height:720,getContext:()=>ctx},{scene:'lineup',match:{home:'A',away:'B',status:'scheduled'}});assert.ok(outputs.includes('DENEME • YAYIN YOK'));assert.ok(outputs.includes('Onaylı ilk 11 henüz girilmedi'));assert.ok(outputs.includes('–  :  –'))});
-test('UI is admin gated and local camera; shell caches studio, microphone permission same origin only',()=>{const get=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');assert.match(get('public/app.js'),/if\(editGroup==='broadcast'\).*broadcastStudioView/);assert.match(get('public/sw.js'),/broadcast-studio\.js\?v=180/);assert.match(get('vercel.json'),/microphone=\(self\)/);assert.doesNotMatch(get('public/broadcast-studio.js'),/MediaRecorder|RTMPConnection/)});
+test('UI is admin gated and local camera; shell caches studio, microphone permission same origin only',()=>{const get=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');assert.match(get('public/app.js'),/if\(editGroup==='broadcast'\).*broadcastStudioView/);assert.match(get('public/sw.js'),/broadcast-studio\.js\?v=181/);assert.match(get('vercel.json'),/microphone=\(self\)/);assert.doesNotMatch(get('public/broadcast-studio.js'),/MediaRecorder|RTMPConnection/)});
 test('only mobile studio auto-opens in landscape, portrait-lock fallback and manual exit persist',async()=>{
  const {studioLayout}=await import('../public/broadcast-studio.js');
  let state=studioLayout({}, {type:'enter',phone:true,landscape:false});
@@ -88,4 +88,19 @@ test('lineup animates over actual video with visible small reserves rather than 
  assert.ok(!commands.find(c=>c[0]==='text'&&c[1]==='Rakip'));
  commands.length=0;drawBroadcastFrame({width:1280,height:720,getContext:()=>ctx},{match,video:camera,scene:'lineup',lineupElapsed:120,test:false});
  assert.ok(commands.find(c=>c[0]==='text'&&c[1]==='Oyuncu 10'&&c[3]===0));
+});
+
+test('three phase bumpers preserve live video, show actual halftime/fulltime score, and never invent one',async()=>{
+ const {matchPhaseGraphic}=await import('../public/broadcast-studio.js');
+ const match={home:'Karabulutspor',away:'Kayalıoğluspor',homeScore:2,awayScore:3,status:'live'};
+ assert.equal(matchPhaseGraphic('ready',match).title,'MAÇ ÖNCESİ');assert.equal(matchPhaseGraphic('ready',match).score,'VS');
+ assert.equal(matchPhaseGraphic('half',match).score,'2  :  3');assert.equal(matchPhaseGraphic('end',match).title,'MAÇ SONU');
+ assert.equal(matchPhaseGraphic('end',{homeScore:null,awayScore:null}).score,'–  :  –');assert.equal(matchPhaseGraphic('camera',match),null);assert.equal(matchPhaseGraphic('lineup',match),null);
+ const video={readyState:4,videoWidth:1280,videoHeight:720};
+ for(const scene of ['ready','half','end']){
+  const calls=[],ctx={globalAlpha:1,save(){},restore(){},scale(){},fillRect(...a){calls.push(['rect',this.fillStyle,this.globalAlpha,...a])},fillText(v){calls.push(['text',v])},drawImage(...a){calls.push(['image',...a])}};
+  drawBroadcastFrame({width:1280,height:720,getContext:()=>ctx},{video,scene,match,score:false,test:false});
+  const cam=calls.findIndex(v=>v[0]==='image'&&v[1]===video),card=calls.findIndex(v=>v[0]==='rect'&&v[1]==='rgba(9,13,24,.82)');
+  assert.ok(cam>=0&&card>cam);assert.ok(calls.some(v=>v[0]==='text'&&v[1]===matchPhaseGraphic(scene,match).score));assert.ok(!calls.slice(cam+1).some(v=>v[0]==='rect'&&v[5]===1280&&v[6]===720));
+ }
 });
