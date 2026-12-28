@@ -12,7 +12,7 @@ export function castPairingTarget(value,origin=getOrigin()){
  if(!origin||raw.length>300)return null;
  try{
   const u=new URL(raw),o=new URL(origin);
-  if(u.origin!==o.origin||!['http:','https:'].includes(u.protocol)||u.username||u.password||!['/','/cast-overlay.html'].includes(u.pathname))return null;
+  if(u.origin!==o.origin||!['http:','https:'].includes(u.protocol)||u.username||u.password||!['/','/cast-overlay.html','/camera.html'].includes(u.pathname))return null;
   const hash=new URLSearchParams(u.hash.slice(1)),rooms=hash.getAll('room'),slots=hash.getAll('slot');
   if(rooms.length!==1||!CODE.test(rooms[0])||slots.length>1||slots.length===1&&!/^[1-4]$/.test(slots[0]))return null;
   return {room:rooms[0].toLowerCase(),slot:slots.length?Number(slots[0]):null};

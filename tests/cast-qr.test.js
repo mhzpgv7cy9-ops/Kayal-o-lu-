@@ -5,7 +5,7 @@ const code='0123456789abcdef0123456789abcdef',origin='https://kayaliogluspor.ver
 test('pairing codes and exact-origin links only',()=>{
  assert.equal(castPairingCode(code.toUpperCase(),origin),code);
  assert.equal(castPairingCode(origin+'/cast-overlay.html#room='+code,origin),code);
- assert.equal(castPairingCode(origin+'/#room='+code,origin),code);
+ assert.equal(castPairingCode(origin+'/#room='+code,origin),code);assert.deepEqual(castPairingTarget(origin+'/camera.html#room='+code+'&slot=2',origin),{room:code,slot:2});
  for(const input of ['',code.slice(1),'https://evil.test/cast-overlay.html#room='+code,origin+'/unrelated#room='+code,'javascript:#room='+code,origin+'/#room='+code+'&room='+code])assert.equal(castPairingCode(input,origin),'');
 });
 function drawPixels(canvas,matrix,scale=6){
