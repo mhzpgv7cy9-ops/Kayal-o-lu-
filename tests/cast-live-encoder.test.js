@@ -38,9 +38,9 @@ test('remote/stale YouTube session is never stopped by automatic page disposal',
 });
 test('joining director during direct publishing preserves existing camera, encoder and audio',()=>{
  const studio=readFileSync(new URL('../public/broadcast-studio.js',import.meta.url),'utf8');
- assert.match(studio,/if\(stream&&!keepPublisher\)closeCamera\(\);publishingCamera=keepPublisher/);
+ assert.match(studio,/if\(stream&&!keepPublisher&&!hybrid\)closeCamera\(\);hybridRoom=hybrid;publishingCamera=keepPublisher\|\|hybrid/);
  assert.match(studio,/role==='camera'&&!publishingCamera/);
  assert.match(studio,/previewOnly:true/);
- assert.match(studio,/if\(role==='camera'&&!publishingCamera\)closeCamera\(\);publishingCamera=false/);
+ assert.match(studio,/if\(role==='camera'&&!publishingCamera\)closeCamera\(\);const keepLocal=hybridPhone\(\);publishingCamera=false/);
  assert.match(studio,/now-lastCleanDraw>=95/);
 });

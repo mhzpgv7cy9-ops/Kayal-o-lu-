@@ -468,3 +468,18 @@ dialog.cast-reji-dialog .cast-room-input:focus{outline:2px solid #ffcd27;outline
 .cast-team-editor{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.cast-team-editor h3,.cast-team-editor .cast-kit-colors,.cast-team-editor>button,.cast-team-editor>p{grid-column:1/-1}.cast-team-editor input.cast-team-name{font-size:16px;width:100%;min-width:0}
 
 .cast-headset-panel{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.cast-headset-panel>h3,.cast-headset-panel>p{grid-column:1/-1}.cast-headset-panel select{width:100%;min-width:0}
+/* Independent phone program: the desk mirrors the composed image and never
+   starts a second encoder. Existing local and multicamera layout is unchanged. */
+.cast-hybrid-desk .cast-camera-actions,.cast-hybrid-desk .cast-zoom-dock,.cast-hybrid-desk .cast-camera-switch,.cast-hybrid-desk .cast-tool-dock [data-tool="youtube"],.cast-hybrid-desk .cast-tool-dock [data-tool="privacy"],.cast-hybrid-desk .cast-tool-dock [data-tool="ad"],.cast-hybrid-desk .cast-tool-dock [data-tool="clips"],.cast-hybrid-desk .cast-director-devices>.cast-device-select,.cast-hybrid-desk .cast-director-devices>.field,.cast-hybrid-desk .cast-headset-panel{display:none!important}
+.cast-hybrid-phone .cast-tool-dock [data-tool="ad"],.cast-hybrid-phone .cast-tool-dock [data-tool="keyboard"]{display:none!important}
+.cast-hybrid-studio-link{display:none!important}.cast-hybrid-desk .cast-hybrid-studio-link{display:inline-flex!important;font-size:11px;min-height:24px;align-items:center}
+.cast-key-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:4px}.cast-key-row{font-size:13px;padding:6px;border:1px solid var(--border,#555);border-radius:5px}.cast-key-guide .meta{margin:5px 0}
+.cast-hybrid-phone .cast-device-controls{font-size:11px;gap:4px;padding:2px}
+.cast-desk-full.cast-hybrid-desk>.broadcast-monitor{grid-template-rows:minmax(115px,1fr) auto auto auto auto auto}
+.cast-hybrid-monitor-note{display:none!important}.cast-hybrid-desk .cast-hybrid-monitor-note{display:block!important;font-size:11px}
+.broadcast-studio:not(.cast-director-role) .cast-tool-dock [data-tool="keyboard"]{display:none!important}
+.cast-desk-full.cast-hybrid-desk .cast-monitor-status{max-height:60px;display:flex;align-items:center;flex-wrap:wrap;column-gap:8px;row-gap:2px}
+.cast-hybrid-desk .cast-monitor-status .broadcast-status{flex-basis:100%}
+.cast-hybrid-desk .cast-event-buttons button[data-key]{position:relative}
+.cast-hybrid-desk .cast-event-buttons button[data-key]::before{content:attr(data-key);position:absolute;top:4px;right:5px;padding:1px 5px;background:#ffffff16;border:1px solid #ffffff25;border-radius:4px;font-size:10px;line-height:1.1;color:#facc51}
+@media(max-height:600px){.cast-desk-full.cast-hybrid-desk .cast-monitor-status{max-height:44px}.cast-hybrid-desk .cast-event-buttons button[data-key]::before{top:1px;right:1px;font-size:8px;padding:1px 2px}}

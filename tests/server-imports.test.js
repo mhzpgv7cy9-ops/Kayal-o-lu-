@@ -5,10 +5,10 @@ test('all transitive relative club-function imports are literal traceable file p
  visit(resolve(root,'api/club.js'));for(const p of ['lib/model.js','public/appearance.js','public/team-crests.js','public/weather-forecast.js','public/smart-matchday.js','public/academy.js','public/magazine-reader.js'])assert.ok(seen.has(resolve(root,p)),p);
  const config=JSON.parse(readFileSync(resolve(root,'vercel.json'),'utf8'));assert.equal(config.functions['api/club.js'].includeFiles,'public/*.js');assert.deepEqual(config.git.deploymentEnabled,{'*':false,main:true});
 });
-test('PWA caches bare shared server-compatible modules and versioned browser imports',()=>{const sw=readFileSync(new URL('../public/sw.js',import.meta.url),'utf8');for(const p of ['/team-crests.js','/smart-matchday.js']){assert.ok(sw.includes("'"+p+"'"));assert.ok(sw.includes("'"+p+"?v=162'"))}assert.match(sw,/ks-shell-v199/)});
+test('PWA caches bare shared server-compatible modules and versioned browser imports',()=>{const sw=readFileSync(new URL('../public/sw.js',import.meta.url),'utf8');for(const p of ['/team-crests.js','/smart-matchday.js']){assert.ok(sw.includes("'"+p+"'"));assert.ok(sw.includes("'"+p+"?v=162'"))}assert.match(sw,/ks-shell-v200/)});
 
 test('offline homepage cache includes exact URLs of every static app import including legacy aliases',()=>{
  const sw=readFileSync(new URL('../public/sw.js',import.meta.url),'utf8'),seen=new Set();
  function visit(url){if(seen.has(url))return;seen.add(url);assert.ok(sw.includes("'"+url+"'"),url+' not cached');const src=readFileSync(new URL('../public'+url.split('?')[0],import.meta.url),'utf8');for(const m of src.matchAll(/(?:from\s*|import\s*)['"](\.\/[^'"]+)['"]/g))visit('/'+m[1].slice(2))}
- visit('/app.js?v=199');
+ visit('/app.js?v=200');
 });

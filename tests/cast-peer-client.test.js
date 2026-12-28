@@ -162,3 +162,26 @@ test('older browser can negotiate standard video when sendEncodings is rejected'
  const SDPAnswer='v=0\r\na=candidate:mock\r\na=recvonly\r\n';
  try{assert.equal(await client.startCamera(room,new FakeStream([track])),true);assert.equal(offered,true);assert.equal(track.stopCalled,false)}finally{await client.stop()}
 });
+
+test('hybrid monitor uses only slot one and replays via consenting phone; bidirectional room notices carry no state',async()=>{
+ let active='',offer='',answer='',seen=0;const calls=[],received=[],acks=[],notices=[];
+ const api=async(action,body)=>{calls.push([action,body.slot]);if(action==='castPeerOffer'){active=body.peer;offer=body.sdp;return {peer:active}}if(action==='castPeerDirector'){seen=Date.now();return {peer:active,offer:body.knownPeer===active?'':offer}}if(action==='castPeerAnswer'){answer=body.sdp;return {ok:true}}if(action==='castPeerCamera')return {peer:active,answer:body.hasAnswer?'':answer,directorSeen:seen};if(['castPeerLeave','castPeerClose'].includes(action)){active='';return {ok:true}}throw Error('Unknown action')};
+ const opts={api,PeerConnection:ControlPeer,MediaStreamClass:FakeStream,iceServers:[],pollMs:10,idlePollMs:10};
+ let st={program:true,programLive:true,remote:true,audio:true,video:true,mic:true,replayReady:true,goalReady:true,replaying:false};
+ const pc=createCastMultiPeer({...opts,onDeviceState:(s,a)=>acks.push({s,a}),onRoomChanged:slot=>notices.push('pc'+slot)});
+ const phone=createCastMultiPeer({...opts,getDeviceState:()=>st,onRoomChanged:slot=>notices.push('phone'+slot),onCommand:async c=>{received.push(c);st={...st,replaying:c.value!=='live'};return true}});
+ const source=new FakeStream([new FakeTrack('video')]);
+ try{
+  await pc.startDirector(room,1);await phone.startCamera(room,source,1,{remote:true,audio:false,previewOnly:true});
+  await eventually(()=>acks.some(a=>a.s?.programLive&&a.s?.goalReady));
+  assert.equal(ControlPeer.sender.tracks.length,1);assert.ok(calls.every(([,slot])=>slot===1));
+  assert.equal(pc.command(1,{type:'program',value:'goalReplay'}),true);
+  await eventually(()=>acks.some(a=>a.a?.ok&&a.s?.replaying));
+  assert.deepEqual(received,[{type:'program',value:'goalReplay'}]);
+  assert.equal(pc.command(1,{type:'program',value:'unknown'}),false);
+  pc.notifyRoom(1);phone.notifyRoom(1);
+  await eventually(()=>notices.includes('pc1')&&notices.includes('phone1'));
+  st={...st,remote:false};phone.pushState(1);await eventually(()=>acks.at(-1)?.s?.remote===false);
+  pc.command(1,{type:'program',value:'live'});await eventually(()=>acks.some(a=>a.a?.ok===false));assert.equal(received.length,1);
+ }finally{await phone.stop();await pc.stop()}
+});
