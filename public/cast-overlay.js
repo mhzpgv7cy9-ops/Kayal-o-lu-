@@ -3,7 +3,7 @@ import {officialMatchRows} from './official-scores-ui.js?v=162';
 import {canonicalTeamKey,crestFor} from './team-crests.js?v=162';
 import {teamShort,safeKitColor,kitTextColor,parseRoster,lineupVisibleColumns,lineupHeading,lineupBenchPage,lineupMotion,lineupEase} from './cast-match.js?v=180';
 import {sponsorRotationAt} from './cast-media.js?v=183';
-import {broadcastScore,matchPhaseGraphic} from './broadcast-studio.js?v=189';
+import {broadcastScore,matchPhaseGraphic,goalBallPose} from './broadcast-studio.js?v=190';
 export function selectCastMatch(saved,feed,params){
  const rows=officialMatchRows(mergeFixtures(saved||[],[],feed?.rows||[]),feed?.official);
  const id=params.get('match')||'';
@@ -104,7 +104,7 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
   const clubGoal=scene==='camera'&&clubGoalActive(state,Date.now(),lostAt),goalKey=clubGoal?[state.goalSide,state.eventUntil,state.goalText,v.score].join('|'):'';
   $('clubGoal').hidden=!clubGoal;
   if(goalKey&&goalKey!==lastGoal){$('clubGoal').style.animation='none';void $('clubGoal').offsetWidth;$('clubGoal').style.animation=''}
-  lastGoal=goalKey;$('event').classList.toggle('club-goal-event',clubGoal);
+  lastGoal=goalKey;if(clubGoal)paintGoalBalls();$('event').classList.toggle('club-goal-event',clubGoal);
 
   const text=v.goal||v.event;$('event').hidden=!text||scene!=='camera';
   $('eventTitle').textContent=v.goal?(clubGoal?'GOOOOOL  ':'GOL!  ')+v.score:'MAÇ OLAYI';$('eventText').textContent=v.goal?(text.replace(/^GOL[! ]*·\s*/i,'')+' • '+(state.goalSide==='home'?m?.home||'':m?.away||'')):text;
@@ -126,7 +126,13 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
    for(const [i,row] of [...card.querySelectorAll('.lineup-bench li')].entries())row.style.opacity=String(lineupEase((motion.animationMs-220-i*23)/380));
   }
  }
+ function paintGoalBalls(){
+  const elapsed=7000-Math.max(0,Number(state?.eventUntil||0)-Date.now());
+  [...$('clubGoal').querySelectorAll('.cast-goal-ball')].forEach((ball,i)=>{const p=goalBallPose(elapsed,i);ball.style.opacity=String(p.opacity);ball.style.transform='translateY('+p.y*.72+'px) rotate('+p.rotation+'rad) scale('+p.scale+')'});
+ }
  function animateRemoteLineup(){
+  if(state&&!$('clubGoal').hidden){if(clubGoalActive(state,Date.now(),lostAt))paintGoalBalls();else paintRemote()}
+
   if(state&&!lostAt&&state.sponsorRotation?.length){const url=sponsorOnly(state,location.origin);if(url!==lastSponsorURL)paintSponsorRotation(url)}
   if(state?.scene==='lineup'&&lineupSince&&!$('scene').hidden){
    const motion=lineupMotion(state.lineupStartedAt||lineupSince,state.lineupCloseAt);

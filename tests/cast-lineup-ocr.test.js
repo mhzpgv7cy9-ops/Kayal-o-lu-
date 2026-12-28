@@ -16,8 +16,8 @@ test('remote snapshot supports two confirmed lineups, without transmitting OCR p
  const result=sanitizeCastState({match:m,scene:'lineup'});assert.equal(result.match.homeLineup,m.homeLineup);assert.equal(result.match.awayLineup,m.awayLineup);assert.equal(result.match.ocrImage,undefined);assert.equal(result.match.rawOCR,undefined);
 });
 test('scoreboard celebration only for Kayalı goal, then returns to score and scorer',()=>{
- const draw=(goal,goalRemaining)=>{const words=[];const ctx={globalAlpha:1,save(){},restore(){},scale(){},fillRect(){},fillText(v){words.push(v)},drawImage(){}};drawBroadcastFrame({width:1280,height:720,getContext:()=>ctx},{match:{home:'Karabulutspor',away:'Kayalıoğluspor',homeScore:0,awayScore:1,status:'live'},goal,goalRemaining,goalText:'GOL · Osman Çakır'});return words};
- assert.ok(draw('away',6000).includes('GOOOOOL'));assert.ok(!draw('home',6000).includes('GOOOOOL'));assert.ok(!draw('away',1500).includes('GOOOOOL'));assert.ok(draw('away',1500).includes('GOL · Osman Çakır'));
+ const draw=(goal,goalRemaining)=>{const words=[];const ctx={globalAlpha:1,save(){},restore(){},scale(){},translate(){},rotate(){},beginPath(){},arc(){words.push('ball')},fill(){},stroke(){},moveTo(){},lineTo(){},closePath(){},fillRect(){},fillText(v){words.push(v)},drawImage(){}};drawBroadcastFrame({width:1280,height:720,getContext:()=>ctx},{match:{home:'Karabulutspor',away:'Kayalıoğluspor',homeScore:0,awayScore:1,status:'live'},goal,goalRemaining,goalText:'GOL · Osman Çakır'});return words};
+ assert.equal(draw('away',6000).filter(x=>x==='ball').length,5);assert.ok(!draw('home',6000).includes('ball'));assert.ok(!draw('away',1500).includes('ball'));assert.ok(draw('away',1500).includes('GOL · Osman Çakır'));
 });
 
 test('known club player spelling corrected only on exact normalized text match',()=>assert.deepEqual(normalizeKnownEsame(['2 Osman Cakir','9 Firat Aydan','3 Uydurulmuş Ad'],[{name:'Osman Çakır'},{name:'Fırat Aydan'}]),['2 Osman Çakır','9 Fırat Aydan','3 Uydurulmuş Ad']));

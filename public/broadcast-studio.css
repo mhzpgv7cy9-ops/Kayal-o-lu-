@@ -432,3 +432,11 @@ dialog.cast-reji-dialog .cast-room-input:focus{outline:2px solid #ffcd27;outline
  .cast-preview-middle-hud{max-width:200px;gap:3px;padding:4px}
  .cast-preview-camera-hud{right:8px;top:25%;gap:5px}
 }
+
+/* Native roster pickers stay above their own goal buttons, without changing the output. */
+.cast-preview-team-hud{min-width:0;max-width:200px}
+.cast-preview-scorer{grid-column:1/-1;min-width:0;display:grid;gap:4px;pointer-events:auto}
+.cast-preview-scorer select,.cast-preview-scorer input{display:block;box-sizing:border-box;width:100%;max-width:100%;min-width:0;min-height:32px;margin:0;padding:4px 5px;font-size:16px;border-radius:8px;background:#16181ce8;color:white;border:1px solid #fff6;pointer-events:auto}
+.cast-preview-scorer select{max-width:160px}
+.cast-preview-scorer input[hidden]{display:none!important}
+@media(max-width:440px) and (orientation:portrait),(max-height:440px) and (orientation:landscape){.cast-preview-scorer select{max-width:120px}.cast-preview-scorer input{max-width:120px}.cast-preview-team-hud{max-width:135px}}

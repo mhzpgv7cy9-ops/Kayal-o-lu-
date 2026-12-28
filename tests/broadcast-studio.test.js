@@ -2,7 +2,7 @@ import test from 'node:test';import assert from 'node:assert/strict';import {rea
 test('score only reflects actual match; null is not a fabricated zero',()=>{assert.equal(broadcastScore({home:'Karabulut',away:'Kayalıoğlu',status:'scheduled',homeScore:null,awayScore:null}).score,'–  :  –');assert.equal(broadcastScore({home:'A',away:'B',status:'live',homeScore:1,awayScore:0,minute:'75'}).score,'1  :  0');assert.equal(broadcastScore({status:'finished'}).time,'MAÇ SONU')});
 test('camera requested only with device-appropriate 720p/1080p and tracks stop',()=>{assert.equal(localCameraConstraints().video.width.ideal,1280);assert.equal(localCameraConstraints('1080').video.width.ideal,1920);let stopped=0;stopMedia({getTracks:()=>[{stop(){stopped++}},{stop(){stopped++}}]});assert.equal(stopped,2)});
 test('video canvas draws score and test indicator; no fake stream or invented lineup',()=>{const outputs=[];const ctx={save(){},restore(){},scale(){},fillRect(){},fillText(v){outputs.push(v)},drawImage(){}};drawBroadcastFrame({width:1280,height:720,getContext:()=>ctx},{scene:'lineup',match:{home:'A',away:'B',status:'scheduled'}});assert.ok(outputs.includes('DENEME • YAYIN YOK'));assert.ok(outputs.includes('Onaylı ilk 11 henüz girilmedi'));assert.ok(outputs.includes('–  :  –'))});
-test('UI is admin gated and local camera; shell caches studio, microphone permission same origin only',()=>{const get=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');assert.match(get('public/app.js'),/if\(editGroup==='broadcast'\).*broadcastStudioView/);assert.match(get('public/sw.js'),/broadcast-studio\.js\?v=189/);assert.match(get('vercel.json'),/microphone=\(self\)/);assert.doesNotMatch(get('public/broadcast-studio.js'),/MediaRecorder|RTMPConnection/)});
+test('UI is admin gated and local camera; shell caches studio, microphone permission same origin only',()=>{const get=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');assert.match(get('public/app.js'),/if\(editGroup==='broadcast'\).*broadcastStudioView/);assert.match(get('public/sw.js'),/broadcast-studio\.js\?v=190/);assert.match(get('vercel.json'),/microphone=\(self\)/);assert.doesNotMatch(get('public/broadcast-studio.js'),/MediaRecorder|RTMPConnection/)});
 test('only mobile studio auto-opens in landscape, portrait-lock fallback and manual exit persist',async()=>{
  const {studioLayout}=await import('../public/broadcast-studio.js');
  let state=studioLayout({}, {type:'enter',phone:true,landscape:false});
@@ -150,4 +150,12 @@ test('expanded monitor fills local display and HUD calls original protected matc
  assert.match(css,/cast-preview-stage\.cast-preview-expanded \.cast-preview-picture\{position:absolute;inset:0;width:100%;height:100%/);
  assert.match(css,/cast-preview-stage\.cast-preview-expanded \.broadcast-canvas\{object-fit:cover\}/);
  assert.match(css,/cast-preview-stage\.cast-preview-expanded\.cast-preview-fit \.broadcast-canvas\{object-fit:contain\}/);
+});
+
+test('goal balls bounce and arrive sequentially; full-screen picker uses validated side roster and clears old scorer',async()=>{
+ const {goalBallPose}=await import('../public/broadcast-studio.js');
+ assert.equal(goalBallPose(350,4).opacity,0);assert.ok(goalBallPose(600,0).opacity>0);assert.notEqual(goalBallPose(1000,0).y,goalBallPose(1650,0).y);
+ const js=readFileSync(new URL('../public/broadcast-studio.js',import.meta.url),'utf8'),html=readFileSync(new URL('../public/cast-overlay.html',import.meta.url),'utf8'),remote=readFileSync(new URL('../public/cast-overlay.js',import.meta.url),'utf8');
+ assert.match(js,/hudScorers\[side\]\.apply\(\);teamUI\[side\]\.goalButton\.click\(\);hudScorers\[side\]\.reset\(\)/);
+ assert.match(js,/main\.player\.options/);assert.equal([...html.matchAll(/class="cast-goal-ball"/g)].length,5);assert.match(remote,/goalBallPose\(elapsed,i\)/);
 });
