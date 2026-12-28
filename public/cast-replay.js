@@ -1,6 +1,13 @@
 // Local rolling replay, never a recording started after the button is tapped.
 // Only compressed images are retained. No audio capture, network or media upload.
 export const REPLAY_WINDOW_MS=30000;
+export const INSTANT_REPLAY_MS=15000;
+// Keep the full archive buffer; quick replay takes a non-mutating time slice.
+export function replayWindow(frames,endAt,windowMs=INSTANT_REPLAY_MS){
+ if(!Array.isArray(frames)||!Number.isFinite(endAt))return [];
+ const span=Math.max(100,Math.min(REPLAY_WINDOW_MS,Number(windowMs)||INSTANT_REPLAY_MS));
+ return frames.filter(f=>f.at>=endAt-span+REPLAY_FRAME_MS&&f.at<=endAt);
+}
 export const REPLAY_FRAME_MS=100;
 export const REPLAY_RING_BYTES=12*1024*1024; // replay snapshot + ring <= 24 MiB
 export const REPLAY_WIDTH=854,REPLAY_HEIGHT=480;
@@ -72,14 +79,14 @@ export function createCastReplay({doc=globalThis.document,now=nowDefault,onChang
  const capture=doc.createElement('canvas'),canvas=doc.createElement('canvas');
  capture.width=capture.height=canvas.width=canvas.height=1;
  const ring=new RollingReplayFrames();
- let mode='idle',source=null,captureTimer=null,playTimer=null,captureJob=null,decodeJob=null,sourceGen=0,playGen=0,frames=[],playStart=0,playDuration=0,lastIndex=-1,lastNotify=-Infinity,lastCaptureAttempt=-Infinity,message='Canlı görüntü gelince son 30 saniye yerel bellekte tutulur.';
+ let mode='idle',source=null,captureTimer=null,playTimer=null,captureJob=null,decodeJob=null,sourceGen=0,playGen=0,frames=[],playStart=0,playDuration=0,lastIndex=-1,lastNotify=-Infinity,lastCaptureAttempt=-Infinity,kind='position',message='Canlı görüntü gelince son 30 saniye yerel bellekte tutulur.';
  function status(){
   const durationMs=ring.duration(),remainingMs=mode==='replay'?Math.max(0,playDuration-(now()-playStart)):0;
-  return {mode,active:mode==='loading'||mode==='replay',ready:durationMs>=MIN_READY_MS&&mode==='buffering',durationMs,frameCount:ring.frames.length,bytes:ring.bytes,replayDurationMs:playDuration,remainingMs,message}
+  return {mode,kind,active:mode==='loading'||mode==='replay',ready:durationMs>=MIN_READY_MS&&mode==='buffering',durationMs,frameCount:ring.frames.length,bytes:ring.bytes,replayDurationMs:playDuration,remainingMs,message}
  }
  function emit(force=false){const t=now();if(force||t-lastNotify>=350){lastNotify=t;try{onChange(status())}catch{}}}
  function cancelPlayTimer(){if(playTimer!==null)clearInterval(playTimer);playTimer=null}
- function clearPlayback(){cancelPlayTimer();playGen++;frames=[];playDuration=0;lastIndex=-1;decodeJob=null;canvas.width=canvas.height=1}
+ function clearPlayback(){cancelPlayTimer();playGen++;frames=[];playDuration=0;lastIndex=-1;decodeJob=null;kind='position';canvas.width=canvas.height=1}
  function stop(reason='Canlı görüntüye dönüldü.'){
   if(mode!=='replay'&&mode!=='loading')return false;
   clearPlayback();if(!continueCaptureDuringReplay)ring.clear();
@@ -127,20 +134,22 @@ export function createCastReplay({doc=globalThis.document,now=nowDefault,onChang
    if(gen===sourceGen&&mode==='buffering'){ring.trim(now());message=String(e?.message||'Tekrar tamponu kullanılamıyor.');emit()}return false
   }finally{if(captureJob===job)captureJob=null}
  }
- async function play(){
+ async function play(windowMs=REPLAY_WINDOW_MS){
   if(mode!=='buffering')return false;
   const t=now();if(ring.frames.length&&t-ring.frames.at(-1).at>MAX_GAP_MS)ring.clear();
-  const snapshot=ring.snapshot(t);
+  const snapshot=replayWindow(ring.snapshot(t),ring.frames.at(-1)?.at,windowMs);
   if(snapshot.length<2||ring.duration()<MIN_READY_MS){message='Tekrar için en az bir saniye canlı görüntü gerekli.';emit(true);return false}
-  return startPlayback(snapshot,Math.min(REPLAY_WINDOW_MS,snapshot.at(-1).at-snapshot[0].at+REPLAY_FRAME_MS));
+  return startPlayback(snapshot,Math.min(windowMs,snapshot.at(-1).at-snapshot[0].at+REPLAY_FRAME_MS));
  }
- async function playClip(clip){
-  const snapshot=Array.isArray(clip?.frames)?clip.frames.filter(validArchiveFrame):[];
+ async function playClip(clip,{goal=false}={}){
+  let snapshot=Array.isArray(clip?.frames)?clip.frames.filter(validArchiveFrame):[];
+  if(goal)snapshot=replayWindow(snapshot,clip.eventMs);
   if(snapshot.length<2||snapshot.some((f,i)=>i>0&&f.at<=snapshot[i-1].at)){message='Bu olay için yeterli görüntü yok.';emit(true);return false}
   if(mode==='loading'||mode==='replay')stop();
-  return startPlayback(snapshot,Math.min(EVENT_PRE_MS+EVENT_POST_MS,archiveDuration(snapshot)));
+  return startPlayback(snapshot,Math.min(goal?INSTANT_REPLAY_MS:EVENT_PRE_MS+EVENT_POST_MS,archiveDuration(snapshot)),goal?'goal':'position');
  }
- async function startPlayback(snapshot,duration){
+ async function startPlayback(snapshot,duration,replayKind='position'){
+  kind=replayKind;
   const gen=++playGen;frames=snapshot;playDuration=duration;
   mode='loading';if(!continueCaptureDuringReplay)captureJob=null;message='Yerel tekrar hazırlanıyor…';emit(true);
   let first;
@@ -248,7 +257,7 @@ export function createEventReplayPanel({doc=globalThis.document,indexedDB=global
  function fingerprint(){return archive.clips.map(c=>c.id).join('|')}
  async function persist(){if(loading||!db||loadError)return;const signature=fingerprint();if(signature===persistedSignature)return;dirty=true;if(saving)return;saving=true;try{while(dirty){dirty=false;const snap=archive.clips.slice(),sig=fingerprint();await saveEventDB(db,snap,persistedSignature?persistedSignature.split('|'):[]);persistedSignature=sig;if(fingerprint()!==sig)dirty=true}}catch{loadError=true;storage.textContent='Cihaz depolama kaydı yapılamadı. Bu oturumda görüntüleyebilirsin.'}finally{saving=false;if(closed)db?.close()}}
  if(enabled)void (async()=>{try{db=await openEventDB(indexedDB);if(closed){db.close();return}const rows=await readEventDB(db);archive.restore(rows);persistedSignature=(rows||[]).map(c=>c.id).join('|')}catch{loadError=true;storage.textContent='Yerel depolama kullanılamıyor; klipler yalnızca bu oturumda kalır.'}finally{loading=false;if(!closed)void persist()}})();else loading=false;
- function mark(meta){if(!enabled||closed)return false;return !!archive.mark(meta,snapshot())}
+ function mark(meta){if(!enabled||closed)return false;return archive.mark(meta,snapshot())}
  const frame=f=>{if(enabled&&!closed)archive.frame(f)},finish=()=>{if(enabled&&!closed)archive.finishAll()};
  items.addEventListener('change',()=>{pause();selected=items.value;position=0;timeline.max=String(current()?.durationMs||0);void render();void air(selected)});timeline.addEventListener('input',()=>seek(timeline.value));
  const tick=enabled?setInterval(()=>archive.tick(),500):null;paint();

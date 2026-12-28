@@ -79,3 +79,21 @@ test('large event clip thins intermediate frames and preserves 30+15 second endp
  for(at=30100;at<=45000;at+=100)archive.frame(realFrame(at,500));
  const clip=archive.playable(id);assert.equal(clip.frames[0].at,0);assert.equal(clip.eventMs,30000);assert.equal(clip.durationMs,45000);assert.ok(clip.bytes<=10000);
 });
+
+import {INSTANT_REPLAY_MS,replayWindow} from '../public/cast-replay.js';
+test('instant replay cuts the recent 15 seconds without shortening the 30-second event archive',()=>{
+ const frames=Array.from({length:301},(_,i)=>realFrame(i*100));
+ const slice=replayWindow(frames,30000);
+ assert.equal(INSTANT_REPLAY_MS,15000);assert.equal(slice.length,150);assert.equal(slice[0].at,15100);assert.equal(slice.at(-1).at,30000);assert.equal(frames.length,301);
+ assert.equal(replayWindow(frames.slice(0,10),900).length,10);
+});
+test('goal instant replay uses the goal timestamp rather than the latest live or post-goal frames',()=>{
+ let at=30000;const archive=new EventReplayArchive({now:()=>at,wallNow:()=>at});
+ const id=archive.mark({priority:true,label:'GOL'},Array.from({length:301},(_,i)=>realFrame(i*100)));
+ assert.ok(id);
+ const quick=()=>replayWindow(archive.playable(id).frames,archive.playable(id).eventMs);
+ assert.equal(quick().length,150);assert.equal(quick().at(-1).at,30000);
+ for(at=30100;at<=45000;at+=100)archive.frame(realFrame(at));
+ assert.equal(quick().length,150);assert.equal(quick().at(-1).at,30000);assert.equal(archive.playable(id).durationMs,45000);
+ archive.remove(id);assert.equal(archive.playable(id),null);
+});
