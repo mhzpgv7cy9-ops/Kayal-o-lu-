@@ -440,3 +440,23 @@ dialog.cast-reji-dialog .cast-room-input:focus{outline:2px solid #ffcd27;outline
 .cast-preview-scorer select{max-width:160px}
 .cast-preview-scorer input[hidden]{display:none!important}
 @media(max-width:440px) and (orientation:portrait),(max-height:440px) and (orientation:landscape){.cast-preview-scorer select{max-width:120px}.cast-preview-scorer input{max-width:120px}.cast-preview-team-hud{max-width:135px}}
+
+/* Match HUD: goal/correction and cards use the same selected player. */
+.cast-preview-team-hud{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cast-preview-team-hud button{min-width:0}
+.cast-preview-team-hud button:nth-last-child(2){background:#292924dc!important}
+.cast-preview-team-hud button:last-child{background:#671b29ec!important}
+.cast-program-volume{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px;background:#171b22ce;border-radius:10px;padding:5px;color:#fff;min-width:0;pointer-events:auto}
+.cast-program-volume button{grid-column:1/-1;min-height:32px}
+.cast-program-volume input[type=range]{width:100%;min-width:0;margin:0;accent-color:#ffcd27;height:22px;padding:0;touch-action:pan-x;pointer-events:auto}
+.cast-program-volume-readout{font-size:11px;white-space:nowrap}
+.cast-preview-camera-hud{top:17%;max-width:142px}
+.cast-preview-camera-hud .cast-program-volume{width:142px;box-sizing:border-box}
+.cast-preview-camera-hud .cast-program-volume[hidden]{display:none!important}
+@media(max-width:440px) and (orientation:portrait),(max-height:440px) and (orientation:landscape){
+ .cast-preview-camera-hud{top:15%;max-width:112px;gap:3px}
+ .cast-preview-camera-hud .cast-program-volume{width:112px;padding:3px;gap:3px}
+ .cast-preview-camera-hud button{min-height:29px;height:29px;font-size:10px;padding:2px 4px}
+ .cast-preview-camera-hud .cast-program-volume button{white-space:normal;min-height:30px;height:auto}
+ .cast-preview-team-hud button{min-height:32px;height:32px}
+}

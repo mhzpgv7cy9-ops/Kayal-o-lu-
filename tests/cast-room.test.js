@@ -156,3 +156,11 @@ test('lineup timing survives read/publish and invalid timestamps do not extend t
  assert.equal(sanitizeCastState({...s,scene:'camera'},start+12000).lineupStartedAt,0);
  assert.equal(sanitizeCastState({...s,lineupStartedAt:start+99999},start).lineupStartedAt,start);
 });
+
+test('typed incident graphics and persistent dismissal counts are bounded and plain',()=>{
+ const st=sanitizeCastState({...state,eventUntil:stamp+6000,eventGraphic:{kind:'substitution',side:'home',incoming:'Ali Test',outgoing:'Veli Test',private:'ignored'},redCards:{home:1,away:2}},stamp);
+ assert.deepEqual(st.eventGraphic,{kind:'substitution',side:'home',player:'',incoming:'Ali Test',outgoing:'Veli Test'});assert.deepEqual(st.redCards,{home:1,away:2});
+ assert.equal(sanitizeCastState({...st,eventUntil:stamp},stamp).eventGraphic,null);assert.deepEqual(sanitizeCastState({...state},stamp).redCards,{home:0,away:0});
+ assert.throws(()=>sanitizeCastState({...state,redCards:{home:12}},stamp));
+ assert.throws(()=>sanitizeCastState({...state,eventUntil:stamp+1000,eventGraphic:{kind:'red',side:'away',player:'<script>'}},stamp));
+});

@@ -3,7 +3,7 @@ import {officialMatchRows} from './official-scores-ui.js?v=162';
 import {canonicalTeamKey,crestFor} from './team-crests.js?v=162';
 import {teamShort,safeKitColor,kitTextColor,parseRoster,lineupVisibleColumns,lineupHeading,lineupBenchPage,lineupMotion,lineupEase} from './cast-match.js?v=180';
 import {sponsorRotationAt} from './cast-media.js?v=183';
-import {broadcastScore,matchPhaseGraphic,goalBallPose} from './broadcast-studio.js?v=190';
+import {broadcastScore,matchPhaseGraphic,goalBallPose} from './broadcast-studio.js?v=191';
 export function selectCastMatch(saved,feed,params){
  const rows=officialMatchRows(mergeFixtures(saved||[],[],feed?.rows||[]),feed?.official);
  const id=params.get('match')||'';
@@ -57,11 +57,11 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
   if(el.getAttribute('src')!==valid){el.onerror=()=>{failed.add(valid);el.hidden=true};el.src=valid}
   el.hidden=false;return true
  };
- function colorTeam(id,c){const el=$(id);el.style.backgroundColor=c;el.style.color=readableKitText(c)}
- function hideAll(){for(const id of ['score','tv','event','scene','sponsor','lowerThird','clubGoal','phaseGraphic'])$(id).hidden=true;lastGoal='';lastPhaseScene=''}
- function paintScore(v,m,homeColor,awayColor,stale=false,homeCrest='',awayCrest=''){
+ function colorTeam(id,c){const el=$(id);el.style.backgroundColor=c+"db";el.style.color=readableKitText(c)}
+ function hideAll(){for(const id of ['score','tv','event','scene','sponsor','lowerThird','clubGoal','phaseGraphic','castIncident','homeRed','awayRed'])$(id).hidden=true;lastGoal='';lastPhaseScene=''}
+ function paintScore(v,m,homeColor,awayColor,stale=false,homeCrest='',awayCrest='',redCards=null){
   $('score').hidden=false;$('home').textContent=shortTeam(m?.home);$('away').textContent=shortTeam(m?.away);$('points').textContent=v.score;$('time').textContent=v.time;const add=Number(v.addedMinutes||m?.addedMinutes)||0;$('addedTime').hidden=add<=0;$('addedTime').textContent=add>0?'+'+add:'';$('time').classList.toggle('long-time',String(v.time||'').length>6);
-  $('quality').textContent=stale?'BAĞLANTI YOK':'';
+  $('quality').textContent=stale?'BAĞLANTI YOK':'';for(const [id,side] of [['homeRed','home'],['awayRed','away']]){const n=Math.max(0,Math.min(11,Number(redCards?.[side])||0));$(id).hidden=!n;$(id).textContent=n>1?'×'+n:''}
   colorTeam('homeTeam',kitColor(homeColor));colorTeam('awayTeam',kitColor(awayColor));
   $('home').title=m?.home||'';$('away').title=m?.away||'';
   setImage($('homeLogo'),teamCrestURL(m?.home,homeCrest,location.origin),crestFor(m?.home));setImage($('awayLogo'),teamCrestURL(m?.away,awayCrest,location.origin),crestFor(m?.away));
@@ -99,14 +99,16 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
   const m=state.match,rawScene=outputScene(state.scene);if(rawScene==='lineup'){if(!lineupSince)lineupSince=state.lineupStartedAt||Date.now()}else lineupSince=0;const motion=rawScene==='lineup'?lineupMotion(state.lineupStartedAt||lineupSince,state.lineupCloseAt):null,scene=motion?.done?'camera':rawScene,sponsorURL=sponsorOnly(state,location.origin),titles={ready:'BİRAZDAN',lineup:lineupHeading(m),half:'DEVRE ARASI',end:'MAÇ SONU'};
   const phaseVisible=renderPhase(scene,m,state);$('scene').hidden=phaseVisible||!titles[scene];$('sceneTitle').textContent=titles[scene]||'';$('sceneTeams').textContent=m?m.home+' – '+m.away:'';
   renderLineup(m,state,scene);if(motion&&!motion.done)paintLineupMotion(motion);
-  paintScore(v,m,state.homeColor,state.awayColor,v.stale,state.homeCrest,state.awayCrest);$('points').style.backgroundColor=state.graphic==='light'?'#f5f5f5':'#3d174f';$('points').style.color=state.graphic==='light'?'#222':'#fff';$('score').hidden=phaseVisible||!state.score||!m;
+  paintScore(v,m,state.homeColor,state.awayColor,v.stale,state.homeCrest,state.awayCrest,state.redCards);$('points').style.backgroundColor=state.graphic==='light'?'#f5f5f5db':'#3d174fdb';$('points').style.color=state.graphic==='light'?'#222':'#fff';$('score').hidden=phaseVisible||!state.score||!m;
   $('tv').hidden=!state.showLogo;
   const clubGoal=scene==='camera'&&clubGoalActive(state,Date.now(),lostAt),goalKey=clubGoal?[state.goalSide,state.eventUntil,state.goalText,v.score].join('|'):'';
   $('clubGoal').hidden=!clubGoal;
   if(goalKey&&goalKey!==lastGoal){$('clubGoal').style.animation='none';void $('clubGoal').offsetWidth;$('clubGoal').style.animation=''}
   lastGoal=goalKey;if(clubGoal)paintGoalBalls();$('event').classList.toggle('club-goal-event',clubGoal);
 
-  const text=v.goal||v.event;$('event').hidden=!text||scene!=='camera';
+  const incident=!lostAt&&scene==='camera'&&!v.goal&&v.event&&state.eventGraphic&&['yellow','secondYellow','red','substitution'].includes(state.eventGraphic.kind)?state.eventGraphic:null;
+  $('castIncident').hidden=!incident;if(incident){const sub=incident.kind==='substitution';$('incidentTeam').textContent=shortTeam(m?.[incident.side]);$('incidentFirstIcon').className='cast-incident-icon '+(sub?'cast-incident-in':incident.kind==='yellow'?'cast-incident-yellow':incident.kind==='red'?'cast-incident-red':'cast-incident-second-yellow');$('incidentFirstName').textContent=sub?incident.incoming||'Giren oyuncu':incident.player||'Oyuncu henüz belli değil';$('incidentSecond').hidden=!sub;$('incidentSecondIcon').className='cast-incident-icon cast-incident-out';$('incidentSecondName').textContent=sub?incident.outgoing||'Çıkan oyuncu':''}
+  const text=v.goal||v.event;$('event').hidden=!text||scene!=='camera'||!!incident;
   $('eventTitle').textContent=v.goal?(clubGoal?'GOOOOOL  ':'GOL!  ')+v.score:'MAÇ OLAYI';$('eventText').textContent=v.goal?(text.replace(/^GOL[! ]*·\s*/i,'')+' • '+(state.goalSide==='home'?m?.home||'':m?.away||'')):text;
   $('lowerThird').hidden=!state.lowerThird||scene!=='camera';$('lowerThird').textContent=state.lowerThird||'';
   paintSponsorRotation(sponsorURL);

@@ -18,14 +18,15 @@ const delay=ms=>new Promise(r=>setTimeout(r,ms));
 export function openCastAudio(doc=globalThis.document){
  const Context=doc.defaultView?.AudioContext||doc.defaultView?.webkitAudioContext;
  if(!Context)throw Error('Bu tarayıcı yayın sesini işlemeyi desteklemiyor. Güncel Chrome kullanın.');
- const ctx=new Context({sampleRate:48000}),destination=ctx.createMediaStreamDestination(),silence=ctx.createConstantSource();
+ const ctx=new Context({sampleRate:48000}),destination=ctx.createMediaStreamDestination(),silence=ctx.createConstantSource(),gain=ctx.createGain();gain.gain.value=1;gain.connect(destination);
  silence.offset.value=0;silence.connect(destination);silence.start();
- let source=null,track=null,closed=false,lastResume=0;const resume=()=>{if(closed||doc.hidden||ctx.state==='running'||Date.now()-lastResume<2000)return;lastResume=Date.now();void ctx.resume().catch(()=>{})};doc.addEventListener?.('visibilitychange',resume);
+ let source=null,track=null,closed=false,lastResume=0,lastGain=1;const resume=()=>{if(closed||doc.hidden||ctx.state==='running'||Date.now()-lastResume<2000)return;lastResume=Date.now();void ctx.resume().catch(()=>{})};doc.addEventListener?.('visibilitychange',resume);
  // Resume directly in the click gesture, before any network operation.
  const resumed=ctx.resume();
  return {destination,async ready(){await resumed;if(ctx.state!=='running')throw Error('Yayın sesi başlatılamadı. Tarayıcı izinlerini kontrol edin.')},
-  select(next){resume();const chosen=next&&next.kind==='audio'&&next.readyState==='live'&&next.enabled&&!next.muted?next:null;if(chosen===track)return;try{source?.disconnect()}catch{}source=null;track=chosen;if(track){source=ctx.createMediaStreamSource(new MediaStream([track]));source.connect(destination)}},
-  async close(){if(closed)return;closed=true;doc.removeEventListener?.('visibilitychange',resume);try{source?.disconnect();silence.stop();silence.disconnect();destination.stream.getTracks().forEach(t=>t.stop());await ctx.close()}catch{}}
+  select(next){resume();const chosen=next&&next.kind==='audio'&&next.readyState==='live'&&next.enabled&&!next.muted?next:null;if(chosen===track)return;try{source?.disconnect()}catch{}source=null;track=chosen;if(track){source=ctx.createMediaStreamSource(new MediaStream([track]));source.connect(gain)}},
+  setGain(value){const n=Number(value),next=Number.isFinite(n)?Math.max(0,Math.min(1,n)):1;if(next===lastGain)return;lastGain=next;gain.gain.setTargetAtTime(next,ctx.currentTime,.015)},
+  async close(){if(closed)return;closed=true;doc.removeEventListener?.('visibilitychange',resume);try{source?.disconnect();silence.stop();silence.disconnect();gain.disconnect();destination.stream.getTracks().forEach(t=>t.stop());await ctx.close()}catch{}}
  };
 }
 export async function loadCastEncoder(profile=dashProfile('720p30')){
@@ -62,7 +63,7 @@ export function createCastUploadQueue({send,onSegment=()=>{},onWarning=()=>{},on
   async close(){closed=true;waiting=[];await Promise.race([Promise.allSettled([...running]),delay(4000)])}
  }
 }
-export async function createCastLiveEncoder({doc=globalThis.document,media,audio,profile=dashProfile('720p30'),getCanvas,getAudioTrack,upload,onSegment=()=>{},onWarning=()=>{},onError=()=>{},now=Date.now}){
+export async function createCastLiveEncoder({doc=globalThis.document,media,audio,profile=dashProfile('720p30'),getCanvas,getAudioTrack,getAudioGain,upload,onSegment=()=>{},onWarning=()=>{},onError=()=>{},now=Date.now}){
  const {width:WIDTH,height:HEIGHT,frameRate:FPS,bitrate:VIDEO_BITRATE}=profile;
  const target=doc.createElement('canvas');target.width=WIDTH;target.height=HEIGHT;
  const ctx=target.getContext('2d',{alpha:false});if(!ctx)throw Error('Yayın görüntüsü hazırlanamadı.');
@@ -88,7 +89,7 @@ export async function createCastLiveEncoder({doc=globalThis.document,media,audio
   onSegmentHeader(data){if(!header){fail(Error('WebM başlığı eksik.'));return}init=joinBytes(header,new Uint8Array(data));if(init.length>75_000)fail(Error('Yayın başlığı izin verilen boyutu aşıyor.'))},
   onCluster(data,_position,timestamp){if(!init){fail(Error('Yayın başlangıç dosyası eksik.'));return}const bytes=new Uint8Array(data);if(bytes.length>MAX_MEDIA){onWarning({message:'Bir görüntü parçası fazla büyük; güncel görüntüyle devam ediliyor.',dropped:1});return}const number=++seq;if(!initialWall)initialWall=now()-Math.round((timestamp||0)*1000)-2000;queue.push({number,bytes,timestamp})}
  });
- function frame(){if(stopped||failed)return;try{const source=getCanvas();if(!source?.width||!source?.height)throw Error('Program görüntüsü yok.');ctx.drawImage(source,0,0,WIDTH,HEIGHT);audio.select(getAudioTrack?.())}catch(e){fail(e)}}
+ function frame(){if(stopped||failed)return;try{const source=getCanvas();if(!source?.width||!source?.height)throw Error('Program görüntüsü yok.');ctx.drawImage(source,0,0,WIDTH,HEIGHT);audio.select(getAudioTrack?.());audio.setGain?.(getAudioGain?.()??1)}catch(e){fail(e)}}
  try{
   await audio.ready();frame();if(failed)throw Error('Program görüntüsü okunamadı.');
   videoStream=target.captureStream(FPS);const videoTrack=videoStream.getVideoTracks()[0],audioTrack=audio.destination.stream.getAudioTracks()[0];if(!videoTrack||!audioTrack)throw Error('Görüntü veya ses kanalı oluşturulamadı.');

@@ -1,8 +1,8 @@
-import {DASH_FORMAT,dashProfile,openCastAudio,loadCastEncoder,createCastLiveEncoder} from './cast-live-encoder.js?v=175';
+import {DASH_FORMAT,dashProfile,openCastAudio,loadCastEncoder,createCastLiveEncoder} from './cast-live-encoder.js?v=191';
 const make=(doc,tag,text)=>{const e=doc.createElement(tag);if(text!=null)e.textContent=text;return e};
 const pause=ms=>new Promise(r=>setTimeout(r,ms));
 const CLUB_CHANNEL='UC5hDAWoPiNP-qc9fmiwo7CA';
-export function createCastLiveControl(doc,{request,getProgramCanvas,getProgramAudioTrack,isProgramReady,getPrivacy=()=> 'private',onLiveStatus=()=>{},onProfile=()=>{},windowRef=doc.defaultView}={}){
+export function createCastLiveControl(doc,{request,getProgramCanvas,getProgramAudioTrack,getProgramAudioGain,isProgramReady,getPrivacy=()=> 'private',onLiveStatus=()=>{},onProfile=()=>{},windowRef=doc.defaultView}={}){
  const element=make(doc,'section');element.className='broadcast-operator cast-live-control';
  const heading=make(doc,'h3','DOĞRUDAN YOUTUBE YAYINI'),note=make(doc,'p','OBS gerekmez. Reji görüntüsü, ses ve grafikler tarayıcıdan gönderilir. Deneme için Gizli seçin. 1080p60 seçeneği güçlü cihaz ve bağlantı ister; kameranın da 60 FPS üretmesi gerekir. Yayın boyunca reji sekmesini açık ve ön planda tutun. YouTube Studio’yu başka cihazdan kontrol edin.');note.className='broadcast-note';
  const status=make(doc,'p','Önce Google hesabınızı bağlayın.');status.className='broadcast-status';status.setAttribute('role','status');
@@ -71,7 +71,7 @@ export function createCastLiveControl(doc,{request,getProgramCanvas,getProgramAu
    if(!isProgramReady?.())throw Error('Reji ekranı kapalı veya reklam provası açık.');
    setPhase('buffering','YouTube’a '+profile.height+'p / '+profile.frameRate+' FPS ilk görüntü gönderiliyor…');lastUpload=Date.now();
    const thisSession=sessionId;
-   encoder=await createCastLiveEncoder({doc,media,audio,profile,getCanvas:getProgramCanvas,getAudioTrack:getProgramAudioTrack,
+   encoder=await createCastLiveEncoder({doc,media,audio,profile,getCanvas:getProgramCanvas,getAudioTrack:getProgramAudioTrack,getAudioGain:getProgramAudioGain,
     upload:body=>{if(gen!==generation||disposed||stopping)throw Object.assign(Error('Yayın durduruldu.'),{permanent:true});return request('dashUpload',{sessionId:thisSession,...body})},
     onSegment:s=>{segments=Math.max(segments,s.number);dropped=Math.max(dropped,s.dropped||0);lastUpload=Date.now();lastWarn='';if(gen===generation&&!stopping&&phase!=='live'){status.textContent='YouTube’a aktarılıyor · '+segments+' parça; canlı sinyal doğrulanıyor.';onLiveStatus(phase,status.textContent)}},
     onWarning:w=>{if(gen===generation&&!stopping){lastWarn=w.message;dropped=Math.max(dropped,w.dropped||0);status.textContent=w.message+' · Yayın sürüyor.';onLiveStatus(phase,status.textContent)}},
