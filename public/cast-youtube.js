@@ -7,11 +7,11 @@ const API_ENABLE='https://console.cloud.google.com/apis/library/youtube.googleap
 const GOOGLE_PERMISSIONS='https://myaccount.google.com/permissions';
 const make=(doc,tag,cls,text)=>{const el=doc.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el};
 export function castYouTubeAuthUrl(value){try{const u=new URL(value);return u.origin==='https://accounts.google.com'&&u.pathname==='/o/oauth2/v2/auth'&&!u.username&&!u.password?u.href:''}catch{return ''}}
-export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=globalThis.fetch,origin=globalThis.location?.origin||'',windowRef=doc.defaultView||globalThis.window,getProgramCanvas,getProgramAudioTrack,getProgramAudioGain,isProgramReady,getPrivacy,isCameraOpen=()=>false,onLiveStatus=()=>{},onProfile=()=>{}}={}){
+export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=globalThis.fetch,origin=globalThis.location?.origin||'',windowRef=doc.defaultView||globalThis.window,getProgramCanvas,getProgramAudioTrack,getProgramAudioGain,isProgramReady,getPrivacy,isCameraOpen=()=>false,canOpenStudio=()=>false,onLiveStatus=()=>{},onProfile=()=>{}}={}){
  const root=make(doc,'section','broadcast-operator cast-youtube');
  const title=make(doc,'h3','','YOUTUBE HESABI');
  const status=make(doc,'p','broadcast-status','YouTube bağlantısı kontrol ediliyor…');status.setAttribute('role','status');
- const note=make(doc,'p','broadcast-note','Google hesabını kamerayı açmadan önce bağla. Bağlı kanal ve tüm yayın kontrolleri bu pencerede kalır. Google izin ekranı güvenli ayrı tarayıcı penceresinde açılır; yayın yalnızca başlatma düğmesine bastığında açılır.');
+ const note=make(doc,'p','broadcast-note','Google hesabını bağla; rejiye bağlı kameralar açık kalabilir. Bağlı kanal ve tüm yayın kontrolleri bu pencerede kalır. Google izin ekranı güvenli ayrı tarayıcı penceresinde açılır; yayın yalnızca başlatma düğmesine bastığında açılır.');
  const help=make(doc,'div','cast-youtube-help');help.hidden=true;
  const setup=make(doc,'p','broadcast-note','Kurulum gerekli: Google Cloud’da YouTube Data API v3 etkinleştirilir, OAuth Web uygulaması oluşturulur ve üretim yönlendirme adresi tanımlanır. Yönetici, OAuth istemci kimliğini ve sırrını Vercel sunucu ayarlarına ekler.');
  function link(label,href){const a=make(doc,'a','outline',label);a.href=href;a.target='_blank';a.rel='noopener noreferrer';return a}
@@ -104,7 +104,7 @@ export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=glob
  }
  // Never direct the current camera tab to Google or Studio.
  authLink.addEventListener('click',e=>{if(direct?.isActive()){e.preventDefault();setStatus('Yayın sırasında izin ekranını açmayın.')}else if(isCameraOpen())setStatus('Google izin ekranı ayrı açılacak. iPhone, arka planda kamerayı geçici duraklatabilir.')});
- for(const a of [studio,permissions,dataPolicy])a.addEventListener('click',e=>{if(direct?.isActive()||isCameraOpen()){e.preventDefault();setStatus('Kamera açıkken dış sayfa açılmaz. Durumu bu ekrandan izleyin; dış bağlantı için başka cihaz kullanın.')}});
+ for(const a of [studio,permissions,dataPolicy])a.addEventListener('click',e=>{if(a===studio&&canOpenStudio()){setStatus('YouTube Studio ayrı sekmede açılır. Reji ekranı ve bağlı kameralar açık kalır. Yayın sırasında rejiyi ön planda tutun.');return}if(direct?.isActive()||isCameraOpen()){e.preventDefault();setStatus('Kamera açıkken dış sayfa açılmaz. Durumu bu ekrandan izleyin; dış bağlantı için başka cihaz kullanın.')}});
  async function clearConnection(){
   if(busy||disposed||direct?.isActive())return;const gen=++generation;clearSecret();busyState(true);
   try{await request('disconnect');if(disposed||gen!==generation)return;connected=false;direct?.setConnection({connected:false});channel.textContent='';authLink.hidden=true;authLink.href='#';resetStreams();setStatus('YouTube bağlantısı bu yönetici oturumundan kaldırıldı.')}
