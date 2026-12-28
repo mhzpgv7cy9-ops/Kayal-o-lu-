@@ -2,7 +2,7 @@ import test from 'node:test';import assert from 'node:assert/strict';import {rea
 test('score only reflects actual match; null is not a fabricated zero',()=>{assert.equal(broadcastScore({home:'Karabulut',away:'Kayalıoğlu',status:'scheduled',homeScore:null,awayScore:null}).score,'–  :  –');assert.equal(broadcastScore({home:'A',away:'B',status:'live',homeScore:1,awayScore:0,minute:'75'}).score,'1  :  0');assert.equal(broadcastScore({status:'finished'}).time,'MAÇ SONU')});
 test('camera requested only with device-appropriate 720p/1080p and tracks stop',()=>{assert.equal(localCameraConstraints().video.width.ideal,1280);assert.equal(localCameraConstraints('1080').video.width.ideal,1920);let stopped=0;stopMedia({getTracks:()=>[{stop(){stopped++}},{stop(){stopped++}}]});assert.equal(stopped,2)});
 test('video canvas draws score and test indicator; no fake stream or invented lineup',()=>{const outputs=[];const ctx={save(){},restore(){},scale(){},fillRect(){},fillText(v){outputs.push(v)},drawImage(){}};drawBroadcastFrame({width:1280,height:720,getContext:()=>ctx},{scene:'lineup',match:{home:'A',away:'B',status:'scheduled'}});assert.ok(outputs.includes('DENEME • YAYIN YOK'));assert.ok(outputs.includes('Onaylı ilk 11 henüz girilmedi'));assert.ok(outputs.includes('–  :  –'))});
-test('UI is admin gated and local camera; shell caches studio, microphone permission same origin only',()=>{const get=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');assert.match(get('public/app.js'),/if\(editGroup==='broadcast'\).*broadcastStudioView/);assert.match(get('public/sw.js'),/broadcast-studio\.js\?v=184/);assert.match(get('vercel.json'),/microphone=\(self\)/);assert.doesNotMatch(get('public/broadcast-studio.js'),/MediaRecorder|RTMPConnection/)});
+test('UI is admin gated and local camera; shell caches studio, microphone permission same origin only',()=>{const get=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');assert.match(get('public/app.js'),/if\(editGroup==='broadcast'\).*broadcastStudioView/);assert.match(get('public/sw.js'),/broadcast-studio\.js\?v=186/);assert.match(get('vercel.json'),/microphone=\(self\)/);assert.doesNotMatch(get('public/broadcast-studio.js'),/MediaRecorder|RTMPConnection/)});
 test('only mobile studio auto-opens in landscape, portrait-lock fallback and manual exit persist',async()=>{
  const {studioLayout}=await import('../public/broadcast-studio.js');
  let state=studioLayout({}, {type:'enter',phone:true,landscape:false});
@@ -112,4 +112,18 @@ test('compact director event rows reserve actual hit area before substitutions',
  assert.match(fix,/grid-auto-rows:minmax\(24px,1fr\)/);
  assert.match(fix,/grid-template-columns:repeat\(6,minmax\(0,1fr\)\)/);
  assert.match(fix,/@supports not \(container-type:size\)/);
+});
+
+test('halftime sponsor is centered over camera, bounded away from score and TV; live and replay stay corner',()=>{
+ const camera={readyState:2,videoWidth:1280,videoHeight:720},logo={width:76,height:76},sponsor={width:300,height:132},replay={width:1280,height:720};
+ for(const [scene,replayFrame,showSponsor,center] of [['half',null,true,true],['camera',null,true,false],['half',replay,true,false],['half',null,false,false]]){
+  const calls=[],ctx={globalAlpha:1,save(){},restore(){},scale(){},fillRect(...a){calls.push(['rect',...a])},fillText(...a){calls.push(['text',...a])},drawImage(...a){calls.push(['image',...a])}};
+  drawBroadcastFrame({width:1280,height:720,getContext:()=>ctx},{video:camera,logo,sponsor,scene,replayFrame,showSponsor,test:false,match:{home:'A',away:'B',homeScore:1,awayScore:0,status:'live'}});
+  assert.ok(calls.some(x=>x[0]==='image'&&x[1]===(replayFrame||camera)));
+  assert.ok(calls.some(x=>x[0]==='image'&&x[1]===logo));
+  const mark=calls.find(x=>x[0]==='image'&&x[1]===sponsor);
+  assert.equal(Boolean(mark),showSponsor);
+  if(mark){assert.equal(mark[2]+mark[4]/2,center?640:1149);if(center)assert.ok(mark[3]+mark[5]<490)}
+  assert.equal(calls.some(x=>x[0]==='text'&&x[1]==='YAYIN SPONSORUMUZ'),center);
+ }
 });

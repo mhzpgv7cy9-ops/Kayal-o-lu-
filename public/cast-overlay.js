@@ -3,7 +3,7 @@ import {officialMatchRows} from './official-scores-ui.js?v=162';
 import {canonicalTeamKey,crestFor} from './team-crests.js?v=162';
 import {teamShort,safeKitColor,kitTextColor,parseRoster,lineupVisibleColumns,lineupHeading,lineupBenchPage,lineupMotion,lineupEase} from './cast-match.js?v=180';
 import {sponsorRotationAt} from './cast-media.js?v=183';
-import {broadcastScore,matchPhaseGraphic} from './broadcast-studio.js?v=184';
+import {broadcastScore,matchPhaseGraphic} from './broadcast-studio.js?v=186';
 export function selectCastMatch(saved,feed,params){
  const rows=officialMatchRows(mergeFixtures(saved||[],[],feed?.rows||[]),feed?.official);
  const id=params.get('match')||'';
@@ -42,7 +42,7 @@ export function imageURL(value,origin){if(typeof value!=='string'||!value.trim()
 export function teamCrestURL(name,explicit,origin){return imageURL(explicit,origin)||imageURL(crestFor(name),origin)}
 export function sponsorOnly(state,origin,now=Date.now()){const row=sponsorRotationAt(state?.sponsorRotation,state?.sponsorRotationStartedAt,now);return state?.showSponsor?imageURL(row?.image||state.sponsorImage,origin):''}
 // The browser source may feed a third-party platform: do not transmit commercial
-// clips or full-screen ad cards. Sponsor integrations remain small and static.
+// clips or full-screen ad cards. Sponsor acknowledgements remain bounded over the live picture.
 export function outputScene(value){return ['camera','ready','lineup','half','end'].includes(value)?value:'camera'}
 
 if(typeof document!=='undefined'&&document.getElementById('stage')){
@@ -114,7 +114,7 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
  let lastSponsorURL='';
  function paintSponsorRotation(url=sponsorOnly(state,location.origin)){
   const visible=!lostAt&&!!url;if(url!==lastSponsorURL){lastSponsorURL=url;if(visible)setImage($('sponsorLogo'),url)}
-  $('sponsor').hidden=!visible;$('tv').hidden=!(state?.showLogo||visible);$('tv').classList.remove('sponsor-visible');
+  $('sponsor').classList.toggle('sponsor-halftime',visible&&outputScene(state?.scene)==='half');$('sponsor').hidden=!visible;$('tv').hidden=!(state?.showLogo||visible);$('tv').classList.remove('sponsor-visible');
  }
  function paintLineupMotion(motion){
   const a=lineupEase(motion.animationMs/420),title=$('sceneTitle');

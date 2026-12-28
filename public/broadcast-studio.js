@@ -121,7 +121,15 @@ export function drawBroadcastFrame(canvas,{video,match,logo,sponsor,scene='camer
   if(progress>.55){ctx.fillStyle='#ffce22';ctx.fillRect(32,28,width,7);ctx.fillRect(32,99,width,7);text(ctx,'GOOOOOL',233,65,36,'#ffce22','center',390)}
  }
  if(showLogo||(showSponsor&&sponsor)){ctx.globalAlpha=1;contain(ctx,logo,1170,24,76,76)}
- if(showSponsor&&sponsor){contain(ctx,sponsor,1050,648,198,64)}
+ if(showSponsor&&sponsor){
+  // The halftime sponsor acknowledgement is bounded and transparent: the
+  // camera and phase score remain visible. Live play keeps the corner logo.
+  if(scene==='half'){
+   ctx.fillStyle='rgba(18,21,30,.78)';ctx.fillRect(536,260,208,28);
+   text(ctx,'YAYIN SPONSORUMUZ',640,274,15,'#fff','center',198);
+   contain(ctx,sponsor,490,294,300,132);
+  }else contain(ctx,sponsor,1050,648,198,64);
+ }
  if(goal&&scene==='camera'){
   const gc=goal==='home'?safeKitColor(homeColor):safeKitColor(awayColor);
   ctx.fillStyle=gc;ctx.fillRect(32,116,402,42);text(ctx,goalText||('GOL! · '+(goal==='home'?match?.home:match?.away)),47,137,23,kitTextColor(gc),'left',372);
@@ -377,7 +385,7 @@ export function broadcastStudioView({document:doc=globalThis.document,matches=[]
   }catch(e){sponsorInfo.textContent='Yayın listesi hazırlanamadı: '+e.message}finally{archiveBusy=false;paintSponsorThumbs()}
  });
  const sponsorStop=button(doc,'Sponsor dönüşümünü durdur',()=>{rotationEnabled=false;rotationRows=[];rotationStartedAt=0;sponsorSelect.value='';sponsor=null;sponsorName='';saveSponsorList();paintSponsorThumbs();schedulePublish()});
- sponsorInfo.setAttribute('role','status');sponsorPanel.append(node(doc,'h3','','SPONSOR ARŞİVİ'),sponsorPick,sponsorThumbs,sponsorInfo,node(doc,'p','meta','Şeffaf logolar sağ alt köşede 5 saniyede bir değişir. Sen silene kadar arşivde kalır.'),sponsorDone,sponsorStop);paintSponsorThumbs();
+ sponsorInfo.setAttribute('role','status');sponsorPanel.append(node(doc,'h3','','SPONSOR ARŞİVİ'),sponsorPick,sponsorThumbs,sponsorInfo,node(doc,'p','meta','Şeffaf logolar 5 saniyede bir değişir. Maçta sağ altta, devre arasında canlı görüntünün ortasında “Yayın sponsorumuz” olarak görünür. Sen silene kadar arşivde kalır.'),sponsorDone,sponsorStop);paintSponsorThumbs();
  // Local-only video assets: File URLs never enter any remote room state, no CDN cost.
  const adPanel=node(doc,'section','cast-section cast-ad-panel'),adPicker=node(doc,'input'),adSelect=node(doc,'select'),adStatus=node(doc,'p','meta','Yerel reklam provası. YouTube’a aktarılmaz.'),adVideo=node(doc,'video','broadcast-source');
  adPicker.type='file';adPicker.accept='video/mp4,video/webm,video/quicktime';adPicker.multiple=true;adPicker.hidden=true;adVideo.playsInline=true;adVideo.preload='metadata';adVideo.muted=true;
