@@ -37,7 +37,7 @@ export function storage(clock=Date.now){
   if(action==='castPeerDirector'){if(!record)return json({peer:'',offer:''});record.directorSeen=stamp;db.set(peerKey,json(record));return json({peer:record.peer,offer:known!==record.peer?record.offer:''})}
   if(!record)return -3;if(record.peer!==peer)return -4;if(!isDirector&&record.camera!==requester)return -5;
   if(action==='castPeerAnswer'){if(record.answer&&record.answer!==sdp)return -4;record.answer=sdp;record.directorSeen=stamp;db.set(peerKey,json(record));return json({ok:true,peer})}
-  if(action==='castPeerCamera'){if(slot==='1'&&r.cameraController&&r.cameraController!==requester)return -5;if(slot!=='1'){const b=r.cameraSlots?.[slot];if(!b||b.owner!==requester)return -5;b.expiresAt=stamp+120000;db.set(roomKey,json(r))}save();return json({peer,answer:known==='yes'?'':record.answer,directorSeen:record.directorSeen})}
+  if(action==='castPeerCamera'){if(slot==='1'){if(r.cameraController&&r.cameraController!==requester)return -5;if(r.cameraController===requester){r.cameraControllerExpiresAt=stamp+120000;db.set(roomKey,json(r))}}if(slot!=='1'){const b=r.cameraSlots?.[slot];if(!b||b.owner!==requester)return -5;b.expiresAt=stamp+120000;db.set(roomKey,json(r))}save();return json({peer,answer:known==='yes'?'':record.answer,directorSeen:record.directorSeen})}
   if(['castPeerClose','castPeerLeave'].includes(action)){del(peerKey);return json({ok:true})}
   return -6;
  }
