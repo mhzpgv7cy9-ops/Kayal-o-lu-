@@ -202,10 +202,17 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
  }
  async function saveDash(owner,cfg,id,r){const ttl=Math.max(1,Math.floor((r.expiresAt-now())/1000));await redis('SET',dashKey(owner,id),seal(cfg.secret,owner+id,r),'EX',ttl)}
  async function health(access,r,stopOnly=false){
-  const streams=await ytGet(fetchImpl,access,'liveStreams',{part:'id,snippet,status',id:r.streamId});
   const broadcasts=await ytGet(fetchImpl,access,'liveBroadcasts',{part:'id,snippet,status,contentDetails',id:r.broadcastId});
-  const stream=streams?.items?.find(x=>x.id===r.streamId),broadcast=broadcasts?.items?.find(x=>x.id===r.broadcastId);
-  if(stream?.snippet?.channelId!==r.channelId||broadcast?.snippet?.channelId!==r.channelId||(!stopOnly&&broadcast?.status?.privacyStatus!==r.privacy)||broadcast?.contentDetails?.boundStreamId!==r.streamId)throw new YtError(409,'YouTube kanal, yayın bağlantısı veya görünürlüğü doğrulanamadı.');
+  const broadcast=broadcasts?.items?.find(x=>x.id===r.broadcastId);
+  if(broadcast?.snippet?.channelId!==r.channelId)throw new YtError(409,'YouTube yayın kimliği veya sahibi doğrulanamadı.');
+  // YouTube can detach or remove a non-reusable stream during automatic or
+  // manual shutdown. For explicit stop, the authenticated, server-recorded
+  // exact broadcast ID and channel are sufficient; do not depend on the
+  // media stream still existing. Start/status retain strict signal checks.
+  if(stopOnly)return {streamStatus:'',lifecycleStatus:text(broadcast.status?.lifeCycleStatus),healthStatus:'',signalReady:false,issues:[],canStart:false,privacy:text(broadcast.status?.privacyStatus)||r.privacy,broadcastId:r.broadcastId};
+  const streams=await ytGet(fetchImpl,access,'liveStreams',{part:'id,snippet,status',id:r.streamId});
+  const stream=streams?.items?.find(x=>x.id===r.streamId);
+  if(stream?.snippet?.channelId!==r.channelId||broadcast.status?.privacyStatus!==r.privacy||broadcast.contentDetails?.boundStreamId!==r.streamId)throw new YtError(409,'YouTube kanal, yayın bağlantısı veya görünürlüğü doğrulanamadı.');
   const streamStatus=text(stream.status?.streamStatus),lifecycleStatus=text(broadcast.status?.lifeCycleStatus),healthStatus=text(stream.status?.healthStatus?.status);
   const signalReady=streamStatus==='active'&&['good','ok'].includes(healthStatus);
   const issues=(Array.isArray(stream.status?.healthStatus?.configurationIssues)?stream.status.healthStatus.configurationIssues:[]).filter(x=>typeof x?.type==='string'&&/^[A-Za-z][A-Za-z0-9_]{0,63}$/.test(x.type)).map(x=>x.type).slice(0,5);
