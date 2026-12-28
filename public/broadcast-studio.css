@@ -358,3 +358,20 @@ dialog.cast-reji-dialog .cast-room-input:focus{outline:2px solid #ffcd27;outline
 .cast-event-list{display:grid;gap:5px;max-height:220px;overflow-y:auto;overscroll-behavior:contain;padding:3px 0}
 .cast-event-list .cast-event-list-item{font-size:13px;text-align:left;min-height:44px;color:#fff;background:#242630;border:1px solid #666974;white-space:normal;overflow-wrap:anywhere;padding:8px;line-height:1.25}
 .cast-event-list .cast-event-list-item:disabled{opacity:.5}
+
+/* The compact match grid must never paint over the substitution controls.
+   An explicit content minimum lets the team panel scroll only if the display
+   is physically too short; on typical phones six columns fit all keys. */
+.cast-desk-full .cast-two-teams .broadcast-team-actions{grid-template-rows:auto auto minmax(min-content,1fr) auto auto;align-content:start}
+.cast-desk-full .cast-two-teams .cast-event-buttons{grid-auto-rows:minmax(24px,1fr);align-self:stretch}
+.cast-desk-full .cast-two-teams .cast-event-buttons button{min-height:24px;touch-action:manipulation}
+.cast-desk-full button,.cast-tool-dialog button,.cast-reji-dialog button{touch-action:manipulation}
+@container (max-height:440px){
+ .cast-desk-full .cast-two-teams .cast-event-buttons{grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:minmax(24px,1fr)}
+ .cast-desk-full .cast-two-teams .cast-event-buttons button{min-height:24px}
+}
+@supports not (container-type:size){
+ @media (max-height:440px) and (orientation:landscape),(max-width:440px) and (orientation:portrait){
+  .cast-desk-full .cast-two-teams .cast-event-buttons{grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:minmax(24px,1fr)}
+ }
+}

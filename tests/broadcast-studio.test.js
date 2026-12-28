@@ -104,3 +104,12 @@ test('three phase bumpers preserve live video, show actual halftime/fulltime sco
   assert.ok(cam>=0&&card>cam);assert.ok(calls.some(v=>v[0]==='text'&&v[1]===matchPhaseGraphic(scene,match).score));assert.ok(!calls.slice(cam+1).some(v=>v[0]==='rect'&&v[5]===1280&&v[6]===720));
  }
 });
+
+test('compact director event rows reserve actual hit area before substitutions',()=>{
+ const css=readFileSync(new URL('../public/broadcast-studio.css',import.meta.url),'utf8');
+ const fix=css.slice(css.indexOf('/* The compact match grid'));
+ assert.match(fix,/grid-template-rows:auto auto minmax\(min-content,1fr\) auto auto/);
+ assert.match(fix,/grid-auto-rows:minmax\(24px,1fr\)/);
+ assert.match(fix,/grid-template-columns:repeat\(6,minmax\(0,1fr\)\)/);
+ assert.match(fix,/@supports not \(container-type:size\)/);
+});
