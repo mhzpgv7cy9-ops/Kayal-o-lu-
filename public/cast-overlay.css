@@ -85,3 +85,9 @@ html,body{width:100%;height:100%;margin:0;overflow:hidden;background:transparent
 @keyframes phase-home-in{from{transform:translateX(-45px);opacity:0}to{transform:translateX(0);opacity:1}}
 @keyframes phase-away-in{from{transform:translateX(45px);opacity:0}to{transform:translateX(0);opacity:1}}
 @media(prefers-reduced-motion:reduce){#phaseGraphic,.phase-team,#phaseScore{animation:none}}
+
+/* Sponsor is an integrated logo, not a separate interruption or title card. */
+#sponsor{right:32px;bottom:8px;max-width:198px;background:transparent}
+#sponsor img{width:198px;height:64px;object-fit:contain}
+#sponsor .sponsor-label{display:none}
+#tv.sponsor-visible{opacity:1}

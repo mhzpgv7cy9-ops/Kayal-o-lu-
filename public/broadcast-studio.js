@@ -7,7 +7,7 @@ import {CAST_CAMERA_SLOTS,cameraSlot,selectProgramCamera,sourceReady,drawCleanCa
 import {readEsamePhoto,readFullEsamePhoto,normalizeKnownEsame} from './cast-lineup-ocr.js?v=178';
 import {castOverlayURL,makeLocalClip,youtubeVideoID} from './cast-tools.js?v=162';
 import {FootballBroadcastControl} from './broadcast-control.js?v=162';
-import {PRIVACY_OPTIONS,privacyMode,safeCastCrest,prepareCastSponsor} from './cast-media.js?v=162';
+import {PRIVACY_OPTIONS,privacyMode,safeCastCrest,prepareArchiveSponsor,prepareSponsorImage,sponsorRotationAt} from './cast-media.js?v=183';
 import {CAST_EVENTS,safeKitColor,kitTextColor,teamShort,clubSide,parseRoster,playerName,rosterForMatch,substituteRoster,roomCode,mergeRosterPool,rosterIdentity,lineupVisibleColumns,lineupHeading,lineupBenchPage,lineupMotion,lineupEase} from './cast-match.js?v=180';
 // Program preview and authenticated cameras; explicit YouTube control encodes the composed program.
 export function broadcastScore(match,now=Date.now()){
@@ -120,8 +120,8 @@ export function drawBroadcastFrame(canvas,{video,match,logo,sponsor,scene='camer
   ctx.fillStyle='#b20d2e';ctx.fillRect(32,28,width,78);
   if(progress>.55){ctx.fillStyle='#ffce22';ctx.fillRect(32,28,width,7);ctx.fillRect(32,99,width,7);text(ctx,'GOOOOOL',233,65,36,'#ffce22','center',390)}
  }
- if(showLogo||(showSponsor&&sponsor)){ctx.globalAlpha=showSponsor&&sponsor&&scene==='camera'?0.45:1;contain(ctx,logo,1170,24,76,76);ctx.globalAlpha=1}
- if(showSponsor&&sponsor&&scene==='camera'){contain(ctx,sponsor,1022,575,226,90);text(ctx,'SPONSOR',1135,690,17,'#fff','center',215)}
+ if(showLogo||(showSponsor&&sponsor)){ctx.globalAlpha=1;contain(ctx,logo,1170,24,76,76)}
+ if(showSponsor&&sponsor){contain(ctx,sponsor,1050,648,198,64)}
  if(goal&&scene==='camera'){
   const gc=goal==='home'?safeKitColor(homeColor):safeKitColor(awayColor);
   ctx.fillStyle=gc;ctx.fillRect(32,116,402,42);text(ctx,goalText||('GOL! · '+(goal==='home'?match?.home:match?.away)),47,137,23,kitTextColor(gc),'left',372);
@@ -135,9 +135,9 @@ export function drawBroadcastFrame(canvas,{video,match,logo,sponsor,scene='camer
 }
 export function broadcastStudioView({document:doc=globalThis.document,matches=[],getMatches=()=>matches,sponsors=[],players=[],crestFor=()=>null,videoID='',openTVSettings=()=>{},onExit=()=>{},cameraOnly=false,initialPairing='',media=navigator.mediaDevices,ImageClass=globalThis.Image,origin=location.origin}={}){
  const root=node(doc,'section','card broadcast-studio'),select=node(doc,'select',''),quality=node(doc,'select',''),sponsorSelect=node(doc,'select',''),scene=node(doc,'select','');
- let hiddenSponsors=[];try{const saved=JSON.parse(localStorage.getItem('ks-cast-hidden-sponsors')||'[]');if(Array.isArray(saved))hiddenSponsors=saved.filter(x=>typeof x==='string')}catch{};let sponsorLibrary=[...sponsors].filter(x=>!hiddenSponsors.includes(x.id));
+ let hiddenSponsors=[];try{const saved=JSON.parse(localStorage.getItem('ks-cast-hidden-sponsors')||'[]');if(Array.isArray(saved))hiddenSponsors=saved.filter(x=>typeof x==='string')}catch{};let sponsorLibrary=[...sponsors].filter(x=>!hiddenSponsors.includes(x.id)).map(x=>({...x,kind:'club',sourceId:x.id}));
  // Temporary sponsor assets are public broadcast graphics, not merchandise nor published sponsor entries.
- try{const kept=JSON.parse(sessionStorage.getItem('ks-cast-sponsors')||'[]');sponsorLibrary.push(...kept.filter(x=>x?.expiresAt>Date.now()&&!hiddenSponsors.includes(x.id)&&typeof x.image==='string'&&typeof x.name==='string').slice(0,15))}catch{}
+ try{const kept=JSON.parse(sessionStorage.getItem('ks-cast-sponsors')||'[]');sponsorLibrary.push(...kept.filter(x=>x?.expiresAt>Date.now()&&!hiddenSponsors.includes(x.id)&&typeof x.image==='string'&&typeof x.name==='string').slice(0,15).map(x=>({...x,kind:'legacy'})))}catch{}
  const ordered=[...matches].sort((a,b)=>(a.status==='live'?-1:b.status==='live'?1:a.status==='scheduled'&&b.status!=='scheduled'?-1:b.status==='scheduled'&&a.status!=='scheduled'?1:String(a.date).localeCompare(String(b.date))));
  select.append(option(doc,'','Maç seç'));for(const m of ordered)select.append(option(doc,m.id,m.home+' – '+m.away+' · '+String(m.date||'').slice(0,10)));if(ordered.length)select.value=ordered[0].id;
  for(const [v,t] of [['720','720p / 30 FPS (önerilen)'],['1080','1080p / 30 FPS'],['1080-60','1080p / 60 FPS (destekleyen kamera)']])quality.append(option(doc,v,t));
@@ -300,14 +300,81 @@ export function broadcastStudioView({document:doc=globalThis.document,matches=[]
  }
  const observer=new MutationObserver(()=>{if(loaded&&!root.isConnected)cleanup()});observer.observe(doc.body,{childList:true,subtree:true});doc.addEventListener('visibilitychange',visibility);globalThis.addEventListener?.('pagehide',handlePageHide);globalThis.addEventListener?.('pageshow',visibility);
  function handlePageHide(event){if(event.persisted){releaseAwake();return}cleanup()}
- async function setSponsor(){const s=sponsorLibrary.find(v=>v.id===sponsorSelect.value);sponsorName=s?.name||'';sponsor=null;if(s?.image){const id=s.id,im=await naturalImage(s.image,ImageClass,origin);if(id===sponsorSelect.value)sponsor=im}paintSponsorThumbs();schedulePublish()}
- const sponsorPanel=node(doc,'section','cast-section cast-sponsor-panel'),sponsorUpload=node(doc,'input',''),sponsorInfo=node(doc,'p','meta',''),sponsorThumbs=node(doc,'div','cast-sponsor-thumbs');
- sponsorUpload.type='file';sponsorUpload.multiple=true;sponsorUpload.accept='image/png,image/jpeg,image/webp,image/heic,image/heif';sponsorUpload.hidden=true;
- function saveSponsorList(){try{sessionStorage.setItem('ks-cast-sponsors',JSON.stringify(sponsorLibrary.filter(s=>s.expiresAt>Date.now()).slice(-15)));localStorage.setItem('ks-cast-hidden-sponsors',JSON.stringify(hiddenSponsors.slice(-200)))}catch{}}
- const sponsorUploadBtn=button(doc,'＋ Yüksek çözünürlüklü sponsor logosu yükle',()=>{sponsorUpload.click()},'outline');
- function paintSponsorThumbs(){sponsorThumbs.replaceChildren(...sponsorLibrary.filter(s=>s.image).map(s=>{const card=node(doc,'div','cast-media-card');const b=button(doc,'',()=>{sponsorSelect.value=s.id;void setSponsor()});b.title=s.name;b.setAttribute('aria-label',s.name+' logosunu seç');b.classList.toggle('cast-sponsor-selected',s.id===sponsorSelect.value);b.disabled=false;const img=node(doc,'img','');img.alt=s.name;img.src=s.image;b.append(img);const del=button(doc,'Sil',()=>{if(sponsorSelect.value===s.id){sponsorSelect.value='';sponsor=null;sponsorName='';if(scene.value==='sponsor')scene.value='camera';stopAd(true)}sponsorLibrary=sponsorLibrary.filter(x=>x.id!==s.id);hiddenSponsors.push(s.id);for(const o of [...sponsorSelect.options])if(o.value===s.id)o.remove();saveSponsorList();paintSponsorThumbs();sponsorInfo.textContent='Logo yayın listesinden kaldırıldı; kulüp sponsor kaydı değişmedi.';schedulePublish()});del.setAttribute('aria-label',s.name+' logosunu sil');del.disabled=false;card.append(b,del);return card}))}
- sponsorUpload.addEventListener('change',async()=>{const files=Array.from(sponsorUpload.files||[]).slice(0,8);if(!files.length)return;sponsorUploadBtn.disabled=true;sponsorInfo.textContent='Logolar hazırlanıyor…';let ok=0;for(const file of files){try{const encoded=await prepareCastSponsor(file,{document:doc,ImageClass});if(!active)return;const j=await roomApi('castSponsorUpload',encoded);if(!/^[a-f0-9]{64}$/.test(j.id||'')||!Number.isFinite(j.expiresAt))throw Error('Yükleme doğrulanamadı');const row={id:'cast-sponsor-'+j.id,name:file.name.replace(/\.[^.]+$/,'').slice(0,100)||'Sponsor logosu',image:origin+'/api/club?action=image&id='+j.id,expiresAt:j.expiresAt};sponsorLibrary.push(row);sponsorSelect.append(option(doc,row.id,row.name));sponsorSelect.value=row.id;ok++;await setSponsor()}catch(e){sponsorInfo.textContent='Yükleme sorunu: '+e.message;break}}try{sessionStorage.setItem('ks-cast-sponsors',JSON.stringify(sponsorLibrary.filter(s=>s.expiresAt>Date.now()).slice(-15)))}catch{}sponsorUpload.value='';sponsorUploadBtn.disabled=false;paintSponsorThumbs();if(ok===files.length)sponsorInfo.textContent=ok+' logo hazır. 24 saat bu yayın için kullanılabilir.'});
- sponsorPanel.append(node(doc,'h3','','SPONSOR LOGOLARI'),sponsorUploadBtn,sponsorUpload,sponsorThumbs,sponsorInfo,node(doc,'p','meta','Birden fazla PNG/JPG/WebP seçebilirsin. 2880 piksele kadar; şeffaflık korunur. Yayın görselleri 24 saat saklanır.'));paintSponsorThumbs();
+ let rotationRows=[],rotationStartedAt=0,rotationEnabled=false,archiveBusy=false,archiveLoaded=false,archivePromise=null;
+ const rotationImages=new Map(),preparedSponsors=new Map();
+ try{rotationEnabled=localStorage.getItem('ks-cast-sponsor-rotate')==='1'}catch{}
+ function archiveRow(r){return {id:'cast-sponsor-'+r.id,archiveId:r.id,name:r.name,sourceId:r.sourceId||'',image:'/api/club?action=image&id='+r.id,kind:'archive'}}
+ function rebuildSponsorSelect(){const old=sponsorSelect.value;sponsorSelect.replaceChildren(option(doc,'','Sponsor yok'),...sponsorLibrary.map(s=>option(doc,s.id,s.name)));if(sponsorLibrary.some(s=>s.id===old))sponsorSelect.value=old}
+ function saveSponsorList(){try{sessionStorage.setItem('ks-cast-sponsors',JSON.stringify(sponsorLibrary.filter(s=>s.kind==='legacy'&&s.expiresAt>Date.now()).slice(-15).map(({preview,...r})=>r)));localStorage.setItem('ks-cast-hidden-sponsors',JSON.stringify(hiddenSponsors.slice(-200)));localStorage.setItem('ks-cast-sponsor-rotate',rotationEnabled?'1':'0')}catch{}}
+ async function prepareExistingSponsor(row){
+  if(row.kind==='archive')return null;
+  if(preparedSponsors.has(row.id))return preparedSponsors.get(row.id);
+  const im=await naturalImage(row.image,ImageClass,origin);if(!im)throw Error(row.name+' logosu açılamadı.');
+  const encoded=await prepareSponsorImage(im,{document:doc});
+  preparedSponsors.set(row.id,encoded);row.preview='data:'+encoded.type+';base64,'+encoded.base64;
+  return encoded;
+ }
+ async function ensureSponsorPreviews(){
+  for(const row of sponsorLibrary.filter(r=>r.kind!=='archive'&&!r.preview))try{await prepareExistingSponsor(row);if(active)paintSponsorThumbs()}catch{}
+ }
+ function rotationKey(rows){return rows.map(s=>s.image).join('|')}
+ async function setRotation(rows,started=Date.now()){
+  const old=rotationKey(rotationRows);rotationRows=rows.filter(r=>safeCastCrest(r.image,origin)).map(r=>({id:r.id,name:r.name,image:safeCastCrest(r.image,origin)}));
+  rotationStartedAt=started;
+  if(old!==rotationKey(rotationRows)||rotationRows.some(r=>!rotationImages.has(r.image)))await Promise.all(rotationRows.map(async r=>{if(!rotationImages.has(r.image)){const im=await naturalImage(r.image,ImageClass,origin);if(im)rotationImages.set(r.image,im)}}));
+ }
+ function currentRotationImage(){if(!rotationEnabled||!rotationRows.length)return null;const row=sponsorRotationAt(rotationRows,rotationStartedAt);return row?rotationImages.get(row.image)||null:null}
+ async function setSponsor(){const s=sponsorLibrary.find(v=>v.id===sponsorSelect.value);sponsorName=s?.name||'';sponsor=null;if(s?.image){const id=s.id;try{if(s.kind!=='archive'&&!s.preview)await prepareExistingSponsor(s);const im=await naturalImage(s.image,ImageClass,origin);if(id===sponsorSelect.value){if(s.preview){const converted=new ImageClass();converted.onload=()=>{if(id===sponsorSelect.value)sponsor=converted};converted.src=s.preview}else sponsor=im}}catch(e){sponsorInfo.textContent=e.message}}paintSponsorThumbs();schedulePublish()}
+ const sponsorPanel=node(doc,'section','cast-section cast-sponsor-panel'),sponsorUpload=node(doc,'input','cast-sponsor-native-input'),sponsorInfo=node(doc,'p','meta','Sponsor arşivi yükleniyor…'),sponsorThumbs=node(doc,'div','cast-sponsor-thumbs');
+ sponsorUpload.type='file';sponsorUpload.multiple=true;sponsorUpload.accept='image/*,.heic,.heif';sponsorUpload.setAttribute('aria-label','Yüksek çözünürlüklü sponsor logosu yükle');
+ const sponsorPick=node(doc,'label','cast-sponsor-native-label');sponsorPick.append(node(doc,'span','','＋ Yüksek çözünürlüklü sponsor logosu yükle'),sponsorUpload);
+ async function refreshSponsorArchive(){
+  if(cameraOnly)return;if(archivePromise)return archivePromise;
+  archivePromise=(async()=>{try{
+   const j=await roomApi('castSponsorArchiveList',{});if(!active)return;
+   const archived=(Array.isArray(j.rows)?j.rows:[]).filter(r=>/^[a-f0-9]{64}$/.test(r.id||'')).map(archiveRow),hidden=Array.isArray(j.hidden)?j.hidden:[];
+   hiddenSponsors=[...new Set([...hiddenSponsors,...hidden])];const sources=new Set(archived.map(r=>r.sourceId).filter(Boolean));
+   const previous=new Map(sponsorLibrary.map(r=>[r.id,r]));
+   sponsorLibrary=[...sponsors.filter(r=>!hiddenSponsors.includes(r.id)&&!sources.has(r.id)).map(r=>({...r,kind:'club',sourceId:r.id,preview:previous.get(r.id)?.preview})),...sponsorLibrary.filter(r=>r.kind==='legacy'&&r.expiresAt>Date.now()&&!hiddenSponsors.includes(r.id)),...archived.filter(r=>!hiddenSponsors.includes(r.id))];
+   rebuildSponsorSelect();archiveLoaded=true;paintSponsorThumbs();sponsorInfo.textContent=sponsorLibrary.length+' logo arşivde. Tamam ile yayına al.';
+   if(rotationEnabled&&archived.length&&!rotationRows.length){await setRotation(archived.filter(r=>!hiddenSponsors.includes(r.id)),rotationStartedAt||Date.now());schedulePublish()}
+   void ensureSponsorPreviews();
+  }catch(e){sponsorInfo.textContent='Arşiv alınamadı: '+e.message+' • Yeniden açmayı dene.'}finally{archivePromise=null}})();return archivePromise;
+ }
+ async function persistSponsor(encoded,name,sourceId=''){
+  const j=await roomApi('castSponsorArchiveUpload',{...encoded,name,sourceId});
+  if(!/^[a-f0-9]{64}$/.test(j.row?.id||''))throw Error('Arşiv kaydı doğrulanamadı.');
+  return archiveRow(j.row);
+ }
+ async function deleteSponsor(s){
+  if(archiveBusy)return;if(!archiveLoaded){await refreshSponsorArchive();if(!archiveLoaded)return}archiveBusy=true;paintSponsorThumbs();
+  try{
+   if(s.kind==='archive')await roomApi('castSponsorArchiveDelete',{id:s.archiveId});
+   else if(s.kind==='club')await roomApi('castSponsorArchiveDelete',{sourceId:s.sourceId});
+   hiddenSponsors.push(s.id);if(s.sourceId)hiddenSponsors.push(s.sourceId);
+   if(sponsorSelect.value===s.id){sponsorSelect.value='';sponsor=null;sponsorName='';if(scene.value==='sponsor')scene.value='camera';stopAd(true)}
+   sponsorLibrary=sponsorLibrary.filter(r=>r.id!==s.id&&(!s.sourceId||r.sourceId!==s.sourceId));preparedSponsors.delete(s.id);rebuildSponsorSelect();
+   if(rotationEnabled){const remaining=rotationRows.filter(r=>r.id!==s.id&&r.image!==safeCastCrest(s.image,origin));await setRotation(remaining,Date.now());if(!remaining.length)rotationEnabled=false}
+   saveSponsorList();sponsorInfo.textContent='Logo arşivden kaldırıldı.';schedulePublish()
+  }catch(e){sponsorInfo.textContent='Silinemedi: '+e.message}finally{archiveBusy=false;paintSponsorThumbs()}
+ }
+ function paintSponsorThumbs(){sponsorThumbs.replaceChildren(...sponsorLibrary.filter(s=>s.image).map(s=>{const card=node(doc,'div','cast-media-card');const b=button(doc,'',()=>{sponsorSelect.value=s.id;void setSponsor()});b.title=s.name;b.setAttribute('aria-label',s.name+' logosunu seç');b.classList.toggle('cast-sponsor-selected',s.id===sponsorSelect.value);const img=node(doc,'img','');img.alt=s.name;img.src=s.preview||s.image;b.append(img);const del=button(doc,'Sil',()=>void deleteSponsor(s));del.setAttribute('aria-label',s.name+' logosunu sil');del.disabled=archiveBusy;card.append(b,node(doc,'span','cast-sponsor-name',s.name),del);return card}));sponsorUpload.disabled=archiveBusy;sponsorDone.disabled=archiveBusy||!sponsorLibrary.length;sponsorStop.disabled=!rotationEnabled}
+ sponsorUpload.addEventListener('change',async()=>{const files=Array.from(sponsorUpload.files||[]).slice(0,8);if(!files.length||archiveBusy)return;if(!archiveLoaded){await refreshSponsorArchive();if(!archiveLoaded)return}archiveBusy=true;paintSponsorThumbs();sponsorInfo.textContent='Arka planlar temizleniyor ve logolar kaydediliyor…';let ok=0,fail='';
+  for(const file of files){try{const encoded=await prepareArchiveSponsor(file,{document:doc,ImageClass});if(!active)return;const row=await persistSponsor(encoded,file.name.replace(/\.[^.]+$/,'').slice(0,100));if(!active)return;if(!sponsorLibrary.some(r=>r.id===row.id))sponsorLibrary.push(row);ok++}catch(e){fail=e.message}}
+  rebuildSponsorSelect();sponsorUpload.value='';archiveBusy=false;paintSponsorThumbs();sponsorInfo.textContent=ok+' logo kalıcı arşive eklendi.'+(fail?' '+fail:'');saveSponsorList();
+ });
+ const sponsorDone=button(doc,'✓ Tamam · sponsorları yayına al',async()=>{
+  if(archiveBusy)return;if(!archiveLoaded){await refreshSponsorArchive();if(!archiveLoaded)return}
+  archiveBusy=true;paintSponsorThumbs();sponsorInfo.textContent='Logolar yayına hazırlanıyor…';
+  try{
+   // Existing club/temporary logos are converted once and stored persistently.
+   for(const row of [...sponsorLibrary])if(row.kind!=='archive'){const encoded=await prepareExistingSponsor(row),saved=await persistSponsor(encoded,row.name,row.kind==='club'?row.sourceId:'');sponsorLibrary=sponsorLibrary.filter(r=>r.id!==row.id);if(!sponsorLibrary.some(r=>r.id===saved.id))sponsorLibrary.push(saved)}
+   if(!sponsorLibrary.length)throw Error('Önce sponsor logosu ekle.');
+   rebuildSponsorSelect();await setRotation(sponsorLibrary,Date.now());rotationStartedAt=Date.now();rotationEnabled=true;sponsorToggle.e.checked=true;saveSponsorList();sponsorInfo.textContent=rotationRows.length+' logo • 5 saniyelik dönüşüm açık.';schedulePublish();closeToolDialog();
+  }catch(e){sponsorInfo.textContent='Yayın listesi hazırlanamadı: '+e.message}finally{archiveBusy=false;paintSponsorThumbs()}
+ });
+ const sponsorStop=button(doc,'Sponsor dönüşümünü durdur',()=>{rotationEnabled=false;rotationRows=[];rotationStartedAt=0;sponsorSelect.value='';sponsor=null;sponsorName='';saveSponsorList();paintSponsorThumbs();schedulePublish()});
+ sponsorInfo.setAttribute('role','status');sponsorPanel.append(node(doc,'h3','','SPONSOR ARŞİVİ'),sponsorPick,sponsorThumbs,sponsorInfo,node(doc,'p','meta','Şeffaf logolar sağ alt köşede 5 saniyede bir değişir. Sen silene kadar arşivde kalır.'),sponsorDone,sponsorStop);paintSponsorThumbs();
  // Local-only video assets: File URLs never enter any remote room state, no CDN cost.
  const adPanel=node(doc,'section','cast-section cast-ad-panel'),adPicker=node(doc,'input'),adSelect=node(doc,'select'),adStatus=node(doc,'p','meta','Yerel reklam provası. YouTube’a aktarılmaz.'),adVideo=node(doc,'video','broadcast-source');
  adPicker.type='file';adPicker.accept='video/mp4,video/webm,video/quicktime';adPicker.multiple=true;adPicker.hidden=true;adVideo.playsInline=true;adVideo.preload='metadata';adVideo.muted=true;
@@ -386,7 +453,7 @@ export function broadcastStudioView({document:doc=globalThis.document,matches=[]
  for(const [phase,caption] of [['first','İlk yarı'],['half','Devre arası'],['second','2. yarı'],['end','Maç sonu']])actions.append(button(doc,caption,()=>{if(manual&&control.phase!==phase){control.setPhase(phase);scene.value=phase==='half'?'half':phase==='end'?'end':'camera';updateBoard()}}));
  const added=node(doc,'input','');added.type='number';added.min='0';added.max='30';added.placeholder='+ dk';added.inputMode='numeric';const addedBtn=button(doc,'İlave süreyi uygula',()=>{if(!manual||added.value===''||+added.value<0||+added.value>30){msg.textContent='İlave süre için 0–30 arasında dakika girin.';return}if(!control.setAddedMinutes(Math.floor(+added.value)))return;added.value='';updateBoard()});actions.append(added,addedBtn);for(const [i,b] of [...actions.querySelectorAll('button')].entries()){b.dataset.micro=['İlk','Devre','2.Yarı','Son','Uzat.'][i];b.title=b.textContent;b.setAttribute('aria-label',b.textContent)}
  const mute=button(doc,'🎙 Mikrofonu kapat',()=>setLocalMic(muted));
- const sceneBar=node(doc,'div','broadcast-scene-bar');for(const [v,t] of [['camera','Kamera'],['ready','Birazdan'],['lineup','İlk 11'],['half','Devre arası'],['sponsor','Sponsor logosu'],['end','Maç sonu']])sceneBar.append(button(doc,t,()=>{if(v==='sponsor'&&!sponsor){openTool('sponsor');sponsorInfo.textContent='Gösterilecek bir sponsor logosu seçin veya yükleyin.';return}if(v==='lineup'){if(scene.value==='lineup'){if(!lineupCloseAt)lineupCloseAt=Date.now()}else{lineupStartedAt=Date.now();lineupCloseAt=0;scene.value=v}}else{scene.value=v;lineupStartedAt=lineupCloseAt=0}updateBoard()}));
+ const sceneBar=node(doc,'div','broadcast-scene-bar');for(const [v,t] of [['camera','Kamera'],['ready','Birazdan'],['lineup','İlk 11'],['half','Devre arası'],['sponsor','Sponsor logosu'],['end','Maç sonu']])sceneBar.append(button(doc,t,()=>{if(v==='sponsor'){openTool('sponsor');return}if(v==='lineup'){if(scene.value==='lineup'){if(!lineupCloseAt)lineupCloseAt=Date.now()}else{lineupStartedAt=Date.now();lineupCloseAt=0;scene.value=v}}else{scene.value=v;lineupStartedAt=lineupCloseAt=0}updateBoard()}));
  const localControls=node(doc,'div','broadcast-manual-controls'),teamsGrid=node(doc,'div','cast-two-teams');teamsGrid.append(...sideActions);localControls.append(clockLine,actions,node(doc,'div','broadcast-minute-row'),teamsGrid);localControls.querySelector('.broadcast-minute-row').append(clockBtn,minute,adjustMinute);localControls.hidden=false;
  const sourceNote=node(doc,'p','meta','Otomatik mod kulüp verisini okur. Yayın grafikleri ayrı tutulur; resmî skor veya bildirimleri değiştirmez.');
  board.append(node(doc,'h3','','MAÇ YAYIN KONTROLÜ'),scoreLine,localControls);
@@ -423,7 +490,7 @@ export function broadcastStudioView({document:doc=globalThis.document,matches=[]
   const rs=replay.status(),isReplay=role!=='camera'&&rs.mode==='replay';
   const motion=syncLineup(),remoteFresh=role==='local'||Date.now()-remoteSeen<15000,programScene=remoteFresh?scene.value:'camera';
   if(programScene!==lastPhaseGraphic){lastPhaseGraphic=programScene;phaseGraphicStartedAt=now}
-  drawBroadcastFrame(canvas,{test:!['buffering','starting','live'].includes(livePhase),video:liveReady?live:null,replayFrame:isReplay?replay.canvas:null,previewLabel:role==='director'&&!liveReady?'REJİ KAMERA BEKLENİYOR':'',match:m,logo,sponsor,adMode:role==='local'&&!isReplay?adMode:'',adVideo:adSource==='video'?adVideo:null,scene:programScene,lineupElapsed:motion?.elapsed||0,lineupAnimationMs:motion?.animationMs||0,phaseElapsed:Math.max(0,now-phaseGraphicStartedAt),score:remoteFresh&&score.e.checked,showLogo:remoteFresh&&logoToggle.e.checked,showSponsor:remoteFresh&&sponsorToggle.e.checked,sponsorName:remoteFresh?sponsorName:'',goal:!isReplay&&manual&&Date.now()<goalDeadline?control.activeGoal():'',goalText,goalRemaining:Math.max(0,goalDeadline-Date.now()),homeCrest,awayCrest,eventBanner:!isReplay&&Date.now()<eventUntil?eventBanner:'',lowerThird:remoteFresh?lowerThird:'',graphic:graphic.value,homeColor:homeColor.value,awayColor:awayColor.value});
+  drawBroadcastFrame(canvas,{test:!['buffering','starting','live'].includes(livePhase),video:liveReady?live:null,replayFrame:isReplay?replay.canvas:null,previewLabel:role==='director'&&!liveReady?'REJİ KAMERA BEKLENİYOR':'',match:m,logo,sponsor:rotationEnabled&&!(adMode&&role==='local')?currentRotationImage():sponsor,adMode:role==='local'&&!isReplay?adMode:'',adVideo:adSource==='video'?adVideo:null,scene:programScene,lineupElapsed:motion?.elapsed||0,lineupAnimationMs:motion?.animationMs||0,phaseElapsed:Math.max(0,now-phaseGraphicStartedAt),score:remoteFresh&&score.e.checked,showLogo:remoteFresh&&logoToggle.e.checked,showSponsor:remoteFresh&&sponsorToggle.e.checked,sponsorName:remoteFresh?sponsorName:'',goal:!isReplay&&manual&&Date.now()<goalDeadline?control.activeGoal():'',goalText,goalRemaining:Math.max(0,goalDeadline-Date.now()),homeCrest,awayCrest,eventBanner:!isReplay&&Date.now()<eventUntil?eventBanner:'',lowerThird:remoteFresh?lowerThird:'',graphic:graphic.value,homeColor:homeColor.value,awayColor:awayColor.value});
  }
  function draw(now=0){
   if(root.isConnected&&!loaded){loaded=true;doc.body.append(fallbackBackdrop,roomDialog,toolDialog);applyLayout({type:'enter',phone:!!phoneMedia?.matches,landscape:!!landscapeMedia?.matches&&!!phoneMedia?.matches});if(!layout.full)applyLayout({type:'toggle'});if(cameraOnly){openRoomDialog();if(initialPairing){const code=initialPairing;initialPairing='';void connectCameraRoom(code).then(ok=>{if(ok)closeRoomDialog()})}}}
@@ -499,7 +566,7 @@ export function broadcastStudioView({document:doc=globalThis.document,matches=[]
   const m=currentOverlay(),goal=manual&&Date.now()<goalDeadline?control.activeGoal():'';
   const cleanMatch=m?{id:String(m.id||''),home:String(m.home||''),away:String(m.away||''),homeScore:m.homeScore??null,awayScore:m.awayScore??null,minute:String(m.minute||''),status:m.status||'scheduled',lineup:String(m.lineup||''),substitutes:String(m.substitutes||'')}:null;
   if(cleanMatch){const h=manual?rosters.home:rosterForMatch(m,'home',players),a=manual?rosters.away:rosterForMatch(m,'away',players);cleanMatch.lineup=cleanMatch.homeLineup=h.field.join('\n');cleanMatch.substitutes=cleanMatch.homeSubstitutes=h.bench.join('\n');cleanMatch.awayLineup=a.field.join('\n');cleanMatch.awaySubstitutes=a.bench.join('\n')}
-  return {match:cleanMatch,homeCrest:safeCastCrest(crestFor(cleanMatch?.home),origin),awayCrest:safeCastCrest(crestFor(cleanMatch?.away),origin),youtubePrivacy,homeColor:homeColor.value,awayColor:awayColor.value,running:manual&&control.running,seconds:manual?control.time:0,addedMinutes:manual?control.addedMinutes:0,events:control.events.slice(0,20).map(e=>({...e,side:e.side||""})),phase:manual?control.phase:(m?.status==='finished'?'end':m?.status==='live'?'first':'ready'),scene:scene.value,lineupStartedAt:scene.value==='lineup'?lineupStartedAt||Date.now():0,lineupCloseAt:scene.value==='lineup'?lineupCloseAt:0,score:score.e.checked,showLogo:logoToggle.e.checked,showSponsor:sponsorToggle.e.checked,sponsorName:sponsorName.slice(0,120),sponsorImage:String(sponsorLibrary.find(s=>s.id===sponsorSelect.value)?.image||''),goalSide:goal||'',goalText:goal?goalText:'',eventText:Date.now()<eventUntil?eventBanner:'',eventUntil:Math.max(goalDeadline,eventUntil),lowerThird,graphic:graphic.value,updatedAt:Date.now()};
+  return {match:cleanMatch,homeCrest:safeCastCrest(crestFor(cleanMatch?.home),origin),awayCrest:safeCastCrest(crestFor(cleanMatch?.away),origin),youtubePrivacy,homeColor:homeColor.value,awayColor:awayColor.value,running:manual&&control.running,seconds:manual?control.time:0,addedMinutes:manual?control.addedMinutes:0,events:control.events.slice(0,20).map(e=>({...e,side:e.side||""})),phase:manual?control.phase:(m?.status==='finished'?'end':m?.status==='live'?'first':'ready'),scene:scene.value,lineupStartedAt:scene.value==='lineup'?lineupStartedAt||Date.now():0,lineupCloseAt:scene.value==='lineup'?lineupCloseAt:0,score:score.e.checked,showLogo:logoToggle.e.checked,showSponsor:sponsorToggle.e.checked,sponsorName:sponsorName.slice(0,120),sponsorImage:rotationEnabled?'':String(sponsorLibrary.find(s=>s.id===sponsorSelect.value&&s.kind==='archive')?.image||''),sponsorRotation:rotationEnabled?rotationRows.map(r=>({name:r.name,image:r.image})):[],sponsorRotationStartedAt:rotationEnabled?rotationStartedAt:0,goalSide:goal||'',goalText:goal?goalText:'',eventText:Date.now()<eventUntil?eventBanner:'',eventUntil:Math.max(goalDeadline,eventUntil),lowerThird,graphic:graphic.value,updatedAt:Date.now()};
  }
  function signature(state){return JSON.stringify({...state,seconds:manual?control.base:state.seconds,updatedAt:0,match:state.match?{...state.match,minute:manual?'':state.match.minute}:null,started:manual?control.startedAt:null})}
  function castTimeout(ms){if(typeof AbortSignal.timeout==='function')return AbortSignal.timeout(ms);const c=new AbortController();setTimeout(()=>c.abort(),ms);return c.signal}
@@ -513,7 +580,7 @@ export function broadcastStudioView({document:doc=globalThis.document,matches=[]
   control.restore(st);for(const side of ['home','away']){const base=rosterForMatch(m,side,players);rosters[side]=base;teamUI[side].first.value=base.field.join('\n');teamUI[side].subs.value=base.bench.join('\n');populateRoster(side)}
   youtubePrivacy=privacyMode(st.youtubePrivacy);paintPrivacy();scene.value=st.scene;lineupStartedAt=st.scene==='lineup'?st.lineupStartedAt||Date.now():0;lineupCloseAt=st.scene==='lineup'?st.lineupCloseAt||0:0;score.e.checked=st.score;logoToggle.e.checked=st.showLogo;sponsorToggle.e.checked=st.showSponsor;homeColor.value=st.homeColor;awayColor.value=st.awayColor;graphic.value=st.graphic;lowerThird=st.lowerThird||'';lower.value=lowerThird;bannerBtn.textContent=lowerThird?'Alt yazıyı gizle':'Alt yazıyı göster';
   goalText=st.goalText||'';goalDeadline=st.goalSide?st.eventUntil:0;eventBanner=st.eventText||'';eventUntil=st.eventText?st.eventUntil:0;
-  const im=st.sponsorImage||'';sponsorName=st.sponsorName||'';
+  const im=st.sponsorImage||'';sponsorName=st.sponsorName||'';rotationEnabled=Array.isArray(st.sponsorRotation)&&st.sponsorRotation.length>0;if(rotationEnabled)void setRotation(st.sponsorRotation,st.sponsorRotationStartedAt||Date.now());else{rotationRows=[];rotationStartedAt=0}
   if(im){let row=sponsorLibrary.find(x=>x.image===im||safeCastCrest(x.image,origin)===im);if(!row){row={id:'remote-sponsor-'+j.revision,name:sponsorName||'Sponsor',image:im};sponsorLibrary.push(row);sponsorSelect.append(option(doc,row.id,row.name))}sponsorSelect.value=row.id}else sponsorSelect.value='';
   if(im!==remoteSponsorURL){remoteSponsorURL=im;sponsor=null;if(im)void naturalImage(im,ImageClass,origin).then(img=>{if(remoteSponsorURL===im)sponsor=img})}
   paintSponsorThumbs();void loadRemoteCrests(st);lastSignature=signature(snapshot());publishPaused=false;resyncRoom.hidden=true;updateBoard();
@@ -546,7 +613,7 @@ export function broadcastStudioView({document:doc=globalThis.document,matches=[]
  const quickTools=node(doc,'div','cast-tool-dock');const toolsById={},toolDialog=node(doc,'dialog','cast-tool-dialog');toolDialog.setAttribute('aria-label','Reji ayarları');
  const toolHeading=node(doc,'h3','','KONTROL'),toolClose=button(doc,'✕ Kapat',closeToolDialog),toolHeader=node(doc,'div','cast-tool-dialog-head');toolHeader.append(toolHeading,toolClose);toolDialog.append(toolHeader);
  const addTool=(id,title,content,caption=title)=>{const shell=node(doc,'div','cast-tool-body');shell.hidden=true;shell.append(content);toolDialog.append(shell);toolsById[id]={title,shell};const b=button(doc,caption,()=>openTool(id));b.setAttribute('aria-label',title);b.dataset.tool=id;quickTools.append(b);return b};
- function openTool(id){if(role==='camera')return;if(id==='clips')eventArchive.open();else eventArchive.pause();if(id==='youtube'){yt.syncPrivacy?.();void yt.refresh(false)}const entry=toolsById[id];if(!entry)return;if(castDialogOpen(roomDialog))closeRoomDialog();for(const tool of Object.values(toolsById))tool.shell.hidden=tool!==entry;toolHeading.textContent=entry.title;showCastDialog(toolDialog)}
+ function openTool(id){if(role==='camera')return;if(id==='sponsor')void refreshSponsorArchive();if(id==='clips')eventArchive.open();else eventArchive.pause();if(id==='youtube'){yt.syncPrivacy?.();void yt.refresh(false)}const entry=toolsById[id];if(!entry)return;if(castDialogOpen(roomDialog))closeRoomDialog();for(const tool of Object.values(toolsById))tool.shell.hidden=tool!==entry;toolHeading.textContent=entry.title;showCastDialog(toolDialog)}
  function closeToolDialog(){eventArchive.pause();yt.clearSecret();hideCastDialog(toolDialog)}
  toolDialog.addEventListener('cancel',e=>{e.preventDefault();closeToolDialog()});
  const grid=node(doc,'div','broadcast-grid');grid.append(label(doc,'Karşılaşma',select),label(doc,'Skor kaynağı',mode),label(doc,'Kamera kalitesi',quality),label(doc,'Yayın sahnesi',scene),label(doc,'Sponsor',sponsorSelect),score.l,logoToggle.l,sponsorToggle.l,sourceNote);
@@ -567,5 +634,5 @@ export function broadcastStudioView({document:doc=globalThis.document,matches=[]
  monitor.append(canvas,cameraSwitch,directorDevicePanel,replayDock,cameraActions,cameraDevicePanel,zoomDock,sceneBar,quickTools,monitorStatus);
  const panel=node(doc,'div','broadcast-settings-panel');panel.setAttribute('aria-label','Tüm yayın kontrolleri');panel.append(board);
  root.append(node(doc,'h2','','KayalıCast Pro • Yayın Masası'),node(doc,'p','broadcast-note','Kamera, maç grafikleri, klipler ve doğrudan YouTube çıkışı. Reji için güncel Chrome, ek kameralar için iPhone veya Android kullan.'),toolbar,video,monitor,panel,roomDialog,toolDialog);
- cameraDevicePanel.hidden=true;remoteConsent.l.hidden=true;audioConsent.l.hidden=true;paintLocalDevice();if(cameraOnly){root.classList.add('cast-camera-role');boardJump.hidden=adJump.hidden=sceneStatus.hidden=startRoom.hidden=replayDock.hidden=true;start.disabled=true;msg.textContent='Önce reji odasına bağlan.'}paintReplay(replay.status());requestAnimationFrame(draw);return root;
+ cameraDevicePanel.hidden=true;remoteConsent.l.hidden=true;audioConsent.l.hidden=true;paintLocalDevice();if(cameraOnly){root.classList.add('cast-camera-role');boardJump.hidden=adJump.hidden=sceneStatus.hidden=startRoom.hidden=replayDock.hidden=true;start.disabled=true;msg.textContent='Önce reji odasına bağlan.'}paintReplay(replay.status());if(!cameraOnly)void refreshSponsorArchive();requestAnimationFrame(draw);return root;
 }

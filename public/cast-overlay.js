@@ -2,7 +2,8 @@ import {sameFixture,mergeFixtures} from './match-core.js?v=162';
 import {officialMatchRows} from './official-scores-ui.js?v=162';
 import {canonicalTeamKey,crestFor} from './team-crests.js?v=162';
 import {teamShort,safeKitColor,kitTextColor,parseRoster,lineupVisibleColumns,lineupHeading,lineupBenchPage,lineupMotion,lineupEase} from './cast-match.js?v=180';
-import {broadcastScore,matchPhaseGraphic} from './broadcast-studio.js?v=181';
+import {sponsorRotationAt} from './cast-media.js?v=183';
+import {broadcastScore,matchPhaseGraphic} from './broadcast-studio.js?v=183';
 export function selectCastMatch(saved,feed,params){
  const rows=officialMatchRows(mergeFixtures(saved||[],[],feed?.rows||[]),feed?.official);
  const id=params.get('match')||'';
@@ -39,7 +40,7 @@ export function lineupColumns(match){
 }
 export function imageURL(value,origin){if(typeof value!=='string'||!value.trim())return '';try{const u=new URL(value,origin);return u.origin===origin&&/^https?:$/.test(u.protocol)&&!u.username&&!u.password?u.href:''}catch{return ''}}
 export function teamCrestURL(name,explicit,origin){return imageURL(explicit,origin)||imageURL(crestFor(name),origin)}
-export function sponsorOnly(state,origin){return state?.showSponsor?imageURL(state.sponsorImage,origin):''}
+export function sponsorOnly(state,origin,now=Date.now()){const row=sponsorRotationAt(state?.sponsorRotation,state?.sponsorRotationStartedAt,now);return state?.showSponsor?imageURL(row?.image||state.sponsorImage,origin):''}
 // The browser source may feed a third-party platform: do not transmit commercial
 // clips or full-screen ad cards. Sponsor integrations remain small and static.
 export function outputScene(value){return ['camera','ready','lineup','half','end'].includes(value)?value:'camera'}
@@ -108,7 +109,12 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
   const text=v.goal||v.event;$('event').hidden=!text||scene!=='camera';
   $('eventTitle').textContent=v.goal?(clubGoal?'GOOOOOL  ':'GOL!  ')+v.score:'MAÇ OLAYI';$('eventText').textContent=v.goal?(text.replace(/^GOL[! ]*·\s*/i,'')+' • '+(state.goalSide==='home'?m?.home||'':m?.away||'')):text;
   $('lowerThird').hidden=!state.lowerThird||scene!=='camera';$('lowerThird').textContent=state.lowerThird||'';
-  const sponsorVisible=!lostAt&&scene==='camera'&&setImage($('sponsorLogo'),sponsorURL);$('sponsor').hidden=!sponsorVisible;if(sponsorVisible)$('tv').hidden=false;$('tv').classList.toggle('sponsor-visible',sponsorVisible);
+  paintSponsorRotation(sponsorURL);
+ }
+ let lastSponsorURL='';
+ function paintSponsorRotation(url=sponsorOnly(state,location.origin)){
+  const visible=!lostAt&&!!url;if(url!==lastSponsorURL){lastSponsorURL=url;if(visible)setImage($('sponsorLogo'),url)}
+  $('sponsor').hidden=!visible;$('tv').hidden=!(state?.showLogo||visible);$('tv').classList.remove('sponsor-visible');
  }
  function paintLineupMotion(motion){
   const a=lineupEase(motion.animationMs/420),title=$('sceneTitle');
@@ -121,6 +127,7 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
   }
  }
  function animateRemoteLineup(){
+  if(state&&!lostAt&&state.sponsorRotation?.length){const url=sponsorOnly(state,location.origin);if(url!==lastSponsorURL)paintSponsorRotation(url)}
   if(state?.scene==='lineup'&&lineupSince&&!$('scene').hidden){
    const motion=lineupMotion(state.lineupStartedAt||lineupSince,state.lineupCloseAt);
    if(motion.done)paintRemote();else paintLineupMotion(motion);

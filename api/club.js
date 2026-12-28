@@ -1,7 +1,7 @@
 import {createCastRoomService,CastRoomError} from '../lib/cast-room.js';
 import {CAST_PEER_ACTIONS,createCastPeerService} from '../lib/cast-peer.js';
 import {createCastTurnService} from '../lib/cast-turn.js';
-import {validateCastSponsor,CAST_SPONSOR_TTL} from '../lib/cast-sponsor.js';
+import {validateCastSponsor,CAST_SPONSOR_TTL,CAST_ARCHIVE_LIMIT,CAST_ARCHIVE_KEY,CAST_ARCHIVE_HIDDEN,sponsorArchiveName,sponsorArchiveRows} from '../lib/cast-sponsor.js';
 import {validateReceipt,validOrderRef,RECEIPT_TTL} from '../lib/store-receipt.js';
 import {initializeStore,orderLines,CATALOG_VERSION} from '../public/store-core.js';
 import {sanitizeAppearance} from '../public/appearance.js';
@@ -86,6 +86,26 @@ export default async function handler(req,res){
    const t=randomBytes(32).toString('hex');await redis('SET',tokenKey(t),'1','EX',28800);await redis('DEL',rate);setCookie(res,t,28800);return send(200,{authenticated:true})
   }
   const t=cookie(req);if(!t||!await redis('GET',tokenKey(t)))return send(401,{error:'Oturum açmalısın.'});
+  if(action==='castSponsorArchiveList'){
+   return send(200,{rows:sponsorArchiveRows(await redis('HVALS',CAST_ARCHIVE_KEY)),hidden:(await redis('SMEMBERS',CAST_ARCHIVE_HIDDEN))||[]});
+  }
+  if(action==='castSponsorArchiveUpload'){
+   let image;try{image=validateCastSponsor(req.body)}catch(e){return send(400,{error:e.message})}
+   const sourceId=typeof req.body?.sourceId==='string'?req.body.sourceId:'';
+   if(sourceId&&!(await current()).sponsors.some(v=>v.id===sourceId))return send(400,{error:'Kulüp sponsor kaydı bulunamadı.'});
+   const rate='ks:cast:sponsor-rate:'+hash(t),n=await redis('EVAL',"local n=redis.call('INCR',KEYS[1]); if n==1 then redis.call('EXPIRE',KEYS[1],3600) end; return n",1,rate);
+   if(n>20)return send(429,{error:'Saatlik yayın görseli yükleme sınırı doldu.'});
+   const id=hash('cast-sponsor-archive-v1:'+image.type+':'+image.base64+':'+sourceId),row={id,name:sponsorArchiveName(req.body?.name),sourceId,created:Date.now()};
+   const result=await redis('EVAL',"local prior=redis.call('HGET',KEYS[1],ARGV[1]); if prior then return prior end; if redis.call('HLEN',KEYS[1])>=tonumber(ARGV[4]) then return false end; redis.call('SET',KEYS[2],ARGV[2]); redis.call('HSET',KEYS[1],ARGV[1],ARGV[3]); if ARGV[5]~='' then redis.call('SREM',KEYS[3],ARGV[5]) end; return ARGV[3]",3,CAST_ARCHIVE_KEY,'kayaliogluspor:image:'+id,CAST_ARCHIVE_HIDDEN,id,JSON.stringify({...image,temporary:true,castArchive:true}),JSON.stringify(row),String(CAST_ARCHIVE_LIMIT),sourceId);
+   if(!result)return send(409,{error:'Sponsor arşivi dolu. Kullanmadığın bir logoyu sil.'});return send(200,{row:JSON.parse(result)});
+  }
+  if(action==='castSponsorArchiveDelete'){
+   const id=String(req.body?.id||''),sourceId=String(req.body?.sourceId||'');
+   if(id&&/^[a-f0-9]{64}$/.test(id)){
+    await redis('EVAL',"local raw=redis.call('HGET',KEYS[1],ARGV[1]); if not raw then return 0 end; local row=cjson.decode(raw); if row.sourceId and row.sourceId~='' then redis.call('SADD',KEYS[3],row.sourceId) end; redis.call('HDEL',KEYS[1],ARGV[1]); redis.call('DEL',KEYS[2]); return 1",3,CAST_ARCHIVE_KEY,'kayaliogluspor:image:'+id,CAST_ARCHIVE_HIDDEN,id);
+   }else if(sourceId&&(await current()).sponsors.some(v=>v.id===sourceId)){await redis('SADD',CAST_ARCHIVE_HIDDEN,sourceId)}else return send(400,{error:'Sponsor kaydı geçersiz.'});
+   return send(200,{ok:true});
+  }
   if(action==='castSponsorUpload'){
    let image;try{image=validateCastSponsor(req.body)}catch(e){return send(400,{error:e.message})}
    const rate='ks:cast:sponsor-rate:'+hash(t),n=await redis('EVAL',"local n=redis.call('INCR',KEYS[1]); if n==1 then redis.call('EXPIRE',KEYS[1],3600) end; return n",1,rate);
