@@ -50,3 +50,14 @@ export function lineupBenchPage(bench,elapsed=0){
  const size=16,total=Math.max(1,Math.ceil(bench.length/size)),page=Math.floor(Math.max(0,elapsed-1000)/6500)%total;
  return {players:bench.slice(page*size,(page+1)*size),page:page+1,total};
 }
+
+// One timeline drives both in-app composition and remote browser graphics.
+// Start retracting at 30 seconds; reverse the exact entrance for up to one second.
+export const LINEUP_HOLD_MS=30000,LINEUP_ANIMATION_MS=1000;
+export function lineupEase(t){return 1-(1-Math.max(0,Math.min(1,t)))**3}
+export function lineupMotion(startedAt,closeAt=0,now=Date.now()){
+ const start=Number(startedAt)||now,elapsed=Math.max(0,now-start),exit=Math.max(start,Math.min(start+LINEUP_HOLD_MS,Number(closeAt)||start+LINEUP_HOLD_MS));
+ const closeFrom=Math.min(LINEUP_ANIMATION_MS,exit-start);
+ const closing=now>=exit,animationMs=closing?Math.max(0,closeFrom-(now-exit)):Math.min(LINEUP_ANIMATION_MS,elapsed);
+ return {elapsed,animationMs,closing,done:closing&&animationMs<=0};
+}

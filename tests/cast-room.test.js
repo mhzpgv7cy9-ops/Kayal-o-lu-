@@ -147,3 +147,12 @@ test('four capture slots are isolated; only director may update room',async()=>{
 
 test('main camera leases prevent takeover during use but permit reconnect from new login after stale slot',async()=>{const h=harness(),{svc}=h;const {room}=await svc.create(session,{state});const key='ks:cast:room:'+hash(room),peerKey='ks:cast:peer:'+hash(room);await svc.join(second,{room,slot:1});await assert.rejects(svc.join(session,{room,slot:1}),{status:403});h.setTime(stamp+120001);h.put(peerKey,JSON.stringify({camera:second}),75);await assert.rejects(svc.join(session,{room,slot:1}),{status:403});h.del(peerKey);await svc.join(session,{room,slot:1});assert.equal(JSON.parse(h.get(key)).cameraController,session);assert.equal(JSON.parse(h.get(key)).cameraControllerExpiresAt,stamp+240001);await assert.rejects(svc.update(second,{room,revision:1,state}),{status:403});await assert.rejects(svc.leave(second,{room,slot:1}),{status:403});});
 test('legacy camera slot with no live peer and no lease can be reclaimed after reload',async()=>{const h=harness(),{svc}=h;const {room}=await svc.create(session,{state}),key='ks:cast:room:'+hash(room);const r=JSON.parse(h.get(key));r.cameraController=second;h.db.set(key,JSON.stringify(r));await svc.join(session,{room,slot:1});assert.equal(JSON.parse(h.get(key)).cameraController,session)});
+
+test('lineup timing survives read/publish and invalid timestamps do not extend the thirty-second window',()=>{
+ const start=1500000;const s=sanitizeCastState({scene:'lineup',lineupStartedAt:start,lineupCloseAt:0},start);
+ assert.equal(s.lineupStartedAt,start);assert.equal(sanitizeCastState(s,start+12000).lineupStartedAt,start);
+ const closed=sanitizeCastState({...s,lineupCloseAt:start+12000},start+12001);
+ assert.equal(closed.lineupCloseAt,start+12000);
+ assert.equal(sanitizeCastState({...s,scene:'camera'},start+12000).lineupStartedAt,0);
+ assert.equal(sanitizeCastState({...s,lineupStartedAt:start+99999},start).lineupStartedAt,start);
+});

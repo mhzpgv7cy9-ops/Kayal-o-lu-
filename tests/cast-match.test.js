@@ -14,3 +14,14 @@ test('whole club roster is selectable without inventing a starting XI or includi
  assert.deepEqual(mergeRosterPool(['35 Mehmet Pala'],['Mehmet Pala','Fırat Aydan']),['35 Mehmet Pala','Fırat Aydan']);
  assert.equal(rosterIdentity('9 Osman Çakır'),rosterIdentity('Osman Cakir'));
 });
+
+test('lineup holds 30 seconds, then reverses identical entrance without abrupt cut',async()=>{
+ const {lineupMotion}=await import('../public/cast-match.js');const start=100000;
+ assert.equal(lineupMotion(start,0,start+300).animationMs,300);
+ assert.equal(lineupMotion(start,0,start+29999).animationMs,1000);
+ assert.deepEqual(lineupMotion(start,0,start+30000),{elapsed:30000,animationMs:1000,closing:true,done:false});
+ assert.equal(lineupMotion(start,0,start+30700).animationMs,300);
+ assert.equal(lineupMotion(start,0,start+31000).done,true);
+ assert.equal(lineupMotion(start,start+400,start+500).animationMs,300);
+ assert.equal(lineupMotion(start,start+400,start+800).done,true);
+});

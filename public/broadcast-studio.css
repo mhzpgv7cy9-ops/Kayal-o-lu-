@@ -334,3 +334,14 @@ dialog.cast-reji-dialog .cast-room-input:focus{outline:2px solid #ffcd27;outline
 .cast-esame-sheet button{background:#eee;color:#222;border:1px solid #b9b6ad;margin-top:7px;width:100%}
 .cast-esame-paste{margin:8px 0;color:#ddd}
 @media(max-width:630px){.cast-esame-paper{grid-template-columns:minmax(0,1fr)}.cast-roster-editor>button{width:100%;margin:3px 0}.cast-tool-dialog{width:calc(100vw - 12px);max-width:calc(100vw - 12px);padding:8px}.cast-tool-dialog-head{gap:6px}.cast-tool-dialog-head h3{min-width:0;overflow-wrap:anywhere}}
+
+/* iOS must receive a direct activation of the actual file input. Do not
+   trigger a hidden input with JavaScript from a separate button. */
+.cast-esame-pickers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:8px 0}
+.cast-esame-picker{position:relative;display:grid;place-items:center;min-height:48px;border:1px solid #636672;border-radius:8px;background:#24262d;color:#fff;font-size:14px;font-weight:800;padding:6px;box-sizing:border-box;text-align:center;overflow:hidden;touch-action:manipulation;cursor:pointer}
+.cast-esame-picker span{pointer-events:none;display:block;margin-bottom:4px}
+.cast-esame-picker input.cast-esame-native-input{display:block;opacity:1;color:#fff;background:#18191e;cursor:pointer;width:100%;height:auto;min-height:42px;min-width:0;max-width:100%;margin:0;padding:3px;box-sizing:border-box;border:1px solid #62636e;border-radius:6px;font-size:14px;touch-action:manipulation}
+.cast-esame-native-input::file-selector-button{min-height:34px;border:0;border-radius:4px;background:#b21131;color:#fff;font-weight:800;padding:5px 10px;margin-right:5px}
+.cast-esame-native-input::-webkit-file-upload-button{min-height:34px;border:0;border-radius:4px;background:#b21131;color:#fff;font-weight:800;padding:5px 10px;margin-right:5px}
+.cast-esame-picker:focus-within{outline:2px solid #ffcd27;outline-offset:1px}
+@media(max-width:390px){.cast-esame-pickers{grid-template-columns:minmax(0,1fr)}}

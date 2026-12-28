@@ -1,8 +1,8 @@
 import {sameFixture,mergeFixtures} from './match-core.js?v=162';
 import {officialMatchRows} from './official-scores-ui.js?v=162';
 import {canonicalTeamKey,crestFor} from './team-crests.js?v=162';
-import {teamShort,safeKitColor,kitTextColor,parseRoster,lineupVisibleColumns,lineupHeading,lineupBenchPage} from './cast-match.js?v=179';
-import {broadcastScore} from './broadcast-studio.js?v=179';
+import {teamShort,safeKitColor,kitTextColor,parseRoster,lineupVisibleColumns,lineupHeading,lineupBenchPage,lineupMotion,lineupEase} from './cast-match.js?v=180';
+import {broadcastScore} from './broadcast-studio.js?v=180';
 export function selectCastMatch(saved,feed,params){
  const rows=officialMatchRows(mergeFixtures(saved||[],[],feed?.rows||[]),feed?.official);
  const id=params.get('match')||'';
@@ -68,8 +68,8 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
  function renderLineup(match,state,scene){
   const holder=$('sceneLineup'),lineup=scene==='lineup';
   $('scene').classList.toggle('lineup-scene',lineup);$('sceneClubLogo').hidden=lineup;$('sceneTeams').hidden=lineup;holder.hidden=!lineup;
-  if(!lineup){lastLineup='';lineupSince=0;holder.replaceChildren();return}if(!lineupSince)lineupSince=Date.now();
-  const columns=lineupVisibleColumns(match),elapsed=Date.now()-lineupSince,pages=columns.map(c=>lineupBenchPage(c.bench,elapsed)),signature=JSON.stringify([columns,pages,state.homeCrest,state.awayCrest,state.homeColor,state.awayColor]);
+  if(!lineup){lastLineup='';$('sceneTitle').style.opacity='';holder.replaceChildren();return}
+  const columns=lineupVisibleColumns(match),elapsed=Date.now()-(state.lineupStartedAt||lineupSince),pages=columns.map(c=>lineupBenchPage(c.bench,elapsed)),signature=JSON.stringify([columns,pages,state.homeCrest,state.awayCrest,state.homeColor,state.awayColor]);
   if(signature===lastLineup)return;lastLineup=signature;holder.replaceChildren();
   for(const [index,column] of columns.entries()){const card=document.createElement('article'),header=document.createElement('header'),img=document.createElement('img'),name=document.createElement('span'),grid=document.createElement('div'),starters=document.createElement('section'),bench=document.createElement('section');
    card.className='lineup-card lineup-'+column.side;card.style.setProperty('--kit',kitColor(state[column.side+'Color']));header.style.color=readableKitText(kitColor(state[column.side+'Color']));img.alt='';name.textContent=column.team||'Kadro';
@@ -81,9 +81,9 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
  }
  function paintRemote(){
   const v=remoteDisplay(state,Date.now(),lostAt);if(!v){hideAll();lastLineup='';lineupSince=0;return}
-  const m=state.match,scene=outputScene(state.scene),sponsorURL=sponsorOnly(state,location.origin),titles={ready:'BİRAZDAN',lineup:lineupHeading(m),half:'DEVRE ARASI',end:'MAÇ SONU'};
+  const m=state.match,rawScene=outputScene(state.scene);if(rawScene==='lineup'){if(!lineupSince)lineupSince=state.lineupStartedAt||Date.now()}else lineupSince=0;const motion=rawScene==='lineup'?lineupMotion(state.lineupStartedAt||lineupSince,state.lineupCloseAt):null,scene=motion?.done?'camera':rawScene,sponsorURL=sponsorOnly(state,location.origin),titles={ready:'BİRAZDAN',lineup:lineupHeading(m),half:'DEVRE ARASI',end:'MAÇ SONU'};
   $('scene').hidden=!titles[scene];$('sceneTitle').textContent=titles[scene]||'';$('sceneTeams').textContent=m?m.home+' – '+m.away:'';
-  renderLineup(m,state,scene);
+  renderLineup(m,state,scene);if(motion&&!motion.done)paintLineupMotion(motion);
   paintScore(v,m,state.homeColor,state.awayColor,v.stale,state.homeCrest,state.awayCrest);$('points').style.backgroundColor=state.graphic==='light'?'#f5f5f5':'#3d174f';$('points').style.color=state.graphic==='light'?'#222':'#fff';$('score').hidden=!state.score||!m;
   $('tv').hidden=!state.showLogo;
   const clubGoal=scene==='camera'&&clubGoalActive(state,Date.now(),lostAt),goalKey=clubGoal?[state.goalSide,state.eventUntil,state.goalText,v.score].join('|'):'';
@@ -95,6 +95,23 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
   $('eventTitle').textContent=v.goal?(clubGoal?'GOOOOOL  ':'GOL!  ')+v.score:'MAÇ OLAYI';$('eventText').textContent=v.goal?(text.replace(/^GOL[! ]*·\s*/i,'')+' • '+(state.goalSide==='home'?m?.home||'':m?.away||'')):text;
   $('lowerThird').hidden=!state.lowerThird||scene!=='camera';$('lowerThird').textContent=state.lowerThird||'';
   const sponsorVisible=!lostAt&&scene==='camera'&&setImage($('sponsorLogo'),sponsorURL);$('sponsor').hidden=!sponsorVisible;if(sponsorVisible)$('tv').hidden=false;$('tv').classList.toggle('sponsor-visible',sponsorVisible);
+ }
+ function paintLineupMotion(motion){
+  const a=lineupEase(motion.animationMs/420),title=$('sceneTitle');
+  title.style.opacity=String(a);
+  for(const card of $('sceneLineup').querySelectorAll('.lineup-card')){
+   const sign=card.classList.contains('lineup-away')?1:-1;
+   card.style.opacity=String(a);card.style.transform='translateX('+Math.round(sign*(1-a)*85)+'px)';
+   for(const [i,row] of [...card.querySelectorAll('.lineup-starters li')].entries())row.style.opacity=String(lineupEase((motion.animationMs-100-i*32)/380));
+   for(const [i,row] of [...card.querySelectorAll('.lineup-bench li')].entries())row.style.opacity=String(lineupEase((motion.animationMs-220-i*23)/380));
+  }
+ }
+ function animateRemoteLineup(){
+  if(state?.scene==='lineup'&&lineupSince&&!$('scene').hidden){
+   const motion=lineupMotion(state.lineupStartedAt||lineupSince,state.lineupCloseAt);
+   if(motion.done)paintRemote();else paintLineupMotion(motion);
+  }
+  requestAnimationFrame(animateRemoteLineup);
  }
  async function updateRemote(){
   if(busy)return;busy=true;
@@ -117,5 +134,5 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
    lastMatch=selectCastMatch(saved,feed,q);lastSuccess=Date.now();draw(lastMatch);
   }catch{draw(lastMatch,lastSuccess>0)}finally{busy=false}
  }
- if(room){hideAll();updateRemote();setInterval(updateRemote,3000);setInterval(paintRemote,1000)}else{update();setInterval(update,15000)}
+ if(room){hideAll();requestAnimationFrame(animateRemoteLineup);updateRemote();setInterval(updateRemote,3000);setInterval(paintRemote,1000)}else{update();setInterval(update,15000)}
 }
