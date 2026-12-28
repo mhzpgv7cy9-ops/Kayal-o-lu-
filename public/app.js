@@ -1,5 +1,5 @@
 import {youtubeVideoID} from './cast-tools.js?v=162';
-import {broadcastStudioView} from './broadcast-studio.js?v=171';
+import {broadcastStudioView} from './broadcast-studio.js?v=174';
 import {loadPhotoSource,editPhoto,encodeEditedPhoto,photoDisplayFit} from './photo-editor.js';
 import {createInstallTracker,installConsentCard,installStatsView} from './install-stats.js?v=162';
 const installTracker=createInstallTracker();
