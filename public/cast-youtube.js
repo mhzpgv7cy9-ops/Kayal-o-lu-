@@ -1,4 +1,4 @@
-import {createCastLiveControl} from './cast-live-control.js?v=168';
+import {createCastLiveControl} from './cast-live-control.js?v=169';
 // Google chooses and authenticates the YouTube channel. The app never asks for
 // a Google password, stores an OAuth token, or sends a stream key to a room.
 const STUDIO='https://studio.youtube.com/';
@@ -7,7 +7,7 @@ const API_ENABLE='https://console.cloud.google.com/apis/library/youtube.googleap
 const GOOGLE_PERMISSIONS='https://myaccount.google.com/permissions';
 const make=(doc,tag,cls,text)=>{const el=doc.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el};
 export function castYouTubeAuthUrl(value){try{const u=new URL(value);return u.origin==='https://accounts.google.com'&&u.pathname==='/o/oauth2/v2/auth'&&!u.username&&!u.password?u.href:''}catch{return ''}}
-export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=globalThis.fetch,origin=globalThis.location?.origin||'',windowRef=doc.defaultView||globalThis.window,getProgramCanvas,getProgramAudioTrack,isProgramReady,getPrivacy,onLiveStatus=()=>{}}={}){
+export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=globalThis.fetch,origin=globalThis.location?.origin||'',windowRef=doc.defaultView||globalThis.window,getProgramCanvas,getProgramAudioTrack,isProgramReady,getPrivacy,onLiveStatus=()=>{},onProfile=()=>{}}={}){
  const root=make(doc,'section','broadcast-operator cast-youtube');
  const title=make(doc,'h3','','YOUTUBE HESABI');
  const status=make(doc,'p','broadcast-status','YouTube bağlantısı kontrol ediliyor…');status.setAttribute('role','status');
@@ -39,7 +39,7 @@ export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=glob
  secretActions.append(reveal,copyFallback,dismiss);secretBox.append(secretLabel,secretActions,make(doc,'p','broadcast-note','Anahtar 30 saniye sonra bu ekrandan silinir. Paylaşmayın; yalnızca kodlayıcınıza yapıştırın.'));
  streamRow.append(selectLabel,keyButton);
  root.append(title,status,note,dataPolicy,actions,authLink,channel,help,streamRow,address,secretBox,studio,permissions);
- const direct=getProgramCanvas?createCastLiveControl(doc,{request,getProgramCanvas,getProgramAudioTrack,isProgramReady,getPrivacy,windowRef,onLiveStatus:(p,detail)=>{onLiveStatus(p,detail);Promise.resolve().then(()=>{if(!disposed)updateButtons()})}}):null;
+ const direct=getProgramCanvas?createCastLiveControl(doc,{request,getProgramCanvas,getProgramAudioTrack,isProgramReady,getPrivacy,windowRef,onProfile,onLiveStatus:(p,detail)=>{onLiveStatus(p,detail);Promise.resolve().then(()=>{if(!disposed)updateButtons()})}}):null;
  if(direct)root.insertBefore(direct.element,streamRow);
  let connected=false,configured=false,busy=false,generation=0,streamLoaded=false,clearTimer=null,disposed=false;
  function clearSecret(){clearTimeout(clearTimer);clearTimer=null;secret.value='';secret.type='password';secretBox.hidden=true;address.textContent='';address.hidden=true}

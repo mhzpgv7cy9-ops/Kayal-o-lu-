@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {DASH_FORMAT,encodeBase64,joinBytes,createCastUploadQueue} from '../public/cast-live-encoder.js';
+import {DASH_FORMAT,dashProfile,encodeBase64,joinBytes,createCastUploadQueue} from '../public/cast-live-encoder.js';
 import {drawBroadcastFrame} from '../public/broadcast-studio.js';
 test('DASH client encodes bounded binary segments without corrupting bytes',()=>{
  const data=Uint8Array.from({length:1048576},(_,i)=>i%256);
@@ -27,3 +27,5 @@ test('slow or failed uploads are parallel, bounded and skip old media without en
  await wait(100);assert.equal(peak,3);assert.ok(queue.state.dropped>0);assert.ok(accepted.includes(20));assert.ok(warnings>0);assert.equal(fatal,0);await queue.close()
 });
 test('fatal authorization failure closes the bounded queue once',async()=>{const wait=ms=>new Promise(r=>setTimeout(r,ms));let fatal=0;const q=createCastUploadQueue({send:async()=>{throw Object.assign(Error('expired'),{status:410,permanent:true})},onFatal:()=>fatal++});q.push({number:1,bytes:Uint8Array.of(1)});await wait(30);assert.equal(fatal,1);await q.close()});
+
+test('Full HD mode selects real 1920×1080 at 60 FPS and keeps stable 720p mode available',()=>{const high=dashProfile('1080p60');assert.equal(high.width,1920);assert.equal(high.height,1080);assert.equal(high.frameRate,60);assert.equal(high.bitrate,5000000);assert.equal(dashProfile('720p30').frameRate,30);assert.equal(dashProfile('constructor').height,720)});

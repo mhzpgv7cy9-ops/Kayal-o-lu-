@@ -2,8 +2,14 @@
 // director's controls. Audio is routed from the selected, consenting camera,
 // with silence during replay, or when there is no authorised microphone.
 // Media is sent via bounded HTTPS requests; no persistent server process.
-const WIDTH=1280,HEIGHT=720,FPS=30,MAX_MEDIA=2_900_000,VIDEO_BITRATE=1_200_000;
-export const DASH_FORMAT={container:'webm',width:WIDTH,height:HEIGHT,frameRate:FPS,codecs:'vp8,opus'};
+const MAX_MEDIA=2_900_000;
+export const DASH_FORMAT=Object.freeze({container:'webm',width:1280,height:720,frameRate:30,codecs:'vp8,opus'});
+export const DASH_PROFILES=Object.freeze({
+ '720p30':Object.freeze({...DASH_FORMAT,bitrate:1_200_000}),
+ '1080p60':Object.freeze({...DASH_FORMAT,width:1920,height:1080,frameRate:60,bitrate:5_000_000})
+});
+export function dashProfile(value){return Object.prototype.hasOwnProperty.call(DASH_PROFILES,value)?DASH_PROFILES[value]:DASH_PROFILES['720p30']}
+
 export function encodeBase64(bytes){
  let string='';for(let i=0;i<bytes.length;i+=16384)string+=String.fromCharCode(...bytes.subarray(i,i+16384));return btoa(string);
 }
@@ -22,10 +28,13 @@ export function openCastAudio(doc=globalThis.document){
   async close(){if(closed)return;closed=true;try{source?.disconnect();silence.stop();silence.disconnect();destination.stream.getTracks().forEach(t=>t.stop());await ctx.close()}catch{}}
  };
 }
-export async function loadCastEncoder(){
+export async function loadCastEncoder(profile=dashProfile('720p30')){
+ const {width:WIDTH,height:HEIGHT,frameRate:FPS,bitrate:VIDEO_BITRATE}=profile;
  if(!globalThis.VideoEncoder||!globalThis.AudioEncoder||!globalThis.MediaStreamTrack||!globalThis.HTMLCanvasElement?.prototype?.captureStream)throw Error('Doğrudan YouTube yayını için güncel masaüstü Chrome kullanın. iPhone 7 ek kamera olarak çalışabilir.');
+ const supported=await VideoEncoder.isConfigSupported({codec:'vp8',width:WIDTH,height:HEIGHT,framerate:FPS,bitrate:VIDEO_BITRATE,latencyMode:'realtime'});
+ if(!supported.supported)throw Error('Bu cihaz '+HEIGHT+'p / '+FPS+' FPS kodlayamıyor. Daha düşük kalite seçin.');
  const media=await import('./vendor/cast/mediabunny.mjs');
- if(!await media.canEncodeVideo('vp8',{width:WIDTH,height:HEIGHT,bitrate:VIDEO_BITRATE})||!await media.canEncodeAudio('opus',{numberOfChannels:2,sampleRate:48000,bitrate:96_000}))throw Error('Bu cihaz VP8/Opus yayın kodlamasını desteklemiyor. Güncel Chrome ile tekrar deneyin.');
+ if(!await media.canEncodeVideo('vp8',{width:WIDTH,height:HEIGHT,bitrate:VIDEO_BITRATE})||!await media.canEncodeAudio('opus',{numberOfChannels:2,sampleRate:48000,bitrate:96_000}))throw Error('Bu cihaz seçilen '+HEIGHT+'p / '+FPS+' FPS yayın kodlamasını desteklemiyor. 720p30 veya güncel Chrome ile tekrar deneyin.');
  return media;
 }
 // DASH supports overlapping HTTP PUTs. Keep the stream near real time even
@@ -53,7 +62,8 @@ export function createCastUploadQueue({send,onSegment=()=>{},onWarning=()=>{},on
   async close(){closed=true;waiting=[];await Promise.race([Promise.allSettled([...running]),delay(4000)])}
  }
 }
-export async function createCastLiveEncoder({doc=globalThis.document,media,audio,getCanvas,getAudioTrack,upload,onSegment=()=>{},onWarning=()=>{},onError=()=>{},now=Date.now}){
+export async function createCastLiveEncoder({doc=globalThis.document,media,audio,profile=dashProfile('720p30'),getCanvas,getAudioTrack,upload,onSegment=()=>{},onWarning=()=>{},onError=()=>{},now=Date.now}){
+ const {width:WIDTH,height:HEIGHT,frameRate:FPS,bitrate:VIDEO_BITRATE}=profile;
  const target=doc.createElement('canvas');target.width=WIDTH;target.height=HEIGHT;
  const ctx=target.getContext('2d',{alpha:false});if(!ctx)throw Error('Yayın görüntüsü hazırlanamadı.');
  const Quality=media.Quality;let stopped=false,failed=false,closed=false,timer=0,videoStream=null,out=null,header=null,init=null,seq=0,lastManifest=0,manifestPromise=null,initialWall=0;
@@ -83,7 +93,7 @@ export async function createCastLiveEncoder({doc=globalThis.document,media,audio
   await audio.ready();frame();if(failed)throw Error('Program görüntüsü okunamadı.');
   videoStream=target.captureStream(FPS);const videoTrack=videoStream.getVideoTracks()[0],audioTrack=audio.destination.stream.getAudioTracks()[0];if(!videoTrack||!audioTrack)throw Error('Görüntü veya ses kanalı oluşturulamadı.');
   out=new media.Output({format,target:new media.NullTarget()});
-  const v=new media.MediaStreamVideoTrackSource(videoTrack,{codec:'vp8',quality:new Quality({bitrate:VIDEO_BITRATE}),keyFrameInterval:2,latencyMode:'realtime',hardwareAcceleration:'prefer-software'},{frameRate:FPS});
+  const v=new media.MediaStreamVideoTrackSource(videoTrack,{codec:'vp8',quality:new Quality({bitrate:VIDEO_BITRATE}),keyFrameInterval:2,latencyMode:'realtime',hardwareAcceleration:FPS===60?'no-preference':'prefer-software'},{frameRate:FPS});
   const a=new media.MediaStreamAudioTrackSource(audioTrack,{codec:'opus',quality:new Quality({bitrate:96_000})});
   v.errorPromise.catch(fail);a.errorPromise.catch(fail);out.addVideoTrack(v,{frameRate:FPS});out.addAudioTrack(a);
   await out.start();timer=setInterval(frame,1000/FPS);
