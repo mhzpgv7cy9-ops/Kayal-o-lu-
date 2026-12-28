@@ -1,5 +1,6 @@
 (async()=>{
 const status=document.getElementById('connection');
+if(location.hash==='#connected'){history.replaceState(null,'',location.pathname);status.textContent='Google bağlantısı tamamlandı. Asıl KayalıCast ekranına dönün; kanal otomatik olarak görünür. Bu sekmeyi kapatabilirsiniz.';return}
 try{
  const response=await fetch('/api/cast-youtube?action=status',{method:'POST',credentials:'same-origin',cache:'no-store',referrerPolicy:'origin',headers:{'Content-Type':'application/json'},body:'{}'});
  const data=await response.json();

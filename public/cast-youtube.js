@@ -24,6 +24,7 @@ export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=glob
  const reload=btn('Bağlantıyı yenile',()=>void refresh(true));
  const disconnect=btn('Bağlantıyı kaldır',()=>void clearConnection());
  const authLink=link('Google izin ekranına git', '#');authLink.target='_blank';authLink.hidden=true;
+ const authCopy=make(doc,'button','outline','Chrome için bağlantıyı kopyala');authCopy.type='button';authCopy.hidden=true;const authAddress=make(doc,'input','');authAddress.readOnly=true;authAddress.hidden=true;authAddress.setAttribute('aria-label','Geçici Chrome bağlantısı');authCopy.addEventListener('click',async()=>{if(authLink.hidden)return;try{await windowRef.navigator.clipboard.writeText(authLink.href);setStatus('Bağlantı kopyalandı. Normal Chrome adres çubuğuna yapıştırıp Google ile devam et.')}catch{authAddress.value=authLink.href;authAddress.hidden=false;authAddress.focus();authAddress.select();setStatus('Bağlantıyı kopyalayıp normal Chrome adres çubuğuna yapıştırın.')}});
  const studio=link('YouTube Studio’yu aç',STUDIO);
  const permissions=link('Google izinlerini yönet',GOOGLE_PERMISSIONS);const dataPolicy=link('YouTube veri ve gizlilik bildirimi',origin+'/youtube-privacy.html');
  const channel=make(doc,'p','broadcast-note','');const streamRow=make(doc,'div','broadcast-grid');streamRow.hidden=true;
@@ -38,13 +39,13 @@ export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=glob
  const dismiss=make(doc,'button','outline','Temizle');dismiss.type='button';
  secretActions.append(reveal,copyFallback,dismiss);secretBox.append(secretLabel,secretActions,make(doc,'p','broadcast-note','Anahtar 30 saniye sonra bu ekrandan silinir. Paylaşmayın; yalnızca kodlayıcınıza yapıştırın.'));
  streamRow.append(selectLabel,keyButton);
- root.append(title,status,note,dataPolicy,actions,authLink,channel,help,streamRow,address,secretBox,studio,permissions);
+ root.append(title,status,note,dataPolicy,actions,authLink,authCopy,authAddress,channel,help,streamRow,address,secretBox,studio,permissions);
  const direct=getProgramCanvas?createCastLiveControl(doc,{request,getProgramCanvas,getProgramAudioTrack,getProgramAudioGain,isProgramReady,getPrivacy,windowRef,onProfile,onLiveStatus:(p,detail)=>{onLiveStatus(p,detail);Promise.resolve().then(()=>{if(!disposed)updateButtons()})}}):null;
  if(direct)root.insertBefore(direct.element,streamRow);
- let connected=false,configured=false,busy=false,generation=0,streamLoaded=false,clearTimer=null,disposed=false,authPopup=null,authTimer=null,authDeadline=0;
+ let connected=false,configured=false,busy=false,generation=0,streamLoaded=false,clearTimer=null,disposed=false,authPopup=null,authTimer=null,authDeadline=0,authPending=false;
  function clearSecret(){clearTimeout(clearTimer);clearTimer=null;secret.value='';secret.type='password';secretBox.hidden=true;address.textContent='';address.hidden=true}
  function stopAuthWatch(){clearTimeout(authTimer);authTimer=null;authDeadline=0;authPopup=null}
- function watchAuth(){clearTimeout(authTimer);if(!authDeadline||disposed)return;authTimer=setTimeout(async()=>{if(disposed||!authDeadline)return;if(Date.now()>authDeadline){stopAuthWatch();setStatus('Google izni tamamlanmadıysa bağlantıyı yenile veya yeniden bağlan.');return}if(!busy){const ok=await refresh(false);if(ok&&(!authPopup||authPopup.closed)){stopAuthWatch();return}}watchAuth()},5000)}
+ function watchAuth(){clearTimeout(authTimer);if(!authDeadline||disposed)return;authTimer=setTimeout(async()=>{if(disposed||!authDeadline)return;if(Date.now()>authDeadline){stopAuthWatch();setStatus('Google izni tamamlanmadıysa bağlantıyı yenile veya yeniden bağlan.');return}if(!busy){const ok=await refresh(false);if(ok&&!authPending){stopAuthWatch();return}}watchAuth()},7000)}
  function updateButtons(){const live=!!direct?.isActive();connect.disabled=busy||!configured||(live&&!direct.canReconnect());reload.disabled=busy||(live&&!direct.canReconnect());disconnect.disabled=busy||!connected||live;keyButton.disabled=busy||!connected||!select.value||live;select.disabled=busy||!connected||live;streamRow.hidden=!connected;help.hidden=configured}
  function busyState(v){busy=v;root.setAttribute('aria-busy',String(v));updateButtons()}
  async function request(action,body={}){
@@ -71,12 +72,12 @@ export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=glob
   const gen=++generation;busyState(true);clearSecret();
   try{
    const data=await request('status');if(disposed||gen!==generation)return false;
-   const wasConnected=connected;configured=!!data.configured;connected=!!data.connected;
+   const wasConnected=connected;authPending=data.authorizationPending===true;configured=!!data.configured;connected=!!data.connected;
    const channels=Array.isArray(data.channels)?data.channels:[];direct?.setConnection(data);
    channel.textContent=connected?'Bağlı YouTube kanalı: '+channels.map(c=>c.title).join(', '):'';
    if(!configured){resetStreams();setStatus('Google OAuth kurulumu gerekli. Kurulum bağlantıları aşağıda.');return false}
-   if(!connected){resetStreams();setStatus(data.message||'Google hesabınızı bağlayın.');return false}
-   authLink.hidden=true;authLink.href='#';setStatus('YouTube kanalı bağlı.');
+   if(!connected){resetStreams();if(!authPending){authLink.hidden=authCopy.hidden=authAddress.hidden=true;authLink.href='#';stopAuthWatch();setStatus(data.message||'Google hesabınızı bağlayın.')}else if(authLink.hidden)setStatus('Google izin işlemi bekleniyor. Gerekirse yeni bağlantı oluşturun.');return false}
+   if(!authPending){authLink.hidden=authCopy.hidden=authAddress.hidden=true;authLink.href='#';setStatus('YouTube kanalı bağlı.')}else setStatus('Google izin işlemi bekleniyor; geçici bağlantıyı kullanın.');
    if(force||!wasConnected||!streamLoaded){try{await loadStreams(gen,channels)}catch(e){if(gen===generation&&!disposed){resetStreams();setStatus(e.message||'Kanal bağlı; yayın anahtarları okunamadı.')}}}
    return true
   }catch(e){if(gen===generation&&!disposed){connected=false;direct?.setConnection({connected:false});resetStreams();setStatus(e.message||'YouTube bağlantısı kontrol edilemedi.')}return false}
@@ -85,20 +86,20 @@ export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=glob
  async function start(){
   if(busy||!configured||disposed)return;
   if(direct?.isActive()){setStatus('Aktif yayın sırasında Google izin ekranı açılmaz. Kanal bağlantısı bu ekranda korunur.');return}
-  clearSecret();authLink.hidden=true;stopAuthWatch();
+  clearSecret();authLink.hidden=authCopy.hidden=authAddress.hidden=true;stopAuthWatch();
   // Open synchronously on the user's tap; never replace the camera document.
   // Google OAuth must be a trusted top-level browser, not an iframe/WebView.
   let popup=null;
   try{popup=windowRef.open('about:blank','_blank','popup,width=520,height=720');if(popup){try{popup.opener=null;popup.sessionStorage.setItem('ks-youtube-auth-popup','1');popup.document.title='KayalıCast · Google bağlantısı';popup.document.body.textContent='Google izin ekranı hazırlanıyor…'}catch{}}}catch{}
   const gen=++generation;busyState(true);setStatus('Google izin ekranı hazırlanıyor…');
   try{
-   const data=await request('start'),href=castYouTubeAuthUrl(data.authorizationUrl);
+   const data=await request('start',{browserHandoff:true});const u=new URL(data.launchUrl);const href=u.origin===origin&&u.pathname==='/cast-youtube-connect.html'&&/^#ticket=[a-f0-9]{64}$/.test(u.hash)&&!u.search&&!u.username&&!u.password?u.href:'';
    if(disposed||gen!==generation){try{popup?.close()}catch{}return}
    if(!href)throw Error('Google yetkilendirme adresi geçersiz.');
-   authLink.href=href;authLink.hidden=false;
+   authLink.href=href;authLink.hidden=authCopy.hidden=false;authPending=true;authDeadline=Date.now()+600000;watchAuth();
    let opened=false;try{if(popup&&!popup.closed){popup.location.replace(href);opened=true}}catch{}
-   if(opened){authPopup=popup;authDeadline=Date.now()+180000;watchAuth();setStatus('Google izin ekranı açıldı. İşlemi tamamlayıp KayalıCast’e dönün; yayın ekranı yeniden yüklenmez.')}
-   else{try{popup?.close()}catch{}setStatus('Tarayıcı izin penceresini engelledi. Aşağıdaki bağlantıya dokunun; iPhone’da kamerayı açmadan önce bağlanmanız önerilir.')}
+   if(opened){authPopup=popup;setStatus('Tarayıcı bağlantısı açıldı. Google ile devam et; izin verip KayalıCast’e dön.')}
+   else{try{popup?.close()}catch{}setStatus('Tarayıcı izin penceresini engelledi. Chrome için bağlantıyı kopyala, normal Chrome adres çubuğuna yapıştır ve Google ile devam et.')}
   }catch(e){try{popup?.close()}catch{}if(gen===generation&&!disposed)setStatus(e.message||'Google bağlantısı açılamadı.')}
   finally{if(gen===generation&&!disposed)busyState(false)}
  }
@@ -107,7 +108,7 @@ export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=glob
  for(const a of [studio,permissions,dataPolicy])a.addEventListener('click',e=>{if(a===studio&&canOpenStudio()){setStatus('YouTube Studio ayrı sekmede açılır. Reji ekranı ve bağlı kameralar açık kalır. Yayın sırasında rejiyi ön planda tutun.');return}if(direct?.isActive()||isCameraOpen()){e.preventDefault();setStatus('Kamera açıkken dış sayfa açılmaz. Durumu bu ekrandan izleyin; dış bağlantı için başka cihaz kullanın.')}});
  async function clearConnection(){
   if(busy||disposed||direct?.isActive())return;const gen=++generation;clearSecret();busyState(true);
-  try{await request('disconnect');if(disposed||gen!==generation)return;connected=false;direct?.setConnection({connected:false});channel.textContent='';authLink.hidden=true;authLink.href='#';resetStreams();setStatus('YouTube bağlantısı bu yönetici oturumundan kaldırıldı.')}
+  try{await request('disconnect');if(disposed||gen!==generation)return;connected=false;direct?.setConnection({connected:false});channel.textContent='';authLink.hidden=authCopy.hidden=authAddress.hidden=true;authLink.href='#';stopAuthWatch();resetStreams();setStatus('YouTube bağlantısı bu yönetici oturumundan kaldırıldı.')}
   catch(e){if(gen===generation&&!disposed)setStatus(e.message||'Bağlantı kaldırılamadı.')}
   finally{if(gen===generation&&!disposed)busyState(false)}
  }

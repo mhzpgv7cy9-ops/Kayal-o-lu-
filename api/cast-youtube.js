@@ -11,6 +11,7 @@ const sha=x=>createHash('sha256').update(x).digest('hex');
 const challenge=x=>createHash('sha256').update(x).digest('base64url');
 const sessionKey=owner=>'kayaliogluspor:session:'+owner;
 const flowKey=state=>'ks:yt:flow:'+sha(state);
+const launchKey=ticket=>'ks:yt:launch:'+sha(ticket);
 const activeKey=owner=>'ks:yt:active:'+owner;
 const tokenKey=owner=>'ks:yt:token:'+owner;
 const resultKey=owner=>'ks:yt:result:'+owner;
@@ -45,6 +46,10 @@ function config(env){
  try{const u=new URL(redirect);if(u.protocol!=='https:'||u.username||u.password||u.search||u.hash||u.pathname!=='/api/cast-youtube'||u.port)return null;return {client,secret,redirect:u.href,origin:u.origin,host:u.host}}
  catch{return null}
 }
+function authorizationURL(cfg,state,verifier){
+ const url=new URL(AUTH);for(const [k,v] of Object.entries({client_id:cfg.client,redirect_uri:cfg.redirect,response_type:'code',scope:SCOPE,state,access_type:'offline',prompt:'consent select_account',include_granted_scopes:'false',code_challenge:challenge(verifier),code_challenge_method:'S256'}))url.searchParams.set(k,v);
+ return url.href;
+}
 function encryptionKey(secret){return Buffer.from(hkdfSync('sha256',Buffer.from(secret),Buffer.from('ks-cast-youtube-v1'),Buffer.from('oauth-session-aes256'),32))}
 function seal(secret,aad,value){
  const iv=randomBytes(12),cipher=createCipheriv('aes-256-gcm',encryptionKey(secret),iv);cipher.setAAD(Buffer.from(aad));
@@ -70,9 +75,10 @@ function headers(res){
  res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('X-Frame-Options','DENY');
 }
 const send=(res,status,data)=>res.status(status).json(data);
-function callbackDone(res){res.setHeader('Location','/cast-youtube-result.html');return res.status(303).end()}
+function callbackDone(res,handoff=false){res.setHeader('Location','/cast-youtube-result.html'+(handoff?'#connected':''));return res.status(303).end()}
 const RATE="-- ks-yt-rate\nlocal n=redis.call('INCR',KEYS[1]);if n==1 then redis.call('EXPIRE',KEYS[1],tonumber(ARGV[1])) end;return n";
 const START="-- ks-yt-start\nif not redis.call('GET',KEYS[1]) then return 0 end;redis.call('SET',KEYS[2],ARGV[1],'EX',ARGV[3]);redis.call('SET',KEYS[3],ARGV[2],'EX',ARGV[3]);redis.call('DEL',KEYS[4]);return 1";
+const LAUNCH="-- ks-yt-launch\nif redis.call('GET',KEYS[1])~=ARGV[1] or redis.call('GET',KEYS[2])~=ARGV[2] or not redis.call('GET',KEYS[3]) or not redis.call('GET',KEYS[4]) then return 0 end;redis.call('DEL',KEYS[1]);return 1";
 const CONSUME="-- ks-yt-consume\nif redis.call('GET',KEYS[1])~=ARGV[1] or redis.call('GET',KEYS[2])~=ARGV[2] or not redis.call('GET',KEYS[3]) then return 0 end;redis.call('DEL',KEYS[1]);return 1";
 const FINISH="-- ks-yt-finish\nif redis.call('GET',KEYS[1])~=ARGV[1] or not redis.call('GET',KEYS[2]) then return 0 end;redis.call('SET',KEYS[3],ARGV[2],'EX',ARGV[3]);redis.call('DEL',KEYS[1],KEYS[4]);return 1";
 const FAILURE="-- ks-yt-failure\nif redis.call('GET',KEYS[1])~=ARGV[1] then return 0 end;redis.call('DEL',KEYS[1]);redis.call('SET',KEYS[2],ARGV[2],'EX',600);return 1";
@@ -351,6 +357,7 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
    const refresh=typeof token?.refresh_token==='string'&&token.refresh_token.length<=4096?token.refresh_token:'';
    stage='storage';const encrypted=seal(cfg.secret,owner,{access,refresh,expiresAt:now()+ttl*1000,channels});
    const stored=await redis('EVAL',FINISH,4,activeKey(owner),sessionKey(owner),tokenKey(owner),resultKey(owner),stateHash,encrypted,String(refresh?DASH_TTL:ttl));if(!stored)throw Error('storage');
+   return callbackDone(res,saved.browserHandoff===true);
   }catch(e){await fail(owner,stateHash,Object.prototype.hasOwnProperty.call(ERRORS,e?.diagnostic)?e.diagnostic:stage)}
   return callbackDone(res)
  }
@@ -359,7 +366,18 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
   try{
    if(req.method==='GET'&&(!action||action==='callback'))return await callback(req,res,cfg);
    if(req.method!=='POST'||!sameOrigin(req,cfg))return send(res,403,{error:'Geçersiz kaynak.'});
-   if(!['status','start','streams','key','disconnect','dashPrepare','dashUpload','dashStatus','dashStart','dashStop'].includes(action))return send(res,404,{error:'İşlem bulunamadı.'});
+   if(!['status','start','launch','streams','key','disconnect','dashPrepare','dashUpload','dashStatus','dashStart','dashStop'].includes(action))return send(res,404,{error:'İşlem bulunamadı.'});
+   // One-use browser handoff: the initiating admin is verified at start. The fresh
+   // browser redeems only a high-entropy ticket, tied atomically to that still-valid session and flow.
+   if(action==='launch'){
+    const ticket=req.body?.ticket;if(!cfg||typeof ticket!=='string'||!HEX.test(ticket))throw new YtError(400,'Geçersiz bağlantı.');
+    const key=launchKey(ticket),raw=await redis('GET',key),saved=unseal(cfg.secret,sha(ticket),raw);
+    if(!saved||!HEX.test(saved.owner)||!HEX.test(saved.state)||!HEX.test(saved.nonce)||typeof saved.verifier!=='string'||saved.expiresAt<now())throw new YtError(410,'Bağlantının süresi doldu. Uygulamadan yeni bağlantı oluşturun.');
+    const ok=Number(await redis('EVAL',LAUNCH,4,key,activeKey(saved.owner),sessionKey(saved.owner),flowKey(saved.state),raw,sha(saved.state)));
+    if(!ok)throw new YtError(410,'Bu bağlantı kullanılmış veya iptal edilmiş. Uygulamadan yeniden bağlanın.');
+    flowCookie(res,saved.nonce,Math.max(1,Math.ceil((saved.expiresAt-now())/1000)));
+    return send(res,200,{authorizationUrl:authorizationURL(cfg,saved.state,saved.verifier)});
+   }
    const owner=await requireAdmin(req);
    if(action==='disconnect'){
     if(await redis('GET',dashActive(owner)))throw new YtError(409,'Önce açık YouTube yayınını durdurun.');
@@ -373,18 +391,21 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
     if(typeof id==='string'&&HEX.test(id)){try{const r=await dashRecord(owner,cfg,id);activeDash={sessionId:id,broadcastId:r.broadcastId,privacy:r.privacy,status:r.phase}}catch{}}
     let entry=null;try{entry=await recordFor(owner,cfg)}catch(e){if(!activeDash)throw e}
     const result=await redis('GET',resultKey(owner));
-    return send(res,200,{configured:true,connected:!!entry,channels:entry?.record.channels||[],expiresAt:entry?.record.expiresAt||null,message:(ERRORS[result]||'')+(result==='client_invalid'?clientFailureDetail(cfg):''),activeDash})
+    return send(res,200,{configured:true,connected:!!entry,channels:entry?.record.channels||[],expiresAt:entry?.record.expiresAt||null,authorizationPending:!!await redis('GET',activeKey(owner)),message:(ERRORS[result]||'')+(result==='client_invalid'?clientFailureDetail(cfg):''),activeDash})
 
    }
    if(!cfg)return send(res,503,{error:'Google OAuth henüz yapılandırılmadı.',configured:false});
    if(action==='start'){
     await rate(owner,'start',5,600);
     const state=randomBytes(32).toString('hex'),nonce=randomBytes(32).toString('hex'),verifier=randomBytes(32).toString('base64url');
-    const encrypted=seal(cfg.secret,sha(state),{owner,nonceHash:sha(nonce),verifier,expiresAt:now()+FLOW_TTL*1000});
+    const browserHandoff=req.body?.browserHandoff===true,expiresAt=now()+FLOW_TTL*1000;const encrypted=seal(cfg.secret,sha(state),{owner,nonceHash:sha(nonce),verifier,expiresAt,browserHandoff});
     if(!Number(await redis('EVAL',START,4,sessionKey(owner),flowKey(state),activeKey(owner),resultKey(owner),encrypted,sha(state),String(FLOW_TTL))))throw new YtError(401,'Yönetici oturumu gerekli.');
+    if(browserHandoff){
+     const ticket=randomBytes(32).toString('hex');await redis('SET',launchKey(ticket),seal(cfg.secret,sha(ticket),{owner,state,nonce,verifier,expiresAt}),'EX',FLOW_TTL);
+     return send(res,200,{launchUrl:cfg.origin+'/cast-youtube-connect.html#ticket='+ticket});
+    }
     flowCookie(res,nonce,FLOW_TTL);
-    const url=new URL(AUTH);for(const [k,v] of Object.entries({client_id:cfg.client,redirect_uri:cfg.redirect,response_type:'code',scope:SCOPE,state,access_type:'offline',prompt:'consent select_account',include_granted_scopes:'false',code_challenge:challenge(verifier),code_challenge_method:'S256'}))url.searchParams.set(k,v);
-    return send(res,200,{authorizationUrl:url.href})
+    return send(res,200,{authorizationUrl:authorizationURL(cfg,state,verifier)})
    }
    if(action.startsWith('dash'))return send(res,200,await handleDash(owner,cfg,action,req.body||{}));
    await rate(owner,action,action==='key'?10:30,60);
