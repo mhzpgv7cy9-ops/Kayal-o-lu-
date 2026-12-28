@@ -153,3 +153,12 @@ test('remote bounded commands acknowledge actual camera state; consent revocatio
 test('configured TURN credentials passed to peer only after pairing and explicit camera start, default fallback remains',async()=>{const credentials=[{urls:['turns:turn.cloudflare.com:443?transport=tcp'],username:'ephemeral',credential:'ephemeral-secret'}];let issued=0;const api=async(action,b)=>action==='castPeerOffer'?{peer:b.peer}:action==='castPeerCamera'?{peer:b.peer,answer:'',directorSeen:0}:{ok:true};const pc=createCastPeer({api,PeerConnection:FakePeer,MediaStreamClass:FakeStream,slot:2,pollMs:100,getIceServers:async v=>{issued++;assert.deepEqual(v,{room,slot:2,role:'camera'});return {enabled:true,iceServers:credentials}}});assert.equal(issued,0);await pc.startCamera(room,new FakeStream([new FakeTrack()]));assert.equal(issued,1);assert.deepEqual(FakePeer.connections.at(-1).config.iceServers,credentials);await pc.stop();const fallback=createCastPeer({api,PeerConnection:FakePeer,MediaStreamClass:FakeStream,pollMs:100,iceServers:[{urls:'stun:stun.l.google.com:19302'}],getIceServers:async()=>{throw Error('not configured')}});await fallback.startCamera(room,new FakeStream([new FakeTrack()]));assert.deepEqual(FakePeer.connections.at(-1).config.iceServers,[{urls:'stun:stun.l.google.com:19302'}]);await fallback.stop()});
 
  test('video transfer bitrate follows actual negotiated hardware resolution and FPS',()=>{const t=(width,height,frameRate)=>({getSettings:()=>({width,height,frameRate})});assert.equal(castCameraBitrate(t(1920,1080,60)),5000000);assert.equal(castCameraBitrate(t(1920,1080,30)),3000000);assert.equal(castCameraBitrate(t(1280,720,30)),1500000);assert.equal(castCameraBitrate(t(640,480,30)),800000);});
+
+test('older browser can negotiate standard video when sendEncodings is rejected',async()=>{
+ class LegacyPeer extends FakePeer {
+  addTransceiver(track,opts){if(opts.sendEncodings)throw new TypeError('Unsupported encoding options');return super.addTransceiver(track,opts)}
+ }
+ let offered=false;const track=new FakeTrack(),client=createCastPeer({PeerConnection:LegacyPeer,MediaStreamClass:FakeStream,api:async(action,body)=>{if(action==='castPeerOffer'){offered=true;return {peer:body.peer}}if(action==='castPeerCamera')return {peer:body.peer,answer:SDPAnswer};return {ok:true}},iceServers:[],pollMs:10});
+ const SDPAnswer='v=0\r\na=candidate:mock\r\na=recvonly\r\n';
+ try{assert.equal(await client.startCamera(room,new FakeStream([track])),true);assert.equal(offered,true);assert.equal(track.stopCalled,false)}finally{await client.stop()}
+});

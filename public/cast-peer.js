@@ -128,7 +128,8 @@ export function createCastPeer({api=castPeerApi,onStatus=()=>{},onStream=()=>{},
   try{
    const connection=await newPC(g);if(!connection||!alive(g))return false;pc=connection;track=sourceTrack;ended=()=>void failCamera(g,'Telefon kamerası kapatıldı.');track.addEventListener?.('ended',ended,{once:true});
    const encoding=permissions.previewOnly?{maxBitrate:600000,scaleResolutionDownBy:2,maxFramerate:15}:{maxBitrate:castCameraBitrate(track)};
-   pc.addTransceiver(track,{direction:'sendonly',sendEncodings:[encoding]});
+   try{pc.addTransceiver(track,{direction:'sendonly',sendEncodings:[encoding]})}
+   catch(e){if(pc.getTransceivers?.().some(t=>t.sender?.track===track))throw e;const tr=pc.addTransceiver(track,{direction:'sendonly'});try{const params=tr.sender.getParameters();if(params.encodings?.length){Object.assign(params.encodings[0],encoding);await tr.sender.setParameters(params)}}catch{/* older Safari can still negotiate standard video */}}
    const audio=audioEnabled?source.getAudioTracks?.().find(t=>t.readyState==='live'):null;
    if(audio)pc.addTransceiver(audio,{direction:'sendonly'});
    if(typeof pc.createDataChannel==='function')bindChannel(pc.createDataChannel('cast-control',{ordered:true}),g);
@@ -200,7 +201,7 @@ export function createCastPeer({api=castPeerApi,onStatus=()=>{},onStream=()=>{},
 export const CAST_CAMERA_SLOTS=4;
 export function createCastMultiPeer(options={}){
  const {onStatus=()=>{},onStream=()=>{},onDeviceState=()=>{},...rest}=options;
- const peers=Array.from({length:CAST_CAMERA_SLOTS},(_,n)=>createCastPeer({...rest,slot:n+1,idlePollMs:rest.idlePollMs??12000,onStatus:(m,k)=>onStatus(m,k,n+1),onStream:s=>onStream(s,n+1),onDeviceState:(s,a)=>onDeviceState(s,a,n+1)}));
+ const peers=Array.from({length:CAST_CAMERA_SLOTS},(_,n)=>createCastPeer({...rest,slot:n+1,idlePollMs:rest.idlePollMs??6000,onStatus:(m,k)=>onStatus(m,k,n+1),onStream:s=>onStream(s,n+1),onDeviceState:(s,a)=>onDeviceState(s,a,n+1)}));
  let role='',generation=0;
  async function stop(){const stopped=++generation;role='';await Promise.all(peers.map(p=>p.stop()));return stopped;}
  async function startDirector(room){const stopped=await stop();if(stopped!==generation)return false;const g=++generation;role='director';const results=await Promise.all(peers.map(p=>p.startDirector(room)));if(g!==generation)return false;return results.every(Boolean)}
