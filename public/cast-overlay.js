@@ -73,13 +73,13 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
   if(signature===lastLineup)return;lastLineup=signature;holder.replaceChildren();
   for(const column of columns){const card=document.createElement('article'),header=document.createElement('header'),img=document.createElement('img'),name=document.createElement('span');card.className='lineup-card';img.alt='';name.textContent=column.team||'Kadro';
    setImage(img,teamCrestURL(column.team,state[column.side+'Crest'],location.origin),crestFor(column.team));header.append(img,name);card.append(header);
-   if(column.players.length){const list=document.createElement('ol');for(const player of column.players){const li=document.createElement('li');li.textContent=player;list.append(li)}card.append(list)}
+   if(column.players.length){const list=document.createElement('ol');for(const player of column.players){const li=document.createElement('li');li.textContent=player;list.append(li)}card.append(list);if(column.players.length<11){const p=document.createElement('p');p.textContent=column.players.length+'/11 · EKSİK KADRO';card.append(p)}}
    else{const p=document.createElement('p');p.textContent='Kadro henüz girilmedi';card.append(p)}holder.append(card);
   }
  }
  function paintRemote(){
   const v=remoteDisplay(state,Date.now(),lostAt);if(!v){hideAll();return}
-  const m=state.match,scene=outputScene(state.scene),sponsorURL=sponsorOnly(state,location.origin),titles={ready:'BİRAZDAN',lineup:'İLK 11',half:'DEVRE ARASI',end:'MAÇ SONU'};
+  const m=state.match,scene=outputScene(state.scene),sponsorURL=sponsorOnly(state,location.origin),titles={ready:'BİRAZDAN',lineup:lineupColumns(m).every(c=>c.players.length===11)?'İLK 11':'KADRO BİLGİSİ',half:'DEVRE ARASI',end:'MAÇ SONU'};
   $('scene').hidden=!titles[scene];$('sceneTitle').textContent=titles[scene]||'';$('sceneTeams').textContent=m?m.home+' – '+m.away:'';
   renderLineup(m,state,scene);
   paintScore(v,m,state.homeColor,state.awayColor,v.stale,state.homeCrest,state.awayCrest);$('points').style.backgroundColor=state.graphic==='light'?'#f5f5f5':'#3d174f';$('points').style.color=state.graphic==='light'?'#222':'#fff';$('score').hidden=!state.score||!m;

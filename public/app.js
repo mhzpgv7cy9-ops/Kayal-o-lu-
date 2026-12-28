@@ -1,6 +1,6 @@
 import {youtubeVideoID} from './cast-tools.js?v=162';
 import {readEsamePhoto,readKnownRosterPhoto,normalizeKnownEsame} from './cast-lineup-ocr.js?v=175';
-import {broadcastStudioView} from './broadcast-studio.js?v=175';
+import {broadcastStudioView} from './broadcast-studio.js?v=176';
 import {loadPhotoSource,editPhoto,encodeEditedPhoto,photoDisplayFit} from './photo-editor.js';
 import {createInstallTracker,installConsentCard,installStatsView} from './install-stats.js?v=162';
 const installTracker=createInstallTracker();
