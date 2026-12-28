@@ -39,13 +39,13 @@ test('important match actions preserve pre-event and post-event camera images fo
  let at=30000;const archive=new EventReplayArchive({now:()=>at,wallNow:()=>1234});
  const prior=Array.from({length:301},(_,i)=>realFrame(i*100));
  assert.ok(IMPORTANT_CAST_EVENTS.has('goal')&&IMPORTANT_CAST_EVENTS.has('save')&&IMPORTANT_CAST_EVENTS.has('red'));
- assert.ok(!IMPORTANT_CAST_EVENTS.has('throwIn'));
+ for(const id of ['shotOff','offside','foul','save','throwIn','substitution'])assert.ok(IMPORTANT_CAST_EVENTS.has(id));
  assert.ok(archive.mark({label:'GOL',match:'Kayalıoğluspor – Rakip',minute:'22:13'},prior));
  assert.equal(archive.clips.length,0);
- for(;at<=40000;at+=100)archive.frame(realFrame(at));
+ for(;at<=45000;at+=100)archive.frame(realFrame(at));
  assert.equal(archive.pending.length,0);assert.equal(archive.clips.length,1);
- const clip=archive.clips[0];assert.equal(clip.label,'GOL');assert.equal(clip.frames[0].at,0);assert.equal(clip.eventMs,20000);assert.equal(clip.durationMs,30000);assert.ok(clip.frames.length<=151);assert.ok(clip.frames.at(-1).at>=29800);
- const restored=new EventReplayArchive();restored.restore([clip]);assert.equal(restored.clips[0].durationMs,30000);assert.equal(restored.remove(clip.id),true);assert.equal(restored.clips.length,0);
+ const clip=archive.clips[0];assert.equal(clip.label,'GOL');assert.equal(clip.frames[0].at,0);assert.equal(clip.eventMs,30000);assert.equal(clip.durationMs,45000);assert.ok(clip.frames.length<=451);assert.ok(clip.frames.at(-1).at>=44900);
+ const restored=new EventReplayArchive();restored.restore([clip]);assert.equal(restored.clips[0].durationMs,45000);assert.equal(restored.remove(clip.id),true);assert.equal(restored.clips.length,0);
 });
 test('loss of live video truncates an incident honestly; no initial frames means no saved clip',()=>{
  let at=1000;const archive=new EventReplayArchive({now:()=>at,wallNow:()=>1234});
@@ -64,4 +64,18 @@ test('goal clips survive later unprioritized shots and cards until goal capacity
  const mark=(label,priority=false)=>{at+=10000;archive.mark({label,priority},[at-1000,at-800,at-600,at-400,at-200,at].map(t=>realFrame(t)));archive.finishAll()};
  mark('GOL',true);for(let i=0;i<5;i++)mark('ŞUT '+i);assert.ok(archive.clips.some(c=>c.label==='GOL'));assert.ok(archive.clips.some(c=>c.label==='ŞUT 4'));
  mark('GOL 2',true);assert.ok(archive.clips.every(c=>c.priority));mark('GOL 3',true);assert.equal(archive.clips[0].label,'GOL 3');assert.equal(archive.clips[1].label,'GOL 2');
+});
+
+test('a pending event can be replayed immediately and still records the entire next 15 seconds',()=>{
+ let at=30000;const archive=new EventReplayArchive({now:()=>at,wallNow:()=>1234});
+ const id=archive.mark({label:'FAUL'},Array.from({length:301},(_,i)=>realFrame(i*100)));assert.ok(id);
+ const first=archive.playable(id);assert.equal(first.durationMs,30100);assert.equal(first.eventMs,30000);
+ for(at=30100;at<=45000;at+=100)archive.frame(realFrame(at));
+ assert.equal(archive.playable(id).durationMs,45000);assert.equal(first.frames.length,301);assert.equal(archive.pending.length,0);
+});
+test('large event clip thins intermediate frames and preserves 30+15 second endpoints',()=>{
+ let at=30000;const archive=new EventReplayArchive({now:()=>at,maxBytes:1000000,clipBytes:10000});
+ const id=archive.mark({label:'ŞUT'},Array.from({length:301},(_,i)=>realFrame(i*100,500)));
+ for(at=30100;at<=45000;at+=100)archive.frame(realFrame(at,500));
+ const clip=archive.playable(id);assert.equal(clip.frames[0].at,0);assert.equal(clip.eventMs,30000);assert.equal(clip.durationMs,45000);assert.ok(clip.bytes<=10000);
 });
