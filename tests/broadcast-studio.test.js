@@ -2,7 +2,7 @@ import test from 'node:test';import assert from 'node:assert/strict';import {rea
 test('score only reflects actual match; null is not a fabricated zero',()=>{assert.equal(broadcastScore({home:'Karabulut',away:'Kayalıoğlu',status:'scheduled',homeScore:null,awayScore:null}).score,'–  :  –');assert.equal(broadcastScore({home:'A',away:'B',status:'live',homeScore:1,awayScore:0,minute:'75'}).score,'1  :  0');assert.equal(broadcastScore({status:'finished'}).time,'MAÇ SONU')});
 test('camera requested only with device-appropriate 720p/1080p and tracks stop',()=>{assert.equal(localCameraConstraints().video.width.ideal,1280);assert.equal(localCameraConstraints('1080').video.width.ideal,1920);let stopped=0;stopMedia({getTracks:()=>[{stop(){stopped++}},{stop(){stopped++}}]});assert.equal(stopped,2)});
 test('video canvas draws score and test indicator; no fake stream or invented lineup',()=>{const outputs=[];const ctx={save(){},restore(){},scale(){},fillRect(){},fillText(v){outputs.push(v)},drawImage(){}};drawBroadcastFrame({width:1280,height:720,getContext:()=>ctx},{scene:'lineup',match:{home:'A',away:'B',status:'scheduled'}});assert.ok(outputs.includes('DENEME • YAYIN YOK'));assert.ok(outputs.includes('Onaylı ilk 11 henüz girilmedi'));assert.ok(outputs.includes('–  :  –'))});
-test('UI is admin gated and local camera; shell caches studio, microphone permission same origin only',()=>{const get=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');assert.match(get('public/app.js'),/if\(editGroup==='broadcast'\).*broadcastStudioView/);assert.match(get('public/sw.js'),/broadcast-studio\.js\?v=187/);assert.match(get('vercel.json'),/microphone=\(self\)/);assert.doesNotMatch(get('public/broadcast-studio.js'),/MediaRecorder|RTMPConnection/)});
+test('UI is admin gated and local camera; shell caches studio, microphone permission same origin only',()=>{const get=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');assert.match(get('public/app.js'),/if\(editGroup==='broadcast'\).*broadcastStudioView/);assert.match(get('public/sw.js'),/broadcast-studio\.js\?v=188/);assert.match(get('vercel.json'),/microphone=\(self\)/);assert.doesNotMatch(get('public/broadcast-studio.js'),/MediaRecorder|RTMPConnection/)});
 test('only mobile studio auto-opens in landscape, portrait-lock fallback and manual exit persist',async()=>{
  const {studioLayout}=await import('../public/broadcast-studio.js');
  let state=studioLayout({}, {type:'enter',phone:true,landscape:false});
@@ -21,7 +21,7 @@ test('full live workspace retains all controls; portrait preference and orientat
  assert.match(css,/env\(safe-area-inset-right/);assert.match(js,/orientation: landscape/);
  assert.match(css,/broadcast-fullscreen>\.broadcast-settings-panel\{[^}]*display:grid/);
  assert.doesNotMatch(css,/broadcast-fullscreen>\.broadcast-settings-panel\{[^}]*display:none/);
- assert.match(js,/monitor\.append\(canvas,cameraSwitch,directorDevicePanel,replayDock,cameraActions,cameraDevicePanel,zoomDock,sceneBar,quickTools,monitorStatus\)/);
+ assert.match(js,/monitor\.append\(previewFrame,cameraSwitch,directorDevicePanel,replayDock,cameraActions,cameraDevicePanel,zoomDock,sceneBar,quickTools,monitorStatus\)/);
  assert.match(js,/panel\.append\(board/);
  assert.match(js,/screenOrientation\.lock\('landscape'\)/);
  assert.match(js,/active=false;releaseOrientation\(\);closeCamera\(\)/);
@@ -126,4 +126,18 @@ test('halftime sponsor is centered over camera, bounded away from score and TV; 
   if(mark){assert.equal(mark[2]+mark[4]/2,center?640:1149);if(center){assert.equal(Math.round(mark[4]),390);assert.ok(mark[3]+mark[5]<490)}}
   assert.equal(calls.some(x=>x[0]==='text'&&x[1]==='YAYIN SPONSORUMUZ'),center);
  }
+});
+
+test('preview sizing is local CSS only; same program canvas remains connected and full mode is reversible',()=>{
+ const js=readFileSync(new URL('../public/broadcast-studio.js',import.meta.url),'utf8'),css=readFileSync(new URL('../public/broadcast-studio.css',import.meta.url),'utf8');
+ assert.match(js,/previewPicture\.append\(canvas\)/);assert.match(js,/previewSizes=\[65,85,100\]/);assert.match(js,/if\(previewFull\)\{e.preventDefault\(\);setPreviewFull\(false\)/);
+ const sizing=js.slice(js.indexOf('function setPreviewSize'),js.indexOf("previewControls.setAttribute('aria-label'"));
+ assert.doesNotMatch(sizing,/canvas\.(width|height)|stopMedia|closeCamera|captureStream|yt\.|applyConstraints/);
+ assert.match(css,/cast-preview-stage\.cast-preview-expanded \.broadcast-canvas\{width:100%;height:100%\}/);
+});
+
+test('role changes do not reference the removed sponsor upload button',()=>{
+ const js=readFileSync(new URL('../public/broadcast-studio.js',import.meta.url),'utf8');
+ assert.doesNotMatch(js,/\bsponsorUploadBtn\b/);
+ assert.match(js,/function updateRole\(\).*paintSponsorThumbs\(\);updateBoard\(\)/);
 });
