@@ -1,4 +1,4 @@
-import {createCastYouTubeControl} from './cast-youtube.js?v=198';
+import {createCastYouTubeControl} from './cast-youtube.js?v=199';
 import {createCastZoomControl} from './cast-zoom.js?v=162';
 import {drawCastQr,scanCastQrFrame,castPairingTarget,castPairingPayload} from './cast-qr.js?v=171';
 import {createCastMultiPeer} from './cast-peer.js?v=195';

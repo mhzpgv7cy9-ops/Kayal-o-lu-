@@ -129,7 +129,13 @@ export default async function handler(req,res){
   if(action==='fanMembers'){const cursor=String(req.body?.cursor||'0');if(!/^\d{1,24}$/.test(cursor))return send(400,{error:'Geçersiz sayfa.'});const phase=req.body?.phase==='legacy'?'legacy':'account';const result=await redis('SCAN',cursor,'MATCH',phase==='legacy'?'ks:fan:member:*':'ks:fan:account:*','COUNT',100);const keys=result[1];const rows=keys.length?await redis('MGET',...keys):[];const members=rows.filter(Boolean).map(x=>JSON.parse(x)).filter(m=>m.id).map(m=>({id:m.id,fullName:m.fullName||'',name:m.name||'',joined:m.joined||'',secured:!!m.passwordHash}));return send(200,{members,cursor:String(result[0]),phase})}
   if(action==='orders'){const rows=await redis('LRANGE','ks:store:orders',0,199);return send(200,{orders:rows.map(x=>JSON.parse(x))})}
   if(action==='orderReceipt'){const id=req.body?.id;if(!validOrderRef(id))return send(400,{error:'Geçersiz sipariş.'});const raw=await redis('GET','ks:store:receipt:'+id);if(!raw)return send(404,{error:'Dekont bulunamadı veya saklama süresi doldu.'});return send(200,{receipt:JSON.parse(raw)})}
-  if(action==='logout'){await redis('DEL',tokenKey(t));setCookie(res,'',0);return send(200,{ok:true})}
+  if(action==='logout'){
+   const owner=hash(t),remember=(req.headers.cookie||'').match(/(?:^|;\s*)ks_yt_remember=([a-f0-9]{64})(?:;|$)/)?.[1];
+   // End this admin session first, and remove its associated YouTube credential.
+   await redis('DEL',tokenKey(t),'ks:yt:token:'+owner,'ks:yt:active:'+owner,'ks:yt:result:'+owner);
+   if(remember){const key='ks:yt:remember:'+hash(remember),bound=await redis('GET',key);if(typeof bound==='string'&&/^[a-f0-9]{64}$/.test(bound))await redis('EVAL',"-- ks-yt-forget\nif redis.call('GET',KEYS[1])~=ARGV[1] or (ARGV[1]~=ARGV[2] and redis.call('GET',KEYS[2])) then return 0 end;redis.call('DEL',KEYS[1],KEYS[3],KEYS[4]);return 1",4,key,'kayaliogluspor:session:'+bound,'ks:yt:token:'+bound,'ks:yt:active:'+bound,bound,owner)}
+   res.setHeader('Set-Cookie',['ks_session=; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=0','ks_yt_remember=; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=0']);return send(200,{ok:true})
+  }
   if(action==='uploadAudioPart'){
    const {id,index,total,base64}=req.body||{};if(typeof id!=='string'||!/^[a-f0-9-]{36}$/.test(id)||!Number.isInteger(index)||!Number.isInteger(total)||total<1||total>32||index<0||index>=total||typeof base64!=='string'||base64.length>480000||!/^[A-Za-z0-9+/]+={0,2}$/.test(base64))return send(400,{error:'Geçersiz ses parçası.'});
    const key='kayaliogluspor:audio-part:'+hash(id)+':'+index;await redis('SET',key,base64,'EX',86400);return send(200,{ok:true})

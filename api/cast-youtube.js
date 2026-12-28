@@ -5,7 +5,7 @@ const DASH_TTL=6*3600,DASH_MAX_BYTES=2900000;
 const AUTH='https://accounts.google.com/o/oauth2/v2/auth';
 const TOKEN='https://oauth2.googleapis.com/token';
 const YT='https://youtube.googleapis.com/youtube/v3/';
-const FLOW_TTL=600, MAX_TOKEN_TTL=3600;
+const FLOW_TTL=600, MAX_TOKEN_TTL=3600, REMEMBER_TTL=30*86400;
 const ID=/^[A-Za-z0-9_-]{1,128}$/, HEX=/^[a-f0-9]{64}$/;
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const challenge=x=>createHash('sha256').update(x).digest('base64url');
@@ -15,8 +15,10 @@ const launchKey=ticket=>'ks:yt:launch:'+sha(ticket);
 const activeKey=owner=>'ks:yt:active:'+owner;
 const tokenKey=owner=>'ks:yt:token:'+owner;
 const resultKey=owner=>'ks:yt:result:'+owner;
+const rememberKey=value=>'ks:yt:remember:'+sha(value);
 const constantEqual=(a,b)=>typeof a==='string'&&typeof b==='string'&&a.length===b.length&&timingSafeEqual(Buffer.from(a),Buffer.from(b));
 const cookie=(req,name)=>String(req.headers?.cookie||'').match(new RegExp('(?:^|;\\s*)'+name+'=([a-f0-9]{64})(?:;|$)'))?.[1]||'';
+const rememberCookie=(res,value,max)=>res.setHeader('Set-Cookie','ks_yt_remember='+value+'; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age='+max);
 const flowCookie=(res,value,max)=>res.setHeader('Set-Cookie','ks_youtube_flow='+value+'; Path=/api/cast-youtube; HttpOnly; Secure; SameSite=Lax; Max-Age='+max);
 const text=x=>typeof x==='string'?x.replace(/[\u0000-\u001f\u007f]/g,'').slice(0,160):'';
 class YtError extends Error{constructor(status,message,diagnostic=''){super(message);this.status=status;this.diagnostic=diagnostic}}
@@ -180,6 +182,25 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
  }
  async function rate(owner,action,max,ttl){const n=Number(await redis('EVAL',RATE,1,'ks:yt:rate:'+owner+':'+action,String(ttl)));if(n>max)throw new YtError(429,'Çok fazla istek. Biraz bekleyip yeniden deneyin.')}
  async function requireAdmin(req){const owner=adminOwner(req);if(!owner||!await redis('GET',sessionKey(owner)))throw new YtError(401,'Yönetici oturumu gerekli.');return owner}
+ // This cookie is not an admin credential. It only recovers an encrypted
+ // YouTube grant in the same browser after a fresh authenticated admin login.
+ // A live session belonging to another owner is never moved.
+ async function restoreRemembered(req,owner,cfg){
+  const value=cookie(req,'ks_yt_remember');if(!value||await redis('GET',tokenKey(owner)))return;
+  const key=rememberKey(value),old=await redis('GET',key);
+  if(typeof old!=='string'||!HEX.test(old)||old===owner||await redis('GET',sessionKey(old)))return;
+  const raw=await redis('GET',tokenKey(old)),record=unseal(cfg.secret,old,raw);
+  if(!record?.refresh||!Array.isArray(record.channels))return;
+  await redis('EVAL',"-- ks-yt-restore\nif redis.call('GET',KEYS[1])~=ARGV[1] or redis.call('GET',KEYS[2]) or not redis.call('GET',KEYS[3]) or redis.call('GET',KEYS[4])~=ARGV[2] or redis.call('GET',KEYS[5]) then return 0 end;redis.call('SET',KEYS[5],ARGV[3],'EX',ARGV[5]);redis.call('SET',KEYS[1],ARGV[4],'EX',ARGV[5]);redis.call('DEL',KEYS[4],KEYS[6]);return 1",6,key,sessionKey(old),sessionKey(owner),tokenKey(old),tokenKey(owner),activeKey(old),old,raw,seal(cfg.secret,owner,record),owner,String(REMEMBER_TTL));
+ }
+ async function remember(req,res,owner,entry){
+  if(!entry?.record.refresh)return;
+  const prior=cookie(req,'ks_yt_remember'),value=prior&&await redis('GET',rememberKey(prior))===owner?prior:randomBytes(32).toString('hex');
+  const key=rememberKey(value);
+  // Existing v198 grants are extended transparently on the first status call.
+  const ok=await redis('EVAL',"-- ks-yt-remember\nif not redis.call('GET',KEYS[1]) or redis.call('GET',KEYS[2])~=ARGV[1] then return 0 end;local bound=redis.call('GET',KEYS[3]);if bound and bound~=ARGV[2] then return 0 end;redis.call('EXPIRE',KEYS[2],ARGV[3]);redis.call('SET',KEYS[3],ARGV[2],'EX',ARGV[3]);return 1",3,sessionKey(owner),tokenKey(owner),key,entry.raw,owner,String(REMEMBER_TTL));
+  if(ok)rememberCookie(res,value,REMEMBER_TTL);
+ }
  async function recordFor(owner,cfg){
   const raw=await redis('GET',tokenKey(owner)),record=unseal(cfg.secret,owner,raw);
   if(!record||typeof record.access!=='string'||!Array.isArray(record.channels))return null;
@@ -189,12 +210,12 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
   if(!await redis('SET',lock,lease,'NX','EX',20))throw new YtError(429,'Google oturumu yenileniyor; yeniden deneyin.');
   try{
    const params=new URLSearchParams({client_id:cfg.client,client_secret:cfg.secret,refresh_token:record.refresh,grant_type:'refresh_token'});
-   const token=await jsonRequest(fetchImpl,TOKEN,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded',Accept:'application/json'},body:params.toString()});
+   let token;try{token=await jsonRequest(fetchImpl,TOKEN,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded',Accept:'application/json'},body:params.toString()})}catch(e){if(e?.diagnostic==='grant_invalid'){await redis('EVAL',"-- ks-yt-expired\nif redis.call('GET',KEYS[1])==ARGV[1] then return redis.call('DEL',KEYS[1]) end;return 0",1,tokenKey(owner),raw);return null}throw e}
    const ttl=Math.min(MAX_TOKEN_TTL,Math.floor(Number(token?.expires_in)));
    if(typeof token?.access_token!=='string'||!token.access_token||token.access_token.length>4096||!Number.isFinite(ttl)||ttl<30)throw new YtError(401,'Google hesabını yeniden bağlayın.');
    const next={...record,access:token.access_token,refresh:typeof token.refresh_token==='string'&&token.refresh_token.length<=4096?token.refresh_token:record.refresh,expiresAt:now()+ttl*1000};
    const encrypted=seal(cfg.secret,owner,next);
-   if(!await redis('EVAL',"-- ks-yt-refresh\nif redis.call('GET',KEYS[1])~=ARGV[1] then return 0 end;redis.call('SET',KEYS[1],ARGV[2],'EX',ARGV[3]);return 1",1,tokenKey(owner),raw,encrypted,String(DASH_TTL)))throw new YtError(401,'YouTube oturumu sona erdi.');
+   if(!await redis('EVAL',"-- ks-yt-refresh\nif redis.call('GET',KEYS[1])~=ARGV[1] or not redis.call('GET',KEYS[2]) then return 0 end;redis.call('SET',KEYS[1],ARGV[2],'EX',ARGV[3]);return 1",2,tokenKey(owner),sessionKey(owner),raw,encrypted,String(REMEMBER_TTL)))throw new YtError(401,'YouTube oturumu sona erdi.');
    return {raw:encrypted,record:next};
   }finally{await unlock(lock,lease)}
 
@@ -356,7 +377,7 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
    if(!channels.length){await fail(owner,stateHash,'channel');return callbackDone(res)}
    const refresh=typeof token?.refresh_token==='string'&&token.refresh_token.length<=4096?token.refresh_token:'';
    stage='storage';const encrypted=seal(cfg.secret,owner,{access,refresh,expiresAt:now()+ttl*1000,channels});
-   const stored=await redis('EVAL',FINISH,4,activeKey(owner),sessionKey(owner),tokenKey(owner),resultKey(owner),stateHash,encrypted,String(refresh?DASH_TTL:ttl));if(!stored)throw Error('storage');
+   const stored=await redis('EVAL',FINISH,4,activeKey(owner),sessionKey(owner),tokenKey(owner),resultKey(owner),stateHash,encrypted,String(refresh?REMEMBER_TTL:ttl));if(!stored)throw Error('storage');
    return callbackDone(res,saved.browserHandoff===true);
   }catch(e){await fail(owner,stateHash,Object.prototype.hasOwnProperty.call(ERRORS,e?.diagnostic)?e.diagnostic:stage)}
   return callbackDone(res)
@@ -381,7 +402,7 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
    const owner=await requireAdmin(req);
    if(action==='disconnect'){
     if(await redis('GET',dashActive(owner)))throw new YtError(409,'Önce açık YouTube yayınını durdurun.');
-    await redis('DEL',tokenKey(owner),activeKey(owner),resultKey(owner));flowCookie(res,'',0);
+    const value=cookie(req,'ks_yt_remember');if(value){const key=rememberKey(value),bound=await redis('GET',key);if(typeof bound==='string'&&HEX.test(bound))await redis('EVAL',"-- ks-yt-forget\nif redis.call('GET',KEYS[1])~=ARGV[1] or (ARGV[1]~=ARGV[2] and redis.call('GET',KEYS[2])) then return 0 end;redis.call('DEL',KEYS[1],KEYS[3],KEYS[4]);return 1",4,key,sessionKey(bound),tokenKey(bound),activeKey(bound),bound,owner)}await redis('DEL',tokenKey(owner),activeKey(owner),resultKey(owner));rememberCookie(res,'',0);
     return send(res,200,{connected:false,configured:!!cfg})
    }
    if(action==='status'){
@@ -389,7 +410,7 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
 
     const id=await redis('GET',dashActive(owner));let activeDash=null;
     if(typeof id==='string'&&HEX.test(id)){try{const r=await dashRecord(owner,cfg,id);activeDash={sessionId:id,broadcastId:r.broadcastId,privacy:r.privacy,status:r.phase}}catch{}}
-    let entry=null;try{entry=await recordFor(owner,cfg)}catch(e){if(!activeDash)throw e}
+    let entry=null;try{await restoreRemembered(req,owner,cfg);entry=await recordFor(owner,cfg);if(entry)await remember(req,res,owner,entry)}catch(e){if(!activeDash)throw e}
     const result=await redis('GET',resultKey(owner));
     return send(res,200,{configured:true,connected:!!entry,channels:entry?.record.channels||[],expiresAt:entry?.record.expiresAt||null,authorizationPending:!!await redis('GET',activeKey(owner)),message:(ERRORS[result]||'')+(result==='client_invalid'?clientFailureDetail(cfg):''),activeDash})
 

@@ -11,7 +11,7 @@ export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=glob
  const root=make(doc,'section','broadcast-operator cast-youtube');
  const title=make(doc,'h3','','YOUTUBE HESABI');
  const status=make(doc,'p','broadcast-status','YouTube bağlantısı kontrol ediliyor…');status.setAttribute('role','status');
- const note=make(doc,'p','broadcast-note','Google hesabını bağla; rejiye bağlı kameralar açık kalabilir. Bağlı kanal ve tüm yayın kontrolleri bu pencerede kalır. Google izin ekranı güvenli ayrı tarayıcı penceresinde açılır; yayın yalnızca başlatma düğmesine bastığında açılır.');
+ const note=make(doc,'p','broadcast-note','Google hesabını bir kez bağla; aynı tarayıcıda bağlantı hatırlanır ve otomatik yenilenir. Bağlantıyı kaldırırsan veya yönetimden çıkış yaparsan yeniden Google izni gerekir. Rejiye bağlı kameralar açık kalabilir. Bağlı kanal ve tüm yayın kontrolleri bu pencerede kalır. Google izin ekranı güvenli ayrı tarayıcı penceresinde açılır; yayın yalnızca başlatma düğmesine bastığında açılır.');
  const help=make(doc,'div','cast-youtube-help');help.hidden=true;
  const setup=make(doc,'p','broadcast-note','Kurulum gerekli: Google Cloud’da YouTube Data API v3 etkinleştirilir, OAuth Web uygulaması oluşturulur ve üretim yönlendirme adresi tanımlanır. Yönetici, OAuth istemci kimliğini ve sırrını Vercel sunucu ayarlarına ekler.');
  function link(label,href){const a=make(doc,'a','outline',label);a.href=href;a.target='_blank';a.rel='noopener noreferrer';return a}
@@ -46,7 +46,7 @@ export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=glob
  function clearSecret(){clearTimeout(clearTimer);clearTimer=null;secret.value='';secret.type='password';secretBox.hidden=true;address.textContent='';address.hidden=true}
  function stopAuthWatch(){clearTimeout(authTimer);authTimer=null;authDeadline=0;authPopup=null}
  function watchAuth(){clearTimeout(authTimer);if(!authDeadline||disposed)return;authTimer=setTimeout(async()=>{if(disposed||!authDeadline)return;if(Date.now()>authDeadline){stopAuthWatch();setStatus('Google izni tamamlanmadıysa bağlantıyı yenile veya yeniden bağlan.');return}if(!busy){const ok=await refresh(false);if(ok&&!authPending){stopAuthWatch();return}}watchAuth()},7000)}
- function updateButtons(){const live=!!direct?.isActive();connect.disabled=busy||!configured||(live&&!direct.canReconnect());reload.disabled=busy||(live&&!direct.canReconnect());disconnect.disabled=busy||!connected||live;keyButton.disabled=busy||!connected||!select.value||live;select.disabled=busy||!connected||live;streamRow.hidden=!connected;help.hidden=configured}
+ function updateButtons(){const live=!!direct?.isActive();connect.disabled=busy||!configured||connected||(live&&!direct.canReconnect());reload.disabled=busy||(live&&!direct.canReconnect());disconnect.disabled=busy||!connected||live;keyButton.disabled=busy||!connected||!select.value||live;select.disabled=busy||!connected||live;streamRow.hidden=!connected;help.hidden=configured}
  function busyState(v){busy=v;root.setAttribute('aria-busy',String(v));updateButtons()}
  async function request(action,body={}){
   const controller=typeof AbortController==='function'?new AbortController():null;const timeout=setTimeout(()=>controller?.abort(),action==='dashPrepare'?70000:action==='dashUpload'?20000:35000);let response;try{response=await fetchImpl('/api/cast-youtube?action='+encodeURIComponent(action),{method:'POST',credentials:'same-origin',cache:'no-store',redirect:'error',keepalive:action==='dashStop',signal:controller?.signal,headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})}catch{throw Error('YouTube sunucusundan yanıt alınamadı.')}finally{clearTimeout(timeout)}
@@ -77,14 +77,14 @@ export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=glob
    channel.textContent=connected?'Bağlı YouTube kanalı: '+channels.map(c=>c.title).join(', '):'';
    if(!configured){resetStreams();setStatus('Google OAuth kurulumu gerekli. Kurulum bağlantıları aşağıda.');return false}
    if(!connected){resetStreams();if(!authPending){authLink.hidden=authCopy.hidden=authAddress.hidden=true;authLink.href='#';stopAuthWatch();setStatus(data.message||'Google hesabınızı bağlayın.')}else if(authLink.hidden)setStatus('Google izin işlemi bekleniyor. Gerekirse yeni bağlantı oluşturun.');return false}
-   if(!authPending){authLink.hidden=authCopy.hidden=authAddress.hidden=true;authLink.href='#';setStatus('YouTube kanalı bağlı.')}else setStatus('Google izin işlemi bekleniyor; geçici bağlantıyı kullanın.');
+   if(!authPending){authLink.hidden=authCopy.hidden=authAddress.hidden=true;authLink.href='#';setStatus('YouTube kanalı bağlı; bağlantı otomatik yenilenir.')}else setStatus('Google izin işlemi bekleniyor; geçici bağlantıyı kullanın.');
    if(force||!wasConnected||!streamLoaded){try{await loadStreams(gen,channels)}catch(e){if(gen===generation&&!disposed){resetStreams();setStatus(e.message||'Kanal bağlı; yayın anahtarları okunamadı.')}}}
    return true
   }catch(e){if(gen===generation&&!disposed){connected=false;direct?.setConnection({connected:false});resetStreams();setStatus(e.message||'YouTube bağlantısı kontrol edilemedi.')}return false}
   finally{if(gen===generation&&!disposed)busyState(false)}
  }
  async function start(){
-  if(busy||!configured||disposed)return;
+  if(busy||!configured||connected||disposed)return;
   if(direct?.isActive()){setStatus('Aktif yayın sırasında Google izin ekranı açılmaz. Kanal bağlantısı bu ekranda korunur.');return}
   clearSecret();authLink.hidden=authCopy.hidden=authAddress.hidden=true;stopAuthWatch();
   // Open synchronously on the user's tap; never replace the camera document.

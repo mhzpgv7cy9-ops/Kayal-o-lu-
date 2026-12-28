@@ -8,21 +8,25 @@ const channel='UC5hDAWoPiNP-qc9fmiwo7CA',foreign='UC'+'d'.repeat(22),scope='http
 const env={GOOGLE_YOUTUBE_CLIENT_ID:'123-abc.apps.googleusercontent.com',GOOGLE_YOUTUBE_CLIENT_SECRET:'GOCSPX-TESTONLY-CREDENTIAL-1234',GOOGLE_YOUTUBE_REDIRECT_URI:origin+'/api/cast-youtube'};
 const token='fake-google-access-token-for-test',streamKey='fake-stream-key-test-only',streamId='stream-owned';
 function mock(){
- let live='ready',streamState='ready',streamHealth='good',privacy='private',bound='',broadcastChannel=channel,missingDashStream=false,clock=1234567890000,failBind=false,tokenError=null,ingestionAddress='http://upload.youtube.com/dash_upload?cid=opaque-secret-id&copy=0&file=',ingestionName='';const data=new Map([['kayaliogluspor:session:'+owner,'1'],['kayaliogluspor:session:'+owner2,'1']]),requests=[];
+ let live='ready',streamState='ready',streamHealth='good',privacy='private',bound='',broadcastChannel=channel,missingDashStream=false,clock=1234567890000,failBind=false,tokenError=null,ingestionAddress='http://upload.youtube.com/dash_upload?cid=opaque-secret-id&copy=0&file=',ingestionName='';const data=new Map([['kayaliogluspor:session:'+owner,'1'],['kayaliogluspor:session:'+owner2,'1']]),requests=[],ttls=new Map();
  async function redis(cmd,...args){
-  if(cmd==='GET')return data.get(args[0])??null;
-  if(cmd==='SET'){if(args.includes('NX')&&data.has(args[0]))return null;data.set(args[0],args[1]);return 'OK'}
-  if(cmd==='DEL'){for(const k of args)data.delete(k);return 1}
+  if(cmd==='GET'){if((ttls.get(args[0])??Infinity)<=clock){data.delete(args[0]);ttls.delete(args[0])}return data.get(args[0])??null;}
+  if(cmd==='SET'){if(args.includes('NX')&&data.has(args[0]))return null;data.set(args[0],args[1]);if(args.includes('EX'))ttls.set(args[0],clock+1000*Number(args[args.indexOf('EX')+1]));return 'OK'}
+  if(cmd==='DEL'){for(const k of args){data.delete(k);ttls.delete(k)}return 1}
   if(cmd==='EVAL'){
    const [script,n,...tail]=args,keys=tail.slice(0,n),argv=tail.slice(n);
    if(script.startsWith('-- ks-yt-rate'))return 1;
-   if(script.startsWith('-- ks-yt-dash-promote'))return data.get(keys[0])===argv[0]?1:0;
+   if(script.startsWith('-- ks-yt-dash-promote')){if(await redis('GET',keys[0])!==argv[0])return 0;await redis('SET',keys[0],argv[0],'EX',argv[1]);return 1}
    if(script.startsWith('-- ks-yt-unlock')){if(data.get(keys[0])!==argv[0])return 0;data.delete(keys[0]);return 1}
-   if(script.startsWith('-- ks-yt-refresh')){if(data.get(keys[0])!==argv[0])return 0;data.set(keys[0],argv[1]);return 1}
+   if(script.startsWith('-- ks-yt-refresh')){if(await redis('GET',keys[0])!==argv[0]||!await redis('GET',keys[1]))return 0;await redis('SET',keys[0],argv[1],'EX',argv[2]);return 1}
+   if(script.startsWith('-- ks-yt-expired')){if(await redis('GET',keys[0])!==argv[0])return 0;return redis('DEL',keys[0])}
+   if(script.startsWith('-- ks-yt-remember')){if(!await redis('GET',keys[0])||await redis('GET',keys[1])!==argv[0])return 0;const bound=await redis('GET',keys[2]);if(bound&&bound!==argv[1])return 0;ttls.set(keys[1],clock+1000*Number(argv[2]));await redis('SET',keys[2],argv[1],'EX',argv[2]);return 1}
+   if(script.startsWith('-- ks-yt-restore')){if(await redis('GET',keys[0])!==argv[0]||await redis('GET',keys[1])||!await redis('GET',keys[2])||await redis('GET',keys[3])!==argv[1]||await redis('GET',keys[4]))return 0;await redis('SET',keys[4],argv[2],'EX',argv[4]);await redis('SET',keys[0],argv[3],'EX',argv[4]);await redis('DEL',keys[3],keys[5]);return 1}
+   if(script.startsWith('-- ks-yt-forget')){if(await redis('GET',keys[0])!==argv[0]||(argv[0]!==argv[1]&&await redis('GET',keys[1])))return 0;await redis('DEL',keys[0],keys[2],keys[3]);return 1}
    if(script.startsWith('-- ks-yt-start')){if(!data.get(keys[0]))return 0;data.set(keys[1],argv[0]);data.set(keys[2],argv[1]);data.delete(keys[3]);return 1}
    if(script.startsWith('-- ks-yt-launch')){if(data.get(keys[0])!==argv[0]||data.get(keys[1])!==argv[1]||!data.get(keys[2])||!data.get(keys[3]))return 0;data.delete(keys[0]);return 1}
    if(script.startsWith('-- ks-yt-consume')){if(data.get(keys[0])!==argv[0]||data.get(keys[1])!==argv[1]||!data.get(keys[2]))return 0;data.delete(keys[0]);return 1}
-   if(script.startsWith('-- ks-yt-finish')){if(data.get(keys[0])!==argv[0]||!data.get(keys[1]))return 0;data.set(keys[2],argv[1]);data.delete(keys[0]);data.delete(keys[3]);return 1}
+   if(script.startsWith('-- ks-yt-finish')){if(data.get(keys[0])!==argv[0]||!data.get(keys[1]))return 0;await redis('SET',keys[2],argv[1],'EX',argv[2]);data.delete(keys[0]);data.delete(keys[3]);return 1}
    if(script.startsWith('-- ks-yt-failure')){if(data.get(keys[0])!==argv[0])return 0;data.delete(keys[0]);data.set(keys[1],argv[1]);return 1}
   }throw Error('Unexpected Redis command '+cmd)
  }
@@ -48,14 +52,14 @@ function mock(){
   return {ok:true,status:200,json:async()=>result}
  }
  const handler=createCastYouTubeHandler({env,redis,fetchImpl,now:()=>clock});
- async function invoke(action,{tokenValue=admin,requestOrigin=origin,method='POST',flowCookie='',query={},body={}}={}){
-  const req={method,query:{...(action?{action}:{}),...query},headers:{host:domain,...(requestOrigin?{origin:requestOrigin}:{}),cookie:[tokenValue?'ks_session='+tokenValue:'',flowCookie].filter(Boolean).join('; ')},body};
+ async function invoke(action,{tokenValue=admin,requestOrigin=origin,method='POST',flowCookie='',rememberCookie='',query={},body={}}={}){
+  const req={method,query:{...(action?{action}:{}),...query},headers:{host:domain,...(requestOrigin?{origin:requestOrigin}:{}),cookie:[tokenValue?'ks_session='+tokenValue:'',flowCookie,rememberCookie].filter(Boolean).join('; ')},body};
   const result={status:0,headers:{},data:null},res={setHeader(k,v){result.headers[k]=v},status(n){result.status=n;return this},json(data){result.data=data;return this},end(){return this}};
   await handler(req,res);return result
  }
  const begin=async()=>{const response=await invoke('start'),url=new URL(response.data.authorizationUrl),flowCookie=response.headers['Set-Cookie'].split(';')[0];return {response,url,state:url.searchParams.get('state'),flowCookie}};
  const finish=async(flow,overrides={})=>invoke('',{method:'GET',tokenValue:'',requestOrigin:'',flowCookie:flow.flowCookie,query:{state:flow.state,code:'authorization-test-code'},...overrides});
- return {data,requests,invoke,begin,finish,redis,fetchImpl,advance:ms=>clock+=ms,setLifecycle:v=>live=v,setBound:v=>bound=v,setBroadcastChannel:v=>broadcastChannel=v,setMissingStream:v=>missingDashStream=v,setHealth:v=>streamHealth=v,failBinding:()=>failBind=true,failToken:v=>tokenError=v,setIngest:(url,name='')=>{ingestionAddress=url;ingestionName=name}}
+ return {data,ttls,requests,invoke,begin,finish,redis,fetchImpl,advance:ms=>clock+=ms,setLifecycle:v=>live=v,setBound:v=>bound=v,setBroadcastChannel:v=>broadcastChannel=v,setMissingStream:v=>missingDashStream=v,setHealth:v=>streamHealth=v,failBinding:()=>failBind=true,failToken:v=>tokenError=v,setIngest:(url,name='')=>{ingestionAddress=url;ingestionName=name}}
 }
 test('OAuth least-scope setup URL and strict origin; callback owner works without Strict cookie',async()=>{
  const m=mock();
@@ -165,3 +169,32 @@ test('one-use browser handoff binds OAuth callback to initiating session without
 });
 test('browser handoff rejects expired tickets, signed-out owner, superseded flow and disconnect',async()=>{for(const cause of ['expired','logout','superseded','disconnect']){const m=mock(),start=await m.invoke('start',{body:{browserHandoff:true}}),ticket=new URLSearchParams(new URL(start.data.launchUrl).hash.slice(1)).get('ticket');if(cause==='expired')m.advance(601000);if(cause==='logout')m.data.delete('kayaliogluspor:session:'+owner);if(cause==='superseded')await m.invoke('start',{body:{browserHandoff:true}});if(cause==='disconnect')await m.invoke('disconnect');assert.equal((await m.invoke('launch',{tokenValue:'',body:{ticket}})).status,410);assert.equal(m.requests.length,0)}});
 test('OAuth connect and result navigation bypass cached home fallback',async()=>{const {readFileSync}=await import('node:fs');const sw=readFileSync(new URL('../public/sw.js',import.meta.url),'utf8'),bridge=readFileSync(new URL('../public/cast-youtube-connect.js',import.meta.url),'utf8');assert.match(sw,/cast-youtube-connect.html','\/cast-youtube-result.html/);assert.match(bridge,/display-mode: standalone/);assert.match(bridge,/action=launch/);assert.match(bridge,/https:\/\/accounts.google.com/);});
+
+test('same browser remembers Google authorization beyond admin expiry without Google consent again',async()=>{
+ const m=mock();await m.finish(await m.begin());
+ const status=await m.invoke('status');assert.equal(status.data.connected,true);
+ const cookie=status.headers['Set-Cookie'];assert.match(cookie,/^ks_yt_remember=[a-f0-9]{64}; Path=\/; HttpOnly; Secure; SameSite=Strict; Max-Age=2592000$/);
+ const rememberCookie=cookie.split(';')[0];
+ assert.equal((await m.invoke('status',{tokenValue:'',rememberCookie})).status,401);
+ assert.equal((await m.invoke('status',{tokenValue:other,rememberCookie})).data.connected,false);
+ m.advance(9*3600000);m.data.delete('kayaliogluspor:session:'+owner);
+ assert.equal((await m.invoke('status',{tokenValue:other})).data.connected,false);
+ const restored=await m.invoke('status',{tokenValue:other,rememberCookie});
+ assert.equal(restored.status,200);assert.equal(restored.data.connected,true);assert.equal(restored.headers['Set-Cookie'].split(';')[0],rememberCookie);
+ assert.equal(m.requests.filter(x=>x.form?.get('grant_type')==='authorization_code').length,1);
+ assert.equal(m.requests.filter(x=>x.form?.get('grant_type')==='refresh_token').length,1);
+ assert.equal(m.data.has('ks:yt:token:'+owner),false);
+ assert.equal((await m.invoke('streams',{tokenValue:other,rememberCookie})).status,200);
+ await m.invoke('disconnect',{tokenValue:other,rememberCookie});
+ assert.equal((await m.invoke('status',{tokenValue:other,rememberCookie})).data.connected,false);
+ assert.equal(m.data.has('ks:yt:token:'+owner2),false);
+});
+test('remembered grant expires after inactivity and revoked refresh does not retry indefinitely',async()=>{
+ const m=mock();await m.finish(await m.begin());const first=await m.invoke('status'),rememberCookie=first.headers['Set-Cookie'].split(';')[0];
+ m.advance(3700000);m.failToken('invalid_grant');
+ assert.equal((await m.invoke('status',{rememberCookie})).data.connected,false);
+ const count=m.requests.length;assert.equal((await m.invoke('status',{rememberCookie})).data.connected,false);assert.equal(m.requests.length,count);
+ const n=mock();await n.finish(await n.begin());const cookie=(await n.invoke('status')).headers['Set-Cookie'].split(';')[0];
+ n.advance(31*86400000);n.data.delete('kayaliogluspor:session:'+owner);
+ assert.equal((await n.invoke('status',{tokenValue:other,rememberCookie:cookie})).data.connected,false);
+});
