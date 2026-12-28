@@ -125,9 +125,9 @@ export function drawBroadcastFrame(canvas,{video,match,logo,sponsor,scene='camer
   // The halftime sponsor acknowledgement is bounded and transparent: the
   // camera and phase score remain visible. Live play keeps the corner logo.
   if(scene==='half'){
-   ctx.fillStyle='rgba(18,21,30,.78)';ctx.fillRect(536,260,208,28);
-   text(ctx,'YAYIN SPONSORUMUZ',640,274,15,'#fff','center',198);
-   contain(ctx,sponsor,490,294,300,132);
+   ctx.fillStyle='rgba(18,21,30,.78)';ctx.fillRect(536,240,208,28);
+   text(ctx,'YAYIN SPONSORUMUZ',640,254,15,'#fff','center',198);
+   contain(ctx,sponsor,445,274,390,172);
   }else contain(ctx,sponsor,1050,648,198,64);
  }
  if(goal&&scene==='camera'){
