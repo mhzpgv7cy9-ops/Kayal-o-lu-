@@ -2,10 +2,13 @@
 // director's controls. Audio is routed from the selected, consenting camera,
 // with silence during replay, or when there is no authorised microphone.
 // Media is sent via bounded HTTPS requests; no persistent server process.
+import {createAdaptiveBitrate} from './cast-adaptive.js?v=202';
 const MAX_MEDIA=2_900_000;
 export const DASH_FORMAT=Object.freeze({container:'webm',width:1280,height:720,frameRate:30,codecs:'vp8,opus'});
 export const DASH_PROFILES=Object.freeze({
  '720p30':Object.freeze({...DASH_FORMAT,bitrate:1_200_000}),
+ '720p60':Object.freeze({...DASH_FORMAT,frameRate:60,bitrate:3_000_000}),
+ '1080p30':Object.freeze({...DASH_FORMAT,width:1920,height:1080,bitrate:2_800_000}),
  '1080p60':Object.freeze({...DASH_FORMAT,width:1920,height:1080,frameRate:60,bitrate:5_000_000})
 });
 export function dashProfile(value){return Object.prototype.hasOwnProperty.call(DASH_PROFILES,value)?DASH_PROFILES[value]:DASH_PROFILES['720p30']}
@@ -46,11 +49,11 @@ export function createCastUploadQueue({send,onSegment=()=>{},onWarning=()=>{},on
  function pump(){
   if(closed||failed)return;
   while(running.size<parallel&&waiting.length){
-   const item=waiting.shift();
+   const item=waiting.shift(),sendStarted=now();
    // Long-delayed segments no longer help live viewers. Drop a stale unsent segment
    // instead of failing the entire broadcast; fresh closed GOPs remain decodable.
    if(now()-item.created>20000){dropped++;warn('Aktarım yavaşladı; güncel görüntü korunuyor.');continue}
-   let job;job=Promise.resolve().then(()=>send(item)).then(result=>{if(!closed)onSegment({number:item.number,bytes:item.bytes.length,timestamp:item.timestamp,upstreamStatus:result?.upstreamStatus,dropped,queued:waiting.length})}).catch(e=>{
+   let job;job=Promise.resolve().then(()=>send(item)).then(result=>{if(!closed)onSegment({number:item.number,bytes:item.bytes.length,timestamp:item.timestamp,upstreamStatus:result?.upstreamStatus,dropped,queued:waiting.length,elapsedMs:Math.max(1,now()-sendStarted)})}).catch(e=>{
     if(closed)return;
     if(e?.permanent&&![409,429].includes(e.status)){failed=true;waiting=[];onFatal(e);return}
     dropped++;warn('Aktarım gecikti; yayın yeni görüntülerle devam ediyor.');
@@ -63,11 +66,33 @@ export function createCastUploadQueue({send,onSegment=()=>{},onWarning=()=>{},on
   async close(){closed=true;waiting=[];await Promise.race([Promise.allSettled([...running]),delay(4000)])}
  }
 }
-export async function createCastLiveEncoder({doc=globalThis.document,media,audio,profile=dashProfile('720p30'),getCanvas,getAudioTrack,getAudioGain,upload,onSegment=()=>{},onWarning=()=>{},onError=()=>{},now=Date.now}){
+// A native encoder can change target bitrate without replacing the muxer,
+// manifest, audio clock, or YouTube session. Only used in Automatic mode.
+export function makeAdaptiveVideo({media,profile,target,now=()=>performance.now(),onPacket=()=>{},onError=()=>{}}){
+ const source=new media.EncodedVideoPacketSource('vp8'),config={codec:'vp8',width:profile.width,height:profile.height,framerate:profile.frameRate,bitrate:profile.bitrate,bitrateMode:'variable',latencyMode:'realtime',hardwareAcceleration:'no-preference'};
+ let desired=config.bitrate,applied=config.bitrate,pending=0,chain=Promise.resolve(),startedAt=null,nextKey=0,lastTimestamp=-1,closed=false,metadataSent=false,forced=true;
+ const encoder=new VideoEncoder({output:(chunk,meta)=>{if(closed)return;try{onPacket();const packet=media.EncodedPacket.fromEncodedChunk(chunk);const first=metadataSent?undefined:meta?.decoderConfig?meta:{decoderConfig:{codec:'vp8',codedWidth:profile.width,codedHeight:profile.height}};metadataSent=true;pending++;chain=chain.then(()=>source.add(packet,first)).catch(onError).finally(()=>{pending--})}catch(e){onError(e)}},error:onError});
+ encoder.configure(config);
+ function timestampAt(t){return Math.round(Math.floor((t-(startedAt??t))*profile.frameRate/1000+.02)*1000000/profile.frameRate)}
+ function ready(){return !closed&&encoder.state==='configured'&&encoder.encodeQueueSize<5&&pending<10&&timestampAt(now())>lastTimestamp}
+ function submit(frameSource=target){
+  if(!ready())return false;
+  const t=now();if(startedAt===null)startedAt=t;const timestamp=timestampAt(t);if(timestamp<=lastTimestamp)return false;
+  try{
+   const boundary=timestamp>=nextKey;if(desired!==applied&&encoder.encodeQueueSize===0&&boundary){try{encoder.configure({...config,bitrate:desired});applied=desired;forced=true}catch{desired=applied}}
+   const keyFrame=forced||boundary;if(keyFrame){nextKey=(Math.floor(timestamp/2000000)+1)*2000000;forced=false}
+   const frame=new VideoFrame(frameSource,{timestamp,duration:Math.round(1000000/profile.frameRate)});
+   try{encoder.encode(frame,{keyFrame})}finally{frame.close()}
+   lastTimestamp=timestamp;return true
+  }catch(e){onError(e);return false}
+ }
+ return {source,submit,ready,setBitrate(value){desired=value},get bitrate(){return applied},close(){closed=true;try{encoder.close()}catch{}}};
+}
+export async function createCastLiveEncoder({doc=globalThis.document,media,audio,profile=dashProfile('720p30'),getCanvas,getAudioTrack,getAudioGain,upload,onSegment=()=>{},onWarning=()=>{},onError=()=>{},onAdaptive=()=>{},onFrameStats=()=>{},adaptive=false,initialBitrate=profile.bitrate,now=Date.now}){
  const {width:WIDTH,height:HEIGHT,frameRate:FPS,bitrate:VIDEO_BITRATE}=profile;
  const target=doc.createElement('canvas');target.width=WIDTH;target.height=HEIGHT;
  const ctx=target.getContext('2d',{alpha:false});if(!ctx)throw Error('Yayın görüntüsü hazırlanamadı.');
- const Quality=media.Quality;let stopped=false,failed=false,closed=false,timer=0,videoStream=null,out=null,header=null,init=null,seq=0,lastManifest=0,manifestPromise=null,initialWall=0;
+ const Quality=media.Quality;let adaptiveVideo=null,adaptiveController=null,reportedDrops=0,encodedFrames=0,lastFrameReport=now();const noteFrame=()=>{encodedFrames++};let stopped=false,failed=false,closed=false,timer=0,videoStream=null,out=null,header=null,init=null,seq=0,lastManifest=0,manifestPromise=null,initialWall=0;
  function fail(error){if(failed||stopped)return;failed=true;onError(error instanceof Error?error:Error(String(error)))}
  async function send(body){
   let last;for(let i=0;i<3;i++){if(stopped)throw Object.assign(Error('Yayın durduruldu.'),{permanent:true});try{return await upload(body)}catch(e){last=e;if(e?.permanent||e?.status===429||stopped)throw e;if(i<2)await delay(250*(2**i))}}throw last||Error('YouTube medya aktarımı başarısız.');
@@ -79,7 +104,8 @@ export async function createCastLiveEncoder({doc=globalThis.document,media,audio
   manifestPromise=send({kind:'manifest',initialization:encodeBase64(init),startNumber:start,availabilityStartTime:new Date(initialWall+(start-1)*2000).toISOString()}).then(()=>{lastManifest=now()}).finally(()=>{manifestPromise=null});
   return manifestPromise
  }
- const queue=createCastUploadQueue({now,onSegment,onWarning,onFatal:fail,send:async item=>{
+ if(adaptive)adaptiveController=createAdaptiveBitrate({initial:initialBitrate,maximum:VIDEO_BITRATE,now,onChange:v=>{adaptiveVideo?.setBitrate(v.bitrate);onAdaptive(v)}});
+ const queue=createCastUploadQueue({now,onSegment:s=>{adaptiveController?.sample({...s,dropped:Math.max(0,s.dropped-reportedDrops)});reportedDrops=s.dropped;onSegment(s)},onWarning:w=>{adaptiveController?.warning();onWarning(w)},onFatal:fail,send:async item=>{
   await manifest(item.number);
   const body={kind:'media',number:item.number,base64:encodeBase64(item.bytes)};
   try{return await send(body)}catch(e){if(e?.status!==409)throw e;await manifest(item.number,true);return send(body)}
@@ -87,17 +113,26 @@ export async function createCastLiveEncoder({doc=globalThis.document,media,audio
  const format=new media.WebMOutputFormat({appendOnly:true,minimumClusterDuration:1.8,
   onEbmlHeader(data){header=new Uint8Array(data)},
   onSegmentHeader(data){if(!header){fail(Error('WebM başlığı eksik.'));return}init=joinBytes(header,new Uint8Array(data));if(init.length>75_000)fail(Error('Yayın başlığı izin verilen boyutu aşıyor.'))},
-  onCluster(data,_position,timestamp){if(!init){fail(Error('Yayın başlangıç dosyası eksik.'));return}const bytes=new Uint8Array(data),number=++seq;if(bytes.length>MAX_MEDIA){onWarning({message:'Bir görüntü parçası fazla büyük; güncel görüntüyle devam ediliyor.',dropped:1});return}if(!initialWall)initialWall=now()-Math.round((timestamp||0)*1000)-2000;queue.push({number,bytes,timestamp})}
+  onCluster(data,_position,timestamp){if(!init){fail(Error('Yayın başlangıç dosyası eksik.'));return}const bytes=new Uint8Array(data),number=++seq;if(bytes.length>MAX_MEDIA){adaptiveController?.warning();onWarning({message:'Bir görüntü parçası fazla büyük; güncel görüntüyle devam ediliyor.',dropped:1});return}if(!initialWall)initialWall=now()-Math.round((timestamp||0)*1000)-2000;queue.push({number,bytes,timestamp})}
  });
- function frame(){if(stopped||failed)return;try{const source=getCanvas();if(!source?.width||!source?.height)throw Error('Program görüntüsü yok.');ctx.drawImage(source,0,0,WIDTH,HEIGHT);audio.select(getAudioTrack?.());audio.setGain?.(getAudioGain?.()??1)}catch(e){fail(e)}}
+ function frame(){if(stopped||failed)return;try{
+  audio.select(getAudioTrack?.());audio.setGain?.(getAudioGain?.()??1);
+  const t=now();if(t-lastFrameReport>=5000){onFrameStats({fps:Math.round(encodedFrames*1000/(t-lastFrameReport)),target:FPS});lastFrameReport=t;encodedFrames=0}
+  if(adaptiveVideo&&!adaptiveVideo.ready())return;
+  const source=getCanvas();if(!source?.width||!source?.height)throw Error('Program görüntüsü yok.');
+  if(adaptiveVideo&&source.width===WIDTH&&source.height===HEIGHT)adaptiveVideo.submit(source);
+  else{ctx.drawImage(source,0,0,WIDTH,HEIGHT);adaptiveVideo?.submit()}
+ }catch(e){fail(e)}}
  try{
   await audio.ready();frame();if(failed)throw Error('Program görüntüsü okunamadı.');
-  videoStream=target.captureStream(FPS);const videoTrack=videoStream.getVideoTracks()[0],audioTrack=audio.destination.stream.getAudioTracks()[0];if(!videoTrack||!audioTrack)throw Error('Görüntü veya ses kanalı oluşturulamadı.');
+  const audioTrack=audio.destination.stream.getAudioTracks()[0];if(!audioTrack)throw Error('Ses kanalı oluşturulamadı.');
   out=new media.Output({format,target:new media.NullTarget()});
-  const v=new media.MediaStreamVideoTrackSource(videoTrack,{codec:'vp8',quality:new Quality({bitrate:VIDEO_BITRATE}),keyFrameInterval:2,latencyMode:'realtime',hardwareAcceleration:'no-preference'},{frameRate:FPS});
-  const a=new media.MediaStreamAudioTrackSource(audioTrack,{codec:'opus',quality:new Quality({bitrate:96_000})});
-  v.errorPromise.catch(fail);a.errorPromise.catch(fail);out.addVideoTrack(v,{frameRate:FPS});out.addAudioTrack(a);
-  await out.start();timer=setInterval(frame,1000/FPS);
- }catch(e){stopped=true;clearInterval(timer);try{await out?.cancel()}catch{}videoStream?.getTracks().forEach(t=>t.stop());await audio.close();throw e}
- return {async stop(){if(closed)return;closed=true;stopped=true;clearInterval(timer);try{await out.cancel()}catch{}videoStream.getTracks().forEach(t=>t.stop());await audio.close();await queue.close()},get segments(){return seq}};
+  let v;
+  if(adaptive){adaptiveVideo=makeAdaptiveVideo({media,profile:{...profile,bitrate:initialBitrate},target,onPacket:noteFrame,onError:fail});v=adaptiveVideo.source}
+  else{videoStream=target.captureStream(FPS);const videoTrack=videoStream.getVideoTracks()[0];if(!videoTrack)throw Error('Görüntü kanalı oluşturulamadı.');v=new media.MediaStreamVideoTrackSource(videoTrack,{codec:'vp8',quality:new Quality({bitrate:VIDEO_BITRATE}),keyFrameInterval:2,latencyMode:'realtime',hardwareAcceleration:'no-preference',onEncodedPacket:noteFrame},{frameRate:FPS});v.errorPromise.catch(fail)}
+  const a=new media.MediaStreamAudioTrackSource(audioTrack,{codec:'opus',quality:new Quality({bitrate:96_000})},adaptive?{timestampBase:'zero'}:{});
+  a.errorPromise.catch(fail);out.addVideoTrack(v,{frameRate:FPS});out.addAudioTrack(a);
+  await out.start();frame();timer=setInterval(frame,adaptive?Math.max(8,1000/FPS*.68):1000/FPS);
+ }catch(e){stopped=true;clearInterval(timer);adaptiveVideo?.close();try{await out?.cancel()}catch{}videoStream?.getTracks().forEach(t=>t.stop());await audio.close();throw e}
+ return {async stop(){if(closed)return;closed=true;stopped=true;clearInterval(timer);adaptiveVideo?.close();try{await out.cancel()}catch{}videoStream?.getTracks().forEach(t=>t.stop());await audio.close();await queue.close()},get segments(){return seq}};
 }

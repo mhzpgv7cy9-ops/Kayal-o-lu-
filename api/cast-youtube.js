@@ -2,6 +2,7 @@
 import {randomBytes,createHash,createCipheriv,createDecipheriv,hkdfSync,timingSafeEqual} from 'node:crypto';
 const SCOPE='https://www.googleapis.com/auth/youtube.force-ssl';
 const DASH_TTL=6*3600,DASH_MAX_BYTES=2900000;
+const DASH_BITRATES=Object.freeze({'720-30':1200000,'720-60':3000000,'1080-30':2800000,'1080-60':5000000});
 const AUTH='https://accounts.google.com/o/oauth2/v2/auth';
 const TOKEN='https://oauth2.googleapis.com/token';
 const YT='https://youtube.googleapis.com/youtube/v3/';
@@ -165,7 +166,7 @@ function dashManifest(r,b,stamp){
  const relative=x=>{const u=new URL(x);return (u.pathname+u.search).replace(/&/g,'&amp;').replace(/"/g,'&quot;')};
  const initURL=dashURL(r.base,'init.'+r.ext),mediaURL=dashURL(r.base,'mediaPLACEHOLDER.'+r.ext).replace('PLACEHOLDER','$Number$');
  const initValue=b.initialization==null?relative(initURL):'data:video/'+r.ext+';base64,'+dashPayload(b.initialization,75000).toString('base64');
- return Buffer.from('<?xml version="1.0" encoding="UTF-8"?><MPD xmlns="urn:mpeg:dash:schema:mpd:2011" type="dynamic" profiles="urn:mpeg:dash:profile:isoff-live:2011" minimumUpdatePeriod="PT30S" minBufferTime="PT12S" availabilityStartTime="'+time.toISOString()+'"><Period start="PT0S" id="1"><AdaptationSet mimeType="video/'+r.ext+'" codecs="'+r.codecs+'"><ContentComponent contentType="video" id="1"/><ContentComponent contentType="audio" id="2"/><SegmentTemplate timescale="1000" duration="2000" startNumber="'+start+'" initialization="'+initValue+'" media="'+relative(mediaURL)+'"/><Representation id="1" width="'+r.width+'" height="'+r.height+'" bandwidth="'+(r.frameRate===60?5100000:1300000)+'" frameRate="'+r.frameRate+'"><SubRepresentation contentComponent="1"/><SubRepresentation contentComponent="2"/></Representation></AdaptationSet></Period></MPD>');
+ return Buffer.from('<?xml version="1.0" encoding="UTF-8"?><MPD xmlns="urn:mpeg:dash:schema:mpd:2011" type="dynamic" profiles="urn:mpeg:dash:profile:isoff-live:2011" minimumUpdatePeriod="PT30S" minBufferTime="PT12S" availabilityStartTime="'+time.toISOString()+'"><Period start="PT0S" id="1"><AdaptationSet mimeType="video/'+r.ext+'" codecs="'+r.codecs+'"><ContentComponent contentType="video" id="1"/><ContentComponent contentType="audio" id="2"/><SegmentTemplate timescale="1000" duration="2000" startNumber="'+start+'" initialization="'+initValue+'" media="'+relative(mediaURL)+'"/><Representation id="1" width="'+r.width+'" height="'+r.height+'" bandwidth="'+((DASH_BITRATES[r.height+'-'+r.frameRate]||1200000)+100000)+'" frameRate="'+r.frameRate+'"><SubRepresentation contentComponent="1"/><SubRepresentation contentComponent="2"/></Representation></AdaptationSet></Period></MPD>');
 }
 function ytPost(fetchImpl,access,resource,params,body){
  const u=new URL(resource,YT);for(const [k,v] of Object.entries(params))u.searchParams.set(k,v);
@@ -274,7 +275,7 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
    await rate(owner,action,10,3600);
    const e=await recordFor(owner,cfg);if(!e?.record.refresh)throw new YtError(401,'Uzun yayın için Google hesabını yeniden bağlayın ve çevrimdışı erişime izin verin.');
    const {record}=e,channelId=b.channelId,privacy=b.privacy??'private',ext=b.container??'webm',title=text(b.title),width=b.width??1280,height=b.height??720,frameRate=b.frameRate??30,codecs=b.codecs??'vp8,opus';
-   if(b.confirm!==true||channelId!=='UC5hDAWoPiNP-qc9fmiwo7CA'||!record.channels.some(c=>c.id===channelId)||!['private','unlisted','public'].includes(privacy)||!title||!['webm','mp4'].includes(ext)||!((width===1280&&height===720&&frameRate===30)||(width===1920&&height===1080&&frameRate===60))||!(ext==='webm'?/^(?:vp8|vp9|vp09[.0-9]+),opus$/:/^avc1\.[0-9a-fA-F]{6},mp4a\.40\.2$/).test(codecs))throw new YtError(400,'Kanal, yayın başlığı, görünürlük, codec ve açık onay gerekli.');
+   if(b.confirm!==true||channelId!=='UC5hDAWoPiNP-qc9fmiwo7CA'||!record.channels.some(c=>c.id===channelId)||!['private','unlisted','public'].includes(privacy)||!title||!['webm','mp4'].includes(ext)||!(((width===1280&&height===720)||(width===1920&&height===1080))&&[30,60].includes(frameRate))||!(ext==='webm'?/^(?:vp8|vp9|vp09[.0-9]+),opus$/:/^avc1\.[0-9a-fA-F]{6},mp4a\.40\.2$/).test(codecs))throw new YtError(400,'Kanal, yayın başlığı, görünürlük, codec ve açık onay gerekli.');
    const id=randomBytes(32).toString('hex'),createdAt=now();
    if(!await redis('SET',dashActive(owner),id,'NX','EX',120))throw new YtError(409,'Bu oturumda başka bir yayın açık. Önce durdurun.');
    let madeBroadcast='',madeStream='';
@@ -387,7 +388,7 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
   try{
    if(req.method==='GET'&&(!action||action==='callback'))return await callback(req,res,cfg);
    if(req.method!=='POST'||!sameOrigin(req,cfg))return send(res,403,{error:'Geçersiz kaynak.'});
-   if(!['status','start','launch','streams','key','disconnect','dashPrepare','dashUpload','dashStatus','dashStart','dashStop'].includes(action))return send(res,404,{error:'İşlem bulunamadı.'});
+   if(!['status','start','launch','streams','key','disconnect','dashProbe','dashPrepare','dashUpload','dashStatus','dashStart','dashStop'].includes(action))return send(res,404,{error:'İşlem bulunamadı.'});
    // One-use browser handoff: the initiating admin is verified at start. The fresh
    // browser redeems only a high-entropy ticket, tied atomically to that still-valid session and flow.
    if(action==='launch'){
@@ -400,6 +401,7 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
     return send(res,200,{authorizationUrl:authorizationURL(cfg,saved.state,saved.verifier)});
    }
    const owner=await requireAdmin(req);
+   if(action==='dashProbe'){await rate(owner,action,8,60);const data=dashPayload(req.body?.base64,384*1024);return send(res,200,{bytes:data.length})}
    if(action==='disconnect'){
     if(await redis('GET',dashActive(owner)))throw new YtError(409,'Önce açık YouTube yayınını durdurun.');
     const value=cookie(req,'ks_yt_remember');if(value){const key=rememberKey(value),bound=await redis('GET',key);if(typeof bound==='string'&&HEX.test(bound))await redis('EVAL',"-- ks-yt-forget\nif redis.call('GET',KEYS[1])~=ARGV[1] or (ARGV[1]~=ARGV[2] and redis.call('GET',KEYS[2])) then return 0 end;redis.call('DEL',KEYS[1],KEYS[3],KEYS[4]);return 1",4,key,sessionKey(bound),tokenKey(bound),activeKey(bound),bound,owner)}await redis('DEL',tokenKey(owner),activeKey(owner),resultKey(owner));rememberCookie(res,'',0);
