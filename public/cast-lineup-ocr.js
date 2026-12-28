@@ -25,6 +25,39 @@ export function bestEsameResult(results,kind='first'){
  const score=x=>(kind==='first'?(x.rows.length===11?1000:Math.min(11,x.rows.length)*50-Math.max(0,x.rows.length-11)*20):x.rows.length*50)+x.confidence;
  ranked.sort((a,b)=>score(b)-score(a));return ranked[0]?.rows||[];
 }
+// Prefer explicit printed starters/substitutes headings. Never promote a clearly
+// marked substitute into a missing starter row. An unmarked sequential list is a preview only.
+export function partitionEsameText(raw){
+ const field=[],bench=[];let section='field',foundBench=false,foundField=false;
+ const norm=s=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/\p{Diacritic}/gu,'').replace(/ı/g,'i');
+ for(const line of String(raw||'').split(/\r?\n/)){
+  const key=norm(line);
+  const h1=/\b(?:ilk[ \-]*(?:11|on[ \-]*bir)|as oyuncular|asil oyuncular|sahadaki oyuncular)\b/.test(key);
+  const h2=/\b(?:yedekler|yedek oyuncular|yedek futbolcular|yedek oyuncu listesi)\b/.test(key);
+  if(h1&&h2)continue; // ambiguous side-by-side headings: use verified preview order
+  if(h1){section='field';foundField=true;continue}
+  if(h2){section='bench';foundBench=true;continue}
+  for(const row of parseEsameRows(line)){
+   const dest=section==='field'?field:bench;
+   if(!dest.some(v=>v.split(' ')[0]===row.split(' ')[0]))dest.push(row);
+  }
+ }
+ if(foundBench&&(foundField||field.length)&&bench.length&&field.length<=11)return {field,bench,explicit:true};
+ const rows=parseEsameRows(raw);
+ return {field:rows.slice(0,11),bench:rows.slice(11),explicit:false};
+}
+export function bestFullEsameResult(results){
+ const candidates=results.map(r=>({...partitionEsameText(r.text),confidence:Number(r.confidence)||0}));
+ candidates.sort((a,b)=>(b.field.length+b.bench.length)-(a.field.length+a.bench.length)||Number(b.explicit)-Number(a.explicit)||b.confidence-a.confidence);
+ const best=candidates[0]||{field:[],bench:[],explicit:false};
+ // A marked list with a comparable recognized row count is safer than inferred ordering.
+ return candidates.find(r=>r.explicit&&r.field.length+r.bench.length>=best.field.length+best.bench.length-1)||best;
+}
+export async function readFullEsamePhoto(file,options={}){
+ const results=await readResults(file,{...options,kind:'all'}),result=bestFullEsameResult(results);
+ if(!result.field.length&&!result.bench.length)throw Error('Forma numarası ve ad soyad okunamadı; yalnızca F.NO ve AD SOYAD sütunlarını daha yakından çekin.');
+ return result;
+}
 const OCR_ASSET='/vendor/ocr/';
 export function validEsamePhoto(file){
  if(!file?.size||file.size>25_000_000)return false;

@@ -313,3 +313,24 @@ dialog.cast-reji-dialog .cast-room-input:focus{outline:2px solid #ffcd27;outline
 .cast-event-review-controls button{min-height:36px;font-size:12px}
 .cast-event-time{text-align:center;font-variant-numeric:tabular-nums;color:#ffcd27}
 .cast-event-archive [hidden]{display:none!important}
+
+/* Editable match sheet: no horizontal overflow on narrow iPhones. */
+.cast-tool-dialog{box-sizing:border-box;overflow-x:hidden}
+.cast-roster-editor{box-sizing:border-box;max-width:100%;min-width:0}
+.cast-roster-editor .field,.cast-roster-editor select,.cast-roster-editor textarea{display:block;box-sizing:border-box;width:100%;max-width:100%;min-width:0}
+.cast-roster-editor button{max-width:100%;white-space:normal;overflow-wrap:anywhere;box-sizing:border-box}
+.cast-esame-paper{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
+.cast-esame-sheet{min-width:0;background:#f8f7f2;color:#171717;border:1px solid #d5d2ca;border-radius:5px;padding:7px;box-sizing:border-box;color-scheme:light}
+.cast-esame-sheet h4{font-size:15px;margin:0 0 7px;color:#222;display:flex;justify-content:space-between;align-items:center}
+.cast-esame-count{font-size:12px;color:#8c2531}
+.cast-esame-table{border-collapse:collapse;width:100%;min-width:0;max-width:100%;table-layout:fixed;font-size:12px;color:#161616;margin:0}
+.cast-esame-table th,.cast-esame-table td{border:1px solid #c6c5bd;padding:3px;text-align:left;min-width:0}
+.cast-esame-table th{background:#e5e4de;color:#303030;font-weight:800}
+.cast-esame-table th:first-child{width:32px}
+.cast-esame-table th:nth-child(2){width:52px}
+.cast-esame-table input{box-sizing:border-box;width:100%;min-width:0;max-width:100%;background:#fff;color:#151515;border:0;border-radius:2px;margin:0;padding:4px;font-size:16px;height:36px}
+.cast-esame-table input::placeholder{color:#888;font-size:13px}
+.cast-esame-table .cast-esame-order{text-align:center;color:#505050}
+.cast-esame-sheet button{background:#eee;color:#222;border:1px solid #b9b6ad;margin-top:7px;width:100%}
+.cast-esame-paste{margin:8px 0;color:#ddd}
+@media(max-width:630px){.cast-esame-paper{grid-template-columns:minmax(0,1fr)}.cast-roster-editor>button{width:100%;margin:3px 0}.cast-tool-dialog{width:calc(100vw - 12px);max-width:calc(100vw - 12px);padding:8px}.cast-tool-dialog-head{gap:6px}.cast-tool-dialog-head h3{min-width:0;overflow-wrap:anywhere}}

@@ -44,3 +44,13 @@ test('whole esame OCR ranks full squad, rather than truncating to eleven',()=>{
  const all=Array.from({length:20},(_,i)=>(i+1)+' Ali Örnek'+String.fromCharCode(65+i)).join('\n');
  assert.equal(bestEsameResult([{text:all,confidence:70},{text:all.split('\n').slice(0,11).join('\n'),confidence:99}],'all').length,20);
 });
+
+test('printed section headings preserve substitutes even if OCR misses starters',async()=>{
+ const {partitionEsameText,bestFullEsameResult}=await import('../public/cast-lineup-ocr.js');
+ const raw='İLK 11\n1 Ali Örnek\n2 Veli Örnek\nYEDEK OYUNCULAR\n15 Cenk Örnek\n16 Mert Örnek';
+ const result=partitionEsameText(raw);
+ assert.equal(result.explicit,true);assert.deepEqual(result.field,['1 Ali Örnek','2 Veli Örnek']);assert.deepEqual(result.bench,['15 Cenk Örnek','16 Mert Örnek']);
+ assert.equal(bestFullEsameResult([{text:raw,confidence:75},{text:raw.replace('YEDEK OYUNCULAR',''),confidence:99}]).explicit,true);
+ const rows=Array.from({length:18},(_,i)=>(i+1)+' Ali Örnek'+String.fromCharCode(65+i)).join('\n');
+ const fallback=partitionEsameText(rows);assert.equal(fallback.explicit,false);assert.equal(fallback.field.length,11);assert.equal(fallback.bench.length,7);
+});
