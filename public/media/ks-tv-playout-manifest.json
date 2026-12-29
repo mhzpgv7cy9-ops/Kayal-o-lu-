@@ -1,0 +1,34 @@
+{
+  "clips": [
+    {
+      "name": "ks-tv-world.mp4",
+      "sha256": "db9d2bad382b528c27ada519521332492426d1400c58a0af4361cdd2e06fce8c",
+      "seconds": 44
+    },
+    {
+      "name": "ks-tv-manisa.mp4",
+      "sha256": "746bede33dd404b381b69cfcd03b7e80e5c648544683bac5eb4f36790f05d778",
+      "seconds": 54
+    },
+    {
+      "name": "cast-news-bulletin.mp4",
+      "sha256": "0c07b7d4ce5fdcf2f884178dd37a5998de953b6142fc10196ae61514826ffbeb",
+      "seconds": 142
+    },
+    {
+      "name": "ks-tv-tactics.mp4",
+      "sha256": "196cff6351b43aad65710a90e97173036bc62cb0b78f3be6cf646efde331e404",
+      "seconds": 41
+    },
+    {
+      "name": "ks-tv-fans.mp4",
+      "sha256": "64c545a04e72fbeb1136988293a8a42b00429cc0fd6bcac332023cb88b539eb1",
+      "seconds": 30
+    },
+    {
+      "name": "ks-tv-buvuma.mp4",
+      "sha256": "1d6f4296c57314c8415e33b27e9a938c12f09ae315314cf200c261fae013e4ba",
+      "seconds": 151
+    }
+  ]
+}
