@@ -1,4 +1,4 @@
-// Authenticated video-only WebRTC preview. No camera permission is requested here;
+// Authenticated WebRTC preview; audio is opt-in for the paired room. No camera permission is requested here;
 // the caller must pass an existing camera stream after explicit operator consent.
 const code=/^[a-f0-9]{32}$/;
 const WAIT_MS=3500, CONNECTED_POLL_MS=12000, SIGNAL_TIMEOUT=8000, GATHER_TIMEOUT=12000, CONNECT_TIMEOUT=25000;
@@ -36,7 +36,7 @@ export function createCastPeer({api=castPeerApi,onStatus=()=>{},onStream=()=>{},
  if(!Number.isInteger(slot)||slot<1||slot>4)throw new Error('Kamera numarası 1–4 olmalıdır.');
  const request=(action,body)=>api(action,{...body,slot});
  let cameraRegistered=false,mode='',room='',peer='',pc=null,timer=null,generation=0,track=null,ended=null,hasAnswer=false,connected=false,answerAt=0,lastSuccess=0,lastDirector=0,lastDirectorStamp=0,disconnectAt=0,receivedStream=null;
- let lastRoomNotice=0;let relayAvailable=false,queuedStatus='',channel=null,receivedTracks=[],remoteEnabled=false,audioEnabled=false,commandSerial=0,commandBusy=false,commandTimer=null;const pendingAcks=new Map();
+ let audioSender=null;let lastRoomNotice=0;let relayAvailable=false,queuedStatus='',channel=null,receivedTracks=[],remoteEnabled=false,audioEnabled=false,commandSerial=0,commandBusy=false,commandTimer=null;const pendingAcks=new Map();
  const validCommand=c=>c&&['zoom','flip','video','mic','program'].includes(c.type)&&((c.type==='zoom'&&Number.isFinite(c.value)&&c.value>=0.5&&c.value<=20)||(c.type==='flip'&&['user','environment'].includes(c.value))||(['video','mic'].includes(c.type)&&typeof c.value==='boolean')||(c.type==='program'&&['replay','goalReplay','live','qualityAuto','qualitySmooth','qualityBalanced','qualityHigh'].includes(c.value)));
  const cleanState=s=>s&&typeof s==='object'?{remote:s.remote===true,audio:s.audio===true,...(s.program===true?{program:true,replayReady:s.replayReady===true,goalReady:s.goalReady===true,replaying:s.replaying===true,programLive:s.programLive===true}:{}),video:s.video===true,mic:s.mic===true,facing:['user','environment'].includes(s.facing)?s.facing:'unknown',zoom:Number.isFinite(s.zoom)&&s.zoom>=.5&&s.zoom<=20?s.zoom:null,min:Number.isFinite(s.min)&&s.min>=.5&&s.min<=20?s.min:null,max:Number.isFinite(s.max)&&s.max>=.5&&s.max<=20?s.max:null,...(Number.isFinite(s.zoomStep)&&s.zoomStep>0&&s.zoomStep<=19.5?{zoomStep:s.zoomStep}:{})}:null;
  const sendControl=value=>{if(channel?.readyState==='open')try{channel.send(JSON.stringify(value));return true}catch{}return false};
@@ -65,7 +65,8 @@ export function createCastPeer({api=castPeerApi,onStatus=()=>{},onStream=()=>{},
  const status=(message,kind)=>{const signature=kind+'|'+message;if(signature!==queuedStatus){queuedStatus=signature;onStatus(message,kind)}};
  const alive=g=>g===generation&&!!mode;
  const schedule=(g,callback,delay=pollMs)=>{clearTimeout(timer);if(alive(g))timer=setTimeout(()=>{if(alive(g))void callback(g)},delay)};
- function clearConnection(){
+ async function replaceAudio(next){if(mode!=='camera'||!pc||!audioEnabled||!audioSender||next&&next.kind!=='audio')return false;const p=pc,g=generation;try{await audioSender.replaceTrack(next||null);if(pc!==p||g!==generation)return false;pushState();return true}catch{return false}}
+ function clearConnection(){audioSender=null;
   for(const pending of pendingAcks.values()){clearTimeout(pending.timer);pending.resolve(false)}pendingAcks.clear();
   if(channel){channel.onopen=null;channel.onmessage=null;try{channel.close()}catch{}channel=null}receivedTracks=[];remoteEnabled=false;audioEnabled=false;commandBusy=false;onDeviceState(null,null);
   if(pc){pc.ontrack=null;pc.ondatachannel=null;pc.onconnectionstatechange=null;pc.oniceconnectionstatechange=null;try{pc.close()}catch{}pc=null}
@@ -134,7 +135,12 @@ export function createCastPeer({api=castPeerApi,onStatus=()=>{},onStream=()=>{},
    try{pc.addTransceiver(track,{direction:'sendonly',sendEncodings:[encoding]})}
    catch(e){if(pc.getTransceivers?.().some(t=>t.sender?.track===track))throw e;const tr=pc.addTransceiver(track,{direction:'sendonly'});try{const params=tr.sender.getParameters();if(params.encodings?.length){Object.assign(params.encodings[0],encoding);await tr.sender.setParameters(params)}}catch{/* older Safari can still negotiate standard video */}}
    const audio=audioEnabled?source.getAudioTracks?.().find(t=>t.readyState==='live'):null;
-   if(audio)pc.addTransceiver(audio,{direction:'sendonly'});
+   if(audio||audioEnabled&&permissions.reserveAudio===true){
+    // Reserve a sender even when permission initially yielded video only.
+    // A later microphone selection replaces only the WebRTC monitor track.
+    const tr=pc.addTransceiver(audio||'audio',{direction:'sendonly'});audioSender=tr.sender;
+    try{const params=audioSender?.getParameters();if(params?.encodings?.length){params.encodings[0].maxBitrate=64000;await audioSender.setParameters(params)}}catch{}
+   }
    if(typeof pc.createDataChannel==='function')bindChannel(pc.createDataChannel('cast-control',{ordered:true}),g);
    const offer=await pc.createOffer();if(!alive(g))return false;await pc.setLocalDescription(offer);
    await gather(pc);if(!alive(g))return false;
@@ -196,7 +202,7 @@ export function createCastPeer({api=castPeerApi,onStatus=()=>{},onStream=()=>{},
   mode='director';room=roomCode;peer='';lastSuccess=now();const g=++generation;
   status('Telefon kamerasının görüntü paylaşımı bekleniyor.','waiting');schedule(g,directorPoll,0);return true;
  }
- return {startCamera,startDirector,stop,command,commandWithAck,pushState,replaceVideo,notifyRoom:()=>sendControl({kind:'room-changed'}),get active(){return !!mode},get role(){return mode}};
+ return {startCamera,startDirector,stop,command,commandWithAck,pushState,replaceVideo,replaceAudio,notifyRoom:()=>sendControl({kind:'room-changed'}),get active(){return !!mode},get role(){return mode}};
 }
 
 
@@ -209,5 +215,5 @@ export function createCastMultiPeer(options={}){
  async function stop(){const stopped=++generation;role='';await Promise.all(peers.map(p=>p.stop()));return stopped;}
  async function startDirector(room,onlySlot=null){const stopped=await stop();if(stopped!==generation)return false;const g=++generation;role='director';const results=await Promise.all(peers.filter((p,i)=>!onlySlot||i+1===onlySlot).map(p=>p.startDirector(room)));if(g!==generation)return false;return results.every(Boolean)}
  async function startCamera(room,stream,slot=1,permissions={}){if(!Number.isInteger(slot)||slot<1||slot>CAST_CAMERA_SLOTS)return false;const stopped=await stop();if(stopped!==generation)return false;const g=++generation;role='camera';const result=await peers[slot-1].startCamera(room,stream,permissions);if(g!==generation)return false;if(!result)role='';return result}
- return {startDirector,startCamera,stop,notifyRoom:slot=>peers[slot-1]?.notifyRoom(),command:(slot,c)=>peers[slot-1]?.command(c)??false,commandWithAck:(slot,c)=>peers[slot-1]?.commandWithAck(c)??Promise.resolve(false),pushState:slot=>peers[slot-1]?.pushState(),replaceVideo:(slot,t)=>peers[slot-1]?.replaceVideo(t)??false,get active(){return peers.some(p=>p.active)},get role(){return role}};
+ return {startDirector,startCamera,stop,notifyRoom:slot=>peers[slot-1]?.notifyRoom(),command:(slot,c)=>peers[slot-1]?.command(c)??false,commandWithAck:(slot,c)=>peers[slot-1]?.commandWithAck(c)??Promise.resolve(false),pushState:slot=>peers[slot-1]?.pushState(),replaceVideo:(slot,t)=>peers[slot-1]?.replaceVideo(t)??false,replaceAudio:(slot,t)=>peers[slot-1]?.replaceAudio(t)??false,get active(){return peers.some(p=>p.active)},get role(){return role}};
 }

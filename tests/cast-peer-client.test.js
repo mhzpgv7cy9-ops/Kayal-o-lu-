@@ -13,7 +13,7 @@ class FakeStream {
 class FakePeer extends EventTarget {
  static connections=[];
  constructor(config){super();this.config=config;this.connectionState='new';this.iceConnectionState='new';this.iceGatheringState='complete';this.tracks=[];this.transceivers=[];FakePeer.connections.push(this)}
- addTransceiver(track,opts){this.tracks.push(track);this.transceivers.push({direction:opts.direction});return this.transceivers.at(-1)}
+ addTransceiver(track,opts){this.tracks.push(track);this.transceivers.push({direction:opts.direction,sender:{track:typeof track==='string'?null:track,replaceTrack:async function(next){this.track=next}}});return this.transceivers.at(-1)}
  createOffer(){return {type:'offer',sdp:'v=0\r\na=candidate:mock\r\na=sendonly\r\n'}}
  createAnswer(){return {type:'answer',sdp:'v=0\r\na=candidate:mock\r\na=recvonly\r\n'}}
  getTransceivers(){return this.transceivers}
@@ -111,7 +111,7 @@ class ControlPeer extends FakePeer {
   if(d.type==='offer'&&ControlPeer.sender?.control){
    const sender=ControlPeer.sender,local=sender.control,remote=new FakeDataChannel(local.label);local.peer=remote;remote.peer=local;
    this.ondatachannel?.({channel:remote});remote.open();local.open();
-   if(sender.tracks.some(t=>t.kind==='audio'))this.ontrack?.({track:new FakeTrack('audio')});
+   if(sender.tracks.some(t=>t==='audio'||t.kind==='audio'))this.ontrack?.({track:new FakeTrack('audio')});
   }
  }
 }
@@ -170,11 +170,12 @@ test('hybrid monitor uses only slot one and replays via consenting phone; bidire
  let st={program:true,programLive:true,remote:true,audio:true,video:true,mic:true,replayReady:true,goalReady:true,replaying:false};
  const pc=createCastMultiPeer({...opts,onDeviceState:(s,a)=>acks.push({s,a}),onRoomChanged:slot=>notices.push('pc'+slot)});
  const phone=createCastMultiPeer({...opts,getDeviceState:()=>st,onRoomChanged:slot=>notices.push('phone'+slot),onCommand:async c=>{received.push(c);st={...st,replaying:c.value!=='live'};return true}});
- const source=new FakeStream([new FakeTrack('video')]);
+ const source=new FakeStream([new FakeTrack('video'),new FakeTrack('audio')]);
  try{
-  await pc.startDirector(room,1);await phone.startCamera(room,source,1,{remote:true,audio:false,previewOnly:true});
+  await pc.startDirector(room,1);await phone.startCamera(room,source,1,{remote:true,audio:true,reserveAudio:true,previewOnly:true});
   await eventually(()=>acks.some(a=>a.s?.programLive&&a.s?.goalReady));
-  assert.equal(ControlPeer.sender.tracks.length,1);assert.ok(calls.every(([,slot])=>slot===1));
+  assert.equal(ControlPeer.sender.tracks.length,2);assert.ok(calls.every(([,slot])=>slot===1));
+  const microphone=source.getAudioTracks()[0],newMic=new FakeTrack('audio');const sender=ControlPeer.sender;assert.equal(sender.transceivers[1].sender.track,microphone);assert.equal(await phone.replaceAudio(1,newMic),true);assert.equal(sender.transceivers[1].sender.track,newMic);assert.equal(await phone.replaceAudio(1,null),true);assert.equal(microphone.stopCalled,false);assert.equal(newMic.stopCalled,false);assert.equal(ControlPeer.sender,sender);
   assert.equal(pc.command(1,{type:'program',value:'goalReplay'}),true);
   await eventually(()=>acks.some(a=>a.a?.ok&&a.s?.replaying));
   assert.deepEqual(received,[{type:'program',value:'goalReplay'}]);
@@ -201,4 +202,17 @@ test('remote zoom serializes by acknowledgement; no obsolete intents are sent to
  releases.shift()();assert.equal(await a,true);await eventually(()=>commands.length===2);assert.deepEqual(commands,[2,4.9]);releases.shift()();assert.equal(await c,true);assert.equal(latest.zoom,4.9);
  const d=queue.request(1.5);await eventually(()=>commands.length===3);await pc.stop();assert.equal(await d,false);
  }finally{queue.cancel();await phone.stop();await pc.stop()}
+});
+
+test('hybrid video-only fallback reserves audio sender and later recovery leaves video and room untouched',async()=>{
+ const calls=[],api=async(action,body)=>{calls.push(action);if(action==='castPeerOffer')return {peer:body.peer};if(action==='castPeerCamera')return {peer:body.peer,answer:'',directorSeen:0};return {ok:true}};
+ const p=createCastPeer({api,PeerConnection:FakePeer,MediaStreamClass:FakeStream,iceServers:[],pollMs:100});
+ const source=new FakeTrack(),mic=new FakeTrack('audio');
+ try{
+  assert.equal(await p.startCamera(room,new FakeStream([source]),{audio:true,reserveAudio:true,previewOnly:true}),true);
+  const rtc=FakePeer.connections.at(-1);assert.deepEqual(rtc.tracks,[source,'audio']);assert.equal(rtc.transceivers[1].sender.track,null);
+  assert.equal(await p.replaceAudio(mic),true);assert.equal(rtc.transceivers[1].sender.track,mic);
+  assert.equal(await p.replaceAudio(null),true);assert.equal(rtc.transceivers[1].sender.track,null);
+  assert.equal(calls.filter(x=>x==='castPeerOffer').length,1);assert.equal(source.stopCalled,false);assert.equal(mic.stopCalled,false);
+ }finally{await p.stop();assert.equal(source.stopCalled,false);assert.equal(mic.stopCalled,false)}
 });
