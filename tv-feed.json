@@ -31,5 +31,17 @@
       "source": "Anadolu Ajansı",
       "url": "https://www.aa.com.tr/tr/spor/turk-okculugunda-basari-citasi-2026da-yukseldi/4174275"
     }
-  ]
+  ],
+  "documentary": {
+    "title": "Amatör futbolun içinden: Uganda",
+    "seconds": 39,
+    "sha256": "0569b5380346f3e1c23a81b36b5b359df3e7b3a6d08043abe7eb2522b9b45537",
+    "license": "CC0-1.0",
+    "creator": "Samson Ssemakadde / Wikimedia Commons",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Butambala_football_team_players_training.webm",
+      "https://commons.wikimedia.org/wiki/File:Buluuli_team.webm"
+    ],
+    "notes": "Orijinal ses kaldırıldı; özgün Türkçe başlıklar ve görünür kaynak kredisi eklendi."
+  }
 }
