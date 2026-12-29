@@ -29,7 +29,7 @@ function label(ctx,str,x,y,size,color='#fff',align='left',w=1000){ctx.font='800 
 function box(ctx,x,y,w,h,color){ctx.fillStyle=color;ctx.fillRect(x,y,w,h)}
 export function contained(ctx,img,x,y,w,h){const iw=img?.naturalWidth||img?.videoWidth||img?.width,ih=img?.naturalHeight||img?.videoHeight||img?.height;if(!iw||!ih)return;const f=Math.min(w/iw,h/ih);ctx.drawImage(img,x+(w-iw*f)/2,y+(h-ih*f)/2,iw*f,ih*f)}
 export function drawMagazineClock(ctx,now=Date.now()){box(ctx,1090,672,190,48,'#141820');label(ctx,turkeyClock(now),1167,696,28,'#fff','center',100);label(ctx,'TSİ',1250,696,16,'#ffce27','right',42)}
-export function drawMagazine(ctx,{video,logo,sponsor,match,phase,page,now=Date.now(),startedAt=now,showLogo=true,test=false,news=false,overlay=false}={}){
+export function drawMagazine(ctx,{video,logo,sponsor,match,phase,page,now=Date.now(),startedAt=now,caption='',title='',showLogo=true,test=false,news=false,overlay=false}={}){
  const left=900,right=380;
  if(!overlay){box(ctx,0,0,1280,720,'#151820');box(ctx,0,30,left,585,'#101216');if(video?.readyState>=2)contained(ctx,video,0,30,left,585);else label(ctx,'KAMERA BEKLENİYOR',450,295,28,'#d7dae2','center')}box(ctx,0,0,left,30,'#f0eee7');
  // Reference layout: sponsor occupies the large left picture area. Keep a
@@ -52,10 +52,10 @@ export function drawMagazine(ctx,{video,logo,sponsor,match,phase,page,now=Date.n
  box(ctx,left+9,514,right-18,91,'#251b26');label(ctx,'2026–2027 SEZONU',left+20,536,18,'#fff','left',right-40);
  label(ctx,'KAYNAK: MANİSA ASKF'+(dt?' · '+dt.split('-').reverse().join('.'):'') ,left+20,569,14,'#ffdf8a','left',right-40);label(ctx,'10 SANİYEDE BİR YENİ EKRAN',left+20,591,12,'#e7d6da','left',right-40);
  box(ctx,0,615,255,57,'#ffcc28');box(ctx,255,615,1025,57,'#25252d');
- const caption=phase==='half'?'DEVRE ARASI':phase==='end'?'MAÇ SONU':'BİRAZDAN';
- label(ctx,caption,127,643,29,'#471225','center',245);
+ const phaseCaption=phase==='half'?'DEVRE ARASI':phase==='end'?'MAÇ SONU':caption||'BİRAZDAN';
+ label(ctx,phaseCaption,127,643,29,'#471225','center',245);
  const score=phase==='ready'?' – ':('  '+(match?.homeScore??'–')+' : '+(match?.awayScore??'–')+'  ');
- label(ctx,(match?.home||'Ev sahibi')+score+(match?.away||'Deplasman'),275,643,30,'#fff','left',985);
+ label(ctx,title?(phase==='ready'?title:title+score):(match?.home||'Ev sahibi')+score+(match?.away||'Deplasman'),275,643,30,'#fff','left',985);
  box(ctx,0,672,1090,48,'#ffcc28');if(!news){contained(ctx,logo,12,677,90,38);label(ctx,'MANİSA AMATÖR FUTBOLU',122,696,20,'#4b1725','left',940)}
  drawMagazineClock(ctx,now);
 }

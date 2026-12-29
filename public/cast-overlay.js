@@ -1,11 +1,11 @@
-import {magazinePages,magazinePage,presentationMode,scoreSize,scoreOpacity,drawMagazine,turkeyClock} from './cast-magazine.js?v=213';
+import {magazinePages,magazinePage,presentationMode,scoreSize,scoreOpacity,drawMagazine,turkeyClock} from './cast-magazine.js?v=214';
 import {CAST_NEWS_LOGO,castNewsOffset} from './cast-news.js?v=212';
 import {sameFixture,mergeFixtures} from './match-core.js?v=162';
 import {officialMatchRows} from './official-scores-ui.js?v=162';
 import {canonicalTeamKey,crestFor} from './team-crests.js?v=162';
 import {teamShort,safeKitColor,kitTextColor,parseRoster,lineupVisibleColumns,lineupHeading,lineupBenchPage,lineupMotion,lineupEase} from './cast-match.js?v=180';
 import {sponsorRotationAt} from './cast-media.js?v=183';
-import {broadcastScore,matchPhaseGraphic,goalBallPose} from './broadcast-studio.js?v=213';
+import {broadcastScore,matchPhaseGraphic,goalBallPose} from './broadcast-studio.js?v=214';
 export function selectCastMatch(saved,feed,params){
  const rows=officialMatchRows(mergeFixtures(saved||[],[],feed?.rows||[]),feed?.official);
  const id=params.get('match')||'';
@@ -159,7 +159,7 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
    const motion=lineupMotion(state.lineupStartedAt||lineupSince,state.lineupCloseAt);
    if(motion.done)paintRemote();else paintLineupMotion(motion);
   }
-  const now=Date.now();if(state&&!$('magazineOverlay').hidden&&now-lastPaintMag>=100){lastPaintMag=now;const c=$('magazineOverlay').getContext('2d');c.clearRect(0,0,1280,720);drawMagazine(c,{overlay:true,logo:tvImage,sponsor:magImg,match:state.match,phase:presentationMode({running:state.running,phase:state.phase,scene:state.scene}).phase,page:magazinePage(pages,state.magazineStartedAt||state.updatedAt,now),now,startedAt:state.magazineStartedAt||state.updatedAt,showLogo:state.showLogo,news:!!state.newsTicker?.items?.length})}if(!$('newsClock').hidden)$('newsClock').textContent=turkeyClock(now)+' TSİ';animateNewsTicker();requestAnimationFrame(animateRemoteLineup);
+  const now=Date.now();if(state&&!$('magazineOverlay').hidden&&now-lastPaintMag>=100){lastPaintMag=now;const c=$('magazineOverlay').getContext('2d');c.clearRect(0,0,1280,720);drawMagazine(c,{overlay:true,logo:tvImage,sponsor:state.magazineSponsors!==false&&state.showSponsor?magImg:null,match:state.match,phase:presentationMode({running:state.running,phase:state.phase,scene:state.scene}).phase,page:magazinePage(pages,state.magazineStartedAt||state.updatedAt,now),now,startedAt:state.magazineStartedAt||state.updatedAt,caption:state.magazineCaption,title:state.magazineTitle,showLogo:state.showLogo,news:!!state.newsTicker?.items?.length})}if(!$('newsClock').hidden)$('newsClock').textContent=turkeyClock(now)+' TSİ';animateNewsTicker();requestAnimationFrame(animateRemoteLineup);
  }
  async function updateRemote(){
   if(busy)return;busy=true;

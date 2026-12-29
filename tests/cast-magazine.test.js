@@ -17,3 +17,44 @@ test('full chronological room program without a news ticker or explicit panel sh
 test('manual phase selection sets the correct caption before clock starts',()=>{assert.equal(presentationMode({running:false,phase:'ready',scene:'half'}).phase,'half');assert.equal(presentationMode({running:false,phase:'half',scene:'end'}).phase,'end');assert.equal(presentationMode({running:true,phase:'ready',scene:'half'}).panel,false)});
 
 test('partial and failed live ASKF refresh retains all group records and marks freshness honestly',()=>{const g=defaultMagazineData.groups[0],next=mergeCastLeagueSnapshot(defaultMagazineData,{checkedAt:new Date(now).toISOString(),groups:[g]});assert.equal(next.groups.length,9);assert.equal(next.freshCount,1);assert.equal(next.checkedAt,defaultMagazineData.checkedAt);assert.equal(mergeCastLeagueSnapshot(next,{groups:[]}).freshCount,0)});
+
+test('TV sponsor toggle preserves camera, all league info, time, and news independently',()=>{
+ const video={videoWidth:1280,videoHeight:720,readyState:2},sponsor={width:900,height:300},logo={width:90,height:70},newsTicker=castNewsState(['Kayan haber'],now);
+ for(const phase of ['ready','half','end']){
+  const options={video,sponsor,logo,match,clockRunning:false,clockPhase:phase,magazinePagesData:magazinePages(),magazineStartedAt:now,newsTicker,newsNow:now,test:false};
+  for(const visible of [true,false,true]){
+   const f=fake();drawBroadcastFrame(f.canvas,{...options,magazineSponsors:visible});
+   assert.equal(f.calls.some(c=>c[0]==='image'&&c[1]===sponsor),visible);
+   assert.ok(f.calls.some(c=>c[0]==='image'&&c[1]===video));
+   assert.ok(f.calls.some(c=>c[1]==='PUAN DURUMU'));
+   assert.ok(f.calls.some(c=>c[1]==='18:00'));
+   assert.ok(f.calls.some(c=>c[1]==='Kayan haber'));
+   assert.equal(f.calls.some(c=>c[1]==='YAYIN SPONSORUMUZ'),visible);
+  }
+ }
+});
+test('TV sponsor preference synchronizes independently of sponsor archive and panel state',()=>{
+ const base=sanitizeCastState({},now);assert.equal(base.magazineSponsors,true);
+ const local={...base,magazineSponsors:false};
+ const remote={...base,magazineEnabled:false,newsTicker:castNewsState(['Haber'],now),sponsorName:'Sponsor'};
+ const next=mergeCastChanges(base,local,remote,now);
+ assert.equal(sanitizeCastState(next,now).magazineSponsors,false);
+ assert.equal(next.magazineEnabled,false);
+ assert.equal(next.showSponsor,true);
+ assert.equal(next.sponsorName,'Sponsor');
+ assert.deepEqual(next.newsTicker,remote.newsTicker);
+});
+
+test('editable preview captions and title keep actual halftime/final scores, restore automatic text',()=>{
+ for(const phase of ['ready','half','end']){
+  const f=fake();
+  drawBroadcastFrame(f.canvas,{match,clockRunning:false,clockPhase:phase,magazineCaption:'CANLI YAYIN',magazineTitle:'ÖZEL PROGRAM',newsNow:now,magazineStartedAt:now,test:false});
+  assert.ok(f.calls.some(c=>c[1]===(phase==='ready'?'CANLI YAYIN':phase==='half'?'DEVRE ARASI':'MAÇ SONU')));
+  assert.ok(f.calls.some(c=>String(c[1]).startsWith('ÖZEL PROGRAM')&&(phase==='ready'||String(c[1]).includes('2 : 1'))));
+ }
+ const f=fake();drawBroadcastFrame(f.canvas,{match,clockRunning:false,clockPhase:'ready',test:false});
+ assert.ok(f.calls.some(c=>c[1]==='BİRAZDAN'));assert.ok(f.calls.some(c=>c[1]==='Kayalıoğluspor – Karabulutspor'));
+ const base=sanitizeCastState({},now),next=mergeCastChanges(base,{...base,magazineCaption:'CANLI YAYIN',magazineTitle:'ÖZEL PROGRAM'},{...base,magazineSponsors:false},now);
+ assert.equal(sanitizeCastState(next,now).magazineCaption,'CANLI YAYIN');assert.equal(next.magazineTitle,'ÖZEL PROGRAM');assert.equal(next.magazineSponsors,false);
+ assert.throws(()=>sanitizeCastState({magazineTitle:'<script>'},now));
+});
