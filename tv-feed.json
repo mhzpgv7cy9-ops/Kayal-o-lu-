@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "edition": "2026-12-30T02:00:00+03:00",
+  "status": "verified",
+  "headlines": [
+    {
+      "category": "DÜNYA",
+      "title": "Dubai Dünya Spor Zirvesi sona erdi",
+      "body": "Zirve 29 Aralık'ta tamamlandı. Futbol oturumunda İlkay Gündoğan ve eski hakem Pierluigi Collina, oyunun geleceğine ilişkin görüşlerini paylaştı.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/spor/dunya-spor-zirvesi-sona-erdi/4174883"
+    },
+    {
+      "category": "TÜRKİYE",
+      "title": "Süper Lig 17. hafta takvimi değişti",
+      "body": "TFF, 12, 13 ve 14 Ocak'ta oynanacak Türkiye Kupası son 16 turu eşleşmeleri nedeniyle Süper Lig'in 17. hafta programını güncelledi.",
+      "source": "TFF",
+      "url": "https://www.tff.org/default.aspx?ftxtID=52264&pageID=201"
+    },
+    {
+      "category": "MANİSA",
+      "title": "Akhisar grubunda Kayalıoğluspor üçüncü",
+      "body": "Manisa ASKF'nin son yayımlanan tablosunda Akhisar 1922 22, Karakurt 19, Kayalıoğluspor 18 puanda. Yeni haftalık maç bülteni takip ediliyor.",
+      "source": "Manisa ASKF",
+      "url": "https://manisaaskf.com.tr/puan-durumlari?group=0&league=4&season=1"
+    },
+    {
+      "category": "SPOR",
+      "title": "Türk okçuluğu sezonu 84 madalyayla bitirdi",
+      "body": "Federasyon başkanının açıklamasına göre milli okçular 2026 uluslararası yarışmalarında 33 altın, 29 gümüş ve 22 bronz madalya kazandı.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/spor/turk-okculugunda-basari-citasi-2026da-yukseldi/4174275"
+    }
+  ]
+}
