@@ -121,3 +121,11 @@ html,body{width:100%;height:100%;margin:0;overflow:hidden;background:transparent
 
 /* TV news crawl occupies its own strip above the lower edge, beside sponsors. */
 #newsTicker{position:absolute;left:32px;top:640px;width:1000px;height:44px;display:flex;align-items:center;background:rgba(13,19,32,.90);overflow:hidden;font-family:system-ui,sans-serif}#newsTicker>b{flex:0 0 115px;height:44px;display:grid;place-items:center;background:#ae1737;color:white;font-size:19px}#newsViewport{flex:1;overflow:hidden;min-width:0;height:44px}#newsTrack{display:flex;height:44px;align-items:center;width:max-content;will-change:transform}.cast-news-cycle{display:flex;flex:none;align-items:center;height:44px;white-space:nowrap;font-size:22px;font-weight:700}.cast-news-cycle span{padding-left:8px}.cast-news-cycle img{flex:none;width:58px;height:34px;object-fit:contain;margin:0 12px}
+
+#magazineOverlay{position:absolute;inset:0;width:1280px;height:720px}
+#newsTicker{left:0;top:672px;width:1090px;height:48px}
+#newsTicker>b,#newsViewport,#newsTrack,.cast-news-cycle{height:48px}
+#newsClock{position:absolute;left:1090px;top:672px;width:190px;height:48px;background:#141820;display:grid;place-items:center;font-size:24px;font-weight:900}
+#score{transform-origin:top left}
+#score.score-entrance{animation:score-enter .5s ease-out}
+@keyframes score-enter{from{opacity:0;translate:0 -105px}to{opacity:1;translate:0 0}}

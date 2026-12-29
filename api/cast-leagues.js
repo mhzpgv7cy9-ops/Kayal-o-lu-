@@ -1,0 +1,3 @@
+import {readCastLeagues} from '../lib/cast-leagues.js';
+let cached=null,inflight=null;
+export default async function handler(req,res){if(req.method!=='GET')return res.status(405).json({error:'GET required'});try{if(!cached||Date.now()-Date.parse(cached.checkedAt)>900000){inflight||=readCastLeagues().finally(()=>{inflight=null});const next=await inflight;if(next.groups.length===9)cached=next;else if(!cached)return res.status(503).json({error:'ASKF verisi eksik'})}res.setHeader('Cache-Control','public, s-maxage=900, stale-while-revalidate=3600');return res.status(200).json(cached)}catch{return res.status(503).json({error:'ASKF erişilemiyor'})}}
