@@ -1,3 +1,4 @@
+import {HEADLINES,initialNewsTicker} from './tv-schedule.js?v=221';
 import {CAST_BULLETIN_URL,bulletinAllowed,createCastBulletin} from './cast-bulletin.js?v=220';
 import {showcaseSlot,showcasePlaylist} from './cast-showcase.js?v=217';
 import {defaultMagazineData,magazinePages,magazinePage,presentationMode,scoreSize,scoreOpacity,drawMagazine,drawMagazineClock} from './cast-magazine.js?v=219';
@@ -378,12 +379,13 @@ export function broadcastStudioView({document:doc=globalThis.document,matches=[]
  const bannerBtn=button(doc,'Alt yazıyı göster',()=>{lowerThird=lowerThird?'':lower.value.trim();bannerBtn.textContent=lowerThird?'Alt yazıyı gizle':'Alt yazıyı göster';schedulePublish()},'outline');
  const newsPanel=node(doc,'section','cast-section cast-news-panel'),newsInput=node(doc,'textarea','cast-news-input'),newsStatus=node(doc,'p','meta','Haber alt yazısı kapalı.');
  newsInput.rows=6;newsInput.maxLength=1448;newsInput.placeholder='Her satıra bir haber yazın…';newsInput.setAttribute('aria-label','Haber metinleri');newsStatus.setAttribute('role','status');
- try{newsInput.value=localStorage.getItem('ks-cast-news-draft')||'';const saved=JSON.parse(sessionStorage.getItem('ks-cast-news-active')||'null');if(saved?.items?.length)newsTicker=castNewsState(parseCastNews(saved.items.join('\n')),saved.startedAt)}catch{}
- function keepNewsActive(){try{if(newsTicker.items.length)sessionStorage.setItem('ks-cast-news-active',JSON.stringify(newsTicker));else sessionStorage.removeItem('ks-cast-news-active')}catch{}}
+ try{const saved=JSON.parse(sessionStorage.getItem('ks-cast-news-active')||'null'),initial=initialNewsTicker(saved,localStorage.getItem('ks-cast-news-draft'));newsInput.value=initial.draft;newsTicker=castNewsState(parseCastNews(initial.items.join('\n')),initial.startedAt)}catch{newsInput.value=HEADLINES.join('\n');newsTicker=castNewsState(HEADLINES)}
+ function keepNewsActive(){try{sessionStorage.setItem('ks-cast-news-active',JSON.stringify(newsTicker))}catch{}}
  const paintNewsStatus=()=>{newsStatus.textContent=newsTicker.items.length?newsTicker.items.length+' haber yayında · TV logosu aralarda dönüyor.':'Haber alt yazısı kapalı.';newsStop.disabled=!newsTicker.items.length};
  const newsStart=button(doc,'Haberleri yayına ver',()=>{try{const items=parseCastNews(newsInput.value);if(!items.length)throw Error('Önce en az bir haber yazın.');newsTicker=castNewsState(items);keepNewsActive();try{localStorage.setItem('ks-cast-news-draft',items.join('\n'))}catch{}paintNewsStatus();schedulePublish();closeToolDialog()}catch(e){newsStatus.textContent=e.message}},'primary');
  const newsStop=button(doc,'Haber alt yazısını kapat',()=>{newsTicker=castNewsState([]);keepNewsActive();paintNewsStatus();schedulePublish();closeToolDialog()});
- newsPanel.append(node(doc,'h3','','HABER ALT YAZISI'),node(doc,'p','meta','Her satıra ayrı bir haber yazın. En fazla 8 haber, her biri 180 karakter. Haberler sağdan sola akar; aralarında TV logosu görünür. Siz kapatana kadar, maç ekranı değişse de kalır.'),label(doc,'Haberler',newsInput),newsStart,newsStop,newsStatus);paintNewsStatus();
+ const newsEdition=button(doc,'29 Aralık spor bültenini yükle',()=>{newsInput.value=HEADLINES.join('\n');newsStart.click()},'outline');
+ newsPanel.append(node(doc,'h3','','HABER ALT YAZISI'),node(doc,'p','meta','Her satıra ayrı bir haber yazın. En fazla 8 haber, her biri 180 karakter. Haberler sağdan sola akar; aralarında TV logosu görünür. Siz kapatana kadar, maç ekranı değişse de kalır.'),label(doc,'Haberler',newsInput),newsEdition,newsStart,newsStop,newsStatus);paintNewsStatus();
  function applyNewsTicker(value){const next=castNewsState(value?.items||[],value?.startedAt);if(JSON.stringify(next)===JSON.stringify(newsTicker))return;newsTicker=next;keepNewsActive();if(newsTicker.items.length&&doc.activeElement!==newsInput)newsInput.value=newsTicker.items.join('\n');paintNewsStatus()}
  const settings=node(doc,'section','cast-section');settings.append(node(doc,'h3','','GRAFİK MASASI'),label(doc,'Skor grafik stili',graphic),label(doc,'Skorboard boyutu',sizeInput),sizeLabel,label(doc,'Skorboard opaklığı',alphaInput),alphaLabel,node(doc,'p','meta','Takım adlarını ve forma renklerini Takımlar / Ayar bölümünden değiştirebilirsiniz.'),label(doc,'Alt yazı (isim veya duyuru)',lower),bannerBtn);
  const destination=node(doc,'section','cast-section');
