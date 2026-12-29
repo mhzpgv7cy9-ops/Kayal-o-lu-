@@ -193,3 +193,27 @@ test('voice profiles persist as validated room settings; invalid values are reje
  assert.throws(()=>sanitizeCastState({...state,voiceIsolation:'__proto__'},stamp));
  assert.equal(next.match.homeScore,before.match.homeScore);
 });
+
+test('both authenticated operators join before or during publication, merge simultaneous goals, and retain independent graphics',async()=>{
+ const {mergeCastChanges,hybridJoinSeed}=await import('../public/cast-hybrid.js');
+ for(const publishing of [false,true]){
+  const {svc}=harness();
+  const desk={...state,running:false,seconds:0,phase:'ready',events:[],goalSide:'',eventUntil:0,match:{...state.match,homeScore:0,awayScore:0,status:'scheduled'}};
+  const phone={...desk,...(publishing?{phase:'first',seconds:123,running:true,match:{...desk.match,homeScore:1,status:'live'}}:{}),magazineCaption:'MAÇ YAYINI',magazineSponsors:false,newsTicker:{items:['Kulüp haberi'],startedAt:stamp}};
+  const opened=await svc.create(session,{state:desk,hybrid:true});
+  const bound=await svc.join(second,{room:opened.room,slot:1,hybrid:true});
+  const seed=hybridJoinSeed(phone,bound.state,{publishing,hasCamera:true});
+  const synced=await svc.update(second,{room:opened.room,revision:bound.revision,state:seed,operation:'1'.repeat(32)});
+  const common=synced.state;
+  const phoneGoal={...common,match:{...common.match,homeScore:common.match.homeScore+1},events:[{label:'GOL',side:'home',minute:'03:00'},...common.events]};
+  const pcGoal={...common,match:{...common.match,awayScore:common.match.awayScore+1},events:[{label:'GOL',side:'away',minute:'03:00'},...common.events],magazineTitle:'Yeni başlık'};
+  const pc=await svc.update(session,{room:opened.room,revision:synced.revision,state:pcGoal,operation:'2'.repeat(32)});
+  await assert.rejects(svc.update(second,{room:opened.room,revision:synced.revision,state:phoneGoal,operation:'3'.repeat(32)}),{status:409});
+  const both=await svc.update(second,{room:opened.room,revision:pc.revision,state:mergeCastChanges(common,phoneGoal,pc.state,stamp),operation:'3'.repeat(32)});
+  assert.equal(both.state.match.homeScore,common.match.homeScore+1);
+  assert.equal(both.state.match.awayScore,common.match.awayScore+1);
+  assert.equal(both.state.events.length,2);assert.equal(both.state.magazineTitle,'Yeni başlık');assert.equal(both.state.magazineSponsors,false);
+  assert.equal(both.state.running,publishing);assert.equal(both.state.magazineCaption,'MAÇ YAYINI');
+  assert.deepEqual((await svc.read(opened.room)).state,both.state);
+ }
+});

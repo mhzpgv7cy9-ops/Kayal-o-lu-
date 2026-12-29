@@ -3,6 +3,15 @@
 const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 const bounded=(n,min,max)=>Math.max(min,Math.min(max,n));
 const clockAt=(s,now)=>bounded((s.seconds||0)+(s.running?Math.max(0,now-(s.updatedAt||now))/1000:0),0,10800);
+// A full-studio phone retains its ongoing programme when it joins a new
+// desk. A phone with its camera already open owns the programme, even
+// before YouTube starts. A cold phone accepts the desk’s prepared fixture.
+export function hybridJoinSeed(phone,desk,{publishing=false,hasCamera=false}={}){
+ if(!phone)return desk;
+ const begun=phone.running||phone.events?.length>0;
+ if(publishing||hasCamera||begun)return {...phone};
+ return desk;
+}
 export function newCastEvents(before=[],after=[]){
  for(let n=0;n<=after.length;n++){
   const tail=after.slice(n);
