@@ -1,9 +1,10 @@
+import {CAST_NEWS_LOGO,castNewsOffset} from './cast-news.js?v=211';
 import {sameFixture,mergeFixtures} from './match-core.js?v=162';
 import {officialMatchRows} from './official-scores-ui.js?v=162';
 import {canonicalTeamKey,crestFor} from './team-crests.js?v=162';
 import {teamShort,safeKitColor,kitTextColor,parseRoster,lineupVisibleColumns,lineupHeading,lineupBenchPage,lineupMotion,lineupEase} from './cast-match.js?v=180';
 import {sponsorRotationAt} from './cast-media.js?v=183';
-import {broadcastScore,matchPhaseGraphic,goalBallPose} from './broadcast-studio.js?v=210';
+import {broadcastScore,matchPhaseGraphic,goalBallPose} from './broadcast-studio.js?v=211';
 export function selectCastMatch(saved,feed,params){
  const rows=officialMatchRows(mergeFixtures(saved||[],[],feed?.rows||[]),feed?.official);
  const id=params.get('match')||'';
@@ -58,7 +59,7 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
   el.hidden=false;return true
  };
  function colorTeam(id,c){const el=$(id);el.style.backgroundColor=c+"db";el.style.color=readableKitText(c)}
- function hideAll(){for(const id of ['score','tv','event','scene','sponsor','lowerThird','clubGoal','phaseGraphic','castIncident','homeRed','awayRed'])$(id).hidden=true;lastGoal='';lastPhaseScene=''}
+ function hideAll(){for(const id of ['score','tv','event','scene','sponsor','lowerThird','clubGoal','phaseGraphic','castIncident','homeRed','awayRed','newsTicker'])$(id).hidden=true;lastGoal='';lastPhaseScene=''}
  function paintScore(v,m,homeColor,awayColor,stale=false,homeCrest='',awayCrest='',redCards=null){
   $('score').hidden=false;$('home').textContent=shortTeam(m?.home);$('away').textContent=shortTeam(m?.away);$('points').textContent=v.score;$('time').textContent=v.time;const add=Number(v.addedMinutes||m?.addedMinutes)||0;$('addedTime').hidden=add<=0;$('addedTime').textContent=add>0?'+'+add:'';$('time').classList.toggle('long-time',String(v.time||'').length>6);
   $('quality').textContent=stale?'BAĞLANTI YOK':'';for(const [id,side] of [['homeRed','home'],['awayRed','away']]){const n=Math.max(0,Math.min(11,Number(redCards?.[side])||0));$(id).hidden=!n;$(id).textContent=n>1?'×'+n:''}
@@ -111,8 +112,23 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
   const text=v.goal||v.event;$('event').hidden=!text||scene!=='camera'||!!incident;
   $('eventTitle').textContent=v.goal?(clubGoal?'GOOOOOL  ':'GOL!  ')+v.score:'MAÇ OLAYI';$('eventText').textContent=v.goal?(text.replace(/^GOL[! ]*·\s*/i,'')+' • '+(state.goalSide==='home'?m?.home||'':m?.away||'')):text;
   $('lowerThird').hidden=!state.lowerThird||scene!=='camera';$('lowerThird').textContent=state.lowerThird||'';
-  paintSponsorRotation(sponsorURL);
+  paintSponsorRotation(sponsorURL);paintNewsTicker(scene);
  }
+ let lastNewsKey='',newsCycleWidth=0;
+ function paintNewsTicker(scene){
+  const items=state?.newsTicker?.items||[],shown=!lostAt&&scene==='camera'&&items.length>0;
+  $('newsTicker').hidden=!shown;if(!shown)return;
+  const key=JSON.stringify(items);if(key!==lastNewsKey||!newsCycleWidth){
+   const track=$('newsTrack'),cycle=document.createElement('div');cycle.className='cast-news-cycle';
+   for(const item of items){const span=document.createElement('span');span.textContent=item;const logo=document.createElement('img');logo.src=CAST_NEWS_LOGO;logo.alt='Kayalıoğluspor TV';cycle.append(span,logo)}
+   track.replaceChildren(cycle);newsCycleWidth=cycle.offsetWidth;
+   const copies=Math.min(20,Math.ceil(885/Math.max(1,newsCycleWidth))+2);
+   for(let i=1;i<copies;i++)track.append(cycle.cloneNode(true));
+   lastNewsKey=key;
+  }
+  animateNewsTicker();
+ }
+ function animateNewsTicker(){if(!$('newsTicker').hidden&&newsCycleWidth>0)$('newsTrack').style.transform='translateX('+(-castNewsOffset(state.newsTicker.startedAt,newsCycleWidth))+'px)'}
  let lastSponsorURL='';
  function paintSponsorRotation(url=sponsorOnly(state,location.origin)){
   const visible=!lostAt&&!!url;if(url!==lastSponsorURL){lastSponsorURL=url;if(visible)setImage($('sponsorLogo'),url)}
@@ -140,7 +156,7 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
    const motion=lineupMotion(state.lineupStartedAt||lineupSince,state.lineupCloseAt);
    if(motion.done)paintRemote();else paintLineupMotion(motion);
   }
-  requestAnimationFrame(animateRemoteLineup);
+  animateNewsTicker();requestAnimationFrame(animateRemoteLineup);
  }
  async function updateRemote(){
   if(busy)return;busy=true;

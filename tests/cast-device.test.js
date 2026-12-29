@@ -43,5 +43,5 @@ test('automatic publishing benchmarks before dashPrepare; 4K diagnostic cannot s
  assert.match(c,/tested.status==='measured'&&!tested.suitable/);assert.match(c,/await prepareProgramSource\(profile\)/);
  assert.match(s,/if\(yt\?\.isPublishing\?\.\(\)\|\|hybridDesk\(\)\|\|captureOnly\(\)\)/);
  assert.match(s,/isProgramReady:\(\)=>active&&!deviceTestBusy/);
- assert.match(get('public/sw.js'),/cast-device\.js\?v=210/);
+ assert.match(get('public/sw.js'),/cast-device\.js\?v=211/);
 });

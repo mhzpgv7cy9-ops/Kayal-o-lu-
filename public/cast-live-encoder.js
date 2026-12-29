@@ -2,8 +2,8 @@
 // director's controls. Audio is routed from the selected, consenting camera,
 // with silence during replay, or when there is no authorised microphone.
 // Media is sent via bounded HTTPS requests; no persistent server process.
-import {createCastVoiceProcessor,normalizeCastVoice,castVoiceEnabled,castVoiceSignalMissing} from './cast-voice.js?v=210';
-import {createAdaptiveBitrate} from './cast-adaptive.js?v=210';
+import {createCastVoiceProcessor,normalizeCastVoice,castVoiceEnabled,castVoiceSignalMissing} from './cast-voice.js?v=211';
+import {createAdaptiveBitrate} from './cast-adaptive.js?v=211';
 const MAX_MEDIA=2_900_000;
 export const DASH_FORMAT=Object.freeze({container:'webm',width:1280,height:720,frameRate:30,codecs:'vp8,opus'});
 export const DASH_PROFILES=Object.freeze({
