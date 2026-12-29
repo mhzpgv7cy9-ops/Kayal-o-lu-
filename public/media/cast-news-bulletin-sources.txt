@@ -1,0 +1,20 @@
+Kayalıoğluspor TV - Manisa 1. Amatör Lig Akhisar Grubu
+29 Aralık 2026 - 10. hafta bülteni
+Manisa ASKF, 27 Aralık 2026 güncel puan durumu:
+https://manisaaskf.com.tr/puan-durumlari?group=28&league=4&season=1
+Somadaspor, 26 Aralık 2026 - Turgutalp Gençlikspor 1-4 Karakurt:
+https://somadaspor.com/turgutalp-genclikspor-sahasinda-4-1-maglup-oldu-158345.html
+Futbolcu - 10. hafta skorları:
+https://futbolcu.com.tr/tr/kesfet/puan-durumu/manisa
+Amatör Skor - mevcut 11. hafta fikstürü:
+https://amatorskor.com.tr/lig/manisa-1-amator-lig-akhisar-grup
+Karabulut-Kayalıoğlu 10 Ocak 13:00/Kovalık, kesin ASKF bülteni beklenmektedir.
+Görseller: Kayalıoğluspor'un kendi sağladığı kulüp arşiv fotoğrafı, teknik direktör görseli ve uygulamada bulunan takım armaları. Diğer maçların görseli doğrulanmış skor grafiğidir; temsili maç videosu üretilmemiştir.
+Sunucu görseli ve ses sentetiktir. Dudak hareketi ses enerjisine göre yaklaşık olarak canlandırılmıştır.
+Türkçe ses: Enpe AI TTS Turbo6, erkek_4 - Apache-2.0.
+https://huggingface.co/Enpeai/enpe-ai-tts
+Model kartında belirtilen kaynaklar:
+Antalia Voice Corpus (CC BY 4.0): https://huggingface.co/datasets/cloud0day3/antalia-voice-corpus
+Alania TR 250h, CC BY alt kümesi (CC BY 4.0 derivative): https://huggingface.co/datasets/alperiox/alania-tr-250h-24k
+Vocos (MIT): https://huggingface.co/charactr/vocos-mel-24khz
+Müzik kullanılmadı.

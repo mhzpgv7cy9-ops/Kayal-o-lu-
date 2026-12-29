@@ -37,7 +37,7 @@ test('hybrid room voice adjustments merge independently of score and master mute
 });
 test('same voice settings reach the actual DASH audio path and offline shell',()=>{
  const get=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
- assert.match(get('public/broadcast-studio.js'),/getProgramVoice:\(\)=>voiceSettings/);
+ assert.match(get('public/broadcast-studio.js'),/getProgramVoice:\(\)=>bulletinAudioTrack\(\)\?/);
  assert.match(get('public/broadcast-studio.js'),/applyVoiceSettings\(castRoomVoice\(st\)/);
  assert.match(get('public/cast-youtube.js'),/getProgramAudioGain,getProgramVoice,getProgramSourceInfo/);
  assert.match(get('public/cast-live-control.js'),/getVoiceSettings:getProgramVoice/);
