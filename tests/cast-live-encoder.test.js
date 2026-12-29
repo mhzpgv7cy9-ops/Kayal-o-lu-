@@ -72,3 +72,31 @@ test('program audio keeps a stable source while muting and resumes its actual ga
   await audio.close();assert.ok(closed)
  }finally{globalThis.MediaStream=old}
 });
+
+test('raw program sound never creates filters; a failed optional voice graph leaves source on direct master bus',async()=>{
+ const {openCastAudio}=await import('../public/cast-live-encoder.js');const old=globalThis.MediaStream;
+ globalThis.MediaStream=class{constructor(tracks){this.tracks=tracks}};
+ let filterCalls=0,connections=[],gainCount=0,master;
+ const node=()=>({connect(){},disconnect(){},start(){},stop(){},offset:{value:0}});
+ class AudioContext{
+  state='running';currentTime=0;
+  resume(){return Promise.resolve()}
+  createMediaStreamDestination(){return {...node(),stream:{getTracks:()=>[{stop(){}}]}}}
+  createConstantSource(){return node()}
+  createGain(){const n={...node(),gain:{value:1,setTargetAtTime(){}}};if(++gainCount===1)master=n;return n}
+  createAnalyser(){return {...node(),fftSize:1024,getFloatTimeDomainData(a){a.fill(.1)}}}
+  createBiquadFilter(){filterCalls++;throw Error('Hardware graph not supported')}
+  createDynamicsCompressor(){return node()}
+  createMediaStreamSource(){return {...node(),connect(target){connections.push(target)}}}
+  async close(){}
+ }
+ try{
+  const audio=openCastAudio({defaultView:{AudioContext}});await audio.ready();
+  audio.select({kind:'audio',readyState:'live',enabled:true,muted:false});
+  audio.setVoice({tone:'natural',isolation:'off'});assert.equal(filterCalls,0);assert.deepEqual(connections,[master]);
+  audio.setVoice({tone:'spiker',isolation:'strong'});assert.equal(filterCalls,1);assert.equal(audio.voiceBypassed,true);assert.deepEqual(connections,[master]);
+  audio.setVoice({tone:'spiker',isolation:'strong'});assert.equal(filterCalls,1);
+  audio.setVoice({tone:'natural',isolation:'off'});assert.equal(audio.voiceBypassed,false);assert.equal(audio.level()>.09,true);
+  await audio.close()
+ }finally{globalThis.MediaStream=old}
+});

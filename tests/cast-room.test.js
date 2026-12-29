@@ -187,9 +187,9 @@ test('hybrid room grants only opted-in paired slot one admin write access, dedup
 });
 test('voice profiles persist as validated room settings; invalid values are rejected',()=>{
  const before=sanitizeCastState(state,stamp);
- assert.equal(before.voiceTone,'spiker');assert.equal(before.voiceIsolation,'balanced');
- const next=sanitizeCastState({...state,voiceTone:'natural',voiceIsolation:'strong'},stamp);
- assert.equal(next.voiceTone,'natural');assert.equal(next.voiceIsolation,'strong');
+ assert.equal(before.voiceTone,'natural');assert.equal(before.voiceIsolation,'off');assert.equal(before.voiceOptIn,false);
+ const next=sanitizeCastState({...state,voiceTone:'natural',voiceIsolation:'strong',voiceOptIn:true},stamp);
+ assert.equal(next.voiceTone,'natural');assert.equal(next.voiceIsolation,'strong');assert.equal(next.voiceOptIn,true);
  assert.throws(()=>sanitizeCastState({...state,voiceIsolation:'__proto__'},stamp));
  assert.equal(next.match.homeScore,before.match.homeScore);
 });

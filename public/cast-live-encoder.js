@@ -2,8 +2,8 @@
 // director's controls. Audio is routed from the selected, consenting camera,
 // with silence during replay, or when there is no authorised microphone.
 // Media is sent via bounded HTTPS requests; no persistent server process.
-import {createCastVoiceProcessor} from './cast-voice.js?v=205';
-import {createAdaptiveBitrate} from './cast-adaptive.js?v=205';
+import {createCastVoiceProcessor,normalizeCastVoice,castVoiceEnabled,castVoiceSignalMissing} from './cast-voice.js?v=206';
+import {createAdaptiveBitrate} from './cast-adaptive.js?v=206';
 const MAX_MEDIA=2_900_000;
 export const DASH_FORMAT=Object.freeze({container:'webm',width:1280,height:720,frameRate:30,codecs:'vp8,opus'});
 export const DASH_PROFILES=Object.freeze({
@@ -22,17 +22,37 @@ const delay=ms=>new Promise(r=>setTimeout(r,ms));
 export function openCastAudio(doc=globalThis.document){
  const Context=doc.defaultView?.AudioContext||doc.defaultView?.webkitAudioContext;
  if(!Context)throw Error('Bu tarayıcı yayın sesini işlemeyi desteklemiyor. Güncel Chrome kullanın.');
- const ctx=new Context({sampleRate:48000}),destination=ctx.createMediaStreamDestination(),silence=ctx.createConstantSource(),gain=ctx.createGain(),meter=ctx.createAnalyser();gain.gain.value=1;meter.fftSize=1024;gain.connect(meter);meter.connect(destination);const voice=createCastVoiceProcessor(ctx,gain);const samples=new Float32Array(meter.fftSize);
+ const ctx=new Context({sampleRate:48000}),destination=ctx.createMediaStreamDestination(),silence=ctx.createConstantSource(),gain=ctx.createGain(),meter=ctx.createAnalyser();gain.gain.value=1;meter.fftSize=1024;gain.connect(meter);meter.connect(destination);const samples=new Float32Array(meter.fftSize);
  silence.offset.value=0;silence.connect(destination);silence.start();
- let source=null,track=null,closed=false,lastResume=0,lastGain=1;const resume=()=>{if(closed||doc.hidden||ctx.state==='running'||Date.now()-lastResume<2000)return;lastResume=Date.now();void ctx.resume().catch(()=>{})};doc.addEventListener?.('visibilitychange',resume);
+ let source=null,track=null,closed=false,lastResume=0,lastGain=1,voice=null,voiceKey='',voiceBypassed=false,missingChecks=0;const resume=()=>{if(closed||doc.hidden||ctx.state==='running'||Date.now()-lastResume<2000)return;lastResume=Date.now();void ctx.resume().catch(()=>{})};doc.addEventListener?.('visibilitychange',resume);
+ // The default and emergency path are identical to the verified v204 graph:
+ // microphone -> master gain -> meter -> outgoing MediaStream. Do not even
+ // instantiate optional filters unless an operator explicitly selects them.
+ function rawVoice(bypassed=false){
+  voiceBypassed=bypassed;missingChecks=0;if(!voice)return;
+  const old=voice;voice=null;
+  try{source?.disconnect();source?.connect(gain)}finally{try{old.close()}catch{}}
+ }
+ function setVoice(value){
+  const next=normalizeCastVoice(value),key=next.tone+'|'+next.isolation;
+  if(key===voiceKey)return;voiceKey=key;voiceBypassed=false;missingChecks=0;
+  if(!castVoiceEnabled(next)){rawVoice();return}
+  try{
+   if(!voice){voice=createCastVoiceProcessor(ctx,gain);voice.setSettings(next);source?.disconnect();source?.connect(voice.input)}
+   else voice.setSettings(next)
+  }catch{rawVoice(true)}
+ }
  // Resume directly in the click gesture, before any network operation.
  const resumed=ctx.resume();
  return {destination,async ready(){await resumed;if(ctx.state!=='running')throw Error('Yayın sesi başlatılamadı. Tarayıcı izinlerini kontrol edin.')},
-  select(next){resume();const chosen=next&&next.kind==='audio'&&next.readyState==='live'?next:null;if(chosen===track)return;try{source?.disconnect()}catch{}source=null;track=chosen;if(track){source=ctx.createMediaStreamSource(new MediaStream([track]));source.connect(voice.input)}},
-  setVoice(settings){voice.setSettings(settings)},
-  level(){meter.getFloatTimeDomainData(samples);let sum=0;for(const v of samples)sum+=v*v;return Math.sqrt(sum/samples.length)},
+  select(next){resume();const chosen=next&&next.kind==='audio'&&next.readyState==='live'?next:null;if(chosen===track)return;try{source?.disconnect()}catch{}source=null;track=chosen;missingChecks=0;if(track){source=ctx.createMediaStreamSource(new MediaStream([track]));if(voice){try{source.connect(voice.input)}catch{rawVoice(true)}}else source.connect(gain)}},
+  setVoice,
+  level(){meter.getFloatTimeDomainData(samples);let sum=0;for(const v of samples)sum+=v*v;const output=Math.sqrt(sum/samples.length);
+   if(voice&&track?.enabled&&!track.muted&&lastGain>0){if(castVoiceSignalMissing(voice.signalLevel?.()??0,output,lastGain)){if(++missingChecks>=2)rawVoice(true)}else missingChecks=0}
+   else missingChecks=0;return output},
+  get voiceBypassed(){return voiceBypassed},
   setGain(value){const n=Number(value),next=!track||!track.enabled||track.muted?0:Number.isFinite(n)?Math.max(0,Math.min(1,n)):1;if(next===lastGain)return;lastGain=next;gain.gain.setTargetAtTime(next,ctx.currentTime,.015)},
-  async close(){if(closed)return;closed=true;doc.removeEventListener?.('visibilitychange',resume);try{source?.disconnect();voice.close();silence.stop();silence.disconnect();gain.disconnect();meter.disconnect();destination.stream.getTracks().forEach(t=>t.stop());await ctx.close()}catch{}}
+  async close(){if(closed)return;closed=true;doc.removeEventListener?.('visibilitychange',resume);try{source?.disconnect();voice?.close();silence.stop();silence.disconnect();gain.disconnect();meter.disconnect();destination.stream.getTracks().forEach(t=>t.stop());await ctx.close()}catch{}}
  };
 }
 export async function loadCastEncoder(profile=dashProfile('720p30')){
@@ -120,7 +140,7 @@ export async function createCastLiveEncoder({doc=globalThis.document,media,audio
  });
  function frame(){if(stopped||failed)return;try{
   const track=getAudioTrack?.(),volume=getAudioGain?.()??1;audio.select(track);audio.setVoice?.(getVoiceSettings?.());audio.setGain?.(volume);
-  const t=now();if(t-lastAudioReport>=1000){lastAudioReport=t;onAudioState({connected:!!track&&track.readyState==='live',muted:!track?.enabled||!!track?.muted||volume<=0,level:audio.level?.()??0})}if(t-lastFrameReport>=5000){onFrameStats({fps:Math.round(encodedFrames*1000/(t-lastFrameReport)),target:FPS});lastFrameReport=t;encodedFrames=0}
+  const t=now();if(t-lastAudioReport>=1000){lastAudioReport=t;onAudioState({connected:!!track&&track.readyState==='live',muted:!track?.enabled||!!track?.muted||volume<=0,level:audio.level?.()??0,voiceBypassed:audio.voiceBypassed===true})}if(t-lastFrameReport>=5000){onFrameStats({fps:Math.round(encodedFrames*1000/(t-lastFrameReport)),target:FPS});lastFrameReport=t;encodedFrames=0}
   if(adaptiveVideo&&!adaptiveVideo.ready())return;
   const source=getCanvas();if(!source?.width||!source?.height)throw Error('Program görüntüsü yok.');
   if(adaptiveVideo&&source.width===WIDTH&&source.height===HEIGHT)adaptiveVideo.submit(source);
