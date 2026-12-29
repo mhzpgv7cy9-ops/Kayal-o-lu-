@@ -214,3 +214,12 @@ test('720p60 and 1080p30 are declared exactly to YouTube and in the manifest, up
   assert.ok(xml.includes('width="'+width+'" height="'+height+'" bandwidth="'+bandwidth+'" frameRate="'+frameRate+'"'));
  }
 });
+
+test('new DASH audio target is bounded and declared in total manifest bandwidth while legacy clients retain their original bandwidth',async()=>{
+ const m=mock();await m.finish(await m.begin());
+ const opts={channelId:channel,title:'Audio CBR',confirm:true,width:1280,height:720,frameRate:30};
+ assert.equal((await m.invoke('dashPrepare',{body:{...opts,audioBitrate:12345}})).status,400);
+ const made=await m.invoke('dashPrepare',{body:{...opts,audioBitrate:128000}});assert.equal(made.status,200);
+ await m.invoke('dashUpload',{body:{sessionId:made.data.sessionId,kind:'manifest',initialization:'AQID'}});
+ const xml=m.requests.find(r=>r.options.method==='PUT').options.body.toString();assert.match(xml,/bandwidth="1328000"/);
+});

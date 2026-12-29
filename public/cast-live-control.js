@@ -1,5 +1,5 @@
-import {DASH_FORMAT,dashProfile,encodeBase64,openCastAudio,loadCastEncoder,createCastLiveEncoder} from './cast-live-encoder.js?v=206';
-import {chooseCastProfile,measureCastUpload,CAST_PROFILE_CHOICES} from './cast-adaptive.js?v=206';
+import {DASH_FORMAT,dashProfile,encodeBase64,openCastAudio,loadCastEncoder,chooseCastAudioEncoding,createCastLiveEncoder} from './cast-live-encoder.js?v=207';
+import {chooseCastProfile,measureCastUpload,CAST_PROFILE_CHOICES} from './cast-adaptive.js?v=207';
 const make=(doc,tag,text)=>{const e=doc.createElement(tag);if(text!=null)e.textContent=text;return e};
 const pause=ms=>new Promise(r=>setTimeout(r,ms));
 const CLUB_CHANNEL='UC5hDAWoPiNP-qc9fmiwo7CA';
@@ -76,8 +76,8 @@ export function createCastLiveControl(doc,{request,getProgramCanvas,getProgramAu
     adaptive=!!native?.supported&&typeof globalThis.VideoFrame==='function'&&!!media.EncodedVideoPacketSource;initialBitrate=adaptive?Math.max(500000,Math.min(profile.bitrate,Math.floor((mbps??1.5)*550000/50000)*50000)):profile.bitrate;
     qualityDetail=profile.height+'p'+profile.frameRate+' · '+(mbps===null?'Upload ölçülemedi':mbps.toFixed(1)+' Mb/sn upload tahmini')+' · '+(adaptive?'Otomatik '+(initialBitrate/1000000).toFixed(2)+' Mb/sn hedef':'Sabit kararlı profil');
    }else{media=await loadCastEncoder(profile);qualityDetail=profile.height+'p'+profile.frameRate+' · '+(profile.bitrate/1000000).toFixed(1)+' Mb/sn hedef'}
-   assertCurrent(gen);onProfile(profile);await audio.ready();assertCurrent(gen);
-   const prepared=await request('dashPrepare',{channelId:channel.value,title:name,privacy:selectedPrivacy,confirm:true,container:profile.container,width:profile.width,height:profile.height,frameRate:profile.frameRate,codecs:profile.codecs});
+   const audioProfile=await chooseCastAudioEncoding(media);assertCurrent(gen);onProfile(profile);await audio.ready();assertCurrent(gen);
+   const prepared=await request('dashPrepare',{channelId:channel.value,title:name,privacy:selectedPrivacy,confirm:true,container:profile.container,width:profile.width,height:profile.height,frameRate:profile.frameRate,codecs:profile.codecs,audioBitrate:audioProfile.bitrate});
    if(typeof prepared.sessionId!=='string'||!prepared.sessionId)throw Error('YouTube yayın oturumu oluşturulamadı.');
    if(gen!==generation||disposed||stopping){try{await request('dashStop',{sessionId:prepared.sessionId})}catch{}return}
    sessionId=prepared.sessionId;videoId=prepared.broadcastId||'';
@@ -85,7 +85,7 @@ export function createCastLiveControl(doc,{request,getProgramCanvas,getProgramAu
    if(!isProgramReady?.())throw Error('Reji ekranı kapalı veya reklam provası açık.');
    setPhase('buffering','YouTube’a '+profile.height+'p / '+profile.frameRate+' FPS ilk görüntü gönderiliyor…');lastUpload=Date.now();
    const thisSession=sessionId;
-   encoder=await createCastLiveEncoder({doc,media,audio,profile,adaptive,initialBitrate,onFrameStats:f=>{frameDetail='Kodlanan '+f.fps+'/'+f.target+' FPS'},onAdaptive:q=>{qualityDetail=profile.height+'p'+profile.frameRate+' · '+(q.bitrate/1000000).toFixed(2)+' Mb/sn hedef · '+q.reason},getCanvas:getProgramCanvas,getAudioTrack:getProgramAudioTrack,getAudioGain:getProgramAudioGain,getVoiceSettings:getProgramVoice,onAudioState:a=>{audioDetail=!a.connected?'Mikrofon bağlı değil':a.muted?'Mikrofon sessiz':a.voiceBypassed?'Efekt atlandı · ham ses açık':a.level>.003?'Ses algılanıyor':'Mikrofon açık · ses bekleniyor'},
+   encoder=await createCastLiveEncoder({doc,media,audio,profile,audioProfile,adaptive,initialBitrate,onFrameStats:f=>{frameDetail='Kodlanan '+f.fps+'/'+f.target+' FPS'},onAdaptive:q=>{qualityDetail=profile.height+'p'+profile.frameRate+' · '+(q.bitrate/1000000).toFixed(2)+' Mb/sn hedef · '+q.reason},getCanvas:getProgramCanvas,getAudioTrack:getProgramAudioTrack,getAudioGain:getProgramAudioGain,getVoiceSettings:getProgramVoice,onAudioState:a=>{audioDetail=(!a.connected?'Mikrofon bağlı değil':a.muted?'Mikrofon sessiz':a.voiceBypassed?'Efekt atlandı · ham ses açık':a.level>.003?'Ses algılanıyor':'Mikrofon açık · ses bekleniyor')+' · Ses '+(a.encodedKbps==null?'':a.encodedKbps.toFixed(1)+'/')+a.targetKbps+' Kbps '+(a.bitrateMode==='constant'?'sabit':'uyumlu')+(a.targetKbps<128?' (cihaz sınırı)':'')},
     upload:body=>{if(gen!==generation||disposed||stopping)throw Object.assign(Error('Yayın durduruldu.'),{permanent:true});return request('dashUpload',{sessionId:thisSession,...body})},
     onSegment:s=>{segments=Math.max(segments,s.number);dropped=Math.max(dropped,s.dropped||0);lastUpload=Date.now();lastWarn='';if(gen===generation&&!stopping&&phase!=='live'){status.textContent='YouTube’a aktarılıyor · '+segments+' parça; canlı sinyal doğrulanıyor. · '+qualityDetail;onLiveStatus(phase,status.textContent)}},
     onWarning:w=>{if(gen===generation&&!stopping){lastWarn=w.message;dropped=Math.max(dropped,w.dropped||0);status.textContent=w.message+' · Yayın sürüyor. · '+qualityDetail;onLiveStatus(phase,status.textContent)}},

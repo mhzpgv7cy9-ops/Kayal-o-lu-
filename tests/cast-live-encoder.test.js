@@ -100,3 +100,21 @@ test('raw program sound never creates filters; a failed optional voice graph lea
   await audio.close()
  }finally{globalThis.MediaStream=old}
 });
+
+test('audio encoding prefers 128 kbps CBR and falls back only when the device cannot encode it',async()=>{
+ const {chooseCastAudioEncoding,createCastAudioBitrateMeter}=await import('../public/cast-live-encoder.js');
+ const prior=globalThis.AudioEncoder;
+ class Quality{constructor(options){this.options=options}}
+ const attempts=[];const media={Quality,canEncodeAudio:async(codec,options)=>{assert.equal(codec,'opus');assert.equal(options.numberOfChannels,2);assert.equal(options.sampleRate,48000);attempts.push(options.quality.options);return true}};
+ try{
+  globalThis.AudioEncoder={isConfigSupported:async config=>({supported:true,config})};
+  assert.deepEqual(await chooseCastAudioEncoding(media),{bitrate:128000,mode:'constant'});
+  assert.deepEqual(attempts,[{bitrate:128000,bitrateMode:'constant'}]);
+  assert.deepEqual(await chooseCastAudioEncoding(media),{bitrate:128000,mode:'constant'});
+  assert.equal(attempts.length,1);
+  globalThis.AudioEncoder={isConfigSupported:async()=>({supported:false})};
+  assert.deepEqual(await chooseCastAudioEncoding({...media}),{bitrate:160000,mode:'variable'});
+  assert.deepEqual(await chooseCastAudioEncoding({Quality,canEncodeAudio:async(_c,o)=>o.quality.options.bitrate===96000}),{bitrate:96000,mode:'variable'});
+  const meter=createCastAudioBitrateMeter();for(let i=0;i<101;i++)meter.packet({byteLength:320,duration:.02});assert.equal(meter.kbps,128);
+ }finally{if(prior===undefined)delete globalThis.AudioEncoder;else globalThis.AudioEncoder=prior}
+});
