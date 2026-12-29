@@ -1,11 +1,12 @@
-import {magazinePages,magazinePage,presentationMode,scoreSize,scoreOpacity,drawMagazine,turkeyClock} from './cast-magazine.js?v=215';
+import {showcaseSlot} from './cast-showcase.js?v=217';
+import {magazinePages,magazinePage,presentationMode,scoreSize,scoreOpacity,drawMagazine,turkeyClock} from './cast-magazine.js?v=217';
 import {CAST_NEWS_LOGO,castNewsOffset} from './cast-news.js?v=212';
 import {sameFixture,mergeFixtures} from './match-core.js?v=162';
 import {officialMatchRows} from './official-scores-ui.js?v=162';
 import {canonicalTeamKey,crestFor} from './team-crests.js?v=162';
 import {teamShort,safeKitColor,kitTextColor,parseRoster,lineupVisibleColumns,lineupHeading,lineupBenchPage,lineupMotion,lineupEase} from './cast-match.js?v=180';
 import {sponsorRotationAt} from './cast-media.js?v=183';
-import {broadcastScore,matchPhaseGraphic,goalBallPose} from './broadcast-studio.js?v=216';
+import {broadcastScore,matchPhaseGraphic,goalBallPose} from './broadcast-studio.js?v=217';
 export function selectCastMatch(saved,feed,params){
  const rows=officialMatchRows(mergeFixtures(saved||[],[],feed?.rows||[]),feed?.official);
  const id=params.get('match')||'';
@@ -132,7 +133,7 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
   animateNewsTicker();
  }
  function animateNewsTicker(){if(!$('newsTicker').hidden&&newsCycleWidth>0)$('newsTrack').style.transform='translateX('+(-castNewsOffset(state.newsTicker.startedAt,newsCycleWidth))+'px)'}
- function updateMagazineSponsor(url,now=Date.now()){const row=sponsorRotationAt(state?.sponsorRotation,state?.sponsorRotationStartedAt,now);magSponsorName=row?.name||state?.sponsorName||'';if(magSponsor===url)return;magSponsor=url;magImg=null;if(url){const im=new Image();im.onload=()=>{if(magSponsor===url)magImg=im};im.src=url}}
+ function updateMagazineSponsor(url,now=Date.now()){const row=state?.showcaseEnabled?showcaseSlot(state.showcaseImages,state.showcaseStartedAt,now)?.row:sponsorRotationAt(state?.sponsorRotation,state?.sponsorRotationStartedAt,now);if(state?.showcaseEnabled)url=state.showSponsor?imageURL(row?.image,location.origin):'';magSponsorName=row?.name||state?.sponsorName||'';if(magSponsor===url)return;magSponsor=url;magImg=null;if(url){const im=new Image();im.onload=()=>{if(magSponsor===url)magImg=im};im.src=url}}
  let lastSponsorURL='';
  function paintSponsorRotation(url=sponsorOnly(state,location.origin)){
   const visible=!lostAt&&!!url&&!state?.running&&$('magazineOverlay').hidden;if(url!==lastSponsorURL){lastSponsorURL=url;if(visible)setImage($('sponsorLogo'),url)}
@@ -155,7 +156,7 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
  function animateRemoteLineup(){
   if(state&&!$('clubGoal').hidden){if(clubGoalActive(state,Date.now(),lostAt))paintGoalBalls();else paintRemote()}
 
-  if(state&&!lostAt&&state.sponsorRotation?.length){const url=sponsorOnly(state,location.origin);if(url!==lastSponsorURL)paintSponsorRotation(url);if(!$('magazineOverlay').hidden)updateMagazineSponsor(url)}
+  if(state&&!lostAt&&(state.sponsorRotation?.length||state.showcaseEnabled)){const url=sponsorOnly(state,location.origin);if(url!==lastSponsorURL)paintSponsorRotation(url);if(!$('magazineOverlay').hidden)updateMagazineSponsor(url)}
   if(state?.scene==='lineup'&&lineupSince&&!$('scene').hidden){
    const motion=lineupMotion(state.lineupStartedAt||lineupSince,state.lineupCloseAt);
    if(motion.done)paintRemote();else paintLineupMotion(motion);

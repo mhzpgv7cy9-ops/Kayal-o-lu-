@@ -46,7 +46,7 @@ export function mergeCastChanges(base,local,remote,now=Date.now()){
   }
   if(base.addedMinutes!==local.addedMinutes)next.addedMinutes=local.addedMinutes;
  }
- const groups=[['scene','lineupStartedAt','lineupCloseAt'],['goalSide','goalText','eventText','eventGraphic','eventUntil'],['sponsorName','sponsorImage','sponsorRotation','sponsorRotationStartedAt'],['homeCrest','awayCrest','homeColor','awayColor'],['score'],['showLogo'],['showSponsor'],['graphic'],['lowerThird'],['newsTicker'],['magazineEnabled','magazineStartedAt'],['magazineSponsors'],['magazineCaption'],['magazineTitle'],['scoreScale'],['scoreAlpha'],['youtubePrivacy'],['programVolume'],['programMuted'],['voiceTone'],['voiceIsolation'],['voiceOptIn']];
+ const groups=[['scene','lineupStartedAt','lineupCloseAt'],['goalSide','goalText','eventText','eventGraphic','eventUntil'],['sponsorName','sponsorImage','sponsorRotation','sponsorRotationStartedAt'],['homeCrest','awayCrest','homeColor','awayColor'],['score'],['showLogo'],['showSponsor'],['graphic'],['lowerThird'],['newsTicker'],['magazineEnabled','magazineStartedAt'],['showcaseEnabled','showcaseImages','showcaseStartedAt'],['magazineSponsors'],['magazineCaption'],['magazineTitle'],['scoreScale'],['scoreAlpha'],['youtubePrivacy'],['programVolume'],['programMuted'],['voiceTone'],['voiceIsolation'],['voiceOptIn']];
  for(const group of groups)if((sameFixture||base.match?.id!==local.match?.id||!group.includes('goalSide'))&&group.some(key=>!eq(base[key],local[key])))for(const key of group)next[key]=local[key];
  return next;
 }
