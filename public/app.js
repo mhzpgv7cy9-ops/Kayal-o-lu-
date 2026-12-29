@@ -1,4 +1,4 @@
-import {tvScheduleView} from './tv-schedule-view.js?v=224';
+import {tvScheduleView} from './tv-schedule-view.js?v=226';
 import {youtubeVideoID} from './cast-tools.js?v=162';
 import {readEsamePhoto,readKnownRosterPhoto,normalizeKnownEsame} from './cast-lineup-ocr.js?v=178';
 // The large broadcast studio is loaded only when an administrator opens it.

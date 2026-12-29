@@ -17,13 +17,20 @@ KAYALICAST 24 SAAT • MAC
    sürece arka plandaki yayın devam eder. Mac'in kapağını açık, adaptörünü
    takılı tutun; elle Uyut/Kapat komutunu kullanmayın.
 5. Durdur ile medya aktarımı biter. YouTube Studio'daki bitişi de kontrol edin.
-   24 saat sonunda aktarım otomatik biter. 24 saat boyunca hazırlanan program arşivi
-   tekrar eder; programlar otomatik tekrar eder. Yayının 12 saat üzerindeki arşiv kaydı
+   Otomatik TV modunda saatlik veri alınır; haber kartlı video, Türkçe sistem
+   sesi (Mac'te Türkçe bir ses yüklüyse) ve kayan altyazı arka planda hazırlanır.
+   Bir sonraki program sınırında yeni içerik sıraya alınır. Ağ hatasında arşiv
+   yayınlanmaya devam eder; YouTube bağlantısı kesilirse Studio'yu kontrol edin.
+   24 saat sonunda durdur seçeneğini işaretleyebilir veya elle durdurana kadar
+   yayın yapabilirsiniz. Açık bıraktığınız program listesindeki içerikler tekrarlanır. Yayının 12 saat üzerindeki arşiv kaydı
    YouTube tarafından garanti edilmez.
 
 Ek servis ücreti yok. Yayın Mac'ten doğrudan YouTube'a RTMPS ile gider.
 Kamera ve mikrofon kullanımı yoktur. Üçüncü taraf reklam videosu yoktur.
-Arşivi güncellemek için yayını durdurup Arşivi hazırla seçeneğine basın.
+Bu sürümü ilk açışta mevcut yayını bitirip eski yayın motorunu kapatın; ardından
+Arşivi hazırla seçeneğiyle programları bir kez hazırlayın. Daha sonraki saatlik
+haberler otomatik alınır. Türkçe ses için macOS Erişilebilirlik > Sesli İçerik
+ayarlarından bir Türkçe sistem sesi yüklenebilir. Ses yoksa haber kartları yazılıdır.
 Video kaynakları: https://kayaliogluspor.vercel.app/media/ks-tv-program-sources.txt
 FFmpeg gerekirse https://github.com/eugeneware/ffmpeg-static/releases/tag/b6.1.1
 adresinden SHA-256 doğrulaması ile indirilir; FFmpeg'in kendi lisansı geçerlidir.
