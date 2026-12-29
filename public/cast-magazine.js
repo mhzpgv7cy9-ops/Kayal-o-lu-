@@ -32,6 +32,9 @@ export function drawMagazineClock(ctx,now=Date.now()){box(ctx,1090,672,190,48,'#
 export function drawMagazine(ctx,{video,logo,sponsor,match,phase,page,now=Date.now(),startedAt=now,showLogo=true,test=false,news=false,overlay=false}={}){
  const left=900,right=380;
  if(!overlay){box(ctx,0,0,1280,720,'#151820');box(ctx,0,30,left,585,'#101216');if(video?.readyState>=2)contained(ctx,video,0,30,left,585);else label(ctx,'KAMERA BEKLENİYOR',450,295,28,'#d7dae2','center')}box(ctx,0,0,left,30,'#f0eee7');
+ // Reference layout: sponsor occupies the large left picture area. Keep a
+ // visible border of live camera around the acknowledgement, and never crop.
+ if(sponsor){box(ctx,26,108,848,465,'rgba(16,18,25,.82)');box(ctx,32,114,836,453,'#f7f5ef');label(ctx,'YAYIN SPONSORUMUZ',450,142,18,'#7c152c','center',800);contained(ctx,sponsor,56,162,788,388);}
  if(showLogo)contained(ctx,logo,14,38,75,68);
  label(ctx,'KAYALIOĞLUSPOR TV',16,15,17,'#7e1128','left',450);
  if(test)label(ctx,'DENEME · YAYIN YOK',880,15,15,'#7e1128','right',260);
@@ -41,15 +44,13 @@ export function drawMagazine(ctx,{video,logo,sponsor,match,phase,page,now=Date.n
  const elapsed=Math.max(0,now-startedAt)%CAST_MAGAZINE_INTERVAL;
  ctx.save();ctx.globalAlpha=Math.min(1,.25+elapsed/400);
  if(page?.kind==='PUAN DURUMU'){label(ctx,'TAKIM',left+20,135,15,'#ffda55','left',211);for(const [i,h] of ['O','AV','P'].entries())label(ctx,h,left+252+i*43,135,15,'#ffda55','center',37);
-  (page.rows||[]).forEach((r,i)=>{const y=150+i*27;box(ctx,left+9,y,right-18,26,i%2?'#491829':'#5a1c32');label(ctx,r[0],left+18,y+13,16,'#fff','left',224);for(let j=1;j<4;j++)label(ctx,r[j],left+252+(j-1)*43,y+13,16,j===3?'#ffdc55':'#fff','center',37)});
- }else if(page?.rows?.length){page.rows.forEach((r,i)=>{const y=127+i*65;box(ctx,left+9,y,right-18,62,i%2?'#491829':'#5a1c32');label(ctx,r[0],left+18,y+14,16,'#fff','left',230);label(ctx,r[1],left+18,y+33,16,'#fff','left',230);label(ctx,r[2],left+right-19,y+22,17,'#ffdc55','right',111);label(ctx,r[3],left+18,y+51,12,'#e7d6da','left',320)})}
+  (page.rows||[]).forEach((r,i)=>{const y=150+i*38;box(ctx,left+9,y,right-18,36,i%2?'#491829':'#5a1c32');label(ctx,r[0],left+18,y+18,18,'#fff','left',224);for(let j=1;j<4;j++)label(ctx,r[j],left+252+(j-1)*43,y+18,18,j===3?'#ffdc55':'#fff','center',37)});
+ }else if(page?.rows?.length){page.rows.forEach((r,i)=>{const y=127+i*94;box(ctx,left+9,y,right-18,90,i%2?'#491829':'#5a1c32');label(ctx,r[0],left+18,y+20,18,'#fff','left',230);label(ctx,r[1],left+18,y+47,18,'#fff','left',230);label(ctx,r[2],left+right-19,y+34,19,'#ffdc55','right',111);label(ctx,r[3],left+18,y+70,14,'#e7d6da','left',320)})}
  else label(ctx,'Yayımlanmış kayıt yok',left+190,235,18,'#fff','center',340);
  ctx.restore();
  const dt=page?.date?.slice(0,10)||'';
- label(ctx,'KAYNAK: MANİSA ASKF'+(dt?' · '+dt.split('-').reverse().join('.'):'') ,left+16,405,12,'#ffdf8a','left',right-30);
- // Full sponsor artwork is contained, never cropped; no standalone commercial.
- box(ctx,left+9,418,right-18,187,'#f5f2eb');label(ctx,'YAYIN SPONSORU',left+190,435,13,'#761329','center',350);
- if(sponsor)contained(ctx,sponsor,left+18,450,right-36,143);else label(ctx,'KAYALIOĞLUSPOR TV',left+190,515,20,'#761329','center',335);
+ box(ctx,left+9,514,right-18,91,'#251b26');label(ctx,'2026–2027 SEZONU',left+20,536,18,'#fff','left',right-40);
+ label(ctx,'KAYNAK: MANİSA ASKF'+(dt?' · '+dt.split('-').reverse().join('.'):'') ,left+20,569,14,'#ffdf8a','left',right-40);label(ctx,'10 SANİYEDE BİR YENİ EKRAN',left+20,591,12,'#e7d6da','left',right-40);
  box(ctx,0,615,255,57,'#ffcc28');box(ctx,255,615,1025,57,'#25252d');
  const caption=phase==='half'?'DEVRE ARASI':phase==='end'?'MAÇ SONU':'BİRAZDAN';
  label(ctx,caption,127,643,29,'#471225','center',245);
