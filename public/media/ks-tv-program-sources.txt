@@ -45,3 +45,97 @@ https://kayaliogluspor.vercel.app/media/cast-news-bulletin-sources.txt
 Türkçe yapay anlatım: Enpe AI TTS (Apache-2.0 model), Turbo6, erkek_4. https://huggingface.co/Enpeai/enpe-ai-tts
 Vocos model: MIT. Eğitim veri seti: CC BY 4.0, model kartındaki atıflara bakın.
 Görsel kaynaklar lisans şartları ve eser sahipleriyle belirtilmiştir; kaynak sahiplerinin Kayalıoğluspor TV'yi desteklediği anlamına gelmez. Kullanım tüm üçüncü taraf haklarını veya YouTube Content ID taleplerini garanti etmez. Programlar düzenlenerek, bilgilendirme amacıyla hazırlanmıştır.
+
+
+30 ARALIK 2026 — 18 YENİ PROGRAM
+Yeni içerikler özgün Türkçe editoryal anlatım, özgün grafikler ve belirtilen kulüp arşiv fotoğraflarıyla hazırlanmıştır. Görüntü kaynağı olarak profesyonel maç yayınları kullanılmamıştır. Ses: Enpe AI TTS erkek 4 sentetik sesi, Apache 2.0; Vocos MIT; eğitim verisi CC BY 4.0. https://huggingface.co/Enpeai/enpe-ai-tts
+
+ks-tv-sal-a.mp4 — Süper Amatör Lig • A Grubu
+Manisa ASKF • 27 Aralık 2026
+https://manisaaskf.com.tr/puan-durumlari?group=0&league=5&season=1
+Görseller: özgün tablo / grafik.
+
+ks-tv-sal-b.mp4 — Süper Amatör Lig • B Grubu
+Manisa ASKF • 27 Aralık 2026
+https://manisaaskf.com.tr/puan-durumlari?group=0&league=5&season=1
+Görseller: özgün tablo / grafik.
+
+ks-tv-sal-c.mp4 — Süper Amatör Lig • C Grubu
+Manisa ASKF • 27 Aralık 2026
+https://manisaaskf.com.tr/puan-durumlari?group=0&league=5&season=1
+Görseller: özgün tablo / grafik.
+
+ks-tv-birinci-akhisar.mp4 — 1. Amatör • Akhisar
+Manisa ASKF • 27 Aralık 2026
+https://manisaaskf.com.tr/puan-durumlari?group=0&league=4&season=1
+Görseller: özgün tablo / grafik.
+
+ks-tv-birinci-alasehir.mp4 — 1. Amatör • Alaşehir
+Manisa ASKF • 27 Aralık 2026
+https://manisaaskf.com.tr/puan-durumlari?group=0&league=4&season=1
+Görseller: özgün tablo / grafik.
+
+ks-tv-birinci-merkeza.mp4 — 1. Amatör • Merkez A
+Manisa ASKF • 27 Aralık 2026
+https://manisaaskf.com.tr/puan-durumlari?group=0&league=4&season=1
+Görseller: özgün tablo / grafik.
+
+ks-tv-birinci-merkezb.mp4 — 1. Amatör • Merkez B
+Manisa ASKF • 27 Aralık 2026
+https://manisaaskf.com.tr/puan-durumlari?group=0&league=4&season=1
+Görseller: özgün tablo / grafik.
+
+ks-tv-birinci-salihli.mp4 — 1. Amatör • Salihli
+Manisa ASKF • 27 Aralık 2026
+https://manisaaskf.com.tr/puan-durumlari?group=0&league=4&season=1
+Görseller: özgün tablo / grafik.
+
+ks-tv-birinci-turgutlu.mp4 — 1. Amatör • Turgutlu
+Manisa ASKF • 27 Aralık 2026
+https://manisaaskf.com.tr/puan-durumlari?group=0&league=4&season=1
+Görseller: özgün tablo / grafik.
+
+ks-tv-coach.mp4 — Teknik direktörün değerlendirmesi
+Kulübün 19 Aralık maç sonu röportajı
+Kulüp tarafından sağlanan röportaj metni
+Fotoğraf: kulüp arşivi (coach-deniz-kerem-kacar.webp).
+
+ks-tv-fourgoals.mp4 — Dört gollü galibiyet
+Kulüp arşivi • Manisa ASKF
+https://www.akhisardahaber.com/spor/kayalioglu-golmarmaraspor-golmarmaraspor/760
+Fotoğraf: kulüp arşivi (golmarmara-ozet.webp).
+
+ks-tv-awayrun.mp4 — Deplasmanda üç galibiyet
+Kulüp maç arşivi • Manisa ASKF
+https://manisaaskf.com.tr/puan-durumlari?group=0&league=4&season=1
+Fotoğraf: kulüp arşivi (soma-mucadele.webp).
+
+ks-tv-karabulut.mp4 — Sıradaki maç: Karabulut
+Manisa ASKF • kulüp programı
+https://manisaaskf.com.tr/haftalik-bultenler
+Fotoğraf: kulüp arşivi (takim-siyah.webp).
+
+ks-tv-superkupa.mp4 — Süper Kupa takvimi
+TFF • 25 Aralık 2026
+https://www.tff.org/default.aspx?ftxtID=52116&pageID=285
+Görseller: özgün tablo / grafik.
+
+ks-tv-transfer.mp4 — Ara transfer dönemi
+TFF • 14 Mayıs 2026
+https://www.tff.org/default.aspx?ftxtID=50633&pageID=687
+Görseller: özgün tablo / grafik.
+
+ks-tv-basketbol.mp4 — Kadınlar Türkiye Kupası
+Türkiye Basketbol Federasyonu • 28 Aralık
+https://www.tbf.org.tr/ligler/14595/haber/halkbank-kadinlar-turkiye-kupasi-2026-2027-de-sampiyon-galatasaray-cagdas-faktoring-2026-12-28
+Görseller: özgün tablo / grafik.
+
+ks-tv-globe.mp4 — Dünya futbol ödülleri
+Anadolu Ajansı • 28 Aralık 2026
+https://www.aa.com.tr/tr/spor/arda-guler-maradona-odulunun-sahibi-oldu/4173951
+Görseller: özgün tablo / grafik.
+
+ks-tv-ofsayt.mp4 — Futbolun kuralları: Ofsayt
+IFAB • Oyun Kuralları, Kural 11
+https://www.theifab.com/laws/latest/offside/
+Görseller: özgün tablo / grafik.

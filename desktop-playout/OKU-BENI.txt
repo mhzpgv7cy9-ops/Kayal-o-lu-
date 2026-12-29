@@ -4,7 +4,7 @@ KAYALICAST 24 SAAT • MAC
    macOS uyarırsa dosyayı inceleyin, Finder'da Control-tık > Aç seçin.
    Güvenlik ayarlarını kapatmayın. Kaynak kod aynı klasörde kayalicast24.pl olarak okunabilir.
 2. KayalıCast yerel tarayıcı paneli açılır (127.0.0.1:18756). Arşivi hazırla
-   düğmesi altı yayın videosunu ve gerekirse ücretsiz FFmpeg'i doğrulanmış
+   düğmesi güncel yayın arşivindeki videoları ve gerekirse ücretsiz FFmpeg'i doğrulanmış
    kaynaklardan indirip 720p30 H.264 / AAC 128 kbps program döngüsünü hazırlar.
 3. YouTube Studio'da Kayalıoğluspor TV kanalında yeni yayın oluşturun.
    İlk test GİZLİ olsun. Otomatik başlat ve otomatik durdur ayarlarını açın.
@@ -15,12 +15,13 @@ KAYALICAST 24 SAAT • MAC
    ama Mac'iniz uyumamalı, kapanmamalı veya internetten ayrılmamalıdır.
    Mac'in kapağını açık, adaptörünü takılı tutun.
 5. Durdur ile medya aktarımı biter. YouTube Studio'daki bitişi de kontrol edin.
-   24 saat sonunda aktarım otomatik biter. 24 saat boyunca aynı kısa arşiv
-   tekrar eder; yeni içerik değildir. Yayının 12 saat üzerindeki arşiv kaydı
+   24 saat sonunda aktarım otomatik biter. 24 saat boyunca hazırlanan program arşivi
+   tekrar eder; programlar otomatik tekrar eder. Yayının 12 saat üzerindeki arşiv kaydı
    YouTube tarafından garanti edilmez.
 
 Ek servis ücreti yok. Yayın Mac'ten doğrudan YouTube'a RTMPS ile gider.
 Kamera ve mikrofon kullanımı yoktur. Üçüncü taraf reklam videosu yoktur.
+Arşivi güncellemek için yayını durdurup Arşivi hazırla seçeneğine basın.
 Video kaynakları: https://kayaliogluspor.vercel.app/media/ks-tv-program-sources.txt
 FFmpeg gerekirse https://github.com/eugeneware/ffmpeg-static/releases/tag/b6.1.1
 adresinden SHA-256 doğrulaması ile indirilir; FFmpeg'in kendi lisansı geçerlidir.

@@ -1,4 +1,4 @@
-import {tvScheduleView} from './tv-schedule-view.js?v=222';
+import {tvScheduleView} from './tv-schedule-view.js?v=224';
 import {youtubeVideoID} from './cast-tools.js?v=162';
 import {readEsamePhoto,readKnownRosterPhoto,normalizeKnownEsame} from './cast-lineup-ocr.js?v=178';
 // The large broadcast studio is loaded only when an administrator opens it.
@@ -280,7 +280,7 @@ function adminView(){
  if(editGroup==='kayaiMemory')return [heading('Yönetim paneli','kayAI öğrenme ve bilgi onayı.',logout),tabs,kayaiMemoryAdmin({E,button,toast})];
  if(editGroup==='inbox')return [heading('Yönetim paneli','Taraftarların özel mesajları ve kulüp yanıtları.',logout),tabs,adminInboxView({E,button,toast})];
  if(editGroup==='broadcast'&&!broadcastStudioView){
-  if(!broadcastLoading&&!broadcastError)broadcastLoading=import('./broadcast-studio.js?v=223').then(mod=>{broadcastStudioView=mod.broadcastStudioView;broadcastError=''}).catch(()=>{broadcastError='Yayın stüdyosu yüklenemedi. Bağlantıyı kontrol et.'}).finally(()=>{broadcastLoading=null;if(page==='admin'&&editGroup==='broadcast')render()});
+  if(!broadcastLoading&&!broadcastError)broadcastLoading=import('./broadcast-studio.js?v=224').then(mod=>{broadcastStudioView=mod.broadcastStudioView;broadcastError=''}).catch(()=>{broadcastError='Yayın stüdyosu yüklenemedi. Bağlantıyı kontrol et.'}).finally(()=>{broadcastLoading=null;if(page==='admin'&&editGroup==='broadcast')render()});
   return [heading('Yönetim paneli','KayalıCast Pro · profesyonel yayın masası',logout),tabs,E('section','card',E('p','meta',broadcastError||'Yayın stüdyosu hazırlanıyor…'),broadcastError?button('Tekrar dene',()=>{broadcastError='';render()},'outline'):null)];
  }
  if(editGroup==='broadcast')return [heading('Yönetim paneli','KayalıCast Pro · profesyonel yayın masası',logout),tabs,broadcastStudioView({matches:publicMatches(),getMatches:publicMatches,crestFor:name=>crestFor(name,currentAppearance().crests),sponsors:data.sponsors||[],players:currentRoster().filter(p=>!p.coach),videoID:data.youtube?.video,openTVSettings:()=>{editGroup='youtube';editId=null;render()},onExit:()=>{editGroup='live';editId=null;render()}})];

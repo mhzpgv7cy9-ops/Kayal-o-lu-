@@ -1,22 +1,40 @@
 // Local 24-hour sports information channel. No camera, microphone or YouTube publishing.
-export const EDITION='29.12.2026 • 23.55 TSİ';
+export const EDITION='30.12.2026 • 01.00 TSİ';
 export const PROGRAMS=[
- 'Gece Spor Bülteni','Avrupa’da Futbol','Manisa Amatör Ligleri','Kayalıoğluspor Arşivi',
- 'Dünya Spor Gündemi','Puan Durumu ve Fikstür','Günaydın Spor','Türkiye’de Futbol',
- 'Manisa Spor Sabahı','Süper Amatör Lig','1. Amatör Lig','Altyapı ve Genç Futbol',
- 'Öğle Spor Haberleri','Transfer Masası','Amatör Futbol Dosyası','Kayalıoğluspor Gündemi',
- 'Dünya Ligleri','Manisa’dan Spor','Akşam Spor Bülteni','Maça Doğru',
- 'Kayalıoğluspor TV Ana Haber','Futbol Analiz','Günün Maçları ve Sonuçlar','Sporun Gecesi'
+ "Dünya ve Türkiye Spor Haberleri",
+ "Dünya futbol ödülleri",
+ "Süper Amatör Lig • A Grubu",
+ "Süper Amatör Lig • B Grubu",
+ "Süper Amatör Lig • C Grubu",
+ "1. Amatör • Akhisar",
+ "1. Amatör • Alaşehir",
+ "1. Amatör • Merkez A",
+ "1. Amatör • Merkez B",
+ "1. Amatör • Salihli",
+ "1. Amatör • Turgutlu",
+ "Futbolun kuralları: Ofsayt",
+ "Kadınlar Türkiye Kupası",
+ "Ara transfer dönemi",
+ "Dünyadan Amatör Futbol",
+ "Teknik direktörün değerlendirmesi",
+ "Tribünün Sesi",
+ "Deplasmanda üç galibiyet",
+ "Dört gollü galibiyet",
+ "Sıradaki maç: Karabulut",
+ "Akhisar Grubu Haber Bülteni",
+ "Futbolun Taktik Tahtası",
+ "Süper Kupa takvimi",
+ "Manisa Amatör Ligler"
 ];
 export const HEADLINES=[
- 'DÜNYA | Arda Güler, Dubai’de düzenlenen Globe Soccer töreninde Maradona Ödülü’nü aldı.',
- 'AVRUPA | Şampiyonlar Ligi’nin 7. hafta karşılaşmaları 19 ve 20 Ocak’ta oynanacak.',
- 'TÜRKİYE | TFF, Türkiye Kupası son 16 turu nedeniyle Süper Lig 17. hafta programını yeniden düzenledi.',
- 'TÜRKİYE | 2026 yılında Türk okçuluğu uluslararası yarışmalarda 84 madalya kazandı.',
- 'MANİSA SAL | A: Çağlak İdman Yurdu 16, B: Salihli Belediye 13, C: Yıldızspor 45 FK 12 puanla lider.',
- '1. AMATÖR | Akhisar 1922 22, Killik GB Belediye 13, Hacırahmanlı 25 puanla gruplarında lider.',
- '1. AMATÖR | Yunusemre Belediye 30, Kocaçeşme 27, Egespor 27 puanla gruplarında lider.',
- 'KAYALIOĞLUSPOR | 8 maçta 18 puanla üçüncü. Karabulut karşılaşması 10 Ocak 13.00 olarak planlanıyor; resmî bülten bekleniyor.'
+ "DÜNYA | Arda Güler, Globe Soccer’da Maradona Ödülü ve La Liga sezonun golü ödülünü aldı.",
+ "TÜRKİYE | Süper Kupa yarı finalleri 4 ve 5 Ocak, final 9 Ocak Antalya’da.",
+ "TRANSFER | TFF: Ara transfer dönemi 1 Ocak–5 Şubat 2027.",
+ "BASKETBOL | Kadınlar Türkiye Kupası finalinde Galatasaray Çağdaş Faktoring, Fenerbahçe Tarfin’i 55–51 yendi.",
+ "MANİSA SAL | A: Çağlak İY 16, B: Salihli Belediye 13, C: Yıldızspor 45 FK 12 puanla lider.",
+ "1. AMATÖR | Akhisar 1922 22, Killik 13, Hacırahmanlı 25, Yunusemre 30, Kocaçeşme ve Egespor 27 puanla lider.",
+ "KAYALIOĞLUSPOR | 8 maçta 18 puanla üçüncü, Karabulut maçı 10 Ocak 13.00 olarak planlanıyor; resmî bülten bekleniyor.",
+ "AVRUPA | Şampiyonlar Ligi 7. hafta maçları 19–20 Ocak; lig aşamasının son haftası 27 Ocak."
 ];
 export const CARDS=[
  {group:'Dünya',title:'Arda Güler’e Maradona Ödülü',body:'Milli futbolcu, Dubai’deki Globe Soccer töreninde teknik yeteneği ve yaratıcılığıyla ödüllendirildi.',source:'Real Madrid',url:'https://www.realmadrid.com/en-US/news/football/first-team/latest-news/arda-guler-recibe-el-premio-maradona-en-los-globe-soccer-2026-28-12-2026'},

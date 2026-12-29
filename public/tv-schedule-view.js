@@ -1,5 +1,5 @@
-import {programmeAt,TV_LIBRARY,TV_PROGRAM_SOURCES} from './tv-program-library.js?v=222';
-import {EDITION,PROGRAMS,HEADLINES,clockSlot,scheduledCard} from './tv-schedule.js?v=221';
+import {programmeAt,TV_LIBRARY,TV_PROGRAM_SOURCES} from './tv-program-library.js?v=224';
+import {EDITION,PROGRAMS,HEADLINES,clockSlot,scheduledCard} from './tv-schedule.js?v=224';
 import {CAST_NEWS_LOGO} from './cast-news.js?v=212';
 export function tvScheduleView(doc=document){
  const el=(tag,cls,text)=>{const n=doc.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n};
@@ -22,8 +22,8 @@ export function tvScheduleView(doc=document){
  video.addEventListener('ended',()=>{if(videoMode==='news')showScreen();else if(videoMode==='schedule')playScheduled()});
  video.addEventListener('error',()=>{if(videoMode==='schedule')programmeStatus.textContent='Video yüklenemedi; sıradaki programa otomatik geçilecek. İzlemek için internet bağlantınızı kontrol edin.'});
   pause.addEventListener('click',()=>{const p=track.classList.toggle('paused');pause.textContent=p?'Altyazıyı sürdür':'Altyazıyı duraklat';pause.setAttribute('aria-pressed',String(p))});
- const details=el('details','tv24-programs');details.append(el('summary','','24 saatlik yayın planı'));const list=el('ol','');for(const [i,title] of PROGRAMS.entries())list.append(el('li','',String(i).padStart(2,'0')+'.00  '+title));details.append(list);const archive=el('details','tv24-programs');archive.append(el('summary','','Hazır video programları'));const archiveList=el('ol','');for(const item of Object.values(TV_LIBRARY)){const row=el('li',''),a=el('a','',item.title+' · '+Math.floor(item.duration/60)+':'+String(item.duration%60).padStart(2,'0'));a.href=item.url;a.target='_blank';a.rel='noopener noreferrer';row.append(a);archiveList.append(row)}archive.append(archiveList);
- bar.append(logo,mode,clock);content.append(group,heading,body,source);screen.append(cover,content);timing.append(now,next);shell.append(bar,screen,video,programmeStatus,news,timing,el('p','tv24-edition','Haber derlemesi: '+EDITION+' • Arşiv/tekrar içerikleri. Program başlıkları yayın planıdır; mevcut bilgi ekranı döner.'),programmeWatch,watch,pause,programmeCredits,details,archive);
+ const details=el('details','tv24-programs');details.append(el('summary','','24 saatlik yayın planı'));const list=el('ol','');for(const [i,title] of PROGRAMS.entries())list.append(el('li','',String(i).padStart(2,'0')+'.00  '+title));details.append(list);const archive=el('details','tv24-programs');archive.append(el('summary','','Hazır video programları (24)'));const archiveList=el('ol','');for(const item of Object.values(TV_LIBRARY)){const row=el('li',''),a=el('a','',item.title+' · '+Math.floor(item.duration/60)+':'+String(item.duration%60).padStart(2,'0'));a.href=item.url;a.target='_blank';a.rel='noopener noreferrer';row.append(a);archiveList.append(row)}archive.append(archiveList);
+ bar.append(logo,mode,clock);content.append(group,heading,body,source);screen.append(cover,content);timing.append(now,next);shell.append(bar,screen,video,programmeStatus,news,timing,el('p','tv24-edition','Haber derlemesi: '+EDITION+' • 24 farklı program • Arşiv/tekrar içerikleri. Her saat ilgili program önceliklidir.'),programmeWatch,watch,pause,programmeCredits,details,archive);
  let last=null,slot=-1;
  function refresh(){
   playScheduled();const time=clockSlot();clock.textContent=[time.hour,time.minute,time.second].map(v=>String(v).padStart(2,'0')).join(':')+' TSİ';if(slot!==time.hour){slot=time.hour;now.textContent='Yayın planı: '+time.title;next.textContent='Sırada: '+time.next;[...list.children].forEach((n,i)=>n.classList.toggle('current',i===slot))}
