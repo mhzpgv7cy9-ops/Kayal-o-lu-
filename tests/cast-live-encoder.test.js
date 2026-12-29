@@ -44,3 +44,31 @@ test('joining director during direct publishing preserves existing camera, encod
  assert.match(studio,/if\(role==='camera'&&!publishingCamera\)closeCamera\(\);const keepLocal=role==='camera'&&publishingCamera,keepMatch=hybridRoom\|\|keepLocal\?currentMatch\(\):null;.*publishingCamera=false/);
  assert.match(studio,/now-lastCleanDraw>=95/);
 });
+
+test('program audio keeps a stable source while muting and resumes its actual gain',async()=>{
+ const {openCastAudio}=await import('../public/cast-live-encoder.js');
+ const old=globalThis.MediaStream;let created=0,disconnected=0,values=[],closed=false;
+ globalThis.MediaStream=class {constructor(tracks){this.tracks=tracks}};
+ const n=()=>({connect(){},disconnect(){},start(){},stop(){},offset:{value:0}});
+ class AudioContext{
+  state='running';currentTime=0;
+  resume(){return Promise.resolve()}
+  createMediaStreamDestination(){return {...n(),stream:{getTracks:()=>[{stop(){}}]}}}
+  createConstantSource(){return n()}
+  createGain(){return {...n(),gain:{value:1,setTargetAtTime(v){values.push(v)}}}}
+  createAnalyser(){return {...n(),fftSize:1024,getFloatTimeDomainData(a){a.fill(.1)}}}
+  createMediaStreamSource(stream){created++;assert.ok(stream.tracks[0]);return {...n(),disconnect(){disconnected++}}}
+  async close(){closed=true}
+ }
+ try{
+  const audio=openCastAudio({defaultView:{AudioContext}});await audio.ready();
+  const mic={kind:'audio',readyState:'live',enabled:true,muted:false};
+  audio.select(mic);audio.setGain(.8);assert.equal(values.at(-1),.8);
+  mic.enabled=false;audio.select(mic);audio.setGain(.8);assert.equal(values.at(-1),0);assert.equal(created,1);
+  mic.enabled=true;audio.select(mic);audio.setGain(.8);assert.equal(values.at(-1),.8);assert.equal(created,1);
+  mic.muted=true;audio.select(mic);audio.setGain(1);assert.equal(values.at(-1),0);
+  mic.muted=false;audio.select(mic);audio.setGain(1);assert.equal(values.at(-1),1);
+  assert.ok(audio.level()>.09);audio.select(null);audio.setGain(1);assert.equal(values.at(-1),0);assert.equal(disconnected,1);
+  await audio.close();assert.ok(closed)
+ }finally{globalThis.MediaStream=old}
+});
