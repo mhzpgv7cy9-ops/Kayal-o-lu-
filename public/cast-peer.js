@@ -36,9 +36,9 @@ export function createCastPeer({api=castPeerApi,onStatus=()=>{},onStream=()=>{},
  if(!Number.isInteger(slot)||slot<1||slot>4)throw new Error('Kamera numarası 1–4 olmalıdır.');
  const request=(action,body)=>api(action,{...body,slot});
  let cameraRegistered=false,mode='',room='',peer='',pc=null,timer=null,generation=0,track=null,ended=null,hasAnswer=false,connected=false,answerAt=0,lastSuccess=0,lastDirector=0,lastDirectorStamp=0,disconnectAt=0,receivedStream=null;
- let lastRoomNotice=0;let relayAvailable=false,queuedStatus='',channel=null,receivedTracks=[],remoteEnabled=false,audioEnabled=false,commandSerial=0,commandBusy=false,commandTimer=null;
+ let lastRoomNotice=0;let relayAvailable=false,queuedStatus='',channel=null,receivedTracks=[],remoteEnabled=false,audioEnabled=false,commandSerial=0,commandBusy=false,commandTimer=null;const pendingAcks=new Map();
  const validCommand=c=>c&&['zoom','flip','video','mic','program'].includes(c.type)&&((c.type==='zoom'&&Number.isFinite(c.value)&&c.value>=0.5&&c.value<=20)||(c.type==='flip'&&['user','environment'].includes(c.value))||(['video','mic'].includes(c.type)&&typeof c.value==='boolean')||(c.type==='program'&&['replay','goalReplay','live'].includes(c.value)));
- const cleanState=s=>s&&typeof s==='object'?{remote:s.remote===true,audio:s.audio===true,...(s.program===true?{program:true,replayReady:s.replayReady===true,goalReady:s.goalReady===true,replaying:s.replaying===true,programLive:s.programLive===true}:{}),video:s.video===true,mic:s.mic===true,facing:['user','environment'].includes(s.facing)?s.facing:'unknown',zoom:Number.isFinite(s.zoom)&&s.zoom>=.5&&s.zoom<=20?s.zoom:null,min:Number.isFinite(s.min)&&s.min>=.5&&s.min<=20?s.min:null,max:Number.isFinite(s.max)&&s.max>=.5&&s.max<=20?s.max:null}:null;
+ const cleanState=s=>s&&typeof s==='object'?{remote:s.remote===true,audio:s.audio===true,...(s.program===true?{program:true,replayReady:s.replayReady===true,goalReady:s.goalReady===true,replaying:s.replaying===true,programLive:s.programLive===true}:{}),video:s.video===true,mic:s.mic===true,facing:['user','environment'].includes(s.facing)?s.facing:'unknown',zoom:Number.isFinite(s.zoom)&&s.zoom>=.5&&s.zoom<=20?s.zoom:null,min:Number.isFinite(s.min)&&s.min>=.5&&s.min<=20?s.min:null,max:Number.isFinite(s.max)&&s.max>=.5&&s.max<=20?s.max:null,...(Number.isFinite(s.zoomStep)&&s.zoomStep>0&&s.zoomStep<=19.5?{zoomStep:s.zoomStep}:{})}:null;
  const sendControl=value=>{if(channel?.readyState==='open')try{channel.send(JSON.stringify(value));return true}catch{}return false};
  function pushState(){if(mode!=='camera')return;const state=cleanState(getDeviceState());if(state)sendControl({kind:'state',state:{...state,remote:remoteEnabled&&state.remote,audio:(audioEnabled||state.program===true)&&state.audio}})}
  function bindChannel(ch,g){
@@ -48,7 +48,7 @@ export function createCastPeer({api=castPeerApi,onStatus=()=>{},onStream=()=>{},
    if(!alive(g)||typeof event.data!=='string'||event.data.length>2048)return;
    let data;try{data=JSON.parse(event.data)}catch{return}
    if(data.kind==='room-changed'){if(now()-lastRoomNotice>=150){lastRoomNotice=now();onRoomChanged()}return}
-   if(mode==='director'&&['state','ack'].includes(data.kind)){const state=cleanState(data.state);if(state)onDeviceState(state,data.kind==='ack'?{id:data.id,ok:data.ok===true}:null);return}
+   if(mode==='director'&&['state','ack'].includes(data.kind)){const state=cleanState(data.state);if(state){onDeviceState(state,data.kind==='ack'?{id:data.id,ok:data.ok===true}:null);if(data.kind==='ack'){const pending=pendingAcks.get(data.id);if(pending){pendingAcks.delete(data.id);clearTimeout(pending.timer);pending.resolve(data.ok===true)}}}return}
    if(mode!=='camera'||data.kind!=='command'||!Number.isSafeInteger(data.id)||data.id<1||!validCommand(data.command))return;
    if(commandBusy){const state=cleanState(getDeviceState());if(state)sendControl({kind:'ack',id:data.id,ok:false,state:{...state,remote:remoteEnabled&&state.remote,audio:(audioEnabled||state.program===true)&&state.audio}});return}
    commandBusy=true;let ok=false;
@@ -59,12 +59,14 @@ export function createCastPeer({api=castPeerApi,onStatus=()=>{},onStream=()=>{},
   if(ch.readyState==='open'&&mode==='camera')pushState();
  }
  function command(command){if(mode!=='director'||!validCommand(command)||channel?.readyState!=='open')return false;return sendControl({kind:'command',id:++commandSerial,command})}
+ function commandWithAck(command){if(mode!=='director'||!validCommand(command)||channel?.readyState!=='open'||pendingAcks.size>=1)return Promise.resolve(false);const id=++commandSerial;return new Promise(resolve=>{const timer=setTimeout(()=>{pendingAcks.delete(id);resolve(false)},3500);pendingAcks.set(id,{resolve,timer});if(!sendControl({kind:'command',id,command})){clearTimeout(timer);pendingAcks.delete(id);resolve(false)}})}
  async function replaceVideo(next){if(mode!=='camera'||!pc||!next||next.kind!=='video')return false;const p=pc,g=generation,sender=p.getSenders?.().find(s=>s.track?.kind==='video');if(!sender)return false;const old=track;try{await sender.replaceTrack(next);if(pc!==p||generation!==g||mode!=='camera')return false;old?.removeEventListener?.('ended',ended);track=next;track.addEventListener?.('ended',ended,{once:true});pushState();return true}catch{return false}}
 
  const status=(message,kind)=>{const signature=kind+'|'+message;if(signature!==queuedStatus){queuedStatus=signature;onStatus(message,kind)}};
  const alive=g=>g===generation&&!!mode;
  const schedule=(g,callback,delay=pollMs)=>{clearTimeout(timer);if(alive(g))timer=setTimeout(()=>{if(alive(g))void callback(g)},delay)};
  function clearConnection(){
+  for(const pending of pendingAcks.values()){clearTimeout(pending.timer);pending.resolve(false)}pendingAcks.clear();
   if(channel){channel.onopen=null;channel.onmessage=null;try{channel.close()}catch{}channel=null}receivedTracks=[];remoteEnabled=false;audioEnabled=false;commandBusy=false;onDeviceState(null,null);
   if(pc){pc.ontrack=null;pc.ondatachannel=null;pc.onconnectionstatechange=null;pc.oniceconnectionstatechange=null;try{pc.close()}catch{}pc=null}
   if(track&&ended)track.removeEventListener?.('ended',ended);
@@ -194,7 +196,7 @@ export function createCastPeer({api=castPeerApi,onStatus=()=>{},onStream=()=>{},
   mode='director';room=roomCode;peer='';lastSuccess=now();const g=++generation;
   status('Telefon kamerasının görüntü paylaşımı bekleniyor.','waiting');schedule(g,directorPoll,0);return true;
  }
- return {startCamera,startDirector,stop,command,pushState,replaceVideo,notifyRoom:()=>sendControl({kind:'room-changed'}),get active(){return !!mode},get role(){return mode}};
+ return {startCamera,startDirector,stop,command,commandWithAck,pushState,replaceVideo,notifyRoom:()=>sendControl({kind:'room-changed'}),get active(){return !!mode},get role(){return mode}};
 }
 
 
@@ -207,5 +209,5 @@ export function createCastMultiPeer(options={}){
  async function stop(){const stopped=++generation;role='';await Promise.all(peers.map(p=>p.stop()));return stopped;}
  async function startDirector(room,onlySlot=null){const stopped=await stop();if(stopped!==generation)return false;const g=++generation;role='director';const results=await Promise.all(peers.filter((p,i)=>!onlySlot||i+1===onlySlot).map(p=>p.startDirector(room)));if(g!==generation)return false;return results.every(Boolean)}
  async function startCamera(room,stream,slot=1,permissions={}){if(!Number.isInteger(slot)||slot<1||slot>CAST_CAMERA_SLOTS)return false;const stopped=await stop();if(stopped!==generation)return false;const g=++generation;role='camera';const result=await peers[slot-1].startCamera(room,stream,permissions);if(g!==generation)return false;if(!result)role='';return result}
- return {startDirector,startCamera,stop,notifyRoom:slot=>peers[slot-1]?.notifyRoom(),command:(slot,c)=>peers[slot-1]?.command(c)??false,pushState:slot=>peers[slot-1]?.pushState(),replaceVideo:(slot,t)=>peers[slot-1]?.replaceVideo(t)??false,get active(){return peers.some(p=>p.active)},get role(){return role}};
+ return {startDirector,startCamera,stop,notifyRoom:slot=>peers[slot-1]?.notifyRoom(),command:(slot,c)=>peers[slot-1]?.command(c)??false,commandWithAck:(slot,c)=>peers[slot-1]?.commandWithAck(c)??Promise.resolve(false),pushState:slot=>peers[slot-1]?.pushState(),replaceVideo:(slot,t)=>peers[slot-1]?.replaceVideo(t)??false,get active(){return peers.some(p=>p.active)},get role(){return role}};
 }

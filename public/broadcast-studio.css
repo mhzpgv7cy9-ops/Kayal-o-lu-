@@ -497,3 +497,6 @@ dialog.cast-reji-dialog .cast-room-input:focus{outline:2px solid #ffcd27;outline
 .cast-preview-zoom strong{grid-column:1/-1;font-size:11px;line-height:1.2;text-align:center}.cast-preview-zoom input{min-width:0;width:100%;height:30px;accent-color:#ffcd27;pointer-events:auto;touch-action:pan-x}.cast-preview-zoom button{min-width:28px;min-height:30px;height:30px;padding:3px 5px;font-size:11px}
 .cast-preview-zoom-presets{grid-column:1/-1;display:flex;gap:2px;flex-wrap:wrap;justify-content:center}.cast-preview-zoom-presets button:disabled{display:none}.cast-preview-zoom-presets button{min-width:27px;min-height:25px;height:25px;font-size:10px}
 @media(max-height:440px) and (orientation:landscape){.cast-preview-zoom{left:6px;top:19%;width:min(158px,25%);padding:4px;gap:2px}.cast-preview-zoom strong{font-size:10px}.cast-preview-zoom button{min-height:24px;height:24px;padding:2px 4px}.cast-preview-zoom input{height:24px}}
+/* Native range drag, touch and wheel stay on the zoom control, not the page. */
+.cast-preview-zoom .cast-preview-zoom-range,.cast-zoom-range{touch-action:none;cursor:ew-resize;pointer-events:auto}
+.cast-preview-zoom .cast-preview-zoom-range:disabled,.cast-zoom-range:disabled{cursor:not-allowed}

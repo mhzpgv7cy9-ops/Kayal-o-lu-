@@ -1,5 +1,5 @@
-import {DASH_FORMAT,dashProfile,encodeBase64,openCastAudio,loadCastEncoder,createCastLiveEncoder} from './cast-live-encoder.js?v=202';
-import {chooseCastProfile,measureCastUpload,CAST_PROFILE_CHOICES} from './cast-adaptive.js?v=202';
+import {DASH_FORMAT,dashProfile,encodeBase64,openCastAudio,loadCastEncoder,createCastLiveEncoder} from './cast-live-encoder.js?v=203';
+import {chooseCastProfile,measureCastUpload,CAST_PROFILE_CHOICES} from './cast-adaptive.js?v=203';
 const make=(doc,tag,text)=>{const e=doc.createElement(tag);if(text!=null)e.textContent=text;return e};
 const pause=ms=>new Promise(r=>setTimeout(r,ms));
 const CLUB_CHANNEL='UC5hDAWoPiNP-qc9fmiwo7CA';

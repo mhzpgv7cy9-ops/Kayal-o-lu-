@@ -185,3 +185,18 @@ test('hybrid monitor uses only slot one and replays via consenting phone; bidire
   pc.command(1,{type:'program',value:'live'});await eventually(()=>acks.some(a=>a.a?.ok===false));assert.equal(received.length,1);
  }finally{await phone.stop();await pc.stop()}
 });
+
+test('remote zoom serializes by acknowledgement; no obsolete intents are sent to camera',async()=>{
+ const {createLatestZoom}=await import('../public/cast-zoom.js');
+ let active='',offer='',answer='';const commands=[],releases=[];
+ const api=async(action,body)=>{if(action==='castPeerOffer'){active=body.peer;offer=body.sdp;return {peer:active}}if(action==='castPeerDirector')return {peer:active,offer:body.knownPeer===active?'':offer};if(action==='castPeerAnswer'){answer=body.sdp;return {ok:true}}if(action==='castPeerCamera')return {peer:active,answer:body.hasAnswer?'':answer,directorSeen:Date.now()};if(['castPeerLeave','castPeerClose'].includes(action)){active='';return {ok:true}}throw Error('Unknown action')};
+ const opts={api,PeerConnection:ControlPeer,MediaStreamClass:FakeStream,iceServers:[],pollMs:10};let st={remote:true,video:true,zoom:1,min:1,max:5,zoomStep:.1};let latest;
+ const pc=createCastPeer({...opts,onDeviceState:s=>latest=s});
+ const phone=createCastPeer({...opts,getDeviceState:()=>st,onCommand:c=>{commands.push(c.value);return new Promise(r=>releases.push(()=>{st={...st,zoom:c.value};r(true)}))}});
+ const queue=createLatestZoom(value=>pc.commandWithAck({type:'zoom',value}),{interval:0});
+ try{await pc.startDirector(room);await phone.startCamera(room,new FakeStream([new FakeTrack('video')]),{remote:true});await eventually(()=>latest?.remote);assert.equal(latest.zoomStep,.1);
+ const a=queue.request(2);await eventually(()=>commands.length===1);const b=queue.request(3),c=queue.request(4.9);assert.equal(await b,false);assert.deepEqual(commands,[2]);
+ releases.shift()();assert.equal(await a,true);await eventually(()=>commands.length===2);assert.deepEqual(commands,[2,4.9]);releases.shift()();assert.equal(await c,true);assert.equal(latest.zoom,4.9);
+ const d=queue.request(1.5);await eventually(()=>commands.length===3);await pc.stop();assert.equal(await d,false);
+ }finally{queue.cancel();await phone.stop();await pc.stop()}
+});
