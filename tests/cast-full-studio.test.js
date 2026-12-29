@@ -11,8 +11,8 @@ test('both full studios have a persistent picture-level YouTube entry, with actu
  assert.match(control,/element\.append\(heading,actions,status,row,note,watch\)/);
  assert.match(control,/● YouTube yayını başlat/);
  assert.doesNotMatch(css,/\.cast-hybrid-desk \.cast-tool-dock \[data-tool="youtube"\]/);
- assert.match(s,/isProgramReady:\(\)=>active&&!hybridDesk\(\)/);
- assert.match(s,/getProgramBlockReason:\(\)=>hybridDesk\(\)/);
+ assert.match(s,/isProgramReady:\(\)=>active&&!deviceTestBusy&&!hybridDesk\(\)/);
+ assert.match(s,/getProgramBlockReason:\(\)=>deviceTestBusy\?[^\n]+:hybridDesk\(\)/);
 });
 test('paired phone can use match settings and leave room without waiting for network or stopping encoder',()=>{
  const s=read('public/broadcast-studio.js'),app=read('public/app.js');

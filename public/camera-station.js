@@ -8,7 +8,7 @@ async function request(action,body){
 }
 async function enter(){
  status.textContent='Kamera ekranı açılıyor…';
- const {broadcastStudioView}=await import('./broadcast-studio.js?v=209');
+ const {broadcastStudioView}=await import('./broadcast-studio.js?v=210');
  const params=new URLSearchParams(location.hash.slice(1)),room=params.get('room'),slot=params.get('slot');const initialPairing=/^[a-f0-9]{32}$/i.test(room||'')&&/^[1-4]$/.test(slot||'')?room+':'+slot:'';
  if(!navigator.mediaDevices||typeof navigator.mediaDevices.getUserMedia!=='function')throw Error('Kamera erişimi bulunamadı. Safari ile HTTPS adresini açın.');
  root.replaceChildren(broadcastStudioView({document:doc,cameraOnly:true,initialPairing,matches:[],onExit:()=>location.replace('/camera.html')}));
