@@ -223,3 +223,13 @@ test('new DASH audio target is bounded and declared in total manifest bandwidth 
  await m.invoke('dashUpload',{body:{sessionId:made.data.sessionId,kind:'manifest',initialization:'AQID'}});
  const xml=m.requests.find(r=>r.options.method==='PUT').options.body.toString();assert.match(xml,/bandwidth="1328000"/);
 });
+test('new Full HD DASH declares the selected 6.8 Mbps video plus the audio rate; old sessions keep existing bandwidth',async()=>{
+ const m=mock();await m.finish(await m.begin());
+ const opts={channelId:channel,title:'1080p quality',confirm:true,width:1920,height:1080,frameRate:30,audioBitrate:128000};
+ assert.equal((await m.invoke('dashPrepare',{body:{...opts,videoBitrate:9000000}})).status,400);
+ const large=await m.invoke('dashProbe',{body:{quality:true,base64:Buffer.alloc(1024*1024,7).toString('base64')}});assert.equal(large.status,200);assert.equal(large.data.bytes,1024*1024);
+ assert.ok([400,413].includes((await m.invoke('dashProbe',{body:{quality:true,base64:Buffer.alloc(1024*1024+1,7).toString('base64')}})).status));
+ const made=await m.invoke('dashPrepare',{body:{...opts,videoBitrate:6800000}});assert.equal(made.status,200);
+ await m.invoke('dashUpload',{body:{sessionId:made.data.sessionId,kind:'manifest',initialization:'AQID'}});
+ const xml=m.requests.find(r=>r.options.method==='PUT').options.body.toString();assert.match(xml,/width="1920" height="1080" bandwidth="6928000" frameRate="30"/);
+});

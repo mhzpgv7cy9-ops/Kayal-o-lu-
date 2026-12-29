@@ -28,7 +28,7 @@ test('slow or failed uploads are parallel, bounded and skip old media without en
 });
 test('fatal authorization failure closes the bounded queue once',async()=>{const wait=ms=>new Promise(r=>setTimeout(r,ms));let fatal=0;const q=createCastUploadQueue({send:async()=>{throw Object.assign(Error('expired'),{status:410,permanent:true})},onFatal:()=>fatal++});q.push({number:1,bytes:Uint8Array.of(1)});await wait(30);assert.equal(fatal,1);await q.close()});
 
-test('Full HD mode selects real 1920×1080 at 60 FPS and keeps stable 720p mode available',()=>{const high=dashProfile('1080p60');assert.equal(high.width,1920);assert.equal(high.height,1080);assert.equal(high.frameRate,60);assert.equal(high.bitrate,5000000);assert.equal(dashProfile('720p30').frameRate,30);assert.equal(dashProfile('constructor').height,720)});
+test('Full HD mode selects real 1920×1080 at 60 FPS and keeps stable 720p mode available',()=>{const high=dashProfile('1080p60');assert.equal(high.width,1920);assert.equal(high.height,1080);assert.equal(high.frameRate,60);assert.equal(high.bitrate,6800000);assert.equal(dashProfile('720p30').frameRate,30);assert.equal(dashProfile('constructor').height,720)});
 
 test('remote/stale YouTube session is never stopped by automatic page disposal',()=>{
  const control=readFileSync(new URL('../public/cast-live-control.js',import.meta.url),'utf8');
@@ -117,4 +117,17 @@ test('audio encoding prefers 128 kbps CBR and falls back only when the device ca
   assert.deepEqual(await chooseCastAudioEncoding({Quality,canEncodeAudio:async(_c,o)=>o.quality.options.bitrate===96000}),{bitrate:96000,mode:'variable'});
   const meter=createCastAudioBitrateMeter();for(let i=0;i<101;i++)meter.packet({byteLength:320,duration:.02});assert.equal(meter.kbps,128);
  }finally{if(prior===undefined)delete globalThis.AudioEncoder;else globalThis.AudioEncoder=prior}
+});
+
+test('Full HD video prefers supported 6.8 Mbps CBR with old bitrate fallback on limited devices',async()=>{
+ const {chooseCastVideoEncoding}=await import('../public/cast-live-encoder.js');const prior=globalThis.VideoEncoder;
+ class Quality{constructor(options){this.options=options}}
+ const media={Quality,canEncodeVideo:async()=>true};
+ try{
+  globalThis.VideoEncoder={isConfigSupported:async config=>({supported:true,config})};
+  assert.deepEqual(await chooseCastVideoEncoding(media,dashProfile('1080p30')),{bitrate:6800000,mode:'constant'});
+  assert.deepEqual(await chooseCastVideoEncoding(media,dashProfile('1080p60')),{bitrate:6800000,mode:'constant'});
+  globalThis.VideoEncoder={isConfigSupported:async config=>({supported:config.bitrate<=2800000,config:{...config,bitrateMode:undefined}})};
+  assert.deepEqual(await chooseCastVideoEncoding({...media},dashProfile('1080p30')),{bitrate:2800000,mode:'variable'});
+ }finally{if(prior===undefined)delete globalThis.VideoEncoder;else globalThis.VideoEncoder=prior}
 });

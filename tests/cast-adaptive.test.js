@@ -1,10 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {chooseCastProfile,measureCastUpload,createAdaptiveBitrate} from '../public/cast-adaptive.js';
+import {chooseCastProfile,measureCastUpload,initialCastVideoBitrate,createAdaptiveBitrate} from '../public/cast-adaptive.js';
 import {dashProfile,encodeBase64} from '../public/cast-live-encoder.js';
 test('auto chooses 720p60 over 1080p30 for fast football motion at suitable upload; respects actual hardware',()=>{
  const fast={width:1920,height:1080,frameRate:60},slow={...fast,frameRate:30};
- assert.equal(chooseCastProfile(14,fast),'1080p60');assert.equal(chooseCastProfile(8,fast),'720p60');assert.equal(chooseCastProfile(6,slow),'1080p30');assert.equal(chooseCastProfile(3,fast),'720p30');
+ assert.equal(chooseCastProfile(14,fast),'1080p60');assert.equal(chooseCastProfile(8,fast),'720p60');assert.equal(chooseCastProfile(13,slow),'1080p30');assert.equal(chooseCastProfile(6,slow),'720p30');assert.equal(chooseCastProfile(3,fast),'720p30');
  assert.equal(chooseCastProfile(20,{width:1280,height:720,frameRate:30}),'720p30');assert.equal(chooseCastProfile(null,fast),'720p30');
  assert.equal(dashProfile('1080p30').frameRate,30);assert.equal(dashProfile('720p60').frameRate,60);
 });
@@ -24,4 +24,12 @@ test('a slow preflight may start below the ceiling, then recover without exceedi
  let t=0;const c=createAdaptiveBitrate({initial:650000,maximum:1200000,now:()=>t});
  for(let i=0;i<50;i++){t+=2000;c.sample({elapsedMs:400,bytes:200000})}
  assert.ok(c.bitrate>650000);assert.ok(c.bitrate<=1200000);
+});
+
+test('high-rate Full HD requires actual upload headroom; larger probe is explicitly bounded',async()=>{
+ const source={width:1920,height:1080,frameRate:30};
+ assert.equal(chooseCastProfile(12,source),'720p30');assert.equal(chooseCastProfile(13,source),'1080p30');
+ assert.equal(initialCastVideoBitrate(13,6800000),6800000);assert.ok(initialCastVideoBitrate(6,6800000)<3300000);
+ let t=0;const mbps=await measureCastUpload(async(action,payload)=>{assert.equal(action,'dashProbe');assert.equal(payload.quality,true);assert.equal(Buffer.from(payload.base64,'base64').length,1024*1024);t=400;return {bytes:1024*1024}},{bytes:1024*1024,encode:encodeBase64,clock:()=>t});
+ assert.ok(mbps>20);assert.equal(await measureCastUpload(async()=>{throw Error('oversize')},{bytes:1024*1024+1,encode:encodeBase64}),null);
 });

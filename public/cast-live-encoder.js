@@ -2,15 +2,15 @@
 // director's controls. Audio is routed from the selected, consenting camera,
 // with silence during replay, or when there is no authorised microphone.
 // Media is sent via bounded HTTPS requests; no persistent server process.
-import {createCastVoiceProcessor,normalizeCastVoice,castVoiceEnabled,castVoiceSignalMissing} from './cast-voice.js?v=207';
-import {createAdaptiveBitrate} from './cast-adaptive.js?v=207';
+import {createCastVoiceProcessor,normalizeCastVoice,castVoiceEnabled,castVoiceSignalMissing} from './cast-voice.js?v=208';
+import {createAdaptiveBitrate} from './cast-adaptive.js?v=208';
 const MAX_MEDIA=2_900_000;
 export const DASH_FORMAT=Object.freeze({container:'webm',width:1280,height:720,frameRate:30,codecs:'vp8,opus'});
 export const DASH_PROFILES=Object.freeze({
  '720p30':Object.freeze({...DASH_FORMAT,bitrate:1_200_000}),
  '720p60':Object.freeze({...DASH_FORMAT,frameRate:60,bitrate:3_000_000}),
- '1080p30':Object.freeze({...DASH_FORMAT,width:1920,height:1080,bitrate:2_800_000}),
- '1080p60':Object.freeze({...DASH_FORMAT,width:1920,height:1080,frameRate:60,bitrate:5_000_000})
+ '1080p30':Object.freeze({...DASH_FORMAT,width:1920,height:1080,bitrate:6_800_000}),
+ '1080p60':Object.freeze({...DASH_FORMAT,width:1920,height:1080,frameRate:60,bitrate:6_800_000})
 });
 export function dashProfile(value){return Object.prototype.hasOwnProperty.call(DASH_PROFILES,value)?DASH_PROFILES[value]:DASH_PROFILES['720p30']}
 
@@ -88,14 +88,30 @@ export function createCastAudioBitrateMeter(){
  let bytes=0,seconds=0,kbps=null;
  return {packet(p){const n=p?.byteLength??p?.data?.byteLength,d=p?.duration;if(!Number.isFinite(n)||n<0||!Number.isFinite(d)||d<=0)return;bytes+=n;seconds+=d;if(seconds>=2){kbps=Math.round(bytes*8/seconds/1000*10)/10;bytes=0;seconds=0}},get kbps(){return kbps}};
 }
+// Prefer the Studio's Full HD target and constant-rate video, but keep a
+// working legacy profile if a particular encoder cannot handle the higher rate.
+const castVideoCapabilities=new WeakMap();
+export async function chooseCastVideoEncoding(media,profile){
+ let choices=castVideoCapabilities.get(media);if(!choices){choices=new Map();castVideoCapabilities.set(media,choices)}
+ const key=[profile.width,profile.height,profile.frameRate,profile.bitrate].join(':');if(choices.has(key))return choices.get(key);
+ const chosen=(async()=>{
+  const rates=[profile.bitrate,...(profile.height===1080?[profile.frameRate===60?5_000_000:2_800_000]:[])];
+  for(const bitrate of [...new Set(rates)])for(const mode of profile.height===1080?['constant','variable']:['variable']){
+   try{
+    const cfg={codec:'vp8',width:profile.width,height:profile.height,framerate:profile.frameRate,bitrate,...(mode==='constant'?{bitrateMode:mode}:{}),latencyMode:'realtime',hardwareAcceleration:'no-preference'};
+    const support=await globalThis.VideoEncoder.isConfigSupported(cfg);
+    if(!support.supported||(mode==='constant'&&support.config?.bitrateMode!=='constant'))continue;
+    const quality=new media.Quality({bitrate,...(mode==='constant'?{bitrateMode:mode}:{})});
+    if(await media.canEncodeVideo('vp8',{width:profile.width,height:profile.height,quality}))return {bitrate,mode};
+   }catch{}
+  }
+  throw Error('Bu cihaz '+profile.height+'p / '+profile.frameRate+' FPS kodlayamıyor. Daha düşük kalite seçin.');
+ })();choices.set(key,chosen);try{return await chosen}catch(e){choices.delete(key);throw e}
+}
 export async function loadCastEncoder(profile=dashProfile('720p30')){
- const {width:WIDTH,height:HEIGHT,frameRate:FPS,bitrate:VIDEO_BITRATE}=profile;
  if(!globalThis.VideoEncoder||!globalThis.AudioEncoder||!globalThis.MediaStreamTrack||!globalThis.HTMLCanvasElement?.prototype?.captureStream)throw Error('Doğrudan YouTube yayını için güncel masaüstü Chrome kullanın. iPhone 7 ek kamera olarak çalışabilir.');
- const supported=await VideoEncoder.isConfigSupported({codec:'vp8',width:WIDTH,height:HEIGHT,framerate:FPS,bitrate:VIDEO_BITRATE,latencyMode:'realtime'});
- if(!supported.supported)throw Error('Bu cihaz '+HEIGHT+'p / '+FPS+' FPS kodlayamıyor. Daha düşük kalite seçin.');
  const media=await import('./vendor/cast/mediabunny.mjs');
- if(!await media.canEncodeVideo('vp8',{width:WIDTH,height:HEIGHT,bitrate:VIDEO_BITRATE}))throw Error('Bu cihaz seçilen '+HEIGHT+'p / '+FPS+' FPS yayın kodlamasını desteklemiyor. 720p30 veya güncel Chrome ile tekrar deneyin.');
- await chooseCastAudioEncoding(media);return media;
+ await chooseCastVideoEncoding(media,profile);await chooseCastAudioEncoding(media);return media;
 }
 // DASH supports overlapping HTTP PUTs. Keep the stream near real time even
 // when a slow request stalls: bounded queue, recent segments first, no unbounded RAM.
@@ -124,10 +140,10 @@ export function createCastUploadQueue({send,onSegment=()=>{},onWarning=()=>{},on
 }
 // A native encoder can change target bitrate without replacing the muxer,
 // manifest, audio clock, or YouTube session. Only used in Automatic mode.
-export function makeAdaptiveVideo({media,profile,target,now=()=>performance.now(),onPacket=()=>{},onError=()=>{}}){
- const source=new media.EncodedVideoPacketSource('vp8'),config={codec:'vp8',width:profile.width,height:profile.height,framerate:profile.frameRate,bitrate:profile.bitrate,bitrateMode:'variable',latencyMode:'realtime',hardwareAcceleration:'no-preference'};
+export function makeAdaptiveVideo({media,profile,target,videoMode='variable',now=()=>performance.now(),onPacket=()=>{},onError=()=>{}}){
+ const source=new media.EncodedVideoPacketSource('vp8'),config={codec:'vp8',width:profile.width,height:profile.height,framerate:profile.frameRate,bitrate:profile.bitrate,bitrateMode:videoMode,latencyMode:'realtime',hardwareAcceleration:'no-preference'};
  let desired=config.bitrate,applied=config.bitrate,pending=0,chain=Promise.resolve(),startedAt=null,nextKey=0,lastTimestamp=-1,closed=false,metadataSent=false,forced=true;
- const encoder=new VideoEncoder({output:(chunk,meta)=>{if(closed)return;try{onPacket();const packet=media.EncodedPacket.fromEncodedChunk(chunk);const first=metadataSent?undefined:meta?.decoderConfig?meta:{decoderConfig:{codec:'vp8',codedWidth:profile.width,codedHeight:profile.height}};metadataSent=true;pending++;chain=chain.then(()=>source.add(packet,first)).catch(onError).finally(()=>{pending--})}catch(e){onError(e)}},error:onError});
+ const encoder=new VideoEncoder({output:(chunk,meta)=>{if(closed)return;try{onPacket(chunk);const packet=media.EncodedPacket.fromEncodedChunk(chunk);const first=metadataSent?undefined:meta?.decoderConfig?meta:{decoderConfig:{codec:'vp8',codedWidth:profile.width,codedHeight:profile.height}};metadataSent=true;pending++;chain=chain.then(()=>source.add(packet,first)).catch(onError).finally(()=>{pending--})}catch(e){onError(e)}},error:onError});
  encoder.configure(config);
  function timestampAt(t){return Math.round(Math.floor((t-(startedAt??t))*profile.frameRate/1000+.02)*1000000/profile.frameRate)}
  function ready(){return !closed&&encoder.state==='configured'&&encoder.encodeQueueSize<5&&pending<10&&timestampAt(now())>lastTimestamp}
@@ -144,11 +160,11 @@ export function makeAdaptiveVideo({media,profile,target,now=()=>performance.now(
  }
  return {source,submit,ready,setBitrate(value){desired=value},get bitrate(){return applied},close(){closed=true;try{encoder.close()}catch{}}};
 }
-export async function createCastLiveEncoder({doc=globalThis.document,media,audio,profile=dashProfile('720p30'),getCanvas,getAudioTrack,getAudioGain,getVoiceSettings,audioProfile=null,upload,onSegment=()=>{},onWarning=()=>{},onError=()=>{},onAdaptive=()=>{},onFrameStats=()=>{},onAudioState=()=>{},adaptive=false,initialBitrate=profile.bitrate,now=Date.now}){
+export async function createCastLiveEncoder({doc=globalThis.document,media,audio,profile=dashProfile('720p30'),getCanvas,getAudioTrack,getAudioGain,getVoiceSettings,audioProfile=null,videoMode='variable',upload,onSegment=()=>{},onWarning=()=>{},onError=()=>{},onAdaptive=()=>{},onFrameStats=()=>{},onAudioState=()=>{},adaptive=false,initialBitrate=profile.bitrate,now=Date.now}){
  const {width:WIDTH,height:HEIGHT,frameRate:FPS,bitrate:VIDEO_BITRATE}=profile;
  const target=doc.createElement('canvas');target.width=WIDTH;target.height=HEIGHT;
  const ctx=target.getContext('2d',{alpha:false});if(!ctx)throw Error('Yayın görüntüsü hazırlanamadı.');
- const Quality=media.Quality,audioBitrateMeter=createCastAudioBitrateMeter(),audioEncoding=audioProfile||await chooseCastAudioEncoding(media);let adaptiveVideo=null,adaptiveController=null,reportedDrops=0,encodedFrames=0,lastFrameReport=now(),lastAudioReport=0;const noteFrame=()=>{encodedFrames++};let stopped=false,failed=false,closed=false,timer=0,videoStream=null,out=null,header=null,init=null,seq=0,lastManifest=0,manifestPromise=null,initialWall=0;
+ const Quality=media.Quality,audioBitrateMeter=createCastAudioBitrateMeter(),audioEncoding=audioProfile||await chooseCastAudioEncoding(media);let adaptiveVideo=null,adaptiveController=null,reportedDrops=0,encodedFrames=0,encodedVideoBytes=0,lastFrameReport=now(),lastAudioReport=0;const noteFrame=packet=>{encodedFrames++;const bytes=packet?.byteLength??packet?.data?.byteLength;if(Number.isFinite(bytes)&&bytes>=0)encodedVideoBytes+=bytes};let stopped=false,failed=false,closed=false,timer=0,videoStream=null,out=null,header=null,init=null,seq=0,lastManifest=0,manifestPromise=null,initialWall=0;
  function fail(error){if(failed||stopped)return;failed=true;onError(error instanceof Error?error:Error(String(error)))}
  async function send(body){
   let last;for(let i=0;i<3;i++){if(stopped)throw Object.assign(Error('Yayın durduruldu.'),{permanent:true});try{return await upload(body)}catch(e){last=e;if(e?.permanent||e?.status===429||stopped)throw e;if(i<2)await delay(250*(2**i))}}throw last||Error('YouTube medya aktarımı başarısız.');
@@ -173,7 +189,7 @@ export async function createCastLiveEncoder({doc=globalThis.document,media,audio
  });
  function frame(){if(stopped||failed)return;try{
   const track=getAudioTrack?.(),volume=getAudioGain?.()??1;audio.select(track);audio.setVoice?.(getVoiceSettings?.());audio.setGain?.(volume);
-  const t=now();if(t-lastAudioReport>=1000){lastAudioReport=t;onAudioState({connected:!!track&&track.readyState==='live',muted:!track?.enabled||!!track?.muted||volume<=0,level:audio.level?.()??0,voiceBypassed:audio.voiceBypassed===true,encodedKbps:audioBitrateMeter.kbps,targetKbps:audioEncoding.bitrate/1000,bitrateMode:audioEncoding.mode})}if(t-lastFrameReport>=5000){onFrameStats({fps:Math.round(encodedFrames*1000/(t-lastFrameReport)),target:FPS});lastFrameReport=t;encodedFrames=0}
+  const t=now();if(t-lastAudioReport>=1000){lastAudioReport=t;onAudioState({connected:!!track&&track.readyState==='live',muted:!track?.enabled||!!track?.muted||volume<=0,level:audio.level?.()??0,voiceBypassed:audio.voiceBypassed===true,encodedKbps:audioBitrateMeter.kbps,targetKbps:audioEncoding.bitrate/1000,bitrateMode:audioEncoding.mode})}if(t-lastFrameReport>=5000){onFrameStats({fps:Math.round(encodedFrames*1000/(t-lastFrameReport)),target:FPS,kbps:Math.round(encodedVideoBytes*8/(t-lastFrameReport))});lastFrameReport=t;encodedFrames=0;encodedVideoBytes=0}
   if(adaptiveVideo&&!adaptiveVideo.ready())return;
   const source=getCanvas();if(!source?.width||!source?.height)throw Error('Program görüntüsü yok.');
   if(adaptiveVideo&&source.width===WIDTH&&source.height===HEIGHT)adaptiveVideo.submit(source);
@@ -184,8 +200,8 @@ export async function createCastLiveEncoder({doc=globalThis.document,media,audio
   const audioTrack=audio.destination.stream.getAudioTracks()[0];if(!audioTrack)throw Error('Ses kanalı oluşturulamadı.');
   out=new media.Output({format,target:new media.NullTarget()});
   let v;
-  if(adaptive){adaptiveVideo=makeAdaptiveVideo({media,profile:{...profile,bitrate:initialBitrate},target,onPacket:noteFrame,onError:fail});v=adaptiveVideo.source}
-  else{videoStream=target.captureStream(FPS);const videoTrack=videoStream.getVideoTracks()[0];if(!videoTrack)throw Error('Görüntü kanalı oluşturulamadı.');v=new media.MediaStreamVideoTrackSource(videoTrack,{codec:'vp8',quality:new Quality({bitrate:VIDEO_BITRATE}),keyFrameInterval:2,latencyMode:'realtime',hardwareAcceleration:'no-preference',onEncodedPacket:noteFrame},{frameRate:FPS});v.errorPromise.catch(fail)}
+  if(adaptive){adaptiveVideo=makeAdaptiveVideo({media,profile:{...profile,bitrate:initialBitrate},target,videoMode,onPacket:noteFrame,onError:fail});v=adaptiveVideo.source}
+  else{videoStream=target.captureStream(FPS);const videoTrack=videoStream.getVideoTracks()[0];if(!videoTrack)throw Error('Görüntü kanalı oluşturulamadı.');v=new media.MediaStreamVideoTrackSource(videoTrack,{codec:'vp8',quality:new Quality({bitrate:VIDEO_BITRATE,...(videoMode==='constant'?{bitrateMode:videoMode}:{})}),keyFrameInterval:2,latencyMode:'realtime',hardwareAcceleration:'no-preference',onEncodedPacket:noteFrame},{frameRate:FPS});v.errorPromise.catch(fail)}
   const a=new media.MediaStreamAudioTrackSource(audioTrack,{codec:'opus',quality:new Quality(castAudioQualityOptions(audioEncoding)),onEncodedPacket:p=>audioBitrateMeter.packet(p)},adaptive?{timestampBase:'zero'}:{});
   a.errorPromise.catch(fail);out.addVideoTrack(v,{frameRate:FPS});out.addAudioTrack(a);
   await out.start();frame();timer=setInterval(frame,adaptive?Math.max(8,1000/FPS*.68):1000/FPS);
