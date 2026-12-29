@@ -24,6 +24,6 @@ test('public channel entry point and offline shell are independent of encoder, s
  const get=p=>readFileSync(new URL('../public/'+p,import.meta.url),'utf8');
  assert.match(get('app.js'),/tvScheduleView\(\)/);assert.match(get('broadcast-studio.js'),/initialNewsTicker\(saved,/);
  assert.match(get('broadcast-studio.js'),/sessionStorage\.setItem\('ks-cast-news-active',JSON\.stringify\(newsTicker\)\)/);
- for(const f of ['tv-schedule.js','tv-schedule-view.js','tv-schedule.css'])assert.ok(get('sw.js').includes(f+'?v=221'));
+ assert.ok(get('sw.js').includes('tv-schedule.js?v=221'));for(const f of ['tv-schedule-view.js','tv-schedule.css','tv-program-library.js'])assert.ok(get('sw.js').includes(f+'?v=222'));
  assert.doesNotMatch(get('tv-schedule-view.js'),/getUserMedia|MediaRecorder|startBroadcast|RTMP/);
 });

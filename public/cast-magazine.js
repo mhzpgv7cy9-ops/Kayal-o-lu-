@@ -35,7 +35,7 @@ export function drawMagazine(ctx,{video,logo,sponsor,sponsorName='',showcase=nul
  if(!overlay){box(ctx,0,0,1280,720,'#151820');box(ctx,0,30,left,585,'#101216');if(video?.readyState>=2)contained(ctx,video,0,30,left,585);else label(ctx,'KAMERA BEKLENİYOR',450,295,28,'#d7dae2','center')}box(ctx,0,0,left,30,'#f0eee7');
  // Reference layout: sponsor occupies the large left picture area. Keep a
  // visible border of live camera around the acknowledgement, and never crop.
- if(bulletin?.media){box(ctx,26,108,848,465,'rgba(16,18,25,.90)');box(ctx,32,114,836,453,'#171821');label(ctx,'KAYALIOĞLUSPOR TV · HABER BÜLTENİ',450,142,18,'#fff','center',800);contained(ctx,bulletin.media,56,162,788,388);}
+ if(bulletin?.media){box(ctx,26,108,848,465,'rgba(16,18,25,.90)');box(ctx,32,114,836,453,'#171821');label(ctx,'KAYALIOĞLUSPOR TV · '+(bulletin.name||'HABER BÜLTENİ'),450,142,18,'#fff','center',800);contained(ctx,bulletin.media,56,162,788,388);}
  else if(showcase?.media){box(ctx,26,108,848,465,'rgba(16,18,25,.82)');const color=showcase.kind==='video'?'#171821':sponsorPanelColor(showcase.name);box(ctx,32,114,836,453,color);const caption=showcase.rehearsal?'REKLAM PROVASI · YAYIN YOK':showcase.kind==='video'?'KULÜP TANITIMI':'YAYIN SPONSORUMUZ';label(ctx,caption,450,142,18,color==='#f7f5ef'?'#7c152c':'#fff','center',800);contained(ctx,showcase.media,56,162,788,388);}
  else if(sponsor){box(ctx,26,108,848,465,'rgba(16,18,25,.82)');const color=sponsorPanelColor(sponsorName);box(ctx,32,114,836,453,color);label(ctx,'YAYIN SPONSORUMUZ',450,142,18,color==='#390761'?'#fff':'#7c152c','center',800);contained(ctx,sponsor,56,162,788,388);}
  if(showLogo)contained(ctx,logo,14,38,75,68);
