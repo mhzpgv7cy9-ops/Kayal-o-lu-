@@ -1,11 +1,11 @@
-import {magazinePages,magazinePage,presentationMode,scoreSize,scoreOpacity,drawMagazine,turkeyClock} from './cast-magazine.js?v=214';
+import {magazinePages,magazinePage,presentationMode,scoreSize,scoreOpacity,drawMagazine,turkeyClock} from './cast-magazine.js?v=215';
 import {CAST_NEWS_LOGO,castNewsOffset} from './cast-news.js?v=212';
 import {sameFixture,mergeFixtures} from './match-core.js?v=162';
 import {officialMatchRows} from './official-scores-ui.js?v=162';
 import {canonicalTeamKey,crestFor} from './team-crests.js?v=162';
 import {teamShort,safeKitColor,kitTextColor,parseRoster,lineupVisibleColumns,lineupHeading,lineupBenchPage,lineupMotion,lineupEase} from './cast-match.js?v=180';
 import {sponsorRotationAt} from './cast-media.js?v=183';
-import {broadcastScore,matchPhaseGraphic,goalBallPose} from './broadcast-studio.js?v=214';
+import {broadcastScore,matchPhaseGraphic,goalBallPose} from './broadcast-studio.js?v=215';
 export function selectCastMatch(saved,feed,params){
  const rows=officialMatchRows(mergeFixtures(saved||[],[],feed?.rows||[]),feed?.official);
  const id=params.get('match')||'';
@@ -52,7 +52,7 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
  const scale=()=>{$('stage').style.transform='scale('+Math.min(innerWidth/1280,innerHeight/720)+')'};
  scale();addEventListener('resize',scale);
  let saved=[],feed={},lastFeed=0,lastSuccess=0,lastMatch=null,busy=false,first=true,state=null,lostAt=0,revision=-1,lastLineup='',lastGoal='',lineupSince=0,lastPhaseScene='';
- let pages=magazinePages(),magPage=null,magSponsor='',magImg=null,lastPaintMag=0,wasScore=false;const tvImage=new Image();tvImage.src=CAST_NEWS_LOGO;
+ let pages=magazinePages(),magPage=null,magSponsor='',magSponsorName='',magImg=null,lastPaintMag=0,wasScore=false;const tvImage=new Image();tvImage.src=CAST_NEWS_LOGO;
  const imageFailures=new WeakMap();
  const setImage=(el,url,fallback='')=>{let failed=imageFailures.get(el);if(!failed){failed=new Set();imageFailures.set(el,failed)}
   const valid=[imageURL(url,location.origin),imageURL(fallback,location.origin)].find(u=>u&&!failed.has(u));
@@ -115,7 +115,7 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
   const text=v.goal||v.event;$('event').hidden=!text||scene!=='camera'||!!incident;
   $('eventTitle').textContent=v.goal?(clubGoal?'GOOOOOL  ':'GOL!  ')+v.score:'MAÇ OLAYI';$('eventText').textContent=v.goal?(text.replace(/^GOL[! ]*·\s*/i,'')+' • '+(state.goalSide==='home'?m?.home||'':m?.away||'')):text;
   $('lowerThird').hidden=!state.lowerThird||scene!=='camera';$('lowerThird').textContent=state.lowerThird||'';
-  paintSponsorRotation(sponsorURL);if(panel){magPage=magazinePage(pages,state.magazineStartedAt||state.updatedAt);if(magSponsor!==sponsorURL){magSponsor=sponsorURL;magImg=null;if(sponsorURL){const im=new Image();im.onload=()=>{if(magSponsor===sponsorURL)magImg=im};im.src=sponsorURL}}}paintNewsTicker(scene);
+  paintSponsorRotation(sponsorURL);if(panel){magPage=magazinePage(pages,state.magazineStartedAt||state.updatedAt);updateMagazineSponsor(sponsorURL)}paintNewsTicker(scene);
  }
  let lastNewsKey='',newsCycleWidth=0;
  function paintNewsTicker(scene){
@@ -132,6 +132,7 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
   animateNewsTicker();
  }
  function animateNewsTicker(){if(!$('newsTicker').hidden&&newsCycleWidth>0)$('newsTrack').style.transform='translateX('+(-castNewsOffset(state.newsTicker.startedAt,newsCycleWidth))+'px)'}
+ function updateMagazineSponsor(url,now=Date.now()){const row=sponsorRotationAt(state?.sponsorRotation,state?.sponsorRotationStartedAt,now);magSponsorName=row?.name||state?.sponsorName||'';if(magSponsor===url)return;magSponsor=url;magImg=null;if(url){const im=new Image();im.onload=()=>{if(magSponsor===url)magImg=im};im.src=url}}
  let lastSponsorURL='';
  function paintSponsorRotation(url=sponsorOnly(state,location.origin)){
   const visible=!lostAt&&!!url&&!state?.running&&$('magazineOverlay').hidden;if(url!==lastSponsorURL){lastSponsorURL=url;if(visible)setImage($('sponsorLogo'),url)}
@@ -154,12 +155,12 @@ if(typeof document!=='undefined'&&document.getElementById('stage')){
  function animateRemoteLineup(){
   if(state&&!$('clubGoal').hidden){if(clubGoalActive(state,Date.now(),lostAt))paintGoalBalls();else paintRemote()}
 
-  if(state&&!lostAt&&state.sponsorRotation?.length){const url=sponsorOnly(state,location.origin);if(url!==lastSponsorURL)paintSponsorRotation(url)}
+  if(state&&!lostAt&&state.sponsorRotation?.length){const url=sponsorOnly(state,location.origin);if(url!==lastSponsorURL)paintSponsorRotation(url);if(!$('magazineOverlay').hidden)updateMagazineSponsor(url)}
   if(state?.scene==='lineup'&&lineupSince&&!$('scene').hidden){
    const motion=lineupMotion(state.lineupStartedAt||lineupSince,state.lineupCloseAt);
    if(motion.done)paintRemote();else paintLineupMotion(motion);
   }
-  const now=Date.now();if(state&&!$('magazineOverlay').hidden&&now-lastPaintMag>=100){lastPaintMag=now;const c=$('magazineOverlay').getContext('2d');c.clearRect(0,0,1280,720);drawMagazine(c,{overlay:true,logo:tvImage,sponsor:state.magazineSponsors!==false&&state.showSponsor?magImg:null,match:state.match,phase:presentationMode({running:state.running,phase:state.phase,scene:state.scene}).phase,page:magazinePage(pages,state.magazineStartedAt||state.updatedAt,now),now,startedAt:state.magazineStartedAt||state.updatedAt,caption:state.magazineCaption,title:state.magazineTitle,showLogo:state.showLogo,news:!!state.newsTicker?.items?.length})}if(!$('newsClock').hidden)$('newsClock').textContent=turkeyClock(now)+' TSİ';animateNewsTicker();requestAnimationFrame(animateRemoteLineup);
+  const now=Date.now();if(state&&!$('magazineOverlay').hidden&&now-lastPaintMag>=100){lastPaintMag=now;const c=$('magazineOverlay').getContext('2d');c.clearRect(0,0,1280,720);drawMagazine(c,{overlay:true,logo:tvImage,sponsor:state.magazineSponsors!==false&&state.showSponsor?magImg:null,sponsorName:magSponsorName,match:state.match,phase:presentationMode({running:state.running,phase:state.phase,scene:state.scene}).phase,page:magazinePage(pages,state.magazineStartedAt||state.updatedAt,now),now,startedAt:state.magazineStartedAt||state.updatedAt,caption:state.magazineCaption,title:state.magazineTitle,showLogo:state.showLogo,news:!!state.newsTicker?.items?.length})}if(!$('newsClock').hidden)$('newsClock').textContent=turkeyClock(now)+' TSİ';animateNewsTicker();requestAnimationFrame(animateRemoteLineup);
  }
  async function updateRemote(){
   if(busy)return;busy=true;

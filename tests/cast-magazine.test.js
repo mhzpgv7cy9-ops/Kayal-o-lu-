@@ -58,3 +58,13 @@ test('editable preview captions and title keep actual halftime/final scores, res
  assert.equal(sanitizeCastState(next,now).magazineCaption,'CANLI YAYIN');assert.equal(next.magazineTitle,'ÖZEL PROGRAM');assert.equal(next.magazineSponsors,false);
  assert.throws(()=>sanitizeCastState({magazineTitle:'<script>'},now));
 });
+
+test('Turbonet preserves its original purple while HerGross and other sponsor panels retain their previous background',()=>{
+ const sponsor={width:540,height:282},video={videoWidth:1280,videoHeight:720,readyState:2};
+ for(const [name,purple] of [['Turbonet',true],['TURBO NET',true],['HerGross',false],['Other',false]]){
+  let color;
+  const f=fake();f.ctx.fillRect=function(x,y,w,h){if(x===32&&y===114&&w===836&&h===453)color=this.fillStyle};
+  drawBroadcastFrame(f.canvas,{video,sponsor,sponsorName:name,match,clockRunning:false,clockPhase:'ready',magazinePagesData:magazinePages(),magazineStartedAt:now,newsNow:now,test:false});
+  assert.equal(color,purple?'#390761':'#f7f5ef');assert.ok(f.calls.some(c=>c[0]==='image'&&c[1]===sponsor));
+ }
+});
