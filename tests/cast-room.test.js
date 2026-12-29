@@ -185,3 +185,11 @@ test('hybrid room grants only opted-in paired slot one admin write access, dedup
  h.setTime(stamp+121000);
  await assert.rejects(svc.update(second,{room:created.room,revision:3,state:changed}),{status:403});
 });
+test('voice profiles persist as validated room settings; invalid values are rejected',()=>{
+ const before=sanitizeCastState(state,stamp);
+ assert.equal(before.voiceTone,'spiker');assert.equal(before.voiceIsolation,'balanced');
+ const next=sanitizeCastState({...state,voiceTone:'natural',voiceIsolation:'strong'},stamp);
+ assert.equal(next.voiceTone,'natural');assert.equal(next.voiceIsolation,'strong');
+ assert.throws(()=>sanitizeCastState({...state,voiceIsolation:'__proto__'},stamp));
+ assert.equal(next.match.homeScore,before.match.homeScore);
+});

@@ -2,7 +2,8 @@
 // director's controls. Audio is routed from the selected, consenting camera,
 // with silence during replay, or when there is no authorised microphone.
 // Media is sent via bounded HTTPS requests; no persistent server process.
-import {createAdaptiveBitrate} from './cast-adaptive.js?v=204';
+import {createCastVoiceProcessor} from './cast-voice.js?v=205';
+import {createAdaptiveBitrate} from './cast-adaptive.js?v=205';
 const MAX_MEDIA=2_900_000;
 export const DASH_FORMAT=Object.freeze({container:'webm',width:1280,height:720,frameRate:30,codecs:'vp8,opus'});
 export const DASH_PROFILES=Object.freeze({
@@ -21,16 +22,17 @@ const delay=ms=>new Promise(r=>setTimeout(r,ms));
 export function openCastAudio(doc=globalThis.document){
  const Context=doc.defaultView?.AudioContext||doc.defaultView?.webkitAudioContext;
  if(!Context)throw Error('Bu tarayıcı yayın sesini işlemeyi desteklemiyor. Güncel Chrome kullanın.');
- const ctx=new Context({sampleRate:48000}),destination=ctx.createMediaStreamDestination(),silence=ctx.createConstantSource(),gain=ctx.createGain(),meter=ctx.createAnalyser();gain.gain.value=1;meter.fftSize=1024;gain.connect(meter);meter.connect(destination);const samples=new Float32Array(meter.fftSize);
+ const ctx=new Context({sampleRate:48000}),destination=ctx.createMediaStreamDestination(),silence=ctx.createConstantSource(),gain=ctx.createGain(),meter=ctx.createAnalyser();gain.gain.value=1;meter.fftSize=1024;gain.connect(meter);meter.connect(destination);const voice=createCastVoiceProcessor(ctx,gain);const samples=new Float32Array(meter.fftSize);
  silence.offset.value=0;silence.connect(destination);silence.start();
  let source=null,track=null,closed=false,lastResume=0,lastGain=1;const resume=()=>{if(closed||doc.hidden||ctx.state==='running'||Date.now()-lastResume<2000)return;lastResume=Date.now();void ctx.resume().catch(()=>{})};doc.addEventListener?.('visibilitychange',resume);
  // Resume directly in the click gesture, before any network operation.
  const resumed=ctx.resume();
  return {destination,async ready(){await resumed;if(ctx.state!=='running')throw Error('Yayın sesi başlatılamadı. Tarayıcı izinlerini kontrol edin.')},
-  select(next){resume();const chosen=next&&next.kind==='audio'&&next.readyState==='live'?next:null;if(chosen===track)return;try{source?.disconnect()}catch{}source=null;track=chosen;if(track){source=ctx.createMediaStreamSource(new MediaStream([track]));source.connect(gain)}},
+  select(next){resume();const chosen=next&&next.kind==='audio'&&next.readyState==='live'?next:null;if(chosen===track)return;try{source?.disconnect()}catch{}source=null;track=chosen;if(track){source=ctx.createMediaStreamSource(new MediaStream([track]));source.connect(voice.input)}},
+  setVoice(settings){voice.setSettings(settings)},
   level(){meter.getFloatTimeDomainData(samples);let sum=0;for(const v of samples)sum+=v*v;return Math.sqrt(sum/samples.length)},
   setGain(value){const n=Number(value),next=!track||!track.enabled||track.muted?0:Number.isFinite(n)?Math.max(0,Math.min(1,n)):1;if(next===lastGain)return;lastGain=next;gain.gain.setTargetAtTime(next,ctx.currentTime,.015)},
-  async close(){if(closed)return;closed=true;doc.removeEventListener?.('visibilitychange',resume);try{source?.disconnect();silence.stop();silence.disconnect();gain.disconnect();meter.disconnect();destination.stream.getTracks().forEach(t=>t.stop());await ctx.close()}catch{}}
+  async close(){if(closed)return;closed=true;doc.removeEventListener?.('visibilitychange',resume);try{source?.disconnect();voice.close();silence.stop();silence.disconnect();gain.disconnect();meter.disconnect();destination.stream.getTracks().forEach(t=>t.stop());await ctx.close()}catch{}}
  };
 }
 export async function loadCastEncoder(profile=dashProfile('720p30')){
@@ -89,7 +91,7 @@ export function makeAdaptiveVideo({media,profile,target,now=()=>performance.now(
  }
  return {source,submit,ready,setBitrate(value){desired=value},get bitrate(){return applied},close(){closed=true;try{encoder.close()}catch{}}};
 }
-export async function createCastLiveEncoder({doc=globalThis.document,media,audio,profile=dashProfile('720p30'),getCanvas,getAudioTrack,getAudioGain,upload,onSegment=()=>{},onWarning=()=>{},onError=()=>{},onAdaptive=()=>{},onFrameStats=()=>{},onAudioState=()=>{},adaptive=false,initialBitrate=profile.bitrate,now=Date.now}){
+export async function createCastLiveEncoder({doc=globalThis.document,media,audio,profile=dashProfile('720p30'),getCanvas,getAudioTrack,getAudioGain,getVoiceSettings,upload,onSegment=()=>{},onWarning=()=>{},onError=()=>{},onAdaptive=()=>{},onFrameStats=()=>{},onAudioState=()=>{},adaptive=false,initialBitrate=profile.bitrate,now=Date.now}){
  const {width:WIDTH,height:HEIGHT,frameRate:FPS,bitrate:VIDEO_BITRATE}=profile;
  const target=doc.createElement('canvas');target.width=WIDTH;target.height=HEIGHT;
  const ctx=target.getContext('2d',{alpha:false});if(!ctx)throw Error('Yayın görüntüsü hazırlanamadı.');
@@ -117,7 +119,7 @@ export async function createCastLiveEncoder({doc=globalThis.document,media,audio
   onCluster(data,_position,timestamp){if(!init){fail(Error('Yayın başlangıç dosyası eksik.'));return}const bytes=new Uint8Array(data),number=++seq;if(bytes.length>MAX_MEDIA){adaptiveController?.warning();onWarning({message:'Bir görüntü parçası fazla büyük; güncel görüntüyle devam ediliyor.',dropped:1});return}if(!initialWall)initialWall=now()-Math.round((timestamp||0)*1000)-2000;queue.push({number,bytes,timestamp})}
  });
  function frame(){if(stopped||failed)return;try{
-  const track=getAudioTrack?.(),volume=getAudioGain?.()??1;audio.select(track);audio.setGain?.(volume);
+  const track=getAudioTrack?.(),volume=getAudioGain?.()??1;audio.select(track);audio.setVoice?.(getVoiceSettings?.());audio.setGain?.(volume);
   const t=now();if(t-lastAudioReport>=1000){lastAudioReport=t;onAudioState({connected:!!track&&track.readyState==='live',muted:!track?.enabled||!!track?.muted||volume<=0,level:audio.level?.()??0})}if(t-lastFrameReport>=5000){onFrameStats({fps:Math.round(encodedFrames*1000/(t-lastFrameReport)),target:FPS});lastFrameReport=t;encodedFrames=0}
   if(adaptiveVideo&&!adaptiveVideo.ready())return;
   const source=getCanvas();if(!source?.width||!source?.height)throw Error('Program görüntüsü yok.');

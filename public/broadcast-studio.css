@@ -500,3 +500,7 @@ dialog.cast-reji-dialog .cast-room-input:focus{outline:2px solid #ffcd27;outline
 /* Native range drag, touch and wheel stay on the zoom control, not the page. */
 .cast-preview-zoom .cast-preview-zoom-range,.cast-zoom-range{touch-action:none;cursor:ew-resize;pointer-events:auto}
 .cast-preview-zoom .cast-preview-zoom-range:disabled,.cast-zoom-range:disabled{cursor:not-allowed}
+.cast-voice-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px}
+.cast-voice-controls>h3,.cast-voice-controls>p{grid-column:1/-1;margin:0}
+.cast-voice-controls select{width:100%;min-width:0}
+.cast-preview-camera-hud button[aria-label="Tam ekranda spiker sesi ayarları"]{white-space:normal}
