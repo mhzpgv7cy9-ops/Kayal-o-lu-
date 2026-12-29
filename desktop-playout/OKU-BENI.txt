@@ -12,8 +12,10 @@ KAYALICAST 24 SAAT • MAC
    mesaj veya başka sitelerle paylaşmayın. Sadece kendi Mac'inizde kalır.
 4. 24 saatlik aktarımı başlat tuşuna basın. Gerçek canlı durumu Studio'da
    doğrulayın. Yayın sırasında tarayıcıyı ve telefonunuzu kapatabilirsiniz,
-   ama Mac'iniz uyumamalı, kapanmamalı veya internetten ayrılmamalıdır.
-   Mac'in kapağını açık, adaptörünü takılı tutun.
+   yayın motoru ekranın ve Mac'in otomatik uykuya geçmesini engeller.
+   Ekran kilitlense veya kararsa bile Mac açık ve internete bağlı kaldığı
+   sürece arka plandaki yayın devam eder. Mac'in kapağını açık, adaptörünü
+   takılı tutun; elle Uyut/Kapat komutunu kullanmayın.
 5. Durdur ile medya aktarımı biter. YouTube Studio'daki bitişi de kontrol edin.
    24 saat sonunda aktarım otomatik biter. 24 saat boyunca hazırlanan program arşivi
    tekrar eder; programlar otomatik tekrar eder. Yayının 12 saat üzerindeki arşiv kaydı
