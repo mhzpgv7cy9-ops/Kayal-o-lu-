@@ -15,6 +15,30 @@ test('bulletin audio is isolated: explicit gesture, active track only while play
  let ended=0;const p=createCastBulletin({createElement:()=>new Video(),defaultView:{AudioContext:AC}},{onEnd:()=>ended++});
  assert.equal(p.track(),null);await p.begin(CAST_BULLETIN_URL,'not-armed');assert.equal(ended,1);p.reset();
  await p.begin(CAST_BULLETIN_URL,'started',{fromGesture:true});assert.equal(p.armed,true);assert.equal(p.track(),track);assert.equal(gain.gain.value,0);
- p.monitor(true);assert.equal(gain.gain.value,1);p.monitor(false);assert.equal(gain.gain.value,0);
+ p.monitor(true);await Promise.resolve();assert.equal(p.nativeAudio.paused,false);assert.equal(p.nativeAudio.muted,false);assert.equal(gain.gain.value,0);p.monitor(false);assert.equal(p.nativeAudio.paused,true);assert.equal(p.nativeAudio.muted,true);assert.equal(gain.gain.value,0);
  p.reset();assert.equal(p.track(),null);assert.equal(track.readyState,'live');p.dispose();assert.equal(track.readyState,'ended');
+});
+
+test('uploaded video native monitor starts on user tap, syncs position, stops on wait/start of broadcast without touching program track',async()=>{
+ const track={readyState:'live',stop(){this.readyState='ended'}},gain={gain:{value:1},connect(){}};
+ class Media extends EventTarget{constructor(kind){super();this.kind=kind;this.paused=true;this.readyState=2;this.videoWidth=640;this.currentTime=0;this.playCount=0}setAttribute(){}removeAttribute(){this.src=''}load(){}pause(){this.paused=true}async play(){this.playCount++;this.paused=false}}
+ class AC{constructor(){this.state='suspended';this.destination={}}createMediaStreamDestination(){return {stream:{getAudioTracks:()=>[track]}}}createMediaElementSource(){return {connect(){},disconnect(){}}}createGain(){return gain}async resume(){this.state='running'}async close(){this.state='closed'}}
+ const p=createCastBulletin({createElement:k=>new Media(k),defaultView:{AudioContext:AC}});
+ await p.begin('blob:local-news','clip',{fromGesture:true,listen:true});await Promise.resolve();
+ assert.equal(p.nativeAudio.kind,'audio');assert.equal(p.nativeAudio.src,'blob:local-news');assert.equal(p.nativeAudio.muted,false);assert.equal(p.nativeAudio.playCount,1);assert.equal(p.track(),track);
+ p.video.currentTime=14.5;p.nativeAudio.currentTime=13.8;p.video.dispatchEvent(new Event('timeupdate'));assert.equal(p.nativeAudio.currentTime,14.5);
+ p.video.readyState=1;p.video.dispatchEvent(new Event('waiting'));assert.equal(p.nativeAudio.paused,true);
+ p.monitor(true);assert.equal(p.nativeAudio.paused,true);
+ p.video.readyState=2;p.video.dispatchEvent(new Event('playing'));await Promise.resolve();assert.equal(p.nativeAudio.paused,false);
+ p.monitor(false);assert.equal(p.nativeAudio.muted,true);assert.equal(p.nativeAudio.paused,true);assert.equal(p.track(),track);
+ p.reset();assert.equal(p.nativeAudio.src,'');assert.equal(track.readyState,'live');p.dispose();
+});
+test('native preview failure falls back to gain and explicit tap retries while encoder audio stays isolated',async()=>{
+ const track={readyState:'live',stop(){}},gain={gain:{value:1},connect(){}};let fail=true;
+ class Media extends EventTarget{constructor(kind){super();this.kind=kind;this.paused=true;this.readyState=2;this.videoWidth=640}setAttribute(){}removeAttribute(){}load(){}pause(){this.paused=true}async play(){if(this.kind==='audio'&&fail)throw Error('Autoplay denied');this.paused=false}}
+ class AC{constructor(){this.state='running';this.destination={}}createMediaStreamDestination(){return {stream:{getAudioTracks:()=>[track]}}}createMediaElementSource(){return {connect(){},disconnect(){}}}createGain(){return gain}async resume(){}async close(){}}
+ const p=createCastBulletin({createElement:k=>new Media(k),defaultView:{AudioContext:AC}});
+ await p.begin(CAST_BULLETIN_URL,'clip',{fromGesture:true,listen:true});await Promise.resolve();assert.equal(gain.gain.value,1);assert.equal(p.nativeAudio.muted,true);assert.equal(p.track(),track);
+ fail=false;p.monitor(true,{fromGesture:true});await Promise.resolve();assert.equal(gain.gain.value,0);assert.equal(p.nativeAudio.muted,false);assert.equal(p.track(),track);
+ p.monitor(false);assert.equal(p.nativeAudio.paused,true);p.dispose();
 });
