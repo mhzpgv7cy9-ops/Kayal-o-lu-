@@ -1,4 +1,4 @@
-import {createCastLiveControl} from './cast-live-control.js?v=208';
+import {createCastLiveControl} from './cast-live-control.js?v=209';
 // Google chooses and authenticates the YouTube channel. The app never asks for
 // a Google password, stores an OAuth token, or sends a stream key to a room.
 const STUDIO='https://studio.youtube.com/';
@@ -134,5 +134,5 @@ export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=glob
  windowRef?.addEventListener?.('focus',focus);doc.addEventListener?.('visibilitychange',visibility);
  function dispose(){stopAuthWatch();direct?.dispose();disposed=true;generation++;clearSecret();windowRef?.removeEventListener?.('focus',focus);doc.removeEventListener?.('visibilitychange',visibility);authLink.href='#';authLink.hidden=true}
  updateButtons();void refresh(false);
- return {element:root,refresh,dispose,clearSecret,syncPrivacy:()=>direct?.syncPrivacy(),isPublishing:()=>!!direct?.isActive(),isLocalPublishing:()=>!!direct?.isLocalPublisher(),stopPublishing:()=>direct?.stop()}
+ return {element:root,refresh,dispose,clearSecret,syncPrivacy:()=>direct?.syncPrivacy(),isPublishing:()=>!!direct?.isActive(),isLocalPublishing:()=>!!direct?.isLocalPublisher(),stopPublishing:()=>direct?.stop(),setLiveQuality:value=>direct?.setLiveQuality(value)??false,canAdjustQuality:()=>direct?.canAdjust()??false}
 }

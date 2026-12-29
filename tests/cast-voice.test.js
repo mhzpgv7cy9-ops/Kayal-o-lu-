@@ -42,6 +42,6 @@ test('same voice settings reach the actual DASH audio path and offline shell',()
  assert.match(get('public/cast-youtube.js'),/getProgramAudioGain,getProgramVoice,getProgramSourceInfo/);
  assert.match(get('public/cast-live-control.js'),/getVoiceSettings:getProgramVoice/);
  assert.match(get('public/cast-live-encoder.js'),/audio.setVoice\?\.\(getVoiceSettings\?\.\(\)\)/);
- assert.match(get('public/sw.js'),/cast-voice\.js\?v=208/);
+ assert.match(get('public/sw.js'),/cast-voice\.js\?v=209/);
  assert.match(get('lib/cast-room.js'),/voiceIsolation:enumOf\(value.voiceIsolation,\['off','light','balanced','strong'\],'off'\)/);
 });

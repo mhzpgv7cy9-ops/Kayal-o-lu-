@@ -5,7 +5,7 @@ const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
 test('both full studios have a persistent picture-level YouTube entry, with actual start at top of dialog',()=>{
  const s=read('public/broadcast-studio.js'),yt=read('public/cast-youtube.js'),control=read('public/cast-live-control.js'),css=read('public/broadcast-studio.css');
  assert.match(s,/const previewYouTube=button\(doc,'YouTube yayını'/);
- assert.match(s,/previewControls\.append\([^\n]*previewYouTube,studioQuick,previewExpand\)/);
+ assert.match(s,/previewControls\.append\([^\n]*previewYouTube,previewQuality,studioQuick,previewExpand\)/);
  assert.match(s,/if\(cameraOnly\|\|captureOnly\(\)\)\{switchToFullStudio\(true\);return\}openTool\('youtube'\)/);
  assert.match(yt,/root\.insertBefore\(direct\.element,status\)/);
  assert.match(control,/element\.append\(heading,actions,status,row,note,watch\)/);

@@ -178,11 +178,13 @@ test('hybrid monitor uses only slot one and replays via consenting phone; bidire
   assert.equal(pc.command(1,{type:'program',value:'goalReplay'}),true);
   await eventually(()=>acks.some(a=>a.a?.ok&&a.s?.replaying));
   assert.deepEqual(received,[{type:'program',value:'goalReplay'}]);
+  assert.equal(await pc.commandWithAck(1,{type:'program',value:'qualitySmooth'}),true);
+  assert.deepEqual(received.at(-1),{type:'program',value:'qualitySmooth'});
   assert.equal(pc.command(1,{type:'program',value:'unknown'}),false);
   pc.notifyRoom(1);phone.notifyRoom(1);
   await eventually(()=>notices.includes('pc1')&&notices.includes('phone1'));
   st={...st,remote:false};phone.pushState(1);await eventually(()=>acks.at(-1)?.s?.remote===false);
-  pc.command(1,{type:'program',value:'live'});await eventually(()=>acks.some(a=>a.a?.ok===false));assert.equal(received.length,1);
+  pc.command(1,{type:'program',value:'live'});await eventually(()=>acks.some(a=>a.a?.ok===false));assert.equal(received.length,2);
  }finally{await phone.stop();await pc.stop()}
 });
 

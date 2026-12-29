@@ -119,15 +119,26 @@ test('audio encoding prefers 128 kbps CBR and falls back only when the device ca
  }finally{if(prior===undefined)delete globalThis.AudioEncoder;else globalThis.AudioEncoder=prior}
 });
 
-test('Full HD video prefers supported 6.8 Mbps CBR with old bitrate fallback on limited devices',async()=>{
+test('Full HD video offers supported 6.8 Mbps capacity with safe variable encoding and old bitrate fallback',async()=>{
  const {chooseCastVideoEncoding}=await import('../public/cast-live-encoder.js');const prior=globalThis.VideoEncoder;
  class Quality{constructor(options){this.options=options}}
  const media={Quality,canEncodeVideo:async()=>true};
  try{
   globalThis.VideoEncoder={isConfigSupported:async config=>({supported:true,config})};
-  assert.deepEqual(await chooseCastVideoEncoding(media,dashProfile('1080p30')),{bitrate:6800000,mode:'constant'});
-  assert.deepEqual(await chooseCastVideoEncoding(media,dashProfile('1080p60')),{bitrate:6800000,mode:'constant'});
+  assert.deepEqual(await chooseCastVideoEncoding(media,dashProfile('1080p30')),{bitrate:6800000,mode:'variable'});
+  assert.deepEqual(await chooseCastVideoEncoding(media,dashProfile('1080p60')),{bitrate:6800000,mode:'variable'});
   globalThis.VideoEncoder={isConfigSupported:async config=>({supported:config.bitrate<=2800000,config:{...config,bitrateMode:undefined}})};
   assert.deepEqual(await chooseCastVideoEncoding({...media},dashProfile('1080p30')),{bitrate:2800000,mode:'variable'});
  }finally{if(prior===undefined)delete globalThis.VideoEncoder;else globalThis.VideoEncoder=prior}
+});
+
+test('live quality changes are in-session and paired monitor uses an independent low-resolution canvas',()=>{
+ const get=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+ assert.match(get('public/cast-live-control.js'),/encoder.setVideoCeiling\(ceiling\)/);
+ assert.match(get('public/cast-live-control.js'),/liveQuality.disabled=!encoder\?\.canAdjust/);
+ assert.match(get('public/cast-live-control.js'),/encoder\?\.relievePressure/);
+ assert.match(get('public/broadcast-studio.js'),/programPreviewCanvas.captureStream\(12\)/);
+ assert.match(get('public/broadcast-studio.js'),/programPreviewCanvas.width=640;programPreviewCanvas.height=360/);
+ assert.match(get('public/cast-peer.js'),/qualityAuto.*qualitySmooth.*qualityBalanced.*qualityHigh/);
+ assert.match(get('public/broadcast-studio.js'),/peerPreview.commandWithAck\(1,command\)/);
 });
