@@ -40,7 +40,7 @@ function mock(){
   else if(options.method==='DELETE'&&['/youtube/v3/liveBroadcasts','/youtube/v3/liveStreams'].includes(u.pathname)){assert.ok(['broadcast-owned','dash-owned'].includes(u.searchParams.get('id')));return {ok:true,status:204,json:async()=>null}}
   else if(u.pathname.endsWith('/liveBroadcasts/bind')){if(failBind)return {ok:false,status:400,json:async()=>({error:{errors:[]}})};bound=u.searchParams.get('streamId');result={id:'broadcast-owned',contentDetails:{boundStreamId:bound}}}
   else if(u.pathname.endsWith('/liveBroadcasts/transition')){live=u.searchParams.get('broadcastStatus');result={id:'broadcast-owned',status:{lifeCycleStatus:live,privacyStatus:privacy}}}
-  else if(u.pathname.endsWith('/liveBroadcasts')){if(options.method==='POST'){const p=JSON.parse(options.body);privacy=p.status.privacyStatus;assert.equal(p.contentDetails.enableAutoStart,false);result={id:'broadcast-owned',snippet:{channelId:channel},status:{privacyStatus:privacy}}}else result={items:[{id:'broadcast-owned',snippet:{channelId:broadcastChannel},status:{privacyStatus:privacy,lifeCycleStatus:live},contentDetails:{boundStreamId:bound}}]}}
+  else if(u.pathname.endsWith('/liveBroadcasts')){if(options.method==='POST'){const p=JSON.parse(options.body);privacy=p.status.privacyStatus;assert.equal(p.contentDetails.enableAutoStart,false);result={id:'broadcast-owned',snippet:{channelId:channel},status:{privacyStatus:privacy}}}else if(options.method==='PUT'){const p=JSON.parse(options.body);assert.equal(u.searchParams.get('part'),'status');assert.deepEqual(Object.keys(p).sort(),['id','status']);assert.equal(p.id,'broadcast-owned');assert.deepEqual(Object.keys(p.status),['privacyStatus']);privacy=p.status.privacyStatus;result={id:'broadcast-owned',status:{privacyStatus:privacy,lifeCycleStatus:live}}}else result={items:[{id:'broadcast-owned',snippet:{channelId:broadcastChannel},status:{privacyStatus:privacy,lifeCycleStatus:live},contentDetails:{boundStreamId:bound}}]}}
   else if(u.pathname.endsWith('/liveStreams')&&options.method==='POST'){const p=JSON.parse(options.body);assert.equal(p.cdn.ingestionType,'dash');assert.equal(p.contentDetails.isReusable,false);result={id:'dash-owned',snippet:{channelId:channel},cdn:{ingestionType:'dash',ingestionInfo:{ingestionAddress,streamName:ingestionName}}}}
   else if(u.pathname.endsWith('/liveStreams')&&u.searchParams.get('id')==='dash-owned'){result={items:missingDashStream?[]:[{id:'dash-owned',snippet:{channelId:channel},status:{streamStatus:streamState,healthStatus:{status:streamHealth,configurationIssues:streamHealth==='noData'?[{type:'videoMissing',description:'private value must not be leaked'}]:[]}},contentDetails:{isReusable:false}}]}}
   else if(u.pathname.endsWith('/liveStreams')){
@@ -59,7 +59,7 @@ function mock(){
  }
  const begin=async()=>{const response=await invoke('start'),url=new URL(response.data.authorizationUrl),flowCookie=response.headers['Set-Cookie'].split(';')[0];return {response,url,state:url.searchParams.get('state'),flowCookie}};
  const finish=async(flow,overrides={})=>invoke('',{method:'GET',tokenValue:'',requestOrigin:'',flowCookie:flow.flowCookie,query:{state:flow.state,code:'authorization-test-code'},...overrides});
- return {data,ttls,requests,invoke,begin,finish,redis,fetchImpl,advance:ms=>clock+=ms,setLifecycle:v=>live=v,setBound:v=>bound=v,setBroadcastChannel:v=>broadcastChannel=v,setMissingStream:v=>missingDashStream=v,setHealth:v=>streamHealth=v,failBinding:()=>failBind=true,failToken:v=>tokenError=v,setIngest:(url,name='')=>{ingestionAddress=url;ingestionName=name}}
+ return {data,ttls,requests,invoke,begin,finish,redis,fetchImpl,advance:ms=>clock+=ms,setLifecycle:v=>live=v,setPrivacy:v=>privacy=v,setBound:v=>bound=v,setBroadcastChannel:v=>broadcastChannel=v,setMissingStream:v=>missingDashStream=v,setHealth:v=>streamHealth=v,failBinding:()=>failBind=true,failToken:v=>tokenError=v,setIngest:(url,name='')=>{ingestionAddress=url;ingestionName=name}}
 }
 test('OAuth least-scope setup URL and strict origin; callback owner works without Strict cookie',async()=>{
  const m=mock();
@@ -232,4 +232,56 @@ test('new Full HD DASH declares the selected 6.8 Mbps video plus the audio rate;
  const made=await m.invoke('dashPrepare',{body:{...opts,videoBitrate:6800000}});assert.equal(made.status,200);
  await m.invoke('dashUpload',{body:{sessionId:made.data.sessionId,kind:'manifest',initialization:'AQID'}});
  const xml=m.requests.find(r=>r.options.method==='PUT').options.body.toString();assert.match(xml,/width="1920" height="1080" bandwidth="6928000" frameRate="30"/);
+});
+
+test('admin can switch verified active YouTube privacy while retaining exact session and media stream',async()=>{
+ const m=mock();await m.finish(await m.begin());
+ const made=await m.invoke('dashPrepare',{body:{channelId:channel,title:'Visibility test',confirm:true}});
+ const sessionId=made.data.sessionId;const visibility=(privacy,extra={})=>m.invoke('dashPrivacy',{body:{sessionId,privacy,confirm:true,...extra}});
+ assert.equal((await visibility('public')).status,409); // not live yet
+ assert.equal((await m.invoke('dashUpload',{body:{sessionId,kind:'init',base64:'AQID'}})).status,200);
+ assert.equal((await m.invoke('dashStart',{body:{sessionId,confirm:true}})).data.status,'live');
+ assert.equal((await visibility('public',{confirm:false})).status,400);
+ assert.equal((await visibility('friends')).status,400);
+ assert.equal((await m.invoke('dashPrivacy',{tokenValue:other,body:{sessionId,privacy:'public',confirm:true}})).status,404);
+ assert.equal((await m.invoke('dashPrivacy',{tokenValue:'',body:{sessionId,privacy:'public',confirm:true}})).status,401);
+ assert.equal((await m.invoke('dashPrivacy',{requestOrigin:'https://evil.invalid',body:{sessionId,privacy:'public',confirm:true}})).status,403);
+ m.setBroadcastChannel(foreign);assert.equal((await visibility('public')).status,409);m.setBroadcastChannel(channel);
+ m.setBound('other-stream');assert.equal((await visibility('public')).status,409);m.setBound('dash-owned');
+ const writes=()=>m.requests.filter(x=>x.options.method==='PUT'&&x.url.pathname.endsWith('/liveBroadcasts'));
+ assert.equal(writes().length,0);
+ for(const [i,v] of ['public','unlisted','private'].entries()){
+  const changed=await visibility(v,{broadcastId:'foreign-never-used'});
+  assert.equal(changed.status,200);assert.equal(changed.data.privacy,v);assert.equal(changed.data.broadcastId,'broadcast-owned');assert.equal(changed.data.sessionId,sessionId);assert.equal(changed.data.lifecycleStatus,'live');
+  assert.equal((await m.invoke('dashStatus',{body:{sessionId}})).data.privacy,v);
+  assert.equal((await m.invoke('status')).data.activeDash.privacy,v);
+  assert.equal((await m.invoke('dashUpload',{body:{sessionId,kind:'media',number:i+1,base64:'AQID'}})).status,200);
+ }
+ assert.equal((await visibility('private')).status,200);assert.equal(writes().length,3);
+ assert.deepEqual(m.requests.filter(x=>x.url.pathname.endsWith('/transition')).map(x=>x.url.searchParams.get('broadcastStatus')),['live']);
+ assert.equal(m.requests.filter(x=>x.options.method==='DELETE').length,0);
+ assert.equal(m.requests.filter(x=>x.url.pathname.endsWith('/liveStreams')&&x.options.method==='POST').length,1);
+ assert.equal(m.requests.filter(x=>x.url.pathname.endsWith('/liveBroadcasts')&&x.options.method==='POST').length,1);
+ assert.equal(m.requests.filter(x=>x.url.pathname.endsWith('/bind')).length,1);
+});
+test('externally changed Studio visibility no longer rejects already live status or media; pre-start drift still fails closed',async()=>{
+ const m=mock();await m.finish(await m.begin());const {data:{sessionId}}=await m.invoke('dashPrepare',{body:{channelId:channel,title:'Studio privacy',confirm:true}});
+ assert.equal((await m.invoke('dashUpload',{body:{sessionId,kind:'init',base64:'AQID'}})).status,200);
+ m.setPrivacy('public');assert.equal((await m.invoke('dashStatus',{body:{sessionId}})).status,409);
+ assert.equal((await m.invoke('dashStart',{body:{sessionId,confirm:true}})).status,409);
+ m.setPrivacy('private');await m.invoke('dashStart',{body:{sessionId,confirm:true}});
+ m.setPrivacy('public');const observed=await m.invoke('dashStatus',{body:{sessionId}});assert.equal(observed.status,200);assert.equal(observed.data.privacy,'public');assert.equal(observed.data.status,'live');
+ assert.equal((await m.invoke('dashUpload',{body:{sessionId,kind:'media',number:1,base64:'AQID'}})).status,200);
+ m.setPrivacy('unknown');assert.equal((await m.invoke('dashStatus',{body:{sessionId}})).status,409);
+ m.setPrivacy('public');m.setBound('foreign');assert.equal((await m.invoke('dashStatus',{body:{sessionId}})).status,409);
+});
+test('live visibility is an explicit metadata-only UI action, not an encoder stop or start',async()=>{
+ const {readFileSync}=await import('node:fs');const read=p=>readFileSync(new URL('../public/'+p,import.meta.url),'utf8');
+ const control=read('cast-live-control.js'),studio=read('broadcast-studio.js'),youtube=read('cast-youtube.js');
+ assert.match(control,/Canlı görünürlüğü uygula/);assert.match(control,/privacyApply\.addEventListener\('click'/);
+ const apply=control.slice(control.indexOf('async function setPrivacy(value)'),control.indexOf('function setLiveQuality(choice)'));
+ assert.match(apply,/windowRef\.confirm/);assert.match(apply,/request\('dashPrivacy',\{sessionId:id,privacy:value,confirm:true\}\)/);
+ assert.match(apply,/result\.ok!==true\|\|result\.privacy!==value/);assert.doesNotMatch(apply,/encoder\.stop|finish\(|begin\(|dashStart|dashStop|dashPrepare/);
+ assert.match(studio,/onPrivacyChanged:v=>\{youtubePrivacy=privacyMode\(v\);paintPrivacy\(\);schedulePublish\(\)\}/);
+ assert.match(youtube,/setPrivacy:value=>direct\?\.setPrivacy\(value\)/);
 });

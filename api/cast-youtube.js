@@ -8,6 +8,7 @@ const TOKEN='https://oauth2.googleapis.com/token';
 const YT='https://youtube.googleapis.com/youtube/v3/';
 const FLOW_TTL=600, MAX_TOKEN_TTL=3600, REMEMBER_TTL=30*86400;
 const ID=/^[A-Za-z0-9_-]{1,128}$/, HEX=/^[a-f0-9]{64}$/;
+const validPrivacy=v=>['private','unlisted','public'].includes(v);
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const challenge=x=>createHash('sha256').update(x).digest('base64url');
 const sessionKey=owner=>'kayaliogluspor:session:'+owner;
@@ -229,7 +230,7 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
   if(!r||!dashBase(r.base)||r.expiresAt<=now())throw new YtError(404,'Yayın oturumu sona erdi.');return r
  }
  async function saveDash(owner,cfg,id,r){const ttl=Math.max(1,Math.floor((r.expiresAt-now())/1000));await redis('SET',dashKey(owner,id),seal(cfg.secret,owner+id,r),'EX',ttl)}
- async function health(access,r,stopOnly=false){
+ async function health(access,r,stopOnly=false,{acceptLiveVisibility=false}={}){
   const broadcasts=await ytGet(fetchImpl,access,'liveBroadcasts',{part:'id,snippet,status,contentDetails',id:r.broadcastId});
   const broadcast=broadcasts?.items?.find(x=>x.id===r.broadcastId);
   if(broadcast?.snippet?.channelId!==r.channelId)throw new YtError(409,'YouTube yayın kimliği veya sahibi doğrulanamadı.');
@@ -240,11 +241,15 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
   if(stopOnly)return {streamStatus:'',lifecycleStatus:text(broadcast.status?.lifeCycleStatus),healthStatus:'',signalReady:false,issues:[],canStart:false,privacy:text(broadcast.status?.privacyStatus)||r.privacy,broadcastId:r.broadcastId};
   const streams=await ytGet(fetchImpl,access,'liveStreams',{part:'id,snippet,status',id:r.streamId});
   const stream=streams?.items?.find(x=>x.id===r.streamId);
-  if(stream?.snippet?.channelId!==r.channelId||broadcast.status?.privacyStatus!==r.privacy||broadcast.contentDetails?.boundStreamId!==r.streamId)throw new YtError(409,'YouTube kanal, yayın bağlantısı veya görünürlüğü doğrulanamadı.');
-  const streamStatus=text(stream.status?.streamStatus),lifecycleStatus=text(broadcast.status?.lifeCycleStatus),healthStatus=text(stream.status?.healthStatus?.status);
+  const actualPrivacy=broadcast.status?.privacyStatus,lifecycleStatus=text(broadcast.status?.lifeCycleStatus);
+  // A privacy change made in Studio while already live is metadata, not a new
+  // media session. Keep owner/bound-stream validation strict and do not allow
+  // unconfirmed visibility drift before transitioning a prepared broadcast live.
+  if(stream?.snippet?.channelId!==r.channelId||!validPrivacy(actualPrivacy)||actualPrivacy!==r.privacy&&!(acceptLiveVisibility&&lifecycleStatus==='live')||broadcast.contentDetails?.boundStreamId!==r.streamId)throw new YtError(409,'YouTube kanal, yayın bağlantısı veya görünürlüğü doğrulanamadı.');
+  const streamStatus=text(stream.status?.streamStatus),healthStatus=text(stream.status?.healthStatus?.status);
   const signalReady=streamStatus==='active'&&['good','ok'].includes(healthStatus);
   const issues=(Array.isArray(stream.status?.healthStatus?.configurationIssues)?stream.status.healthStatus.configurationIssues:[]).filter(x=>typeof x?.type==='string'&&/^[A-Za-z][A-Za-z0-9_]{0,63}$/.test(x.type)).map(x=>x.type).slice(0,5);
-  return {streamStatus,lifecycleStatus,healthStatus,signalReady,issues,canStart:signalReady&&['ready','testing'].includes(lifecycleStatus),privacy:r.privacy,broadcastId:r.broadcastId};
+  return {streamStatus,lifecycleStatus,healthStatus,signalReady,issues,canStart:signalReady&&['ready','testing'].includes(lifecycleStatus),privacy:actualPrivacy,broadcastId:r.broadcastId};
  }
  async function safelyDeleteNew(access,channelId,broadcastId,streamId){
   // Only resources created by this prepare call, still owned by its channel
@@ -321,14 +326,31 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
   await rate(owner,action,action==='dashStatus'?12:8,60);
   const e=await recordFor(owner,cfg);if(!e?.record.channels.some(x=>x.id===r.channelId))throw new YtError(401,'YouTube hesabını yeniden bağlayın.');
   const access=e.record.access;
-  if(action==='dashStatus'){const h=await health(access,r);return {...h,sessionId:id,status:h.lifecycleStatus==='live'&&h.signalReady?'live':r.phase==='live'?'starting':r.phase}}
+  if(action==='dashStatus'){const h=await health(access,r,false,{acceptLiveVisibility:true});return {...h,sessionId:id,status:h.lifecycleStatus==='live'&&h.signalReady?'live':r.phase==='live'?'starting':r.phase}}
   const lock=dashKey(owner,id)+':lock',lease=randomBytes(16).toString('hex');
-  if(!await redis('SET',lock,lease,'NX','EX',30))throw new YtError(409,'Yayın işlemi sürüyor; tekrar deneyin.');
+  if(!await redis('SET',lock,lease,'NX','EX',action==='dashPrivacy'?60:30))throw new YtError(409,'Yayın işlemi sürüyor; tekrar deneyin.');
   try{
-   const current=await dashRecord(owner,cfg,id),h=await health(access,current,action==='dashStop');
+   const current=await dashRecord(owner,cfg,id),h=await health(access,current,action==='dashStop',{acceptLiveVisibility:true});
+   if(action==='dashPrivacy'){
+    if(b.confirm!==true||!validPrivacy(b.privacy))throw new YtError(400,'Geçerli yayın görünürlüğü ve açık onay gerekli.');
+    if(h.lifecycleStatus!=='live'||!['prepared','starting','live'].includes(current.phase))throw new YtError(409,'Görünürlük yalnızca doğrulanmış canlı yayında değiştirilebilir.');
+    // Only the owner-bound, server-recorded broadcast can be updated. YouTube
+    // allows live metadata updates; never create, bind, transition or stop here.
+    if(h.privacy!==b.privacy){
+     if(!await redis('GET',sessionKey(owner))||await redis('GET',dashActive(owner))!==id||await redis('GET',lock)!==lease)throw new YtError(401,'Yönetici yayın oturumu sona erdi.');
+     const url=new URL('liveBroadcasts',YT);url.searchParams.set('part','status');
+     const result=await jsonRequest(fetchImpl,url.href,{method:'PUT',headers:{Authorization:'Bearer '+access,Accept:'application/json','Content-Type':'application/json'},body:JSON.stringify({id:current.broadcastId,status:{privacyStatus:b.privacy}})});
+     if(result?.id!==current.broadcastId||result?.status?.privacyStatus!==b.privacy)throw new YtError(409,'YouTube yeni görünürlüğü doğrulamadı.');
+    }
+    const verified=await health(access,current,false,{acceptLiveVisibility:true});
+    if(verified.lifecycleStatus!=='live'||verified.privacy!==b.privacy)throw new YtError(409,'YouTube canlı yayın görünürlüğü henüz doğrulanmadı.');
+    if(!await redis('GET',sessionKey(owner))||await redis('GET',dashActive(owner))!==id||await redis('GET',lock)!==lease)throw new YtError(409,'Aktif yayın oturumu değişti; YouTube görünürlüğünü kontrol edin.');
+    current.privacy=verified.privacy;await saveDash(owner,cfg,id,current);
+    return {...verified,sessionId:id,ok:true,status:verified.signalReady?'live':'starting'};
+   }
    if(action==='dashStart'){
     if(b.confirm!==true)throw new YtError(400,'Yayını başlatma onayı gerekli.');
-    if(h.lifecycleStatus==='live'){current.phase=h.signalReady?'live':'starting';await saveDash(owner,cfg,id,current);return {...h,status:current.phase};}
+    if(h.lifecycleStatus==='live'){current.phase=h.signalReady?'live':'starting';current.privacy=h.privacy;await saveDash(owner,cfg,id,current);return {...h,status:current.phase};}
     if(h.lifecycleStatus==='liveStarting')return {...h,status:'starting'};
     if(!h.canStart||current.phase!=='prepared')throw new YtError(409,'YouTube akışı aktif ve yayın hazır olmalı.');
     const result=await ytPost(fetchImpl,access,'liveBroadcasts/transition',{part:'id,status',id:current.broadcastId,broadcastStatus:'live'});
@@ -351,7 +373,7 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
      const cleared=await safelyDeleteNew(access,current.channelId,current.broadcastId,current.streamId);
      if(cleared)life='cancelled';else draftRemaining=true;
     }else if(life!=='complete')throw new YtError(409,'YouTube yayın durumunu kontrol edin.');
-    const result={ok:true,status:'stopped',lifecycleStatus:life,draftRemaining,canStart:false,broadcastId:current.broadcastId,privacy:current.privacy,sessionId:id};
+    const result={ok:true,status:'stopped',lifecycleStatus:life,draftRemaining,canStart:false,broadcastId:current.broadcastId,privacy:h.privacy,sessionId:id};
     await redis('SET',dashStopped(owner,id),seal(cfg.secret,owner+id,result),'EX',3600);
     await redis('DEL',dashKey(owner,id));await unlock(dashActive(owner),id);return result;
    }
@@ -390,7 +412,7 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
   try{
    if(req.method==='GET'&&(!action||action==='callback'))return await callback(req,res,cfg);
    if(req.method!=='POST'||!sameOrigin(req,cfg))return send(res,403,{error:'Geçersiz kaynak.'});
-   if(!['status','start','launch','streams','key','disconnect','dashProbe','dashPrepare','dashUpload','dashStatus','dashStart','dashStop'].includes(action))return send(res,404,{error:'İşlem bulunamadı.'});
+   if(!['status','start','launch','streams','key','disconnect','dashProbe','dashPrepare','dashUpload','dashStatus','dashStart','dashStop','dashPrivacy'].includes(action))return send(res,404,{error:'İşlem bulunamadı.'});
    // One-use browser handoff: the initiating admin is verified at start. The fresh
    // browser redeems only a high-entropy ticket, tied atomically to that still-valid session and flow.
    if(action==='launch'){

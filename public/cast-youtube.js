@@ -1,4 +1,4 @@
-import {createCastLiveControl} from './cast-live-control.js?v=232';
+import {createCastLiveControl} from './cast-live-control.js?v=235';
 // Google chooses and authenticates the YouTube channel. The app never asks for
 // a Google password, stores an OAuth token, or sends a stream key to a room.
 const STUDIO='https://studio.youtube.com/';
@@ -7,7 +7,7 @@ const API_ENABLE='https://console.cloud.google.com/apis/library/youtube.googleap
 const GOOGLE_PERMISSIONS='https://myaccount.google.com/permissions';
 const make=(doc,tag,cls,text)=>{const el=doc.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el};
 export function castYouTubeAuthUrl(value){try{const u=new URL(value);return u.origin==='https://accounts.google.com'&&u.pathname==='/o/oauth2/v2/auth'&&!u.username&&!u.password?u.href:''}catch{return ''}}
-export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=globalThis.fetch,origin=globalThis.location?.origin||'',windowRef=doc.defaultView||globalThis.window,getProgramCanvas,getProgramAudioTrack,getProgramAudioGain,getProgramVoice,getProgramSourceInfo,prepareProgramSource,isProgramReady,getProgramBlockReason,getPrivacy,isCameraOpen=()=>false,canOpenStudio=()=>false,onLiveStatus=()=>{},onProfile=()=>{}}={}){
+export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=globalThis.fetch,origin=globalThis.location?.origin||'',windowRef=doc.defaultView||globalThis.window,getProgramCanvas,getProgramAudioTrack,getProgramAudioGain,getProgramVoice,getProgramSourceInfo,prepareProgramSource,isProgramReady,getProgramBlockReason,getPrivacy,onPrivacyChanged=()=>{},isCameraOpen=()=>false,canOpenStudio=()=>false,onLiveStatus=()=>{},onProfile=()=>{}}={}){
  const root=make(doc,'section','broadcast-operator cast-youtube');
  const title=make(doc,'h3','','YOUTUBE HESABI');
  const status=make(doc,'p','broadcast-status','YouTube bağlantısı kontrol ediliyor…');status.setAttribute('role','status');
@@ -40,7 +40,7 @@ export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=glob
  secretActions.append(reveal,copyFallback,dismiss);secretBox.append(secretLabel,secretActions,make(doc,'p','broadcast-note','Anahtar 30 saniye sonra bu ekrandan silinir. Paylaşmayın; yalnızca kodlayıcınıza yapıştırın.'));
  streamRow.append(selectLabel,keyButton);
  root.append(title,status,actions,authLink,authCopy,authAddress,channel,note,dataPolicy,help,streamRow,address,secretBox,studio,permissions);
- const direct=getProgramCanvas?createCastLiveControl(doc,{request,getProgramCanvas,getProgramAudioTrack,getProgramAudioGain,getProgramVoice,getProgramSourceInfo,prepareProgramSource,isProgramReady,getProgramBlockReason,getPrivacy,windowRef,onProfile,onLiveStatus:(p,detail)=>{onLiveStatus(p,detail);Promise.resolve().then(()=>{if(!disposed)updateButtons()})}}):null;
+ const direct=getProgramCanvas?createCastLiveControl(doc,{request,getProgramCanvas,getProgramAudioTrack,getProgramAudioGain,getProgramVoice,getProgramSourceInfo,prepareProgramSource,isProgramReady,getProgramBlockReason,getPrivacy,onPrivacyChanged,windowRef,onProfile,onLiveStatus:(p,detail)=>{onLiveStatus(p,detail);Promise.resolve().then(()=>{if(!disposed)updateButtons()})}}):null;
  if(direct){root.insertBefore(direct.element,status);root.insertBefore(connect,direct.element);connect.classList.add('cast-youtube-connect-primary')}
  let connected=false,configured=false,busy=false,generation=0,streamLoaded=false,clearTimer=null,disposed=false,authPopup=null,authTimer=null,authDeadline=0,authPending=false;
  function clearSecret(){clearTimeout(clearTimer);clearTimer=null;secret.value='';secret.type='password';secretBox.hidden=true;address.textContent='';address.hidden=true}
@@ -49,7 +49,7 @@ export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=glob
  function updateButtons(){const live=!!direct?.isActive();connect.disabled=busy||!configured||connected||(live&&!direct.canReconnect());connect.hidden=!!direct&&connected;reload.disabled=busy||(live&&!direct.canReconnect());disconnect.disabled=busy||!connected||live;keyButton.disabled=busy||!connected||!select.value||live;select.disabled=busy||!connected||live;streamRow.hidden=!connected;help.hidden=configured}
  function busyState(v){busy=v;root.setAttribute('aria-busy',String(v));updateButtons()}
  async function request(action,body={}){
-  const controller=typeof AbortController==='function'?new AbortController():null;const timeout=setTimeout(()=>controller?.abort(),action==='dashPrepare'?70000:action==='dashUpload'?20000:action==='dashProbe'?4500:35000);let response;try{response=await fetchImpl('/api/cast-youtube?action='+encodeURIComponent(action),{method:'POST',credentials:'same-origin',cache:'no-store',redirect:'error',keepalive:action==='dashStop',signal:controller?.signal,headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})}catch{throw Error('YouTube sunucusundan yanıt alınamadı.')}finally{clearTimeout(timeout)}
+  const controller=typeof AbortController==='function'?new AbortController():null;const timeout=setTimeout(()=>controller?.abort(),action==='dashPrepare'?70000:action==='dashPrivacy'?55000:action==='dashUpload'?20000:action==='dashProbe'?4500:35000);let response;try{response=await fetchImpl('/api/cast-youtube?action='+encodeURIComponent(action),{method:'POST',credentials:'same-origin',cache:'no-store',redirect:'error',keepalive:action==='dashStop',signal:controller?.signal,headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})}catch{throw Error('YouTube sunucusundan yanıt alınamadı.')}finally{clearTimeout(timeout)}
   let data;try{data=await response.json()}catch{throw Error('YouTube bağlantısı yanıt vermedi.')}
   if(!response.ok)throw Object.assign(Error(typeof data.error==='string'?data.error:'YouTube isteği tamamlanamadı.'),{status:response.status,permanent:response.status>=400&&response.status<500&&response.status!==408&&response.status!==429});
   return data
@@ -134,5 +134,5 @@ export function createCastYouTubeControl(doc=globalThis.document,{fetchImpl=glob
  windowRef?.addEventListener?.('focus',focus);doc.addEventListener?.('visibilitychange',visibility);
  function dispose(){stopAuthWatch();direct?.dispose();disposed=true;generation++;clearSecret();windowRef?.removeEventListener?.('focus',focus);doc.removeEventListener?.('visibilitychange',visibility);authLink.href='#';authLink.hidden=true}
  updateButtons();void refresh(false);
- return {element:root,refresh,dispose,clearSecret,syncPrivacy:()=>direct?.syncPrivacy(),isPublishing:()=>!!direct?.isActive(),isLocalPublishing:()=>!!direct?.isLocalPublisher(),stopPublishing:()=>direct?.stop(),setLiveQuality:value=>direct?.setLiveQuality(value)??false,canAdjustQuality:()=>direct?.canAdjust()??false}
+ return {element:root,refresh,dispose,clearSecret,syncPrivacy:()=>direct?.syncPrivacy(),isPublishing:()=>!!direct?.isActive(),isLocalPublishing:()=>!!direct?.isLocalPublisher(),stopPublishing:()=>direct?.stop(),setPrivacy:value=>direct?.setPrivacy(value)??false,canChangePrivacy:()=>direct?.canChangePrivacy()??false,setLiveQuality:value=>direct?.setLiveQuality(value)??false,canAdjustQuality:()=>direct?.canAdjust()??false}
 }
