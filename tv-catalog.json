@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T15:46:00+03:00",
+  "updatedAt": "2026-12-30T15:51:00+03:00",
   "items": [
     {
       "id": "db9d2bad382b528c27ada519521332492426d1400c58a0af4361cdd2e06fce8c",
@@ -648,6 +648,36 @@
       "creator": "Edison Films / Library of Congress",
       "notes": "1903 tarihli gerçek Amerikan futbolu arşiv kaydı, kamu malı. Orijinal sessiz film korunarak özgün Türkçe anlatım ve hafif özgün fon eklendi; görüntü ve ses 720p30/AAC olarak yeniden kodlandı. Kaynak ve arşiv tarihi ekranda; 1903 footage public domain, yeni katkıların lisansı değiştirilmemiştir. Metin: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/8e889123ebeb4081ee0dbb1298d26aefb5c74bc8/staging/princeton-yale-1903-script.txt",
       "publishedAt": "2026-12-30T15:00:00+03:00"
+    },
+    {
+      "id": "fecd22b90098d7c740dadb35851cbb149196bb91863a327b3488069f0aa1f0ca",
+      "sha256": "fecd22b90098d7c740dadb35851cbb149196bb91863a327b3488069f0aa1f0ca",
+      "title": "Kültür Sanat • Akdeniz’e Açılan Kamera (1896–1897) 1/2",
+      "type": "documentary",
+      "date": "2026-12-30",
+      "durationSeconds": 140,
+      "bytes": 8283032,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e4e9091e5ad0c146a7063f659570b9620cc289b0/staging/culture-cinema-1896-1897-part1.mp4",
+      "source": "https://www.institut-lumiere.org/le-cinematographe-lumiere; https://www.institut-lumiere.org/les-films-lumiere; https://catalogue-lumiere.com/series/panoramas-alexandre-promio/; https://catalogue-lumiere.com/series/alexandre-promio-en-turquie/; https://whc.unesco.org/en/list/394; https://commons.wikimedia.org/wiki/File:Venise_Panorama_du_Grand_Canal_1896.webm; https://catalogue-lumiere.com/panorama-grand-canal-venise/; https://commons.wikimedia.org/wiki/File:Les_Pyramides,_1897.webm; https://catalogue-lumiere.com/les-pyramides-vue-generale/; https://commons.wikimedia.org/wiki/File:Porte_de_Jaffa,_côté_est,_1897.webm; https://catalogue-lumiere.com/porte-de-jaffa-cote-est/",
+      "license": "Public Domain",
+      "creator": "Alexandre Promio (1868–1926); Société Lumière",
+      "notes": "Original 1896–1897 cinematograph footage (not any later soundtrack). All downloaded archival audio discarded. Wikimedia Commons lists these exact archival files as public domain; Turkish narration is newly generated, not original historical audio. Footage proportionally scaled, no intentional cropping, mild denoise for encoding. Yeni özgün hafif fon ve yapay Türkçe anlatım. Film kaynakları, tarih, yaratıcı ve kamu malı lisansı ekranda. Metin: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e4e9091e5ad0c146a7063f659570b9620cc289b0/staging/culture-cinema-1896-1897-script.txt; metadata https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e4e9091e5ad0c146a7063f659570b9620cc289b0/staging/culture-cinema-1896-1897.json",
+      "publishedAt": "2026-12-30T15:51:00+03:00"
+    },
+    {
+      "id": "52e03e98236f092461013cdb4590ddb997f621b99c0cbba6d75e0f13d5136324",
+      "sha256": "52e03e98236f092461013cdb4590ddb997f621b99c0cbba6d75e0f13d5136324",
+      "title": "Kültür Sanat • İstanbul’a Doğru (1897) 2/2",
+      "type": "documentary",
+      "date": "2026-12-30",
+      "durationSeconds": 145,
+      "bytes": 8695159,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e4e9091e5ad0c146a7063f659570b9620cc289b0/staging/culture-cinema-1896-1897-part2.mp4",
+      "source": "https://www.institut-lumiere.org/le-cinematographe-lumiere; https://www.institut-lumiere.org/les-films-lumiere; https://catalogue-lumiere.com/series/panoramas-alexandre-promio/; https://catalogue-lumiere.com/series/alexandre-promio-en-turquie/; https://whc.unesco.org/en/list/394; https://commons.wikimedia.org/wiki/File:Train_departing_Jerusalem_1897.webm; https://catalogue-lumiere.com/depart-de-jerusalem-en-chemin-de-fer-panorama/; https://commons.wikimedia.org/wiki/File:Panorama_Golden_Horn_Instanbul_1897.webm; https://catalogue-lumiere.com/panorama-de-la-corne-dor/; https://commons.wikimedia.org/wiki/File:Panorama_des_rives_du_Bosphore_1897.webm; https://catalogue-lumiere.com/panorama-des-rives-du-bosphore/",
+      "license": "Public Domain",
+      "creator": "Alexandre Promio (1868–1926); Société Lumière",
+      "notes": "Original 1896–1897 cinematograph footage (not any later soundtrack). All downloaded archival audio discarded. Wikimedia Commons lists these exact archival files as public domain; Turkish narration is newly generated, not original historical audio. Footage proportionally scaled, no intentional cropping, mild denoise for encoding. Yeni özgün hafif fon ve yapay Türkçe anlatım. Film kaynakları, tarih, yaratıcı ve kamu malı lisansı ekranda. Metin: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e4e9091e5ad0c146a7063f659570b9620cc289b0/staging/culture-cinema-1896-1897-script.txt; metadata https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e4e9091e5ad0c146a7063f659570b9620cc289b0/staging/culture-cinema-1896-1897.json",
+      "publishedAt": "2026-12-30T15:51:00+03:00"
     }
   ],
   "retiredIds": [
