@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T17:29:16Z",
+  "updatedAt": "2026-12-30T17:42:27Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -623,6 +623,21 @@
       "creator": "Kayalıoğluspor TV özgün anlatım; NOAA kamu malı gerçek görüntüleri",
       "notes": "Yeni gerçek NOAA denizaltı keşif görüntülerinden 6 bölümlü belgesel; doğal Münevver Şimşek V4 açılışı ve özgün tek kadın Türkçe ses. 2026 Amerikan Samoası seferi, hakları kamu malı NOAA; orijinal ses ve müzik tamamen çıkarıldı. Ekrandaki derinlik ve tarihler rakamla, 12 dakika 25 saniye; haber değil.",
       "publishedAt": "2026-12-30T17:29:16Z"
+    },
+    {
+      "id": "bc553414e11b111a5c95cfb52cb196cf1339b370fc35e593a7b4bbc1db733056",
+      "sha256": "bc553414e11b111a5c95cfb52cb196cf1339b370fc35e593a7b4bbc1db733056",
+      "title": "20.43 • Mahallenin Hafızası | Or Yehuda Tarım Okulu",
+      "type": "programme",
+      "date": "2026-12-30",
+      "durationSeconds": 159,
+      "bytes": 4669577,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d214f8be45aee4f0dcd8d088749cd0426831b8bd/staging/or-yehuda-20261230/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d214f8be45aee4f0dcd8d088749cd0426831b8bd/staging/or-yehuda-20261230/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV; kamu malı gerçek okul fotoğrafı",
+      "notes": "Kayalıoğlu’nun yerel tarihini anlatan özgün 2 dakika 39 saniyelik program. Gerçek Or Yehuda okul fotoğrafı (2017’de yüklenen, kamu malı), Ahmet Asker 2017 ve Rahmi Taşçıoğlu monografi kaynakları. Yeni doğal Münevver V4 açılış/kapanış, tek Türkçe kadın sesi; ekrandaki yıllar rakamla, seslendirme noktalama işareti isimlerinden arındırıldı; kapanış konuşması kesilmesin diye 1.1s sessiz son kare.",
+      "publishedAt": "2026-12-30T17:42:27Z"
     }
   ],
   "retiredIds": [
