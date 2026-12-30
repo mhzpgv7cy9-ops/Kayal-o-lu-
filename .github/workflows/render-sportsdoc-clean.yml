@@ -1,0 +1,48 @@
+name: Isolated sports archive visual cleanup
+on:
+  push:
+    branches: ['staging/sportsdoc-clean-20261231']
+    paths:
+      - '.github/workflows/render-sportsdoc-clean.yml'
+      - 'tools/sportsdoc-clean/**'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: staging-sportsdoc-clean-20261231
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.ref == 'refs/heads/staging/sportsdoc-clean-20261231'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/sportsdoc-clean-20261231
+          fetch-depth: 1
+          sparse-checkout: |
+            tools/sportsdoc-clean
+            staging/sportsdoc-clean-20261231
+      - name: Verify renderer prerequisites
+        run: |
+          set -eu
+          ffmpeg -version
+          ffprobe -version
+          test -f /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf
+          test "$(git branch --show-current)" = 'staging/sportsdoc-clean-20261231'
+      - name: Recut seven immutable already licensed programmes; verify source hashes and copied AAC
+        run: |
+          set -eu
+          python3 tools/sportsdoc-clean/render_clean.py staging/sportsdoc-clean-20261231
+      - name: Commit isolated programme files and verification only, non-force
+        run: |
+          set -eu
+          test "$(git branch --show-current)" = 'staging/sportsdoc-clean-20261231'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- staging/sportsdoc-clean-20261231/part-*/programme.mp4 staging/sportsdoc-clean-20261231/part-*/rights.json staging/sportsdoc-clean-20261231/part-*/qa.json staging/sportsdoc-clean-20261231/qa.json
+          test "$(git diff --cached --name-only | wc -l)" -eq 22
+          git diff --cached --name-only | grep -qv '^staging/sportsdoc-clean-20261231/' && exit 1 || true
+          git commit -m 'Stage seven clean archive films; original audio retained and decode verified'
+          git push origin HEAD:refs/heads/staging/sportsdoc-clean-20261231
