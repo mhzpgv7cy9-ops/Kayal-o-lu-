@@ -1,0 +1,76 @@
+name: Antarctic clean documentary staging render
+on:
+  push:
+    branches: ['staging/antarctic-clean-20261231']
+    paths: ['staging/antarctic-clean-20261231/render-request.json']
+permissions:
+  contents: write
+concurrency:
+  group: antarctic-clean-20261231
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.ref == 'refs/heads/staging/antarctic-clean-20261231'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/antarctic-clean-20261231
+          fetch-depth: 1
+      - name: Verify exact sources and unpack editorial edit plan
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git branch --show-current)" = staging/antarctic-clean-20261231
+          work=staging/antarctic-clean-20261231
+          cd "$work"
+          python -m pip install --quiet numpy
+          command -v ffmpeg || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+          base=https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e74dda5f1f681743ed20293ae7c55608fe4aa3ce/staging/antarctica-20261231-1100
+          for p in part-01 part-02 part-03; do
+            curl -fL --retry 4 --max-time 300 "$base/$p/programme.mp4" -o "$p/original.mp4"
+          done
+          sha256sum -c <<'EOF'
+          620f5845d4de68554649525ae709960d38394061cc8321d8a3ac2912c5e1813d  part-01/original.mp4
+          0ae8f40e31b156b2bfdedf3f4d31f00d531aa6778d8fead73b126b49e38b6738  part-02/original.mp4
+          59b854a6d73e307e195bbb36b64c858c97e4cec545b09c30504eecd2db74b91f  part-03/original.mp4
+          EOF
+      - name: Render validated title-free video and preserve exact narration packets
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd staging/antarctic-clean-20261231
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          pids=()
+          for p in part-01 part-02 part-03; do
+            (python exact-source.py "$p" && python render.py "$p" && python qa.py "$p") >"$p/render.log" 2>&1 &
+            pids+=("$!")
+          done
+          failed=0
+          for pid in "${pids[@]}"; do wait "$pid" || failed=1; done
+          for p in part-01 part-02 part-03; do
+            echo "=== $p ==="; tail -40 "$p/render.log"
+          done
+          test "$failed" = 0
+      - name: Publish verified staging files only
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git branch --show-current)" = staging/antarctic-clean-20261231
+          work=staging/antarctic-clean-20261231
+          for p in part-01 part-02 part-03; do
+            test -s "$work/$p/programme.mp4"
+            test "$(stat -c%s "$work/$p/programme.mp4")" -lt 95000000
+            python - "$work/$p" <<'PY'
+          import sys,json,pathlib,hashlib
+          p=pathlib.Path(sys.argv[1]); q=json.load(open(p/'qa.json')); v=p/'programme.mp4'
+          assert q['fullDecodePassed'] and q['audioPacketIdentity'] and q['boundaryQA']['sourceFramesAllOutsideMatchedTitleIntervals']
+          assert q['bytes']==v.stat().st_size and hashlib.sha256(v.read_bytes()).hexdigest()==q['sha256']
+          PY
+            git add "$work/$p/programme.mp4" "$work/$p/qa.json" "$work/$p/rights.json" "$work/$p/boundary-qa.json" "$work/$p/exact-refined.json"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Stage verified full-screen archival Antarctic trilogy"
+          git push origin HEAD:refs/heads/staging/antarctic-clean-20261231

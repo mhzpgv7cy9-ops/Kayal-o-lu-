@@ -1,0 +1,168 @@
+{
+  "programme": "Büyük Beyaz Sessizlik | 2/3: Antarktika’da Bir Üs",
+  "source": {
+    "film": "The Great White Silence (1924)",
+    "creator": "Herbert G. Ponting (1870–1935)",
+    "sourceWorkDate": 1924,
+    "recordingDates": "British Antarctic Terra Nova Expedition 1910–1913",
+    "license": "Public domain: explicitly tagged in Wikimedia Commons; original producer died 1935, source work published 1924. Exact downloaded file has only VP9 video, no audio or modern score.",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:The_Great_White_Silence_(1924).webm",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/The_Great_White_Silence_%281924%29.webm",
+    "originalArchive": "https://archive.org/details/silent-the-great-white-silence",
+    "sourceSha256": "9663ce05940be6abf1c18656e5bc11b084d55206ffa9eaefd0feccf0a5d02bf8",
+    "sourceBytes": 274722845,
+    "sourceDurationSeconds": 6426.502,
+    "sourceStreams": "VP9 video only, 640x480, 17.98 fps; source tinted/toned, no added soundtrack.",
+    "notes": "Three original Turkish editorial chapters using sequential exact excerpts from the public-domain 1924 source. Original movie is 107m06.5s, this deliberately abridged selection covers voyage, base/seals, birds/penguins. Hunting and harpoon scenes, discriminatory opening rhetoric, and later fatal expedition storyline excluded by source interval choices. No synthetic reenactment, no artifice; proportional resizing and 30fps frame duplication. Clear credits and original silent-film attribution on every frame. Historical wildlife interaction not endorsed; modern ethical observation described. All soundtrack is original offline EMA single-female Turkish voice; no protected music or other soundtrack."
+  },
+  "mediaRights": "Public domain source",
+  "edits": "Public-domain archival imagery excerpted; source original silent and contains no audio. Added new original Turkish EMA female narration, original procedural ambient chord pad, chapter headings, source credit, and letterbox proportional resize with source tint retained. No third party music or sound effects. Abbreviated archival selection, not original complete film.",
+  "rightsSource": "https://commons.wikimedia.org/wiki/File:The_Great_White_Silence_(1924).webm",
+  "factualSources": [
+    "https://www.bfi.org.uk/film/828381aa-4b98-5c92-a149-eaa8ecf4be0d/the-great-white-silence",
+    "https://www.bfi.org.uk/lists/10-great-british-silent-films",
+    "https://www.bfi.org.uk/features/bfi-recommends-great-white-silence",
+    "https://nzaht.org/conserve/explorer-bases/scotts-hut-cape-evans/",
+    "https://nzaht.org/conserve/explorer-bases/scotts-hut-cape-evans/history-of-scotts-expedition/",
+    "https://www.cam.ac.uk/research/news/celebrating-the-centenary-of-captain-scott-reaching-the-south-pole",
+    "https://www.bas.ac.uk/about/where-we-work/antarctica/",
+    "https://www.bas.ac.uk/about/education-and-schools/antarctic-wildlife/",
+    "https://www.bas.ac.uk/data/our-data/publication/chapter-5-ice-in-the-sea/",
+    "https://www.antarctica.gov.au/about-antarctica/animals/penguins/adelie-penguin/",
+    "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/south-polar-skua/",
+    "https://www.antarctica.gov.au/about-antarctica/environment/environment-policy-and-management/code-of-conduct/field-work/guidelines-for-animal-approach-distances/",
+    "https://ice2sea-testing.web.bas.ac.uk/2011/09/19/rothera-uk/index.html"
+  ],
+  "sourceRangesSeconds": [
+    [
+      1479,
+      2395
+    ],
+    [
+      2600,
+      2854
+    ]
+  ],
+  "fullDecodePassed": true,
+  "narrationSegments": [
+    {
+      "name": "doc2-01",
+      "start": 0.65,
+      "seconds": 32.4,
+      "sha256": "1b7eaac2386656c554ce4258821a25725e1944e549b9f8650a80a540a184dc48",
+      "normalized_peak": 0.7987282276153564,
+      "normalized_rms": 0.10533338040113449
+    },
+    {
+      "name": "doc2-02",
+      "start": 84.2214375,
+      "seconds": 30.52,
+      "sha256": "df40a5d7348f1f1d1ad3040fb2308ccef40fd1f577273f8476b242d63c93419d",
+      "normalized_peak": 0.8002326488494873,
+      "normalized_rms": 0.10540196299552917
+    },
+    {
+      "name": "doc2-03",
+      "start": 167.79285416666667,
+      "seconds": 28.23,
+      "sha256": "4ee7c7ec26bdfaa49d2bdc24042e4c98336ec167578e98f0ba2bb3f14fd10160",
+      "normalized_peak": 0.745945155620575,
+      "normalized_rms": 0.10515996813774109
+    },
+    {
+      "name": "doc2-04",
+      "start": 251.36429166666667,
+      "seconds": 29.32,
+      "sha256": "8e07f54ce3d26127abf2a2963d6969ec133038dfdac3656572ad99dd71ba8511",
+      "normalized_peak": 0.7811484336853027,
+      "normalized_rms": 0.10514067113399506
+    },
+    {
+      "name": "doc2-05",
+      "start": 334.9357083333333,
+      "seconds": 28.47,
+      "sha256": "4530f780e33f11e7c2d592aae12b94abb5dee6163c5d2c88477caf00a16271dc",
+      "normalized_peak": 0.7173923254013062,
+      "normalized_rms": 0.10512132942676544
+    },
+    {
+      "name": "doc2-06",
+      "start": 418.5071458333333,
+      "seconds": 31.83,
+      "sha256": "1539c09e05ce386f961f296a741bd11081c80df7a268644176494b11f1789322",
+      "normalized_peak": 0.7669397592544556,
+      "normalized_rms": 0.10468694567680359
+    },
+    {
+      "name": "doc2-07",
+      "start": 502.0785625,
+      "seconds": 29.67,
+      "sha256": "fd624410eb475838b86062f3c9f53d6764310e5f95d87f2cda9771d55ef23ce0",
+      "normalized_peak": 0.7710522413253784,
+      "normalized_rms": 0.10504548996686935
+    },
+    {
+      "name": "doc2-08",
+      "start": 585.65,
+      "seconds": 27.07,
+      "sha256": "809f4fae1db8d8753d1489f65b7d3b45170333a7f4617421e353bc871b893161",
+      "normalized_peak": 0.7779468297958374,
+      "normalized_rms": 0.10468222200870514
+    },
+    {
+      "name": "doc2-09",
+      "start": 669.2214375,
+      "seconds": 30.11,
+      "sha256": "2e95036250d860151b6af3cf65f0c0f0b5bd0f6133d0faa33fac108adcfa9b98",
+      "normalized_peak": 0.7940269708633423,
+      "normalized_rms": 0.10498470813035965
+    },
+    {
+      "name": "doc2-10",
+      "start": 752.7928541666666,
+      "seconds": 28.79,
+      "sha256": "ed646f43833febcae82815116b64bef48f3e2b5ec1cfc2c25456970c784e79ae",
+      "normalized_peak": 0.7855323553085327,
+      "normalized_rms": 0.1049284115433693
+    },
+    {
+      "name": "doc2-11",
+      "start": 836.3642916666666,
+      "seconds": 26.44,
+      "sha256": "2bc2712916a9920ab355ab7f478bd4454352ee353320211be9f70697dbd0401e",
+      "normalized_peak": 0.7346417903900146,
+      "normalized_rms": 0.10474745184183121
+    },
+    {
+      "name": "doc2-12",
+      "start": 919.9357083333333,
+      "seconds": 29.71,
+      "sha256": "1da4a0bb118f531abf51270fb421ffdd0cf18ad0fe887a0bb106401c7ed9219a",
+      "normalized_peak": 0.7663272619247437,
+      "normalized_rms": 0.10556105524301529
+    },
+    {
+      "name": "doc2-13",
+      "start": 1003.5071458333333,
+      "seconds": 28.83,
+      "sha256": "bfeae842381f5f9f12beb425b3af7978c9fe85bb607a7bf8091916389331e1da",
+      "normalized_peak": 0.7927932739257812,
+      "normalized_rms": 0.10531651228666306
+    },
+    {
+      "name": "doc2-14",
+      "start": 1087.0785625,
+      "seconds": 28.91,
+      "sha256": "ee8a78725786bc15c4d4d30ab6b8aecac5c8c8c0f518eaede987a12dddd1998b",
+      "normalized_peak": 0.7887465357780457,
+      "normalized_rms": 0.10510845482349396
+    }
+  ],
+  "volumedetect": [
+    "mean_volume: -27.0 dB",
+    "max_volume: -2.9 dB"
+  ],
+  "audioRights": "Original written narration + original locally synthesized pad, no outside audio",
+  "chapter": 2,
+  "totalChapters": 3
+}
