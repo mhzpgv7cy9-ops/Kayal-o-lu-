@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T07:01:46.074Z",
+  "updatedAt": "2026-12-30T08:08:39.809Z",
   "items": [
     {
       "id": "db9d2bad382b528c27ada519521332492426d1400c58a0af4361cdd2e06fce8c",
@@ -560,6 +560,20 @@
       "license": "Club-owned",
       "notes": "Özgün Türkçe spiker metni ve grafikler. Kaynaklar resmi. Kulüp TV markası korunur. Haber metni: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7505eccb1ebdcb4a361bb75d9bf9e878ad07588c/staging/news-20261230-1000-script.txt",
       "publishedAt": "2026-12-30T07:01:46.074Z"
+    },
+    {
+      "id": "3d2d35e59a2e4b42a5e9f954cdd58922023fba9a67ba84fda3c7e0a2b9ca5bf8",
+      "title": "11.00 • Spor Gündemi",
+      "type": "programme",
+      "date": "2026-12-30",
+      "durationSeconds": 101,
+      "bytes": 9541842,
+      "sha256": "3d2d35e59a2e4b42a5e9f954cdd58922023fba9a67ba84fda3c7e0a2b9ca5bf8",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/1060a59656b5367e5ddad6c723ba10d522588321/staging/news-20261230-1100.mp4",
+      "source": "https://www.tff.org/default.aspx?2147pg=1&ftxtID=52257&pageID=341; https://www.tff.org/Resources/TFF/Auto/6e0abb4d31b4408b802cf35b63740c8b.pdf; https://tvf.org.tr/icerik/kar-voleybolu-heyecani-2027de-uludagda-devam-ediyor; https://www.nhl.com/goldenknights/news/topic/game-recaps/shorthanded-goals-give-vegas-victory-in-chicago; https://www.worldathletics.org/en/competitions/calendar-results?offset=2000",
+      "license": "Club-owned",
+      "notes": "Özgün Türkçe spiker metni ve grafikler. Kaynaklar resmi. Kulüp TV markası korunur. Haber metni: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/1060a59656b5367e5ddad6c723ba10d522588321/staging/news-20261230-1100-script.txt",
+      "publishedAt": "2026-12-30T08:08:39.809Z"
     }
   ]
 }

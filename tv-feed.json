@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "edition": "2026-12-30T10:00:00+03:00",
+  "edition": "2026-12-30T11:00:00+03:00",
   "status": "verified",
   "headlines": [
     {
       "category": "MANİSA",
-      "title": "Turgutlu'da bugün Kadınlar Süper Ligi karşılaşması",
-      "body": "Turgutlu Belediyespor, bugün saat 15.00'te Yıldırım Beyazıt Spor Salonu'nda Melikgazi Basketbol'u ağırlayacak.",
-      "source": "TBF • 30 Aralık maç programı",
-      "url": "https://www.tbf.org.tr/res/Dosya/Hakem%20G%C3%B6revlendirme%20B%C3%BClteni%202627-16.pdf"
-    },
-    {
-      "category": "MANİSA",
-      "title": "Manisa U16 basketbolunda 31 Aralık programı",
-      "body": "TBF fikstüründe Manisa Gençler Spor B–Cesur Yıldızlar, Ahmetli Basketbol–Soma Ilgaz Spor ve Yeni Yıldızlar Spor–Manisa Akademi Spor B karşılaşmaları yer alıyor. Saatler kesinleşmiş değil.",
-      "source": "TBF Manisa • 31 Aralık fikstürü",
-      "url": "https://tbf.org.tr/manisa/"
+      "title": "Anadolu45, Kadınlar 3. Ligi katılımcıları arasında",
+      "body": "TFF'nin 25 Aralık'ta duyurduğu 70 takımlı bölgesel Kadınlar 3. Ligi listesinde Manisa temsilcisi Anadolu45 SK yer alıyor.",
+      "source": "TFF • 25 Aralık katılımcı listesi",
+      "url": "https://www.tff.org/default.aspx?2147pg=1&ftxtID=52257&pageID=341"
     },
     {
       "category": "TÜRKİYE",
-      "title": "Sakarya'da voleybol antrenör eğitimleri tamamlandı",
-      "body": "TVF'nin 28 Aralık duyurusuna göre 22–27 Aralık tarihlerindeki birinci ve üçüncü kademe uygulama eğitimlerine 100 kursiyer katıldı.",
+      "title": "Uludağ, kar voleybolu turnuvasına hazırlanıyor",
+      "body": "TVF duyurusuna göre 18–21 Mart 2027'de düzenlenecek Uludağ Kupası'nda kadınlar ve erkeklerde 16'şar takım ana tabloda yer alacak. Kayıtlar 3 Mart'ta kapanıyor.",
       "source": "TVF • 28 Aralık",
-      "url": "https://tvf.org.tr/icerik/birinci-ve-ucuncu-kademe-antrenor-uygulama-egitim-kurslari-sakaryada-yapildi"
+      "url": "https://tvf.org.tr/icerik/kar-voleybolu-heyecani-2027de-uludagda-devam-ediyor"
     },
     {
       "category": "DÜNYA",
-      "title": "NBA'de Dallas, Miami'yi 115–99 yendi",
-      "body": "NBA'in 29 Aralık maç raporunda Dallas Mavericks'in Miami Heat karşısında 115–99 galip geldiği, Cooper Flagg'in 39 sayı ile triple-double yaptığı bildirildi.",
-      "source": "NBA • 29 Aralık maç raporu",
-      "url": "https://www.nba.com/game/mia-vs-dal-0022600465"
+      "title": "Buz hokeyi: Vegas, Chicago karşısında 5–2 galip",
+      "body": "Vegas Golden Knights, 29 Aralık'ta Chicago Blackhawks'ı 5–2 yendi. Kulübün 30 Aralık raporuna göre Jonas Rondbjerg iki gol atarken Adin Hill 28 kurtarış yaptı.",
+      "source": "NHL / Vegas • 30 Aralık",
+      "url": "https://www.nhl.com/goldenknights/news/topic/game-recaps/shorthanded-goals-give-vegas-victory-in-chicago"
+    },
+    {
+      "category": "DÜNYA",
+      "title": "Atletizmde yılın son salon yarışmaları",
+      "body": "World Athletics takviminde 30 Aralık'ta New York, Toronto, Osijek ve Zagreb'de atletizm organizasyonları kayıtlı. Bunlar sonuç değil, planlanan müsabakalar.",
+      "source": "World Athletics • 30 Aralık takvimi",
+      "url": "https://www.worldathletics.org/en/competitions/calendar-results?offset=2000"
     }
   ],
   "documentary": {
@@ -47,18 +47,19 @@
     "notes": "1902 tarihli özgün sessiz kamu malı belgeselin ikinci ve son 208,8 saniyesi, özgün görüntü oranı ve kaynak atfı korunarak 480p30 yayın formatına düzenlendi. Yalnızca yeni yerel Türkçe yapay zekâ anlatımı eklendi. Kaynak ses akışı yok, müzik yok. Samuel Symington Jones zaman bilgisi Commons kaynak açıklamasından; Bölüm 1 ile aynı filmin bütününü tamamlar."
   },
   "programme": {
-    "title": "10.00 • Spor Gündemi",
-    "seconds": 94,
-    "sha256": "15000328082ef900f87538d28044fb0a08e3d7b9915a8f90d8b144e75b2837f6",
+    "title": "11.00 • Spor Gündemi",
+    "seconds": 101,
+    "sha256": "3d2d35e59a2e4b42a5e9f954cdd58922023fba9a67ba84fda3c7e0a2b9ca5bf8",
     "license": "CC0-1.0",
     "creator": "Kayalıoğluspor TV",
     "sources": [
-      "https://www.tbf.org.tr/res/Dosya/Hakem%20G%C3%B6revlendirme%20B%C3%BClteni%202627-16.pdf",
-      "https://tbf.org.tr/manisa/",
-      "https://tvf.org.tr/icerik/birinci-ve-ucuncu-kademe-antrenor-uygulama-egitim-kurslari-sakaryada-yapildi",
-      "https://www.nba.com/game/mia-vs-dal-0022600465"
+      "https://www.tff.org/default.aspx?2147pg=1&ftxtID=52257&pageID=341",
+      "https://www.tff.org/Resources/TFF/Auto/6e0abb4d31b4408b802cf35b63740c8b.pdf",
+      "https://tvf.org.tr/icerik/kar-voleybolu-heyecani-2027de-uludagda-devam-ediyor",
+      "https://www.nhl.com/goldenknights/news/topic/game-recaps/shorthanded-goals-give-vegas-victory-in-chicago",
+      "https://www.worldathletics.org/en/competitions/calendar-results?offset=2000"
     ],
-    "notes": "Dört doğrulanmış haber için özgün kapsamlı spiker metni. Kaynaklar belirtilmiş, görseller özgün, ses EMA Lightning Apache-2.0 ile çevrimdışı Türkçe yapay anlatım. Üçüncü taraf görüntü veya müzik yok. CC0 alanı teknik uyum işaretidir; kulüp markasına yeni lisans verilmez."
+    "notes": "Dört doğrulanmış yeni haber için özgün tam Türkçe spiker metinleri, spor branşlarına özel özgün bilgi grafikleri ve Apache-2.0 EMA Lightning ile yerel sentetik ses. Üçüncü taraf görüntü/müzik yok. CC0 teknik uyum işareti, kulüp markasına yeni lisans verilmez."
   },
   "feature": {
     "title": "Chamonix 1924 Kış Olimpiyatları (1925)",
