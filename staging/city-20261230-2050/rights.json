@@ -1,0 +1,403 @@
+{
+  "title": "Kültür Sanat | Bir Kentin Hafızası: San Francisco 1906",
+  "sha256": "772de8ca91c21c896829393a76390f83ef0d5a96d5fd9ccec19883e6b528664c",
+  "bytes": 85021977,
+  "durationSeconds": 1271.066,
+  "type": "programme",
+  "license": "Public Domain source films; newly created Turkish narration and captions",
+  "creator": "Miles Brothers (before film); unknown (after film); Turkish presentation by Kayalıoğluspor TV",
+  "sources": [
+    {
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:A_Trip_down_market_street_(1906).webm",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d2/A_Trip_down_market_street_%281906%29.webm/A_Trip_down_market_street_%281906%29.webm.480p.vp9.webm",
+      "archiveSha256": "efe92d76e6a6dff35cbdc070a945b7f7155cd5b3f25700136729cc48e0deef0b",
+      "archiveBytes": 63864564,
+      "creator": "Miles Brothers",
+      "originalDate": "1906-04-14",
+      "rights": "Public Domain",
+      "primary": "https://www.loc.gov/item/00694408/"
+    },
+    {
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_earthquake_and_fire,_April_18,_1906.webm",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e7/San_Francisco_earthquake_and_fire%2C_April_18%2C_1906.webm/San_Francisco_earthquake_and_fire%2C_April_18%2C_1906.webm.480p.vp9.webm",
+      "archiveSha256": "4bbb8f5411242ccdf75bffe6ec4999629085b69f09762f423502112e83b745b3",
+      "archiveBytes": 120582496,
+      "creator": "Unknown",
+      "originalDate": "1906 (April/May after the disaster)",
+      "rights": "Public Domain",
+      "primary": "https://www.loc.gov/item/00694425/"
+    }
+  ],
+  "primaryFacts": [
+    "https://blogs.loc.gov/now-see-hear/2026/04/a-tale-of-two-films-the-san-francisco-earthquake-1906-before-and-after/",
+    "https://www.loc.gov/item/00694408/",
+    "https://www.loc.gov/item/00694425/",
+    "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Trip_Down_Market_Street_kiehn.pdf",
+    "https://en.wikisource.org/wiki/Index:San_Francisco_earthquake_and_fire,_April_18,_1906.webm"
+  ],
+  "notes": "Original public-domain silent films. Original source audio discarded regardless of contents. Proportional scaling and 30fps frame duplication; no artificial colorization, interpolation, or deliberate cropping. The two archival films are joined in one MP4 without stock graphics. Turkish narration is original same-female synthetic EMA Lightning offline Apache-2.0. Historical scene-caption paraphrases are not endorsements. Natural pauses leave portions of the archival silent film unvoiced.",
+  "script": [
+    {
+      "name": "sf00",
+      "title": "Bir kentin hafızası",
+      "caption": "14 Nisan 1906 · Market Caddesi",
+      "narration": "Bir kenti, geçmişin gözleriyle seyretmek ister misiniz? Bugün Amerika Birleşik Devletleri’nin batı kıyısında, San Fransisko’ya gidiyoruz. İzlediğiniz gerçek sinema görüntüleri, bin dokuz yüz altı yılının on dört Nisan gününde, büyük depremden sadece dört gün önce çekildi. Maylz kardeşlerin bu filmi, kentin önemli ana caddelerinden birinde ilerleyen kablolu bir tramvayın önüne yerleştirilen kamerayla kaydedildi. Dijital kopyadaki görüntüleri hızlandırmadan ve renklendirmeden izliyoruz. Film, geçmişin gündelik hayatını, ulaşım alışkanlıklarını ve kent mimarisini yakından görmemizi sağlayan nadir belgelerden biridir."
+    },
+    {
+      "name": "sf01",
+      "title": "Sokakta hayat",
+      "caption": "1906 · Atlı arabalar ve tramvaylar",
+      "narration": "Yol boyunca önümüzden geçen araçlara dikkat edin. Atların çektiği yük arabaları, binek arabaları, raylar üzerinde ilerleyen toplu taşıma araçları ve otomobiller aynı caddeyi paylaşıyor. Bu görüntüler, ulaşım tarihindeki bir geçiş dönemini gözlemlemek için önemli. Bir tarafta yüzyıllardır bilinen atlı taşıtlar, diğer tarafta giderek yaygınlaşan motorlu araçlar var. Henüz günümüzün trafik ışıkları, belirgin şeritleri ve modern kavşakları yok. Kentliler, caddenin çok farklı kullanıcılarıyla birlikte hareket etmeyi öğreniyor. Bu nedenle film, sadece bir eski şehir manzarası değil, ulaşımın yakın tarihine açılan bir pencere."
+    },
+    {
+      "name": "sf02",
+      "title": "Sinemanın yeni bakışı",
+      "caption": "Hale’s Tours · Erken sinema gösterileri",
+      "narration": "Bu çekim, dönemin popüler seyahat filmleri arasında yer alıyordu. Hedef, sinema salonundaki izleyiciye uzak bir yerde yolculuk ediyormuş gibi hissettirmekti. Kamera, cadde boyunca ilerleyen bir aracın üzerine yerleştirildiği için biz de sanki o tramvaydaymışız gibi daha önce hiç gitmediğimiz bir kenti görebiliyoruz. Film tarihi açısından bu tercih önemlidir. Sabit bir fotoğraf tek bir anı gösterir; burada ise her yeni saniye, başka bir cepheyi, başka bir insanı ve başka bir aracı gösteriyor. Hareketli görüntünün belgeleme ve anlatma gücü, o yıllarda geniş kitleler tarafından keşfediliyordu."
+    },
+    {
+      "name": "sf03",
+      "title": "Şehir mimarisi",
+      "caption": "Caddenin iki yanındaki yapı cepheleri",
+      "narration": "Sokağın iki yanındaki binalara göz gezdirelim. Çok katlı ticaret yapıları, dükkân tabelaları ve cadde cephesine açılan geniş pencereler, dönemin iş hayatı hakkında ipuçları veriyor. Deniz kıyısına doğru uzanan Market Caddesi, yalnızca bir geçiş yolu değil, aynı zamanda şehrin ticari yaşamının merkezlerinden biriydi. Genişliğini, binaların birbirine göre konumunu ve rayların cadde içindeki yerini gözlemlemek için kamera özellikle elverişli bir açıda bulunuyor. Bir kenti inceleyen tarihçiler, böyle görüntülerdeki ayrıntıları eski haritalar, fotoğraflar ve yazılı belgelerle karşılaştırabilir. Böylece filmde görülen yapıların kimliği daha iyi anlaşılabilir."
+    },
+    {
+      "name": "sf04",
+      "title": "Görüntüyü okumak",
+      "caption": "Erken sinema · Belge ve kurgu",
+      "narration": "Bu görüntüler gerçektir, ancak kameranın önündeki her olayın tamamen kendiliğinden gerçekleştiğini düşünmemeliyiz. Sinema tarihçilerinin yaptığı araştırmalar, film boyunca görünen bazı otomobillerin kamera çevresinde tekrar tekrar dolaştığını ortaya koymuştur. Bunun, caddeyi daha yoğun ve modern göstermek amacıyla düzenlenmiş olabileceği belirtiliyor. Bu ayrıntı, belgesel görüntüleri eleştirel bir gözle değerlendirmenin önemini hatırlatıyor. Kamera gerçeğin bir bölümünü kaydeder; kameranın nereye konulduğu ve önünde neler düzenlendiği de hikâyenin bir parçasıdır. İzlediğimiz film, şehir yaşamı kadar erken dönem sinema yapımcılığı hakkında da bilgi veriyor."
+    },
+    {
+      "name": "sf05",
+      "title": "Bir filmin tarihi",
+      "caption": "14 Nisan 1906 · Tarih araştırması",
+      "narration": "Uzun yıllar boyunca bu filmin daha önceki bir tarihte çekildiği düşünülmüştü. Film tarihçisi David Kihn, karelerde görülen su birikintileri gibi ayrıntılardan yola çıkarak eski hava durumu kayıtlarını araştırdı. Dönemin dergilerindeki reklamları ve araç kayıtlarını da inceledi. Böylece filmin büyük depremden hemen önce çekilmiş olduğuna ilişkin kanıtlar bir araya getirildi. Bir filmin üzerindeki tarih yazısı her zaman yeterli olmayabilir. Küçük bir plaka, yağmur sonrasında oluşmuş bir su birikintisi ya da bir gazetenin ilanı, arşiv araştırmasında beklenmedik şekilde önemli hale gelebilir."
+    },
+    {
+      "name": "sf06",
+      "title": "Kıyıya doğru",
+      "caption": "Ferry Building · Liman bağlantısı",
+      "narration": "Kamera caddenin körfeze doğru uzanan bölümünü kaydetmeye devam ediyor. Uzakta görünen Feribot Binası, San Fransisko’nun deniz ulaşımıyla bağlantısının önemli simgelerinden biridir. Şehrin yolları, raylı ulaşım ağı ve kıyıdaki iskeleler, insan ve eşya hareketinin birlikte işlediği bir sistem oluşturuyordu. Bu yolculukta farklı araçların küçücük mesafelerde birbirlerini nasıl geçtiklerini görüyoruz. Bir yüzyıldan uzun zaman sonra görüntüyü izlediğimizde, bugün çok tanıdık olan kent hareketinin başka biçimlerde sürdüğünü fark ediyoruz. Hız, giysiler ve araçlar değişiyor; insanlar işlerine, evlerine ve buluşmalarına doğru yol almaya devam ediyor."
+    },
+    {
+      "name": "sf07",
+      "title": "Kurtulan film",
+      "caption": "17 Nisan 1906 · Negatif New York yolunda",
+      "narration": "Bu görüntülerin günümüze ulaşması da başlı başına bir hikâye. Filmin negatifi, depremden bir gün önce, on yedi Nisan’da Maylz kardeşlerin New York’taki ofisine götürülmek üzere trenle yola çıkarıldı. Kayıt böylece kısa süre sonra San Fransisko’yu vuracak felaketten kurtuldu. Kayda alınan caddenin görüntüleri, kısa süre içinde tarihin eşsiz belgelerinden biri haline geldi. Film iki bin on yılında Amerika Birleşik Devletleri Ulusal Film Sicili’ne seçildi. Birazdan aynı kentin deprem ve yangından sonraki durumunu belgeleyen ikinci arşiv filmine geçeceğiz."
+    },
+    {
+      "name": "sf08",
+      "title": "Bir kent değişiyor",
+      "caption": "18 Nisan 1906 · Deprem ve yangın sonrası",
+      "narration": "Şimdi arşiv yolculuğumuzun ikinci bölümündeyiz. Bin dokuz yüz altı yılının on sekiz Nisan sabahında büyük bir deprem San Fransisko’yu vurdu. Depremi izleyen yangınlar, kentteki yıkımı daha da büyüttü. Önceki filmde gördüğümüz günlük yaşamın yerini burada hasarlı sokaklar ve yıkılmış yapılar alıyor. Bu ikinci sessiz arşiv filminin görüntülerinin büyük bölümünün Nisan sonu ile Mayıs başı arasında çekildiği düşünülüyor. Görüntüleri felaketin kendisi olarak değil, sonrasındaki günlerin tarihî kayıtları olarak izliyoruz. Orijinal filmi çeken kameramanın adı bilinmiyor."
+    },
+    {
+      "name": "sf09",
+      "title": "Felaket sonrası şehir",
+      "caption": "1906 · Hasarlı binaların arşiv görüntüleri",
+      "narration": "Kamera, geniş bir yerleşim alanının nasıl değiştiğini gösteriyor. İlk bölümde caddenin kenarındaki binalar arasında ilerlerken şimdi aynı kent dokusunun birçok noktada kesintiye uğradığını görüyoruz. Bir afetin etkisi sadece tek bir binanın hasar görmesinden ibaret değildir. İnsanların ulaşabileceği iş yerleri, evler, alışveriş alanları, yollar ve günlük hizmetler birlikte değişir. Bu görüntülerin tarihî değeri, hasarın çevreye yayılma biçimi konusunda bize fikir vermeleridir. Ancak uzaktan çekilmiş tek bir kareden bir binanın neden yıkıldığını kesin olarak belirlemek mümkün değildir. Bunun için uzman incelemesi gerekir."
+    },
+    {
+      "name": "sf10",
+      "title": "Yangının etkisi",
+      "caption": "Deprem sonrası 3 gün süren yangınlar",
+      "narration": "Depremin ardından başlayan yangınların birkaç gün sürdüğünü biliyoruz. O dönemde San Fransisko’da çok sayıda ahşap konut ve güçlendirilmemiş tuğla yapı bulunuyordu. Yangınların yayılmasını engellemek için gerekli altyapının da depremde zarar görmesi, müdahale koşullarını ağırlaştırmıştı. Filmde görülen harap cepheler, topografya ve sokak aralıkları, bir şehrin yapı stokunun doğal afetler karşısındaki önemini düşünmemizi sağlıyor. Farklı yapı malzemelerinin ve yapım tekniklerinin nasıl davrandığını öğrenmek için bu tür tarihî belgeler incelenir. Ama belgenin bize kesin olarak söylediği ile araştırmanın sonradan ortaya koyduğu bilgileri birbirinden ayırmak gerekir."
+    },
+    {
+      "name": "sf11",
+      "title": "Arşiv kayıtlarının dili",
+      "caption": "Orijinal sessiz film ve dönemin ara yazıları",
+      "narration": "Filmde bazı sahneler İngilizce ara yazılarla birbirinden ayrılıyor. Sessiz sinema döneminde bu yazılar, sesli anlatımın olmadığı yerde hikâyeyi veya sahnenin konusunu izleyiciye aktarmanın yöntemlerinden biriydi. Bununla birlikte, arşiv uzmanları bu filmin bazı özgün ara yazılarının abartılı ifadeler taşıdığını belirtiyor. Biz de görüntüleri tarihsel bağlamları içinde sunuyoruz. Bir asırdan uzun süre önce kullanılan bir sinema dilinin bugünkü haber dilinden farklı olabileceğini hatırlamak önemli. Belgeyi korumak, her yazının kesin ve bağımsız olarak doğrulanmış bilgi olduğunu kabul etmek anlamına gelmiyor."
+    },
+    {
+      "name": "sf12",
+      "title": "Şehri belgelemek",
+      "caption": "Kameranın gözüyle 1906",
+      "narration": "Bu filmde çoğunlukla kameranın belirli bir noktadan yavaşça çevrildiği ya da sabit durduğu çekimler görüyoruz. Böylece geniş bir sokak parçası veya bir yapı topluluğu sırayla kayda alınıyor. Kameranın önündeki manzaranın farklı parçaları tek tek görünür hale geliyor. O günlerde görüntüleri anında paylaşmak mümkün değildi; film çekilir, işlenir, çoğaltılır ve gösterim için başka yerlere gönderilirdi. Bu nedenle görüntülerin kaydedilip korunabilmesi emek ve zaman gerektiriyordu. Bugün ise dijital arşivler sayesinde bir asır önce çekilmiş bu görüntülere dünyanın farklı yerlerinden erişebiliyoruz."
+    },
+    {
+      "name": "sf13",
+      "title": "Gündelik hayata dönüş",
+      "caption": "Afet sonrası toplumsal yaşam",
+      "narration": "Kamera bazen yalnızca yapıları değil, sokaklarda yürüyen ve gündelik işlerini yeniden sürdürmeye çalışan insanları da gösteriyor. Felaketlerden sonra şehrin yeniden işlemesi uzun zaman alır. İnsanların geçici barınma, yiyecek, ulaşım ve temel ihtiyaçlarına erişmesi en önemli konular arasındadır. Tarihî görüntüler bu tür meseleleri soyut olmaktan çıkarır. Yıllar önce yaşanmış bir felaketin ardından, hareket eden insanların varlığını izlemek, bir kentin yalnızca taştan veya ahşaptan yapılmadığını hatırlatıyor. Kent, içinde yaşayan insanların birlikte kurduğu, kullandığı ve yeniden inşa ettiği bir yaşam alanıdır."
+    },
+    {
+      "name": "sf14",
+      "title": "Film ve gerçeklik",
+      "caption": "Dönem belgesi · Dikkatli yorum",
+      "narration": "Arşiv kayıtlarını değerlendirirken bir başka ayrıntıya daha dikkat etmek gerekir. Uzmanların belirttiğine göre filmde bir ailenin sokakta yemek yediği sahne kamera için düzenlenmiş olabilir. Bu, görüntünün gerçek bir tarihî kayıt olmadığı anlamına gelmez. Ama görüntünün oluşma koşullarına dair soru sormamızı sağlar. Film yapımcıları, bazen anlatmak istedikleri konuyu daha görünür hale getirmek için sahne düzenlemiştir. Bu yüzden sinema tarihini incelerken özgün görüntüler kadar filmin nasıl ve ne amaçla hazırlandığı da önem taşır. Arşiv kaynaklarını birbirleriyle karşılaştırmak, daha güvenilir bir tarih anlayışına ulaşmamıza yardımcı olur."
+    },
+    {
+      "name": "sf15",
+      "title": "Yeniden kurulan bağlantılar",
+      "caption": "Yollar ve ulaşım",
+      "narration": "Önceki filmde kentin hareketini büyük bir cadde üzerinden görmüştük. Deprem sonrası filmde ise kullanılabilir yolları, kent içinde hareket etmeye çalışan insanları ve ulaşımın nasıl sürdürüldüğünü düşünüyoruz. Bir şehrin yeniden ayağa kalkmasında ulaşımın önemli bir yeri vardır. Yardımların taşınması, insanların barınma alanlarına ulaşması ve çalışma hayatının yeniden başlaması yolların ve bağlantıların işlev kazanmasına bağlıdır. Bu açıdan eski bir sokak görüntüsü, sadece mimari bir belge değil, kamu hizmetlerinin kesintiye uğraması ve yeniden düzenlenmesi üzerine düşünmemizi sağlayan bir kayıt niteliği de taşır."
+    },
+    {
+      "name": "sf16",
+      "title": "Bir asır önce, bugün",
+      "caption": "Afet hafızası ve bilimsel araştırma",
+      "narration": "Bin dokuz yüz altı depremi, deprem araştırmaları ve kentlerin afetlere hazırlanması konusunda daha sonra yapılan çalışmalarda önemli bir yere sahiptir. Afetlerden sonra elde edilen gözlemler, yapı güvenliği ve müdahale planları konusunda yeni sorular ortaya çıkarmıştır. Bugün deprem riskini azaltmak için bilimsel araştırmalardan, mühendislik uygulamalarından ve yerel hazırlık çalışmalarından yararlanıyoruz. Tarihî belgeler, geçmişte yaşananların unutulmaması bakımından değerlidir. Ancak başka bir ülkede, uzun yıllar önce çekilmiş görüntülerden yola çıkarak günümüzdeki herhangi bir yapı hakkında doğrudan karar vermek doğru olmaz. Her yapının ve bölgenin koşulları ayrı değerlendirilir."
+    },
+    {
+      "name": "sf17",
+      "title": "Körfezin yaşamı",
+      "caption": "San Fransisko · Deniz ulaşımı",
+      "narration": "Filmin ilerleyen bölümlerinde deniz ulaşımıyla ilgili görüntüler de yer alıyor. Bunlar, karadaki yollarla birlikte körfez üzerinden kurulan bağlantıların kent yaşamı açısından taşıdığı önemi ortaya koyuyor. Şehirler, çevreleriyle kurdukları ulaşım ilişkileri sayesinde gelişir. Limanlar, iskeleler, yollar veya raylar birbirini tamamlayabilir. Afet sonrası yeniden yapılanma sırasında bu tür bağlantıların işler hale gelmesi insanların hareketini kolaylaştırır. Erken sinema kameralarının kaydettiği vapurlar ve kıyı yapıları, şehrin farklı yerlerinin birbirine nasıl bağlandığını anlamamız açısından da önemli tarihî belgelerdir."
+    },
+    {
+      "name": "sf18",
+      "title": "Arşivlerin değeri",
+      "caption": "Ulusal Film Sicili · 2005 ve 2010",
+      "narration": "Bugün izlediğimiz iki film, Amerika Birleşik Devletleri Ulusal Film Sicili’nde yer almaktadır. Deprem sonrası film iki bin beş, cadde yolculuğu filmi ise iki bin on yılında bu listeye seçildi. Sinema arşivlerinin görevi, yalnızca ünlü oyuncuların filmlerini saklamak değildir. Günlük yaşamı, ulaşımı, mimariyi ve tarihsel olayların sonuçlarını gösteren kayıtlar da korunmaya değer. Bu görüntülerin izlenebilir kopyalarının hazırlanması, bir kentin hafızasının kuşaktan kuşağa aktarılmasına yardımcı olur. Kamu malı olarak erişime açılmış bu tarihî filmler, kültürün insanlığın ortak birikimi olduğunu da hatırlatıyor."
+    },
+    {
+      "name": "sf19",
+      "title": "Kentin hafızası",
+      "caption": "1906 · Tarihî hareketli görüntüler",
+      "narration": "Bir kentin dört gün arayla değişen hikâyesi, bize hayatın sürekliliğini ve hafızanın önemini gösteriyor. İlk filmde insanların, araçların ve binaların yer aldığı canlı bir caddeyi izledik. İkinci filmde, yaşanan felaketin ardından değişen şehri ve hayatı sürdürmeye çalışan insanları gördük. İki kayıt da erken sinemanın tarih için bıraktığı değerli mirasın parçası. Bu yolculuk, geçmişi sadece okumakla kalmayıp onun gerçek görüntülerine de bakabilmemizi sağladı. Kayalıoğluspor teve kültür sanat kuşağında bir başka arşiv yolculuğunda yeniden buluşmak üzere."
+    }
+  ],
+  "timing": [
+    {
+      "scene": 1,
+      "title": "Bir kentin hafızası",
+      "videoFrom": 0.0,
+      "videoTo": 62.837,
+      "narrationFrom": 0.6,
+      "narrationTo": 36.76,
+      "sourceChapter": 1,
+      "gain": 2.002
+    },
+    {
+      "scene": 2,
+      "title": "Sokakta hayat",
+      "videoFrom": 62.837,
+      "videoTo": 125.675,
+      "narrationFrom": 63.438,
+      "narrationTo": 99.648,
+      "sourceChapter": 1,
+      "gain": 1.848
+    },
+    {
+      "scene": 3,
+      "title": "Sinemanın yeni bakışı",
+      "videoFrom": 125.675,
+      "videoTo": 188.512,
+      "narrationFrom": 126.275,
+      "narrationTo": 160.635,
+      "sourceChapter": 1,
+      "gain": 1.965
+    },
+    {
+      "scene": 4,
+      "title": "Şehir mimarisi",
+      "videoFrom": 188.512,
+      "videoTo": 251.35,
+      "narrationFrom": 189.112,
+      "narrationTo": 227.082,
+      "sourceChapter": 1,
+      "gain": 1.774
+    },
+    {
+      "scene": 5,
+      "title": "Görüntüyü okumak",
+      "videoFrom": 251.35,
+      "videoTo": 314.188,
+      "narrationFrom": 251.95,
+      "narrationTo": 289.72,
+      "sourceChapter": 1,
+      "gain": 1.891
+    },
+    {
+      "scene": 6,
+      "title": "Bir filmin tarihi",
+      "videoFrom": 314.188,
+      "videoTo": 377.025,
+      "narrationFrom": 314.788,
+      "narrationTo": 348.908,
+      "sourceChapter": 1,
+      "gain": 1.906
+    },
+    {
+      "scene": 7,
+      "title": "Kıyıya doğru",
+      "videoFrom": 377.025,
+      "videoTo": 439.863,
+      "narrationFrom": 377.625,
+      "narrationTo": 414.555,
+      "sourceChapter": 1,
+      "gain": 1.877
+    },
+    {
+      "scene": 8,
+      "title": "Kurtulan film",
+      "videoFrom": 439.863,
+      "videoTo": 502.7,
+      "narrationFrom": 440.463,
+      "narrationTo": 472.953,
+      "sourceChapter": 1,
+      "gain": 1.992
+    },
+    {
+      "scene": 9,
+      "title": "Bir kent değişiyor",
+      "videoFrom": 502.7,
+      "videoTo": 565.758,
+      "narrationFrom": 503.3,
+      "narrationTo": 535.33,
+      "sourceChapter": 2,
+      "gain": 2.076
+    },
+    {
+      "scene": 10,
+      "title": "Felaket sonrası şehir",
+      "videoFrom": 565.758,
+      "videoTo": 628.817,
+      "narrationFrom": 566.358,
+      "narrationTo": 602.448,
+      "sourceChapter": 2,
+      "gain": 1.963
+    },
+    {
+      "scene": 11,
+      "title": "Yangının etkisi",
+      "videoFrom": 628.817,
+      "videoTo": 691.875,
+      "narrationFrom": 629.417,
+      "narrationTo": 667.217,
+      "sourceChapter": 2,
+      "gain": 1.847
+    },
+    {
+      "scene": 12,
+      "title": "Arşiv kayıtlarının dili",
+      "videoFrom": 691.875,
+      "videoTo": 754.933,
+      "narrationFrom": 692.475,
+      "narrationTo": 726.715,
+      "sourceChapter": 2,
+      "gain": 1.833
+    },
+    {
+      "scene": 13,
+      "title": "Şehri belgelemek",
+      "videoFrom": 754.933,
+      "videoTo": 817.992,
+      "narrationFrom": 755.533,
+      "narrationTo": 789.333,
+      "sourceChapter": 2,
+      "gain": 1.966
+    },
+    {
+      "scene": 14,
+      "title": "Gündelik hayata dönüş",
+      "videoFrom": 817.992,
+      "videoTo": 881.05,
+      "narrationFrom": 818.592,
+      "narrationTo": 853.592,
+      "sourceChapter": 2,
+      "gain": 1.856
+    },
+    {
+      "scene": 15,
+      "title": "Film ve gerçeklik",
+      "videoFrom": 881.05,
+      "videoTo": 944.108,
+      "narrationFrom": 881.65,
+      "narrationTo": 918.9,
+      "sourceChapter": 2,
+      "gain": 1.964
+    },
+    {
+      "scene": 16,
+      "title": "Yeniden kurulan bağlantılar",
+      "videoFrom": 944.108,
+      "videoTo": 1007.167,
+      "narrationFrom": 944.708,
+      "narrationTo": 980.308,
+      "sourceChapter": 2,
+      "gain": 1.934
+    },
+    {
+      "scene": 17,
+      "title": "Bir asır önce, bugün",
+      "videoFrom": 1007.167,
+      "videoTo": 1070.225,
+      "narrationFrom": 1007.767,
+      "narrationTo": 1047.177,
+      "sourceChapter": 2,
+      "gain": 1.82
+    },
+    {
+      "scene": 18,
+      "title": "Körfezin yaşamı",
+      "videoFrom": 1070.225,
+      "videoTo": 1133.283,
+      "narrationFrom": 1070.825,
+      "narrationTo": 1106.105,
+      "sourceChapter": 2,
+      "gain": 1.842
+    },
+    {
+      "scene": 19,
+      "title": "Arşivlerin değeri",
+      "videoFrom": 1133.283,
+      "videoTo": 1196.342,
+      "narrationFrom": 1133.883,
+      "narrationTo": 1169.693,
+      "sourceChapter": 2,
+      "gain": 2.017
+    },
+    {
+      "scene": 20,
+      "title": "Kentin hafızası",
+      "videoFrom": 1196.342,
+      "videoTo": 1259.4,
+      "narrationFrom": 1196.942,
+      "narrationTo": 1229.622,
+      "sourceChapter": 2,
+      "gain": 1.81
+    }
+  ],
+  "punctuationTokenQA": {
+    "segments": 20,
+    "forbiddenLiteralTokens": []
+  },
+  "qa": {
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "30/1",
+          "avg_frame_rate": "30/1"
+        },
+        {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "1259.400000",
+        "size": "75794903",
+        "bit_rate": "481466"
+      }
+    },
+    "volume": [
+      "[Parsed_volumedetect_0 @ 0x7ff390003140] mean_volume: -25.8 dB",
+      "[Parsed_volumedetect_0 @ 0x7ff390003140] max_volume: -3.5 dB"
+    ],
+    "fullDecode": "passed",
+    "audioSource": "new Turkish narration only"
+  },
+  "bodySha256": "7552fb6e25569cf8565b0c8b95b153a5803d207ce5e60569d11473dc10303d2d",
+  "introSha256": "77545b3d5a8781b7f7d6b36ac6a06405f5dda8ae9f6034cb89a94f749690637e",
+  "audio": "Original Turkish narration with low-level original procedural ambient bed, no music from third-party recordings; final AAC stereo."
+}
