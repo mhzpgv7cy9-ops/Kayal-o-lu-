@@ -8,8 +8,12 @@ export function validatedHourlyFeed(value){
  });
  if(headlines.some(h=>!h))return null;
  const out={version:1,edition:value.edition,status:value.status,headlines};
- for(const kind of ['programme','documentary']){const d=value[kind];
- if(d&&valid(d.title,85)&&/^[a-f0-9]{64}$/.test(d.sha256)&&['CC0-1.0','CC-BY-4.0','CC-BY-SA-4.0','Public Domain'].includes(d.license)&&Number.isInteger(d.seconds)&&d.seconds>=5&&d.seconds<=300)out[kind]={kind,title:d.title,license:d.license,sha256:d.sha256,seconds:d.seconds,url:TV_HOURLY_FEED.replace('tv-feed.json','tv-'+kind+'.mp4')};}
+ for(const kind of ['programme','documentary','highlight']){const d=value[kind];
+ if(d&&valid(d.title,85)&&/^[a-f0-9]{64}$/.test(d.sha256)&&(kind==='highlight'?d.license==='Club-owned':['CC0-1.0','CC-BY-4.0','CC-BY-SA-4.0','Public Domain'].includes(d.license))&&Number.isInteger(d.seconds)&&d.seconds>=5&&d.seconds<=300)out[kind]={kind,title:d.title,license:d.license,sha256:d.sha256,seconds:d.seconds,url:TV_HOURLY_FEED.replace('tv-feed.json','tv-'+kind+'.mp4')};}
+ const f=value.feature;
+ if(f&&valid(f.title,85)&&valid(f.creator,100)&&f.license==='Public Domain'&&f.silent===true&&/^[a-f0-9]{64}$/.test(f.sha256)&&Number.isInteger(f.seconds)&&f.seconds>=301&&f.seconds<=7200&&Number.isInteger(f.bytes)&&f.bytes>0&&f.bytes<=150000000&&valid(f.url,600)){
+  try{const u=new URL(f.url);if(u.protocol==='https:'&&u.hostname==='upload.wikimedia.org'&&!u.username&&!u.password&&!u.search&&!u.hash&&/^\/wikipedia\/commons\/(?:transcoded\/)?[a-f0-9]\/[a-f0-9]{2}\/[^/]+(?:\/[^/]+)?\.webm$/i.test(u.pathname))out.feature={kind:'feature',title:f.title,creator:f.creator,license:f.license,sha256:f.sha256,seconds:f.seconds,bytes:f.bytes,silent:true,url:u.href}}catch{}
+ }
  return out;
 }
 export async function fetchHourlyFeed(fetcher=fetch){

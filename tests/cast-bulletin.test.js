@@ -44,3 +44,9 @@ test('native preview failure falls back to gain and explicit tap retries while e
 });
 
 test('wide, square and portrait programmes use the maximum safe area without cropping or decoding camera behind the panel',()=>{for(const [w,h] of [[1920,1080],[720,720],[720,1280],[1920,800]]){const f=fake(),media={videoWidth:w,videoHeight:h,readyState:2},camera={videoWidth:1280,videoHeight:720,readyState:2};drawBroadcastFrame(f.canvas,{video:camera,bulletin:{media,name:'Program'},clockRunning:false,clockPhase:'ready',test:false});const frame=f.calls.find(c=>c[0]==='image'&&c[1]===media);assert.ok(frame);assert.ok(frame[2]>=0&&frame[2]+frame[4]<=900.001);assert.ok(frame[3]>=70&&frame[3]+frame[5]<=615.001);assert.ok(Math.abs(frame[4]/frame[5]-w/h)<1e-8);assert.ok(Math.abs(frame[4]-900)<.001||Math.abs(frame[5]-545)<.001);assert.equal(f.calls.some(c=>c[0]==='image'&&c[1]===camera),false);}});
+test('TV cleanup uses safe headroom and keeps a stable independent audio path',async()=>{
+ const {connectTvCleanAudio}=await import('../public/cast-bulletin.js');const links=[],node=()=>({frequency:{value:0},Q:{value:0},threshold:{value:0},knee:{value:0},ratio:{value:0},attack:{value:0},release:{value:0},gain:{value:1},connect(n){links.push([this,n])},disconnect(){}});
+ const source=node(),dest=node(),clean=connectTvCleanAudio({createBiquadFilter:node,createDynamicsCompressor:node,createGain:node},source,dest);
+ assert.equal(clean.gain.value,.79);assert.equal(links[0][1].type,'highpass');assert.equal(links[1][1].type,'lowpass');assert.equal(links.at(-1)[1],dest);
+ const original=node();assert.equal(connectTvCleanAudio({},original,dest),original);assert.equal(links.at(-1)[1],dest);
+});

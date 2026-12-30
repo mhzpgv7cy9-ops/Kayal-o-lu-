@@ -91,6 +91,40 @@ sub hourly_update_once {
 sub hourly_updater {
  my($ff)=@_;eval{setpriority(0,0,12)};while(1){eval{hourly_update_once($ff)};sleep 60}
 }
+sub hourly_file_sha {my($p)=@_;open my $f,'<:raw',$p or return '';my $d=Digest::SHA->new(256);$d->addfile($f);close $f;return $d->hexdigest}
+sub hourly_extra_asset {
+ my($ff,$kind,$v)=@_;return unless ref($v) eq 'HASH'&&hourly_text($v->{title},85)&&($v->{sha256}//'')=~/^[0-9a-f]{64}$/&&($v->{seconds}//'')=~/^\d{1,4}$/;
+ my($url,$max,$silent);
+ if($kind eq 'feature'){
+  return unless ($v->{license}//'') eq 'Public Domain'&&$v->{silent}&&$v->{seconds}>300&&$v->{seconds}<=7200&&($v->{bytes}//0)>0&&$v->{bytes}<=150000000&&($v->{url}//'')=~m{^https://upload\.wikimedia\.org/wikipedia/commons/(?:transcoded/)?[a-f0-9]/[a-f0-9]{2}/[A-Za-z0-9_%().-]+(?:/[A-Za-z0-9_%().-]+)?\.webm$}i;
+  ($url,$max,$silent)=($v->{url},150000000,1);
+ }else{
+  return unless ($v->{license}//'') eq 'Club-owned'&&$v->{seconds}>=5&&$v->{seconds}<=300;
+  ($url,$max,$silent)=("$HOURLY_ROOT/tv-highlight.mp4?sha=".$v->{sha256},20000000,0);
+ }
+ my $base=$kind.'-'.substr($v->{sha256},0,20);my $out="$base.mp4";
+ unless(-s $out){
+  my $raw="$base.source";unlink "$raw.part";
+  if(!-s $raw||hourly_file_sha($raw) ne $v->{sha256}){
+   return unless system('/usr/bin/curl','--fail','--silent','--show-error','--proto','=https','--connect-timeout','10','--max-time','900','--max-filesize',$max,'--output',"$raw.part",$url)==0;
+   if(hourly_file_sha("$raw.part") ne $v->{sha256}){unlink "$raw.part";return}rename "$raw.part",$raw or return;
+  }
+  my @inputs=('-i',$raw);push @inputs,('-f','lavfi','-i','anullsrc=r=48000:cl=stereo') if $silent;
+  my $font=hourly_font() or return;my $vf='scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,setsar=1';
+  if($silent){hourly_write("$base-credit.txt",encode('UTF-8',$v->{title}.'  |  '.($v->{creator}//'Wikimedia Commons').'  |  KAMU MALI • Orijinal sessiz film'));$vf.=",drawbox=x=0:y=630:w=1280:h=44:color=0x111827:t=fill,drawtext=fontfile='$font':textfile=$base-credit.txt:expansion=none:fontcolor=white:fontsize=20:x=20:y=642"}
+  eval{hourly_cmd($ff,'-nostdin','-hide_banner','-loglevel','error','-y','-threads','2',@inputs,'-map','0:v:0','-map',($silent?'1:a:0':'0:a:0'),'-vf',$vf,'-af',($silent?'aresample=48000':'highpass=f=65,lowpass=f=10000,alimiter=limit=0.79:level=false,aresample=48000'),'-t',$v->{seconds},'-c:v','libx264','-preset','ultrafast','-threads','2','-pix_fmt','yuv420p','-r','30','-g','60','-keyint_min','60','-sc_threshold','0','-b:v','1000k','-maxrate','1500k','-bufsize','3000k','-c:a','aac','-ar','48000','-ac','2','-b:a','128k','-movflags','+faststart','-f','mp4',"$out.part");rename "$out.part",$out or die 'extra output';};
+  unlink $raw if -s $out;
+ }
+ return unless -s $out;
+ return {file=>$out,seconds=>0+$v->{seconds},title=>$v->{title}};
+}
+sub hourly_extra_updater {
+ my($ff)=@_;eval{setpriority(0,0,15)};while(1){
+  eval{my $d=hourly_parse(hourly_bytes('hourly-feed.json'));if($d){my $ready={};for my $kind(qw(highlight feature)){my $v=$d->{$kind};next unless $v;my $a=hourly_extra_asset($ff,$kind,$v);if($a){$ready->{$kind}=$a;hourly_write('extra-ready.json',encode_json($ready))}}}};
+  sleep 60;
+ }
+}
+
 sub hourly_archive_parts {
  my $raw=hourly_bytes('archive-parts.json');my $list=eval {decode_json($raw//'[]')};die 'Arşiv yeniden hazırlanmalı' unless ref($list) eq 'ARRAY'&&@$list>=1&&@$list<=50;
  for(@$list){die 'Arşiv dosyası eksik' unless ref($_) eq 'ARRAY'&&($_->[0]//'')=~/^part-\d\d\.mp4$/&&($_->[1]//'')=~/^\d+$/&&$_->[1]>0&&$_->[1]<=1800&&-s $_->[0]}
@@ -104,10 +138,12 @@ sub hourly_read_ready {
  my $x=eval {decode_json(hourly_bytes('hourly-ready.json')//'{}')};return unless ref($x) eq 'HASH'&&($x->{file}//'')=~/^hourly-[a-f0-9]{20}\.mp4$/&&($x->{seconds}//'')=~/^\d+$/&&$x->{seconds}>0&&$x->{seconds}<=300&&-s $x->{file};return $x
 }
 sub hourly_writer {
- my($ff,$parts,$limit)=@_;my $offset=0;my $i=0;my $seen='';my $docseen='';my @queue;
+ my($ff,$parts,$limit)=@_;my $offset=0;my $i=0;my $seen='';my $docseen='';my %extraSeen;my @queue;
  while(!$limit||$offset<$limit){
    if(!@queue){my $fresh=hourly_read_ready();if($fresh&&$fresh->{file} ne $seen){$seen=$fresh->{file};push @queue,[$fresh->{file},$fresh->{seconds}];
       my $d=$fresh->{documentary};if(ref($d) eq 'HASH'&&($d->{file}//'')=~/^documentary-[a-f0-9]{20}\.mp4$/&&($d->{seconds}//'')=~/^\d+$/&&$d->{seconds}>0&&$d->{seconds}<=300&&$docseen ne $d->{file}&&-s $d->{file}){$docseen=$d->{file};push @queue,[$d->{file},$d->{seconds}]}}
+     my $extras=eval{decode_json(hourly_bytes('extra-ready.json')//'{}')};
+     if(ref($extras) eq 'HASH'){for my $kind(qw(highlight feature)){my $e=$extras->{$kind};next unless ref($e) eq 'HASH'&&($e->{file}//'')=~/^\Q$kind\E-[a-f0-9]{20}\.mp4$/&&($e->{seconds}//'')=~/^\d+$/&&$e->{seconds}>=5&&$e->{seconds}<=7200&&!$extraSeen{$e->{file}}&&-s $e->{file};$extraSeen{$e->{file}}=1;push @queue,[$e->{file},$e->{seconds}]}}
      push @queue,$parts->[$i++ % @$parts];}
    my($file,$duration)=@{shift @queue};$duration=$limit-$offset if $limit&&$offset+$duration>$limit;
    die 'program packet error' unless hourly_remux($ff,$file,$offset,$duration);
@@ -117,7 +153,7 @@ sub hourly_writer {
 sub hourly_stream_worker {
  my($ff,$progress,$target,$ca,$limit,$simulation)=@_;my $parts=hourly_archive_parts();my $font=hourly_font() or die 'font unavailable';
  hourly_write('live-ticker.txt',encode('UTF-8','ARŞİV  •  Kayalıoğluspor TV  •  Saatlik spor haberleri yükleniyor.')) unless -s 'live-ticker.txt';
- my $up=0;if(!$simulation){$up=fork();die 'updater unavailable' unless defined $up;if(!$up){hourly_updater($ff);exit 0}}
+ my $up=0;my $extra=0;if(!$simulation){$up=fork();die 'updater unavailable' unless defined $up;if(!$up){hourly_updater($ff);exit 0}$extra=fork();die 'extra updater unavailable' unless defined $extra;if(!$extra){hourly_extra_updater($ff);exit 0}}
  my @args=($ff,'-nostdin','-hide_banner','-loglevel','warning','-fflags','+genpts+discardcorrupt','-dts_delta_threshold','0.2');
  push @args,'-re' unless $simulation==1;
  push @args,'-f','mpegts','-i','pipe:0','-map','0:v:0','-map','0:a:0','-filter_threads','2','-vf',"drawbox=x=0:y=675:w=1280:h=45:color=0x9d132a:t=fill,drawtext=fontfile='$font':textfile=live-ticker.txt:reload=30:expansion=none:fontcolor=white:fontsize=23:y=686:x='w-mod(t*85,w+tw)'",'-af','aresample=async=1:first_pts=0','-c:v','libx264','-preset','ultrafast','-threads','4','-pix_fmt','yuv420p','-r','30','-fps_mode','cfr','-b:v','1500k','-maxrate','1800k','-bufsize','3600k','-g','60','-keyint_min','60','-sc_threshold','0','-c:a','aac','-b:a','128k','-ar','48000','-ac','2';
@@ -132,7 +168,7 @@ sub hourly_stream_worker {
   waitpid($writer,0);my $writer_ok=($?==0);my $encoder_ok=close $pipe;
   die 'encoder stopped' unless $writer_ok&&$encoder_ok;1
  };
- if($up){kill 'TERM',$up;waitpid($up,0)}
+ if($up){kill 'TERM',$up;waitpid($up,0)}if($extra){kill 'TERM',$extra;waitpid($extra,0)}
  die 'hourly stream stopped' unless $s;
 }
 1;

@@ -16,3 +16,8 @@ test('hourly asset validates digest and never uses arbitrary source URL',async()
  const out=await loadTvAsset(item,{fetcher:mock,cryptoApi:webcrypto});assert.equal(out.id,sha256);URL.revokeObjectURL(out.url);
  assert.equal(await loadTvAsset({...item,sha256:'0'.repeat(64)},{fetcher:mock,cryptoApi:webcrypto}),null);assert.equal(called,2);
 });
+test('long silent public-domain film streams only from the official Wikimedia media host',async()=>{
+ const item={kind:'feature',license:'Public Domain',silent:true,sha256:'1'.repeat(64),url:'https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2d/chamonix.webm/chamonix.webm.360p.vp9.webm',title:'Chamonix',creator:'Jean de Rovera',seconds:2236};
+ const out=await loadTvAsset(item);assert.equal(out.direct,true);assert.equal(out.duration,2236);assert.match(out.title,/KAMU MALI/);
+ assert.equal(await loadTvAsset({...item,url:'https://example.com/chamonix.webm'}),null);assert.equal(await loadTvAsset({...item,silent:false}),null);
+});

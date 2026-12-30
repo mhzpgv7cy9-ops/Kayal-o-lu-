@@ -19,3 +19,8 @@ test('Mac hourly programme output uses one encoder, independent updater and atom
  assert.equal(JSON.parse(r('vercel.json')).git.deploymentEnabled['*'],false);
  const syntax=spawnSync('perl',['-c',new URL('../desktop-playout/hourly-playout.pl',import.meta.url).pathname],{encoding:'utf8'});if(!syntax.error)assert.equal(syntax.status,0,syntax.stderr);
 });
+test('long feature and club highlight validation are separate from hourly news file',()=>{
+ const feature={title:'Chamonix 1924',creator:'Jean de Rovera',license:'Public Domain',silent:true,sha256:'1'.repeat(64),seconds:2236,bytes:82951508,url:'https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2d/chamonix.webm/chamonix.webm.360p.vp9.webm'};
+ const highlight={title:'Kayalıoğluspor Gölmarmaraspor',license:'Club-owned',sha256:'2'.repeat(64),seconds:174};
+ const feed=validatedHourlyFeed({...news,feature,highlight});assert.equal(feed.feature.seconds,2236);assert.equal(feed.highlight.kind,'highlight');assert.equal(validatedHourlyFeed({...news,feature:{...feature,url:'https://bad.example/video.webm'}}).feature,undefined);
+});

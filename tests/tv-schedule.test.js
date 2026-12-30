@@ -24,6 +24,6 @@ test('public channel entry point and offline shell are independent of encoder, s
  const get=p=>readFileSync(new URL('../public/'+p,import.meta.url),'utf8');
  assert.match(get('app.js'),/tvScheduleView\(\)/);assert.match(get('broadcast-studio.js'),/initialNewsTicker\(saved,/);
  assert.match(get('broadcast-studio.js'),/sessionStorage\.setItem\('ks-cast-news-active',JSON\.stringify\(newsTicker\)\)/);
- assert.ok(get('sw.js').includes('tv-schedule.js?v=224'));assert.ok(get('sw.js').includes('tv-program-library.js?v=224'));assert.ok(get('sw.js').includes('tv-schedule-view.js?v=227'));assert.ok(get('sw.js').includes('tv-hourly-feed.js?v=227'));assert.ok(get('sw.js').includes('tv-schedule.css?v=222'));
+ assert.ok(get('sw.js').includes('tv-schedule.js?v=224'));assert.ok(get('sw.js').includes('tv-program-library.js?v=224'));assert.ok(get('sw.js').includes('tv-schedule-view.js?v=229'));assert.ok(get('sw.js').includes('tv-hourly-feed.js?v=229'));assert.ok(get('sw.js').includes('tv-schedule.css?v=222'));
  assert.doesNotMatch(get('tv-schedule-view.js'),/getUserMedia|MediaRecorder|startBroadcast|RTMP/);
 });
