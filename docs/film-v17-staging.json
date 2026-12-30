@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "createdOn": "2026-12-31",
+  "status": "staging_only_not_on_air",
+  "target": "KayaliCast24 V17; tv-hourly",
+  "rightsRegister": "docs/film-yayin-lisanslari.json",
+  "encoding": {
+    "container": "mp4",
+    "video": "H.264",
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "pixelFormat": "yuv420p",
+    "audio": "AAC stereo 48kHz 128kbps (yalnızca kullanım hakkı doğrulanmış kullanıcı tarafından sağlanan kaynakta)",
+    "maxUploadBytes": 90000000,
+    "motorMaxBytes": 150000000,
+    "segments": "Uzun filmleri, sahne sınırları mümkün olduğunca korunarak, boyut sınırına uygun sırayla böl. Jenerik ve atıf korunur. Gerçek SHA256 kimlikleri olmadan kataloğa veya schedule'a kayıt yazma."
+  },
+  "priority": [
+    {
+      "film": "Spring",
+      "license": "CC-BY-4.0",
+      "slot": "variety",
+      "state": "await_user_supplied_authorized_media"
+    },
+    {
+      "film": "Charge",
+      "license": "CC-BY-4.0",
+      "slot": "night",
+      "state": "await_user_supplied_authorized_media"
+    },
+    {
+      "film": "Big Buck Bunny",
+      "license": "CC-BY-3.0",
+      "slot": "variety",
+      "state": "await_media_and_engine_license_compatibility"
+    },
+    {
+      "film": "Sintel",
+      "license": "CC-BY-3.0",
+      "slot": "night",
+      "state": "await_media_and_engine_license_compatibility"
+    },
+    {
+      "film": "Tears of Steel",
+      "license": "CC-BY-3.0",
+      "slot": "night",
+      "state": "await_media_and_engine_license_compatibility"
+    },
+    {
+      "film": "The Cosmonaut",
+      "license": "CC-BY-SA (sürüm teyidi gerekli)",
+      "slot": "night",
+      "state": "await_rights_and_media"
+    },
+    {
+      "film": "Nosferatu",
+      "license": "Public Domain Mark (ülkesel)",
+      "slot": "night",
+      "state": "await_worldwide_rights_and_media"
+    },
+    {
+      "film": "Das Cabinet des Dr. Caligari",
+      "license": "Public Domain Mark (ülkesel)",
+      "slot": "night",
+      "state": "await_worldwide_rights_and_media"
+    },
+    {
+      "film": "Le Voyage dans la Lune",
+      "license": "Public Domain Mark (ülkesel)",
+      "slot": "variety",
+      "state": "await_worldwide_rights_and_media"
+    }
+  ],
+  "releaseGate": [
+    "Lisans kaydı ve kullanılan kopyanın hakları doğrulanmış olmalı.",
+    "Gerçek film dosyası, SHA-256, süre, boyut, tam çözme testi ve atıf doğrulanmış olmalı.",
+    "Kaynağın lisansını değiştirerek motoru atlatma; CC-BY-3.0 için uyumluluk güncellemesi gerekli.",
+    "Mevcut tv-catalog.json ve tv-schedule.json değişmeden korunur; gerçek hazır medya gelince yalnız yeni kayıtlar ilave edilir.",
+    "V17 motorunun aktifliği ve gerçek yayın durumu Mac/YouTube üzerinden ayrıca doğrulanır."
+  ],
+  "publishedFilms": 0
+}
