@@ -1,5 +1,5 @@
 import {showcaseSlot} from './cast-showcase.js?v=217';
-import {magazinePages,magazinePage,presentationMode,scoreSize,scoreOpacity,drawMagazine,turkeyClock} from './cast-magazine.js?v=222';
+import {magazinePages,magazinePage,presentationMode,scoreSize,scoreOpacity,drawMagazine,turkeyClock} from './cast-magazine.js?v=228';
 import {CAST_NEWS_LOGO,castNewsOffset} from './cast-news.js?v=212';
 import {sameFixture,mergeFixtures} from './match-core.js?v=162';
 import {officialMatchRows} from './official-scores-ui.js?v=162';
