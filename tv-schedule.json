@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2026-12-31T02:07:21+03:00",
+  "updatedAt": "2026-12-31T02:21:22+03:00",
   "days": [
     {
       "date": "2026-12-30",
@@ -17,7 +17,9 @@
       "slots": {
         "morning": {
           "programId": "2026-12-31-morning",
-          "items": []
+          "items": [
+            "a1f7793fd46258f8f3a5c836aa1f12356917343b743cfc91754f7301430c84d5"
+          ]
         },
         "headlines": {
           "programId": "2026-12-31-headlines",

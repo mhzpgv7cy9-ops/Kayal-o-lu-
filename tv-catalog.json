@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T23:07:21.149711Z",
+  "updatedAt": "2026-12-30T23:21:22.984224Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -1162,6 +1162,21 @@
       "creator": "Kayalıoğluspor TV; Herbert Ponting kamu malı arşivi",
       "notes": "Özgün Türkçe anlatım ve kamu malı Herbert Ponting arşivi; temiz merkez görüntü, 43 tarihî ara yazı kaldırıldı. Ses aynen korundu; tam A/V decode ve SHA doğrulandı.",
       "publishedAt": "2026-12-30T23:07:21.149711Z"
+    },
+    {
+      "id": "a1f7793fd46258f8f3a5c836aa1f12356917343b743cfc91754f7301430c84d5",
+      "sha256": "a1f7793fd46258f8f3a5c836aa1f12356917343b743cfc91754f7301430c84d5",
+      "title": "08.00 • Günaydın Özmacırlar | Gecenin Futbol Dosyası",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 372,
+      "bytes": 21469205,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/76f148c96fd68b7587e0a2cf64dbd684e53bbcca/staging/morning-20261231-overnight/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/76f148c96fd68b7587e0a2cf64dbd684e53bbcca/staging/morning-20261231-overnight/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV • Selin Kaya / Ozan Ege (yapay zekâ)",
+      "notes": "31 Aralık sabahı için 30 Aralık gecesinin 14 tamamlanmış maçını özgün iki sunucuyla ele alan 6:12 bölüm. 4 gerçek CC arşiv fotoğrafı, ayrı atıf; maç görüntüsü iddiası yok. Tam A/V, SHA ve ses dengesi doğrulandı. 08 açılışından sonra oynatılır.",
+      "publishedAt": "2026-12-30T23:21:22.984224Z"
     }
   ],
   "retiredIds": [
@@ -1191,7 +1206,8 @@
     "9f03b96cabb197a440ab3b137a7e63289dbcac8147322ac3c9d781e29ca2e849",
     "934ae7abdcbc4c20ccc873aaac1a5558ef5c5ab2d21a156d37b3054c08130704",
     "5121bd1efb3395fdc5556dd3e690c84ed04ceaf47c5c3c249099c6ed0236d4aa",
-    "620f5845d4de68554649525ae709960d38394061cc8321d8a3ac2912c5e1813d"
+    "620f5845d4de68554649525ae709960d38394061cc8321d8a3ac2912c5e1813d",
+    "c3394f129125fde8630312c5ccd94d94d080d332da20bf025c706dcbed6a483a"
   ],
   "hiddenArchiveIds": [
     "608429586d95a4244f9d0eb2b10a9b1ebffbfdf460ea5083af411155f46e3635",
