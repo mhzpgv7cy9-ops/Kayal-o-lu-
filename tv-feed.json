@@ -1,39 +1,42 @@
 {
   "version": 1,
-  "edition": "2026-12-30T03:00:00+03:00",
+  "edition": "2026-12-30T04:00:00+03:00",
   "status": "no-new",
   "headlines": [
     {
       "category": "DÜNYA",
-      "title": "FIFA Kadınlar Şampiyonlar Kupası",
-      "body": "FIFA, Miami'de 2027 yılında yapılacak Kadınlar Şampiyonlar Kupası final aşamasının hakem kadrosunu 23 Aralık'ta duyurdu. Yeni gelişmeler takip ediliyor.",
-      "source": "FIFA",
-      "url": "https://inside.fifa.com/all-stories"
+      "title": "Dünya Kupası 2034 için stat hazırlıkları",
+      "body": "FIFA'nın 28 Aralık açıklamasına göre Gianni Infantino, Suudi Arabistan'da kırk yedi bin kişilik Aramco Stadı'nı ziyaret etti. Stat ilk maçına 11 Aralık'ta ev sahipliği yaptı.",
+      "source": "FIFA • 28 Aralık",
+      "url": "https://inside.fifa.com/organisation/president/news/infantino-visits-world-cup-2034-aramco-stadium-al-khobar-saudi-arabia"
     },
     {
       "category": "TÜRKİYE",
-      "title": "Süper Kupa: İzmir'de yarı final",
-      "body": "Trabzonspor ile Fenerbahçe, beş Ocak Salı günü İzmir'de saat yirmi otuzda karşılaşacak. TFF, karşılaşmanın biletlerinin satışa sunulduğunu duyurmuştu.",
-      "source": "TFF • 25 Aralık",
-      "url": "https://www.tff.org/default.aspx?ftxtID=52254&pageID=267"
+      "title": "U18 Millî Takımı Adana'da kampa girecek",
+      "body": "TFF, 28 Aralık'ta 18 yaş altı millî takımımızın aday kadrosunu duyurdu. Beş ile on bir Ocak arasında Adana'da saha çalışmaları ve hazırlık maçları yapılacak.",
+      "source": "TFF • 28 Aralık",
+      "url": "https://www.tff.org/default.aspx?ftxtID=52266&pageID=275"
     },
     {
       "category": "MANİSA",
-      "title": "Manisa amatör futbolundan sonuç arşivi",
-      "body": "On beş Aralık'taki karşılaşmada Ege Spor ile Turgutlu 1984 Spor iki iki berabere kaldı. Manisa ASKF'nin sonuç tablosu 28 Aralık'ta güncellendi.",
-      "source": "Manisa ASKF",
-      "url": "https://manisaaskf.com.tr/fikstur?group=1&league=1&season=1&week=7"
+      "title": "Amatör futbol: Turgutlu'dan sonuç arşivi",
+      "body": "Manisa ASKF'nin 28 Aralık'ta güncellediği sonuç tablosunda, 25 Aralık'ta Turgutlu 1984 Spor'un Turgutlu Futbol'a iki üç yenildiği kayıtlı.",
+      "source": "Manisa ASKF • 28 Aralık",
+      "url": "https://manisaaskf.com.tr/fikstur"
+    },
+    {
+      "category": "KAYALIOĞLUSPOR",
+      "title": "Karabulut maçı için son bilinen program",
+      "body": "27 Aralık tarihli son doğrulanmış lig kaydımızda Karabulut ile Kayalıoğluspor karşılaşması 10 Ocak Pazar günü saat on üç olarak planlanmıştı. Kesin bülteni takip ediyoruz.",
+      "source": "Manisa ASKF • 27 Aralık kaydı",
+      "url": "https://manisaaskf.com.tr/fikstur"
     },
     {
       "category": "SPOR",
-      "title": "Futbolun kuralları: maç topu",
-      "body": "Futbol topunun çevresi altmış sekiz ile yetmiş santimetre arasındadır. Maç başındaki ağırlığı ise dört yüz on ile dört yüz elli gram arasında olmalıdır.",
-      "source": "IFAB • Oyun kuralı 2",
-      "url": "https://www.theifab.com/laws/latest/the-ball/",
-      "original": {
-        "lang": "en_GB",
-        "text": "All balls must be spherical."
-      }
+      "title": "Kural dosyası: saha çizgileri",
+      "body": "Futbol sahasını iki eşit bölüme ayıran orta çizgi, iki taç çizgisinin orta noktalarını birleştirir. Ceza alanı çizgisi de sınırını belirlediği alanın parçasıdır.",
+      "source": "IFAB • Oyun kuralı 1",
+      "url": "https://www.theifab.com/laws/latest/the-field-of-play/"
     }
   ],
   "documentary": {
