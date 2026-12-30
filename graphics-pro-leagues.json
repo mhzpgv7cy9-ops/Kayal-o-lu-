@@ -1,6 +1,6 @@
 {
   "source": "Profesyonel ligler",
-  "checkedAt": "2026-12-31T00:51:00+03:00",
+  "checkedAt": "2026-12-31T01:10:00+03:00",
   "schema": 1,
   "groups": [
     {
@@ -2322,7 +2322,7 @@
         "week": 19
       },
       "fixture": {
-        "fixtureAt": "2026-12-31T00:51:00+03:00",
+        "fixtureAt": "2026-12-31T01:10:00+03:00",
         "matches": [
           {
             "time": "22:30",
@@ -2389,20 +2389,20 @@
             "score": "2 - 2"
           },
           {
-            "score": "2 - 3",
-            "status": "CANLI 71 dk • 2 - 3",
+            "score": "2 - 5",
+            "status": "CANLI 89 dk • 2 - 5",
             "home": "CANLI Aston Villa 2",
-            "away": "3 Liverpool",
+            "away": "5 Liverpool",
             "time": "23:15",
             "date": "2026-12-30"
           },
           {
             "time": "23:15",
             "date": "2026-12-30",
-            "score": "0 - 3",
-            "away": "3 Chelsea",
-            "home": "CANLI Ipswich Town 0",
-            "status": "CANLI 79 dk • 0 - 3"
+            "score": "0 - 4",
+            "away": "Chelsea",
+            "home": "Ipswich Town",
+            "status": "Oynandı"
           }
         ],
         "week": 18

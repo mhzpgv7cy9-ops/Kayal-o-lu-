@@ -3,26 +3,26 @@
     {
       "source": "Sportradar canlı maç verileri",
       "category": "İNGİLTERE • CANLI",
-      "title": "Aston Villa 2-3 Liverpool",
-      "body": "Alexis Mac Allister 62’de eşitliği sağladı. Federico Chiesa 71’de Liverpool’u 3-2 öne geçirdi. Maç sürüyor.",
-      "publishedAt": "2026-12-31T00:51:00+03:00",
+      "title": "Aston Villa 2-5 Liverpool",
+      "body": "Mac Allister 62, Chiesa 71, Lewis Koumas 87 ve Florian Wirtz 89’da gol attı. Liverpool 2-0 geriden 5-2 öne geçti. Maç sürüyor.",
+      "publishedAt": "2026-12-31T01:10:00+03:00",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
     },
     {
-      "publishedAt": "2026-12-31T00:51:00+03:00",
+      "publishedAt": "2026-12-31T01:09:00+03:00",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
-      "body": "Moisés Caicedo 37 ve 50’de iki gol attı. Morgan Rogers 78’de Chelsea’nin üçüncü golünü kaydetti. Maç sürüyor.",
-      "title": "Ipswich Town 0-3 Chelsea",
-      "category": "İNGİLTERE • CANLI",
+      "body": "Moisés Caicedo 37 ve 50’de, Morgan Rogers 78’de, João Pedro 83’te gol attı. Chelsea mücadeleyi 4-0 kazandı.",
+      "title": "Ipswich Town 0-4 Chelsea",
+      "category": "İNGİLTERE • MAÇ SONU",
       "source": "Sportradar canlı maç verileri"
     },
     {
-      "body": "77. dakika itibarıyla karşılaşmada 1-1 eşitlik sürüyor.",
-      "publishedAt": "2026-12-31T00:51:00+03:00",
-      "url": "https://www.espn.com/soccer/scoreboard/_/league/por.1/date/20261230",
-      "source": "ESPN canlı maç merkezi",
+      "body": "Estoril 3. dakikada Yanis Begraoui ile öne geçti. Steven Baseya 60’ta beraberliği sağladı. Karşılaşma 1-1 bitti.",
+      "publishedAt": "2026-12-31T01:09:00+03:00",
+      "url": "https://www.fotmob.com/matches/estoril-vs-alverca/2kgbgx",
+      "source": "Sportradar canlı maç verileri",
       "title": "Estoril 1-1 Alverca",
-      "category": "PORTEKİZ • CANLI"
+      "category": "PORTEKİZ • MAÇ SONU"
     },
     {
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
@@ -194,5 +194,5 @@
     }
   ],
   "schema": 1,
-  "checkedAt": "2026-12-31T00:51:00+03:00"
+  "checkedAt": "2026-12-31T01:10:00+03:00"
 }
