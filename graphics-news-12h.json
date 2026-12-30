@@ -1,198 +1,198 @@
 {
-  "checkedAt": "2026-12-31T00:38:00+03:00",
-  "schema": 1,
   "headlines": [
     {
       "source": "ESPN canlı maç merkezi",
-      "url": "https://www.espn.com/soccer/scoreboard/_/league/eng.1/date/20261230",
-      "body": "Canlı skor 58' · Son kontrol 00:38 TSİ.",
       "category": "İNGİLTERE • CANLI",
-      "publishedAt": "2026-12-31T00:38:00+03:00",
-      "title": "Aston Villa 2-1 Liverpool"
+      "title": "Aston Villa 2-1 Liverpool",
+      "body": "Canlı skor 60' · Son kontrol 00:40 TSİ.",
+      "publishedAt": "2026-12-31T00:40:00+03:00",
+      "url": "https://www.espn.com/soccer/scoreboard/_/league/eng.1/date/20261230"
     },
     {
+      "publishedAt": "2026-12-31T00:40:00+03:00",
+      "url": "https://www.espn.com/soccer/scoreboard/_/league/eng.1/date/20261230",
+      "body": "Canlı skor 68' · Son kontrol 00:40 TSİ.",
       "title": "Ipswich Town 0-2 Chelsea",
-      "publishedAt": "2026-12-31T00:38:00+03:00",
       "category": "İNGİLTERE • CANLI",
-      "body": "Canlı skor 66' · Son kontrol 00:38 TSİ.",
-      "url": "https://www.espn.com/soccer/scoreboard/_/league/eng.1/date/20261230",
       "source": "ESPN canlı maç merkezi"
     },
     {
-      "source": "ESPN canlı maç merkezi",
-      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230",
-      "body": "Canlı skor 90'+3' · Son kontrol 00:38 TSİ.",
-      "category": "İSKOÇYA • CANLI",
-      "title": "Kilmarnock 2-1 Falkirk",
-      "publishedAt": "2026-12-31T00:38:00+03:00"
-    },
-    {
-      "publishedAt": "2026-12-31T00:38:00+03:00",
-      "title": "Rangers 3-0 Dundee",
-      "category": "İSKOÇYA • CANLI",
-      "body": "Canlı skor 90'+1' · Son kontrol 00:38 TSİ.",
-      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230",
-      "source": "ESPN canlı maç merkezi"
-    },
-    {
-      "publishedAt": "2026-12-31T00:38:00+03:00",
-      "title": "St Johnstone 0-0 Heart of Midlothian",
-      "category": "İSKOÇYA • CANLI",
-      "body": "Canlı skor 90'+3' · Son kontrol 00:38 TSİ.",
-      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230",
-      "source": "ESPN canlı maç merkezi"
-    },
-    {
-      "source": "ESPN canlı maç merkezi",
+      "body": "Canlı skor 65' · Son kontrol 00:40 TSİ.",
+      "publishedAt": "2026-12-31T00:40:00+03:00",
       "url": "https://www.espn.com/soccer/scoreboard/_/league/por.1/date/20261230",
-      "body": "Canlı skor 63' · Son kontrol 00:38 TSİ.",
-      "category": "PORTEKİZ • CANLI",
-      "publishedAt": "2026-12-31T00:38:00+03:00",
-      "title": "Estoril 1-1 Alverca"
+      "source": "ESPN canlı maç merkezi",
+      "title": "Estoril 1-1 Alverca",
+      "category": "PORTEKİZ • CANLI"
     },
     {
-      "body": "Jaidon Anthony 5, Jack Rudoni 27, Igor Thiago 45 (penaltı), Fabio Carvalho 87’de gol attı. Frank Onyeka 66’da ikinci sarıdan atıldı.",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
-      "source": "Sportradar canlı maç verileri",
+      "publishedAt": "2026-12-31T00:40:00+03:00",
+      "body": "Jaidon Anthony 5, Jack Rudoni 27, Igor Thiago 45 (penaltı), Fabio Carvalho 87’de gol attı. Frank Onyeka 66’da ikinci sarıdan atıldı.",
+      "category": "İNGİLTERE • MAÇ SONU",
       "title": "Coventry City 1-3 Brentford",
-      "publishedAt": "2026-12-31T00:38:00+03:00",
-      "category": "İNGİLTERE • MAÇ SONU"
+      "source": "Sportradar canlı maç verileri"
     },
     {
       "category": "İNGİLTERE • MAÇ SONU",
-      "publishedAt": "2026-12-31T00:38:00+03:00",
       "title": "Crystal Palace 0-2 AFC Bournemouth",
       "source": "Sportradar canlı maç verileri",
+      "publishedAt": "2026-12-31T00:40:00+03:00",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
       "body": "David Brooks 72’de, Justin Kluivert 90+2’de penaltıdan gol attı. Bournemouth deplasmanda 2-0 kazandı."
     },
     {
-      "body": "Calvin Bassey 12’de ev sahibini öne geçirdi. Piero Hincapié 20, Christos Tzolis 41’de Arsenal’in gollerini attı. Arsenal 7 isabetli şut çekti.",
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
-      "source": "Sportradar canlı maç verileri",
-      "publishedAt": "2026-12-31T00:38:00+03:00",
+      "category": "İNGİLTERE • MAÇ SONU",
       "title": "Fulham 1-2 Arsenal",
-      "category": "İNGİLTERE • MAÇ SONU"
+      "source": "Sportradar canlı maç verileri",
+      "publishedAt": "2026-12-31T00:40:00+03:00",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
+      "body": "Calvin Bassey 12’de ev sahibini öne geçirdi. Piero Hincapié 20, Christos Tzolis 41’de Arsenal’in gollerini attı. Arsenal 7 isabetli şut çekti."
     },
     {
-      "publishedAt": "2026-12-31T00:38:00+03:00",
+      "publishedAt": "2026-12-31T00:40:00+03:00",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
+      "body": "Marcus Rashford 2. dakikada, Bruno Fernandes 67. dakikada gol attı. United 5 isabetli şuta karşı Sunderland 1; mücadele tamamlandı.",
       "title": "Manchester United 2-0 Sunderland",
       "category": "İNGİLTERE • MAÇ SONU",
-      "body": "Marcus Rashford 2. dakikada, Bruno Fernandes 67. dakikada gol attı. United 5 isabetli şuta karşı Sunderland 1; mücadele tamamlandı.",
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
       "source": "Sportradar canlı maç verileri"
     },
     {
-      "body": "Harvey Barnes 10 ve 20’de Newcastle’ı öne geçirdi. Liam Delap 49 ve Morgan Gibbs-White 62’de skoru eşitledi. Dan Burn 90+3’te kırmızı gördü.",
       "source": "Sportradar canlı maç verileri",
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
       "title": "Newcastle United 2-2 Nottingham Forest",
-      "publishedAt": "2026-12-31T00:38:00+03:00",
-      "category": "İNGİLTERE • MAÇ SONU"
-    },
-    {
-      "source": "ESPN canlı maç merkezi",
-      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230",
-      "body": "Karşılaşma tamamlandı.",
-      "category": "İSKOÇYA • MAÇ SONU",
-      "title": "Aberdeen 1-1 Motherwell",
-      "publishedAt": "2026-12-31T00:38:00+03:00"
-    },
-    {
-      "category": "İSKOÇYA • MAÇ SONU",
-      "publishedAt": "2026-12-31T00:38:00+03:00",
-      "title": "Dundee United 1-2 Celtic",
-      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230",
-      "source": "ESPN canlı maç merkezi",
-      "body": "Karşılaşma tamamlandı."
-    },
-    {
-      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230",
-      "source": "ESPN canlı maç merkezi",
-      "body": "Karşılaşma tamamlandı.",
-      "category": "İSKOÇYA • MAÇ SONU",
-      "publishedAt": "2026-12-31T00:38:00+03:00",
-      "title": "Hibernian 1-0 St Mirren"
-    },
-    {
       "category": "İNGİLTERE • MAÇ SONU",
-      "publishedAt": "2026-12-31T00:29:00+03:00",
+      "body": "Harvey Barnes 10 ve 20’de Newcastle’ı öne geçirdi. Liam Delap 49 ve Morgan Gibbs-White 62’de skoru eşitledi. Dan Burn 90+3’te kırmızı gördü.",
+      "publishedAt": "2026-12-31T00:40:00+03:00",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
+    },
+    {
+      "body": "Karşılaşma tamamlandı.",
+      "publishedAt": "2026-12-31T00:40:00+03:00",
+      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230",
+      "source": "ESPN canlı maç merkezi",
+      "title": "Aberdeen 1-1 Motherwell",
+      "category": "İSKOÇYA • MAÇ SONU"
+    },
+    {
+      "body": "Karşılaşma tamamlandı.",
+      "publishedAt": "2026-12-31T00:40:00+03:00",
+      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230",
+      "source": "ESPN canlı maç merkezi",
+      "category": "İSKOÇYA • MAÇ SONU",
+      "title": "Dundee United 1-2 Celtic"
+    },
+    {
+      "source": "ESPN canlı maç merkezi",
+      "category": "İSKOÇYA • MAÇ SONU",
+      "title": "Hibernian 1-0 St Mirren",
+      "body": "Karşılaşma tamamlandı.",
+      "publishedAt": "2026-12-31T00:40:00+03:00",
+      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230"
+    },
+    {
+      "source": "ESPN canlı maç merkezi",
+      "category": "İSKOÇYA • MAÇ SONU",
+      "title": "Kilmarnock 2-1 Falkirk",
+      "body": "Karşılaşma tamamlandı.",
+      "publishedAt": "2026-12-31T00:40:00+03:00",
+      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230"
+    },
+    {
+      "source": "ESPN canlı maç merkezi",
+      "title": "Rangers 3-0 Dundee",
+      "category": "İSKOÇYA • MAÇ SONU",
+      "body": "Karşılaşma tamamlandı.",
+      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230",
+      "publishedAt": "2026-12-31T00:40:00+03:00"
+    },
+    {
+      "source": "ESPN canlı maç merkezi",
+      "title": "St Johnstone 0-0 Heart of Midlothian",
+      "category": "İSKOÇYA • MAÇ SONU",
+      "body": "Karşılaşma tamamlandı.",
+      "publishedAt": "2026-12-31T00:40:00+03:00",
+      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230"
+    },
+    {
       "title": "Coventry 1-3 Brentford",
-      "source": "Sportradar canlı maç verileri",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
+      "publishedAt": "2026-12-31T00:29:00+03:00",
+      "category": "İNGİLTERE • MAÇ SONU",
+      "source": "Sportradar canlı maç verileri",
       "body": "Jaidon Anthony 5, Jack Rudoni 27, Igor Thiago 45 (penaltı), Fabio Carvalho 87’de gol attı. Frank Onyeka 66’da ikinci sarıdan atıldı."
     },
     {
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
       "publishedAt": "2026-12-31T00:29:00+03:00",
+      "body": "Harvey Barnes 10 ve 20’de Newcastle’ı öne geçirdi. Liam Delap 49 ve Morgan Gibbs-White 62’de skoru eşitledi. Dan Burn 90+3’te kırmızı gördü.",
       "title": "Newcastle 2-2 Nottingham Forest",
       "category": "İNGİLTERE • MAÇ SONU",
-      "body": "Harvey Barnes 10 ve 20’de Newcastle’ı öne geçirdi. Liam Delap 49 ve Morgan Gibbs-White 62’de skoru eşitledi. Dan Burn 90+3’te kırmızı gördü.",
-      "source": "Sportradar canlı maç verileri",
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
+      "source": "Sportradar canlı maç verileri"
     },
     {
       "body": "00.10 TSİ canlı maç raporunda Camilo Durán, kurtarılan penaltının dönüşünde Celtic’i Dundee United karşısında 2-1 öne geçirdi.",
       "source": "The Guardian canlı maç raporu",
-      "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
-      "title": "Celtic ikinci golü buldu",
+      "category": "İSKOÇYA • CANLI",
       "publishedAt": "2026-12-31T00:10:00+03:00",
-      "category": "İSKOÇYA • CANLI"
+      "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+      "title": "Celtic ikinci golü buldu"
     },
     {
-      "category": "SON DAKİKA • SATRANÇ",
+      "source": "The Guardian / FIDE final tablosu",
+      "body": "İstanbul'daki Dünya Yıldırım Satranç Şampiyonası finalinde 18 yaşındaki millî büyükusta Ediz Gürel, Magnus Carlsen'e 2,5–1,5 yenilerek gümüş madalya kazandı. Carlsen 10. dünya yıldırım şampiyonluğuna ulaştı.",
       "title": "Ediz Gürel dünya ikincisi oldu",
       "publishedAt": "2026-12-30T20:57:24+03:00",
       "url": "https://www.theguardian.com/sport/2026/dec/30/bodhana-sivanandan-british-chess-prodigy-world-blitz-final",
-      "source": "The Guardian / FIDE final tablosu",
-      "body": "İstanbul'daki Dünya Yıldırım Satranç Şampiyonası finalinde 18 yaşındaki millî büyükusta Ediz Gürel, Magnus Carlsen'e 2,5–1,5 yenilerek gümüş madalya kazandı. Carlsen 10. dünya yıldırım şampiyonluğuna ulaştı."
+      "category": "SON DAKİKA • SATRANÇ"
     },
     {
-      "category": "SATRANÇ KADINLAR",
       "publishedAt": "2026-12-30T20:30:43+03:00",
-      "title": "Zhu Jiner dünya yıldırım satranç şampiyonu",
-      "source": "FIDE resmî sonuçları",
       "url": "https://s2.chess-results.com/tnr1576577.aspx?SNode=S0&art=2&lan=1",
+      "title": "Zhu Jiner dünya yıldırım satranç şampiyonu",
+      "category": "SATRANÇ KADINLAR",
+      "source": "FIDE resmî sonuçları",
       "body": "Çinli büyükusta Zhu Jiner, İstanbul’daki kadınlar finalinde Bodhana Sivanandan karşısında 4 oyun üzerinden 3–1 kazandı. İlk ve üçüncü oyunlar berabere, ikinci ve dördüncü oyunlar Zhu’nun galibiyetiyle tamamlandı."
     },
     {
       "source": "Anadolu Ajansı / Ajansspor",
-      "url": "https://www.aa.com.tr/tr/spor/genclerbirliginden-orta-sahaya-transfer/4176134",
-      "body": "Başkent ekibi, 31 yaşındaki Norveçli orta saha oyuncusuyla 1 yılı opsiyonlu 2,5 yıllık sözleşme imzaladı. Bjørlo, Tromsø'de sezonun ilk yarısında 14 maçta 3 gol kaydetti.",
       "category": "SÜPER LİG",
       "title": "Gençlerbirliği Morten Bjørlo'yu kadrosuna kattı",
-      "publishedAt": "2026-12-30T20:10:00+03:00"
+      "body": "Başkent ekibi, 31 yaşındaki Norveçli orta saha oyuncusuyla 1 yılı opsiyonlu 2,5 yıllık sözleşme imzaladı. Bjørlo, Tromsø'de sezonun ilk yarısında 14 maçta 3 gol kaydetti.",
+      "publishedAt": "2026-12-30T20:10:00+03:00",
+      "url": "https://www.aa.com.tr/tr/spor/genclerbirliginden-orta-sahaya-transfer/4176134"
     },
     {
       "body": "İskoç dartçı Gary Anderson, Londra'da Kuzey İrlandalı Daryl Gurney'i 4-0 mağlup etti. Üç ok ortalaması 100,82 olan eski iki dünya şampiyonu, son sekiz sporcu arasına adını yazdırdı.",
       "source": "Flashscore canlı haber / Calendarts",
-      "url": "https://www.flashscoreusa.com/news/pdc-world-darts-championship-day-seventeen-live-updates-december-30/pOYZmiEj/",
-      "title": "Gary Anderson, set vermeden dünya şampiyonasında çeyrek finalde",
-      "publishedAt": "2026-12-30T19:32:00+03:00",
-      "category": "DÜNYA DART"
-    },
-    {
-      "body": "Halkbank Kadınlar Basketbol Süper Ligi'nin 13. haftasında Emlak Konut, BOTAŞ'ı 74-62 yendi. Ankara'daki karşılaşmanın devresini 37-31 önde bitiren konuk ekip, son periyodu 22-13 kazanarak farkı açtı.",
-      "url": "https://kktc.app/basketbol/mac/botas-k-emlak-konut-k-521867",
-      "source": "KKTC App / Shensuan Sports canlı skor",
-      "publishedAt": "2026-12-30T20:03:56+03:00",
-      "title": "Emlak Konut, BOTAŞ deplasmanından galibiyetle döndü",
-      "category": "KADIN BASKETBOL"
-    },
-    {
-      "url": "https://www.welt.de/article6b352e6a05caf6f0d9126340",
-      "source": "DPA / Flashscore canlı haber",
-      "body": "Londra'da İngiliz dartçı Andrew Gilding, Alman Martin Schindler'i 4-3 mağlup etti. Kariyerinde ilk kez Dünya Şampiyonası çeyrek finaline yükselen Gilding, son seti üç oyunda kazandı.",
       "category": "DÜNYA DART",
+      "url": "https://www.flashscoreusa.com/news/pdc-world-darts-championship-day-seventeen-live-updates-december-30/pOYZmiEj/",
+      "publishedAt": "2026-12-30T19:32:00+03:00",
+      "title": "Gary Anderson, set vermeden dünya şampiyonasında çeyrek finalde"
+    },
+    {
+      "publishedAt": "2026-12-30T20:03:56+03:00",
+      "url": "https://kktc.app/basketbol/mac/botas-k-emlak-konut-k-521867",
+      "title": "Emlak Konut, BOTAŞ deplasmanından galibiyetle döndü",
+      "category": "KADIN BASKETBOL",
+      "source": "KKTC App / Shensuan Sports canlı skor",
+      "body": "Halkbank Kadınlar Basketbol Süper Ligi'nin 13. haftasında Emlak Konut, BOTAŞ'ı 74-62 yendi. Ankara'daki karşılaşmanın devresini 37-31 önde bitiren konuk ekip, son periyodu 22-13 kazanarak farkı açtı."
+    },
+    {
+      "source": "DPA / Flashscore canlı haber",
       "title": "Andrew Gilding, dünya şampiyonasında çeyrek finale çıktı",
+      "category": "DÜNYA DART",
+      "body": "Londra'da İngiliz dartçı Andrew Gilding, Alman Martin Schindler'i 4-3 mağlup etti. Kariyerinde ilk kez Dünya Şampiyonası çeyrek finaline yükselen Gilding, son seti üç oyunda kazandı.",
+      "url": "https://www.welt.de/article6b352e6a05caf6f0d9126340",
       "publishedAt": "2026-12-30T19:16:42+03:00"
     },
     {
-      "body": "Melikgazi Basketbol, Kadınlar Basketbol Süper Ligi’nin 13. haftasında Turgutlu’yu 73-69 yendi. Turgutlu son çeyreğe 54-53 önde girdi. Nihan Dabakoğlu 19, Ronahi Kıran 17 sayı üretti.",
-      "source": "Anadolu Ajansı / Ensonhaber",
       "url": "https://www.ensonhaber.com/melikgazi-basketbol-turgutlu-belediyesporu-yendi-h1595673",
-      "title": "Turgutlu Belediyespor evinde 69-73 mağlup oldu",
       "publishedAt": "2026-12-30T17:55:00+03:00",
-      "category": "MANİSA BASKETBOL"
+      "title": "Turgutlu Belediyespor evinde 69-73 mağlup oldu",
+      "category": "MANİSA BASKETBOL",
+      "source": "Anadolu Ajansı / Ensonhaber",
+      "body": "Melikgazi Basketbol, Kadınlar Basketbol Süper Ligi’nin 13. haftasında Turgutlu’yu 73-69 yendi. Turgutlu son çeyreğe 54-53 önde girdi. Nihan Dabakoğlu 19, Ronahi Kıran 17 sayı üretti."
     }
-  ]
+  ],
+  "schema": 1,
+  "checkedAt": "2026-12-31T00:40:00+03:00"
 }

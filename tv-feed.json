@@ -1,42 +1,42 @@
 {
   "version": 1,
-  "edition": "2026-12-31T00:38:00+03:00",
+  "edition": "2026-12-31T00:40:00+03:00",
   "status": "verified",
   "headlines": [
     {
       "source": "ESPN canlı maç merkezi",
-      "url": "https://www.espn.com/soccer/scoreboard/_/league/eng.1/date/20261230",
-      "body": "Canlı skor 58' · Son kontrol 00:38 TSİ.",
       "category": "İNGİLTERE • CANLI",
-      "title": "Aston Villa 2-1 Liverpool"
+      "title": "Aston Villa 2-1 Liverpool",
+      "body": "Canlı skor 60' · Son kontrol 00:40 TSİ.",
+      "url": "https://www.espn.com/soccer/scoreboard/_/league/eng.1/date/20261230"
     },
     {
+      "url": "https://www.espn.com/soccer/scoreboard/_/league/eng.1/date/20261230",
+      "body": "Canlı skor 68' · Son kontrol 00:40 TSİ.",
       "title": "Ipswich Town 0-2 Chelsea",
       "category": "İNGİLTERE • CANLI",
-      "body": "Canlı skor 66' · Son kontrol 00:38 TSİ.",
-      "url": "https://www.espn.com/soccer/scoreboard/_/league/eng.1/date/20261230",
       "source": "ESPN canlı maç merkezi"
     },
     {
+      "body": "Canlı skor 65' · Son kontrol 00:40 TSİ.",
+      "url": "https://www.espn.com/soccer/scoreboard/_/league/por.1/date/20261230",
       "source": "ESPN canlı maç merkezi",
-      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230",
-      "body": "Canlı skor 90'+3' · Son kontrol 00:38 TSİ.",
-      "category": "İSKOÇYA • CANLI",
-      "title": "Kilmarnock 2-1 Falkirk"
+      "title": "Estoril 1-1 Alverca",
+      "category": "PORTEKİZ • CANLI"
     },
     {
-      "title": "Rangers 3-0 Dundee",
-      "category": "İSKOÇYA • CANLI",
-      "body": "Canlı skor 90'+1' · Son kontrol 00:38 TSİ.",
-      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230",
-      "source": "ESPN canlı maç merkezi"
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
+      "body": "Jaidon Anthony 5, Jack Rudoni 27, Igor Thiago 45 (penaltı), Fabio Carvalho 87’de gol attı. Frank Onyeka 66’da ikinci sarıdan atıldı.",
+      "category": "İNGİLTERE • MAÇ SONU",
+      "title": "Coventry City 1-3 Brentford",
+      "source": "Sportradar canlı maç verileri"
     },
     {
-      "title": "St Johnstone 0-0 Heart of Midlothian",
-      "category": "İSKOÇYA • CANLI",
-      "body": "Canlı skor 90'+3' · Son kontrol 00:38 TSİ.",
-      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230",
-      "source": "ESPN canlı maç merkezi"
+      "category": "İNGİLTERE • MAÇ SONU",
+      "title": "Crystal Palace 0-2 AFC Bournemouth",
+      "source": "Sportradar canlı maç verileri",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
+      "body": "David Brooks 72’de, Justin Kluivert 90+2’de penaltıdan gol attı. Bournemouth deplasmanda 2-0 kazandı."
     }
   ],
   "documentary": {
