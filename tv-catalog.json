@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T19:19:37.189Z",
+  "updatedAt": "2026-12-30T20:24:00Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -833,6 +833,20 @@
       "creator": "Kayalıoğluspor TV; CC BY stadyum görselleri haklar belgesinde",
       "notes": "22.10 TSİ itibarıyla doğrulanmış 8 profesyonel futbol haberi, Türkiye transferi, İngiltere/İskoçya/Portekiz maç öncesi ve tamamlanan BAE/Avustralya maçları. Münevver Şimşek kurgusal sunucu, gerçek Türkçe seslendirme, atıflı gerçek arşiv stadyum görselleri ve özgün skor grafikleri. Henüz başlamamış maçlara skor atfedilmedi. Amatör branş yok. Tam decode & uzak SHA256 doğrulandı.",
       "publishedAt": "2026-12-30T19:19:37.189Z"
+    },
+    {
+      "id": "9f03b96cabb197a440ab3b137a7e63289dbcac8147322ac3c9d781e29ca2e849",
+      "title": "23.24 • Gece Futbol Bülteni | İlk yarı skorları",
+      "type": "programme",
+      "date": "2026-12-30",
+      "durationSeconds": 56,
+      "bytes": 1438939,
+      "sha256": "9f03b96cabb197a440ab3b137a7e63289dbcac8147322ac3c9d781e29ca2e849",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/81e080b469f6e4fb76016cf5fb5f382d5584608f/staging/night-halftime-20261230-2320/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/81e080b469f6e4fb76016cf5fb5f382d5584608f/staging/night-halftime-20261230-2320/rights.json",
+      "license": "Club-owned",
+      "notes": "23.20 TSİ kaydı, beş Premier League ilk yarı skoru 23.24'te tekrar doğrulandı. Münevver Şimşek kurgusal AI sunucu, gerçek Türkçe anlatım, özgün skor grafikleri ve atıflı Old Trafford arşiv fotoğrafı. Sonuç değil devre skoru. 56,23 saniye, SHA256 ve tam decode doğrulandı.",
+      "publishedAt": "2026-12-30T20:24:00Z"
     }
   ],
   "retiredIds": [
@@ -857,7 +871,8 @@
     "eb0157e9447f3c09687607a50f00e1cc45ff463682a0423cf5344acc38bbed16",
     "1516e95e145941c03a18150d863c60849938f7c10fa896ae077655f1582c416a",
     "81e1cb0bef67c34beeadf17dbe931f6e298199d04d3ec8c0408d1195b258dea4",
-    "ba6eda907ebffb80e01df821e0dd0f8b06ec1c14dde82bef313a47e0a5f09e75"
+    "ba6eda907ebffb80e01df821e0dd0f8b06ec1c14dde82bef313a47e0a5f09e75",
+    "9d204f308f76d57f0d8949d76d5e032b15fa23e4c0eab594d6310f9be785615a"
   ],
   "hiddenArchiveIds": [
     "608429586d95a4244f9d0eb2b10a9b1ebffbfdf460ea5083af411155f46e3635",
