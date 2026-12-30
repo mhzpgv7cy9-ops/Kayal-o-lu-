@@ -7,7 +7,7 @@ permissions:
   contents: write
 concurrency:
   group: antarctic-clean-20261231
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   render:
     if: github.ref == 'refs/heads/staging/antarctic-clean-20261231'
