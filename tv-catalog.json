@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T22:11:00Z",
+  "updatedAt": "2026-12-30T23:07:21.149711Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -1147,6 +1147,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "Özgün Türkçe taktik anlatımı ve hareketli öğretici grafik. H264/AAC, tam çözümleme ve uzak SHA doğrulandı.",
       "publishedAt": "2026-12-30T22:11:00Z"
+    },
+    {
+      "id": "676a7a2fce4625481713157cd681a2d146c49a05e67393d39513b59aa7587796",
+      "sha256": "676a7a2fce4625481713157cd681a2d146c49a05e67393d39513b59aa7587796",
+      "title": "11.00 • Büyük Beyaz Sessizlik | Buzlara Doğru",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 1107,
+      "bytes": 81727658,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/31c05777f9824639200f747d885c85a89fc3b61d/staging/antarctic-clean-20261231/part-01/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/31c05777f9824639200f747d885c85a89fc3b61d/staging/antarctic-clean-20261231/part-01/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV; Herbert Ponting kamu malı arşivi",
+      "notes": "Özgün Türkçe anlatım ve kamu malı Herbert Ponting arşivi; temiz merkez görüntü, 43 tarihî ara yazı kaldırıldı. Ses aynen korundu; tam A/V decode ve SHA doğrulandı.",
+      "publishedAt": "2026-12-30T23:07:21.149711Z"
     }
   ],
   "retiredIds": [
@@ -1175,7 +1190,8 @@
     "9d204f308f76d57f0d8949d76d5e032b15fa23e4c0eab594d6310f9be785615a",
     "9f03b96cabb197a440ab3b137a7e63289dbcac8147322ac3c9d781e29ca2e849",
     "934ae7abdcbc4c20ccc873aaac1a5558ef5c5ab2d21a156d37b3054c08130704",
-    "5121bd1efb3395fdc5556dd3e690c84ed04ceaf47c5c3c249099c6ed0236d4aa"
+    "5121bd1efb3395fdc5556dd3e690c84ed04ceaf47c5c3c249099c6ed0236d4aa",
+    "620f5845d4de68554649525ae709960d38394061cc8321d8a3ac2912c5e1813d"
   ],
   "hiddenArchiveIds": [
     "608429586d95a4244f9d0eb2b10a9b1ebffbfdf460ea5083af411155f46e3635",
