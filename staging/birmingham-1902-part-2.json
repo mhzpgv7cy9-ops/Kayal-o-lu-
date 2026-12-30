@@ -1,0 +1,70 @@
+{
+  "status": "staged",
+  "documentary": {
+    "title": "Sporun Arşivi • Birmingham 1902 • Bölüm 2/2",
+    "seconds": 209,
+    "sha256": "b2fe0452959484e071c6ac04ab4154a66d2f147cd2b38c824c3ddf212680b6ee",
+    "license": "Public Domain",
+    "creator": "Mitchell & Kenyon / Wikimedia Commons",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Champion_Athletes_at_Birmingham_(1902).webm"
+    ],
+    "sourceSha256": [
+      "b946e5beb7b2a014fa1477d5ecf3dc420c9a9b0a639bdddedc75ac30f84271ae"
+    ],
+    "notes": "1902 tarihli özgün sessiz kamu malı belgeselin ikinci ve son 208,8 saniyesi, özgün görüntü oranı ve kaynak atfı korunarak 480p30 yayın formatına düzenlendi. Yalnızca yeni yerel Türkçe yapay zekâ anlatımı eklendi. Kaynak ses akışı yok, müzik yok. Samuel Symington Jones zaman bilgisi Commons kaynak açıklamasından; Bölüm 1 ile aynı filmin bütününü tamamlar."
+  },
+  "source": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Champion_Athletes_at_Birmingham_%281902%29.webm",
+    "sha1": "ed9d69fb75cba410c9f0139844d2cefa9b03db71",
+    "sha256": "b946e5beb7b2a014fa1477d5ecf3dc420c9a9b0a639bdddedc75ac30f84271ae",
+    "bytes": 28605020,
+    "duration": 417.6,
+    "streams": "VP9 only 640x480 25fps; no audio",
+    "license": "Public Domain Mark 1.0; original 1902 film public domain source country and US"
+  },
+  "media": {
+    "path": "staging/birmingham-1902-part-2.mp4",
+    "gitBlobSha": "5afe564f25cb168ec18678b5d89aeb295143a07e",
+    "bytes": 10811857,
+    "durationSeconds": 208.8,
+    "video": "H264 854x480 30fps",
+    "audio": "AAC 48k stereo",
+    "fullDecode": "passed"
+  },
+  "narration": [
+    {
+      "t": 208.8,
+      "s": "Şampiyon Atletler arşivinin ikinci bölümündeyiz. Birmingham'da bin dokuz yüz iki yılında çekilmiş bu belgesel Mitchell ve Kenyon'a ait. Kaynak filmin özgün sesi bulunmuyor; seyredeceğiniz bölüm için sonradan hazırlanmış Türkçe anlatım kullanılıyor. Film kamu malı olarak işaretlenmiş."
+    },
+    {
+      "t": 239,
+      "s": "Saha içinde yarış engelleri ve yarışa ayrılmış alanlar görülüyor. Kamera zaman zaman tribünlere ve saha kenarına dönüyor. Görüntülerde müzisyenler de yer alıyor; ancak kaynak film sessiz olduğu için onların çaldığı eseri tahmin etmiyoruz ve herhangi bir kayıt eklemiyoruz."
+    },
+    {
+      "t": 268,
+      "s": "Atletlerin yarış öncesinde ve sonrasında bir araya geldiği görüntüler, müsabakayı çevreleyen sosyal atmosferi de belgeliyor. Dönemin sinema kameraları, bugünkü canlı yayınlardan farklı olarak her anı sesli biçimde kaydetmiyordu. Bu yüzden elimizde yalnızca görüntülerin sunduğu ayrıntılar bulunuyor."
+    },
+    {
+      "t": 295,
+      "s": "Arşiv kaydındaki diğer isim Samuel Symington Jones. Wikimedia Commons açıklamasında, dört dakika elli beş saniye civarında onun görüntüleri bulunduğu belirtiliyor. Kimlik ve zaman bilgisi arşiv kataloğundan geliyor; karşılaşmaların derecelerini veya net sıralamalarını bu filmden çıkarmıyoruz."
+    },
+    {
+      "t": 325,
+      "s": "Koşucuların birlikte ilerlediği anlarla seyircilerin daha yakından çekilmiş görüntüleri arka arkaya geliyor. Bu sahneler bize sporun yalnızca yarıştan ibaret olmadığını, organizasyonun etrafında kalabalık bir topluluğun ve paylaşılan bir günün de bulunduğunu hatırlatıyor."
+    },
+    {
+      "t": 355,
+      "s": "Son bölümlerde kamera, saha çevresindeki masalara ve bir araya gelen katılımcılara yöneliyor. Görüntülerin tek tek tarihsel bağlamı kaynakta ayrıntılandırılmadığından, sahneleri yalnızca gördüğümüz haliyle aktarıyoruz. Filmin özgün görüntüleri korunmuş, Türkçe açıklamalar sonradan eklenmiştir."
+    },
+    {
+      "t": 384,
+      "s": "Mitchell ve Kenyon'un bin dokuz yüz iki tarihli Birmingham atletleri filmiyle spor tarihinin arşivine kısa bir yolculuk yaptık. Film Wikimedia Commons üzerinde kamu malı olarak yayımlanıyor. Özgün sessiz belgesel, Kayalıoğluspor Televizyonunda yeni ve açıkça belirtilen Türkçe anlatımla sunuldu. İyi seyirler."
+    }
+  ],
+  "tts": {
+    "model": "EMA Lightning 1.3.0",
+    "license": "Apache-2.0",
+    "url": "https://huggingface.co/canberkkkkkk/ema-lightning"
+  }
+}
