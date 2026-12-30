@@ -1,0 +1,816 @@
+{
+  "durationSeconds": 2700,
+  "ratio": 1.0033050418039018,
+  "introFrames": 180,
+  "weatherFrames": 1476,
+  "scenes": [
+    {
+      "name": "start",
+      "title": "Münevver Şimşek",
+      "kind": "studio",
+      "block": 0,
+      "frames": 995,
+      "seconds": 33.166666666666664
+    },
+    {
+      "name": "001-studio",
+      "title": "Ediz Gürel finalde",
+      "kind": "studio",
+      "block": 1,
+      "frames": 275,
+      "seconds": 9.166666666666666
+    },
+    {
+      "name": "001-report",
+      "title": "Ediz Gürel finalde",
+      "kind": "report",
+      "block": 1,
+      "frames": 1824,
+      "seconds": 60.8
+    },
+    {
+      "name": "002-studio",
+      "title": "Dartsta çeyrek final heyecanı",
+      "kind": "studio",
+      "block": 2,
+      "frames": 164,
+      "seconds": 5.466666666666667
+    },
+    {
+      "name": "002-report",
+      "title": "Dartsta çeyrek final heyecanı",
+      "kind": "report",
+      "block": 2,
+      "frames": 1398,
+      "seconds": 46.6
+    },
+    {
+      "name": "003-studio",
+      "title": "Kayalıoğluspor: yıl sonu performans dosyası",
+      "kind": "studio",
+      "block": 3,
+      "frames": 143,
+      "seconds": 4.766666666666667
+    },
+    {
+      "name": "003-report",
+      "title": "Kayalıoğluspor: yıl sonu performans dosyası",
+      "kind": "report",
+      "block": 3,
+      "frames": 1785,
+      "seconds": 59.5
+    },
+    {
+      "name": "004-studio",
+      "title": "Mahalle futbolunda yeni yıl hazırlığı",
+      "kind": "studio",
+      "block": 4,
+      "frames": 124,
+      "seconds": 4.133333333333334
+    },
+    {
+      "name": "004-report",
+      "title": "Mahalle futbolunda yeni yıl hazırlığı",
+      "kind": "report",
+      "block": 4,
+      "frames": 1571,
+      "seconds": 52.36666666666667
+    },
+    {
+      "name": "005-studio",
+      "title": "Birinci Amatör Lig Alaşehir Grubu | veri panoraması",
+      "kind": "studio",
+      "block": 5,
+      "frames": 130,
+      "seconds": 4.333333333333333
+    },
+    {
+      "name": "005-report",
+      "title": "Birinci Amatör Lig Alaşehir Grubu | veri panoraması",
+      "kind": "report",
+      "block": 5,
+      "frames": 1578,
+      "seconds": 52.6
+    },
+    {
+      "name": "006-studio",
+      "title": "Birinci Amatör Lig Merkez A Grubu | veri panoraması",
+      "kind": "studio",
+      "block": 6,
+      "frames": 134,
+      "seconds": 4.466666666666667
+    },
+    {
+      "name": "006-report",
+      "title": "Birinci Amatör Lig Merkez A Grubu | veri panoraması",
+      "kind": "report",
+      "block": 6,
+      "frames": 1752,
+      "seconds": 58.4
+    },
+    {
+      "name": "007-studio",
+      "title": "Birinci Amatör Lig Merkez B Grubu | veri panoraması",
+      "kind": "studio",
+      "block": 7,
+      "frames": 136,
+      "seconds": 4.533333333333333
+    },
+    {
+      "name": "007-report",
+      "title": "Birinci Amatör Lig Merkez B Grubu | veri panoraması",
+      "kind": "report",
+      "block": 7,
+      "frames": 1741,
+      "seconds": 58.03333333333333
+    },
+    {
+      "name": "008-studio",
+      "title": "Birinci Amatör Lig Salihli Grubu | veri panoraması",
+      "kind": "studio",
+      "block": 8,
+      "frames": 130,
+      "seconds": 4.333333333333333
+    },
+    {
+      "name": "008-report",
+      "title": "Birinci Amatör Lig Salihli Grubu | veri panoraması",
+      "kind": "report",
+      "block": 8,
+      "frames": 1762,
+      "seconds": 58.733333333333334
+    },
+    {
+      "name": "009-studio",
+      "title": "Birinci Amatör Lig Turgutlu Grubu | veri panoraması",
+      "kind": "studio",
+      "block": 9,
+      "frames": 130,
+      "seconds": 4.333333333333333
+    },
+    {
+      "name": "009-report",
+      "title": "Birinci Amatör Lig Turgutlu Grubu | veri panoraması",
+      "kind": "report",
+      "block": 9,
+      "frames": 1527,
+      "seconds": 50.9
+    },
+    {
+      "name": "010-studio",
+      "title": "Süper Amatör Lig A Grubu | veri panoraması",
+      "kind": "studio",
+      "block": 10,
+      "frames": 118,
+      "seconds": 3.933333333333333
+    },
+    {
+      "name": "010-report",
+      "title": "Süper Amatör Lig A Grubu | veri panoraması",
+      "kind": "report",
+      "block": 10,
+      "frames": 1781,
+      "seconds": 59.36666666666667
+    },
+    {
+      "name": "011-studio",
+      "title": "Süper Amatör Lig B Grubu | veri panoraması",
+      "kind": "studio",
+      "block": 11,
+      "frames": 123,
+      "seconds": 4.1
+    },
+    {
+      "name": "011-report",
+      "title": "Süper Amatör Lig B Grubu | veri panoraması",
+      "kind": "report",
+      "block": 11,
+      "frames": 1767,
+      "seconds": 58.9
+    },
+    {
+      "name": "012-studio",
+      "title": "Süper Amatör Lig C Grubu | veri panoraması",
+      "kind": "studio",
+      "block": 12,
+      "frames": 122,
+      "seconds": 4.066666666666666
+    },
+    {
+      "name": "012-report",
+      "title": "Süper Amatör Lig C Grubu | veri panoraması",
+      "kind": "report",
+      "block": 12,
+      "frames": 1794,
+      "seconds": 59.8
+    },
+    {
+      "name": "013-studio",
+      "title": "Manisa amatörde performans karşılaştırması",
+      "kind": "studio",
+      "block": 13,
+      "frames": 142,
+      "seconds": 4.733333333333333
+    },
+    {
+      "name": "013-report",
+      "title": "Manisa amatörde performans karşılaştırması",
+      "kind": "report",
+      "block": 13,
+      "frames": 1548,
+      "seconds": 51.6
+    },
+    {
+      "name": "014-studio",
+      "title": "Manisa'da A takım ve altyapı köprüsü",
+      "kind": "studio",
+      "block": 14,
+      "frames": 167,
+      "seconds": 5.566666666666666
+    },
+    {
+      "name": "014-report",
+      "title": "Manisa'da A takım ve altyapı köprüsü",
+      "kind": "report",
+      "block": 14,
+      "frames": 1434,
+      "seconds": 47.8
+    },
+    {
+      "name": "015-studio",
+      "title": "Türkiye Süper Lig | ikinci yarıya bakış",
+      "kind": "studio",
+      "block": 15,
+      "frames": 106,
+      "seconds": 3.533333333333333
+    },
+    {
+      "name": "015-report",
+      "title": "Türkiye Süper Lig | ikinci yarıya bakış",
+      "kind": "report",
+      "block": 15,
+      "frames": 1483,
+      "seconds": 49.43333333333333
+    },
+    {
+      "name": "016-studio",
+      "title": "Türkiye 1. Lig | ikinci yarıya bakış",
+      "kind": "studio",
+      "block": 16,
+      "frames": 107,
+      "seconds": 3.566666666666667
+    },
+    {
+      "name": "016-report",
+      "title": "Türkiye 1. Lig | ikinci yarıya bakış",
+      "kind": "report",
+      "block": 16,
+      "frames": 1623,
+      "seconds": 54.1
+    },
+    {
+      "name": "017-studio",
+      "title": "Türkiye 2. Lig · Beyaz Grup | ikinci yarıya bakış",
+      "kind": "studio",
+      "block": 17,
+      "frames": 154,
+      "seconds": 5.133333333333334
+    },
+    {
+      "name": "017-report",
+      "title": "Türkiye 2. Lig · Beyaz Grup | ikinci yarıya bakış",
+      "kind": "report",
+      "block": 17,
+      "frames": 1748,
+      "seconds": 58.266666666666666
+    },
+    {
+      "name": "018-studio",
+      "title": "Türkiye 2. Lig · Kırmızı Grup | ikinci yarıya bakış",
+      "kind": "studio",
+      "block": 18,
+      "frames": 156,
+      "seconds": 5.2
+    },
+    {
+      "name": "018-report",
+      "title": "Türkiye 2. Lig · Kırmızı Grup | ikinci yarıya bakış",
+      "kind": "report",
+      "block": 18,
+      "frames": 1857,
+      "seconds": 61.9
+    },
+    {
+      "name": "019-studio",
+      "title": "Türkiye 3. Lig · 1. Grup | ikinci yarıya bakış",
+      "kind": "studio",
+      "block": 19,
+      "frames": 155,
+      "seconds": 5.166666666666667
+    },
+    {
+      "name": "019-report",
+      "title": "Türkiye 3. Lig · 1. Grup | ikinci yarıya bakış",
+      "kind": "report",
+      "block": 19,
+      "frames": 1812,
+      "seconds": 60.4
+    },
+    {
+      "name": "020-studio",
+      "title": "Türkiye 3. Lig · 2. Grup | ikinci yarıya bakış",
+      "kind": "studio",
+      "block": 20,
+      "frames": 156,
+      "seconds": 5.2
+    },
+    {
+      "name": "020-report",
+      "title": "Türkiye 3. Lig · 2. Grup | ikinci yarıya bakış",
+      "kind": "report",
+      "block": 20,
+      "frames": 1798,
+      "seconds": 59.93333333333333
+    },
+    {
+      "name": "021-studio",
+      "title": "Türkiye 3. Lig · 3. Grup | ikinci yarıya bakış",
+      "kind": "studio",
+      "block": 21,
+      "frames": 155,
+      "seconds": 5.166666666666667
+    },
+    {
+      "name": "021-report",
+      "title": "Türkiye 3. Lig · 3. Grup | ikinci yarıya bakış",
+      "kind": "report",
+      "block": 21,
+      "frames": 1927,
+      "seconds": 64.23333333333333
+    },
+    {
+      "name": "022-studio",
+      "title": "Türkiye'nin UEFA sıralaması",
+      "kind": "studio",
+      "block": 22,
+      "frames": 154,
+      "seconds": 5.133333333333334
+    },
+    {
+      "name": "022-report",
+      "title": "Türkiye'nin UEFA sıralaması",
+      "kind": "report",
+      "block": 22,
+      "frames": 1558,
+      "seconds": 51.93333333333333
+    },
+    {
+      "name": "023-studio",
+      "title": "Avrupa kulüp katsayısında Bayern zirvede",
+      "kind": "studio",
+      "block": 23,
+      "frames": 147,
+      "seconds": 4.9
+    },
+    {
+      "name": "023-report",
+      "title": "Avrupa kulüp katsayısında Bayern zirvede",
+      "kind": "report",
+      "block": 23,
+      "frames": 1323,
+      "seconds": 44.1
+    },
+    {
+      "name": "024-studio",
+      "title": "Kadın futbolu Avrupa kulüp listesi",
+      "kind": "studio",
+      "block": 24,
+      "frames": 155,
+      "seconds": 5.166666666666667
+    },
+    {
+      "name": "024-report",
+      "title": "Kadın futbolu Avrupa kulüp listesi",
+      "kind": "report",
+      "block": 24,
+      "frames": 1197,
+      "seconds": 39.9
+    },
+    {
+      "name": "025-studio",
+      "title": "Şampiyonlar Ligi'nde Ocak takvimi",
+      "kind": "studio",
+      "block": 25,
+      "frames": 154,
+      "seconds": 5.133333333333334
+    },
+    {
+      "name": "025-report",
+      "title": "Şampiyonlar Ligi'nde Ocak takvimi",
+      "kind": "report",
+      "block": 25,
+      "frames": 1170,
+      "seconds": 39.0
+    },
+    {
+      "name": "026-studio",
+      "title": "İngiltere Premier League | rekabet tablosu",
+      "kind": "studio",
+      "block": 26,
+      "frames": 106,
+      "seconds": 3.533333333333333
+    },
+    {
+      "name": "026-report",
+      "title": "İngiltere Premier League | rekabet tablosu",
+      "kind": "report",
+      "block": 26,
+      "frames": 1055,
+      "seconds": 35.166666666666664
+    },
+    {
+      "name": "027-studio",
+      "title": "İspanya La Liga | rekabet tablosu",
+      "kind": "studio",
+      "block": 27,
+      "frames": 106,
+      "seconds": 3.533333333333333
+    },
+    {
+      "name": "027-report",
+      "title": "İspanya La Liga | rekabet tablosu",
+      "kind": "report",
+      "block": 27,
+      "frames": 961,
+      "seconds": 32.03333333333333
+    },
+    {
+      "name": "028-studio",
+      "title": "Almanya Bundesliga | rekabet tablosu",
+      "kind": "studio",
+      "block": 28,
+      "frames": 106,
+      "seconds": 3.533333333333333
+    },
+    {
+      "name": "028-report",
+      "title": "Almanya Bundesliga | rekabet tablosu",
+      "kind": "report",
+      "block": 28,
+      "frames": 1029,
+      "seconds": 34.3
+    },
+    {
+      "name": "029-studio",
+      "title": "İtalya Serie A | rekabet tablosu",
+      "kind": "studio",
+      "block": 29,
+      "frames": 106,
+      "seconds": 3.533333333333333
+    },
+    {
+      "name": "029-report",
+      "title": "İtalya Serie A | rekabet tablosu",
+      "kind": "report",
+      "block": 29,
+      "frames": 922,
+      "seconds": 30.733333333333334
+    },
+    {
+      "name": "030-studio",
+      "title": "Fransa Ligue 1 | rekabet tablosu",
+      "kind": "studio",
+      "block": 30,
+      "frames": 105,
+      "seconds": 3.5
+    },
+    {
+      "name": "030-report",
+      "title": "Fransa Ligue 1 | rekabet tablosu",
+      "kind": "report",
+      "block": 30,
+      "frames": 974,
+      "seconds": 32.46666666666667
+    },
+    {
+      "name": "031-studio",
+      "title": "Türkiye futbolunun 24 yıllık dönüşü",
+      "kind": "studio",
+      "block": 31,
+      "frames": 252,
+      "seconds": 8.4
+    },
+    {
+      "name": "031-report",
+      "title": "Türkiye futbolunun 24 yıllık dönüşü",
+      "kind": "report",
+      "block": 31,
+      "frames": 1261,
+      "seconds": 42.03333333333333
+    },
+    {
+      "name": "032-studio",
+      "title": "Dünya Kupası'nda Türkiye'nin grup aşaması",
+      "kind": "studio",
+      "block": 32,
+      "frames": 226,
+      "seconds": 7.533333333333333
+    },
+    {
+      "name": "032-report",
+      "title": "Dünya Kupası'nda Türkiye'nin grup aşaması",
+      "kind": "report",
+      "block": 32,
+      "frames": 1129,
+      "seconds": 37.63333333333333
+    },
+    {
+      "name": "033-studio",
+      "title": "Dünya Kupası'nın 48 takımlı yeni dönemi",
+      "kind": "studio",
+      "block": 33,
+      "frames": 137,
+      "seconds": 4.566666666666666
+    },
+    {
+      "name": "033-report",
+      "title": "Dünya Kupası'nın 48 takımlı yeni dönemi",
+      "kind": "report",
+      "block": 33,
+      "frames": 1369,
+      "seconds": 45.63333333333333
+    },
+    {
+      "name": "034-studio",
+      "title": "Dünya şampiyonu İspanya",
+      "kind": "studio",
+      "block": 34,
+      "frames": 147,
+      "seconds": 4.9
+    },
+    {
+      "name": "034-report",
+      "title": "Dünya şampiyonu İspanya",
+      "kind": "report",
+      "block": 34,
+      "frames": 1209,
+      "seconds": 40.3
+    },
+    {
+      "name": "035-studio",
+      "title": "Dünya Kupası'nda bronz madalya ve ev sahipleri",
+      "kind": "studio",
+      "block": 35,
+      "frames": 157,
+      "seconds": 5.233333333333333
+    },
+    {
+      "name": "035-report",
+      "title": "Dünya Kupası'nda bronz madalya ve ev sahipleri",
+      "kind": "report",
+      "block": 35,
+      "frames": 1293,
+      "seconds": 43.1
+    },
+    {
+      "name": "036-studio",
+      "title": "Paris Saint-Germain'in uluslararası kupası",
+      "kind": "studio",
+      "block": 36,
+      "frames": 180,
+      "seconds": 6.0
+    },
+    {
+      "name": "036-report",
+      "title": "Paris Saint-Germain'in uluslararası kupası",
+      "kind": "report",
+      "block": 36,
+      "frames": 999,
+      "seconds": 33.3
+    },
+    {
+      "name": "037-studio",
+      "title": "Kadın voleybolunda unutulmaz yıl",
+      "kind": "studio",
+      "block": 37,
+      "frames": 198,
+      "seconds": 6.6
+    },
+    {
+      "name": "037-report",
+      "title": "Kadın voleybolunda unutulmaz yıl",
+      "kind": "report",
+      "block": 37,
+      "frames": 1105,
+      "seconds": 36.833333333333336
+    },
+    {
+      "name": "038-studio",
+      "title": "Voleybol kulüplerinde Avrupa ve dünya kupaları",
+      "kind": "studio",
+      "block": 38,
+      "frames": 161,
+      "seconds": 5.366666666666666
+    },
+    {
+      "name": "038-report",
+      "title": "Voleybol kulüplerinde Avrupa ve dünya kupaları",
+      "kind": "report",
+      "block": 38,
+      "frames": 1213,
+      "seconds": 40.43333333333333
+    },
+    {
+      "name": "039-studio",
+      "title": "Filenin Efeleri ve genç voleybolcular",
+      "kind": "studio",
+      "block": 39,
+      "frames": 189,
+      "seconds": 6.3
+    },
+    {
+      "name": "039-report",
+      "title": "Filenin Efeleri ve genç voleybolcular",
+      "kind": "report",
+      "block": 39,
+      "frames": 1272,
+      "seconds": 42.4
+    },
+    {
+      "name": "040-studio",
+      "title": "Türkiye voleybolunun bireysel başarıları",
+      "kind": "studio",
+      "block": 40,
+      "frames": 203,
+      "seconds": 6.766666666666667
+    },
+    {
+      "name": "040-report",
+      "title": "Türkiye voleybolunun bireysel başarıları",
+      "kind": "report",
+      "block": 40,
+      "frames": 1040,
+      "seconds": 34.666666666666664
+    },
+    {
+      "name": "041-studio",
+      "title": "Basketbol millî takımı Doha yolunda",
+      "kind": "studio",
+      "block": 41,
+      "frames": 180,
+      "seconds": 6.0
+    },
+    {
+      "name": "041-report",
+      "title": "Basketbol millî takımı Doha yolunda",
+      "kind": "report",
+      "block": 41,
+      "frames": 1298,
+      "seconds": 43.266666666666666
+    },
+    {
+      "name": "042-studio",
+      "title": "Basketbolda yeni yıl kupaları",
+      "kind": "studio",
+      "block": 42,
+      "frames": 167,
+      "seconds": 5.566666666666666
+    },
+    {
+      "name": "042-report",
+      "title": "Basketbolda yeni yıl kupaları",
+      "kind": "report",
+      "block": 42,
+      "frames": 2437,
+      "seconds": 81.23333333333333
+    },
+    {
+      "name": "043-studio",
+      "title": "Formula 1: yeni dünya şampiyonu",
+      "kind": "studio",
+      "block": 43,
+      "frames": 196,
+      "seconds": 6.533333333333333
+    },
+    {
+      "name": "043-report",
+      "title": "Formula 1: yeni dünya şampiyonu",
+      "kind": "report",
+      "block": 43,
+      "frames": 1293,
+      "seconds": 43.1
+    },
+    {
+      "name": "044-studio",
+      "title": "Formula 1 takımlar şampiyonluğu",
+      "kind": "studio",
+      "block": 44,
+      "frames": 174,
+      "seconds": 5.8
+    },
+    {
+      "name": "044-report",
+      "title": "Formula 1 takımlar şampiyonluğu",
+      "kind": "report",
+      "block": 44,
+      "frames": 1360,
+      "seconds": 45.333333333333336
+    },
+    {
+      "name": "045-studio",
+      "title": "Kadın tenisinde yılın bir numarası",
+      "kind": "studio",
+      "block": 45,
+      "frames": 190,
+      "seconds": 6.333333333333333
+    },
+    {
+      "name": "045-report",
+      "title": "Kadın tenisinde yılın bir numarası",
+      "kind": "report",
+      "block": 45,
+      "frames": 1270,
+      "seconds": 42.333333333333336
+    },
+    {
+      "name": "046-studio",
+      "title": "Dünya atletizminde yılın sporcuları",
+      "kind": "studio",
+      "block": 46,
+      "frames": 252,
+      "seconds": 8.4
+    },
+    {
+      "name": "046-report",
+      "title": "Dünya atletizminde yılın sporcuları",
+      "kind": "report",
+      "block": 46,
+      "frames": 1191,
+      "seconds": 39.7
+    },
+    {
+      "name": "047-studio",
+      "title": "Atletizmde orta mesafe ve sıçramalar",
+      "kind": "studio",
+      "block": 47,
+      "frames": 240,
+      "seconds": 8.0
+    },
+    {
+      "name": "047-report",
+      "title": "Atletizmde orta mesafe ve sıçramalar",
+      "kind": "report",
+      "block": 47,
+      "frames": 1299,
+      "seconds": 43.3
+    },
+    {
+      "name": "048-studio",
+      "title": "Kış sporlarının 2026 hatırası",
+      "kind": "studio",
+      "block": 48,
+      "frames": 243,
+      "seconds": 8.1
+    },
+    {
+      "name": "048-report",
+      "title": "Kış sporlarının 2026 hatırası",
+      "kind": "report",
+      "block": 48,
+      "frames": 1170,
+      "seconds": 39.0
+    },
+    {
+      "name": "049-studio",
+      "title": "Spor okulları ve geleceğin sporcuları",
+      "kind": "studio",
+      "block": 49,
+      "frames": 169,
+      "seconds": 5.633333333333334
+    },
+    {
+      "name": "049-report",
+      "title": "Spor okulları ve geleceğin sporcuları",
+      "kind": "report",
+      "block": 49,
+      "frames": 1209,
+      "seconds": 40.3
+    },
+    {
+      "name": "weather-intro",
+      "title": "Hava durumu",
+      "kind": "studio",
+      "block": 0,
+      "frames": 198,
+      "seconds": 6.6
+    },
+    {
+      "name": "signoff",
+      "title": "Münevver Şimşek",
+      "kind": "studio",
+      "block": 0,
+      "frames": 208,
+      "seconds": 6.933333333333334
+    }
+  ]
+}
