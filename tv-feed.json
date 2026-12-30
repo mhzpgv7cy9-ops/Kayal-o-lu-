@@ -1,42 +1,42 @@
 {
   "version": 1,
-  "edition": "2026-12-31T00:35:00+03:00",
+  "edition": "2026-12-31T00:38:00+03:00",
   "status": "verified",
   "headlines": [
     {
+      "source": "ESPN canlı maç merkezi",
+      "url": "https://www.espn.com/soccer/scoreboard/_/league/eng.1/date/20261230",
+      "body": "Canlı skor 58' · Son kontrol 00:38 TSİ.",
       "category": "İNGİLTERE • CANLI",
-      "title": "Aston Villa 2-1 Liverpool",
-      "body": "54. dakika civarı: Pau Torres 21, John McGinn 26 (penaltı), Treymaurice Nyoni 45+9’da gol attı. Tyrone Mings 40’ta kırmızı kart gördü.",
-      "source": "Sportradar canlı maç verileri",
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
+      "title": "Aston Villa 2-1 Liverpool"
     },
     {
-      "category": "İNGİLTERE • CANLI",
       "title": "Ipswich Town 0-2 Chelsea",
-      "body": "62. dakika civarı: Moisés Caicedo 37 ve 50’de iki gol attı; Chelsea 2 farklı önde.",
-      "source": "Sportradar canlı maç verileri",
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
+      "category": "İNGİLTERE • CANLI",
+      "body": "Canlı skor 66' · Son kontrol 00:38 TSİ.",
+      "url": "https://www.espn.com/soccer/scoreboard/_/league/eng.1/date/20261230",
+      "source": "ESPN canlı maç merkezi"
     },
     {
-      "category": "İNGİLTERE • MAÇ SONU",
-      "title": "Crystal Palace 0-2 Bournemouth",
-      "body": "David Brooks 72’de, Justin Kluivert 90+2’de penaltıdan gol attı. Bournemouth deplasmanda 2-0 kazandı.",
-      "source": "Sportradar canlı maç verileri",
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
+      "source": "ESPN canlı maç merkezi",
+      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230",
+      "body": "Canlı skor 90'+3' · Son kontrol 00:38 TSİ.",
+      "category": "İSKOÇYA • CANLI",
+      "title": "Kilmarnock 2-1 Falkirk"
     },
     {
-      "category": "İNGİLTERE • MAÇ SONU",
-      "title": "Manchester United 2-0 Sunderland",
-      "body": "Marcus Rashford 2. dakikada, Bruno Fernandes 67. dakikada gol attı. United 5 isabetli şuta karşı Sunderland 1; mücadele tamamlandı.",
-      "source": "Sportradar canlı maç verileri",
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
+      "title": "Rangers 3-0 Dundee",
+      "category": "İSKOÇYA • CANLI",
+      "body": "Canlı skor 90'+1' · Son kontrol 00:38 TSİ.",
+      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230",
+      "source": "ESPN canlı maç merkezi"
     },
     {
-      "category": "İNGİLTERE • MAÇ SONU",
-      "title": "Fulham 1-2 Arsenal",
-      "body": "Calvin Bassey 12’de ev sahibini öne geçirdi. Piero Hincapié 20, Christos Tzolis 41’de Arsenal’in gollerini attı. Arsenal 7 isabetli şut çekti.",
-      "source": "Sportradar canlı maç verileri",
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
+      "title": "St Johnstone 0-0 Heart of Midlothian",
+      "category": "İSKOÇYA • CANLI",
+      "body": "Canlı skor 90'+3' · Son kontrol 00:38 TSİ.",
+      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230",
+      "source": "ESPN canlı maç merkezi"
     }
   ],
   "documentary": {
