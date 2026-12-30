@@ -1,35 +1,42 @@
 {
   "version": 1,
-  "edition": "2026-12-30T16:00:00+03:00",
+  "edition": "2026-12-30T17:00:00+03:00",
   "status": "verified",
   "headlines": [
     {
+      "category": "KAYALIOĞLUSPOR",
+      "title": "Akhisar grubunda Kayalıoğluspor 18 puanla üçüncü",
+      "body": "27 Aralık tarihli tabloda Akhisar 1922 22, Karakurt 19, Kayalıoğluspor 18 puanda. Sarı-kırmızılılar 10 Ocak saat 13.00'te Karabulutspor ile karşılaşmayı planlıyor.",
+      "source": "Manisa ASKF (27.12.2026)",
+      "url": "https://manisaaskf.com.tr/puan-durumlari?group=28&league=4&season=1"
+    },
+    {
       "category": "MANİSA",
-      "title": "Manisa FK ikinci yarıya hazırlanıyor; 10 Ocak'ta Boluspor'u ağırlayacak",
-      "body": "Siyah-beyazlılar 29 Aralık'ta Nestor El Maestro yönetiminde çift idman yaptı. İlk devreyi 21 puanla 13. sırada bitiren Manisa FK, 10 Ocak saat 19.00'da Boluspor'u konuk edecek.",
-      "source": "DHA / Fotomaç (29–30.12.2026)",
-      "url": "https://www.dha.com.tr/yerel-haberler/manisa/manisa-fk-ikinci-yari-hazirliklarina-basladi-3008874"
+      "title": "Manisa futbolunda devre arası: Bigaspor, Ali Şentürk'ü kadrosuna kattı",
+      "body": "30 Aralık'ta açıklanan transferle eski Manisaspor futbolcusu Ali Şentürk, 3. Lig 2. Grup ekibi Bigaspor ile sezonun kalan bölümü için anlaştı.",
+      "source": "DHA (30.12.2026)",
+      "url": "https://www.dha.com.tr/yerel-haberler/canakkale/bigaspora-manisadan-transfer-3009422"
+    },
+    {
+      "category": "TÜRKİYE",
+      "title": "Anadolu Efes, Barcelona'yı bu akşam 20.30'da ağırlıyor",
+      "body": "Avrupa Ligi 20. hafta karşılaşması Basketbol Gelişim Merkezi'nde. Efes, 19. hafta sonunda 7 galibiyet; Barcelona 9 galibiyet elde etmişti.",
+      "source": "Anadolu Efes SK (29.12.2026)",
+      "url": "https://anadoluefessk.org/en/news/99SjyqIQ8Bgu473yuPFnEQ%3D%3D"
     },
     {
       "category": "DÜNYA",
-      "title": "Premier League 18. hafta: 30 Aralık akşamı yedi maç programda",
-      "body": "TSİ 22.30'da Fulham–Arsenal ve Manchester United–Sunderland dahil beş maç; 23.15'te Aston Villa–Liverpool ile Ipswich Town–Chelsea oynanacak. 18. hafta tamamlanacak.",
-      "source": "Premier League (resmî fikstür)",
-      "url": "https://www.premierleague.com/en/matches/goals/2026-27"
-    },
-    {
-      "category": "DÜNYA",
-      "title": "Atlanta Hawks 112–111 Chicago Bulls; Alexander-Walker 28 sayı attı",
-      "body": "29 Aralık maçında Nickeil Alexander-Walker son çeyrekte 17, toplamda 28 sayı üretti. Dyson Daniels 18 sayı ve 15 ribaundla oynadı. Atlanta 19. galibiyetini elde etti.",
+      "title": "Indiana 120–118 LA Clippers; NBA'de 23 sayılık geri dönüş",
+      "body": "29 Aralık'ta Indiana son çeyrekte 40 sayı üretti; Pascal Siakam 26 sayı kaydetti. Kelly Oubre Jr. galibiyet üçlüğünü attı.",
       "source": "NBA maç raporu (29.12.2026)",
-      "url": "https://www.nba.com/game/chi-vs-atl-0022600462"
+      "url": "https://www.nba.com/game/lac-vs-ind-0022600464"
     },
     {
-      "category": "MANİSA",
-      "title": "Manisa BBSK 2 Ocak saat 13.00'te Kuzeyboru deplasmanına çıkıyor",
-      "body": "Manisa Büyükşehir Belediye Spor, 2 Ocak Cumartesi 13.00'te Aksaray Spor Salonu'nda Kuzeyboru ile oynayacak. İsmail Yıldırım başhakem, Halid Cerit yardımcı hakem olacak.",
-      "source": "Türkiye Voleybol Federasyonu (30.12.2026)",
-      "url": "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53"
+      "category": "TÜRKİYE",
+      "title": "Voleybol okullarının yeterlilik sertifikası süresi 31 Mart'a uzatıldı",
+      "body": "Türkiye Voleybol Federasyonu 29 Aralık'ta voleybol okullarının başvuru süresini 31 Mart 2027'ye uzattı. Ücretli ve ücretsiz eğitim kurumları düzenleme kapsamında.",
+      "source": "Türkiye Voleybol Federasyonu",
+      "url": "https://tvf.org.tr/icerik/voleybol-okullari-denetim-ve-yeterlilik-sertifikasi-zorunlulugu-hakkinda-duyuru-1"
     }
   ],
   "documentary": {
@@ -45,31 +52,6 @@
       "https://commons.wikimedia.org/wiki/File:Princeton_and_Yale_football_game_(1903).webm"
     ],
     "notes": "1903 tarihli gerçek Amerikan futbolu arşiv kaydı, kamu malı. Orijinal sessiz film korunarak özgün Türkçe anlatım ve hafif özgün fon eklendi; görüntü ve ses 720p30/AAC olarak yeniden kodlandı. Kaynak ve arşiv tarihi ekranda; 1903 footage public domain, yeni katkıların lisansı değiştirilmemiştir. Metin: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/8e889123ebeb4081ee0dbb1298d26aefb5c74bc8/staging/princeton-yale-1903-script.txt"
-  },
-  "programme": {
-    "title": "16.00 • Fotoğraflı Spor Gündemi",
-    "seconds": 92,
-    "sha256": "5676b1854476a3b0e3f47f516d73de5300f5193df2c714f5e001b720b32c6a44",
-    "license": "CC0-1.0",
-    "creator": "Kayalıoğluspor TV; kaynak fotoğraf sahipleri",
-    "sources": [
-      "https://www.dha.com.tr/yerel-haberler/manisa/manisa-fk-ikinci-yari-hazirliklarina-basladi-3008874",
-      "https://www.fotomac.com.tr/birincilig/2026/12/30/manisadan-top-basi",
-      "https://yerel-haberler.haberturk.com/manisa-haberleri/manisa-fknin-ikinci-yari-mesaisi-basladi-119563849",
-      "https://commons.wikimedia.org/wiki/File:Manisa_19_May%C4%B1s_Stadyumu.jpg",
-      "https://creativecommons.org/licenses/by-sa/3.0/",
-      "https://www.premierleague.com/en/matches/goals/2026-27",
-      "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27",
-      "https://commons.wikimedia.org/wiki/File:Fulham_v_Everton_10052025_(9).jpg",
-      "https://creativecommons.org/publicdomain/zero/1.0/",
-      "https://www.nba.com/game/chi-vs-atl-0022600462",
-      "https://commons.wikimedia.org/wiki/File:State_Farm_Arena_-_Bulls_VS_Hawks_NBA_Game.jpg",
-      "https://creativecommons.org/licenses/by-sa/4.0/",
-      "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53",
-      "https://commons.wikimedia.org/wiki/File:Manisa_BB_WV_TWVL_20261004_(4).JPG",
-      "https://creativecommons.org/licenses/by-sa/4.0/"
-    ],
-    "notes": "Dört branş/lig sıralı doğrulanmış haber. Gerçek, açıkça etiketli arşiv fotoğrafları; orantılı boyutlandırıldı. Manisa 19 Mayıs Stadyumu · 2013: Sabri76 / Wikimedia Commons, CC BY-SA 3.0; Fulham–Everton · 10 Mayıs 2025: Timmy96 / Wikimedia Commons, CC0 1.0; Atlanta–Chicago · 1 Mart 2019: Bama in ATL / Wikimedia Commons, CC BY-SA 4.0; Fenerbahçe–Manisa BBSK · 4 Ekim 2026: Zafer Batık / Wikimedia Commons, CC BY-SA 4.0. Fotoğraflar kendi lisanslarını korur; CC0 teknik uyum alanı yalnız CC0 fotoğrafa ait, kulüp markasına yeni lisans verilmez. Özgün yapay Türkçe kadın ses ve native English female cue aynı sentetik referans tınısına yaklaştırıldı; tam kimlik eşitliği iddia edilmez. 14 İngilizce ifade ASR testinden geçti. Metin: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/456037841ecb4d03eab784968e7e69cd8d9285ca/staging/news-20261230-1600-script.txt; tam atıf: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/456037841ecb4d03eab784968e7e69cd8d9285ca/staging/news-20261230-1600.json"
   },
   "feature": {
     "title": "Chamonix 1924 Kış Olimpiyatları (1925)",
@@ -91,5 +73,15 @@
     "sha256": "423f6d4397b2c58ced597aa1ef258121a4af261e79118b2dc78ab6ec12f8c05e",
     "source": "https://www.youtube.com/watch?v=fyFSvqkbQ6o",
     "notes": "Kulübün yetkili YouTube Studio hesabından resmi İndir; kullanıcı tarafından yeniden yayınlanması istendi. Orijinal görüntüler korunarak 480p30, ses filtreleme ve seviye payı."
+  },
+  "longProgramme": {
+    "title": "17.00 • Münevver Şimşek | 30 Dakika Spor Gündemi",
+    "seconds": 1800,
+    "bytes": 89991089,
+    "sha256": "d2e975fd0946b10fd41f964ad9da2917e7e29882a95f70beae805e37d457305b",
+    "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/08600c3a3e5cb93d0ca22365435a2f9a861435f1/staging/news-long-20261230/news-long-20261230.mp4",
+    "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/08600c3a3e5cb93d0ca22365435a2f9a861435f1/staging/news-long-20261230/sources.json; https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/08600c3a3e5cb93d0ca22365435a2f9a861435f1/staging/news-long-20261230/media.json; https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/08600c3a3e5cb93d0ca22365435a2f9a861435f1/staging/news-long-20261230/script.json",
+    "presenter": "Münevver Şimşek",
+    "notes": "V14 katalog üzerinden, tek bütün; eski kısa legacy programme yok."
   }
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T13:54:35Z",
+  "updatedAt": "2026-12-30T13:58:55Z",
   "items": [
     {
       "id": "db9d2bad382b528c27ada519521332492426d1400c58a0af4361cdd2e06fce8c",
@@ -723,6 +723,20 @@
       "creator": "Kayalıoğluspor TV (derleme); ayrı görseller kendi lisanslarında",
       "notes": "Dört branş/lig sıralı doğrulanmış haber. Gerçek, açıkça etiketli arşiv fotoğrafları; orantılı boyutlandırıldı. Manisa 19 Mayıs Stadyumu · 2013: Sabri76 / Wikimedia Commons, CC BY-SA 3.0; Fulham–Everton · 10 Mayıs 2025: Timmy96 / Wikimedia Commons, CC0 1.0; Atlanta–Chicago · 1 Mart 2019: Bama in ATL / Wikimedia Commons, CC BY-SA 4.0; Fenerbahçe–Manisa BBSK · 4 Ekim 2026: Zafer Batık / Wikimedia Commons, CC BY-SA 4.0. Fotoğraflar kendi lisanslarını korur; CC0 teknik uyum alanı yalnız CC0 fotoğrafa ait, kulüp markasına yeni lisans verilmez. Özgün yapay Türkçe kadın ses ve native English female cue aynı sentetik referans tınısına yaklaştırıldı; tam kimlik eşitliği iddia edilmez. 14 İngilizce ifade ASR testinden geçti. Metin: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/456037841ecb4d03eab784968e7e69cd8d9285ca/staging/news-20261230-1600-script.txt; tam atıf: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/456037841ecb4d03eab784968e7e69cd8d9285ca/staging/news-20261230-1600.json",
       "publishedAt": "2026-12-30T16:00:00+03:00"
+    },
+    {
+      "id": "d2e975fd0946b10fd41f964ad9da2917e7e29882a95f70beae805e37d457305b",
+      "title": "17.00 • Münevver Şimşek | 30 Dakika Spor Gündemi",
+      "type": "programme",
+      "date": "2026-12-30",
+      "durationSeconds": 1800,
+      "bytes": 89991089,
+      "sha256": "d2e975fd0946b10fd41f964ad9da2917e7e29882a95f70beae805e37d457305b",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/08600c3a3e5cb93d0ca22365435a2f9a861435f1/staging/news-long-20261230/news-long-20261230.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/08600c3a3e5cb93d0ca22365435a2f9a861435f1/staging/news-long-20261230/sources.json; https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/08600c3a3e5cb93d0ca22365435a2f9a861435f1/staging/news-long-20261230/media.json; https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/08600c3a3e5cb93d0ca22365435a2f9a861435f1/staging/news-long-20261230/script.json",
+      "license": "Club-owned",
+      "notes": "30 dakika, 6 branş/dosya, 38 sahne, gerçek kulüp ve açık lisanslı arşiv görüntüleri; lisansları ayrı korunur. Aynı sentetik kadın EMA sesi; İngilizce takma adlar yaklaşık telaffuz. Kurgusal Münevver Şimşek; yapay zekâ etiketi. Güncelleme mevcut yayını kesmez.",
+      "publishedAt": "2026-12-30T13:58:55Z"
     }
   ],
   "retiredIds": [
