@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T20:39:24+03:00",
+  "checkedAt": "2026-12-30T21:07:16+03:00",
   "headlines": [
+    {
+      "category": "SON DAKİKA • SATRANÇ",
+      "title": "Ediz Gürel dünya ikincisi oldu",
+      "body": "İstanbul'daki Dünya Yıldırım Satranç Şampiyonası finalinde 18 yaşındaki millî büyükusta Ediz Gürel, Magnus Carlsen'e 2,5–1,5 yenilerek gümüş madalya kazandı. Carlsen 10. dünya yıldırım şampiyonluğuna ulaştı.",
+      "source": "The Guardian / FIDE final tablosu",
+      "url": "https://www.theguardian.com/sport/2026/dec/30/bodhana-sivanandan-british-chess-prodigy-world-blitz-final",
+      "publishedAt": "2026-12-30T20:57:24+03:00"
+    },
     {
       "category": "SATRANÇ KADINLAR",
       "title": "Zhu Jiner dünya yıldırım satranç şampiyonu",
@@ -11,12 +19,12 @@
       "publishedAt": "2026-12-30T20:30:43+03:00"
     },
     {
-      "category": "SON DAKİKA",
-      "title": "Dünya yıldırım finalinin ilk oyununda Carlsen kazandı",
-      "body": "İstanbul'da oynanan Dünya Yıldırım Satranç Şampiyonası açık kategori finalinde Norveçli Magnus Carlsen, millî büyükusta Ediz Gürel karşısında ilk oyunu kazandı. 19:55 itibarıyla final serisinin durumu 1–0.",
-      "source": "FIDE resmî sonuçları",
-      "url": "https://chess-results.com/tnr1576578.aspx?lan=1&art=2",
-      "publishedAt": "2026-12-30T19:55:21+03:00"
+      "category": "SÜPER LİG",
+      "title": "Gençlerbirliği Morten Bjørlo'yu kadrosuna kattı",
+      "body": "Başkent ekibi, 31 yaşındaki Norveçli orta saha oyuncusuyla 1 yılı opsiyonlu 2,5 yıllık sözleşme imzaladı. Bjørlo, Tromsø'de sezonun ilk yarısında 14 maçta 3 gol kaydetti.",
+      "source": "Anadolu Ajansı / Ajansspor",
+      "url": "https://www.aa.com.tr/tr/spor/genclerbirliginden-orta-sahaya-transfer/4176134",
+      "publishedAt": "2026-12-30T20:10:00+03:00"
     },
     {
       "category": "DÜNYA DART",
@@ -131,28 +139,12 @@
       "publishedAt": "2026-12-30T10:50:00+03:00"
     },
     {
-      "category": "KADIN BASKETBOL",
-      "title": "Kadınlar Basketbol Süper Ligi’nde İstanbul’da iki maç",
-      "body": "Kadınlar Basketbol Süper Ligi’nin 13. haftasında İstanbul’da Galatasaray Çağdaş Faktoring-İstanbul Gençlikspor saat 18.30; Fenerbahçe Tarfin-Nesibe Aydın Okulları 19.00 programında.",
-      "source": "DHA / Son Gelişme",
-      "url": "https://songelisme.com/30-aralik-carsamba-dha-spor-gundemi/",
-      "publishedAt": "2026-12-30T10:24:00+03:00"
-    },
-    {
       "category": "İNGİLTERE FUTBOL",
       "title": "Arsenal yılın son maçında zirvedeki farkı açmak istiyor",
       "body": "Manchester City'nin puan kaybının ardından lider Arsenal bu akşam 22.30'da Fulham'a konuk olacak. Manchester United aynı saatte Sunderland'i ağırlayacak; Aston Villa-Liverpool saat 23.15'te.",
       "source": "Sporx",
       "url": "https://www.sporx.com/premier-lig-de-yilin-son-gecesi-muthis-maclar-var-SXHBQ1189326SXQ",
       "publishedAt": "2026-12-30T09:28:00+03:00"
-    },
-    {
-      "category": "TÜRKİYE BASKETBOL",
-      "title": "Türk takımları bu akşam Avrupa kupalarında parkede",
-      "body": "TOFAŞ saat 20.00'de Slask Wroclaw ile, Anadolu Efes 20.30'da Barcelona ile, Beşiktaş Fuzul ise 22.00'de Bayern Münih ile karşılaşacak. Üç mücadele de Türkiye saatiyle oynanacak.",
-      "source": "Türkgün / TRT Spor",
-      "url": "https://www.turkgun.com/basketbol/30-aralik-2026-basketbol-maclari-saat-kacta-hangi-kanalda/430748",
-      "publishedAt": "2026-12-30T09:12:00+03:00"
     }
   ]
 }
