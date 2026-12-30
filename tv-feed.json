@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "edition": "2026-12-31T00:40:00+03:00",
+  "edition": "2026-12-31T00:51:00+03:00",
   "status": "verified",
   "headlines": [
     {
-      "source": "ESPN canlı maç merkezi",
+      "source": "Sportradar canlı maç verileri",
       "category": "İNGİLTERE • CANLI",
-      "title": "Aston Villa 2-1 Liverpool",
-      "body": "Canlı skor 60' · Son kontrol 00:40 TSİ.",
-      "url": "https://www.espn.com/soccer/scoreboard/_/league/eng.1/date/20261230"
+      "title": "Aston Villa 2-3 Liverpool",
+      "body": "Alexis Mac Allister 62’de eşitliği sağladı. Federico Chiesa 71’de Liverpool’u 3-2 öne geçirdi. Maç sürüyor.",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
     },
     {
-      "url": "https://www.espn.com/soccer/scoreboard/_/league/eng.1/date/20261230",
-      "body": "Canlı skor 68' · Son kontrol 00:40 TSİ.",
-      "title": "Ipswich Town 0-2 Chelsea",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
+      "body": "Moisés Caicedo 37 ve 50’de iki gol attı. Morgan Rogers 78’de Chelsea’nin üçüncü golünü kaydetti. Maç sürüyor.",
+      "title": "Ipswich Town 0-3 Chelsea",
       "category": "İNGİLTERE • CANLI",
-      "source": "ESPN canlı maç merkezi"
+      "source": "Sportradar canlı maç verileri"
     },
     {
-      "body": "Canlı skor 65' · Son kontrol 00:40 TSİ.",
+      "body": "77. dakika itibarıyla karşılaşmada 1-1 eşitlik sürüyor.",
       "url": "https://www.espn.com/soccer/scoreboard/_/league/por.1/date/20261230",
       "source": "ESPN canlı maç merkezi",
       "title": "Estoril 1-1 Alverca",
