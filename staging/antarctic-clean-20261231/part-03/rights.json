@@ -1,0 +1,1490 @@
+{
+  "programme": "Büyük Beyaz Sessizlik | 3/3: Kuşların Dünyası",
+  "source": {
+    "film": "The Great White Silence (1924)",
+    "creator": "Herbert G. Ponting (1870–1935)",
+    "sourceWorkDate": 1924,
+    "recordingDates": "British Antarctic Terra Nova Expedition 1910–1913",
+    "license": "Public domain: explicitly tagged in Wikimedia Commons; original producer died 1935, source work published 1924. Exact downloaded file has only VP9 video, no audio or modern score.",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:The_Great_White_Silence_(1924).webm",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/The_Great_White_Silence_%281924%29.webm",
+    "originalArchive": "https://archive.org/details/silent-the-great-white-silence",
+    "sourceSha256": "9663ce05940be6abf1c18656e5bc11b084d55206ffa9eaefd0feccf0a5d02bf8",
+    "sourceBytes": 274722845,
+    "sourceDurationSeconds": 6426.502,
+    "sourceStreams": "VP9 video only, 640x480, 17.98 fps; source tinted/toned, no added soundtrack.",
+    "notes": "Three original Turkish editorial chapters using sequential exact excerpts from the public-domain 1924 source. Original movie is 107m06.5s, this deliberately abridged selection covers voyage, base/seals, birds/penguins. Hunting and harpoon scenes, discriminatory opening rhetoric, and later fatal expedition storyline excluded by source interval choices. No synthetic reenactment, no artifice; proportional resizing and 30fps frame duplication. Creator and public-domain source credits retained in this ledger; user-requested on-screen credit overlays removed in this edition. Historical wildlife interaction not endorsed; modern ethical observation described. All soundtrack is original offline EMA single-female Turkish voice; no protected music or other soundtrack."
+  },
+  "mediaRights": "Public domain source",
+  "rightsSource": "https://commons.wikimedia.org/wiki/File:The_Great_White_Silence_(1924).webm",
+  "factualSources": [
+    "https://www.bfi.org.uk/film/828381aa-4b98-5c92-a149-eaa8ecf4be0d/the-great-white-silence",
+    "https://www.bfi.org.uk/lists/10-great-british-silent-films",
+    "https://www.bfi.org.uk/features/bfi-recommends-great-white-silence",
+    "https://nzaht.org/conserve/explorer-bases/scotts-hut-cape-evans/",
+    "https://nzaht.org/conserve/explorer-bases/scotts-hut-cape-evans/history-of-scotts-expedition/",
+    "https://www.cam.ac.uk/research/news/celebrating-the-centenary-of-captain-scott-reaching-the-south-pole",
+    "https://www.bas.ac.uk/about/where-we-work/antarctica/",
+    "https://www.bas.ac.uk/about/education-and-schools/antarctic-wildlife/",
+    "https://www.bas.ac.uk/data/our-data/publication/chapter-5-ice-in-the-sea/",
+    "https://www.antarctica.gov.au/about-antarctica/animals/penguins/adelie-penguin/",
+    "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/south-polar-skua/",
+    "https://www.antarctica.gov.au/about-antarctica/environment/environment-policy-and-management/code-of-conduct/field-work/guidelines-for-animal-approach-distances/",
+    "https://ice2sea-testing.web.bas.ac.uk/2011/09/19/rothera-uk/index.html"
+  ],
+  "sourceRangesSeconds": [
+    [
+      3284,
+      4479
+    ]
+  ],
+  "fullDecodePassed": true,
+  "narrationSegments": [
+    {
+      "name": "doc3-01",
+      "start": 0.65,
+      "seconds": 29.23,
+      "sha256": "00dc11b80c20541c521e0f7bd26c683176485468b6fa08154cd621e1209083ac",
+      "normalized_peak": 0.7172033190727234,
+      "normalized_rms": 0.10528914630413055
+    },
+    {
+      "name": "doc3-02",
+      "start": 86.00714583333334,
+      "seconds": 28.79,
+      "sha256": "0b77998d414ddc17a5dc55c698bf88af58d6fe954b4ce69baa48eb3afa2f9773",
+      "normalized_peak": 0.7746917009353638,
+      "normalized_rms": 0.105218306183815
+    },
+    {
+      "name": "doc3-03",
+      "start": 171.36429166666667,
+      "seconds": 29.28,
+      "sha256": "ea062d69ecf9ad013da61d0b031a57d0563e17915e6e8ac3f23a3e9ecb24ab9a",
+      "normalized_peak": 0.7361412644386292,
+      "normalized_rms": 0.1053045317530632
+    },
+    {
+      "name": "doc3-04",
+      "start": 256.7214375,
+      "seconds": 29.32,
+      "sha256": "b29574e74f0f3292a05af89ef3804310a9c9601c1f898c366ba39de32fd33ea7",
+      "normalized_peak": 0.7473379373550415,
+      "normalized_rms": 0.10508835315704346
+    },
+    {
+      "name": "doc3-05",
+      "start": 342.0785625,
+      "seconds": 29.75,
+      "sha256": "f0c9794c96bfb14da4bf6cd924bc6eed3e81436f0137a491a60a01b0ea7b4001",
+      "normalized_peak": 0.7623009085655212,
+      "normalized_rms": 0.10503563284873962
+    },
+    {
+      "name": "doc3-06",
+      "start": 427.4357083333333,
+      "seconds": 27.18,
+      "sha256": "4d560ce57b7adb11bf6bd7b8ec13d8d631519db9e8cfd1b5920d87ce9987cb38",
+      "normalized_peak": 0.7545253038406372,
+      "normalized_rms": 0.10520271211862564
+    },
+    {
+      "name": "doc3-07",
+      "start": 512.7928541666666,
+      "seconds": 27.79,
+      "sha256": "10bfd1cb4da465e75ac453308953b5dfb0ec6073aeb578037d777bb6f87752fc",
+      "normalized_peak": 0.7255213856697083,
+      "normalized_rms": 0.10498436540365219
+    },
+    {
+      "name": "doc3-08",
+      "start": 598.15,
+      "seconds": 27.91,
+      "sha256": "c1388c5bb11247b3fea83656018f91e18bd9305344153bd67415daa00c92ee6d",
+      "normalized_peak": 0.7468935251235962,
+      "normalized_rms": 0.10519901663064957
+    },
+    {
+      "name": "doc3-09",
+      "start": 683.5071458333333,
+      "seconds": 27.83,
+      "sha256": "a1fb75f9e8fb3472b65cd5d76c2a7909560bedc2ab6dd1960a7345f55f82e58d",
+      "normalized_peak": 0.736936628818512,
+      "normalized_rms": 0.10520905256271362
+    },
+    {
+      "name": "doc3-10",
+      "start": 768.8642916666666,
+      "seconds": 31.99,
+      "sha256": "6e4a81c4dec0bdb6372b43906efdffa787d079d8e7dc305b475538cbb1cbb184",
+      "normalized_peak": 0.7650811672210693,
+      "normalized_rms": 0.1052016094326973
+    },
+    {
+      "name": "doc3-11",
+      "start": 854.2214375,
+      "seconds": 27.47,
+      "sha256": "7af07043367daf33e9d34c1ba6bed4d0dfd23f5c5058128c33f01595bdea17c6",
+      "normalized_peak": 0.738430380821228,
+      "normalized_rms": 0.10525395721197128
+    },
+    {
+      "name": "doc3-12",
+      "start": 939.5785625,
+      "seconds": 28.31,
+      "sha256": "b3233c5e39e7c504a7e4d7d9bc5fd3b407b5e37836557bccf20f717faa97e22b",
+      "normalized_peak": 0.7646999359130859,
+      "normalized_rms": 0.10526136308908463
+    },
+    {
+      "name": "doc3-13",
+      "start": 1024.9357083333334,
+      "seconds": 28.92,
+      "sha256": "742c30999310cde4d2b0392505e31e159edea2619f60799b859089f2aa63bc7f",
+      "normalized_peak": 0.7179233431816101,
+      "normalized_rms": 0.10539883375167847
+    },
+    {
+      "name": "doc3-14",
+      "start": 1110.2928541666668,
+      "seconds": 29.87,
+      "sha256": "9b229ca3880355f7fbafc8f38f25ff95bb125e87a4d736bba5a7de963383fc8e",
+      "normalized_peak": 0.708102822303772,
+      "normalized_rms": 0.10536294430494308
+    }
+  ],
+  "volumedetect": [
+    "mean_volume: -27.1 dB",
+    "max_volume: -4.4 dB"
+  ],
+  "audioRights": "Original written narration + original locally synthesized pad, no outside audio",
+  "chapter": 3,
+  "totalChapters": 3,
+  "originalEditorialEdits": "Public-domain archival imagery excerpted; source original silent and contains no audio. Added new original Turkish EMA female narration, original procedural ambient chord pad, chapter headings, source credit, and letterbox proportional resize with source tint retained. No third party music or sound effects. Abbreviated archival selection, not original complete film.",
+  "edits": "This new version preserves the original editorial Turkish soundtrack exactly (AAC packets unchanged). The original programme overlay was cropped, not stretched. Native 4:3 image 960x720 centered in 1280x720; each side uses blurred low-contrast fill drawn from the same archive frame. Original English intertitles only were replaced with directly adjacent real expedition footage, using brief temporal slowdown of the same adjacent footage if duration required. Historic maps and scene details preserved, no synthetic reenactments or unrelated footage. Original archival film credit Herbert G. Ponting, public-domain source.",
+  "cleanEdition": {
+    "sourceProgrammeSha256": "59b854a6d73e307e195bbb36b64c858c97e4cec545b09c30504eecd2db74b91f",
+    "sourceProgrammeBytes": 76561450,
+    "crop": "800x600+240+64",
+    "centralImage": "960x720",
+    "output": "1280x720",
+    "sideFill": "same frame, blurred, reduced contrast",
+    "editPlan": {
+      "fps": 30,
+      "durationSeconds": 1195,
+      "segments": [
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 0,
+          "end": 333,
+          "source": 335,
+          "sourceFrames": 333
+        },
+        {
+          "kind": "original",
+          "start": 333,
+          "end": 789,
+          "source": 333,
+          "sourceFrames": 456
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 789,
+          "end": 1062,
+          "source": 514,
+          "sourceFrames": 273
+        },
+        {
+          "kind": "original",
+          "start": 1062,
+          "end": 1281,
+          "source": 1062,
+          "sourceFrames": 219
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 1281,
+          "end": 1473,
+          "source": 1475,
+          "sourceFrames": 192
+        },
+        {
+          "kind": "original",
+          "start": 1473,
+          "end": 1920,
+          "source": 1473,
+          "sourceFrames": 447
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 1920,
+          "end": 2043,
+          "source": 2045,
+          "sourceFrames": 123
+        },
+        {
+          "kind": "original",
+          "start": 2043,
+          "end": 2250,
+          "source": 2043,
+          "sourceFrames": 207
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 2250,
+          "end": 2346,
+          "source": 2348,
+          "sourceFrames": 96
+        },
+        {
+          "kind": "original",
+          "start": 2346,
+          "end": 2568,
+          "source": 2346,
+          "sourceFrames": 222
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 2568,
+          "end": 2739,
+          "source": 2741,
+          "sourceFrames": 171
+        },
+        {
+          "kind": "original",
+          "start": 2739,
+          "end": 3114,
+          "source": 2739,
+          "sourceFrames": 375
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 3114,
+          "end": 3192,
+          "source": 3194,
+          "sourceFrames": 78
+        },
+        {
+          "kind": "original",
+          "start": 3192,
+          "end": 3294,
+          "source": 3192,
+          "sourceFrames": 102
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 3294,
+          "end": 3489,
+          "source": 3491,
+          "sourceFrames": 195
+        },
+        {
+          "kind": "original",
+          "start": 3489,
+          "end": 3831,
+          "source": 3489,
+          "sourceFrames": 342
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 3831,
+          "end": 4289,
+          "source": 4291,
+          "sourceFrames": 458
+        },
+        {
+          "kind": "original",
+          "start": 4289,
+          "end": 4800,
+          "source": 4289,
+          "sourceFrames": 511
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 4800,
+          "end": 4899,
+          "source": 4901,
+          "sourceFrames": 99
+        },
+        {
+          "kind": "original",
+          "start": 4899,
+          "end": 5271,
+          "source": 4899,
+          "sourceFrames": 372
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 5271,
+          "end": 5472,
+          "source": 5068,
+          "sourceFrames": 201
+        },
+        {
+          "kind": "original",
+          "start": 5472,
+          "end": 5601,
+          "source": 5472,
+          "sourceFrames": 129
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 5601,
+          "end": 5682,
+          "source": 5685,
+          "sourceFrames": 80,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 5684,
+            "sourceFramesBefore": 81
+          }
+        },
+        {
+          "kind": "original",
+          "start": 5682,
+          "end": 5907,
+          "source": 5685,
+          "sourceFrames": 222,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 5682,
+            "sourceFramesBefore": 225
+          }
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 5907,
+          "end": 6059,
+          "source": 5753,
+          "sourceFrames": 152
+        },
+        {
+          "kind": "original",
+          "start": 6059,
+          "end": 6204,
+          "source": 6059,
+          "sourceFrames": 145
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 6204,
+          "end": 6309,
+          "source": 6311,
+          "sourceFrames": 105
+        },
+        {
+          "kind": "original",
+          "start": 6309,
+          "end": 6537,
+          "source": 6309,
+          "sourceFrames": 228
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 6537,
+          "end": 6612,
+          "source": 6614,
+          "sourceFrames": 75
+        },
+        {
+          "kind": "original",
+          "start": 6612,
+          "end": 7008,
+          "source": 6612,
+          "sourceFrames": 396
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 7008,
+          "end": 7122,
+          "source": 7127,
+          "sourceFrames": 111,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 7124,
+            "sourceFramesBefore": 114
+          }
+        },
+        {
+          "kind": "original",
+          "start": 7122,
+          "end": 7257,
+          "source": 7127,
+          "sourceFrames": 130,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 7122,
+            "sourceFramesBefore": 135
+          }
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 7257,
+          "end": 7422,
+          "source": 7424,
+          "sourceFrames": 165
+        },
+        {
+          "kind": "original",
+          "start": 7422,
+          "end": 7770,
+          "source": 7424,
+          "sourceFrames": 346,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 7422,
+            "sourceFramesBefore": 348
+          }
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 7770,
+          "end": 7902,
+          "source": 7636,
+          "sourceFrames": 132
+        },
+        {
+          "kind": "original",
+          "start": 7902,
+          "end": 7998,
+          "source": 7902,
+          "sourceFrames": 96
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 7998,
+          "end": 8142,
+          "source": 8144,
+          "sourceFrames": 144
+        },
+        {
+          "kind": "original",
+          "start": 8142,
+          "end": 8445,
+          "source": 8142,
+          "sourceFrames": 303
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 8445,
+          "end": 8789,
+          "source": 8143,
+          "sourceFrames": 300
+        },
+        {
+          "kind": "original",
+          "start": 8789,
+          "end": 9015,
+          "source": 8899,
+          "sourceFrames": 116,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 8789,
+            "sourceFramesBefore": 226
+          }
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 9015,
+          "end": 9449,
+          "source": 9451,
+          "sourceFrames": 358
+        },
+        {
+          "kind": "original",
+          "start": 9449,
+          "end": 9810,
+          "source": 9449,
+          "sourceFrames": 361
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 9810,
+          "end": 10110,
+          "source": 9508,
+          "sourceFrames": 300
+        },
+        {
+          "kind": "original",
+          "start": 10110,
+          "end": 10347,
+          "source": 10110,
+          "sourceFrames": 237
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 10347,
+          "end": 10542,
+          "source": 10548,
+          "sourceFrames": 191,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 10544,
+            "sourceFramesBefore": 195
+          }
+        },
+        {
+          "kind": "original",
+          "start": 10542,
+          "end": 10770,
+          "source": 10548,
+          "sourceFrames": 222,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 10542,
+            "sourceFramesBefore": 228
+          }
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 10770,
+          "end": 11232,
+          "source": 10548,
+          "sourceFrames": 220,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 10543,
+            "sourceFramesBefore": 225
+          }
+        },
+        {
+          "kind": "original",
+          "start": 11232,
+          "end": 11421,
+          "source": 11232,
+          "sourceFrames": 189
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 11421,
+          "end": 11613,
+          "source": 11615,
+          "sourceFrames": 192
+        },
+        {
+          "kind": "original",
+          "start": 11613,
+          "end": 12090,
+          "source": 11613,
+          "sourceFrames": 477
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 12090,
+          "end": 12183,
+          "source": 12185,
+          "sourceFrames": 93
+        },
+        {
+          "kind": "original",
+          "start": 12183,
+          "end": 12861,
+          "source": 12183,
+          "sourceFrames": 678
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 12861,
+          "end": 13200,
+          "source": 13202,
+          "sourceFrames": 339
+        },
+        {
+          "kind": "original",
+          "start": 13200,
+          "end": 13674,
+          "source": 13200,
+          "sourceFrames": 474
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 13674,
+          "end": 13833,
+          "source": 13835,
+          "sourceFrames": 159
+        },
+        {
+          "kind": "original",
+          "start": 13833,
+          "end": 14190,
+          "source": 13833,
+          "sourceFrames": 357
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 14190,
+          "end": 14429,
+          "source": 13949,
+          "sourceFrames": 239
+        },
+        {
+          "kind": "original",
+          "start": 14429,
+          "end": 14670,
+          "source": 14429,
+          "sourceFrames": 241
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 14670,
+          "end": 14849,
+          "source": 14851,
+          "sourceFrames": 179
+        },
+        {
+          "kind": "original",
+          "start": 14849,
+          "end": 15132,
+          "source": 14849,
+          "sourceFrames": 283
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 15132,
+          "end": 15449,
+          "source": 14850,
+          "sourceFrames": 280
+        },
+        {
+          "kind": "original",
+          "start": 15449,
+          "end": 15534,
+          "source": 15449,
+          "sourceFrames": 85
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 15534,
+          "end": 15753,
+          "source": 15755,
+          "sourceFrames": 219
+        },
+        {
+          "kind": "original",
+          "start": 15753,
+          "end": 16059,
+          "source": 15753,
+          "sourceFrames": 306
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 16059,
+          "end": 16332,
+          "source": 15784,
+          "sourceFrames": 273
+        },
+        {
+          "kind": "original",
+          "start": 16332,
+          "end": 16461,
+          "source": 16332,
+          "sourceFrames": 129
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 16461,
+          "end": 16649,
+          "source": 16759,
+          "sourceFrames": 80,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 16651,
+            "sourceFramesBefore": 188
+          }
+        },
+        {
+          "kind": "original",
+          "start": 16649,
+          "end": 17148,
+          "source": 16759,
+          "sourceFrames": 389,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 16649,
+            "sourceFramesBefore": 499
+          }
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 17148,
+          "end": 17316,
+          "source": 17318,
+          "sourceFrames": 168
+        },
+        {
+          "kind": "original",
+          "start": 17316,
+          "end": 17610,
+          "source": 17316,
+          "sourceFrames": 294
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 17610,
+          "end": 17940,
+          "source": 17317,
+          "sourceFrames": 291
+        },
+        {
+          "kind": "original",
+          "start": 17940,
+          "end": 18117,
+          "source": 17940,
+          "sourceFrames": 177
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 18117,
+          "end": 18339,
+          "source": 17941,
+          "sourceFrames": 174
+        },
+        {
+          "kind": "original",
+          "start": 18339,
+          "end": 18405,
+          "source": 18339,
+          "sourceFrames": 66
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 18405,
+          "end": 18522,
+          "source": 18524,
+          "sourceFrames": 117
+        },
+        {
+          "kind": "original",
+          "start": 18522,
+          "end": 18651,
+          "source": 18522,
+          "sourceFrames": 129
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 18651,
+          "end": 18789,
+          "source": 18791,
+          "sourceFrames": 138
+        },
+        {
+          "kind": "original",
+          "start": 18789,
+          "end": 19275,
+          "source": 18789,
+          "sourceFrames": 486
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 19275,
+          "end": 19416,
+          "source": 19418,
+          "sourceFrames": 141
+        },
+        {
+          "kind": "original",
+          "start": 19416,
+          "end": 20115,
+          "source": 19416,
+          "sourceFrames": 699
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 20115,
+          "end": 20459,
+          "source": 19769,
+          "sourceFrames": 344
+        },
+        {
+          "kind": "original",
+          "start": 20459,
+          "end": 20769,
+          "source": 20459,
+          "sourceFrames": 310
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 20769,
+          "end": 21102,
+          "source": 21104,
+          "sourceFrames": 333
+        },
+        {
+          "kind": "original",
+          "start": 21102,
+          "end": 22032,
+          "source": 21102,
+          "sourceFrames": 930
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 22032,
+          "end": 22146,
+          "source": 22148,
+          "sourceFrames": 114
+        },
+        {
+          "kind": "original",
+          "start": 22146,
+          "end": 22272,
+          "source": 22146,
+          "sourceFrames": 126
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 22272,
+          "end": 22619,
+          "source": 22621,
+          "sourceFrames": 347
+        },
+        {
+          "kind": "original",
+          "start": 22619,
+          "end": 23499,
+          "source": 22619,
+          "sourceFrames": 880
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 23499,
+          "end": 23922,
+          "source": 23074,
+          "sourceFrames": 423
+        },
+        {
+          "kind": "original",
+          "start": 23922,
+          "end": 24150,
+          "source": 23926,
+          "sourceFrames": 224,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 23922,
+            "sourceFramesBefore": 228
+          }
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 24150,
+          "end": 24449,
+          "source": 24451,
+          "sourceFrames": 299
+        },
+        {
+          "kind": "original",
+          "start": 24449,
+          "end": 24807,
+          "source": 24449,
+          "sourceFrames": 358
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 24807,
+          "end": 25229,
+          "source": 24450,
+          "sourceFrames": 355
+        },
+        {
+          "kind": "original",
+          "start": 25229,
+          "end": 25461,
+          "source": 25229,
+          "sourceFrames": 232
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 25461,
+          "end": 25649,
+          "source": 25651,
+          "sourceFrames": 188
+        },
+        {
+          "kind": "original",
+          "start": 25649,
+          "end": 25932,
+          "source": 25649,
+          "sourceFrames": 283
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 25932,
+          "end": 26100,
+          "source": 26102,
+          "sourceFrames": 168
+        },
+        {
+          "kind": "original",
+          "start": 26100,
+          "end": 26400,
+          "source": 26100,
+          "sourceFrames": 300
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 26400,
+          "end": 26772,
+          "source": 26774,
+          "sourceFrames": 372
+        },
+        {
+          "kind": "original",
+          "start": 26772,
+          "end": 27450,
+          "source": 26772,
+          "sourceFrames": 678
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 27450,
+          "end": 27762,
+          "source": 27765,
+          "sourceFrames": 311,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 27764,
+            "sourceFramesBefore": 312
+          }
+        },
+        {
+          "kind": "original",
+          "start": 27762,
+          "end": 28242,
+          "source": 27765,
+          "sourceFrames": 477,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 27762,
+            "sourceFramesBefore": 480
+          }
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 28242,
+          "end": 28632,
+          "source": 27850,
+          "sourceFrames": 390
+        },
+        {
+          "kind": "original",
+          "start": 28632,
+          "end": 28890,
+          "source": 28633,
+          "sourceFrames": 257,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 28632,
+            "sourceFramesBefore": 258
+          }
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 28890,
+          "end": 29189,
+          "source": 29191,
+          "sourceFrames": 299
+        },
+        {
+          "kind": "original",
+          "start": 29189,
+          "end": 29838,
+          "source": 29189,
+          "sourceFrames": 649
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 29838,
+          "end": 30003,
+          "source": 30005,
+          "sourceFrames": 165
+        },
+        {
+          "kind": "original",
+          "start": 30003,
+          "end": 30270,
+          "source": 30003,
+          "sourceFrames": 267
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 30270,
+          "end": 30372,
+          "source": 30374,
+          "sourceFrames": 102
+        },
+        {
+          "kind": "original",
+          "start": 30372,
+          "end": 30660,
+          "source": 30373,
+          "sourceFrames": 287,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 30372,
+            "sourceFramesBefore": 288
+          }
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 30660,
+          "end": 30732,
+          "source": 30734,
+          "sourceFrames": 72
+        },
+        {
+          "kind": "original",
+          "start": 30732,
+          "end": 31020,
+          "source": 30733,
+          "sourceFrames": 287,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 30732,
+            "sourceFramesBefore": 288
+          }
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 31020,
+          "end": 31439,
+          "source": 31441,
+          "sourceFrames": 340
+        },
+        {
+          "kind": "original",
+          "start": 31439,
+          "end": 31782,
+          "source": 31439,
+          "sourceFrames": 343
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 31782,
+          "end": 31932,
+          "source": 31935,
+          "sourceFrames": 149,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 31934,
+            "sourceFramesBefore": 150
+          }
+        },
+        {
+          "kind": "original",
+          "start": 31932,
+          "end": 32340,
+          "source": 31935,
+          "sourceFrames": 405,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 31932,
+            "sourceFramesBefore": 408
+          }
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 32340,
+          "end": 32532,
+          "source": 32537,
+          "sourceFrames": 189,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 32534,
+            "sourceFramesBefore": 192
+          }
+        },
+        {
+          "kind": "original",
+          "start": 32532,
+          "end": 32820,
+          "source": 32537,
+          "sourceFrames": 283,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 32532,
+            "sourceFramesBefore": 288
+          }
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 32820,
+          "end": 33219,
+          "source": 33221,
+          "sourceFrames": 399
+        },
+        {
+          "kind": "original",
+          "start": 33219,
+          "end": 33699,
+          "source": 33219,
+          "sourceFrames": 480
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 33699,
+          "end": 33899,
+          "source": 33901,
+          "sourceFrames": 200
+        },
+        {
+          "kind": "original",
+          "start": 33899,
+          "end": 34155,
+          "source": 33899,
+          "sourceFrames": 256
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 34155,
+          "end": 34482,
+          "source": 34484,
+          "sourceFrames": 327
+        },
+        {
+          "kind": "original",
+          "start": 34482,
+          "end": 34872,
+          "source": 34482,
+          "sourceFrames": 390
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 34872,
+          "end": 34992,
+          "source": 34998,
+          "sourceFrames": 116,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 34994,
+            "sourceFramesBefore": 120
+          }
+        },
+        {
+          "kind": "original",
+          "start": 34992,
+          "end": 35232,
+          "source": 34998,
+          "sourceFrames": 234,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 34992,
+            "sourceFramesBefore": 240
+          }
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 35232,
+          "end": 35322,
+          "source": 35327,
+          "sourceFrames": 87,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 35324,
+            "sourceFramesBefore": 90
+          }
+        },
+        {
+          "kind": "original",
+          "start": 35322,
+          "end": 35748,
+          "source": 35327,
+          "sourceFrames": 421,
+          "sourceBoundaryCorrection": {
+            "sourceBefore": 35322,
+            "sourceFramesBefore": 426
+          }
+        },
+        {
+          "kind": "original_intertitle_replaced",
+          "start": 35748,
+          "end": 35850,
+          "source": 35644,
+          "sourceFrames": 102
+        }
+      ]
+    },
+    "qualityAssurance": {
+      "boundaryQA": {
+        "sourceFrameCount": 35849,
+        "sourceTitleIntervalsFrames": [
+          [
+            0,
+            333
+          ],
+          [
+            789,
+            1062
+          ],
+          [
+            1281,
+            1473
+          ],
+          [
+            1920,
+            2043
+          ],
+          [
+            2250,
+            2346
+          ],
+          [
+            2568,
+            2739
+          ],
+          [
+            3114,
+            3192
+          ],
+          [
+            3294,
+            3489
+          ],
+          [
+            3831,
+            4289
+          ],
+          [
+            4800,
+            4899
+          ],
+          [
+            5271,
+            5472
+          ],
+          [
+            5601,
+            5685
+          ],
+          [
+            5907,
+            6059
+          ],
+          [
+            6204,
+            6309
+          ],
+          [
+            6537,
+            6612
+          ],
+          [
+            7008,
+            7127
+          ],
+          [
+            7257,
+            7424
+          ],
+          [
+            7770,
+            7902
+          ],
+          [
+            7998,
+            8142
+          ],
+          [
+            8445,
+            8899
+          ],
+          [
+            9015,
+            9449
+          ],
+          [
+            9810,
+            10110
+          ],
+          [
+            10347,
+            10548
+          ],
+          [
+            10770,
+            11232
+          ],
+          [
+            11421,
+            11613
+          ],
+          [
+            12090,
+            12183
+          ],
+          [
+            12861,
+            13200
+          ],
+          [
+            13674,
+            13833
+          ],
+          [
+            14190,
+            14429
+          ],
+          [
+            14670,
+            14849
+          ],
+          [
+            15132,
+            15449
+          ],
+          [
+            15534,
+            15753
+          ],
+          [
+            16059,
+            16332
+          ],
+          [
+            16461,
+            16759
+          ],
+          [
+            17148,
+            17316
+          ],
+          [
+            17610,
+            17940
+          ],
+          [
+            18117,
+            18339
+          ],
+          [
+            18405,
+            18522
+          ],
+          [
+            18651,
+            18789
+          ],
+          [
+            19275,
+            19416
+          ],
+          [
+            20115,
+            20459
+          ],
+          [
+            20769,
+            21102
+          ],
+          [
+            22032,
+            22146
+          ],
+          [
+            22272,
+            22619
+          ],
+          [
+            23499,
+            23926
+          ],
+          [
+            24150,
+            24449
+          ],
+          [
+            24807,
+            25229
+          ],
+          [
+            25461,
+            25649
+          ],
+          [
+            25932,
+            26100
+          ],
+          [
+            26400,
+            26772
+          ],
+          [
+            27450,
+            27765
+          ],
+          [
+            28242,
+            28633
+          ],
+          [
+            28890,
+            29189
+          ],
+          [
+            29838,
+            30003
+          ],
+          [
+            30270,
+            30373
+          ],
+          [
+            30660,
+            30733
+          ],
+          [
+            31020,
+            31439
+          ],
+          [
+            31782,
+            31935
+          ],
+          [
+            32340,
+            32537
+          ],
+          [
+            32820,
+            33219
+          ],
+          [
+            33699,
+            33899
+          ],
+          [
+            34155,
+            34482
+          ],
+          [
+            34872,
+            34998
+          ],
+          [
+            35232,
+            35327
+          ],
+          [
+            35748,
+            35850
+          ]
+        ],
+        "sourceBoundaryCorrectedSegments": [
+          22,
+          23,
+          30,
+          31,
+          33,
+          39,
+          44,
+          45,
+          46,
+          66,
+          67,
+          89,
+          100,
+          101,
+          103,
+          109,
+          111,
+          114,
+          115,
+          116,
+          117,
+          124,
+          125,
+          126,
+          127
+        ],
+        "sourceFramesAllOutsideMatchedTitleIntervals": true
+      },
+      "sourceSha256": "59b854a6d73e307e195bbb36b64c858c97e4cec545b09c30504eecd2db74b91f",
+      "sha256": "a685caca4d65f85fb1010b547ba3b872ab681f9b4ddc64be62de84dbd45805e2",
+      "bytes": 89509545,
+      "durationSeconds": 1195.0,
+      "frameCount": 35850,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audioPacketSHA256": "f260a4d953b5e150a7b117c1d1f079b1a09597d44a4bfd22174a8f8077975673",
+      "originalAudioPacketSHA256": "f260a4d953b5e150a7b117c1d1f079b1a09597d44a4bfd22174a8f8077975673",
+      "audioPacketIdentity": true,
+      "fullDecodePassed": true,
+      "titleCardEdits": 65,
+      "visualAudit": "All candidate title-card contact sheets and remaining scene-audit contact sheets inspected. Dark scenic footage retained; original map labels preserved. No unrelated imagery."
+    }
+  }
+}
