@@ -8,8 +8,8 @@ export function validatedHourlyFeed(value){
  });
  if(headlines.some(h=>!h))return null;
  const out={version:1,edition:value.edition,status:value.status,headlines};
- const d=value.documentary;
- if(d&&valid(d.title,85)&&/^[a-f0-9]{64}$/.test(d.sha256)&&['CC0-1.0','CC-BY-4.0','CC-BY-SA-4.0','Public Domain'].includes(d.license)&&Number.isInteger(d.seconds)&&d.seconds>=5&&d.seconds<=300)out.documentary={title:d.title,license:d.license,seconds:d.seconds,url:TV_HOURLY_FEED.replace('tv-feed.json','tv-documentary.mp4')};
+ for(const kind of ['programme','documentary']){const d=value[kind];
+ if(d&&valid(d.title,85)&&/^[a-f0-9]{64}$/.test(d.sha256)&&['CC0-1.0','CC-BY-4.0','CC-BY-SA-4.0','Public Domain'].includes(d.license)&&Number.isInteger(d.seconds)&&d.seconds>=5&&d.seconds<=300)out[kind]={kind,title:d.title,license:d.license,sha256:d.sha256,seconds:d.seconds,url:TV_HOURLY_FEED.replace('tv-feed.json','tv-'+kind+'.mp4')};}
  return out;
 }
 export async function fetchHourlyFeed(fetcher=fetch){

@@ -1,6 +1,8 @@
-import {programmeAt,TV_LIBRARY,TV_PROGRAM_SOURCES} from './tv-program-library.js?v=224';
+import {createTvQueue,loadTvAsset} from './tv-continuous.js?v=227';
+import {fetchHourlyFeed} from './tv-hourly-feed.js?v=227';
+import {TV_LIBRARY,TV_PROGRAM_SOURCES} from './tv-program-library.js?v=224';
 import {HEADLINES,initialNewsTicker} from './tv-schedule.js?v=224';
-import {CAST_BULLETIN_URL,bulletinAllowed,createCastBulletin} from './cast-bulletin.js?v=222';
+import {CAST_BULLETIN_URL,bulletinAllowed,createCastBulletin} from './cast-bulletin.js?v=227';
 import {showcaseSlot,showcasePlaylist} from './cast-showcase.js?v=217';
 import {defaultMagazineData,magazinePages,magazinePage,presentationMode,scoreSize,scoreOpacity,drawMagazine,drawMagazineClock} from './cast-magazine.js?v=222';
 import {parseCastNews,castNewsState,drawCastNews} from './cast-news.js?v=212';
@@ -585,26 +587,29 @@ export function broadcastStudioView({document:doc=globalThis.document,matches=[]
  // Operator-controlled news clip. No arbitrary URL goes to room state.
  const bulletinStatus=node(doc,'p','meta','Haber kapalı.'),bulletinFile=node(doc,'input'),bulletinMonitor=checkbox('Telefon önizleme sesini dinle',true);
  bulletinFile.type='file';bulletinFile.accept='video/mp4,video/webm,video/quicktime';bulletinFile.hidden=true;
- const bulletinPlayer=createCastBulletin(doc,{onStatus:t=>bulletinStatus.textContent=t,onMonitorStatus:t=>bulletinStatus.textContent=t,onEnd:reason=>{if(bulletinKind!=='schedule'||reason!=='ended')stopBulletin(false)},onChange:()=>{if(hybridPhone())publishDeviceState()}});
- function stopBulletin(note=true){const changed=!!bulletinStartedAt;bulletinStartedAt=0;bulletinVisible=false;bulletinLiveListen=false;bulletinPlayer.reset();paintBulletin();if(note)bulletinStatus.textContent='Haber kapatıldı; normal TV ekranı geri geldi.';if(changed)schedulePublish()}
- function bulletinAudioTrack(){return bulletinStartedAt&&bulletinVisible&&!control.running&&!replay.status().active&&!adMode?bulletinPlayer.track():null}
- let programmeSecond=-1,programmeSnapshot=null;
- function resolveBulletinMedia(){if(bulletinKind==='schedule'){const now=Date.now(),sec=Math.floor(now/1000);if(sec!==programmeSecond||!programmeSnapshot){programmeSecond=sec;programmeSnapshot=programmeAt(now)}const p=programmeSnapshot;return {url:p.url,key:'schedule:'+p.key,name:p.title+' · TEKRAR',startAt:p.offset}}
+ const bulletinPlayer=createCastBulletin(doc,{onStatus:t=>bulletinStatus.textContent=t,onMonitorStatus:t=>bulletinStatus.textContent=t,onEnd:reason=>{if(bulletinKind==='schedule'&&bulletinStartedAt){if(reason==='ended')advanceTv();else if(reason==='error')setTimeout(()=>{if(bulletinKind==='schedule'&&bulletinStartedAt)advanceTv()},1800)}else stopBulletin(false)},onChange:()=>{if(hybridPhone())publishDeviceState()}});
+ function stopBulletin(note=true){const changed=!!bulletinStartedAt;bulletinStartedAt=0;bulletinVisible=false;bulletinLiveListen=false;bulletinPlayer.reset();resetTv();paintBulletin();if(note)bulletinStatus.textContent='Haber kapatıldı; normal TV ekranı geri geldi.';if(changed)schedulePublish()}
+ function bulletinAudioTrack(){return bulletinStartedAt&&bulletinVisible&&!control.running&&!replay.status().active&&!adMode?bulletinPlayer.track({continuous:bulletinKind==='schedule'}):null}
+ const tvQueue=createTvQueue();let tvSession=0,tvAt=0,tvFetching=false,tvAssets=new Map(),tvGeneration=0;
+ function resetTv(){tvGeneration++;tvSession=0;tvAt=0;tvQueue.reset();for(const item of tvAssets.values())if(item.url)URL.revokeObjectURL(item.url);tvAssets.clear()}
+ function syncTv(){if(tvSession!==bulletinStartedAt){resetTv();tvSession=bulletinStartedAt}if(Date.now()-tvAt>60000&&!tvFetching){tvAt=Date.now();tvFetching=true;const gen=tvGeneration;void (async()=>{try{const feed=await fetchHourlyFeed();if(!feed||gen!==tvGeneration)return;for(const kind of ['programme','documentary']){const item=feed[kind];if(!item||tvAssets.has(item.sha256))continue;const asset=await loadTvAsset(item);if(!asset)continue;if(gen!==tvGeneration){URL.revokeObjectURL(asset.url);return}tvAssets.set(item.sha256,asset);tvQueue.insert(asset)}const items=feed.headlines.map(h=>h.category+' | '+h.title+' • '+h.source);if(newsTicker?.items?.length){applyNewsTicker(castNewsState(items));schedulePublish()}}catch{}finally{tvFetching=false}})()}}
+ function advanceTv(){const old=tvQueue.current();tvQueue.advance();if(old.kind&&tvAssets.has(old.id)){URL.revokeObjectURL(old.url);/* keep seen id to prevent replay; remove URL only */tvAssets.set(old.id,{url:''})}}
+ function resolveBulletinMedia(){if(bulletinKind==='schedule'){syncTv();const p=tvQueue.current();return {url:p.url,key:'schedule:'+p.key,name:p.title,startAt:0}}
  const selected=bulletinKind.startsWith('program-')?TV_LIBRARY[bulletinKind.slice(8)]:null;if(selected)return {url:selected.url,key:bulletinKind+':'+bulletinStartedAt,name:selected.title+' · ARŞİV',startAt:0};return {url:bulletinKind==='local'?bulletinLocalURL:CAST_BULLETIN_URL,key:bulletinKind+':'+bulletinStartedAt,name:'HABER BÜLTENİ',startAt:0}}
  function bulletinMatchContext(){const m=currentOverlay();return {running:manual?control.running:m?.status==='live'&&!/DEVRE|MAÇ SONU/i.test(m?.minute||''),phase:manual?control.phase:m?.status==='finished'?'end':m?.status==='scheduled'?'ready':/DEVRE|^İY$/i.test(m?.minute||'')?'half':'first',scene:scene.value}}
  async function startBulletin(kind='bundled'){
   if(captureOnly()||kind==='local'&&(hybridDesk()||!bulletinLocalURL))return;
   const {running,phase,scene:chosen}=bulletinMatchContext();if(!presentationMode({running,phase,scene:chosen,magazine:true}).panel||replay.status().active||adMode){bulletinStatus.textContent='Haber için maç öncesi, devre arası veya maç sonunu bekleyin.';return}
   const c=bulletinMatchContext();if(!active||!presentationMode({...c,magazine:true}).panel)return;
-  bulletinPlayer.reset();bulletinVisible=false;bulletinLiveListen=false;bulletinKind=kind;bulletinStartedAt=Date.now();magazineEnabled=true;paintMag();paintBulletin();schedulePublish();bulletinStatus.textContent=hybridDesk()?'Haber isteği telefon yayıncısına gönderildi; telefonun haber sesini hazır etmesi gerekli.':'Haber bülteni yükleniyor…';closeToolDialog();
-  if(!hybridDesk()){bulletinVisible=true;const media=resolveBulletinMedia();void bulletinPlayer.begin(media.url,media.key,{fromGesture:true,listen:bulletinMonitor.e.checked&&!yt?.isPublishing?.(),startAt:media.startAt,name:media.name})}
+  bulletinPlayer.reset();resetTv();bulletinVisible=false;bulletinLiveListen=false;bulletinKind=kind;bulletinStartedAt=Date.now();magazineEnabled=true;paintMag();paintBulletin();schedulePublish();bulletinStatus.textContent=hybridDesk()?'Haber isteği telefon yayıncısına gönderildi; telefonun haber sesini hazır etmesi gerekli.':'Haber bülteni yükleniyor…';closeToolDialog();
+  if(!hybridDesk()){bulletinVisible=true;const media=resolveBulletinMedia();void bulletinPlayer.begin(media.url,media.key,{fromGesture:true,listen:bulletinMonitor.e.checked&&!yt?.isPublishing?.(),startAt:media.startAt,name:media.name,continuous:bulletinKind==='schedule'})}
  }
  function currentBulletin({clockRunning,clockPhase,programScene,isReplay,remoteFresh}){
   if(hybridDesk())return null;
   const panel=remoteFresh&&presentationMode({running:clockRunning,phase:clockPhase,scene:programScene,magazine:magazineEnabled}).panel;
   if(!bulletinAllowed({startedAt:bulletinStartedAt,running:clockRunning,panel,replaying:isReplay,advertising:!!adMode})){if(bulletinStartedAt)stopBulletin(false);bulletinVisible=false;return null}
   bulletinVisible=true;const media=resolveBulletinMedia();if(!media.url){bulletinStatus.textContent='Seçilen yerel haber videosu bu cihazda bulunmuyor.';stopBulletin(false);return null}
-  void bulletinPlayer.begin(media.url,media.key,{startAt:media.startAt,name:media.name});bulletinPlayer.monitor(bulletinMonitor.e.checked&&(!yt?.isPublishing?.()||bulletinLiveListen&&!!bulletinAudioTrack()));return bulletinPlayer.frame();
+  void bulletinPlayer.begin(media.url,media.key,{startAt:media.startAt,name:media.name,continuous:bulletinKind==='schedule'});bulletinPlayer.monitor(bulletinMonitor.e.checked&&(!yt?.isPublishing?.()||bulletinLiveListen&&!!bulletinAudioTrack()));return bulletinPlayer.frame();
  }
  function enableBulletinMonitor(){
   if(hybridDesk()||!bulletinStartedAt){bulletinStatus.textContent='Önce haber videosunu oynatın.';return}

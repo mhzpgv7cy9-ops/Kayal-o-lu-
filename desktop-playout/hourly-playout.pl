@@ -15,14 +15,15 @@ sub hourly_parse {
  my $d=eval {decode_json($raw)};return unless ref($d) eq 'HASH'&&($d->{version}//0)==1&&($d->{edition}//'')=~/^20\d\d-\d\d-\d\dT\d\d:\d\d:00\+03:00$/&&($d->{status}//'')=~/^(verified|no-new)$/&&ref($d->{headlines}) eq 'ARRAY'&&@{$d->{headlines}}>=1&&@{$d->{headlines}}<=5;
  for my $h(@{$d->{headlines}}){return unless ref($h) eq 'HASH'&&hourly_text($h->{category},24)&&hourly_text($h->{title},85)&&hourly_text($h->{body},220)&&hourly_text($h->{source},55)&&($h->{url}//'')=~m{^https://[A-Za-z0-9.-]+(?:/[^\s<>]{0,500})?$}}
  if(my $v=$d->{documentary}){delete $d->{documentary} unless ref($v) eq 'HASH'&&($v->{sha256}//'')=~/^[0-9a-f]{64}$/&&($v->{seconds}//'')=~/^\d{1,3}$/&&$v->{seconds}>=5&&$v->{seconds}<=300&&hourly_text($v->{title},85)&&($v->{license}//'')=~/^(CC0-1\.0|CC-BY-4\.0|CC-BY-SA-4\.0|Public Domain)$/}
+ for my $h (@{$d->{headlines}}){my $q=$h->{original};delete $h->{original} if $q&&!(ref($q) eq 'HASH'&&hourly_text($q->{text},160)&&($q->{lang}//'')=~/^(en_US|en_GB|de_DE|fr_FR|it_IT|es_ES|pt_BR)$/)}
  return $d
 }
 sub hourly_font {for my $f('/System/Library/Fonts/Supplemental/Arial.ttf','/Library/Fonts/Arial.ttf','/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'){return $f if -f $f}return}
 sub hourly_wrap {my($s,$max)=@_;my @out;my $line='';for(split /\s+/,$s){if(length($line)&&length($line)+1+length($_)>$max){push @out,$line;$line=''}$line.=($line?' ':'').$_}push @out,$line if length($line);return join("\n",@out)}
 sub hourly_voice {
- return unless $^O eq 'darwin'&&-x '/usr/bin/say';
- open my $f,'-|','/usr/bin/say','-v','?' or return;my @lang;while(<$f>){push @lang,$1 if /^(.*?)\s+tr_TR\s+#/}close $f;
- return $lang[0]
+ my($locale)=@_;$locale||='tr_TR';return unless $^O eq 'darwin'&&-x '/usr/bin/say';
+ open my $f,'-|','/usr/bin/say','-v','?' or return;my @lang;while(<$f>){push @lang,$1 if /^(.*?)\s+\Q$locale\E\s+#/}close $f;
+ return (grep {/Yelda|Premium|Enhanced/i} @lang)[0] // $lang[0]
 }
 sub hourly_duration {
  my($ff,$file)=@_;my $r=0;
@@ -40,7 +41,7 @@ sub hourly_card {
  hourly_write("$prefix-body.txt",encode('UTF-8',hourly_wrap($h->{body},57)));
  hourly_write("$prefix-source.txt",encode('UTF-8',"Kaynak: ".$h->{source}."  |  ".substr($edition,0,10)." • ".substr($edition,11,5)." TSİ"));
  my @audio=('-f','lavfi','-i','anullsrc=r=48000:cl=stereo');my $seconds=int((length($h->{title})+length($h->{body}))/16+5);$seconds=14 if $seconds<14;$seconds=28 if $seconds>28;
- if($voice){hourly_write("$prefix-say.txt",encode('UTF-8',$h->{title}.". ".$h->{body}));unlink $audio;if(system('/usr/bin/say','-v',$voice,'-r','165','-f',"$prefix-say.txt",'-o',$audio)==0&&-s $audio){my $duration=hourly_duration($ff,$audio);if($duration>0&&$duration<=60){@audio=('-i',$audio);$seconds=int($duration+2)}}}
+ if($voice){hourly_write("$prefix-say.txt",encode('UTF-8',$h->{body}.($h->{body}=~/[.!?]$/?'':'.')));unlink $audio;if(system('/usr/bin/say','-v',$voice,'-r','150','-f',"$prefix-say.txt",'-o',$audio)==0&&-s $audio){if(my $q=$h->{original}){my $foreign=hourly_voice($q->{lang});if($foreign){my $foreignAudio="$prefix-original.aiff";hourly_write("$prefix-original.txt",encode('UTF-8',$q->{text}));if(system('/usr/bin/say','-v',$foreign,'-r','150','-f',"$prefix-original.txt",'-o',$foreignAudio)==0&&-s $foreignAudio){eval{hourly_cmd($ff,'-nostdin','-loglevel','error','-y','-i',$audio,'-i',$foreignAudio,'-filter_complex','[0:a]aresample=48000,aformat=channel_layouts=mono[a];[1:a]aresample=48000,aformat=channel_layouts=mono[b];[a][b]concat=n=2:v=0:a=1[out]','-map','[out]','-c:a','pcm_s16be',"$prefix-mixed.aiff");rename "$prefix-mixed.aiff",$audio};}}}my $duration=hourly_duration($ff,$audio);if($duration>0&&$duration<=60){@audio=('-i',$audio);$seconds=int($duration+2.99)}}}
  my $vf="drawbox=x=0:y=0:w=1280:h=100:color=0x96172a:t=fill,drawbox=x=56:y=137:w=1168:h=4:color=0xffc72c:t=fill";
  $vf.=",drawtext=fontfile='$font':textfile=$prefix-cat.txt:expansion=none:fontcolor=white:fontsize=27:x=55:y=36";
  $vf.=",drawtext=fontfile='$font':textfile=$prefix-title.txt:expansion=none:fontcolor=0xffd131:fontsize=43:line_spacing=12:x=60:y=168";
@@ -88,7 +89,7 @@ sub hourly_update_once {
  return $ready
 }
 sub hourly_updater {
- my($ff)=@_;while(1){eval{hourly_update_once($ff)};sleep 60}
+ my($ff)=@_;eval{setpriority(0,0,12)};while(1){eval{hourly_update_once($ff)};sleep 60}
 }
 sub hourly_archive_parts {
  my $raw=hourly_bytes('archive-parts.json');my $list=eval {decode_json($raw//'[]')};die 'Arşiv yeniden hazırlanmalı' unless ref($list) eq 'ARRAY'&&@$list>=1&&@$list<=50;
