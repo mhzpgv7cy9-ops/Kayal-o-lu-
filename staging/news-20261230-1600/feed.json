@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "edition": "2026-12-30T16:00:00+03:00",
+  "headlines": [
+    {
+      "category": "MANİSA",
+      "block": "FUTBOL · 1. LİG",
+      "title": "Manisa FK ikinci yarıya hazırlanıyor; 10 Ocak'ta Boluspor'u ağırlayacak",
+      "body": "Siyah-beyazlılar 29 Aralık'ta Nestor El Maestro yönetiminde çift idman yaptı. İlk devreyi 21 puanla 13. sırada bitiren Manisa FK, 10 Ocak saat 19.00'da Boluspor'u konuk edecek.",
+      "source": "DHA / Fotomaç (29–30.12.2026)",
+      "url": "https://www.dha.com.tr/yerel-haberler/manisa/manisa-fk-ikinci-yari-hazirliklarina-basladi-3008874",
+      "corroboration": "https://www.fotomac.com.tr/birincilig/2026/12/30/manisadan-top-basi",
+      "extra": "https://yerel-haberler.haberturk.com/manisa-haberleri/manisa-fknin-ikinci-yari-mesaisi-basladi-119563849",
+      "displayTitle": "Manisa FK ikinci yarıya hazırlanıyor",
+      "facts": [
+        "İlk devre: 21 puan, 13. sıra",
+        "10 Ocak · 19.00 · Manisa FK – Boluspor"
+      ],
+      "photo": {
+        "file": "photo-0.jpg",
+        "caption": "Manisa 19 Mayıs Stadyumu · 2013",
+        "credit": "Sabri76 / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Manisa_19_May%C4%B1s_Stadyumu.jpg",
+        "note": "Gerçek arşiv fotoğrafı; güncel olayın görüntüsü değildir. Yalnız orantılı yeniden boyutlandırıldı."
+      }
+    },
+    {
+      "category": "DÜNYA",
+      "block": "FUTBOL · PREMIER LEAGUE",
+      "title": "Premier League 18. hafta: 30 Aralık akşamı yedi maç programda",
+      "body": "TSİ 22.30'da Fulham–Arsenal ve Manchester United–Sunderland dahil beş maç; 23.15'te Aston Villa–Liverpool ile Ipswich Town–Chelsea oynanacak. 18. hafta tamamlanacak.",
+      "source": "Premier League (resmî fikstür)",
+      "url": "https://www.premierleague.com/en/matches/goals/2026-27",
+      "corroboration": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27",
+      "displayTitle": "18. hafta: yedi karşılaşma",
+      "facts": [
+        "22.30 · Fulham – Arsenal",
+        "23.15 · Aston Villa – Liverpool",
+        "Saatler TSİ"
+      ],
+      "photo": {
+        "file": "photo-1.jpg",
+        "caption": "Fulham–Everton · 10 Mayıs 2025",
+        "credit": "Timmy96 / Wikimedia Commons",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fulham_v_Everton_10052025_(9).jpg",
+        "note": "Gerçek arşiv fotoğrafı; güncel olayın görüntüsü değildir. Yalnız orantılı yeniden boyutlandırıldı."
+      }
+    },
+    {
+      "category": "DÜNYA",
+      "block": "BASKETBOL · NBA",
+      "title": "Atlanta Hawks 112–111 Chicago Bulls; Alexander-Walker 28 sayı attı",
+      "body": "29 Aralık maçında Nickeil Alexander-Walker son çeyrekte 17, toplamda 28 sayı üretti. Dyson Daniels 18 sayı ve 15 ribaundla oynadı. Atlanta 19. galibiyetini elde etti.",
+      "source": "NBA maç raporu (29.12.2026)",
+      "url": "https://www.nba.com/game/chi-vs-atl-0022600462",
+      "displayTitle": "Atlanta 112–111 Chicago",
+      "facts": [
+        "Alexander-Walker: 28 sayı",
+        "Dyson Daniels: 18 sayı, 15 ribaund"
+      ],
+      "photo": {
+        "file": "photo-2.jpg",
+        "caption": "Atlanta–Chicago · 1 Mart 2019",
+        "credit": "Bama in ATL / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:State_Farm_Arena_-_Bulls_VS_Hawks_NBA_Game.jpg",
+        "note": "Gerçek arşiv fotoğrafı; güncel olayın görüntüsü değildir. Yalnız orantılı yeniden boyutlandırıldı."
+      }
+    },
+    {
+      "category": "MANİSA",
+      "block": "VOLEYBOL · SULTANLAR LİGİ",
+      "title": "Manisa BBSK 2 Ocak saat 13.00'te Kuzeyboru deplasmanına çıkıyor",
+      "body": "Manisa Büyükşehir Belediye Spor, 2 Ocak Cumartesi 13.00'te Aksaray Spor Salonu'nda Kuzeyboru ile oynayacak. İsmail Yıldırım başhakem, Halid Cerit yardımcı hakem olacak.",
+      "source": "Türkiye Voleybol Federasyonu (30.12.2026)",
+      "url": "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53",
+      "displayTitle": "Manisa BBSK Aksaray deplasmanında",
+      "facts": [
+        "2 Ocak · 13.00",
+        "Kuzeyboru – Manisa BBSK",
+        "Aksaray Spor Salonu"
+      ],
+      "photo": {
+        "file": "photo-3.jpg",
+        "caption": "Fenerbahçe–Manisa BBSK · 4 Ekim 2026",
+        "credit": "Zafer Batık / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Manisa_BB_WV_TWVL_20261004_(4).JPG",
+        "note": "Gerçek arşiv fotoğrafı; güncel olayın görüntüsü değildir. Yalnız orantılı yeniden boyutlandırıldı."
+      }
+    }
+  ]
+}
