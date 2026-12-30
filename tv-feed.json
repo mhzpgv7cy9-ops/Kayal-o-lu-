@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "edition": "2026-12-31T00:24:00+03:00",
+  "edition": "2026-12-31T00:29:00+03:00",
   "status": "verified",
   "headlines": [
     {
@@ -18,23 +18,23 @@
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
     },
     {
-      "category": "İNGİLTERE • CANLI",
+      "category": "İNGİLTERE • MAÇ SONU",
       "title": "Coventry 1-3 Brentford",
-      "body": "93. dakika civarı: Jaidon Anthony 5, Jack Rudoni 27, Igor Thiago 45 (penaltı), Fabio Carvalho 87. Frank Onyeka 66’da ikinci sarıdan atıldı.",
+      "body": "Jaidon Anthony 5, Jack Rudoni 27, Igor Thiago 45 (penaltı), Fabio Carvalho 87’de gol attı. Frank Onyeka 66’da ikinci sarıdan atıldı.",
       "source": "Sportradar canlı maç verileri",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
     },
     {
-      "category": "İNGİLTERE • CANLI",
+      "category": "İNGİLTERE • MAÇ SONU",
       "title": "Newcastle 2-2 Nottingham Forest",
-      "body": "94. dakika civarı: Harvey Barnes 10 ve 20, Liam Delap 49, Morgan Gibbs-White 62. Dan Burn 90+3’te kırmızı kart gördü.",
+      "body": "Harvey Barnes 10 ve 20’de Newcastle’ı öne geçirdi. Liam Delap 49 ve Morgan Gibbs-White 62’de skoru eşitledi. Dan Burn 90+3’te kırmızı gördü.",
       "source": "Sportradar canlı maç verileri",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
     },
     {
       "category": "İNGİLTERE • CANLI",
-      "title": "Ipswich Town 0-2 Chelsea",
-      "body": "51. dakika civarı: Moisés Caicedo 37 ve 50’de iki gol kaydetti. İlk golde Malo Gusto, ikinci golde Morgan Rogers asist yaptı.",
+      "title": "Crystal Palace 0-2 Bournemouth",
+      "body": "95. dakika civarı: David Brooks 72’de, Justin Kluivert 90+2’de penaltıdan gol attı. Mücadele sürüyor.",
       "source": "Sportradar canlı maç verileri",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
     }
