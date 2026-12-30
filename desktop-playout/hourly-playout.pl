@@ -167,7 +167,7 @@ sub hourly_writer {
  }
 }
 sub hourly_stream_worker {
- my($ff,$progress,$target,$ca,$limit,$simulation)=@_;my $parts=hourly_archive_parts();my $font=hourly_font();my $native_text=$font&&hourly_has_drawtext($ff);
+ my($ff,$progress,$target,$ca,$limit,$simulation,$tls)=@_;my $parts=hourly_archive_parts();my $font=hourly_font();my $native_text=$font&&hourly_has_drawtext($ff);
  my $video_filter='scale=1280:720:force_original_aspect_ratio=decrease:force_divisible_by=2,pad=1280:720:(ow-iw)/2:(oh-ih)/2,setsar=1';
  $video_filter.=",drawbox=x=0:y=675:w=1280:h=45:color=0x9d132a:t=fill,drawtext=fontfile='$font':textfile=live-ticker.txt:reload=30:expansion=none:fontcolor=white:fontsize=23:y=686:x='w-mod(t*85,w+tw)'" if $native_text;
  hourly_write('live-ticker.txt',encode('UTF-8','ARŞİV  •  Kayalıoğluspor TV  •  Saatlik spor haberleri yükleniyor.')) unless -s 'live-ticker.txt';
@@ -177,7 +177,7 @@ sub hourly_stream_worker {
  push @args,'-f','mpegts','-i','pipe:0','-map','0:v:0','-map','0:a:0','-filter_threads','2','-vf',$video_filter,'-af','aresample=async=1:first_pts=0','-c:v','libx264','-preset','ultrafast','-threads','4','-pix_fmt','yuv420p','-r','30','-fps_mode','cfr','-b:v','1500k','-maxrate','1800k','-bufsize','3600k','-g','60','-keyint_min','60','-sc_threshold','0','-c:a','aac','-b:a','128k','-ar','48000','-ac','2';
  push @args,'-t',$limit if $limit;
  push @args,'-stats_period','5','-progress',$progress;
- if($simulation){push @args,'-y','-f','flv',$target}else{push @args,'-rw_timeout','15000000','-tls_verify','1','-ca_file',$ca,'-f','flv','-flvflags','no_duration_filesize',$target}
+ if($simulation){push @args,'-y','-f','flv',$target}else{die 'KS_DIAG_OPTIONS' unless ref($tls) eq 'ARRAY';push @args,@$tls,'-f','flv','-flvflags','no_duration_filesize',$target}
  my $s=eval{
   open my $pipe,'|-',@args or die 'encoder start';
   my $writer=fork();die 'writer failed' unless defined $writer;

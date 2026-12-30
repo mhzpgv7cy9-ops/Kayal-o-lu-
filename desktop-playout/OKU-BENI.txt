@@ -38,3 +38,5 @@ FFmpeg gerekirse https://github.com/eugeneware/ffmpeg-static/releases/tag/b6.1.1
 adresinden SHA-256 doğrulaması ile indirilir; FFmpeg'in kendi lisansı geçerlidir.
 
 Sürüm 3: FFmpeg yazı filtresi olmayan eski Mac'lerde de arşiv, logo ve ses çalışır. Hazır saatlik video bültenleri ve kısa belgeler kullanılır; hareketli ek altyazı görünmeyebilir. Arşivi yeniden hazırlarken doğrulanmış indirilen dosyalar kullanılır.
+
+Sürüm 4: Bağlantı başarısız olursa Durumu yenile düğmesine bas ve Bağlantı tanısı satırını kontrol et. Yalnızca sabit hata sınıfı kaydedilir; yayın anahtarı ve ham FFmpeg çıktısı kaydedilmez. Yeniden arşiv hazırlamak gerekmez; önceden hazırlanmış arşivi kullanır. Şifrelenmiş RTMPS bağlantısı ve sertifika kontrolü kalır. Doğrulanmış Intel FFmpeg sürümü güvenilir macOS sistem sertifikalarını kullanır.
