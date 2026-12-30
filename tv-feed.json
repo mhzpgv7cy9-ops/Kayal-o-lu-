@@ -40,9 +40,9 @@
     }
   ],
   "documentary": {
-    "title": "Spor arşivi: Uzayda Dünya Kupası (2014)",
+    "title": "Spor arşivi: Uzayda Dünya Kupası • Türkçe altyazılı",
     "seconds": 31,
-    "sha256": "96fa423774a36668da8243b4cbd2bd45bef499171896b12bca8efe4dbc6245cf",
+    "sha256": "858b2af43451c743a89eb4f7279b50c579374e2f19591113fa81cab249380d0b",
     "license": "Public Domain",
     "creator": "NASA Johnson / Wikimedia Commons",
     "sources": [
@@ -50,7 +50,10 @@
       "https://www.nasa.gov/image-article/astronauts-watch-world-cup-aboard-international-space-station/"
     ],
     "sourceSha256": "4f0bac5f24bd64f6da47d68534fbd0740c9a8fc082f210056d202b3d58762d94",
-    "notes": "11 Haziran 2014 tarihli NASA yapımı görüntüden orijinal İngilizce konuşmanın 30.8 saniyelik bölümü. Son logo jeneriği çıkarıldı, Türkçe başlık ve kaynak kredisi eklendi, konuşma ses seviyesi dengelendi."
+    "notes": "11 Haziran 2014 tarihli NASA yapımı görüntüden orijinal İngilizce konuşmanın 30.8 saniyelik bölümü. Son logo jeneriği çıkarıldı, Türkçe başlık ve kaynak kredisi eklendi, konuşma ses seviyesi dengelendi. NASA yüklemesinin İngilizce altyazısı Türkçeye çevrildi ve konuşma aralarına göre zamanlandı.",
+    "subtitleLanguage": "tr",
+    "spokenLanguage": "en",
+    "captionSource": "https://filmot.com/sidebyside/sLwW3pdXkFo/en/en/English/English/Astronauts%2Bto%2BWatch%2BWorld%2BCup%2BAboard%2BSpace%2BStation"
   },
   "programme": {
     "title": "04.00 • Türk ve dünya spor gündemi",
