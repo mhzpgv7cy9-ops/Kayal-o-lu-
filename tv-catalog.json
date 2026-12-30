@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T18:57:08.355Z",
+  "updatedAt": "2026-12-30T19:09:58.950Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -743,6 +743,21 @@
       "creator": "Kayalıoğluspor TV; hakları doğrulanmış tarihî spor arşivleri",
       "notes": "Gerçek tarihi spor arşivi veya açıkça belirtilmiş tarihî canlandırma, kaynak hakları doğrulanmış, özgün Türkçe anlatım ve yerel özgün ambiyans; tam çözümleme ve SHA doğrulandı.",
       "publishedAt": "2026-12-30T18:57:08.355Z"
+    },
+    {
+      "id": "ba6eda907ebffb80e01df821e0dd0f8b06ec1c14dde82bef313a47e0a5f09e75",
+      "sha256": "ba6eda907ebffb80e01df821e0dd0f8b06ec1c14dde82bef313a47e0a5f09e75",
+      "title": "Gece Bülteni • 30 Aralık 2026 | Profesyonel futbol",
+      "type": "programme",
+      "date": "2026-12-30",
+      "durationSeconds": 72,
+      "bytes": 1118905,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/80f0bfc88cdde94235eae65d0ef8086b1a181840/staging/night-20261230/gece-bulteni.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/80f0bfc88cdde94235eae65d0ef8086b1a181840/staging/night-20261230/sources.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "22.06 TSİ doğrulanmış sonuçlar; özgün yazılı grafikler, sessiz AAC; amatör branş yok.",
+      "publishedAt": "2026-12-30T19:09:58.950Z"
     }
   ],
   "retiredIds": [
