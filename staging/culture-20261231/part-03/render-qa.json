@@ -1,0 +1,353 @@
+{
+  "title": "Çizginin Canlanışı | 3/3: Bir Dinozorun Kişiliği",
+  "durationSeconds": 831,
+  "actualDuration": 831.0,
+  "frames": 24930,
+  "bytes": 72006166,
+  "sha256": "73a22304ed1a24e05adde5a8daa54f0f91b13638270db507a404e29c91910d67",
+  "source": {
+    "stem": "mccay",
+    "filename": "Gertie_the_Dinosaur.ogv",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Gertie_the_Dinosaur.ogv",
+    "page": "https://commons.wikimedia.org/wiki/File:Gertie_the_Dinosaur.ogv",
+    "sha256": "7707e62fd6f8b91dbecb00873c53fb8fc48f33a85edbd17b9f8c20732323a0b4",
+    "bytes": 213627956,
+    "sourceDuration": 831.397233,
+    "format": "Original archived video-only Theora; no audio or music downloaded.",
+    "rights": "Public-domain original film; credited author died in 1938, 1941 or 1934 respectively; source publication dates 1902, 1906 and 1914. Commons file identifies public-domain rights. For Gertie this source is the 1914 film in a silent archived print; Commons current file is expressly video-only.",
+    "facts": [
+      "https://www.loc.gov/item/2006640653/",
+      "https://www.loc.gov/loc/lcib/9906/animate.html",
+      "https://www.loc.gov/exhibits/cartoonamerica/cartoon-zip.html",
+      "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/"
+    ]
+  },
+  "audioPreservedFrom": "b88d9950367d731cc67b4e15af040829413ae72de5d06d98c6aa4d51d475c32a",
+  "extractedAudioInputSHA256": "33f6035811e9d2cd46c6c3920d6558d475bac327dbb0bc38d957bc70252036cb",
+  "audioPacketSHA256": "SHA256=f95bf47e8778ae4e2cdbbfe05fd884f356ca2dee323682652905911143b9dfc7",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "edits": "Clean archive footage only, removed all added titles/borders/logo and all visually verified full-frame source intertitle cards. Replaced card frames only with nearby actual frame or recorded motion from same source, gentle 6-frame crossfade; no events fabricated. Intact original 4:3 center with low contrast blurred fill from same image, no distortion. Original source-embedded scene labels retained. Exact existing Turkish narration and original ambience AAC packets copied without re-encoding; outside TV graphics untouched.",
+  "cardReview": {
+    "stem": "mccay",
+    "duration": 831,
+    "review": "Whole-film sequential 1fps and 2-second contact sheets visually identified 34 white-bordered original full-frame intertitles. 30fps sequential border classifier detected precisely same 34 intervals, with three-frame transition margin; initial title extends to zero. Genuine dark museum scenes retained; labels embedded in actual museum shot are not full-frame intercards. Source frame/motion anchors are from same adjacent scene and checked outside all card ranges. All 102 exact boundary/anchor frames were sequentially captured and visually audited; no full-frame title content outside retained card ranges or on chosen replacement anchors. The original skeleton photograph at about 97–113 seconds contains a source-embedded explanatory caption in an image, not a separate full-frame card, so preserved under the owner instruction to remove full-frame intertitles only while retaining authentic scene content.",
+    "cards": [
+      {
+        "a": 0,
+        "b": 398,
+        "candidateStart": 5,
+        "candidateEnd": 395,
+        "mode": "motion",
+        "sourceA": 420,
+        "sourceB": 818,
+        "reason": "Adjacent genuine moving same-scene excerpt, repeated only to replace original long static title card duration; no new event."
+      },
+      {
+        "a": 1162,
+        "b": 1737,
+        "candidateStart": 1165,
+        "candidateEnd": 1734,
+        "mode": "motion",
+        "sourceA": 564,
+        "sourceB": 1139,
+        "reason": "Adjacent genuine moving same-scene excerpt, repeated only to replace original long static title card duration; no new event."
+      },
+      {
+        "a": 2402,
+        "b": 2539,
+        "candidateStart": 2405,
+        "candidateEnd": 2536,
+        "mode": "hold",
+        "sourceFrame": 2396,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 2788,
+        "b": 2916,
+        "candidateStart": 2791,
+        "candidateEnd": 2913,
+        "mode": "hold",
+        "sourceFrame": 2782,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 4320,
+        "b": 4850,
+        "candidateStart": 4323,
+        "candidateEnd": 4847,
+        "mode": "motion",
+        "sourceA": 4872,
+        "sourceB": 5402,
+        "reason": "Adjacent genuine moving same-scene excerpt, repeated only to replace original long static title card duration; no new event."
+      },
+      {
+        "a": 5547,
+        "b": 5669,
+        "candidateStart": 5550,
+        "candidateEnd": 5666,
+        "mode": "hold",
+        "sourceFrame": 5688,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 5900,
+        "b": 6056,
+        "candidateStart": 5903,
+        "candidateEnd": 6053,
+        "mode": "hold",
+        "sourceFrame": 5894,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 6314,
+        "b": 6604,
+        "candidateStart": 6317,
+        "candidateEnd": 6601,
+        "mode": "hold",
+        "sourceFrame": 6300,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 6812,
+        "b": 6975,
+        "candidateStart": 6815,
+        "candidateEnd": 6972,
+        "mode": "hold",
+        "sourceFrame": 6806,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 9013,
+        "b": 9141,
+        "candidateStart": 9016,
+        "candidateEnd": 9138,
+        "mode": "hold",
+        "sourceFrame": 9156,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 9606,
+        "b": 10166,
+        "candidateStart": 9609,
+        "candidateEnd": 10163,
+        "mode": "motion",
+        "sourceA": 10182,
+        "sourceB": 10742,
+        "reason": "Adjacent genuine moving same-scene excerpt, repeated only to replace original long static title card duration; no new event."
+      },
+      {
+        "a": 11476,
+        "b": 11682,
+        "candidateStart": 11479,
+        "candidateEnd": 11679,
+        "mode": "hold",
+        "sourceFrame": 11470,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 12320,
+        "b": 12617,
+        "candidateStart": 12323,
+        "candidateEnd": 12614,
+        "mode": "motion",
+        "sourceA": 12009,
+        "sourceB": 12306,
+        "reason": "Adjacent genuine moving same-scene excerpt, repeated only to replace original long static title card duration; no new event."
+      },
+      {
+        "a": 12790,
+        "b": 12997,
+        "candidateStart": 12793,
+        "candidateEnd": 12994,
+        "mode": "hold",
+        "sourceFrame": 12784,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 14036,
+        "b": 14109,
+        "candidateStart": 14039,
+        "candidateEnd": 14106,
+        "mode": "hold",
+        "sourceFrame": 14030,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 14186,
+        "b": 14320,
+        "candidateStart": 14189,
+        "candidateEnd": 14317,
+        "mode": "hold",
+        "sourceFrame": 14180,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 14670,
+        "b": 14807,
+        "candidateStart": 14673,
+        "candidateEnd": 14804,
+        "mode": "hold",
+        "sourceFrame": 14664,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 15175,
+        "b": 15311,
+        "candidateStart": 15178,
+        "candidateEnd": 15308,
+        "mode": "hold",
+        "sourceFrame": 15169,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 15655,
+        "b": 15829,
+        "candidateStart": 15658,
+        "candidateEnd": 15826,
+        "mode": "hold",
+        "sourceFrame": 15649,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 16235,
+        "b": 16372,
+        "candidateStart": 16238,
+        "candidateEnd": 16369,
+        "mode": "hold",
+        "sourceFrame": 16229,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 16530,
+        "b": 16666,
+        "candidateStart": 16533,
+        "candidateEnd": 16663,
+        "mode": "hold",
+        "sourceFrame": 16524,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 16930,
+        "b": 17062,
+        "candidateStart": 16933,
+        "candidateEnd": 17059,
+        "mode": "hold",
+        "sourceFrame": 16924,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 18100,
+        "b": 18232,
+        "candidateStart": 18103,
+        "candidateEnd": 18229,
+        "mode": "hold",
+        "sourceFrame": 18094,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 18894,
+        "b": 19055,
+        "candidateStart": 18897,
+        "candidateEnd": 19052,
+        "mode": "hold",
+        "sourceFrame": 18888,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 21253,
+        "b": 21464,
+        "candidateStart": 21256,
+        "candidateEnd": 21461,
+        "mode": "hold",
+        "sourceFrame": 21247,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 21520,
+        "b": 21587,
+        "candidateStart": 21523,
+        "candidateEnd": 21584,
+        "mode": "hold",
+        "sourceFrame": 21514,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 21673,
+        "b": 21939,
+        "candidateStart": 21676,
+        "candidateEnd": 21936,
+        "mode": "hold",
+        "sourceFrame": 21654,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 22021,
+        "b": 22198,
+        "candidateStart": 22024,
+        "candidateEnd": 22195,
+        "mode": "hold",
+        "sourceFrame": 22015,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 22302,
+        "b": 22441,
+        "candidateStart": 22305,
+        "candidateEnd": 22438,
+        "mode": "hold",
+        "sourceFrame": 22296,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 22547,
+        "b": 22745,
+        "candidateStart": 22550,
+        "candidateEnd": 22742,
+        "mode": "hold",
+        "sourceFrame": 22541,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 23404,
+        "b": 23672,
+        "candidateStart": 23407,
+        "candidateEnd": 23669,
+        "mode": "motion",
+        "sourceA": 23115,
+        "sourceB": 23383,
+        "reason": "Adjacent genuine moving same-scene excerpt, repeated only to replace original long static title card duration; no new event."
+      },
+      {
+        "a": 24017,
+        "b": 24079,
+        "candidateStart": 24020,
+        "candidateEnd": 24076,
+        "mode": "hold",
+        "sourceFrame": 24096,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 24322,
+        "b": 24451,
+        "candidateStart": 24325,
+        "candidateEnd": 24448,
+        "mode": "hold",
+        "sourceFrame": 24316,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      },
+      {
+        "a": 24619,
+        "b": 24726,
+        "candidateStart": 24622,
+        "candidateEnd": 24723,
+        "mode": "hold",
+        "sourceFrame": 24613,
+        "reason": "Nearest verified actual source image; original static text card removed, visual pause retained."
+      }
+    ],
+    "boundaryAuditFrames": 102,
+    "boundaryAuditPassed": true
+  },
+  "path": "/home/runner/work/_temp/culture/nocards/culture-final-part-03.mp4"
+}
