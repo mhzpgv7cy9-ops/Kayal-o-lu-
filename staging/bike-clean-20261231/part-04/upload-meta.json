@@ -1,0 +1,49 @@
+{
+  "bytes": 45749134,
+  "sha256": "fbb3bce633076677d744a555bc44b409d9839f6f63211e590ae34616477ac4a3",
+  "durationSeconds": 273,
+  "actualDuration": 273.0,
+  "frames": 8190,
+  "chunks": [
+    {
+      "name": "chunk-00.bin",
+      "bytes": 6240000,
+      "gitBlobSha": "3f744084351449ead82966327aee1a77cded6e02"
+    },
+    {
+      "name": "chunk-01.bin",
+      "bytes": 6240000,
+      "gitBlobSha": "3e66a79c7a72d7a31cad3b60086f51e20e3b0d98"
+    },
+    {
+      "name": "chunk-02.bin",
+      "bytes": 6240000,
+      "gitBlobSha": "fb208bfea2a85c4aebcfe833b671764f282e8aed"
+    },
+    {
+      "name": "chunk-03.bin",
+      "bytes": 6240000,
+      "gitBlobSha": "bb7f124f7ec5b52f81461e06827a4b698d05df13"
+    },
+    {
+      "name": "chunk-04.bin",
+      "bytes": 6240000,
+      "gitBlobSha": "c50714e3dd841cc285867bddeea7fbe796b9f70d"
+    },
+    {
+      "name": "chunk-05.bin",
+      "bytes": 6240000,
+      "gitBlobSha": "d9ac0fdf783fa8762b14e0fc4cfbbe8fa0679bac"
+    },
+    {
+      "name": "chunk-06.bin",
+      "bytes": 6240000,
+      "gitBlobSha": "c37319ae3db0c4e2807914b9a4761f05426b507b"
+    },
+    {
+      "name": "chunk-07.bin",
+      "bytes": 2069134,
+      "gitBlobSha": "1a74a2878b49e7ed7ba7e804eb6a3227c170960e"
+    }
+  ]
+}
