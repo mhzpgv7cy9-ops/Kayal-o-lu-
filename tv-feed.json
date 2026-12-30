@@ -1,35 +1,39 @@
 {
   "version": 1,
-  "edition": "2026-12-30T02:00:00+03:00",
-  "status": "verified",
+  "edition": "2026-12-30T03:00:00+03:00",
+  "status": "no-new",
   "headlines": [
     {
       "category": "DÜNYA",
-      "title": "Dubai Dünya Spor Zirvesi sona erdi",
-      "body": "Zirve 29 Aralık'ta tamamlandı. Futbol oturumunda İlkay Gündoğan ve eski hakem Pierluigi Collina, oyunun geleceğine ilişkin görüşlerini paylaştı.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/spor/dunya-spor-zirvesi-sona-erdi/4174883"
+      "title": "FIFA Kadınlar Şampiyonlar Kupası",
+      "body": "FIFA, Miami'de 2027 yılında yapılacak Kadınlar Şampiyonlar Kupası final aşamasının hakem kadrosunu 23 Aralık'ta duyurdu. Yeni gelişmeler takip ediliyor.",
+      "source": "FIFA",
+      "url": "https://inside.fifa.com/all-stories"
     },
     {
       "category": "TÜRKİYE",
-      "title": "Süper Lig 17. hafta takvimi değişti",
-      "body": "TFF, 12, 13 ve 14 Ocak'ta oynanacak Türkiye Kupası son 16 turu eşleşmeleri nedeniyle Süper Lig'in 17. hafta programını güncelledi.",
-      "source": "TFF",
-      "url": "https://www.tff.org/default.aspx?ftxtID=52264&pageID=201"
+      "title": "Süper Kupa: İzmir'de yarı final",
+      "body": "Trabzonspor ile Fenerbahçe, beş Ocak Salı günü İzmir'de saat yirmi otuzda karşılaşacak. TFF, karşılaşmanın biletlerinin satışa sunulduğunu duyurmuştu.",
+      "source": "TFF • 25 Aralık",
+      "url": "https://www.tff.org/default.aspx?ftxtID=52254&pageID=267"
     },
     {
       "category": "MANİSA",
-      "title": "Akhisar grubunda Kayalıoğluspor üçüncü",
-      "body": "Manisa ASKF'nin son yayımlanan tablosunda Akhisar 1922 22, Karakurt 19, Kayalıoğluspor 18 puanda. Yeni haftalık maç bülteni takip ediliyor.",
+      "title": "Manisa amatör futbolundan sonuç arşivi",
+      "body": "On beş Aralık'taki karşılaşmada Ege Spor ile Turgutlu 1984 Spor iki iki berabere kaldı. Manisa ASKF'nin sonuç tablosu 28 Aralık'ta güncellendi.",
       "source": "Manisa ASKF",
-      "url": "https://manisaaskf.com.tr/puan-durumlari?group=0&league=4&season=1"
+      "url": "https://manisaaskf.com.tr/fikstur?group=1&league=1&season=1&week=7"
     },
     {
       "category": "SPOR",
-      "title": "Türk okçuluğu sezonu 84 madalyayla bitirdi",
-      "body": "Federasyon başkanının açıklamasına göre milli okçular 2026 uluslararası yarışmalarında 33 altın, 29 gümüş ve 22 bronz madalya kazandı.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/spor/turk-okculugunda-basari-citasi-2026da-yukseldi/4174275"
+      "title": "Futbolun kuralları: maç topu",
+      "body": "Futbol topunun çevresi altmış sekiz ile yetmiş santimetre arasındadır. Maç başındaki ağırlığı ise dört yüz on ile dört yüz elli gram arasında olmalıdır.",
+      "source": "IFAB • Oyun kuralı 2",
+      "url": "https://www.theifab.com/laws/latest/the-ball/",
+      "original": {
+        "lang": "en_GB",
+        "text": "All balls must be spherical."
+      }
     }
   ],
   "documentary": {
@@ -43,5 +47,22 @@
       "https://commons.wikimedia.org/wiki/File:Buluuli_team.webm"
     ],
     "notes": "Orijinal ses kaldırıldı; özgün Türkçe başlıklar ve görünür kaynak kredisi eklendi."
+  },
+  "programme": {
+    "title": "03.00 • Spor gündemi ve futbolun kuralları",
+    "seconds": 46,
+    "sha256": "2fe1fb11d2f04afe03152e8d99c4d68325446dc4fa8792a56db74df4186221d0",
+    "license": "CC0-1.0",
+    "creator": "Kayalıoğluspor TV; CC0 arşiv: Samson Ssemakadde",
+    "sources": [
+      "https://inside.fifa.com/all-stories",
+      "https://www.tff.org/default.aspx?ftxtID=52254&pageID=267",
+      "https://manisaaskf.com.tr/fikstur?group=1&league=1&season=1&week=7",
+      "https://www.theifab.com/laws/latest/the-ball/",
+      "https://commons.wikimedia.org/wiki/File:Butambala_football_team_players_training.webm",
+      "https://commons.wikimedia.org/wiki/File:Buluuli_team.webm",
+      "https://huggingface.co/canberkkkkkk/ema-lightning"
+    ],
+    "notes": "CC0 ibaresi arşiv görüntüsüne aittir. Özgün haber grafikleri, lisanslı arşiv görüntüsü, Apache-2.0 EMA Lightning sentetik Türkçe spiker; orijinal arşiv sesi kaldırıldı."
   }
 }
