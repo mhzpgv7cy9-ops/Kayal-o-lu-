@@ -1,8 +1,36 @@
 {
   "version": 1,
-  "edition": "2026-12-30T22:19:37+03:00",
+  "edition": "2026-12-30T23:06:42+03:00",
   "status": "verified",
   "headlines": [
+    {
+      "category": "İNGİLTERE • 23.06 TSİ",
+      "title": "Newcastle, Nottingham Forest karşısında 2-0 önde",
+      "body": "İlk yarının 36. dakikası civarında Newcastle 2-0 önde. Harvey Barnes 10. ve 20. dakikalarda iki gol kaydetti. Bu ara skordur.",
+      "source": "Sportradar canlı skor ve maç istatistikleri",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
+    },
+    {
+      "category": "İNGİLTERE • 23.06 TSİ",
+      "title": "Manchester United 1-0 Sunderland",
+      "body": "Old Trafford'da Marcus Rashford 2. dakikada ağları buldu. 36. dakika civarında United 1-0 önde; karşılaşma sürüyor.",
+      "source": "Sportradar canlı skor ve maç istatistikleri",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
+    },
+    {
+      "category": "İNGİLTERE • 23.06 TSİ",
+      "title": "Fulham 1-1 Arsenal",
+      "body": "Calvin Bassey 12. dakikada, Piero Hincapié 20. dakikada gol attı. 36. dakika civarında Londra derbisinde eşitlik var.",
+      "source": "Sportradar canlı skor ve maç istatistikleri",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
+    },
+    {
+      "category": "İNGİLTERE • 23.06 TSİ",
+      "title": "Coventry 1-1 Brentford; Palace 0-0 Bournemouth",
+      "body": "Coventry'de Jaidon Anthony 5. dakikada, Jack Rudoni 27. dakikada gol buldu. Crystal Palace-Bournemouth mücadelesi yaklaşık 36. dakikada golsüz sürüyor.",
+      "source": "Sportradar canlı skor ve maç istatistikleri",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
+    },
     {
       "category": "SON DAKİKA • SATRANÇ",
       "title": "Ediz Gürel dünya ikincisi oldu",
@@ -121,13 +149,6 @@
       "body": "Los Angeles Lakers, bu sabah Houston Rockets'ı 131-113 mağlup etti. Alperen Şengün karşılaşmada 28 sayı, 8 ribaund ve 6 asist; Luka Doncic ise 40 sayı ve 10 asist kaydetti.",
       "source": "Habertürk / NBA",
       "url": "https://www.haberturk.com/spor/alperen-sengun-un-28-sayisi-houston-rockets-a-galibiyeti-getiremedi-3938871"
-    },
-    {
-      "category": "İNGİLTERE FUTBOL",
-      "title": "Arsenal yılın son maçında zirvedeki farkı açmak istiyor",
-      "body": "Manchester City'nin puan kaybının ardından lider Arsenal bu akşam 22.30'da Fulham'a konuk olacak. Manchester United aynı saatte Sunderland'i ağırlayacak; Aston Villa-Liverpool saat 23.15'te.",
-      "source": "Sporx",
-      "url": "https://www.sporx.com/premier-lig-de-yilin-son-gecesi-muthis-maclar-var-SXHBQ1189326SXQ"
     }
   ],
   "documentary": {
