@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T06:14:54.810Z",
+  "updatedAt": "2026-12-30T07:01:46.074Z",
   "items": [
     {
       "id": "db9d2bad382b528c27ada519521332492426d1400c58a0af4361cdd2e06fce8c",
@@ -546,6 +546,20 @@
       "license": "Club-owned",
       "notes": "Özgün Türkçe spiker metni ve grafikler. Kaynaklar resmi. Kulüp TV markası korunur. Haber metni: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/a3630445debf3e5c975fbb158d324b285598feee/staging/news-20261230-0900-script.txt",
       "publishedAt": "2026-12-30T06:14:54.810Z"
+    },
+    {
+      "id": "15000328082ef900f87538d28044fb0a08e3d7b9915a8f90d8b144e75b2837f6",
+      "title": "10.00 • Spor Gündemi",
+      "type": "programme",
+      "date": "2026-12-30",
+      "durationSeconds": 94,
+      "bytes": 8957029,
+      "sha256": "15000328082ef900f87538d28044fb0a08e3d7b9915a8f90d8b144e75b2837f6",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7505eccb1ebdcb4a361bb75d9bf9e878ad07588c/staging/news-20261230-1000.mp4",
+      "source": "https://www.tbf.org.tr/res/Dosya/Hakem%20G%C3%B6revlendirme%20B%C3%BClteni%202627-16.pdf; https://tbf.org.tr/manisa/; https://tvf.org.tr/icerik/birinci-ve-ucuncu-kademe-antrenor-uygulama-egitim-kurslari-sakaryada-yapildi; https://www.nba.com/game/mia-vs-dal-0022600465",
+      "license": "Club-owned",
+      "notes": "Özgün Türkçe spiker metni ve grafikler. Kaynaklar resmi. Kulüp TV markası korunur. Haber metni: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7505eccb1ebdcb4a361bb75d9bf9e878ad07588c/staging/news-20261230-1000-script.txt",
+      "publishedAt": "2026-12-30T07:01:46.074Z"
     }
   ]
 }
