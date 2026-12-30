@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T15:51:00+03:00",
+  "updatedAt": "2026-12-30T15:55:00+03:00",
   "items": [
     {
       "id": "db9d2bad382b528c27ada519521332492426d1400c58a0af4361cdd2e06fce8c",
@@ -678,6 +678,36 @@
       "creator": "Alexandre Promio (1868–1926); Société Lumière",
       "notes": "Original 1896–1897 cinematograph footage (not any later soundtrack). All downloaded archival audio discarded. Wikimedia Commons lists these exact archival files as public domain; Turkish narration is newly generated, not original historical audio. Footage proportionally scaled, no intentional cropping, mild denoise for encoding. Yeni özgün hafif fon ve yapay Türkçe anlatım. Film kaynakları, tarih, yaratıcı ve kamu malı lisansı ekranda. Metin: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e4e9091e5ad0c146a7063f659570b9620cc289b0/staging/culture-cinema-1896-1897-script.txt; metadata https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e4e9091e5ad0c146a7063f659570b9620cc289b0/staging/culture-cinema-1896-1897.json",
       "publishedAt": "2026-12-30T15:51:00+03:00"
+    },
+    {
+      "id": "7a3444f489316872696bb2abec7c7918e52cbcba4eb131396130d44c064c3a30",
+      "sha256": "7a3444f489316872696bb2abec7c7918e52cbcba4eb131396130d44c064c3a30",
+      "title": "Kültür ve Sanat | Manisa’nın yaşayan mirası: Mesir",
+      "type": "archive",
+      "date": "2026-12-30",
+      "durationSeconds": 182,
+      "bytes": 6730182,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/92081ea030d835ec840bc1e5f72ebff1f0a13b1c/staging/culture-mesir.mp4",
+      "source": "https://manisa.ktb.gov.tr/TR-152049/mesir-macunu-mesir-festivali-ve-sifahane.html; https://manisa.ktb.gov.tr/TR-73025/sultan-camii-ve-kulliyesi-manisa-merkez.html; https://ich.unesco.org/en/RL/mesir-macunu-festival-00642; https://ich.unesco.org/en/decisions/7.COM/11.32; https://commons.wikimedia.org/wiki/File:Manisa_Sultan_Camii_entrance_at_%C3%87ar%C5%9F%C4%B1_boulevard_6050.jpg; https://creativecommons.org/licenses/by-sa/4.0/; https://commons.wikimedia.org/wiki/File:Manisa_-_mesir_macunu_monument_6000.jpg; https://creativecommons.org/licenses/by-sa/4.0/; https://commons.wikimedia.org/wiki/File:Manisa_Mesir_Macunu.jpg; https://creativecommons.org/licenses/by-sa/4.0/; https://commons.wikimedia.org/wiki/File:Mesir_Macunu_Festivali_2010_Manisa_Turkey.JPG; https://creativecommons.org/licenses/by/3.0/; https://commons.wikimedia.org/wiki/File:Manisa_Sultan_Cami_interior_6043.jpg; https://creativecommons.org/licenses/by-sa/4.0/; https://commons.wikimedia.org/wiki/File:Manisa_Sultan_Camii_daru%C5%9Fs%C4%B1fa_or_hospital_6012.jpg; https://creativecommons.org/licenses/by-sa/4.0/",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV (derleme); ayrı fotoğraf yaratıcıları",
+      "notes": "Her gerçek fotoğrafın ayrı CC BY-SA 4.0 veya CC BY 3.0 lisansı korunur; yalnız orantılı boyutlandırma, yeniden kodlama. Özgün Türkçe EMA kadın sentetik ses, tıbbi tedavi iddiası yok. Sultan Camii’nin Çarşı Bulvarı girişi · 20 Mart 2007: Dosseman / Wikimedia Commons CC BY-SA 4.0; Mesir geleneğine adanmış anıt · 20 Mart 2007: Dosseman / Wikimedia Commons CC BY-SA 4.0; Mesir macunu ürün örneği · 8 Ocak 2020: Antti Kivivalli / Wikimedia Commons CC BY-SA 4.0; Mesir Festivali · arşiv kolajı (kesin tarih belirtilmemiştir): RKTanitim (rktanitim.com) / Wikimedia Commons CC BY 3.0; Sultan Camii’nin iç mekânı · 20 Mart 2007: Dosseman / Wikimedia Commons CC BY-SA 4.0; Sultan Külliyesi darüşşifa yapısı · 20 Mart 2007: Dosseman / Wikimedia Commons CC BY-SA 4.0. Metin: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/92081ea030d835ec840bc1e5f72ebff1f0a13b1c/staging/culture-mesir-script.txt; fotoğraf atıfları: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/92081ea030d835ec840bc1e5f72ebff1f0a13b1c/staging/culture-mesir.json",
+      "publishedAt": "2026-12-30T15:55:00+03:00"
+    },
+    {
+      "id": "eddd78659f613e78fa2d89f49cc4c96eb932c17216d2c3cb065188a807c12def",
+      "sha256": "eddd78659f613e78fa2d89f49cc4c96eb932c17216d2c3cb065188a807c12def",
+      "title": "Kayalıoğluspor Özel | Dört gollü galibiyetten yeni yıla",
+      "type": "archive",
+      "date": "2026-12-30",
+      "durationSeconds": 164,
+      "bytes": 10483010,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/92081ea030d835ec840bc1e5f72ebff1f0a13b1c/staging/kayaliogluspor-ozel-20261230.mp4",
+      "source": "https://www.youtube.com/watch?v=fyFSvqkbQ6o; https://www.akhisardahaber.com/spor/kayaliogluspor-golmarmaraspora-fark-yapti/760; https://www.akhisardahaber.com/spor/kayalioglu-lideri-deplasmanda-yendi-akhisari-zirveye-tasidi/571; https://www.amatorfutbol7.com/lig/11648/manisa-1a-akhisar?hafta=7; https://somadaspor.com/turgutalp-genclikspor-kayaliogluspora-1-0-maglup-oldu-158204.html; https://manisaaskf.com.tr/puan-durumlari?group=28&league=4&season=1; https://amatorskor.com.tr/takim/manisa-kayalioglu",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Kullanıcı tarafından yetkilendirilmiş Kayalıoğluspor TV 19 Aralık Gölmarmara maç videosu; yeni kesitler, lig tablosu ve özgün Türkçe anlatım. Orijinal ses kaldırıldı. Deniz Kerem Kaçar değerlendirmesi kullanıcı tarafından 25 Aralık sağlanan görüşme özetine dayanır. Metin: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/92081ea030d835ec840bc1e5f72ebff1f0a13b1c/staging/kayaliogluspor-ozel-20261230-script.txt; dosya kaynakları: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/92081ea030d835ec840bc1e5f72ebff1f0a13b1c/staging/kayaliogluspor-ozel-20261230.json",
+      "publishedAt": "2026-12-30T15:55:00+03:00"
     }
   ],
   "retiredIds": [
