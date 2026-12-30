@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T17:20:39Z",
+  "updatedAt": "2026-12-30T17:21:10Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -593,6 +593,21 @@
       "creator": "Kayalıoğluspor TV özgün derleme; fotoğraf lisansları haklar dosyasında",
       "notes": "Yeni özgün Manisa kültür belgeseli; doğal Münevver Şimşek V4 sunumu, 12 gerçek lisanslı arşiv görseli, aynı Türkçe kadın sesi, UNESCO 2025 ve arkeoloji kaynakları, ekran tarihleri rakamla. Tam 7 dakika 26 saniye; haber değil.",
       "publishedAt": "2026-12-30T17:20:39Z"
+    },
+    {
+      "id": "65bc122a997ee2693f0369d1c5b712e5c37441c63749c5fe278f5c4245de3954",
+      "sha256": "65bc122a997ee2693f0369d1c5b712e5c37441c63749c5fe278f5c4245de3954",
+      "title": "21.00 • Manisa Hava Durumu | 17 İlçe",
+      "type": "programme",
+      "date": "2026-12-30",
+      "durationSeconds": 49,
+      "bytes": 2842659,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d0914c93906df6d6232bfb68a943ce3551d78d90/staging/weather-20261230-2100/weather.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d0914c93906df6d6232bfb68a943ce3551d78d90/staging/weather-20261230-2100/weather-data.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV, NOAA GFS açık tahmin verisi",
+      "notes": "17 ilçelik 21.00 TSİ model tahmini, sesli ve rakamsal grafik; haber bülteninden bağımsız kısa bilgi programı.",
+      "publishedAt": "2026-12-30T17:21:10Z"
     }
   ],
   "retiredIds": [
