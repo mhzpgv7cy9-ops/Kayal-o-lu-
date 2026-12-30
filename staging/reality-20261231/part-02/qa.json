@@ -1,0 +1,131 @@
+{
+  "title": "Sahada Yer Açmak — Bölüm 2",
+  "duration_s": 493.866667,
+  "bytes": 84775750,
+  "sha256": "90a0922d698532ec904f010ec8a6f8ac816b4250c8464f9e9e94dc985fa076fe",
+  "chapters": [
+    {
+      "chapter": "06-pickleball",
+      "offset_s": 0.0,
+      "frames": 2284,
+      "duration_s": 76.13333333333334,
+      "paragraphs": [
+        "pickleball_01",
+        "pickleball_02"
+      ],
+      "original_voice_seconds": [
+        36.76,
+        39.04
+      ],
+      "atempo": 1.0
+    },
+    {
+      "chapter": "07-powerlift",
+      "offset_s": 76.13333333333334,
+      "frames": 2298,
+      "duration_s": 76.6,
+      "paragraphs": [
+        "powerlift_01",
+        "powerlift_02"
+      ],
+      "original_voice_seconds": [
+        37.24,
+        39.04
+      ],
+      "atempo": 1.0
+    },
+    {
+      "chapter": "08-volley",
+      "offset_s": 152.73333333333335,
+      "frames": 3289,
+      "duration_s": 109.63333333333334,
+      "paragraphs": [
+        "volley_01",
+        "volley_02",
+        "volley_03"
+      ],
+      "original_voice_seconds": [
+        36.44,
+        36.96,
+        35.75
+      ],
+      "atempo": 1.0
+    },
+    {
+      "chapter": "09-swim",
+      "offset_s": 262.3666666666667,
+      "frames": 1090,
+      "duration_s": 36.333333333333336,
+      "paragraphs": [
+        "swim_01"
+      ],
+      "original_voice_seconds": [
+        36.16
+      ],
+      "atempo": 1.0
+    },
+    {
+      "chapter": "10-basketball",
+      "offset_s": 298.7,
+      "frames": 3447,
+      "duration_s": 114.9,
+      "paragraphs": [
+        "basketball_close_01",
+        "basketball_close_02",
+        "basketball_close_03"
+      ],
+      "original_voice_seconds": [
+        36.84,
+        35.88,
+        41.69
+      ],
+      "atempo": 1.0
+    },
+    {
+      "chapter": "11-basketball",
+      "offset_s": 413.6,
+      "frames": 2408,
+      "duration_s": 80.26666666666667,
+      "paragraphs": [
+        "basketball_close_04",
+        "basketball_close_05"
+      ],
+      "original_voice_seconds": [
+        38.29,
+        41.64
+      ],
+      "atempo": 1.0
+    }
+  ],
+  "streams": [
+    {
+      "codec_type": "video",
+      "codec_name": "h264",
+      "profile": "Constrained Baseline",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "nb_frames": "14816",
+      "sample_rate": null,
+      "channels": null,
+      "duration": "493.866667",
+      "bit_rate": "1242256"
+    },
+    {
+      "codec_type": "audio",
+      "codec_name": "aac",
+      "profile": "LC",
+      "width": null,
+      "height": null,
+      "pix_fmt": null,
+      "r_frame_rate": "0/0",
+      "nb_frames": "23150",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "493.866000",
+      "bit_rate": "124052"
+    }
+  ],
+  "full_decode": "PASS"
+}
