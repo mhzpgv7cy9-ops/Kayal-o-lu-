@@ -1,3 +1,4 @@
+import {createTvRemoteService,TV_REMOTE_ACTIONS,TvRemoteError} from '../lib/cast-tv-remote.js';
 import {createCastRoomService,CastRoomError} from '../lib/cast-room.js';
 import {CAST_PEER_ACTIONS,createCastPeerService} from '../lib/cast-peer.js';
 import {createCastTurnService} from '../lib/cast-turn.js';
@@ -23,6 +24,7 @@ async function redis(...cmd){
  const j=await res.json();if(j.error)throw Error('Storage unavailable');return j.result
 }
 const castRooms=createCastRoomService({redis});
+const tvRemote=createTvRemoteService({redis});
 const castPeers=createCastPeerService({redis});
 const castTurn=createCastTurnService({authorize:(owner,body)=>castRooms.authorizeRelay(owner,body),redis});
 const cookie=req=>(req.headers.cookie||'').match(/(?:^|;\s*)ks_session=([a-f0-9]{64})(?:;|$)/)?.[1];
@@ -86,6 +88,7 @@ export default async function handler(req,res){
    const t=randomBytes(32).toString('hex');await redis('SET',tokenKey(t),'1','EX',28800);await redis('DEL',rate);setCookie(res,t,28800);return send(200,{authenticated:true})
   }
   const t=cookie(req);if(!t||!await redis('GET',tokenKey(t)))return send(401,{error:'Oturum açmalısın.'});
+  if(TV_REMOTE_ACTIONS.includes(action)){res.setHeader('Cache-Control','private, no-store');return send(200,await tvRemote(hash(t),action,req.body));}
   if(action==='castSponsorArchiveList'){
    return send(200,{rows:sponsorArchiveRows(await redis('HVALS',CAST_ARCHIVE_KEY)),hidden:(await redis('SMEMBERS',CAST_ARCHIVE_HIDDEN))||[]});
   }
@@ -185,5 +188,5 @@ export default async function handler(req,res){
    return send(200,{data:next})
   }
   return send(404,{error:'İşlem bulunamadı.'})
- }catch(e){if(e instanceof CastRoomError)return send(e.status,{error:e.message});res.setHeader('Cache-Control','no-store');return send(503,{error:'Sunucuya ulaşılamadı. Daha sonra tekrar dene.'})}
+ }catch(e){if(e instanceof CastRoomError||e instanceof TvRemoteError)return send(e.status,{error:e.message});res.setHeader('Cache-Control','no-store');return send(503,{error:'Sunucuya ulaşılamadı. Daha sonra tekrar dene.'})}
 }
