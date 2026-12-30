@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T17:21:10Z",
+  "updatedAt": "2026-12-30T17:29:16Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -608,6 +608,21 @@
       "creator": "Kayalıoğluspor TV, NOAA GFS açık tahmin verisi",
       "notes": "17 ilçelik 21.00 TSİ model tahmini, sesli ve rakamsal grafik; haber bülteninden bağımsız kısa bilgi programı.",
       "publishedAt": "2026-12-30T17:21:10Z"
+    },
+    {
+      "id": "6ee4b16e5f4c613cfd3a7aab5021025583d28ab2bbff59ab97e5cbbacd8285f4",
+      "sha256": "6ee4b16e5f4c613cfd3a7aab5021025583d28ab2bbff59ab97e5cbbacd8285f4",
+      "title": "20.28 • Belgesel | Derin Mavi: Okyanusun Gizli Dünyası",
+      "type": "programme",
+      "date": "2026-12-30",
+      "durationSeconds": 745,
+      "bytes": 87700677,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/0b49aa7960987bb2c0203f041782fb82be163779/staging/ocean-20261230-2020/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/0b49aa7960987bb2c0203f041782fb82be163779/staging/ocean-20261230-2020/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV özgün anlatım; NOAA kamu malı gerçek görüntüleri",
+      "notes": "Yeni gerçek NOAA denizaltı keşif görüntülerinden 6 bölümlü belgesel; doğal Münevver Şimşek V4 açılışı ve özgün tek kadın Türkçe ses. 2026 Amerikan Samoası seferi, hakları kamu malı NOAA; orijinal ses ve müzik tamamen çıkarıldı. Ekrandaki derinlik ve tarihler rakamla, 12 dakika 25 saniye; haber değil.",
+      "publishedAt": "2026-12-30T17:29:16Z"
     }
   ],
   "retiredIds": [
