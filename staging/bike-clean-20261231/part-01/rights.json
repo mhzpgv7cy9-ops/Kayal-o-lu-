@@ -1,0 +1,89 @@
+{
+  "source": {
+    "key": "polo",
+    "file": "polo.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6c/European_Hardcourt_Bike_Polo_Championship_2013.webm/European_Hardcourt_Bike_Polo_Championship_2013.webm.480p.vp9.webm",
+    "sha256": "a94f71cc4716dd79760a51ef846766124b737803aa2d43ef3e80bf701aff3110",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vp9",
+          "codec_type": "video",
+          "width": 854,
+          "height": 480,
+          "r_frame_rate": "30000/1001"
+        }
+      ],
+      "format": {
+        "duration": "1287.119000",
+        "size": "173386063"
+      }
+    }
+  },
+  "chapter": {
+    "id": "01",
+    "source": "polo",
+    "start": 0,
+    "duration": 429,
+    "title": "BİSİKLETİN İKİ YÜZÜ",
+    "topic": "BİSİKLET POLOSU • TANITIM",
+    "sub": "Kraków, Polonya • 2013 Avrupa şampiyonası, ilk final • Edisons – Call Me Daddy",
+    "credit": "Video: Szymon Furmaniak • CC BY 3.0 • creativecommons.org/licenses/by/3.0/ • Bölümlere ayrıldı; anlatım ve grafik eklendi.",
+    "rightsUrl": "https://commons.wikimedia.org/wiki/File:European_Hardcourt_Bike_Polo_Championship_2013.webm",
+    "factSources": [
+      "https://www.nahardcourt.com/about/",
+      "https://www.poloham.org/about",
+      "https://nahardcourt.com/wp-content/uploads/2013/04/2013NAHRules_v3-3.pdf"
+    ],
+    "cues": [
+      [
+        2,
+        "Kayalıoğluspor TV'de bisikletin iki farklı spor dünyasına yolculuk ediyoruz. İlk durağımız Polonya'nın Krakov şehri. İki bin on üç yılında düzenlenen Avrupa sert zemin bisiklet polosu şampiyonasının ilk final maçındayız. Edison's ile Kol Mi Dedi takımları karşı karşıya. Görüntüler, tribünden bir bisiklet polosu meraklısının kamerasından kaydedilmiş."
+      ],
+      [
+        46,
+        "Bisiklet polosu, bisiklet üzerinde oynanan bir takım sporu. Bir top, iki kale ve oyuncuların ellerindeki polo sopaları, oyunun temel parçalarını oluşturuyor. Atlı polodan ve hokeyden tanıdığımız bazı fikirler, bu kez tekerleklerin üzerinde uygulanıyor. Amacı ise futbolseverler için oldukça tanıdık: rakibin kalesine gol atmak."
+      ],
+      [
+        98,
+        "Sert zeminde oynanan bisiklet polosunun geleneksel üçe üç biçiminde, sahada her takımdan üç oyuncu bulunur. Sahanın küçük olması, oyuncuların birbirlerine yakın oynamasını gerektirir. Başarılı olmak için topa hakimiyet kadar, bisiklet üzerinde dengeyi korumak ve takım arkadaşlarının hareketlerini önceden okumak gerekir."
+      ],
+      [
+        147,
+        "Bu spor, asfalt ya da benzeri düzgün bir zeminde, etrafı sınırlanmış bir oyun alanında oynanabiliyor. Çevredeki bariyerler topun oyunda kalmasını sağlıyor. Rakipten uzaklaşmak, pas kanalını açmak ve boş alana yönelmek, futboldakine benzer taktik alışkanlıklar gerektiriyor."
+      ],
+      [
+        194,
+        "Bisiklet polosu sporcuları, bir elleriyle bisikletlerini yönetirken diğer elleriyle topa vuruyor. Bu sırada hız, yön değişimleri ve denge birlikte kontrol ediliyor. Bir oyuncunun durduğu noktada dengesini koruyabilmesi de, hızlı bir hücumu kadar değerli olabiliyor."
+      ],
+      [
+        245,
+        "Oyunun bir başka önemli yönü, takımların çok kısa sürede hücum ve savunma arasında geçiş yapması. Top kaybı, rakibin hızlı bir şekilde boş alana ilerlemesine yol açabilir. Oyuncular bu nedenle hem kendi konumlarını hem de takım arkadaşlarına ne zaman pas verebileceklerini hesaplar."
+      ],
+      [
+        295,
+        "Geleneksel sert zemin bisiklet polosunda, bir oyuncu ayağıyla yere temas ettiğinde oyuna yeniden katılmadan önce belirlenen işaret noktasına dönmek zorundadır. Bu özel kural, bisiklet üzerindeki dengeyi oyunun merkezine yerleştiriyor. Müsabaka kuralları, ülkeler ve turnuva biçimleri arasında bazı farklılıklar gösterebilir."
+      ],
+      [
+        344,
+        "Sporun öncüleri, bisikletin yalnızca ulaşım veya bireysel yarış aracı olmadığını gösterdi. Kentlerde bulunan açık alanlar zamanla bisiklet polosu topluluklarının buluşma yerleri haline geldi. Bugün bu spor, dünyanın farklı bölgelerindeki amatör sporcuları bir araya getiren bir oyun olarak gelişmeye devam ediyor."
+      ],
+      [
+        398,
+        "Kadro, ekipman ve oyun kurallarının şekillendirdiği bu finalin ilk bölümünden sonra, karşılaşmanın devamında takım oyunu ve taktik üzerinde duracağız."
+      ]
+    ]
+  },
+  "priorEditionSha256": "959453d6152123acb4566e373ad1a15d4b3d5ce214186cca5c965428973c85a5",
+  "license": "CC BY 3.0 Unported",
+  "sourceRightsURL": "https://commons.wikimedia.org/wiki/File:European_Hardcourt_Bike_Polo_Championship_2013.webm",
+  "changes": "All added programme graphics, logo, title, bottom banner removed; original footage shown without text. Native aspect ratio preserved, track 4:3 fully visible with same-scene blurred side-fill; no artificial stretch. Original-source title cards were not present in inspected intervals. Original Turkish narration and original procedural background retained from previous approved edition; separate 4-second CC BY citation card appended, no narration cut.",
+  "attributionCard": "polo-card.png",
+  "creditDuration": 4,
+  "footageDuration": 429.0,
+  "totalDuration": 433.0,
+  "oldAudioSHA256": "959453d6152123acb4566e373ad1a15d4b3d5ce214186cca5c965428973c85a5",
+  "finalSHA256": "ce5350e826e9b2cb8a42a8b3437c96414ee4f45c50724b321c9f12fa1ea49cdc"
+}
