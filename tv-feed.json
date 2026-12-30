@@ -1,40 +1,40 @@
 {
   "version": 1,
-  "edition": "2026-12-31T00:07:00+03:00",
+  "edition": "2026-12-31T00:12:00+03:00",
   "status": "verified",
   "headlines": [
     {
       "category": "İNGİLTERE • CANLI",
+      "title": "Aston Villa 2-1 Liverpool",
+      "body": "İlk yarı: Pau Torres 21, John McGinn 26 (penaltı), Tyrone Mings 40’ta kırmızı kart. Treymaurice Nyoni 45+9’da farkı bire indirdi.",
+      "source": "Sportradar canlı skor ve maç istatistikleri",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
+    },
+    {
+      "category": "İNGİLTERE • CANLI",
       "title": "Newcastle 2-2 Nottingham Forest",
-      "body": "77. dakika civarı: Harvey Barnes 10 ve 20’de iki gol buldu; Liam Delap 49, Morgan Gibbs-White 62’de skoru eşitledi. Forest 19 şut, Newcastle 11 şut.",
+      "body": "82. dakika civarı: Harvey Barnes 10 ve 20’de iki gol buldu; Liam Delap 49, Morgan Gibbs-White 62’de eşitledi.",
       "source": "Sportradar canlı skor ve maç istatistikleri",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
     },
     {
       "category": "İNGİLTERE • CANLI",
       "title": "Manchester United 2-0 Sunderland",
-      "body": "77. dakika civarı: Marcus Rashford 2’de, Bruno Fernandes 67’de gol attı. United 5 isabetli şut, Sunderland 0.",
+      "body": "83. dakika civarı: Marcus Rashford 2’de, Bruno Fernandes 67’de gol attı.",
       "source": "Sportradar canlı skor ve maç istatistikleri",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
     },
     {
       "category": "İNGİLTERE • CANLI",
       "title": "Fulham 1-2 Arsenal",
-      "body": "78. dakika civarı: Calvin Bassey 12, Piero Hincapié 20, Christos Tzolis 41. Arsenal 13 şutun 7’sinde kaleyi buldu.",
-      "source": "Sportradar canlı skor ve maç istatistikleri",
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
-    },
-    {
-      "category": "İNGİLTERE • CANLI",
-      "title": "Aston Villa 2-0 Liverpool",
-      "body": "50. dakika civarı: Pau Torres 21, John McGinn 26’da penaltıdan gol attı. Tyrone Mings 40’ta kırmızı kart gördü.",
+      "body": "84. dakika civarı: Calvin Bassey 12, Piero Hincapié 20, Christos Tzolis 41. Arsenal önde.",
       "source": "Sportradar canlı skor ve maç istatistikleri",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
     },
     {
       "category": "İNGİLTERE • CANLI",
       "title": "Ipswich Town 0-1 Chelsea",
-      "body": "İlk yarı: Moisés Caicedo 37. dakikada kafa golü attı; Malo Gusto asist yaptı. Chelsea 11 şut, Ipswich 2.",
+      "body": "İlk yarı: Moisés Caicedo 37. dakikada kafa golü attı; Malo Gusto asist yaptı.",
       "source": "Sportradar canlı skor ve maç istatistikleri",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
     }
