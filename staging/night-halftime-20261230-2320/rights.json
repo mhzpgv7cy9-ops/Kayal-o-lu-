@@ -1,0 +1,186 @@
+{
+  "asOf": "2026-12-30T23:20:00+03:00",
+  "dataSource": "Sportradar live match data",
+  "fixtures": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
+  "scotlandFixtures": "https://spfl.co.uk/match-day",
+  "games": [
+    {
+      "id": "sr:sport_event:72221538",
+      "home": "Coventry City",
+      "away": "Brentford FC",
+      "score": [
+        1,
+        2
+      ],
+      "clock": "49:48",
+      "status": "1st_half",
+      "goals": [
+        {
+          "minute": "5'",
+          "name": "Jaidon Anthony",
+          "side": "away",
+          "score": [
+            0,
+            1
+          ]
+        },
+        {
+          "minute": "27'",
+          "name": "Jack Rudoni",
+          "side": "home",
+          "score": [
+            1,
+            1
+          ]
+        },
+        {
+          "minute": "45'",
+          "name": "Igor Thiago",
+          "side": "away",
+          "score": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sr:sport_event:72221540",
+      "home": "Crystal Palace",
+      "away": "AFC Bournemouth",
+      "score": [
+        0,
+        0
+      ],
+      "clock": "49:49",
+      "status": "1st_half",
+      "goals": []
+    },
+    {
+      "id": "sr:sport_event:72221544",
+      "home": "Fulham FC",
+      "away": "Arsenal FC",
+      "score": [
+        1,
+        2
+      ],
+      "clock": "45:00",
+      "status": "halftime",
+      "goals": [
+        {
+          "minute": "12'",
+          "name": "Calvin Bassey",
+          "side": "home",
+          "score": [
+            1,
+            0
+          ]
+        },
+        {
+          "minute": "20'",
+          "name": "Piero Hincapie",
+          "side": "away",
+          "score": [
+            1,
+            1
+          ]
+        },
+        {
+          "minute": "41'",
+          "name": "Christos Tzolis",
+          "side": "away",
+          "score": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sr:sport_event:72221550",
+      "home": "Manchester United",
+      "away": "Sunderland AFC",
+      "score": [
+        1,
+        0
+      ],
+      "clock": "45:00",
+      "status": "halftime",
+      "goals": [
+        {
+          "minute": "2'",
+          "name": "Marcus Rashford",
+          "side": "home",
+          "score": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sr:sport_event:72221552",
+      "home": "Newcastle United",
+      "away": "Nottingham Forest",
+      "score": [
+        2,
+        0
+      ],
+      "clock": "45:00",
+      "status": "halftime",
+      "goals": [
+        {
+          "minute": "10'",
+          "name": "Harvey Barnes",
+          "side": "home",
+          "score": [
+            1,
+            0
+          ]
+        },
+        {
+          "minute": "20'",
+          "name": "Harvey Barnes",
+          "side": "home",
+          "score": [
+            2,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sr:sport_event:72221536",
+      "home": "Aston Villa",
+      "away": "Liverpool FC",
+      "score": [
+        0,
+        0
+      ],
+      "clock": "03:38",
+      "status": "1st_half",
+      "goals": []
+    },
+    {
+      "id": "sr:sport_event:72221548",
+      "home": "Ipswich Town",
+      "away": "Chelsea FC",
+      "score": [
+        0,
+        0
+      ],
+      "clock": "04:51",
+      "status": "1st_half",
+      "goals": []
+    }
+  ],
+  "visual": {
+    "oldTrafford": {
+      "creator": "Alexander Kachkaev",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Old_Trafford_stadium_-_panoramio.jpg",
+      "usage": "archival stadium still, not match footage"
+    }
+  },
+  "audio": "Original synthetic narration; no music; fictional Münevver Şimşek"
+}
