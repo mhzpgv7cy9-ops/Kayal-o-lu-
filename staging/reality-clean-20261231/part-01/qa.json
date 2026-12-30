@@ -1,0 +1,84 @@
+{
+  "title": "Sahada Yer Açmak — Bölüm 1 (Temiz)",
+  "duration_s": 470.233333,
+  "bytes": 80324558,
+  "sha256": "641237b3946a04cca8b55622976b83e605678c2d96313c20eb65f47365464462",
+  "audio_stream_payload_hash": "SHA256=b470f0c2a9dd4d4f3e488c08062e206cb393f5246e686f171af77dae2c3f3cc1",
+  "audio_unchanged": true,
+  "frames": 14107,
+  "original_frames": 14107,
+  "credit_card_s": 9.866666666666667,
+  "full_decode": "PASS",
+  "chapters": [
+    {
+      "chapter": "01-basketball",
+      "source_key": "basketball_a",
+      "source_sha256": "698ac6d1f22908f79306b491809470e7474d4ad9789e9c7cf8714d4accc6020d",
+      "frames": 4979,
+      "original_frames": 4979,
+      "replaced_source_range_s": [
+        7,
+        17
+      ],
+      "picture_sha256": "01af132594960e00870f3087fc6b1923cef211801ad72350cfc8275e779da62d",
+      "bytes": 26098945,
+      "decode": "PASS"
+    },
+    {
+      "chapter": "02-cycle",
+      "source_key": "cycle",
+      "source_sha256": "7a411f37cccb3e33ffe57761bf5dbcd3831f03f15025bff64655bf53d3a289e0",
+      "frames": 2392,
+      "original_frames": 2392,
+      "replaced_source_range_s": [
+        1,
+        11
+      ],
+      "picture_sha256": "232dbc9736716f28d6d4f62e71c2721a2f2a316e5e50432ee531c32e0c819a8f",
+      "bytes": 12474491,
+      "decode": "PASS"
+    },
+    {
+      "chapter": "03-track",
+      "source_key": "track",
+      "source_sha256": "17333cb3293efbc571b8c0d4174271319bcd1b18651b0ec5cf2b5dcf9952a9e6",
+      "frames": 2274,
+      "original_frames": 2274,
+      "replaced_source_range_s": [
+        1,
+        11
+      ],
+      "picture_sha256": "f6b02e809231e2c14a73bc34fb55ccf5534341678bda898de15f0085468926ee",
+      "bytes": 11901223,
+      "decode": "PASS"
+    },
+    {
+      "chapter": "04-rowing",
+      "source_key": "rowing_b",
+      "source_sha256": "80b9093df960b9368eb673bfcfc30b9b69cd62c01ef84cc539d48706e13ff120",
+      "frames": 2246,
+      "original_frames": 2246,
+      "replaced_source_range_s": [
+        2,
+        12
+      ],
+      "picture_sha256": "8b50b5f570bf4748818da0883f8ff2fc1e66c97e12a800d45d2914b3f47fd248",
+      "bytes": 11502231,
+      "decode": "PASS"
+    },
+    {
+      "chapter": "05-rugby",
+      "source_key": "rugby",
+      "source_sha256": "e9528732dff75aa5cd7392c2d960922e9d0c787f8f9e596514f17051845ab7fc",
+      "frames": 2216,
+      "original_frames": 2216,
+      "replaced_source_range_s": [
+        1,
+        11
+      ],
+      "picture_sha256": "4ec6dd648ed7c8131308f310a8af093bf893cc2f1c81f479ba0bc5ef424484f1",
+      "bytes": 11440313,
+      "decode": "PASS"
+    }
+  ]
+}
