@@ -1,0 +1,47 @@
+{
+  "title": "Çizginin Canlanışı | 1/3: Kamera Bir Sahneye Dönüşüyor",
+  "durationSeconds": 674,
+  "actualDuration": 674.0,
+  "frames": 20220,
+  "bytes": 61911719,
+  "sha256": "d02a5b6aa10d3d30c315939cf76813db8022eccd30af9114c0f9f6b4b4a0716a",
+  "source": {
+    "stem": "melies",
+    "filename": "Le_Voyage_dans_la_Lune_(Georges_Méliès,_1902).ogv",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Le_Voyage_dans_la_Lune_%28Georges_M%C3%A9li%C3%A8s%2C_1902%29.ogv",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_%28Georges_M%C3%A9li%C3%A8s%2C_1902%29.ogv",
+    "sha256": "8e7a34b336db47781aded005d80201afbea36d5b666d0bf42047370fb10da8d9",
+    "bytes": 97433491,
+    "sourceDuration": 674.240908,
+    "format": "Original archived video-only Theora; no audio or music downloaded.",
+    "rights": "Public-domain original film; credited author died in 1938, 1941 or 1934 respectively; source publication dates 1902, 1906 and 1914. Commons file identifies public-domain rights. For Gertie this source is the 1914 film in a silent archived print; Commons current file is expressly video-only.",
+    "facts": [
+      "https://www.cinematheque.fr/film/le-voyage-dans-la-lune-52565",
+      "https://www.loc.gov/loc/lcib/9906/animate.html",
+      "https://www.loc.gov/exhibits/cartoonamerica/cartoon-zip.html",
+      "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/"
+    ]
+  },
+  "audioPreservedFrom": "df6f065a3d08bafb8bcb0b5bf6898181f30cd155e43e75929c374f0c521950c1",
+  "extractedAudioInputSHA256": "f6446e6f71704d6c4d67d3157698824669ee16c2d86f41148156e115e80bbd78",
+  "audioPacketSHA256": "SHA256=13a579747b61fe493c88904adf3b9a052d10631849f7e53c2b61f04231c2a64d",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "edits": "Clean archive footage only, removed all added titles/borders/logo and all visually verified full-frame source intertitle cards. Replaced card frames only with nearby actual frame or recorded motion from same source, gentle 6-frame crossfade; no events fabricated. Intact original 4:3 center with low contrast blurred fill from same image, no distortion. Original source-embedded scene labels retained. Exact existing Turkish narration and original ambience AAC packets copied without re-encoding; outside TV graphics untouched.",
+  "cardReview": {
+    "stem": "melies",
+    "duration": 674,
+    "review": "Whole source 1fps and 2-second contact sheets plus 0.1-second transition frames inspected; opening both title cards until 7.5s, no other textual intercards, original fade to black at end kept. Full-frame text removed only.",
+    "cards": [
+      {
+        "a": 0,
+        "b": 228,
+        "mode": "motion",
+        "sourceA": 231,
+        "sourceB": 459,
+        "reason": "Both original English and French film titles; replaced with nearby authentic meeting scene motion, which shortly follows in source."
+      }
+    ]
+  },
+  "path": "/home/runner/work/_temp/culture/nocards/culture-final-part-01.mp4"
+}
