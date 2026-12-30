@@ -1,7 +1,39 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T21:07:16+03:00",
+  "checkedAt": "2026-12-30T23:13:00+03:00",
   "headlines": [
+    {
+      "category": "İNGİLTERE • 23.13 TSİ",
+      "title": "Newcastle, Nottingham Forest karşısında 2-0 önde",
+      "body": "İlk yarının 42. dakikası civarında Newcastle 2-0 önde. Harvey Barnes 10. ve 20. dakikalarda iki gol kaydetti. Ara skor.",
+      "source": "Sportradar canlı skor ve maç istatistikleri",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
+      "publishedAt": "2026-12-30T23:13:00+03:00"
+    },
+    {
+      "category": "İNGİLTERE • 23.13 TSİ",
+      "title": "Manchester United 1-0 Sunderland",
+      "body": "Old Trafford'da Marcus Rashford 2. dakikada ağları buldu. 42. dakika civarında United 1-0 önde; karşılaşma sürüyor.",
+      "source": "Sportradar canlı skor ve maç istatistikleri",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
+      "publishedAt": "2026-12-30T23:13:00+03:00"
+    },
+    {
+      "category": "İNGİLTERE • 23.13 TSİ",
+      "title": "Arsenal, Fulham deplasmanında 2-1 önde",
+      "body": "Calvin Bassey 12. dakikada, Piero Hincapié 20. dakikada gol attı. Christos Tzolis 41. dakikada Arsenal'i öne geçirdi: Fulham 1-2 Arsenal (42. dakika civarı).",
+      "source": "Sportradar canlı skor ve maç istatistikleri",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
+      "publishedAt": "2026-12-30T23:13:00+03:00"
+    },
+    {
+      "category": "İNGİLTERE • 23.13 TSİ",
+      "title": "Coventry 1-1 Brentford; Palace 0-0 Bournemouth",
+      "body": "Coventry'de Jaidon Anthony 5. dakikada, Jack Rudoni 27. dakikada gol buldu. Crystal Palace-Bournemouth mücadelesi 42. dakika civarında golsüz sürüyor.",
+      "source": "Sportradar canlı skor ve maç istatistikleri",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
+      "publishedAt": "2026-12-30T23:13:00+03:00"
+    },
     {
       "category": "SON DAKİKA • SATRANÇ",
       "title": "Ediz Gürel dünya ikincisi oldu",
@@ -129,22 +161,6 @@
       "source": "A Spor / TSSF",
       "url": "https://www.aspor.com.tr/diger-sporlar/2026/12/30/sualti-sporlarinda-sezonun-ilk-sampiyonlari-madalyalarini-aldilar",
       "publishedAt": "2026-12-30T12:01:00+03:00"
-    },
-    {
-      "category": "NBA",
-      "title": "Alperen Şengün 28 sayı attı; Lakers kazandı",
-      "body": "Los Angeles Lakers, bu sabah Houston Rockets'ı 131-113 mağlup etti. Alperen Şengün karşılaşmada 28 sayı, 8 ribaund ve 6 asist; Luka Doncic ise 40 sayı ve 10 asist kaydetti.",
-      "source": "Habertürk / NBA",
-      "url": "https://www.haberturk.com/spor/alperen-sengun-un-28-sayisi-houston-rockets-a-galibiyeti-getiremedi-3938871",
-      "publishedAt": "2026-12-30T10:50:00+03:00"
-    },
-    {
-      "category": "İNGİLTERE FUTBOL",
-      "title": "Arsenal yılın son maçında zirvedeki farkı açmak istiyor",
-      "body": "Manchester City'nin puan kaybının ardından lider Arsenal bu akşam 22.30'da Fulham'a konuk olacak. Manchester United aynı saatte Sunderland'i ağırlayacak; Aston Villa-Liverpool saat 23.15'te.",
-      "source": "Sporx",
-      "url": "https://www.sporx.com/premier-lig-de-yilin-son-gecesi-muthis-maclar-var-SXHBQ1189326SXQ",
-      "publishedAt": "2026-12-30T09:28:00+03:00"
     }
   ]
 }

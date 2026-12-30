@@ -1,91 +1,35 @@
 {
   "version": 1,
-  "edition": "2026-12-30T23:06:42+03:00",
+  "edition": "2026-12-30T23:13:00+03:00",
   "status": "verified",
   "headlines": [
     {
-      "category": "İNGİLTERE • 23.06 TSİ",
+      "category": "İNGİLTERE • 23.13 TSİ",
       "title": "Newcastle, Nottingham Forest karşısında 2-0 önde",
-      "body": "İlk yarının 36. dakikası civarında Newcastle 2-0 önde. Harvey Barnes 10. ve 20. dakikalarda iki gol kaydetti. Bu ara skordur.",
+      "body": "İlk yarının 42. dakikası civarında Newcastle 2-0 önde. Harvey Barnes 10. ve 20. dakikalarda iki gol kaydetti. Ara skor.",
       "source": "Sportradar canlı skor ve maç istatistikleri",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
     },
     {
-      "category": "İNGİLTERE • 23.06 TSİ",
+      "category": "İNGİLTERE • 23.13 TSİ",
       "title": "Manchester United 1-0 Sunderland",
-      "body": "Old Trafford'da Marcus Rashford 2. dakikada ağları buldu. 36. dakika civarında United 1-0 önde; karşılaşma sürüyor.",
+      "body": "Old Trafford'da Marcus Rashford 2. dakikada ağları buldu. 42. dakika civarında United 1-0 önde; karşılaşma sürüyor.",
       "source": "Sportradar canlı skor ve maç istatistikleri",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
     },
     {
-      "category": "İNGİLTERE • 23.06 TSİ",
-      "title": "Fulham 1-1 Arsenal",
-      "body": "Calvin Bassey 12. dakikada, Piero Hincapié 20. dakikada gol attı. 36. dakika civarında Londra derbisinde eşitlik var.",
+      "category": "İNGİLTERE • 23.13 TSİ",
+      "title": "Arsenal, Fulham deplasmanında 2-1 önde",
+      "body": "Calvin Bassey 12. dakikada, Piero Hincapié 20. dakikada gol attı. Christos Tzolis 41. dakikada Arsenal'i öne geçirdi: Fulham 1-2 Arsenal (42. dakika civarı).",
       "source": "Sportradar canlı skor ve maç istatistikleri",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
     },
     {
-      "category": "İNGİLTERE • 23.06 TSİ",
+      "category": "İNGİLTERE • 23.13 TSİ",
       "title": "Coventry 1-1 Brentford; Palace 0-0 Bournemouth",
-      "body": "Coventry'de Jaidon Anthony 5. dakikada, Jack Rudoni 27. dakikada gol buldu. Crystal Palace-Bournemouth mücadelesi yaklaşık 36. dakikada golsüz sürüyor.",
+      "body": "Coventry'de Jaidon Anthony 5. dakikada, Jack Rudoni 27. dakikada gol buldu. Crystal Palace-Bournemouth mücadelesi 42. dakika civarında golsüz sürüyor.",
       "source": "Sportradar canlı skor ve maç istatistikleri",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
-    },
-    {
-      "category": "SON DAKİKA • SATRANÇ",
-      "title": "Ediz Gürel dünya ikincisi oldu",
-      "body": "İstanbul'daki Dünya Yıldırım Satranç Şampiyonası finalinde 18 yaşındaki millî büyükusta Ediz Gürel, Magnus Carlsen'e 2,5–1,5 yenilerek gümüş madalya kazandı. Carlsen 10. dünya yıldırım şampiyonluğuna ulaştı.",
-      "source": "The Guardian / FIDE final tablosu",
-      "url": "https://www.theguardian.com/sport/2026/dec/30/bodhana-sivanandan-british-chess-prodigy-world-blitz-final"
-    },
-    {
-      "category": "SATRANÇ KADINLAR",
-      "title": "Zhu Jiner dünya yıldırım satranç şampiyonu",
-      "body": "Çinli büyükusta Zhu Jiner, İstanbul’daki kadınlar finalinde Bodhana Sivanandan karşısında 4 oyun üzerinden 3–1 kazandı. İlk ve üçüncü oyunlar berabere, ikinci ve dördüncü oyunlar Zhu’nun galibiyetiyle tamamlandı.",
-      "source": "FIDE resmî sonuçları",
-      "url": "https://s2.chess-results.com/tnr1576577.aspx?SNode=S0&art=2&lan=1"
-    },
-    {
-      "category": "SÜPER LİG",
-      "title": "Gençlerbirliği Morten Bjørlo'yu kadrosuna kattı",
-      "body": "Başkent ekibi, 31 yaşındaki Norveçli orta saha oyuncusuyla 1 yılı opsiyonlu 2,5 yıllık sözleşme imzaladı. Bjørlo, Tromsø'de sezonun ilk yarısında 14 maçta 3 gol kaydetti.",
-      "source": "Anadolu Ajansı / Ajansspor",
-      "url": "https://www.aa.com.tr/tr/spor/genclerbirliginden-orta-sahaya-transfer/4176134"
-    },
-    {
-      "category": "DÜNYA DART",
-      "title": "Gary Anderson, set vermeden dünya şampiyonasında çeyrek finalde",
-      "body": "İskoç dartçı Gary Anderson, Londra'da Kuzey İrlandalı Daryl Gurney'i 4-0 mağlup etti. Üç ok ortalaması 100,82 olan eski iki dünya şampiyonu, son sekiz sporcu arasına adını yazdırdı.",
-      "source": "Flashscore canlı haber / Calendarts",
-      "url": "https://www.flashscoreusa.com/news/pdc-world-darts-championship-day-seventeen-live-updates-december-30/pOYZmiEj/"
-    },
-    {
-      "category": "KADIN BASKETBOL",
-      "title": "Emlak Konut, BOTAŞ deplasmanından galibiyetle döndü",
-      "body": "Halkbank Kadınlar Basketbol Süper Ligi'nin 13. haftasında Emlak Konut, BOTAŞ'ı 74-62 yendi. Ankara'daki karşılaşmanın devresini 37-31 önde bitiren konuk ekip, son periyodu 22-13 kazanarak farkı açtı.",
-      "source": "KKTC App / Shensuan Sports canlı skor",
-      "url": "https://kktc.app/basketbol/mac/botas-k-emlak-konut-k-521867"
-    },
-    {
-      "category": "DÜNYA DART",
-      "title": "Andrew Gilding, dünya şampiyonasında çeyrek finale çıktı",
-      "body": "Londra'da İngiliz dartçı Andrew Gilding, Alman Martin Schindler'i 4-3 mağlup etti. Kariyerinde ilk kez Dünya Şampiyonası çeyrek finaline yükselen Gilding, son seti üç oyunda kazandı.",
-      "source": "DPA / Flashscore canlı haber",
-      "url": "https://www.welt.de/article6b352e6a05caf6f0d9126340"
-    },
-    {
-      "category": "MANİSA BASKETBOL",
-      "title": "Turgutlu Belediyespor evinde 69-73 mağlup oldu",
-      "body": "Melikgazi Basketbol, Kadınlar Basketbol Süper Ligi’nin 13. haftasında Turgutlu’yu 73-69 yendi. Turgutlu son çeyreğe 54-53 önde girdi. Nihan Dabakoğlu 19, Ronahi Kıran 17 sayı üretti.",
-      "source": "Anadolu Ajansı / Ensonhaber",
-      "url": "https://www.ensonhaber.com/melikgazi-basketbol-turgutlu-belediyesporu-yendi-h1595673"
-    },
-    {
-      "category": "KADIN BASKETBOL",
-      "title": "Çimsa ÇBK Mersin başkentte sekizinci galibiyetini aldı",
-      "body": "Kadınlar Basketbol Süper Ligi’nde Çimsa ÇBK Mersin, Ormanspor’u deplasmanda 91-85 yendi. Beren Burke 25, Büşra Akbaş 18 sayı üretti. Mersin ilk yarıyı 46-33 önde kapatmıştı.",
-      "source": "Anadolu Ajansı / Ajansspor",
-      "url": "https://ajansspor.com/haber/halkbank-kadinlar-basketbol-super-ligi-742529"
     },
     {
       "category": "MANİSA SPOR",
@@ -93,62 +37,6 @@
       "body": "Büyükşehir Belediyespor’un 13 branşta düzenleyeceği kurslarda ilk dersler 4 Ocak’ta başlayacak. Hafta sonu grupları için 5 Ocak’ta başvuru alınacak; ilk dersler 9 Ocak’ta yapılacak.",
       "source": "İHA / Spor.com.tr",
       "url": "https://spor.com.tr/diger-sporlar/manisa-buyuksehir-belediyespor-spor-okullari-13-bransta-kayit-basladi/"
-    },
-    {
-      "category": "TÜRKİYE FUTBOL",
-      "title": "Trabzonspor ile Turkcell arasında sponsorluk anlaşması imzalandı",
-      "body": "Bordo-mavili kulüp, forma göğüs sponsorluğu ve stadyum isim haklarının yanı sıra diğer reklam ve iletişim haklarını da kapsayan anlaşmanın imzalandığını bugün duyurdu.",
-      "source": "Trabzonspor Kulübü",
-      "url": "https://www.trabzonspor.org.tr/tr/haberler/kamuoyuna-duyuru-86-30-12-2026"
-    },
-    {
-      "category": "MANİSA FUTBOL",
-      "title": "Manisa FK ikinci yarıya hazırlanıyor",
-      "body": "Nestor El Maestro yönetimindeki siyah-beyazlılar, topla dayanıklılık ve dar alan oyunları üzerinde çalıştı. Trendyol 1. Lig'in ikinci devresi için hazırlıklar Manisa'da sürüyor.",
-      "source": "İhlas Haber Ajansı / Spor.com.tr",
-      "url": "https://spor.com.tr/futbol/manisa-fk-ikinci-devre-hazirliklari-nestor-el-maestro/"
-    },
-    {
-      "category": "AVUSTRALYA FUTBOL",
-      "title": "Perth Glory deplasmanda Brisbane Roar’ı 3-1 yendi",
-      "body": "Avustralya A-League’in 10. haftasında Perth Glory’nin gollerinden ikisini Will Freney, diğerini Giovanni De Abreu kaydetti. Freney A-League kariyerinde ilk kez gol sevinci yaşadı.",
-      "source": "A-Leagues resmî maç raporu",
-      "url": "https://aleagues.com.au/news/news-brisbane-roar-perth-glory-match-report/"
-    },
-    {
-      "category": "MANİSA VOLEYBOL",
-      "title": "Manisa BBSK genç kızlarda il şampiyonu",
-      "body": "Manisa Büyükşehir Belediyespor, Turgutlu Belediyesi Kültür ve Sanat ile Salihli Değerli Zamanlar’ı 3-0’lık skorlarla geçti. Şampiyon takım Manisa’yı Bölge Şampiyonası’nda temsil edecek.",
-      "source": "İHA / Haber365",
-      "url": "https://www.haber365.com/haber/manisanin-genc-voleybolcularindan-set-vermeden-gelen-sampiyonluk-515934"
-    },
-    {
-      "category": "KADIN FUTBOL",
-      "title": "Perth Glory kadınlarda yılı lider tamamladı",
-      "body": "Brisbane Roar deplasmanında Ella Lincoln’ün 88. dakika golüyle 1-0 kazanan Perth Glory, 18 puanla averaj üstünlüğü sayesinde zirveye çıktı. Takım beşinci maç üst üste gol yemedi.",
-      "source": "A-Leagues resmî maç raporu",
-      "url": "https://aleagues.com.au/news/glory-regain-top-spot-after-lincoln-late-show-against-roar/"
-    },
-    {
-      "category": "TÜRKİYE FUTBOL",
-      "title": "Alanyaspor’un devre arası kampı 2 Ocak’ta başlayacak",
-      "body": "Başkan Hasan Çavuşoğlu, takımın 2 Ocak’tan itibaren Belek’te altı günlük kamp yapacağını açıkladı. Teknik ekibin takviye planlaması sürerken ikinci yarı hazırlıkları Cengiz Aydoğan Tesisleri’nde başlıyor.",
-      "source": "İHA / Spor.com.tr",
-      "url": "https://spor.com.tr/futbol/alanyaspor-cavusoglu-devre-arasi-transfer/"
-    },
-    {
-      "category": "SU SPORLARI",
-      "title": "Paletli yüzme şampiyonasının sonuçları paylaşıldı",
-      "body": "Federasyonun açıklamasına göre 24-27 Aralık’ta İzmir’de yapılan sezonun ilk Türkiye Şampiyonası’na 497 sporcu katıldı. Ege Şükür beş, Zeynep Nisa Karaca dört altın madalya kazandı.",
-      "source": "A Spor / TSSF",
-      "url": "https://www.aspor.com.tr/diger-sporlar/2026/12/30/sualti-sporlarinda-sezonun-ilk-sampiyonlari-madalyalarini-aldilar"
-    },
-    {
-      "category": "NBA",
-      "title": "Alperen Şengün 28 sayı attı; Lakers kazandı",
-      "body": "Los Angeles Lakers, bu sabah Houston Rockets'ı 131-113 mağlup etti. Alperen Şengün karşılaşmada 28 sayı, 8 ribaund ve 6 asist; Luka Doncic ise 40 sayı ve 10 asist kaydetti.",
-      "source": "Habertürk / NBA",
-      "url": "https://www.haberturk.com/spor/alperen-sengun-un-28-sayisi-houston-rockets-a-galibiyeti-getiremedi-3938871"
     }
   ],
   "documentary": {
