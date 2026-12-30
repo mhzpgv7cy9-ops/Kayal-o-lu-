@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T15:00:00+03:00",
+  "updatedAt": "2026-12-30T15:46:00+03:00",
   "items": [
     {
       "id": "db9d2bad382b528c27ada519521332492426d1400c58a0af4361cdd2e06fce8c",
@@ -649,5 +649,10 @@
       "notes": "1903 tarihli gerçek Amerikan futbolu arşiv kaydı, kamu malı. Orijinal sessiz film korunarak özgün Türkçe anlatım ve hafif özgün fon eklendi; görüntü ve ses 720p30/AAC olarak yeniden kodlandı. Kaynak ve arşiv tarihi ekranda; 1903 footage public domain, yeni katkıların lisansı değiştirilmemiştir. Metin: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/8e889123ebeb4081ee0dbb1298d26aefb5c74bc8/staging/princeton-yale-1903-script.txt",
       "publishedAt": "2026-12-30T15:00:00+03:00"
     }
+  ],
+  "retiredIds": [
+    "608429586d95a4244f9d0eb2b10a9b1ebffbfdf460ea5083af411155f46e3635",
+    "642d83e06614eebd141ae3449d501f62a5f31b9931f627b0b33476a27b3cdf5f",
+    "26b6c8a27258aa446a9e3afcbf94426bdfa73cd7caf5e577e5e20ac8a18e4143"
   ]
 }
