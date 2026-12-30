@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T23:21:22.984224Z",
+  "updatedAt": "2026-12-30T23:32:02.731Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -1177,6 +1177,34 @@
       "creator": "Kayalıoğluspor TV • Selin Kaya / Ozan Ege (yapay zekâ)",
       "notes": "31 Aralık sabahı için 30 Aralık gecesinin 14 tamamlanmış maçını özgün iki sunucuyla ele alan 6:12 bölüm. 4 gerçek CC arşiv fotoğrafı, ayrı atıf; maç görüntüsü iddiası yok. Tam A/V, SHA ve ses dengesi doğrulandı. 08 açılışından sonra oynatılır.",
       "publishedAt": "2026-12-30T23:21:22.984224Z"
+    },
+    {
+      "id": "8d84d292d1f84d0668f54e1f8d34278b9d6f56c4a28204b4f1926ea39ac9543b",
+      "title": "Gece Sineması • Son Işık | Özgün kısa film",
+      "type": "feature",
+      "date": "2026-12-31",
+      "durationSeconds": 38,
+      "bytes": 532816,
+      "sha256": "8d84d292d1f84d0668f54e1f8d34278b9d6f56c4a28204b4f1926ea39ac9543b",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f4232171695356dd8fcf1b27c34f596d6ab8dd13/public/media/original-films/son-isik.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f4232171695356dd8fcf1b27c34f596d6ab8dd13/public/media/original-films/sources.txt",
+      "license": "Club-owned",
+      "notes": "Kayalıoğluspor TV için oluşturulan özgün kısa animasyon. Dış müzik veya film kullanılmadı; ses kanalı sessiz. Orijinal kapanış jeneriği korunmuştur.",
+      "publishedAt": "2026-12-30T23:32:02.731Z"
+    },
+    {
+      "id": "838dc248093db95581512a9d1bae4d7defd54bbbce614153ced29b5f220cd188",
+      "title": "Gece Sineması • İlk Pas | Özgün kısa film",
+      "type": "feature",
+      "date": "2026-12-31",
+      "durationSeconds": 38,
+      "bytes": 522925,
+      "sha256": "838dc248093db95581512a9d1bae4d7defd54bbbce614153ced29b5f220cd188",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f4232171695356dd8fcf1b27c34f596d6ab8dd13/public/media/original-films/ilk-pas.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f4232171695356dd8fcf1b27c34f596d6ab8dd13/public/media/original-films/sources.txt",
+      "license": "Club-owned",
+      "notes": "Kayalıoğluspor TV için oluşturulan özgün kısa animasyon. Dış müzik veya film kullanılmadı; ses kanalı sessiz. Orijinal kapanış jeneriği korunmuştur.",
+      "publishedAt": "2026-12-30T23:32:02.731Z"
     }
   ],
   "retiredIds": [
