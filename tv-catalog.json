@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T13:00:00+03:00",
+  "updatedAt": "2026-12-30T14:00:00+03:00",
   "items": [
     {
       "id": "db9d2bad382b528c27ada519521332492426d1400c58a0af4361cdd2e06fce8c",
@@ -603,6 +603,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "Dört tarihli ve doğrulanmış haber, özgün Türkçe tam spiker metni, spor branşlarına uygun özgün bilgi grafikleri. Yerel EMA Lightning Apache-2.0 yapay ses; üçüncü taraf görüntü veya müzik yok. CC0 teknik uyum alanı; kulüp markasına yeni lisans verilmez. Metin: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/64839047ffb8d8ebc91506311d06af143b99a50c/staging/news-20261230-1300-script.txt",
       "publishedAt": "2026-12-30T13:00:00+03:00"
+    },
+    {
+      "id": "3b0f8ca22f0858aeb17ff7bae1933e4da15ce5babb68c0ad0dd4215b13948387",
+      "sha256": "3b0f8ca22f0858aeb17ff7bae1933e4da15ce5babb68c0ad0dd4215b13948387",
+      "title": "14.00 • Öğleden Sonra Spor Gündemi",
+      "type": "programme",
+      "date": "2026-12-30",
+      "durationSeconds": 95,
+      "bytes": 8791692,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e965c7865e0d53c06661ac90e781515eef3ec337/staging/news-20261230-1400.mp4",
+      "source": "https://manisaaskf.com.tr/haftalik-bultenler/18hafta-bulten; https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53; https://www.premierleague.com/en/matches/goals/2026-27; https://www.nhl.com/news/philadelphia-flyers-seattle-kraken-game-recap-december-29-2026",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Dört tarihli ve doğrulanmış haber; özgün Türkçe spiker metni ve branşa uygun bilgi grafikleri. EMA Lightning Apache-2.0 yerel yapay ses, üçüncü taraf görüntü/müzik yok. CC0 teknik uyum alanı; kulüp markasına yeni lisans verilmez. Metin: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/081c3fb3555dc2fd9ef04848b219409e9e6f3808/staging/news-20261230-1400-script.txt",
+      "publishedAt": "2026-12-30T14:00:00+03:00"
     }
   ]
 }
