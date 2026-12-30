@@ -1,0 +1,60 @@
+{
+  "programme": "Günaydın Özmacırlar | Gecenin futbol dosyası",
+  "date": "2026-12-31",
+  "checkedAt": "2026-12-31T02:09:00+03:00",
+  "type": "programme",
+  "license": "Club-owned original commentary; four separately attributed CC assets",
+  "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230",
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.1/scoreboard?dates=20261230",
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261230"
+  ],
+  "photo_sources": {
+    "villa": {
+      "path": "media/villa.jpg",
+      "label": "Villa Park • 2008 arşiv",
+      "author": "Ian Wilson",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Villa_Park.jpg",
+      "changes": "Resized for archival editorial display; no match action claim."
+    },
+    "caicedo": {
+      "path": "media/caicedo.jpg",
+      "label": "Moisés Caicedo • 20.04.2025 arşiv",
+      "author": "Timmy96",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Mois%C3%A9s_Caicedo_20042025_(1).jpg",
+      "changes": "Resized for archival editorial display; no match action claim."
+    },
+    "fulham": {
+      "path": "media/fulham.jpg",
+      "label": "Craven Cottage • 2011 arşiv",
+      "author": "Heikki Immonen",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Craven_Cottage,_Fulham_FC_Stadium_-_panoramio.jpg",
+      "changes": "Resized for archival editorial display; no match action claim."
+    },
+    "united": {
+      "path": "media/united.jpg",
+      "label": "Old Trafford • 2011 arşiv",
+      "author": "Alexander Kachkaev",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Old_Trafford_stadium_-_panoramio.jpg",
+      "changes": "Resized for archival editorial display; no match action claim."
+    }
+  },
+  "hostRights": "Original fictional rendered Selin Kaya/Ozan Ege (approved exact station rig); disclosed AI presenters. Synthetic Turkish EMA Apache-2.0 offline, pitch/formant altered for Ozan; no NotebookLM claim. No music or other sound recordings.",
+  "content": "16 original scripted speaker turns; verified all fourteen FT scores on 30 Dec evening, date disclosed; no same-match footage claim. English 7 games/26 goals; Scottish 6/12; Portuguese 1/2.",
+  "sha256": "a1f7793fd46258f8f3a5c836aa1f12356917343b743cfc91754f7301430c84d5",
+  "bytes": 21469205,
+  "durationSeconds": 372.0,
+  "frames": 11160,
+  "format": "720p30 H264 AAC 48k stereo",
+  "fullDecodePassed": true,
+  "integratedLUFS": -18.3,
+  "truePeakDbFS": -4.7
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "part-00",
+    "bytes": 6000000,
+    "sha256": "7efea16db68938989458ae1a387b21862e26d0ab98a888ca2bfb5759fdada601",
+    "git_sha": "894f61b7bb51408f096bc4f26b62daeeb8ee2099"
+  },
+  {
+    "name": "part-01",
+    "bytes": 6000000,
+    "sha256": "ba7bdc70f183b71e1f919f9b103ec51afad261af27194534e29d050ed79dc2c2",
+    "git_sha": "c2efb540025a3dca2c479422f3e62b548ff5dc5c"
+  },
+  {
+    "name": "part-02",
+    "bytes": 6000000,
+    "sha256": "6e25011ae3b1f8c7f421c40c4ca2ab18826e823a0b50976935632df5edee783a",
+    "git_sha": "8abf6a9155a745388bb7560905b2b0f1b8ae8101"
+  },
+  {
+    "name": "part-03",
+    "bytes": 3469205,
+    "sha256": "96fa9f0bd51f048f46f42d443ad36d1e8a7b241b779ec6fc6e095043000c4df1",
+    "git_sha": "4c6385ec2685095fba450cbd9e54cfa41cd35b1c"
+  }
+]

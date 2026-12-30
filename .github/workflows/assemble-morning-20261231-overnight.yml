@@ -1,0 +1,38 @@
+name: Assemble 31 Dec morning football dossier
+on:
+  push:
+    branches: [tv-stage-morning-20261231-overnight]
+    paths:
+      - 'staging/morning-20261231-overnight/chunks/**'
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate and assemble verified programme
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd staging/morning-20261231-overnight
+          python3 - <<'PY'
+          import hashlib,json,pathlib
+          chunks=json.load(open('chunks.json'))
+          for c in chunks:
+            b=(pathlib.Path('chunks')/c['name']).read_bytes()
+            assert len(b)==c['bytes'] and hashlib.sha256(b).hexdigest()==c['sha256']
+          with open('programme.mp4','wb') as out:
+            for c in chunks: out.write((pathlib.Path('chunks')/c['name']).read_bytes())
+          p=pathlib.Path('programme.mp4'); rights=json.load(open('rights.json'))
+          assert p.stat().st_size==rights['bytes'] and hashlib.sha256(p.read_bytes()).hexdigest()==rights['sha256']
+          PY
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
+          ffmpeg -v error -xerror -i programme.mp4 -map 0:v -map 0:a -f null -
+          ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate,sample_rate,channels -of json programme.mp4 > remote-qa.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f programme.mp4 remote-qa.json
+          git rm -r chunks
+          git commit -m "Assemble independently verified morning football dossier"
+          git push origin HEAD:tv-stage-morning-20261231-overnight

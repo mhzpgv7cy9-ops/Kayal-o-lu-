@@ -1,0 +1,90 @@
+{
+  "headlines": [
+    {
+      "name": "01-f",
+      "display": "31 Aralık | Gecenin futbol dosyası",
+      "narration": "Günaydın Özmacırlar! Yılın son sabahında Avrupa'da dün gece oynanan futbol karşılaşmalarını masaya yatırıyoruz. İngiltere'de yedi, İskoçya'da altı, Portekiz'de bir karşılaşma tamamlandı. On dört maçın sonuçları elimizde. Ozan, gecenin en çarpıcı hikâyesi sence hangisiydi?"
+    },
+    {
+      "name": "02-m",
+      "display": "Aston Villa 2–5 Liverpool",
+      "media": "villa",
+      "narration": "Selin, benim tercihim tartışmasız Liverpool. Aston Villa deplasmanında iki sıfır geriye düşüp maçı beş iki kazanmak kolay unutulmaz. Gecenin manşetinde bu sonuç var. Tabii yalnız skora bakmak da yetmiyor. Bir karşılaşmayı değerlendirirken oyunun nasıl değiştiğine, gollerin hangi sırayla geldiğine bakmayı seviyorum. Burada da başlangıç ile sonuç arasında çok büyük bir fark var."
+    },
+    {
+      "name": "03-f",
+      "display": "Villa 2–0 öndeydi",
+      "media": "villa",
+      "narration": "O zaman Villa Park'tan başlayalım. Pau Torres yirmi birinci dakikada ev sahibini öne geçirdi. Con Megin yirmi altıncı dakikada penaltıdan farkı ikiye çıkardı. Liverpool, ilk yarının uzatma dakikalarında Trey Niyoni ile farkı bire indirdi. Ardından ikinci yarıda Aleksis Mek Alistır altmış ikinci, Federiko Kieza yetmiş birinci dakikada ağları buldu. Bu noktada skor üç iki Liverpool lehineydi."
+    },
+    {
+      "name": "04-m",
+      "display": "Liverpool: geri dönüş ve 5 gol",
+      "narration": "Son sözü ise Luis Kumas ile Florian Virts söyledi. Seksen yedi ve seksen dokuzuncu dakikalarda iki gol daha geldi. Beş iki! Ama bu skor, Villa'nın maçın ilk bölümünde iki farklı öne geçtiğini de unutturmamalı. Futbolda iki sıfır bazen güvenli gibi görünür. Bir gol yediğinizde rakibin umutları tekrar canlanır. Burada özellikle devre arasından önce gelen golün önemini skor sırası üzerinden görebiliyoruz. Bu, teknik direktörlerin maç sonrası inceleyeceği bir konu."
+    },
+    {
+      "name": "05-f",
+      "display": "Ipswich Town 0–4 Chelsea",
+      "media": "caicedo",
+      "narration": "Diğer farklı galibiyet Çelsi'den geldi. İpsviç Taun deplasmanında sıfır dört. Moyses Kaysedo otuz yedinci ve ellinci dakikalarda iki gol attı. Morgan Rocırs yetmiş sekizinci dakikada skoru üç sıfıra getirdi. Juao Pedro seksen üçüncü dakikada son sözü söyledi. Çelsi'nin dört golüne karşılık ev sahibi gol bulamadı."
+    },
+    {
+      "name": "06-m",
+      "display": "Caicedo: 37' ve 50'",
+      "media": "caicedo",
+      "narration": "Kaysedo'nun iki gol atması bu dosyanın dikkat çekici ayrıntılarından. Bir orta saha oyuncusu için tabelaya böylesine katkı yapmak elbette değerli. Ancak elimizde yalnızca maç olayları varken takımın bütün taktik planını kesinmiş gibi anlatmayalım. Kesin olan şey, Çelsi'nin gol sayısı ve dört farklı galibiyetidir. Villa deplasmanındaki Liverpool gibi, Çelsi de geceyi üç puanla kapattı. Bir kahve daha içmeden iki deplasman takımının toplam dokuz gol attığını hesapladık bile."
+    },
+    {
+      "name": "07-f",
+      "display": "Fulham 1–2 Arsenal",
+      "media": "fulham",
+      "narration": "İngiltere'deki diğer deplasman galibiyetlerinden biri Londra'da, Fulım ile Arsenal arasında geldi. Kalvin Basi on ikinci dakikada Fulım'ı öne geçirdi. Arsenal, Piero İnkapiye ile yirminci dakikada beraberliği, Hristos Colis ile kırk birinci dakikada üstünlüğü yakaladı. Karşılaşma bir iki sona erdi. Üç golün tamamı ilk yarıda geldi. Arsenal böylece deplasmanda kazanan takımlar arasına katıldı."
+    },
+    {
+      "name": "08-m",
+      "display": "Manchester United 2–0 Sunderland",
+      "media": "united",
+      "narration": "Manchester Yunayıtıd ise Old Traford'da evinde kazandı. Markus Reşfırd ikinci dakikada, Bruno Fernandeş altmış yedinci dakikada gol attı. Sandırlınd karşısında iki sıfırlık bir sonuç elde etti. Erken gol atmanın takıma sağladığı skor avantajı ile ikinci golün arasındaki süreye dikkat. Sadece ikinci dakikada öne geçebilmek, maçın geri kalanının otomatik olarak kolay olacağı anlamına gelmiyor. Bu da başka bir futbol gerçeği."
+    },
+    {
+      "name": "09-f",
+      "display": "Newcastle 2–2 Nottingham Forest",
+      "narration": "Niyukasıl Yunayıtıd ve Notingım Forıst maçında ise iki farklı öne geçen taraf bu defa galip gelemeyen ev sahibiydi. Harvi Barns onuncu ve yirminci dakikalarda iki gol attı. Forıst adına Liam Dilap kırk dokuzuncu dakikada, Morgan Gibs Vayt altmış ikinci dakikada ağları buldu. Mücadele iki iki sona erdi. Maçın ilk yarısında iki sıfırlık üstünlük, ikinci yarıda beraberliğe dönüştü."
+    },
+    {
+      "name": "10-m",
+      "display": "İki farklı üstünlük her zaman yeterli değil",
+      "narration": "Selin, Villa ile Niyukasıl maçlarını yan yana koyduğumuzda ilginç bir benzerlik görüyoruz. İkisi de ilk yarıda iki farklı üstünlüğü yakaladı. Birinde rakip maçı beş iki kazandı, diğerinde iki iki beraberlik oldu. Bu iki örnekten bütün futbol için kesin bir kural çıkaramayız. Fakat maçın son düdüğüne kadar konsantrasyonun ve değişen oyun durumuna uyum sağlamanın ne kadar değerli olduğunu hatırlatan sonuçlar bunlar."
+    },
+    {
+      "name": "11-f",
+      "display": "Coventry 1–3 Brentford | Palace 0–2 Bournemouth",
+      "narration": "İngiltere turunda iki karşılaşmamız daha var. Kavıntri Siti, Brentfırd'a evinde bir üç mağlup oldu. Kristıl Peles ise Bornmıth'u ağırladığı karşılaşmayı sıfır iki kaybetti. Bornmıth, Devid Bruks'un yetmiş ikinci dakikadaki golü ve Castın Klayvırt'ın son dakikalarda kullandığı penaltıyla kazandı. Böylece İngiltere'deki yedi karşılaşmanın beşinde deplasman takımı galip geldi. Bir maç ev sahibine, bir maç beraberlikle sonuçlandı."
+    },
+    {
+      "name": "12-m",
+      "display": "Premier Lig: 7 maç, 26 gol",
+      "narration": "Yedi karşılaşmada toplam yirmi altı gol atıldı. Bu hesapla maç başına yaklaşık dört gol düşüyor. Gece gerçekten hareketli geçmiş. Ama bu, tek bir gecenin sonuçlarına ait bir ortalama. Bir lig sezonunun gol ortalamasıyla karıştırmayalım. Ayrıca beş deplasman galibiyeti, tek başına deplasman takımlarının sezon boyunca daha başarılı olduğunu göstermez. Bu sabah yalnızca dün gece tamamlanan maçları değerlendiriyoruz."
+    },
+    {
+      "name": "13-f",
+      "display": "İskoçya | Rangers 3–0 Dundee; Celtic 2–1",
+      "narration": "Şimdi İskoçya'ya gidiyoruz. Reyncırs, Dandi karşısında evinde üç sıfır kazandı. Seltik, Dandi Yunayıtıd deplasmanında iki bir galip geldi. Aberdin ile Madırvel bir bir berabere kaldı. Hibörniyın, Sent Mirın'ı bir sıfır yendi. Kilmarnık, Folkırk'ı iki bir mağlup etti. Sent Constın ile Harts'ın karşılaşmasında ise gol sesi çıkmadı. İskoçya'da altı maçın tamamı sonuçlandı."
+    },
+    {
+      "name": "14-m",
+      "display": "İskoçya: 6 maç, 12 gol",
+      "narration": "İskoçya dosyasında altı maçta on iki gol kaydedildi. Reyncırs'ın üç farklı galibiyeti ile Seltik'in deplasmandaki üç puanı bu turun iki öne çıkan sonucu. Diğer dört karşılaşmanın da tamamlanmış olması tabloyu netleştiriyor. Portekiz'de ise Eştoril ile Alverka bir bir berabere kaldı. Böylece gecenin Portekiz karşılaşması da tamamlandı."
+    },
+    {
+      "name": "15-f",
+      "display": "Avrupa futbolu | 14 maçın tamamı bitti",
+      "narration": "Toparlayalım. İngiltere'de Liverpool'un geri dönüşü, Çelsi'nin dört gollü deplasman galibiyeti ve Arsenal'in iki birlik zaferi geceye damga vurdu. İskoçya'da Reyncırs ile Seltik kazanırken Portekiz'de puanlar paylaşıldı. Bunlar tamamlanmış karşılaşmaların sonuçlarıdır. Maçlara bakarken tüm takımları kendi koşulları içinde değerlendirmeyi, isimleri ve skorları doğru aktarmayı önemsiyoruz."
+    },
+    {
+      "name": "16-m",
+      "display": "Günaydın Özmacırlar | Spor gündemi",
+      "narration": "Ve futbolda tek bir skorun her şeyi anlatmadığını hatırlayalım. Özmacırlar, bugün de ülkemizden, Manisa'dan ve Kayalıoğlu'ndan gelişmeleri takip edeceğiz. Yılın son sabahında sporun güzel tarafı zaten bu. Dün gece uzak deplasmanlarda konuşulan futbol, bugün bizim mahallemizin saha kenarında da aynı tutkuyla tartışılıyor. Kahveler tazelendiyse sıradaki konuya geçelim."
+    }
+  ]
+}
