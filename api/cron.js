@@ -1,12 +1,13 @@
 import {broadcast,redis} from './push.js';
 import {timingSafeEqual} from 'node:crypto';
+import {configuredClubOrigin} from '../lib/club-origin.js';
 import {automaticCandidates} from '../public/match-core.js';
 export default async function handler(req,res){
  res.setHeader('Cache-Control','no-store');
  const secret=process.env.CRON_SECRET,auth=typeof req.headers.authorization==='string'?req.headers.authorization:'';
  if(req.method!=='GET'||!secret||Buffer.byteLength(auth)!==Buffer.byteLength('Bearer '+secret)||!timingSafeEqual(Buffer.from(auth),Buffer.from('Bearer '+secret)))return res.status(401).json({error:'Unauthorized'});
  let feed;
- try{const r=await fetch('https://kayaliogluspor.vercel.app/api/live',{signal:AbortSignal.timeout(15000)});feed=await r.json();if(!r.ok||!feed.available||!Array.isArray(feed.rows)||!Number.isFinite(Date.parse(feed.checkedAt))||Date.now()-Date.parse(feed.checkedAt)>120000)throw Error('feed unavailable')}
+ try{const origin=configuredClubOrigin();if(!origin)throw Error('Invalid club origin');const r=await fetch(origin+'/api/live',{signal:AbortSignal.timeout(15000)});feed=await r.json();if(!r.ok||!feed.available||!Array.isArray(feed.rows)||!Number.isFinite(Date.parse(feed.checkedAt))||Date.now()-Date.parse(feed.checkedAt)>120000)throw Error('feed unavailable')}
  catch{console.warn('Automatic match feed unavailable; no notifications sent');return res.status(200).json({ok:false,degraded:true,sent:0,reason:'Live feed unavailable; retained manual records'})}
  try{
   const raw=await redis('GET','kayaliogluspor:content:v1');

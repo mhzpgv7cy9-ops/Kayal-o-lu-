@@ -10,12 +10,13 @@ export function calendarFixtures(rows,now=Date.now()){
 }
 export function buildMatchCalendar(rows,{now=Date.now()}={}){
  const fixtures=calendarFixtures(rows,now);if(!fixtures.length)throw Error('Takvime eklenebilecek yaklaşan maç bulunamadı.');
+ const origin=globalThis.location?.protocol==='https:'?globalThis.location.origin:'https://kayaliogluspor.vercel.app';
  const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Kayaliogluspor//Match Calendar//TR','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:Kayalıoğluspor maç takvimi'];
  for(const m of fixtures){
   lines.push('BEGIN:VEVENT','UID:'+m.id+'@kayaliogluspor.vercel.app','DTSTAMP:'+utcDate(now),'DTSTART:'+utcDate(localMatchTime(m.date)),'SUMMARY:'+calendarText(m.home+' – '+m.away),'STATUS:TENTATIVE','TRANSP:OPAQUE');
   if(m.venue)lines.push('LOCATION:'+calendarText(m.venue));
-  const desc=[m.competition||'Kayalıoğluspor karşılaşması','Planlanan başlangıç saati Türkiye saatidir. Saat ve saha haftalık resmî bültenle değişebilir. Bu dosya otomatik güncellenmez; güncel maç merkezini kontrol edin.','https://kayaliogluspor.vercel.app/#matches/'+m.id];
-  lines.push('DESCRIPTION:'+calendarText(desc.join('\n')),'URL:https://kayaliogluspor.vercel.app/#matches/'+m.id,'END:VEVENT');
+  const desc=[m.competition||'Kayalıoğluspor karşılaşması','Planlanan başlangıç saati Türkiye saatidir. Saat ve saha haftalık resmî bültenle değişebilir. Bu dosya otomatik güncellenmez; güncel maç merkezini kontrol edin.',origin+'/#matches/'+m.id];
+  lines.push('DESCRIPTION:'+calendarText(desc.join('\n')),'URL:'+origin+'/#matches/'+m.id,'END:VEVENT');
  }
  lines.push('END:VCALENDAR');return lines.map(foldCalendarLine).join('\r\n')+'\r\n'
 }

@@ -1,0 +1,29 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {clubServer} from '../scripts/club-node-server.mjs';
+import {createHash,scryptSync} from 'node:crypto';
+import {readFile} from 'node:fs/promises';
+const origin='https://club.example.com',password='synthetic-password-not-real',salt='b'.repeat(32),digest=x=>createHash('sha256').update(x).digest('hex'),imageId='c'.repeat(64),memberKey='ks:fan:account:'+'b'.repeat(64),oldAsset='https://kayaliogluspor.vercel.app/api/club?action=image&id='+imageId;
+test('portable Node origin serves actual HTTP entrypoint, install assets, exact video ranges, existing admin/fan hashes and blocks raw live relay',async t=>{
+ const env={CLUB_PUBLIC_ORIGIN:origin,MIGRATION_WRITES_ENABLED:'1',CLUB_BROWSER_DASH_DISABLED:'1',UPSTASH_REDIS_REST_URL:'https://stub.invalid',UPSTASH_REDIS_REST_TOKEN:'synthetic-only',ADMIN_PASSWORD_HASH:salt+':'+scryptSync(password,salt,64).toString('hex')};
+ const nativeFetch=globalThis.fetch,old=Object.fromEntries(Object.keys(env).map(k=>[k,process.env[k]]));Object.assign(process.env,env);t.after(()=>{globalThis.fetch=nativeFetch;for(const [k,v] of Object.entries(old)){if(v===undefined)delete process.env[k];else process.env[k]=v}});
+ const stored=new Map([['kayaliogluspor:content:v1',JSON.stringify({version:4,news:[{id:'test-news',title:'Synthetic fixture',image:oldAsset}],storeCatalogVersion:1,store:[]})],['ks:fan:user:'+digest('syntheticfan'),memberKey],[memberKey,JSON.stringify({id:'1234',name:'syntheticfan',fullName:'Synthetic Fan',passwordSalt:salt,passwordHash:env.ADMIN_PASSWORD_HASH.split(':')[1]})],['kayaliogluspor:image:'+imageId,JSON.stringify({type:'image/png',base64:'iVBORw0KGgo='})]]);
+ let seenRate=false;globalThis.fetch=async(url,opts)=>{assert.equal(url,'https://stub.invalid');const [op,...a]=JSON.parse(opts.body);let result;
+ if(op==='GET')result=stored.get(a[0])??null;else if(op==='SET'){stored.set(a[0],a[1]);result='OK'}else if(op==='DEL')result=a.reduce((n,k)=>n+(stored.delete(k)?1:0),0);else if(op==='EVAL'&&a[0].includes("redis.call('INCR'")){seenRate ||= a.includes('kayaliogluspor:rate:'+digest('127.0.0.1'));result=1}else if(op==='EVAL'&&a[0].includes("redis.call('SET',KEYS[2],KEYS[1],'EX',2592000)")){stored.set(a[3],a[2]);result=1}else throw Error('Unexpected stub command');return Response.json({result})};
+ const server=clubServer(env);await new Promise(r=>server.listen(0,'127.0.0.1',r));t.after(()=>new Promise(r=>server.close(r)));const base='http://127.0.0.1:'+server.address().port;
+ const request=(p,opts={})=>nativeFetch(base+p,{...opts,headers:{...(opts.body?{'Content-Type':'application/json','Origin':origin}:{}),...opts.headers}});
+ const home=await request('/');assert.equal(home.status,200);assert.match(await home.text(),/Kayalıoğluspor/);assert.equal(home.headers.get('x-content-type-options'),'nosniff');
+ for(const p of ['/manifest.webmanifest','/sw.js','/camera.html','/cast-youtube-connect.html','/cast-youtube-result.html'])assert.equal((await request(p)).status,200,p);
+ assert.equal((await (await request('/manifest.webmanifest')).json()).start_url,'/');assert.equal((await request('/sw.js')).headers.get('service-worker-allowed'),'/');
+ const clip=await request('/media/ks-tv-tactics.mp4',{headers:{Range:'bytes=0-31'}});assert.equal(clip.status,206);assert.deepEqual(Buffer.from(await clip.arrayBuffer()),(await readFile(new URL('../public/media/ks-tv-tactics.mp4',import.meta.url))).subarray(0,32));assert.equal((await request('/media/ks-tv-tactics.mp4',{headers:{Range:'bytes=999999999-'}})).status,416);
+ assert.equal((await request('/.env')).status,404);assert.equal((await request('/_headers')).status,404);assert.equal((await request('/api/nonexistent')).status,404);
+ const content=await (await request('/api/club?public=1')).json();assert.equal(content.data.news[0].image,origin+'/api/club?action=image&id='+imageId);assert.equal((await request('/api/club?action=image&id='+imageId)).headers.get('content-type'),'image/png');
+ const send=(p,body,headers={})=>request(p,{method:'POST',body:JSON.stringify(body),headers});assert.equal((await send('/api/cast-youtube?action=dashStart',{})).status,409);assert.equal((await send('/api/club?action=login',{password},{Origin:'https://evil.invalid'})).status,403);assert.equal((await send('/api/club?action=orders',{})).status,401);
+ const login=await send('/api/club?action=login',{password},{'CF-Connecting-IP':'192.0.2.123','X-Forwarded-For':'192.0.2.123'});assert.equal(login.status,200);assert.ok(seenRate);const cookie=login.headers.getSetCookie()[0];assert.match(cookie,/HttpOnly; Secure; SameSite=Strict/);assert.equal((await (await request('/api/club?action=session',{headers:{Cookie:cookie.split(';')[0]}})).json()).authenticated,true);
+ const fan=await send('/api/fan',{action:'login',name:'syntheticfan',password});assert.equal(fan.status,200);assert.equal((await fan.json()).member.name,'syntheticfan');
+ const logout=await send('/api/club?action=logout',{},{Cookie:cookie.split(';')[0]});assert.equal(logout.status,200);assert.equal(logout.headers.getSetCookie().length,2);assert.equal(JSON.parse(stored.get('kayaliogluspor:content:v1')).news[0].image,oldAsset);
+});
+test('private Node backing origin requires a shared secret and ignores spoofed proxy headers on direct requests',async t=>{
+ const token='a'.repeat(64);const server=clubServer({CLUB_PUBLIC_ORIGIN:origin,MIGRATION_WRITES_ENABLED:'0',CLUB_NODE_PROXY_TOKEN:token});await new Promise(r=>server.listen(0,'127.0.0.1',r));t.after(()=>new Promise(r=>server.close(r)));const base='http://127.0.0.1:'+server.address().port;
+ assert.equal((await fetch(base+'/healthz')).status,200);assert.equal((await fetch(base+'/')).status,403);assert.equal((await fetch(base+'/api/club',{headers:{'X-KS-Proxy-Token':'b'.repeat(64),'X-KS-Client-IP':'192.0.2.1'}})).status,403);assert.equal((await fetch(base+'/',{headers:{'X-KS-Proxy-Token':token}})).status,200);
+});

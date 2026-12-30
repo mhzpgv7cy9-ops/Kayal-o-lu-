@@ -1,5 +1,6 @@
 // Admin-session-only Google OAuth and bounded HTTPS DASH ingestion. No public credentials or media storage.
 import {randomBytes,createHash,createCipheriv,createDecipheriv,hkdfSync,timingSafeEqual} from 'node:crypto';
+import {configuredClubOrigin} from '../lib/club-origin.js';
 const SCOPE='https://www.googleapis.com/auth/youtube.force-ssl';
 const DASH_TTL=6*3600,DASH_MAX_BYTES=2900000;
 const DASH_BITRATES=Object.freeze({'720-30':1200000,'720-60':3000000,'1080-30':2800000,'1080-60':5000000});
@@ -32,7 +33,7 @@ function configFields(env){
  if(!secret)issues.push('GOOGLE_YOUTUBE_CLIENT_SECRET eksik.');
  else if(secret.length<12||/\s/.test(secret))issues.push('GOOGLE_YOUTUBE_CLIENT_SECRET biçimi hatalı. Google’ın Client Secret değerini yeniden kopyalayın.');
  if(!redirect)issues.push('GOOGLE_YOUTUBE_REDIRECT_URI eksik.');
- else {try{const u=new URL(redirect);if(u.href!=='https://kayaliogluspor.vercel.app/api/cast-youtube'||u.username||u.password)throw Error('redirect')}catch{issues.push('GOOGLE_YOUTUBE_REDIRECT_URI biçimi hatalı. Tam /api/cast-youtube yönlendirme adresini girin.')}}
+ else {try{const u=new URL(redirect);if(!configuredClubOrigin(env)||u.href!==configuredClubOrigin(env)+'/api/cast-youtube'||u.username||u.password)throw Error('redirect')}catch{issues.push('GOOGLE_YOUTUBE_REDIRECT_URI biçimi hatalı. Tam /api/cast-youtube yönlendirme adresini girin.')}}
  return {client,secret,redirect,issues};
 }
 // This runs only for a signed-in administrator after Google's client-auth failure.
@@ -47,7 +48,7 @@ function clientFailureDetail(cfg){
 function config(env){
  const {client,secret,redirect,issues}=configFields(env);
  if(issues.length)return null;
- try{const u=new URL(redirect);if(u.protocol!=='https:'||u.username||u.password||u.search||u.hash||u.pathname!=='/api/cast-youtube'||u.port)return null;return {client,secret,redirect:u.href,origin:u.origin,host:u.host}}
+ try{const u=new URL(redirect);if(u.protocol!=='https:'||u.username||u.password||u.search||u.hash||u.pathname!=='/api/cast-youtube'||u.origin!==configuredClubOrigin(env))return null;return {client,secret,redirect:u.href,origin:u.origin,host:u.host}}
  catch{return null}
 }
 function authorizationURL(cfg,state,verifier){
@@ -438,7 +439,7 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
     if(typeof id==='string'&&HEX.test(id)){try{const r=await dashRecord(owner,cfg,id);activeDash={sessionId:id,broadcastId:r.broadcastId,privacy:r.privacy,status:r.phase}}catch{}}
     let entry=null;try{await restoreRemembered(req,owner,cfg);entry=await recordFor(owner,cfg);if(entry)await remember(req,res,owner,entry)}catch(e){if(!activeDash)throw e}
     const result=await redis('GET',resultKey(owner));
-    return send(res,200,{configured:true,connected:!!entry,channels:entry?.record.channels||[],expiresAt:entry?.record.expiresAt||null,authorizationPending:!!await redis('GET',activeKey(owner)),message:(ERRORS[result]||'')+(result==='client_invalid'?clientFailureDetail(cfg):''),activeDash})
+    return send(res,200,{configured:true,...(env.CLUB_BROWSER_DASH_DISABLED==='1'?{transport:'native'}:{}),connected:!!entry,channels:entry?.record.channels||[],expiresAt:entry?.record.expiresAt||null,authorizationPending:!!await redis('GET',activeKey(owner)),message:(ERRORS[result]||'')+(result==='client_invalid'?clientFailureDetail(cfg):''),activeDash})
 
    }
    if(!cfg)return send(res,503,{error:'Google OAuth henüz yapılandırılmadı.',configured:false});

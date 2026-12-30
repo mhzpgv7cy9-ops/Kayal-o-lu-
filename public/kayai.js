@@ -9,7 +9,7 @@ const club=v=>normalize(v).includes('kayalioglu');
 const formatDate=v=>{const s=String(v||'');const m=s.match(/^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?/);return m?m[3]+'.'+m[2]+'.'+m[1]+(m[4]?' · '+m[4]+'.'+m[5]+' TSİ':''):'Tarih açıklanmadı'};
 const source=(title,url)=>({title,url});
 const local=(answer,sources)=>({mode:'club',answer,sources});
-const appSource=(title,page)=>source(title,'https://kayaliogluspor.vercel.app/#'+page);
+const appSource=(title,page)=>source(title,(globalThis.location?.protocol==='https:'?globalThis.location.origin:'https://kayaliogluspor.vercel.app')+'/#'+page);
 export function localAnswer(question,{matches=[],standings=[],official,news=[],roster=[],sponsors=[],academy=[],store=[],youtube={},now=Date.now()}={}){
  if(fixtureIntent(question))return null;
  const raw=normalize(question).trim().replace(/[?!.]+$/,'').trim();

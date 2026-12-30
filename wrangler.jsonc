@@ -1,0 +1,49 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kayaliogluspor-club",
+  "main": "workers/entry.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": [
+    "nodejs_compat",
+    "nodejs_compat_populate_process_env"
+  ],
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "none",
+    "html_handling": "none",
+    "run_worker_first": [
+      "/api/*",
+      "/media/cast-news-bulletin.mp4",
+      "/media/ks-tv-awayrun.mp4",
+      "/media/ks-tv-basketbol.mp4",
+      "/media/ks-tv-birinci-akhisar.mp4",
+      "/media/ks-tv-birinci-alasehir.mp4",
+      "/media/ks-tv-birinci-merkeza.mp4",
+      "/media/ks-tv-birinci-merkezb.mp4",
+      "/media/ks-tv-birinci-salihli.mp4",
+      "/media/ks-tv-birinci-turgutlu.mp4",
+      "/media/ks-tv-buvuma.mp4",
+      "/media/ks-tv-coach.mp4",
+      "/media/ks-tv-fans.mp4",
+      "/media/ks-tv-fourgoals.mp4",
+      "/media/ks-tv-globe.mp4",
+      "/media/ks-tv-karabulut.mp4",
+      "/media/ks-tv-manisa.mp4",
+      "/media/ks-tv-ofsayt.mp4",
+      "/media/ks-tv-sal-a.mp4",
+      "/media/ks-tv-sal-b.mp4",
+      "/media/ks-tv-sal-c.mp4",
+      "/media/ks-tv-superkupa.mp4",
+      "/media/ks-tv-tactics.mp4",
+      "/media/ks-tv-transfer.mp4",
+      "/media/ks-tv-world.mp4",
+      "/splash/tribun-intro.mp4"
+    ]
+  },
+  "vars": {
+    "MIGRATION_WRITES_ENABLED": "0",
+    "CLUB_BROWSER_DASH_DISABLED": "1"
+  }
+}

@@ -10,3 +10,8 @@ ios-broadcast/build/
 /public/vendor/cast/
 
 /public/vendor/ocr/
+
+# Local Cloudflare emulator state and secrets (never commit).
+.wrangler/
+.dev.vars
+.dev.vars.*
