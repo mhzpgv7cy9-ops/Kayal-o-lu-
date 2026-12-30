@@ -1,16 +1,14 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2026-12-30T23:24:00+03:00",
+  "updatedAt": "2026-12-31T00:07:00+03:00",
   "days": [
     {
       "date": "2026-12-30",
       "slots": {
         "night": {
           "programId": "2026-12-30-night",
-          "items": [
-            "9f03b96cabb197a440ab3b137a7e63289dbcac8147322ac3c9d781e29ca2e849"
-          ]
+          "items": []
         }
       }
     },
@@ -46,7 +44,11 @@
             "c7b86f1fb397ab582362bf8b922b44ec9a636cadc420de785cdcc509b84efa57",
             "9e4e437cf6966887686f3822c2f3095a9ed4be3badb0202656bbc53297908cd1",
             "647b6738343d66326be97577d95b76e3327be95f4c120108dd06bbc197a18922",
-            "7d78e571d76f3674f2d527d61e977ac663fc80bdf195aa914a1ad85979512842"
+            "7d78e571d76f3674f2d527d61e977ac663fc80bdf195aa914a1ad85979512842",
+            "959453d6152123acb4566e373ad1a15d4b3d5ce214186cca5c965428973c85a5",
+            "d8eec577fabf133d61e6802b1de5adc6e60f5f007af3dc8aa115b5de5c3c3625",
+            "25b6af272d4af2766a77aee277f070bef9d4dfab904d944deca2fe76a7a46b09",
+            "aa5bac28c4147d2b1d86105e3de16f19ea8569802b793a1b9500dc2cd393f774"
           ]
         },
         "panorama": {

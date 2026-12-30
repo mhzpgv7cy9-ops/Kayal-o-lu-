@@ -1,46 +1,70 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T23:24:00+03:00",
+  "checkedAt": "2026-12-31T00:07:00+03:00",
   "headlines": [
     {
-      "category": "İNGİLTERE • DEVRE",
-      "title": "Devre: Newcastle 2-0 Nottingham Forest",
-      "body": "Harvey Barnes 10. ve 20. dakikalarda iki gol kaydetti; ev sahibi ilk yarıyı iki farkla önde tamamladı.",
+      "category": "İNGİLTERE • CANLI",
+      "title": "Newcastle 2-2 Nottingham Forest",
+      "body": "77. dakika civarı: Harvey Barnes 10 ve 20’de iki gol buldu; Liam Delap 49, Morgan Gibbs-White 62’de skoru eşitledi. Forest 19 şut, Newcastle 11 şut.",
       "source": "Sportradar canlı skor ve maç istatistikleri",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
-      "publishedAt": "2026-12-30T23:24:00+03:00"
+      "publishedAt": "2026-12-31T00:07:00+03:00"
     },
     {
-      "category": "İNGİLTERE • DEVRE",
-      "title": "Devre: Manchester United 1-0 Sunderland",
-      "body": "Old Trafford'da Marcus Rashford 2. dakikada ağları buldu. İlk 45 dakika United'ın üstünlüğüyle tamamlandı.",
+      "category": "İNGİLTERE • CANLI",
+      "title": "Manchester United 2-0 Sunderland",
+      "body": "77. dakika civarı: Marcus Rashford 2’de, Bruno Fernandes 67’de gol attı. United 5 isabetli şut, Sunderland 0.",
       "source": "Sportradar canlı skor ve maç istatistikleri",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
-      "publishedAt": "2026-12-30T23:24:00+03:00"
+      "publishedAt": "2026-12-31T00:07:00+03:00"
     },
     {
-      "category": "İNGİLTERE • DEVRE",
-      "title": "Devre: Fulham 1-2 Arsenal",
-      "body": "Bassey (12′), Hincapié (20′), Tzolis (41′): Fulham 1-2 Arsenal. İlk yarı Arsenal üstünlüğüyle tamamlandı.",
+      "category": "İNGİLTERE • CANLI",
+      "title": "Fulham 1-2 Arsenal",
+      "body": "78. dakika civarı: Calvin Bassey 12, Piero Hincapié 20, Christos Tzolis 41. Arsenal 13 şutun 7’sinde kaleyi buldu.",
       "source": "Sportradar canlı skor ve maç istatistikleri",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
-      "publishedAt": "2026-12-30T23:24:00+03:00"
+      "publishedAt": "2026-12-31T00:07:00+03:00"
     },
     {
-      "category": "İNGİLTERE • DEVRE",
-      "title": "Devre: Coventry 1-2 Brentford, Palace 0-0 Bournemouth",
-      "body": "Coventry'de Anthony (5′), Rudoni (27′) ve Igor Thiago (45′) gol attı. Crystal Palace ile Bournemouth devreye golsüz girdi.",
+      "category": "İNGİLTERE • CANLI",
+      "title": "Coventry City 1-2 Brentford",
+      "body": "76. dakika civarı: Jaidon Anthony 5, Jack Rudoni 27, Igor Thiago 45 (penaltı). Frank Onyeka 66’da ikinci sarıdan atıldı.",
       "source": "Sportradar canlı skor ve maç istatistikleri",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
-      "publishedAt": "2026-12-30T23:24:00+03:00"
+      "publishedAt": "2026-12-31T00:07:00+03:00"
     },
     {
-      "category": "İSKOÇYA • İLK YARI",
-      "title": "İskoçya'da Motherwell ve Kilmarnock öne geçti",
-      "body": "İlk yarıda Motherwell adına Lukas Fadinger, Kilmarnock adına Joe Hugill gol buldu. Dundee kalecisi Owen Goodman Rangers karşısında kırmızı kart gördü.",
-      "source": "The Guardian • maç canlı anlatımı",
+      "category": "İNGİLTERE • CANLI",
+      "title": "Crystal Palace 0-1 Bournemouth",
+      "body": "72. dakikada David Brooks ağları buldu. Bournemouth 14 şut, Palace 6. Maç devam ediyor.",
+      "source": "Sportradar canlı skor ve maç istatistikleri",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
+      "publishedAt": "2026-12-31T00:07:00+03:00"
+    },
+    {
+      "category": "İNGİLTERE • CANLI",
+      "title": "Aston Villa 2-0 Liverpool",
+      "body": "50. dakika civarı: Pau Torres 21, John McGinn 26’da penaltıdan gol attı. Tyrone Mings 40’ta kırmızı kart gördü.",
+      "source": "Sportradar canlı skor ve maç istatistikleri",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
+      "publishedAt": "2026-12-31T00:07:00+03:00"
+    },
+    {
+      "category": "İNGİLTERE • CANLI",
+      "title": "Ipswich Town 0-1 Chelsea",
+      "body": "İlk yarı: Moisés Caicedo 37. dakikada kafa golü attı; Malo Gusto asist yaptı. Chelsea 11 şut, Ipswich 2.",
+      "source": "Sportradar canlı skor ve maç istatistikleri",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
+      "publishedAt": "2026-12-31T00:07:00+03:00"
+    },
+    {
+      "category": "İSKOÇYA • DEVRE",
+      "title": "Rangers 2-0 Dundee, Celtic 1-1 Dundee United",
+      "body": "Devrede Rangers 2-0 önde (Kim Min-Su 2 gol); Dundee United 1-1 Celtic, Aberdeen 1-1 Motherwell, Kilmarnock 2-0 Falkirk, Hibernian 1-0 St Mirren, St Johnstone 0-0 Hearts.",
+      "source": "The Guardian canlı maç raporu",
       "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
-      "publishedAt": "2026-12-30T23:10:51+03:00"
+      "publishedAt": "2026-12-30T23:38:00+03:00"
     },
     {
       "category": "SON DAKİKA • SATRANÇ",
@@ -153,22 +177,6 @@
       "source": "A-Leagues resmî maç raporu",
       "url": "https://aleagues.com.au/news/glory-regain-top-spot-after-lincoln-late-show-against-roar/",
       "publishedAt": "2026-12-30T12:18:45+03:00"
-    },
-    {
-      "category": "TÜRKİYE FUTBOL",
-      "title": "Alanyaspor’un devre arası kampı 2 Ocak’ta başlayacak",
-      "body": "Başkan Hasan Çavuşoğlu, takımın 2 Ocak’tan itibaren Belek’te altı günlük kamp yapacağını açıkladı. Teknik ekibin takviye planlaması sürerken ikinci yarı hazırlıkları Cengiz Aydoğan Tesisleri’nde başlıyor.",
-      "source": "İHA / Spor.com.tr",
-      "url": "https://spor.com.tr/futbol/alanyaspor-cavusoglu-devre-arasi-transfer/",
-      "publishedAt": "2026-12-30T12:05:00+03:00"
-    },
-    {
-      "category": "SU SPORLARI",
-      "title": "Paletli yüzme şampiyonasının sonuçları paylaşıldı",
-      "body": "Federasyonun açıklamasına göre 24-27 Aralık’ta İzmir’de yapılan sezonun ilk Türkiye Şampiyonası’na 497 sporcu katıldı. Ege Şükür beş, Zeynep Nisa Karaca dört altın madalya kazandı.",
-      "source": "A Spor / TSSF",
-      "url": "https://www.aspor.com.tr/diger-sporlar/2026/12/30/sualti-sporlarinda-sezonun-ilk-sampiyonlari-madalyalarini-aldilar",
-      "publishedAt": "2026-12-30T12:01:00+03:00"
     }
   ]
 }

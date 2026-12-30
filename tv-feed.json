@@ -1,42 +1,42 @@
 {
   "version": 1,
-  "edition": "2026-12-30T23:24:00+03:00",
+  "edition": "2026-12-31T00:07:00+03:00",
   "status": "verified",
   "headlines": [
     {
-      "category": "İNGİLTERE • DEVRE",
-      "title": "Devre: Newcastle 2-0 Nottingham Forest",
-      "body": "Harvey Barnes 10. ve 20. dakikalarda iki gol kaydetti; ev sahibi ilk yarıyı iki farkla önde tamamladı.",
+      "category": "İNGİLTERE • CANLI",
+      "title": "Newcastle 2-2 Nottingham Forest",
+      "body": "77. dakika civarı: Harvey Barnes 10 ve 20’de iki gol buldu; Liam Delap 49, Morgan Gibbs-White 62’de skoru eşitledi. Forest 19 şut, Newcastle 11 şut.",
       "source": "Sportradar canlı skor ve maç istatistikleri",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
     },
     {
-      "category": "İNGİLTERE • DEVRE",
-      "title": "Devre: Manchester United 1-0 Sunderland",
-      "body": "Old Trafford'da Marcus Rashford 2. dakikada ağları buldu. İlk 45 dakika United'ın üstünlüğüyle tamamlandı.",
+      "category": "İNGİLTERE • CANLI",
+      "title": "Manchester United 2-0 Sunderland",
+      "body": "77. dakika civarı: Marcus Rashford 2’de, Bruno Fernandes 67’de gol attı. United 5 isabetli şut, Sunderland 0.",
       "source": "Sportradar canlı skor ve maç istatistikleri",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
     },
     {
-      "category": "İNGİLTERE • DEVRE",
-      "title": "Devre: Fulham 1-2 Arsenal",
-      "body": "Bassey (12′), Hincapié (20′), Tzolis (41′): Fulham 1-2 Arsenal. İlk yarı Arsenal üstünlüğüyle tamamlandı.",
+      "category": "İNGİLTERE • CANLI",
+      "title": "Fulham 1-2 Arsenal",
+      "body": "78. dakika civarı: Calvin Bassey 12, Piero Hincapié 20, Christos Tzolis 41. Arsenal 13 şutun 7’sinde kaleyi buldu.",
       "source": "Sportradar canlı skor ve maç istatistikleri",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
     },
     {
-      "category": "İNGİLTERE • DEVRE",
-      "title": "Devre: Coventry 1-2 Brentford, Palace 0-0 Bournemouth",
-      "body": "Coventry'de Anthony (5′), Rudoni (27′) ve Igor Thiago (45′) gol attı. Crystal Palace ile Bournemouth devreye golsüz girdi.",
+      "category": "İNGİLTERE • CANLI",
+      "title": "Aston Villa 2-0 Liverpool",
+      "body": "50. dakika civarı: Pau Torres 21, John McGinn 26’da penaltıdan gol attı. Tyrone Mings 40’ta kırmızı kart gördü.",
       "source": "Sportradar canlı skor ve maç istatistikleri",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
     },
     {
-      "category": "MANİSA SPOR",
-      "title": "Manisa spor okullarının 2027 kayıt programı açıklandı",
-      "body": "Büyükşehir Belediyespor’un 13 branşta düzenleyeceği kurslarda ilk dersler 4 Ocak’ta başlayacak. Hafta sonu grupları için 5 Ocak’ta başvuru alınacak; ilk dersler 9 Ocak’ta yapılacak.",
-      "source": "İHA / Spor.com.tr",
-      "url": "https://spor.com.tr/diger-sporlar/manisa-buyuksehir-belediyespor-spor-okullari-13-bransta-kayit-basladi/"
+      "category": "İNGİLTERE • CANLI",
+      "title": "Ipswich Town 0-1 Chelsea",
+      "body": "İlk yarı: Moisés Caicedo 37. dakikada kafa golü attı; Malo Gusto asist yaptı. Chelsea 11 şut, Ipswich 2.",
+      "source": "Sportradar canlı skor ve maç istatistikleri",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
     }
   ],
   "documentary": {
@@ -73,15 +73,5 @@
     "sha256": "423f6d4397b2c58ced597aa1ef258121a4af261e79118b2dc78ab6ec12f8c05e",
     "source": "https://www.youtube.com/watch?v=fyFSvqkbQ6o",
     "notes": "Kulübün yetkili YouTube Studio hesabından resmi İndir; kullanıcı tarafından yeniden yayınlanması istendi. Orijinal görüntüler korunarak 480p30, ses filtreleme ve seviye payı."
-  },
-  "longProgramme": {
-    "title": "23.24 • Gece Futbol Bülteni | İlk yarı skorları",
-    "seconds": 56,
-    "bytes": 1438939,
-    "sha256": "9f03b96cabb197a440ab3b137a7e63289dbcac8147322ac3c9d781e29ca2e849",
-    "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/81e080b469f6e4fb76016cf5fb5f382d5584608f/staging/night-halftime-20261230-2320/programme.mp4",
-    "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/81e080b469f6e4fb76016cf5fb5f382d5584608f/staging/night-halftime-20261230-2320/rights.json",
-    "notes": "23.20 TSİ kaydı, beş Premier League ilk yarı skoru 23.24'te tekrar doğrulandı. Münevver Şimşek kurgusal AI sunucu, gerçek Türkçe anlatım, özgün skor grafikleri ve atıflı Old Trafford arşiv fotoğrafı. Sonuç değil devre skoru. 56,23 saniye, SHA256 ve tam decode doğrulandı.",
-    "presenter": "Münevver Şimşek"
   }
 }
