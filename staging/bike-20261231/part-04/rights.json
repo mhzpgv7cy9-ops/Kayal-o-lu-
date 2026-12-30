@@ -1,0 +1,72 @@
+{
+  "chapter": {
+    "id": "04",
+    "source": "track",
+    "start": 95,
+    "duration": 269,
+    "title": "BİSİKLETİN İKİ YÜZÜ",
+    "topic": "PİST BİSİKLETİ • ANTRENMAN",
+    "sub": "Alkmaar, Hollanda • 2013, serbest velodrom antrenmanı",
+    "credit": "Video: Patrick Savalle • CC BY 3.0 • creativecommons.org/licenses/by/3.0/ • Kesit; Türkçe anlatım ve grafik eklendi.",
+    "rightsUrl": "https://commons.wikimedia.org/wiki/File:Indoor_cycling_on_the_velodrome_of_Alkmaar,_Netherlands._W._Gopro_hero3_black.webm",
+    "factSources": [
+      "https://www.uci.org/article/what-is-track-cycling/6yFQsdYGiuw1bIWiLS6Hxq",
+      "https://www.uci.org/article/about-track-cycling/1du7QkAFLchuURUZw3eool"
+    ],
+    "cues": [
+      [
+        2,
+        "Bisikletin iki yüzü belgeselimizin ikinci durağı Hollanda. Alkmar'daki velodromda, iki bin on üç yılına ait bir serbest antrenmandayız. Bu görüntüler resmî bir yarıştan değil, bir bisikletçinin kask kamerasıyla kaydedilen antrenmandan geliyor. Pist bisikletini sporcuların bakışına yakın bir açıdan izliyoruz."
+      ],
+      [
+        45,
+        "Pist bisikleti, eğimli virajlara sahip oval bir yarış alanında yapılıyor. Dünya şampiyonalarında ve olimpiyatlarda standart pist uzunluğu iki yüz elli metre. Bisikletçilerin sürati arttıkça bu eğimli virajlarda doğru çizgiyi takip etmesi ve dengesini koruması önem kazanıyor."
+      ],
+      [
+        89,
+        "Pist bisikletinin yarış programında kısa mesafeli sürat disiplinleri ve daha uzun, dayanıklılığa dayalı yarışlar bulunuyor. Sprint yarışında rakibi geçmek için doğru anda hızlanmak önemliyken, dayanıklılık yarışlarında enerjinin yönetilmesi ve grup içindeki konum öne çıkıyor."
+      ],
+      [
+        134,
+        "Takım takibi gibi disiplinlerde sporcular sırayla öne geçerek belirli bir ritim oluşturmaya çalışırlar. Başarılı bir takımın yalnızca hızlı sürücülerden değil, birlikte hareket edebilen ve görev paylaşımı yapabilen sporculardan oluşması gerekir."
+      ],
+      [
+        180,
+        "Antrenmanlarda sporcular hem hız ve dayanıklılık hem de bisiklet kontrolü üzerinde çalışır. Sürüş tekniği ve yarış taktiği ayrı ayrı geliştirilir. Farklı yarış türlerinin gerektirdiği beceriler de antrenman programlarının çeşitlenmesini sağlar."
+      ],
+      [
+        226,
+        "Krakov'daki bisiklet polosu sahasından Alkmar'daki velodroma uzanan bu yolculukta, aynı aracın iki ayrı spor kültürünün parçasına dönüştüğünü gördük. Birinde top ve kale, diğerinde hız ve pist var. Her ikisinin ortak noktası ise düzenli çalışma, koordinasyon ve spor sevgisi. Kayalıoğluspor TV'de yeni bir spor belgeselinde görüşmek üzere."
+      ]
+    ]
+  },
+  "source": {
+    "key": "track",
+    "file": "track.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Indoor_cycling_on_the_velodrome_of_Alkmaar%2C_Netherlands._W._Gopro_hero3_black.webm",
+    "sha256": "ae4856e1ce206b475485d50eeba4d2bf7c1fdf95344032a95ba3ddf8f40763dd",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vp8",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1440,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "580.360000",
+        "size": "434699661"
+      }
+    }
+  },
+  "license": "CC BY 3.0 Unported",
+  "sourceCredits": "Video: Patrick Savalle • CC BY 3.0 • creativecommons.org/licenses/by/3.0/ • Kesit; Türkçe anlatım ve grafik eklendi.",
+  "narration": "original Turkish EMA female synthetic voice (offline)",
+  "music": "original quiet procedural harmonic pad, no external music",
+  "reproduction": "source video-only; credit with original author, license link, modification notice visible; no endorsement implied",
+  "finalSha256": "aa5bac28c4147d2b1d86105e3de16f19ea8569802b793a1b9500dc2cd393f774"
+}

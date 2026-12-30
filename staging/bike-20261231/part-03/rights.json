@@ -1,0 +1,84 @@
+{
+  "chapter": {
+    "id": "03",
+    "source": "polo",
+    "start": 858,
+    "duration": 429,
+    "title": "BİSİKLETİN İKİ YÜZÜ",
+    "topic": "BİSİKLET POLOSU • FİNAL",
+    "sub": "Kraków, Polonya • 2013 Avrupa şampiyonası, ilk final • Edisons – Call Me Daddy",
+    "credit": "Video: Szymon Furmaniak • CC BY 3.0 • creativecommons.org/licenses/by/3.0/ • Bölümlere ayrıldı; anlatım ve grafik eklendi.",
+    "rightsUrl": "https://commons.wikimedia.org/wiki/File:European_Hardcourt_Bike_Polo_Championship_2013.webm",
+    "factSources": [
+      "https://www.nahardcourt.com/about/",
+      "https://www.nahardcourt.com/introduction-to-squad/"
+    ],
+    "cues": [
+      [
+        2,
+        "Krakov'daki Avrupa şampiyonası ilk finalinin son bölümündeyiz. Bisiklet polosu, yüksek bütçeli bir spor altyapısından doğan bir oyun değil. Modern sert zemin biçiminin gelişiminde, kentlerde bisiklet kullanan insanların oluşturduğu küçük spor toplulukları önemli rol oynadı."
+      ],
+      [
+        47,
+        "Sporun Kuzey Amerika'daki modern biçimi, bisikletli kuryelerin bir araya gelmesiyle Seattle'da yaygınlaşmaya başladı. Daha sonra farklı şehirlerde kurulan topluluklar, turnuvalar ve ortak kurallar geliştirdi. Bisiklet polosu böylece amatör sporun uluslararası bir örneği haline geldi."
+      ],
+      [
+        96,
+        "Bir turnuvanın düzenlenmesi, sahadaki oyuncuların yanında çok sayıda gönüllünün de emeğini gerektirir. Sahanın hazırlanması, güvenlik, hakemler, müsabaka sırası ve sonuçların kaydı, sporun düzenli biçimde devam etmesini sağlayan unsurlardır."
+      ],
+      [
+        145,
+        "Bu tür spor dallarında ekipmanın uygunluğu önem taşır. Kask gibi koruyucu malzemeler, güvenli bir oyun alanı ve sporcuların birbirlerine saygı göstermesi, müsabakanın sürdürülebilir olmasını destekler. Kurallar, yalnızca rekabeti değil, sporcuların güvenliğini de korumayı amaçlar."
+      ],
+      [
+        194,
+        "Farklı ülkelerdeki topluluklar, takım sayılarını ve müsabaka sürelerini kendi organizasyonlarına göre uyarlayabiliyor. Üçe üç formatının yanı sıra, oyuncu değişikliklerine izin veren başka oyun biçimleri de gelişti. Bu çeşitlilik, sporun farklı topluluklarda yaşamasına katkı sağlıyor."
+      ],
+      [
+        244,
+        "Bir bisiklet polosu finalinin atmosferi, büyük stadyumlardaki spor karşılaşmalarından farklı olabilir. Ancak taraftar heyecanı, oyuncuların ortak amacı ve müsabakanın oluşturduğu bağ, bütün takım sporlarında tanıdığımız duygular."
+      ],
+      [
+        295,
+        "Spor kültürü sadece profesyonel liglerden ibaret değil. Kentlerde ve mahallelerde kendi imkanlarıyla kulüp kuran, spor alanlarını kullanan, turnuvalar düzenleyen insanlar, yeni spor dallarının gelişmesinde önemli rol oynuyor. Bisiklet polosunun tarihi de bu gerçeği hatırlatıyor."
+      ],
+      [
+        347,
+        "Krakov'daki karşılaşmayı tamamladıktan sonra bisikletin başka bir dünyasına geçeceğiz. Bu kez kalelerin olmadığı, süratin ve dayanıklılığın farklı biçimlerde öne çıktığı bir pistteyiz. Hollanda'da bir velodrom antrenmanından görüntüler eşliğinde, pist bisikletini tanıyacağız."
+      ],
+      [
+        397,
+        "Bir spor dalının kuralları değişebilir, ama takım arkadaşlarına güvenmek, çalışma disiplini ve rakibe saygı, sporun ortak değerleridir."
+      ]
+    ]
+  },
+  "source": {
+    "key": "polo",
+    "file": "polo.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6c/European_Hardcourt_Bike_Polo_Championship_2013.webm/European_Hardcourt_Bike_Polo_Championship_2013.webm.480p.vp9.webm",
+    "sha256": "a94f71cc4716dd79760a51ef846766124b737803aa2d43ef3e80bf701aff3110",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vp9",
+          "codec_type": "video",
+          "width": 854,
+          "height": 480,
+          "r_frame_rate": "30000/1001"
+        }
+      ],
+      "format": {
+        "duration": "1287.119000",
+        "size": "173386063"
+      }
+    }
+  },
+  "license": "CC BY 3.0 Unported",
+  "sourceCredits": "Video: Szymon Furmaniak • CC BY 3.0 • creativecommons.org/licenses/by/3.0/ • Bölümlere ayrıldı; anlatım ve grafik eklendi.",
+  "narration": "original Turkish EMA female synthetic voice (offline)",
+  "music": "original quiet procedural harmonic pad, no external music",
+  "reproduction": "source video-only; credit with original author, license link, modification notice visible; no endorsement implied",
+  "finalSha256": "25b6af272d4af2766a77aee277f070bef9d4dfab904d944deca2fe76a7a46b09"
+}
