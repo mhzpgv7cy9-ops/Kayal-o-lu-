@@ -1,0 +1,26 @@
+{
+  "programme": "Sporun Görsel Hafızası",
+  "source": {
+    "id": "05",
+    "file": "frogner1927.webm",
+    "title": "SPORUN TOPLUMSAL YÜZÜ",
+    "place": "OSLO • 1927",
+    "year": "1927",
+    "credit": "Hans Berge • Norveç Ulusal Kütüphanesi • PDM-owner (kamu malı)",
+    "type": "GERÇEK STADYUM ETKİNLİĞİ",
+    "duration": 348.188,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Idrettsm%C3%B8nstring_Frogner_stadion_%281927%29.webm",
+    "sha256": "6f7716a23e2f09ec777a923b1b8a688b92bc0cbd13f83ada55c81b11681c41b9",
+    "license": "PDM-owner declaration; National Library URN no-nb_digifilm_800916_20211123, Hans Berge 1877–1934; video-only",
+    "rightsUrl": "https://commons.wikimedia.org/wiki/File:Idrettsm%C3%B8nstring_Frogner_stadion_(1927).webm",
+    "factSource": "https://urn.nb.no/URN:NBN:no-nb_digifilm_800916_20211123"
+  },
+  "mediaRights": "PDM-owner declaration; National Library URN no-nb_digifilm_800916_20211123, Hans Berge 1877–1934; video-only",
+  "edits": "Preserved complete original video imagery; no original soundtrack; added Turkish original synthetic narration, original locally synthesized pad, branded side panels and factual labeling. Visual-only archival download; no third-party music.",
+  "rightsSource": "https://commons.wikimedia.org/wiki/File:Idrettsm%C3%B8nstring_Frogner_stadion_(1927).webm",
+  "factualSource": "https://urn.nb.no/URN:NBN:no-nb_digifilm_800916_20211123",
+  "sourceCheckpoint": "libfile_bc1970d04aa08191ab8c60bf6f0870c9",
+  "voiceCheckpoint": "libfile_5dcfaac614c481919b2dc61aa90f56ca",
+  "fullDecode": "PASS",
+  "audioVerification": "[Parsed_ebur128_0 @ 0x7f0abc003240] Summary:\n\n  Integrated loudness:\n    I:         -18.1 LUFS\n    Threshold: -32.7 LUFS\n\n  Loudness range:\n    LRA:        21.6 LU\n    Threshold: -42.7 LUFS\n    LRA low:   -39.0 LUFS\n    LRA high:  -17.4 LUFS\n\n  True peak:\n    Peak:       -2.4 dBFS\n[out#0/null @ 0x5584248cd540] video:0KiB audio:65276KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:05:48.17 bitrate=N/A speed=49.5x    \n"
+}

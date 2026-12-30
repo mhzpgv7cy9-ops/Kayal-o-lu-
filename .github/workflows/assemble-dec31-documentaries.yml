@@ -1,0 +1,46 @@
+name: Assemble verified Dec 31 documentary programme parts
+on:
+  push:
+    branches: [tv-hourly]
+    paths:
+      - staging/antarctica-20261231-1100/part-01/manifest.sha256
+      - staging/sports-history-20261231-1300/part-03/manifest.sha256
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: tv-hourly
+          fetch-depth: 1
+          sparse-checkout: |
+            staging/antarctica-20261231-1100
+            staging/sports-history-20261231-1300
+      - name: Verify and assemble exact media
+        shell: bash
+        run: |
+          set -euo pipefail
+          for d in staging/antarctica-20261231-1100/part-{01,02,03} staging/sports-history-20261231-1300/part-{03,04,05}; do
+            (cd "$d"; sha256sum -c chunks.sha256; cat chunk-*.bin > programme.mp4; sha256sum -c manifest.sha256; test "$(stat -c%s programme.mp4)" -lt 95000000)
+          done
+      - name: Commit verified video and remove temporary chunk copies
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "KayaliCast bulletin assembler"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for d in staging/antarctica-20261231-1100/part-{01,02,03} staging/sports-history-20261231-1300/part-{03,04,05}; do
+            git add "$d/programme.mp4"
+            git rm "$d"/chunk-*.bin
+          done
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Assemble six verified Dec 31 documentary parts"
+          for i in 1 2 3; do
+            if git push origin HEAD:tv-hourly; then exit 0; fi
+            git fetch origin tv-hourly
+            git rebase origin/tv-hourly
+          done
+          exit 1

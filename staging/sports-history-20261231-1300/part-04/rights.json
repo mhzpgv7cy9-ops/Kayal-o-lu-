@@ -1,0 +1,27 @@
+{
+  "programme": "Sporun Görsel Hafızası",
+  "source": {
+    "id": "04",
+    "file": "turkey1924-video-only.mp4",
+    "title": "AY-YILDIZ MOSKOVA'DA",
+    "place": "MOSKOVA • 16 KASIM 1924",
+    "year": "1924",
+    "credit": "1924 Sovyet film kaydı • Wikimedia Commons / kamu malı • Maç bilgisi TFF",
+    "type": "GERÇEK MİLLÎ MAÇ GÖRÜNTÜSÜ",
+    "duration": 50.523516,
+    "mpd": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ae/1924_%2816.11%29_USSR-Turkey-3-0_Friendly_Match.webm/1924_%2816.11%29_USSR-Turkey-3-0_Friendly_Match.webm.3x1080p.vp9.fmp4.mpd",
+    "videoRepresentation": "1",
+    "sha256": "deee0cd1bd87bba17d646ae2c7020159d2b23289c6d0279f9cb846fe40dcc78b",
+    "license": "Russia/source country PD for pre-1943 film, US PD; ONLY DASH video representation downloaded, never original/multiplexed audio",
+    "rightsUrl": "https://commons.wikimedia.org/wiki/File:1924_(16.11)_USSR-Turkey-3-0_Friendly_Match.webm",
+    "factSource": "https://www.tff.org/Default.aspx?macID=2830&pageID=29"
+  },
+  "mediaRights": "Russia/source country PD for pre-1943 film, US PD; ONLY DASH video representation downloaded, never original/multiplexed audio",
+  "edits": "Preserved complete original video imagery; no original soundtrack; added Turkish original synthetic narration, original locally synthesized pad, branded side panels and factual labeling. Visual-only archival download; no third-party music.",
+  "rightsSource": "https://commons.wikimedia.org/wiki/File:1924_(16.11)_USSR-Turkey-3-0_Friendly_Match.webm",
+  "factualSource": "https://www.tff.org/Default.aspx?macID=2830&pageID=29",
+  "sourceCheckpoint": "libfile_bc1970d04aa08191ab8c60bf6f0870c9",
+  "voiceCheckpoint": "libfile_5dcfaac614c481919b2dc61aa90f56ca",
+  "fullDecode": "PASS",
+  "audioVerification": "[Parsed_ebur128_0 @ 0x7f3b8c003240] Summary:\n\n  Integrated loudness:\n    I:         -17.8 LUFS\n    Threshold: -30.0 LUFS\n\n  Loudness range:\n    LRA:        22.2 LU\n    Threshold: -39.9 LUFS\n    LRA low:   -38.9 LUFS\n    LRA high:  -16.7 LUFS\n\n  True peak:\n    Peak:       -3.3 dBFS\n[out#0/null @ 0x556073544080] video:0KiB audio:9472KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:50.51 bitrate=N/A speed=54.7x    \n"
+}
