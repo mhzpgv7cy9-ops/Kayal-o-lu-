@@ -64,5 +64,5 @@ export function createCastBulletin(doc,{onStatus=()=>{},onMonitorStatus=()=>{},o
  video.addEventListener('timeupdate',syncNative);video.addEventListener('seeking',()=>{silenceGain();stopNative()});video.addEventListener('seeked',()=>{if(wanted&&ready)monitor(true)});
  nativeAudio.addEventListener('ended',()=>{if(wanted&&key&&!video.ended){nativeStarted=false;nativeFailed=true;fallbackMonitor()}});nativeAudio.addEventListener('error',()=>{if(wanted&&key){nativeStarted=nativePending=false;nativeFailed=true;nativeAudio.muted=true;fallbackMonitor()}});
  function dispose(){dying=true;reset();try{source?.disconnect();dest?.stream.getAudioTracks().forEach(t=>t.stop());void ctx?.close().catch(()=>{})}catch{}ctx=source=dest=monitorGain=null;armed=false}
- return {video,nativeAudio,arm,begin,frame,track,reset,monitor,dispose,get armed(){return armed&&ctx?.state==='running'}};
+ return {video,nativeAudio,arm,begin,frame,track,reset,monitor,dispose,get key(){return key},get armed(){return armed&&ctx?.state==='running'}};
 }
