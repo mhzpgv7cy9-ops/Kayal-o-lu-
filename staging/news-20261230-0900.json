@@ -1,0 +1,67 @@
+{
+  "status": "staged",
+  "edition": "2026-12-30T09:00:00+03:00",
+  "headlines": [
+    {
+      "category": "MANİSA",
+      "title": "Manisa'nın Sultanlar Ligi'nde yeni yıl fikstürü",
+      "body": "Kadınlar voleybolunda Manisa Büyükşehir Belediyespor, iki Ocak Cumartesi günü saat on üçte Aksaray deplasmanında Kuzeyboru ile karşılaşacak. Sekiz Ocak'ta ise Beşiktaş'a konuk olacak.",
+      "source": "TVF • 29 Aralık fikstürü",
+      "url": "https://fikstur.tvf.org.tr/FHS/MjAyNi0yMDI3/Sw==/U1VMVEFOTEFS/Vm9kYWZvbmUgU3VsdGFubGFyIExpZ2k=",
+      "narration": "Manisa'dan voleybol haberleriyle başlıyoruz. Vodafone Sultanlar Ligi'nde Manisa Büyükşehir Belediye Spor'un yeni yıldaki ilk karşılaşması, Aksaray deplasmanında Kuzeyboru ile olacak. Türkiye Voleybol Federasyonu'nun yayımladığı maç programında, iki Ocak Cumartesi günkü karşılaşmanın başlama saati on üç olarak açıklandı. Manisa ekibinin bir sonraki maçı ise sekiz Ocak Cuma akşamı İstanbul'da Beşiktaş'a karşı oynanacak."
+    },
+    {
+      "category": "TÜRKİYE",
+      "title": "Futsal Ligi başvurularında son gün 6 Ocak",
+      "body": "Türkiye Futbol Federasyonu, yeni sezon Futsal Ligi için başvuruları altı Ocak saat on yediye kadar alıyor. Yedi takımın mücadele edeceği sezonda katılımcılar eleme karşılaşmaları sonucunda belirlenecek.",
+      "source": "TFF • Aralık duyurusu",
+      "url": "https://www.tff.org/default.aspx?ftxtID=52237&pageID=687",
+      "narration": "Futbolda salon sezonuna hazırlıklar devam ediyor. Türkiye Futbol Federasyonu, yeni sezon Futsal Ligi'nde mücadele etmek isteyen kulüpler için başvuruları açtı. Başvuru süresi, altı Ocak Çarşamba günü saat on yedide sona erecek. Federasyonun duyurusuna göre ligde yedi takım mücadele edecek ve bu takımlar eleme aşamasındaki karşılaşmaların ardından kesinleşecek."
+    },
+    {
+      "category": "TÜRKİYE",
+      "title": "Sultanlar Ligi'nin skor lideri Anna Lazareva",
+      "body": "Voleybol Federasyonu'nun yirmi dokuz Aralık akşamı güncellenen istatistiklerinde, Türk Hava Yolları oyuncusu Anna Lazareva üç yüz on iki sayıyla skor sıralamasında zirvede bulunuyor.",
+      "source": "TVF • 29 Aralık 19.00",
+      "url": "https://tvf.org.tr/?lig=2.Lig+Bayan+B+Grubu",
+      "narration": "Voleybolda sezon istatistikleri de güncellendi. Türkiye Voleybol Federasyonu'nun yirmi dokuz Aralık akşamı yayımladığı verilere göre, Türk Hava Yolları forması giyen Anna Lazareva, Sultanlar Ligi'nin sayı kraliçesi konumunda. Pasör çaprazı, üç yüz on iki sayı kaydetti. Bunların iki yüz seksen sekizi hücumdan, on dördü ise bloktan geldi."
+    },
+    {
+      "category": "DÜNYA",
+      "title": "Buz hokeyinde Carolina 30 galibiyete ulaştı",
+      "body": "Carolina Hurricanes, Pittsburgh Penguins'i yediye dört yenerek bu sezon otuz galibiyete ulaşan ilk takım oldu. Otuz Aralık tarihli kulüp raporuna göre Seth Jarvis iki gol attı.",
+      "source": "NHL / Carolina • 30 Aralık",
+      "url": "https://www.nhl.com/hurricanes/news/recap-canes-find-a-way-to-win-in-pittsburgh",
+      "narration": "Dünya spor gündeminde gözler Kuzey Amerika buz hokeyi ligine çevrildi. Carolina Hurricanes, Pittsburgh Penguins karşılaşmasını yediye dört kazanarak sezonda otuz galibiyete ulaşan ilk takım oldu. Kulübün otuz Aralık tarihli maç raporunda, Seth Jarvis'in karşılaşmayı iki golle tamamladığı belirtildi. Carolina'nın bir sonraki maçı, otuz bir Aralık'ta Detroit deplasmanında oynanacak."
+    }
+  ],
+  "programme": {
+    "title": "09.00 • Spor Gündemi",
+    "seconds": 92,
+    "sha256": "26b6c8a27258aa446a9e3afcbf94426bdfa73cd7caf5e577e5e20ac8a18e4143",
+    "license": "CC0-1.0",
+    "creator": "Kayalıoğluspor TV",
+    "sources": [
+      "https://fikstur.tvf.org.tr/FHS/MjAyNi0yMDI3/Sw==/U1VMVEFOTEFS/Vm9kYWZvbmUgU3VsdGFubGFyIExpZ2k=",
+      "https://www.tff.org/default.aspx?ftxtID=52237&pageID=687",
+      "https://tvf.org.tr/?lig=2.Lig+Bayan+B+Grubu",
+      "https://www.nhl.com/hurricanes/news/recap-canes-find-a-way-to-win-in-pittsburgh"
+    ],
+    "notes": "Dört gerçek haberin doğrulanmış özgün haber metinleri; kaynaklar belirtilmiş, ekran grafikleri özgün, ses EMA Lightning Apache-2.0 ile çevrimdışı Türkçe sentetik spiker. Üçüncü taraf görüntü veya müzik kullanılmadı. CC0 alanı teknik uyum işaretidir; kulüp markasına yeni lisans vermez."
+  },
+  "media": {
+    "path": "staging/news-20261230-0900.mp4",
+    "gitBlobSha": "b7084284ae1595ab26e6e53efee02c339efe1b59",
+    "bytes": 8898335,
+    "durationSeconds": 91.554667,
+    "video": "H264 1280x720 30fps",
+    "audio": "AAC stereo 48kHz",
+    "fullDecode": "passed"
+  },
+  "scriptPath": "staging/news-20261230-0900-script.txt",
+  "tts": {
+    "model": "EMA Lightning 1.3.0",
+    "license": "Apache-2.0",
+    "url": "https://huggingface.co/canberkkkkkk/ema-lightning"
+  }
+}
