@@ -2,7 +2,7 @@ import {createTvQueue,loadTvAsset} from './tv-continuous.js?v=230';
 import {fetchHourlyFeed} from './tv-hourly-feed.js?v=230';
 import {programmeAt,TV_LIBRARY,TV_PROGRAM_SOURCES} from './tv-program-library.js?v=224';
 import {EDITION,PROGRAMS,HEADLINES,clockSlot,scheduledCard} from './tv-schedule.js?v=224';
-import {CAST_NEWS_LOGO} from './cast-news.js?v=212';
+import {CAST_NEWS_LOGO} from './cast-news.js?v=231';
 export function tvScheduleView(doc=document){
  const el=(tag,cls,text)=>{const n=doc.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n};
  const shell=el('section','card tv24-shell'),bar=el('div','tv24-bar'),logo=el('img','tv24-logo');logo.src=CAST_NEWS_LOGO;logo.alt='Kayalıoğluspor TV';

@@ -19,9 +19,9 @@ function measured(ctx,items){
 }
 export function drawCastNews(ctx,state,logo,now=Date.now(),layout=null){
  if(!state?.items?.length)return false;
- const {x=32,y=640,w=1000,h=44,label=115}=layout||{};
+ const {x=32,y=640,w=1000,h=44,label=115,tag='HABER'}=layout||{};
  ctx.save();ctx.fillStyle='rgba(13,19,32,.90)';ctx.fillRect(x,y,w,h);
- ctx.fillStyle='#ae1737';ctx.fillRect(x,y,label,h);ctx.fillStyle='#fff';ctx.font='800 19px system-ui, sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('HABER',x+label/2,y+h/2);
+ ctx.fillStyle='#ae1737';ctx.fillRect(x,y,label,h);ctx.fillStyle='#fff';ctx.font='800 19px system-ui, sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(tag,x+label/2,y+h/2);
  ctx.beginPath();ctx.rect(x+label,y,w-label,h);ctx.clip();ctx.font=font;ctx.textAlign='left';ctx.textBaseline='middle';
  const widths=measured(ctx,state.items),cycle=widths.reduce((a,b)=>a+b,0),offset=castNewsOffset(state.startedAt,cycle,now);
  for(let pos=x+label-offset;pos<x+w;){

@@ -68,3 +68,19 @@ test('Turbonet preserves its original purple while HerGross and other sponsor pa
   assert.equal(color,purple?'#390761':'#f7f5ef');assert.ok(f.calls.some(c=>c[0]==='image'&&c[1]===sponsor));
  }
 });
+test('TV-only analytics band rotates verified standings scores and fixtures while preserving the independent crawl and clock',async()=>{
+ const {magazineStats}=await import('../public/cast-magazine.js'),pages=magazinePages(),cards=magazineStats(pages);
+ assert.ok(cards.some(c=>c.name==='3  KAYALIOĞLU'&&c.metric==='18 P'&&c.detail==='8 O  /  +8 AV'));
+ assert.ok(cards.some(c=>c.tag==='SONUÇ'&&c.metric==='4 - 5'));assert.ok(cards.some(c=>c.tag==='FİKSTÜR'&&c.metric==='10.01 13:00'));
+ const media={videoWidth:484,videoHeight:360,readyState:2},logo={width:256,height:256},opts={bulletin:{media,name:'KAYALIOĞLUSPOR TV · Chamonix 1924'},logo,tvStats:true,match,clockRunning:false,clockPhase:'ready',magazineCaption:'KAYALIOĞLUSPOR TV',magazineTitle:'HABER',magazinePagesData:pages,magazineStartedAt:now,newsTicker:castNewsState(['Kayan haber'],now),test:false};
+ for(const t of [now,now+6000,now+12000]){
+  const f=fake();drawBroadcastFrame(f.canvas,{...opts,newsNow:t});
+  assert.ok(f.calls.some(x=>x[1]==='SPOR VERİLERİ'));assert.ok(f.calls.some(x=>x[1]==='Chamonix 1924'));assert.ok(f.calls.some(x=>x[1]==='GÜNDEM'));
+  assert.ok(!f.calls.some(x=>x[1]==='KAYALIOĞLUSPOR TV'||x[1]==='HABER'));
+  const mark=f.calls.find(x=>x[0]==='image'&&x[1]===logo);assert.ok(mark[4]>=58&&mark[5]>=58);
+  assert.ok(f.calls.some(x=>x[1]==='18:00'));assert.ok(f.calls.some(x=>x[0]==='image'&&x[1]===media));
+  if(t===now)assert.ok(f.calls.some(x=>x[1]==='22 P'));if(t===now+6000)assert.ok(f.calls.some(x=>x[1]==='18 P'));
+ }
+ const live=fake();drawBroadcastFrame(live.canvas,{...opts,clockRunning:true,clockPhase:'first',newsNow:now});assert.ok(!live.calls.some(x=>x[1]==='SPOR VERİLERİ'));assert.ok(live.calls.some(x=>x[1]==='12:00'));
+ const waiting=fake();drawBroadcastFrame(waiting.canvas,{...opts,bulletin:null,tvStats:true,newsNow:now});assert.ok(waiting.calls.some(x=>x[1]==='SPOR VERİLERİ'));
+});
