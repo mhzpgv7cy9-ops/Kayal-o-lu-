@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T18:27:59+03:00",
+  "checkedAt": "2026-12-30T19:09:00+03:00",
   "headlines": [
     {
-      "category": "SATRANÇ KADINLAR",
-      "title": "Bodhana Sivanandan dünya yıldırım satrancı finaline yükseldi",
-      "body": "İstanbul'daki şampiyonada İngiliz Bodhana Sivanandan, Lu Miaoyi karşısında ilk üç oyunda 2,5 puanla finale yükseldi. 18.20 itibarıyla Zhu Jiner-Tan Zhongyi eşleşmesi 1,5-1,5.",
-      "source": "FIDE resmî yarışma sonuçları",
-      "url": "https://s2.chess-results.com/tnr1576577.aspx?SNode=S0&art=2&lan=1",
-      "publishedAt": "2026-12-30T18:20:21+03:00"
-    },
-    {
-      "category": "SATRANÇ",
-      "title": "Ediz Gürel dünya yıldırım satrancı yarı finalinde 1,5-0,5 önde",
-      "body": "İstanbul’da 19 turu 13,5 puanla dördüncü bitiren Ediz Gürel yarı finale yükseldi. Hans Niemann karşısında ilk oyunu kazandı, ikinciyi berabere bitirdi. 18.03 itibarıyla skor 1,5-0,5.",
+      "category": "SON DAKİKA",
+      "title": "Millî satranççı Ediz Gürel dünya yıldırım finalinde",
+      "body": "Ediz Gürel, Hans Niemann karşısında ilk ve üçüncü oyunları kazandı, ikinci oyunda berabere kaldı. 18.53 itibarıyla 2,5-0,5 üstünlükle finale yükseldi.",
       "source": "FIDE resmî yarışma sonuçları",
       "url": "https://s2.chess-results.com/tnr1576578.aspx?SNode=S0&art=2&lan=1",
-      "publishedAt": "2026-12-30T18:03:47+03:00"
+      "publishedAt": "2026-12-30T18:53:31+03:00"
+    },
+    {
+      "category": "SATRANÇ KADINLAR",
+      "title": "Dünya yıldırım satrancında Zhu-Sivanandan finali",
+      "body": "Zhu Jiner yarı finalde Tan Zhongyi'yi 2,5-1,5 geçti. 11 yaşındaki Bodhana Sivanandan Lu Miaoyi karşısında 2,5-0,5 kazandı. İki isim finalde karşılaşacak.",
+      "source": "FIDE resmî yarışma sonuçları",
+      "url": "https://s2.chess-results.com/tnr1576577.aspx?SNode=S0&art=2&lan=1",
+      "publishedAt": "2026-12-30T18:44:37+03:00"
     },
     {
       "category": "MANİSA BASKETBOL",
