@@ -73,5 +73,15 @@
     "sha256": "423f6d4397b2c58ced597aa1ef258121a4af261e79118b2dc78ab6ec12f8c05e",
     "source": "https://www.youtube.com/watch?v=fyFSvqkbQ6o",
     "notes": "Kulübün yetkili YouTube Studio hesabından resmi İndir; kullanıcı tarafından yeniden yayınlanması istendi. Orijinal görüntüler korunarak 480p30, ses filtreleme ve seviye payı."
+  },
+  "longProgramme": {
+    "title": "00.12 • Gece Yarısı Spor Haberleri | Münevver Şimşek",
+    "seconds": 265,
+    "bytes": 7726860,
+    "sha256": "c3394f129125fde8630312c5ccd94d94d080d332da20bf025c706dcbed6a483a",
+    "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/12df3ef98c1a03759df6ee9a866cd0cc80de9c7b/staging/night-20261231-0012/programme.mp4",
+    "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/12df3ef98c1a03759df6ee9a866cd0cc80de9c7b/staging/night-20261231-0012/rights.json",
+    "notes": "4:25, 00.07 canlı skor ayrıntıları ve 00.12 son dakika. 7 Premier Lig maçı, 6 İskoçya devre skoru. Gerçek lisanslı arşiv oyuncu/stadyum fotoğrafı, 2011 antrenman arşiv klibi, hareketli özgün istatistik, yapay zekâ sunucu. Üçüncü taraf CC lisansları korunur. Maçlar final değil. SHA256 ve full decode PASS.",
+    "presenter": "Münevver Şimşek"
   }
 }

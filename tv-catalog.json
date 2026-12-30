@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T21:07:00Z",
+  "updatedAt": "2026-12-30T21:17:00Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -907,6 +907,21 @@
       "creator": "Kayalıoğluspor TV; CC BY 3.0 arşiv kaynakları hak belgesinde",
       "notes": "Özgün Türkçe anlatım; gerçek lisanslı 2013 bisiklet arşiv görüntüleri, kaynak ve lisans atıfları video içinde ve haklar belgesinde. Üçüncü taraf görüntülerin CC BY 3.0 lisansı korunur. Tam decode, uzaktan SHA256 ve byte doğrulandı.",
       "publishedAt": "2026-12-30T21:07:00Z"
+    },
+    {
+      "id": "c3394f129125fde8630312c5ccd94d94d080d332da20bf025c706dcbed6a483a",
+      "sha256": "c3394f129125fde8630312c5ccd94d94d080d332da20bf025c706dcbed6a483a",
+      "title": "00.12 • Gece Yarısı Spor Haberleri | Münevver Şimşek",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 265,
+      "bytes": 7726860,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/12df3ef98c1a03759df6ee9a866cd0cc80de9c7b/staging/night-20261231-0012/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/12df3ef98c1a03759df6ee9a866cd0cc80de9c7b/staging/night-20261231-0012/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV; açık lisanslı arşiv medya atıfları hak belgesinde",
+      "notes": "4:25, 00.07 canlı skor ayrıntıları ve 00.12 son dakika. 7 Premier Lig maçı, 6 İskoçya devre skoru. Gerçek lisanslı arşiv oyuncu/stadyum fotoğrafı, 2011 antrenman arşiv klibi, hareketli özgün istatistik, yapay zekâ sunucu. Üçüncü taraf CC lisansları korunur. Maçlar final değil. SHA256 ve full decode PASS.",
+      "publishedAt": "2026-12-30T21:17:00Z"
     }
   ],
   "retiredIds": [
