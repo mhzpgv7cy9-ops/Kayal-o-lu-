@@ -1,10 +1,10 @@
 {
   "title": "Mahallenin Hafızası | Or Yehuda Tarım Okulu",
   "programme": {
-    "sha256": "a3a4f545b4a6425a5f27c4f9297f5d0ee91f69f0d1b278301765660b78220775",
-    "durationSeconds": 157.9,
-    "frames": 4737,
-    "bytes": 4586144,
+    "sha256": "bc553414e11b111a5c95cfb52cb196cf1339b370fc35e593a7b4bbc1db733056",
+    "durationSeconds": 159,
+    "frames": 4770,
+    "bytes": 4669577,
     "scenes": [
       {
         "name": "intro",
@@ -54,7 +54,10 @@
         "seconds": 10.9,
         "title": "Mahallenin Hafızası"
       }
-    ]
+    ],
+    "originalSha256": "a3a4f545b4a6425a5f27c4f9297f5d0ee91f69f0d1b278301765660b78220775",
+    "actualContainerDuration": 159.021029,
+    "note": "Closing frozen 1.1 seconds after narration to prevent fractional playback truncation."
   },
   "offairTestNotForBroadcast": {
     "sha256": "ee0fe88682080ba0f25808f669491026a90bf27cb0bc8736ce14db6a99523c20",
