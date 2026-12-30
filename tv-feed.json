@@ -1,35 +1,42 @@
 {
   "version": 1,
-  "edition": "2026-12-30T07:00:00+03:00",
+  "edition": "2026-12-30T08:00:00+03:00",
   "status": "verified",
   "headlines": [
     {
       "category": "MANİSA",
-      "title": "Manisa U17 futbolunda bugün üç maç",
-      "body": "ASKF'nin 25 Aralık tarihli bültenine göre saat 15.00'te Genç Çıkrıkçı–Ahmetli Belediyesi, Salihli Anka–Salihli Ayyıldız ve Manisa Başakşehir–Şehitler Okulu maçları programda.",
-      "source": "Manisa ASKF • 25 Aralık bülteni",
-      "url": "https://manisaaskf.com.tr/haftalik-bultenler/18hafta-bulten"
-    },
-    {
-      "category": "MANİSA",
-      "title": "U14 play-off maçları bugün devam ediyor",
-      "body": "ASKF takviminde saat 14.00'te Mavitaş FK–Kasaba Spor Çobanisa'da; saat 15.00'te Salihli Belediyesi–A. Kavaklıdere Gölmarmara'da yer alıyor. Bunlar ilan edilen fikstür.",
+      "title": "Manisa'da bugün U19 futbolunda üç karşılaşma",
+      "body": "25 Aralık tarihli ASKF bülteninde Anadolu 45–Manisa 1965 Nurlupınar saat 11.00; Çınaroba–Manisaspor ve T. Egeli–Ege Spor saat 13.00'te futbol programında yer alıyor.",
       "source": "Manisa ASKF • 25 Aralık bülteni",
       "url": "https://manisaaskf.com.tr/haftalik-bultenler/18hafta-bulten"
     },
     {
       "category": "TÜRKİYE",
-      "title": "Voleybol okulları için başvuru süresi uzatıldı",
-      "body": "Türkiye Voleybol Federasyonu 29 Aralık'ta voleybol okullarının yeterlilik sertifikası için başvuru son tarihinin 31 Mart 2027'ye uzatıldığını duyurdu.",
-      "source": "TVF • 29 Aralık",
-      "url": "https://tvf.org.tr/icerik/voleybol-okullari-denetim-ve-yeterlilik-sertifikasi-zorunlulugu-hakkinda-duyuru-1"
+      "title": "Gaziantep Safir kadın futbolunda Süper Lig'e yükseldi",
+      "body": "TFF'nin 29 Aralık duyurusuna göre Genç Ülküm'ü 2-0 geçen Gaziantep Safir, 37 puana ulaşarak bitime bir hafta kala 1. Lig B Grubu şampiyonluğunu garantiledi.",
+      "source": "TFF • 29 Aralık",
+      "url": "https://www.tff.org/Default.aspx?ftxtId=52275&pageId=200"
     },
     {
       "category": "DÜNYA",
-      "title": "NBA'de Boston, Cleveland karşısında serisini uzattı",
-      "body": "NBA'nin 28 Aralık maç kaydına göre Boston Celtics, Cleveland Cavaliers'ı 134-120 yenerek art arda 12. galibiyetini aldı. Payton Pritchard 28 sayı kaydetti.",
-      "source": "NBA • 28 Aralık maç kaydı",
-      "url": "https://www.nba.com/game/0022600459-cavaliers-vs-celtics-boston-ma-12-28-2026?watch="
+      "title": "Premier Lig'de bu akşam Manchester United–Sunderland",
+      "body": "29 Aralık tarihli Premier Lig ön haberine göre Manchester United ile Sunderland bugün Old Trafford'da TSİ 22.30'da karşılaşacak. Aston Villa–Liverpool TSİ 23.15'te.",
+      "source": "Premier League • 29 Aralık ön haber",
+      "url": "https://www.premierleague.com/en/news/4809617/preview-sunderland-travel-to-old-trafford"
+    },
+    {
+      "category": "DÜNYA",
+      "title": "Buz hokeyinde Detroit, Buffalo'yu 6-2 yendi",
+      "body": "Detroit Red Wings'in 29 Aralık açıklamasına göre 28 Aralık maçında Buffalo Sabres'ın yedi maçlık galibiyet serisi sona erdi. Kasper ve Raymond ikişer gol attı.",
+      "source": "Detroit Red Wings / NHL • 29 Aralık",
+      "url": "https://www.nhl.com/redwings/news/recap-a-solid-game-overall-from-red-wings-produces-6-2-victory-over-sabres"
+    },
+    {
+      "category": "DÜNYA",
+      "title": "2026 arazi koşularının şampiyonları değerlendirildi",
+      "body": "World Athletics'in 29 Aralık yıl sonu değerlendirmesinde, Ocak ayındaki dünya kros şampiyonasında Jacob Kiplimo'nun üçüncü üst üste zaferi ve Agnes Ngetich'in altını öne çıktı.",
+      "source": "World Athletics • 29 Aralık",
+      "url": "https://www.worldathletics.org/en/news/series/2026-review-cross-country"
     }
   ],
   "documentary": {
@@ -49,17 +56,22 @@
     "notes": "2026 Uganda amatör futbolundan iki CC0 özgün çekim. Türkçe bağlam ve kaynak kredileri eklendi; özgün ortam sesinin arka plan müziği içerip içermediği kulakla teyit edilemediğinden ses çıkarıldı. Yerel olarak sıfırdan sentezlenen özgün enstrümantal TV fonu eklendi; hiçbir eser ya da müzik kaydı kullanılmadı."
   },
   "programme": {
-    "title": "07.00 • Manisa, Türkiye ve dünya spor gündemi",
-    "seconds": 45,
-    "sha256": "2b025fe32f91df08b3a35e565ab8a8fe31ec696016b176345acddb5f2b8274b3",
+    "title": "08.00 • Sabah Haberleri | Manisa, Türkiye ve dünya",
+    "seconds": 186,
+    "sha256": "608429586d95a4244f9d0eb2b10a9b1ebffbfdf460ea5083af411155f46e3635",
     "license": "CC0-1.0",
     "creator": "Kayalıoğluspor TV",
     "sources": [
       "https://manisaaskf.com.tr/haftalik-bultenler/18hafta-bulten",
-      "https://tvf.org.tr/icerik/voleybol-okullari-denetim-ve-yeterlilik-sertifikasi-zorunlulugu-hakkinda-duyuru-1",
-      "https://www.nba.com/game/0022600459-cavaliers-vs-celtics-boston-ma-12-28-2026?watch="
+      "https://www.youtube.com/watch?v=fyFSvqkbQ6o",
+      "https://www.tff.org/Default.aspx?ftxtId=52275&pageId=200",
+      "https://www.tff.org/Default.aspx?ftxtId=52270&pageId=200",
+      "https://www.premierleague.com/en/news/4809617/preview-sunderland-travel-to-old-trafford",
+      "https://www.premierleague.com/en/news/4790704",
+      "https://www.nhl.com/redwings/news/recap-a-solid-game-overall-from-red-wings-produces-6-2-victory-over-sabres",
+      "https://www.worldathletics.org/en/news/series/2026-review-cross-country"
     ],
-    "notes": "Özgün bilgi grafikleri ve açık lisanslı EMA Lightning (Apache-2.0) ile çevrimdışı Türkçe yapay zekâ seslendirmesi. Üçüncü taraf video, müzik veya fotoğraf kullanılmadı; CC0 alanı uyum işaretidir, kulüp markasına yeni lisans vermez. Dört ayrı haber, 45,154 sn, 720p30 H.264 ve AAC 48 kHz stereo. Tam medya çözümleme kontrolü başarılı."
+    "notes": "Özgün hareketli bilgi grafikleri ve açık lisanslı EMA Lightning (Apache-2.0) ile çevrimdışı Türkçe yapay zekâ seslendirmesi. Kulübün 19 Aralık tarihli kendi maç arşivinden 15,47 saniye (kaynak sesi çıkarıldı, skor maç sonu olarak belirtildi). Üçüncü taraf fotoğraf/video veya müzik kullanılmadı. CC0 alanı yalnızca yayın yazılımıyla uyum işaretidir; kulübün sahip olduğu marka ve görüntülere üçüncü kişiler için yeni lisans verilmez."
   },
   "feature": {
     "title": "Chamonix 1924 Kış Olimpiyatları (1925)",
