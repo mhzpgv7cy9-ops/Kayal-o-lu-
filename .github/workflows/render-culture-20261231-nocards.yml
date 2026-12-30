@@ -2,7 +2,7 @@ name: Render text-free archival culture (isolated staging)
 on:
   push:
     branches: ['staging/culture-20261231']
-    paths: ['staging/culture-20261231/render-input/audio-input.json']
+    paths: ['staging/culture-20261231/render-input/audio-input.json', '.github/workflows/render-culture-20261231-nocards.yml']
 permissions:
   contents: write
 concurrency:
@@ -11,7 +11,7 @@ concurrency:
 jobs:
   render:
     if: github.ref == 'refs/heads/staging/culture-20261231'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
@@ -29,7 +29,13 @@ jobs:
           cp "$root/render-input/render_no_cards.py" "$root/render-input/Kultur-Sanat-31-Aralik-Senaryo-Kaynak.json" "$work/"
           cp "$root/render-input"/cards-??.json "$work/nocards/"
           python3 -c 'import numpy' || python3 -m pip install --break-system-packages numpy
-          command -v ffmpeg && command -v ffprobe
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg
+          fi
+          command -v ffmpeg
+          command -v ffprobe
+          ffmpeg -version | head -n 2
           python3 - "$root/render-input" "$work" <<'PY'
           import pathlib, hashlib, json, sys
           p=pathlib.Path(sys.argv[1]); q=pathlib.Path(sys.argv[2])
