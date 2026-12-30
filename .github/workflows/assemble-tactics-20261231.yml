@@ -1,0 +1,47 @@
+name: Assemble verified tactical board training archive chapters
+on:
+  push:
+    branches: ['staging/tactics-20261231']
+    paths:
+      - staging/tactics-20261231/part-01/manifest.sha256
+      - staging/tactics-20261231/part-12/manifest.sha256
+permissions:
+  contents: write
+concurrency:
+  group: tactics-20261231-staging-only
+  cancel-in-progress: false
+jobs:
+  assemble:
+    if: github.ref == 'refs/heads/staging/tactics-20261231'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/tactics-20261231
+          fetch-depth: 1
+          sparse-checkout: |
+            staging/tactics-20261231/part-01
+            staging/tactics-20261231/part-12
+      - name: Verify two exact chunk manifests and assemble
+        shell: bash
+        run: |
+          set -euo pipefail
+          for d in staging/tactics-20261231/part-{01,12}; do
+            (cd "$d"; sha256sum -c chunks.sha256; cat chunk-*.bin > programme.mp4; sha256sum -c manifest.sha256)
+          done
+          test "$(stat -c%s staging/tactics-20261231/part-01/programme.mp4)" -eq 8996621
+          test "$(stat -c%s staging/tactics-20261231/part-12/programme.mp4)" -eq 8361959
+      - name: Commit exact MP4s on the isolated staging branch only
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = "refs/heads/staging/tactics-20261231"
+          git config user.name "KayaliCast tactical assembler"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for d in staging/tactics-20261231/part-{01,12}; do
+            git add "$d/programme.mp4"
+            git rm "$d"/chunk-*.bin
+          done
+          git commit -m "Assemble and verify tactical archive chapters 01 and 12"
+          git push origin HEAD:refs/heads/staging/tactics-20261231

@@ -1,0 +1,153 @@
+{
+  "programme": "Taktik Tahtası",
+  "date": "2026-12-31",
+  "slot": "17.00 TSİ",
+  "original_content": "Original Turkish instructional scripts and 39 original schematic animations. Illustrative positions and routes are not actual match tracking.",
+  "synthetic_voice": {
+    "model": "EMA Lightning",
+    "license": "Apache-2.0",
+    "source": "https://huggingface.co/canberkkkkkk/ema-lightning",
+    "note": "same local female generated voice; no external paid endpoint; no music"
+  },
+  "editorial_sources": [
+    {
+      "chapter": 1,
+      "title": "DİZİLİŞİ OKUMAK",
+      "urls": [
+        "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/build-and-progress/possession-game-building-against-a-high-block.php",
+        "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/press-and-regain/8v7-team-game-compact-defending.php"
+      ]
+    },
+    {
+      "chapter": 2,
+      "title": "GERİDEN OYUN KURMA",
+      "urls": [
+        "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/build-and-progress/possession-game-building-against-a-high-block.php",
+        "https://www.fifatrainingcentre.com/en/practice/training-perspectives/on-the-training-ground-with/gilberto-silva/on-the-training-ground-with-gilberto-silva-part-1.php"
+      ]
+    },
+    {
+      "chapter": 3,
+      "title": "MERKEZDEN İLERLEME",
+      "urls": [
+        "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/build-and-progress/possession-game-building-against-a-high-block.php",
+        "https://www.fifatrainingcentre.com/en/practice/training-perspectives/on-the-training-ground-with/gilberto-silva/on-the-training-ground-with-gilberto-silva-part-1.php"
+      ]
+    },
+    {
+      "chapter": 4,
+      "title": "GENİŞLİK VE KORİDORLAR",
+      "urls": [
+        "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/build-and-progress/possession-game-building-against-a-high-block.php",
+        "https://www.fifatrainingcentre.com/en/practice/training-perspectives/on-the-training-ground-with/gilberto-silva/on-the-training-ground-with-gilberto-silva-part-1.php"
+      ]
+    },
+    {
+      "chapter": 5,
+      "title": "YÜKSEK BASKI",
+      "urls": [
+        "https://www.fifatrainingcentre.com/en/game/game-analysis/out-of-possession/high-press.php",
+        "https://www.fifatrainingcentre.com/en/practice/elite-sessions/out-of-possession/defending-as-a-unit.php",
+        "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/press-and-regain/8v7-team-game-compact-defending.php"
+      ]
+    },
+    {
+      "chapter": 6,
+      "title": "ORTA BLOK VE KOMPAKTLIK",
+      "urls": [
+        "https://www.fifatrainingcentre.com/en/practice/elite-sessions/out-of-possession/keeping-the-centre-compact-in-a-4-4-2-mid-press.php",
+        "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/press-and-regain/8v7-team-game-compact-defending.php",
+        "https://www.fifatrainingcentre.com/en/practice/elite-sessions/out-of-possession/defending-as-a-unit.php"
+      ]
+    },
+    {
+      "chapter": 7,
+      "title": "ALÇAK BLOK VE CEZA ALANI",
+      "urls": [
+        "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/press-and-regain/8v7-team-game-compact-defending.php",
+        "https://www.fifatrainingcentre.com/en/practice/elite-sessions/out-of-possession/defending-as-a-unit.php"
+      ]
+    },
+    {
+      "chapter": 8,
+      "title": "TOP KAYBINDA GEÇİŞ",
+      "urls": [
+        "https://www.fifatrainingcentre.com/en/practice/elite-sessions/transition-to-defending/defensive-transitions.php",
+        "https://www.fifatrainingcentre.com/en/practice/elite-sessions/transition-to-defending/counter-pressing.php",
+        "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/press-and-regain/8v7-team-game-compact-defending.php"
+      ]
+    },
+    {
+      "chapter": 9,
+      "title": "TOP KAZANINCA GEÇİŞ",
+      "urls": [
+        "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/transition-to-attacking/6v6-4-possession-game-winning-the-ball-and-transitioning-into-attack.php",
+        "https://www.fifatrainingcentre.com/en/game/game-analysis/set-plays/set-play-routines/defensive-corners-exploiting-attacking-outlets.php"
+      ]
+    },
+    {
+      "chapter": 10,
+      "title": "HÜCUMDA DURAN TOPLAR",
+      "urls": [
+        "https://www.fifatrainingcentre.com/en/practice/elite-sessions/youth-national-teams/france-u17-men/wednesday-session-set-pieces.php",
+        "https://www.fifatrainingcentre.com/en/game/game-analysis/set-plays/set-play-routines/defensive-corners-exploiting-attacking-outlets.php"
+      ]
+    },
+    {
+      "chapter": 11,
+      "title": "SAVUNMADA DURAN TOPLAR",
+      "urls": [
+        "https://www.fifatrainingcentre.com/en/practice/elite-sessions/youth-national-teams/france-u17-men/wednesday-session-set-pieces.php",
+        "https://www.fifatrainingcentre.com/en/game/game-analysis/set-plays/set-play-routines/defensive-corners-exploiting-attacking-outlets.php"
+      ]
+    },
+    {
+      "chapter": 12,
+      "title": "ANTRENMAN TASARIMI",
+      "urls": [
+        "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/build-and-progress/possession-game-building-against-a-high-block.php",
+        "https://www.fifatrainingcentre.com/en/practice/elite-sessions/transition-to-defending/counter-pressing.php",
+        "https://www.fifatrainingcentre.com/en/practice/elite-sessions/youth-national-teams/france-u17-men/wednesday-session-set-pieces.php",
+        "https://www.fifatrainingcentre.com/en/practice/training-perspectives/on-the-training-ground-with/gilberto-silva/on-the-training-ground-with-gilberto-silva-part-1.php"
+      ]
+    },
+    {
+      "chapter": 13,
+      "title": "MAÇI OKUMA VE DEĞERLENDİRME",
+      "urls": [
+        "https://www.fifatrainingcentre.com/en/practice/elite-sessions/out-of-possession/defending-as-a-unit.php",
+        "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/press-and-regain/8v7-team-game-compact-defending.php",
+        "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/transition-to-attacking/6v6-4-possession-game-winning-the-ball-and-transitioning-into-attack.php"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "file": "manutd-2011.webm",
+      "title": "Manchester United Practice Session at Red Bull Arena",
+      "date": "2011-07-26",
+      "author": "cbetancourt",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Manchester_United_Practice_Session_at_Red_Bull_Arena.webm",
+      "original_source": "https://www.youtube.com/watch?v=Wx9a7xERMrc",
+      "modification": "14-second opening source excerpt, no audio, encoded VP9; programme uses 1s–13s, resized, on-screen title and CC credit; illustrative archive training, not the diagram's actual application.",
+      "sha256": "36cc3180924ffbbb5cacb45b58a630bf0a940e76e28e19b6bdf61da0a8b6102e",
+      "size": 3798153
+    },
+    {
+      "file": "mawogola-2026.webm",
+      "title": "Mawogola football team players training",
+      "date": "2026-11-11",
+      "author": "Samson Ssemakadde",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Mawogola_football_team_players_training.webm",
+      "modification": "No original audio, encoded VP9; programme uses 0.1s–8.1s, resized, on-screen credit, illustrative warm-up rather than the described passing exercise.",
+      "sha256": "69956f01688a46b1556ccc3f533be9bec035debd50776ddeb2a8fc18cf17801f",
+      "size": 1583072
+    }
+  ],
+  "qa_ledger": "qa.json",
+  "note": "Archive footage is illustrative only; original audio removed. No unlicensed match footage or music."
+}
