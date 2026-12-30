@@ -56,19 +56,19 @@
     "notes": "2026 Uganda amatör futbolundan iki CC0 özgün çekim. Türkçe bağlam ve kaynak kredileri eklendi; özgün ortam sesinin arka plan müziği içerip içermediği kulakla teyit edilemediğinden ses çıkarıldı. Yerel olarak sıfırdan sentezlenen özgün enstrümantal TV fonu eklendi; hiçbir eser ya da müzik kaydı kullanılmadı."
   },
   "programme": {
-    "title": "04.00 • Türk ve dünya spor gündemi",
-    "seconds": 52,
-    "sha256": "feaeb21c00839ce76274902e9686607a9c90f5f015f7c7eabc3e1b21ef2344e7",
+    "title": "06.00 • Manisa, Türkiye ve dünya spor gündemi",
+    "seconds": 58,
+    "sha256": "1816c99836f8782f237e4c62d19c989c66861de4cf891d29957c3b7f56511d9c",
     "license": "CC0-1.0",
     "creator": "Kayalıoğluspor TV",
     "sources": [
-      "https://inside.fifa.com/organisation/president/news/infantino-visits-world-cup-2034-aramco-stadium-al-khobar-saudi-arabia",
-      "https://www.nba.com/game/cle-vs-bos-0022600459",
-      "https://manisaaskf.com.tr/fikstur",
-      "https://www.tbf.org.tr/ligler/national-teams/haber/turkiye-sigorta-basketbol-super-ligi-nde-13-hafta-devam-ediyor-2026-12-27",
-      "https://tvf.org.tr/"
+      "https://manisaaskf.com.tr/haftalik-bultenler/18hafta-bulten",
+      "https://www.tff.org/Default.aspx?hafta=16&pageId=1751",
+      "https://www.premierleague.com/en/news/4809446",
+      "https://tvf.org.tr/icerik/veteranlar-turnuvasi-hakkinda-duyuru1",
+      "https://www.nba.com/pacers/news/haliburton-siakam-both-top-20-in-east-in-first-fan-returns-for-2027-all-star-voting"
     ],
-    "notes": "Özgün bilgi grafikleri ve yapay zekâ Türkçe seslendirme. Üçüncü taraf video, müzik veya fotoğraf kullanılmadı; CC0 alanı uyum işaretidir, kulüp markasına yeni lisans vermez."
+    "notes": "Özgün bilgi grafikleri ve açık lisanslı EMA Lightning (Apache-2.0) ile çevrimdışı Türkçe yapay zekâ seslendirmesi. Üçüncü taraf video, müzik veya fotoğraf kullanılmadı; CC0 alanı uyum işaretidir, kulüp markasına yeni lisans vermez."
   },
   "feature": {
     "title": "Chamonix 1924 Kış Olimpiyatları (1925)",
