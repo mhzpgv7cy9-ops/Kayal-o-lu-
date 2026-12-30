@@ -1,0 +1,101 @@
+name: Prepare Pompeii 1913 full silent feature
+on:
+  push:
+    branches: [tv-hourly]
+    paths:
+      - .github/workflows/prepare-pompeii-1913.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kayalicast-pompeii-1913
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: tv-hourly
+          fetch-depth: 1
+      - name: Verify exact public-domain silent source and encode
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/pompeii"
+          cd "$RUNNER_TEMP/pompeii"
+          curl --fail --location --retry 3 --max-time 240 --user-agent 'KayaliCastArchive/1.0 (public domain silent film)' 'https://upload.wikimedia.org/wikipedia/commons/0/04/Last_Days_of_Pompei_%281913%29.webm' -o source.webm
+          echo '5ed7af6276645efefd3d4e505d3dd00d502e7eaf164d08e122c7a98b3941e542  source.webm' | sha256sum -c -
+          test "$(stat -c%s source.webm)" = 451280760
+          test -z "$(ffprobe -v error -select_streams a -show_entries stream=index -of csv=p=0 source.webm)"
+          ffmpeg -hide_banner -loglevel error -y -f lavfi -i 'color=c=0x10141c:s=1280x720:r=30:d=6' -i source.webm -f lavfi -i 'anullsrc=r=48000:cl=stereo' -filter_complex "[0:v]drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf:text='POMPEII NIN SON GUNLERI (1913)':fontcolor=white:fontsize=48:x=(w-tw)/2:y=210,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf:text='Mario Caserini / Eleuterio Rodolfi':fontcolor=white:fontsize=32:x=(w-tw)/2:y=300,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf:text='Wikimedia Commons | Public Domain Mark 1.0':fontcolor=white:fontsize=28:x=(w-tw)/2:y=400[intro];[1:v]scale=960:720:flags=lanczos,pad=1280:720:160:0,setsar=1,fps=30[film];[intro][film]concat=n=2:v=1:a=0[v]" -map '[v]' -map 2:a:0 -c:v libx264 -preset ultrafast -pix_fmt yuv420p -crf 25 -maxrate 430k -bufsize 860k -g 60 -keyint_min 60 -sc_threshold 0 -force_key_frames 'expr:gte(t,n_forced*1200)' -c:a aac -b:a 32k -ar 48000 -ac 2 -shortest -f segment -segment_time 1200 -reset_timestamps 1 -segment_format mp4 -segment_format_options movflags=+faststart part-%02d.mp4
+          python - <<'PY'
+          import json, glob, hashlib, pathlib, subprocess
+          parts=[]
+          for p in sorted(glob.glob('part-*.mp4')):
+              f=pathlib.Path(p)
+              v=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-show_format','-of','json',p]))
+              s=v['streams']; duration=float(v['format']['duration'])
+              assert s[0]['codec_name']=='h264' and s[0]['width']==1280 and s[0]['height']==720 and s[0]['r_frame_rate']=='30/1'
+              assert s[1]['codec_name']=='aac' and s[1]['channels']==2
+              assert 5 < duration <=1202 and 1000 < f.stat().st_size < 90000000
+              subprocess.run(['ffmpeg','-v','error','-xerror','-i',p,'-f','null','-'],check=True)
+              parts.append({'file':p,'durationSeconds':round(duration),'bytes':f.stat().st_size,'sha256':hashlib.sha256(f.read_bytes()).hexdigest()})
+          assert len(parts)==5 and 5285 <= sum(x['durationSeconds'] for x in parts) <=5295,parts
+          pathlib.Path('manifest.json').write_text(json.dumps(parts,indent=2))
+          print(json.dumps(parts,indent=2))
+          PY
+          cat > sources.txt <<'TXT'
+          Pompeii'nin Son Günleri / Gli ultimi giorni di Pompei (1913)
+          Yönetmenler: Mario Caserini (1874–1920), Eleuterio Rodolfi (1876–1933).
+          Kaynak: https://commons.wikimedia.org/wiki/File:Last_Days_of_Pompei_(1913).webm
+          Orijinal dosya: https://upload.wikimedia.org/wikipedia/commons/0/04/Last_Days_of_Pompei_%281913%29.webm
+          Public Domain Mark 1.0: https://creativecommons.org/publicdomain/mark/1.0/
+          Commons: eser kaynak ülkede, ABD'de ve ölümden sonra en fazla 80 yıl koruma uygulayan ülkelerde kamu malı olarak işaretlenmiştir. Diğer ülkelerde süre farklı olabilir. YouTube Content ID ihtarı verilmeyeceği garanti edilmez.
+          Kaynak SHA256: 5ed7af6276645efefd3d4e505d3dd00d502e7eaf164d08e122c7a98b3941e542
+          Kaynakta ses akışı yoktur. Özgün sessiz görüntü ve ara yazılar korunur; dış müzik kullanılmaz. 6 saniyelik kaynak kartı eklenir; 480x360 kaynak 720p 30 fps çıkışa ölçeklenerek 5 ardışık bölüme ayrılır. Sessiz AAC uyumluluk içindir.
+          Türkçe dublaj veya altyazı eklenmemiştir.
+          TXT
+      - name: Commit media and update V17 catalog and night slot atomically
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "KayaliCast feature assembler"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin tv-hourly
+            git reset --hard origin/tv-hourly
+            dst=public/media/features/pompeii-1913
+            mkdir -p "$dst"
+            cp "$RUNNER_TEMP/pompeii"/part-*.mp4 "$RUNNER_TEMP/pompeii"/manifest.json "$RUNNER_TEMP/pompeii"/sources.txt "$dst/"
+            git add "$dst"
+            git diff --cached --quiet || git commit -m 'Add verified 88-minute silent Pompeii feature in five compressed parts'
+            export MEDIA_COMMIT="$(git rev-parse HEAD)"
+            python - <<'PY'
+          import json, pathlib, os, datetime
+          from zoneinfo import ZoneInfo
+          catp=pathlib.Path('tv-catalog.json');schp=pathlib.Path('tv-schedule.json')
+          cat=json.loads(catp.read_text());sch=json.loads(schp.read_text())
+          parts=json.loads(pathlib.Path('public/media/features/pompeii-1913/manifest.json').read_text())
+          now=datetime.datetime.now(ZoneInfo('Europe/Istanbul')).isoformat()
+          base='https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/'+os.environ['MEDIA_COMMIT']+'/public/media/features/pompeii-1913/'
+          ids=[]
+          for n,v in enumerate(parts,1):
+              ident=v['sha256'];ids.append(ident)
+              if not any(x['id']==ident for x in cat['items']):
+                  cat['items'].append(dict(id=ident,sha256=ident,title=f'Gece Sineması • Pompeii’nin Son Günleri (1913) • {n}/{len(parts)}',type='feature',date='2026-12-31',durationSeconds=v['durationSeconds'],bytes=v['bytes'],url=base+v['file'],source=base+'sources.txt',license='Public Domain',notes='Tam sessiz uzun metrajın sıralı bölümü. Kaynakta ses yok; 720p sıkıştırılmış. Lisans ve ülkesel kapsam kaynak dosyasında.',publishedAt=now))
+          day=next(d for d in sch['days'] if d['date']=='2026-12-31')
+          night=day['slots']['night']['items']
+          rejected={'8d84d292d1f84d0668f54e1f8d34278b9d6f56c4a28204b4f1926ea39ac9543b','838dc248093db95581512a9d1bae4d7defd54bbbce614153ced29b5f220cd188'}
+          day['slots']['night']['items']=[v for v in night if v not in rejected and v not in ids]+ids
+          for key,slot in day['slots'].items():
+              if key!='night':assert not set(ids)&set(slot['items'])
+          cat['updatedAt']=sch['updatedAt']=now
+          catp.write_text(json.dumps(cat,ensure_ascii=False,indent=2)+'\n');schp.write_text(json.dumps(sch,ensure_ascii=False,indent=2)+'\n')
+          PY
+            git add tv-catalog.json tv-schedule.json
+            git diff --cached --quiet || git commit -m 'Schedule verified complete feature for 31 December V17 night slot'
+            if git push origin HEAD:tv-hourly; then exit 0; fi
+          done
+          exit 1
