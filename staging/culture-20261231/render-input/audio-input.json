@@ -1,0 +1,39 @@
+{
+  "1": {
+    "sha256": "f6446e6f71704d6c4d67d3157698824669ee16c2d86f41148156e115e80bbd78",
+    "bytes": 10868264,
+    "chunks": [
+      {
+        "name": "audio-1-00.bin",
+        "bytes": 6240000,
+        "gitBlobSha": "2aed6b1cb1f51e00905e43216aaa9fb92feb4a1c"
+      },
+      {
+        "name": "audio-1-01.bin",
+        "bytes": 4628264,
+        "gitBlobSha": "bab6ad3a625c8344fcb878099f691de2291cfabf"
+      }
+    ]
+  },
+  "3": {
+    "sha256": "33f6035811e9d2cd46c6c3920d6558d475bac327dbb0bc38d957bc70252036cb",
+    "bytes": 13398659,
+    "chunks": [
+      {
+        "name": "audio-3-00.bin",
+        "bytes": 6240000,
+        "gitBlobSha": "26969a13fcb9f41d844d637f5f4a96501240df7d"
+      },
+      {
+        "name": "audio-3-01.bin",
+        "bytes": 6240000,
+        "gitBlobSha": "43e303d86ac44b6be62ce7e9d0e0e95b3e6d2cce"
+      },
+      {
+        "name": "audio-3-02.bin",
+        "bytes": 918659,
+        "gitBlobSha": "5c56e1be246c377b0db15663026c2bebd6be2411"
+      }
+    ]
+  }
+}

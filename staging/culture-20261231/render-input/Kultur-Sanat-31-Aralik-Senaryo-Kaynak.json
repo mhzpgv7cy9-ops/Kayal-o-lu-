@@ -1,0 +1,248 @@
+{
+  "programme": "Çizginin Canlanışı: Sessiz Sinemada Hayal Gücü",
+  "scheduled": "2026-12-31 15:00 TSİ",
+  "durationSeconds": 1688,
+  "note": "Three distinct archive films in chronological order. No download of modern music; genuine video-only source clips. Turkish synthetic female narration, original self-composed quiet procedural ambient accompaniment and chapter/source credits. No fabricated images. Source films retain original visible staging and exact chronological sequence; last fraction of each second truncated for precise chapters. Film prints may differ from other existing versions.",
+  "chapters": [
+    {
+      "stem": "melies",
+      "title": "Çizginin Canlanışı | 1/3: Kamera Bir Sahneye Dönüşüyor",
+      "short": "1902 · AYA YOLCULUK",
+      "credit": "Georges Méliès · Le Voyage dans la Lune (1902) · Wikimedia Commons / Internet Archive · KAMU MALI",
+      "duration": 674,
+      "source": {
+        "stem": "melies",
+        "filename": "Le_Voyage_dans_la_Lune_(Georges_Méliès,_1902).ogv",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Le_Voyage_dans_la_Lune_%28Georges_M%C3%A9li%C3%A8s%2C_1902%29.ogv",
+        "page": "https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_%28Georges_M%C3%A9li%C3%A8s%2C_1902%29.ogv",
+        "sha256": "8e7a34b336db47781aded005d80201afbea36d5b666d0bf42047370fb10da8d9",
+        "bytes": 97433491,
+        "sourceDuration": 674.240908,
+        "format": "Original archived video-only Theora; no audio or music downloaded.",
+        "rights": "Public-domain original film; credited author died in 1938, 1941 or 1934 respectively; source publication dates 1902, 1906 and 1914. Commons file identifies public-domain rights. For Gertie this source is the 1914 film in a silent archived print; Commons current file is expressly video-only.",
+        "facts": [
+          "https://www.cinematheque.fr/film/le-voyage-dans-la-lune-52565",
+          "https://www.loc.gov/loc/lcib/9906/animate.html",
+          "https://www.loc.gov/exhibits/cartoonamerica/cartoon-zip.html",
+          "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/"
+        ]
+      },
+      "segments": [
+        {
+          "name": "melies-01",
+          "start": 0,
+          "caption": "1902: Sinemanın hayal gücü",
+          "narration": "Sinema daha genç bir sanat dalıyken Fransız yönetmen Jorj Melyes, kamera ile tiyatronun birleşiminden yeni bir dünya yarattı. Bin dokuz yüz iki tarihli Aya Yolculuk adlı filmde, uzay yolculuğu daha gerçekleşmeden bir grup hayalî bilim insanı Ay’a gidiyor. Bugünkü bölümde önce bu tarihî filmi, sonra hareket eden çizgileri ve sonunda dinozor Gerti’yi izleyeceğiz. Görüntüler orijinal kamu malı sessiz sinema arşivinden, Türkçe anlatım ve eşlik sesi ise bizim yeni hazırladığımız yorumdan geliyor."
+        },
+        {
+          "name": "melies-02",
+          "start": 63,
+          "caption": "Sahne düzeni ve kadraj",
+          "narration": "Burada kameranın tiyatro seyircisine benzer bir konumda kaldığını görüyoruz. Geniş kadrajın içinde oyuncuların hepsi aynı anda hareket ediyor. Dekor, kostüm ve beden dili anlatının önemli araçları. Melyes, görüntüyü yakın planlarla parçalamaktan çok, bir tabloyu izler gibi karmaşık hareketleri sahnenin içinde düzenliyor. Bazen izleyiciye neyin önemli olduğunu oyuncuların bakışları ve işaretleri söylüyor. Bu tarz, erken sinemanın anlatı dilini anlamak için iyi bir örnektir."
+        },
+        {
+          "name": "melies-03",
+          "start": 156,
+          "caption": "Hayalden makineye",
+          "narration": "Filmde toplantıdan sonra fantastik bir uzay aracının hazırlığı başlıyor. Tüm bu sahneler bilimsel bir uçuş belgesi değil, eğlence ve hayal gücü için inşa edilmiş dekorlardır. Jül Vern’in romanlarıyla beslenen dönem hayallerinin sinemaya taşındığını görüyoruz. Melyes’in ustalığı, sahne dekoruyla kamera kaydını kullanarak hiç yaşanmamış bir olayı inandırıcı bir gösteri hâline getirmesinde yatıyor."
+        },
+        {
+          "name": "melies-04",
+          "start": 222,
+          "caption": "Mekanik gösteri",
+          "narration": "Metal işçiliğini anımsatan dekorlar, duman ve kalabalık hazırlık gösterinin temposunu değiştiriyor. Yönetmenin sahne dünyasına hâkimiyetini burada görmek mümkün. Bir nesnenin konumunu değiştirmek, oyuncuyu belirli bir noktada durdurmak, dekoru farklı renkte veya ışıkta göstermek gibi yöntemler, kameranın karşısında görülen dünyanın değişmesine yardım eder. Erken film hilelerinin en etkileyici yanlarından biri, araçların sınırlılığına rağmen elde edilen görsel çeşitliliktir."
+        },
+        {
+          "name": "melies-05",
+          "start": 285,
+          "caption": "Yolculuk başlıyor",
+          "narration": "Aracın kalkışı yaklaşırken oyuncular güçlü jestlerle heyecanı aktarır. Dönemin sessiz filmlerinde sözlü açıklama bulunmadığı için hareketin okunaklı olması özellikle önemlidir. Dekorun arka planı, kostümün biçimi ve oyuncuların sahne üzerindeki yönü her bir hareketi anlaşılır kılar. Kamera çoğunlukla yerinde kalırken hareket sahnenin içinden gelir. Bu nedenle seyirci gözünü resmin bir köşesinden diğerine taşıyarak hikâyeye katılır."
+        },
+        {
+          "name": "melies-06",
+          "start": 342,
+          "caption": "Ay yüzü ve görsel metafor",
+          "narration": "Sinemanın en tanınmış görüntülerinden birini izliyoruz. Ay yüzünün insan yüzü olarak gösterilmesi astronomik bir tasvirden çok masalın parçasıdır. Gerçek bir gök cismini tanıdık bir yüze dönüştüren yönetmen, seyircinin hayalini harekete geçiriyor. Bu yaklaşım günümüzde de fantastik sinemada, reklamda ve animasyonda kullanılan görsel benzetmelerle akrabadır."
+        },
+        {
+          "name": "melies-07",
+          "start": 400,
+          "caption": "Yeni gezegende sahne",
+          "narration": "Yolcuların ulaştığı yer tamamen dekorla kurulmuş bir düş dünyasıdır. Boyalı arka plan, kayaları andıran biçimler ve oyuncuların hareketi derinlik duygusu yaratır. Birazdan ışık, sahne değişimi ve gökyüzüne yerleştirilen figürler farklı bir görsel ritim oluşturacak. Bu sahneleri bugünün özel efektleriyle kıyaslamak yerine o yılların kısıtlı araçlarıyla nasıl hayal kurulduğunu düşünmek daha ilginç."
+        },
+        {
+          "name": "melies-08",
+          "start": 448,
+          "caption": "Göksel imgeler",
+          "narration": "Gökyüzünde beliren imgeler, insan biçimleri, yıldızlar ve diğer gök cisimleri birbirine karışıyor. Bu görüntüler bilimsel gerçekleri öğretmek için değil, yolculuk fikrini şiirsel biçimde anlatmak için tasarlanmış. Melyes, tiyatro sahnesinde mümkün olan görsel numaraları filme taşıyarak onları tekrar izlenebilir ve farklı şehirlere götürülebilir hâle getirdi."
+        },
+        {
+          "name": "melies-09",
+          "start": 493,
+          "caption": "Fantastik mekân ve hareket",
+          "narration": "Kocaman mantarları andıran yeraltı dekoru, hayalî Ay dünyasının bir başka bölümünü oluşturuyor. Oyuncuların sahneye giriş çıkışları ve aniden kaybolan figürler, film hilesinin dikkat çekici örnekleridir. Bir sahneye sihir duygusu katmak için kamera önündeki nesnelerin fiziksel olarak var olması şart değildir. Çekimlerin arasındaki düzenleme de bu hissi oluşturabilir."
+        },
+        {
+          "name": "melies-10",
+          "start": 568,
+          "caption": "Yolculuğun sonu",
+          "narration": "Film şimdi yolcuların geri dönüşüne doğru ilerliyor. Bu arşiv kopyasının kurgu ve gösterim süresi diğer korunmuş kopyalardan farklı olabilir. İzlediğimiz özgün sessiz görüntüler, sinemanın henüz başlangıç yıllarında bile gerçek dünyayı kaydetmenin ötesine geçebildiğini gösteriyor. Şimdi bir başka sanatçının, bu kez tebeşir ve çizgilerle kurduğu dünyaya geçeceğiz."
+        }
+      ]
+    },
+    {
+      "stem": "blackton",
+      "title": "Çizginin Canlanışı | 2/3: Çizgi Hareket Kazanıyor",
+      "short": "1906 · GÜLÜNÇ YÜZLER",
+      "credit": "J. Stuart Blackton · Humorous Phases of Funny Faces (1906) · Library of Congress / Wikimedia Commons · KAMU MALI",
+      "duration": 183,
+      "source": {
+        "stem": "blackton",
+        "filename": "Humorous_Phases_of_Funny_Faces.ogv",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Humorous_Phases_of_Funny_Faces.ogv",
+        "page": "https://commons.wikimedia.org/wiki/File:Humorous_Phases_of_Funny_Faces.ogv",
+        "sha256": "2da6879046844fe385d2d4d5b2d7590905a9122c2fa16ed89d94e02bd7c384b0",
+        "bytes": 19887591,
+        "sourceDuration": 183.116267,
+        "format": "Original archived video-only Theora; no audio or music downloaded.",
+        "rights": "Public-domain original film; credited author died in 1938, 1941 or 1934 respectively; source publication dates 1902, 1906 and 1914. Commons file identifies public-domain rights. For Gertie this source is the 1914 film in a silent archived print; Commons current file is expressly video-only.",
+        "facts": [
+          "https://www.loc.gov/item/00694006/",
+          "https://www.loc.gov/loc/lcib/9906/animate.html",
+          "https://www.loc.gov/exhibits/cartoonamerica/cartoon-zip.html",
+          "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/"
+        ]
+      },
+      "segments": [
+        {
+          "name": "blackton-01",
+          "start": 0,
+          "caption": "1906: Tebeşirden sinemaya",
+          "narration": "Bin dokuz yüz altı tarihli Gülünç Yüzler filminde, Amerikalı sinemacı Cey Stüart Blekton hareketin nasıl yaratılabileceğini basit bir kara tahta üzerinden gösteriyor. Film, animasyon tarihinin önemli erken örneklerinden biri. Bugünkü animasyonlarda kullanılan hareket ilkesini anlamak için modern bilgisayarlara ihtiyaç yok. Bir çizgiyi birkaç aşamada değiştirip bu değişimleri peş peşe göstermek yeterli olabilir."
+        },
+        {
+          "name": "blackton-02",
+          "start": 42,
+          "caption": "Yüzler canlanıyor",
+          "narration": "Sanatçının eli kadraja giriyor ve tahtadaki yüzler yavaş yavaş değişiyor. Her kaş, göz ve ağız hareketi yüzün ifadesini farklılaştırıyor. İzleyici birbirini takip eden görüntüler arasında bir hareket algılıyor. Bu görsel dil, canlı oyuncunun jestleriyle çizilmiş karakterin hareketleri arasında köprü kuruyor. Blekton’un kullandığı kara tahtadaki çizgi, hem dekor hem oyuncu işlevi görüyor."
+        },
+        {
+          "name": "blackton-03",
+          "start": 90,
+          "caption": "Şekil değiştiren çizimler",
+          "narration": "Tahta silindiğinde hikâye yeni bir biçim alıyor. Bir şekil başka bir şekle dönüşebiliyor. Bu, animasyonda dönüşümün ve hareketli tasarımın en basit ama güçlü örneklerinden biridir. Sanatçı seyircinin beklentisini kuruyor, sonra çizgiyi değiştirerek bir sürpriz yaratıyor. Filmin özgün görüntüleri bu ilkenin yüz yıldan daha eski olduğunu hatırlatıyor."
+        },
+        {
+          "name": "blackton-04",
+          "start": 128,
+          "caption": "Hareketten karaktere",
+          "narration": "Bu kısa filmin son bölümünde çizilmiş figürler birbirleriyle etkileşim kuruyor. Hareketin tek başına eğlenceli olabilmesinin yanında artık küçük bir olay örgüsü de kurulabiliyor. Sonraki bölüm bundan daha ileri giderek, çizilmiş bir karakterin kişilik kazanmasını sağlayan bir filme odaklanıyor. Dönemin büyük çizgi sanatçılarından Vinsır Mıkey’in dinozor Gerti’sini birlikte izleyelim."
+        }
+      ]
+    },
+    {
+      "stem": "mccay",
+      "title": "Çizginin Canlanışı | 3/3: Bir Dinozorun Kişiliği",
+      "short": "1914 · DİNOZOR GERTİ",
+      "credit": "Winsor McCay · Gertie the Dinosaur (1914) · Wikimedia Commons · KAMU MALI",
+      "duration": 831,
+      "source": {
+        "stem": "mccay",
+        "filename": "Gertie_the_Dinosaur.ogv",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Gertie_the_Dinosaur.ogv",
+        "page": "https://commons.wikimedia.org/wiki/File:Gertie_the_Dinosaur.ogv",
+        "sha256": "7707e62fd6f8b91dbecb00873c53fb8fc48f33a85edbd17b9f8c20732323a0b4",
+        "bytes": 213627956,
+        "sourceDuration": 831.397233,
+        "format": "Original archived video-only Theora; no audio or music downloaded.",
+        "rights": "Public-domain original film; credited author died in 1938, 1941 or 1934 respectively; source publication dates 1902, 1906 and 1914. Commons file identifies public-domain rights. For Gertie this source is the 1914 film in a silent archived print; Commons current file is expressly video-only.",
+        "facts": [
+          "https://www.loc.gov/item/2006640653/",
+          "https://www.loc.gov/loc/lcib/9906/animate.html",
+          "https://www.loc.gov/exhibits/cartoonamerica/cartoon-zip.html",
+          "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/"
+        ]
+      },
+      "segments": [
+        {
+          "name": "mccay-01",
+          "start": 0,
+          "caption": "1914: Gerti sahneye çıkıyor",
+          "narration": "Vinsır Mıkey, gazetelerde çizgi hikâyeler üreten ve sahnede çizim gösterileri yapan bir sanatçıydı. Bin dokuz yüz on dört tarihli Dinozor Gerti filmi, hareketli çizimin yalnızca şekillerden değil, davranışlarıyla tanınabilen bir karakterden oluşabileceğini gösterdi. Filmin başında gerçek insanların oynadığı bir bölüm, ardından çizilmiş bir dünya var. Bunları aynı tarihî arşiv kopyasından birlikte izleyeceğiz."
+        },
+        {
+          "name": "mccay-02",
+          "start": 63,
+          "caption": "Müze ve merak",
+          "narration": "Filmin açılışında bir grup arkadaş müzeyi geziyor. Dinozor iskeletinin yer aldığı bu sahne, gerçek dünyadaki bir gözlemle sanatçının hayal kurması arasında bağlantı kuruyor. Animasyon burada doğayı birebir kopyalamaktan çok, görülmeyen bir hareketi hayal etmek için kullanılıyor. Bir çizgi karakterin nasıl yürüyeceğini ve nasıl davranacağını tasarlamak, sanatçının kendi gözlemleriyle yaratıcılığı arasındaki dengedir."
+        },
+        {
+          "name": "mccay-03",
+          "start": 137,
+          "caption": "Bir iddia, bir çizim",
+          "narration": "Sahnedeki arkadaş grubu arasında geçen konuşmalar filmin ara yazılarıyla anlatılıyor. Filmde Mıkey’in bir dinozoru hareketli çizgiye dönüştürebileceği fikri ortaya çıkıyor. Bu anlatı, izleyiciye daha sonra göreceği çizilmiş gösterinin arka planını hazırlıyor. O yıllarda çizgi film henüz yaygın bir eğlence biçimi değildi ve izleyicilere bu görüntünün nasıl üretildiğini göstermek de gösterinin bir parçasıydı."
+        },
+        {
+          "name": "mccay-04",
+          "start": 206,
+          "caption": "Çizimlerin emeği",
+          "narration": "Mıkey’in çalışma alanında çok sayıda kâğıt görüyoruz. Bir animasyonun hareketini oluşturabilmek için tek bir güzel çizim yeterli değil. Değişen konumlar ve ifadeler arasında birbirini takip eden görüntüler hazırlanır. Bu uzun ve dikkatli emek, tek tek çizimler perdeye yansıdığında kesintisiz bir hareket duygusuna dönüşür. Bugünkü araçlar farklı olsa da çizimlerin arasındaki hareketi düşünme gereği devam ediyor."
+        },
+        {
+          "name": "mccay-05",
+          "start": 277,
+          "caption": "Gösterinin izleyicisi",
+          "narration": "Filmin canlı oyunculu bölümünde arkadaş grubu tekrar bir araya geliyor. Gösterinin başlayacağı ortam da bir hikâyenin parçası biçiminde kurulmuş. Mıkey’in sinema dışındaki sahne deneyimi burada kendisini gösteriyor. Kongre Kütüphanesinin çizgi sanatı koleksiyonu, sanatçının önce sahnede Gerti’yi tanıtıp sonra ekrandaki hareketlerine göre onunla konuşur gibi gösteri yaptığını anlatıyor."
+        },
+        {
+          "name": "mccay-06",
+          "start": 345,
+          "caption": "Canlı hareketten hayalî harekete",
+          "narration": "Sanatçı perdeyi işaret ediyor. Film, gerçek kişilerden çizilmiş karaktere geçerken seyircinin merakı canlı tutuluyor. Bugünün canlı oyunculu ve animasyonlu filmlerinin uzak bir atası gibi görülebilecek bu yöntem, aynı anlatıda farklı görüntü biçimlerinin birleşebileceğini gösteriyor. Birazdan çizgi sahnedeki Gerti’nin nasıl hareket ettiğini göreceğiz."
+        },
+        {
+          "name": "mccay-07",
+          "start": 410,
+          "caption": "Gerti mağaradan çıkıyor",
+          "narration": "Ara yazıda sanatçı Gerti’yi tanıtıyor ve onun söylediklerini yapacağını aktarıyor. Şimdi bir dinozorun çizilmiş dünyasına geçiyoruz. Gerti’nin başını, boynunu ve gövdesini hareket ettirişine dikkat edin. Sanatçı ağırlık duygusu yaratmak için bedenin her parçasını farklı hızda hareket ettiriyor. Böylelikle izleyen kişi yalnızca değişen çizgileri değil, kendi ağırlığı olan bir karakteri algılıyor."
+        },
+        {
+          "name": "mccay-08",
+          "start": 473,
+          "caption": "Kişilik ve beden dili",
+          "narration": "Bir karakteri akılda kalıcı hâle getiren şey yalnızca biçimi değildir. Her hareketinin bir amacı ve ritmi olması gerekir. Gerti zaman zaman şaşırıyor, duraksıyor ve çevresindeki nesnelere tepki veriyor. Bu hareketler seyirciye onun bir kişiliği olduğu izlenimini veriyor. Çizgilerin arasında geçen zaman, karakterin ruh hâlini anlatmak için büyük önem taşıyor."
+        },
+        {
+          "name": "mccay-09",
+          "start": 532,
+          "caption": "Duyguların çizimi",
+          "narration": "Ara yazılar ve Gerti’nin hareketleri birlikte komik bir olay örgüsü kuruyor. Üzülen ya da sevinen bir hayvanı tek bir yüz ifadesiyle göstermek yerine, başın konumundan gövdenin duruşuna kadar birçok ayrıntı kullanılıyor. Filmdeki karikatürize hareketler gerçek dinozor davranışlarının bilimsel tasviri değil, hayalî bir karakterin mizahi anlatımıdır."
+        },
+        {
+          "name": "mccay-10",
+          "start": 593,
+          "caption": "Bedenin ağırlığı ve zaman",
+          "narration": "Gerti’nin ayağını kaldırması, başını çevirmesi veya yeniden yere oturması farklı hızlarda gerçekleşiyor. Bu hareketlerde bir başlangıç, bir gelişme ve bir duruş var. Animasyonda hareketin bu aşamalarını planlamak, görüntünün ağırlığını ve ritmini belirler. Filmin sade arka planı, bütün dikkatimizi çizilmiş karakterin davranışlarına yöneltiyor."
+        },
+        {
+          "name": "mccay-11",
+          "start": 662,
+          "caption": "Fantastik olaylar",
+          "narration": "Başka figürlerin sahneye girmesi Gerti’nin davranışlarını değiştiriyor. Karakterin çevresinde bulunan nesneler ve diğer canlılar, onun kişiliğini anlamamıza yardım ediyor. Bir izleyici olarak ne yapacağını tahmin etmeye başlıyoruz. Bu tahmin bazen gerçekleşiyor, bazen komik bir sürprizle boşa çıkıyor. Bu da animasyondaki anlatı ritminin önemli bir parçası."
+        },
+        {
+          "name": "mccay-12",
+          "start": 727,
+          "caption": "Etkileşimli bir gösteri",
+          "narration": "Gerti’nin dünyası ile sanatçının dünyası filmin sonunda yeniden birbirine yaklaşır. Mıkey’in önce sahnede gerçekleştirdiği bu etkileşim fikri, çizilmiş bir karakterin canlı bir sanatçıyla aynı hikâyede bulunabilmesini hayal ettiriyordu. Bugün birçok sinema ve televizyon yapımında farklı görüntü biçimleri bir araya geliyor. Bu erken filmler, tekniğin yanında hayal gücüne de ihtiyaç olduğunu hatırlatıyor."
+        },
+        {
+          "name": "mccay-13",
+          "start": 789,
+          "caption": "Bir sanatın hafızası",
+          "narration": "Üç tarihî filmde bir hayalî Ay yolculuğunu, tebeşirle hareket eden çizimleri ve kişilik kazanan dinozor Gerti’yi izledik. Gerçek arşiv görüntülerinden oluşan bu seçki, sinemanın başlangıç yıllarındaki farklı sanatçıların denemelerini ortaya koyuyor. Geçmişin bu yaratıcı çalışmalarına bakarken bir kez daha görüyoruz ki animasyonun özü, hareket eden çizgi ile hayal kuran izleyicinin buluşmasıdır."
+        }
+      ]
+    }
+  ]
+}
