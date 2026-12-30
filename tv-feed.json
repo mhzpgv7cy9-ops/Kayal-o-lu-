@@ -40,18 +40,18 @@
     }
   ],
   "documentary": {
-    "title": "Manisa amatör futbolu • Puan durumu, skorlar ve fikstür",
-    "seconds": 70,
-    "sha256": "d939cb0ab97ccadd5b685c646ab4d8ecac5b04479243ca0f84acf704efde1b82",
-    "license": "CC0-1.0",
-    "creator": "Kayalıoğluspor TV",
+    "title": "Sporun Arşivi • Birmingham 1902 • Bölüm 1/2",
+    "seconds": 209,
+    "sha256": "3bc8dbc455f46950bba95a11d88e548949e3547702c1a16b1366bc37fd45830a",
+    "license": "Public Domain",
+    "creator": "Mitchell & Kenyon / Wikimedia Commons",
     "sources": [
-      "https://manisaaskf.com.tr/puan-durumlari?group=0&league=4&season=1",
-      "https://manisaaskf.com.tr/puan-durumlari?group=0&league=5&season=1",
-      "https://manisaaskf.com.tr/haftalik-bultenler/18hafta-bulten",
-      "https://github.com/mhzpgv7cy9-ops/Kayal-o-lu-/blob/main/public/cast-league-snapshot.js"
+      "https://commons.wikimedia.org/wiki/File:Champion_Athletes_at_Birmingham_(1902).webm"
     ],
-    "notes": "Özgün web reji tasarımı renkleri ve bölümleriyle 10'ar saniyede dönen yedi önceden hazırlanmış ekran. 9 grup puan durumu, ASKF uygulama kaydındaki Akhisar/Merkez B/Salihli skorları, Akhisar 11. hafta planlı fikstürü ve bugünkü altyapı fikstürü. Güncel tablo kaynağı 27.12.2026; fikstür bülteni 25.12.2026. Orijinal transparan kulüp logosu, sentetik Türkçe anlatım, müzik ve üçüncü taraf görüntü yok. Bu video etkileşimli reji değildir; sponsor/aktif canlı saat taklidi kullanılmadı. CC0 alanı teknik uyum işaretidir, markaya yeni lisans vermez."
+    "sourceSha256": [
+      "b946e5beb7b2a014fa1477d5ecf3dc420c9a9b0a639bdddedc75ac30f84271ae"
+    ],
+    "notes": "1902 tarihli özgün sessiz kamu malı belgeselin ilk 208,8 saniyesi, kadraj değiştirilmeden ve kaynak atfı korunarak 480p30 yayın formatına düzenlendi. Yalnızca yeni yerel Türkçe yapay zekâ anlatımı eklendi; kaynak ses akışı yok, müzik yok. Orijinal Arthur Duffey zaman bilgisi Commons açıklamasından. Bölüm 2 aynı filmin devamıdır."
   },
   "programme": {
     "title": "08.10 • Yeni spor haberleri",
