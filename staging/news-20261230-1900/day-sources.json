@@ -1,0 +1,727 @@
+[
+  {
+    "ref": "6515c9f3d294f3db73b4e78da219636c2a895c03",
+    "edition": "2026-12-30T02:00:00+03:00",
+    "headlines": [
+      {
+        "category": "DÜNYA",
+        "title": "Dubai Dünya Spor Zirvesi sona erdi",
+        "body": "Zirve 29 Aralık'ta tamamlandı. Futbol oturumunda İlkay Gündoğan ve eski hakem Pierluigi Collina, oyunun geleceğine ilişkin görüşlerini paylaştı.",
+        "source": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/spor/dunya-spor-zirvesi-sona-erdi/4174883"
+      },
+      {
+        "category": "TÜRKİYE",
+        "title": "Süper Lig 17. hafta takvimi değişti",
+        "body": "TFF, 12, 13 ve 14 Ocak'ta oynanacak Türkiye Kupası son 16 turu eşleşmeleri nedeniyle Süper Lig'in 17. hafta programını güncelledi.",
+        "source": "TFF",
+        "url": "https://www.tff.org/default.aspx?ftxtID=52264&pageID=201"
+      },
+      {
+        "category": "MANİSA",
+        "title": "Akhisar grubunda Kayalıoğluspor üçüncü",
+        "body": "Manisa ASKF'nin son yayımlanan tablosunda Akhisar 1922 22, Karakurt 19, Kayalıoğluspor 18 puanda. Yeni haftalık maç bülteni takip ediliyor.",
+        "source": "Manisa ASKF",
+        "url": "https://manisaaskf.com.tr/puan-durumlari?group=0&league=4&season=1"
+      },
+      {
+        "category": "SPOR",
+        "title": "Türk okçuluğu sezonu 84 madalyayla bitirdi",
+        "body": "Federasyon başkanının açıklamasına göre milli okçular 2026 uluslararası yarışmalarında 33 altın, 29 gümüş ve 22 bronz madalya kazandı.",
+        "source": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/spor/turk-okculugunda-basari-citasi-2026da-yukseldi/4174275"
+      }
+    ],
+    "programme": null
+  },
+  {
+    "ref": "a1fc34a8fc3b8c93a6152a8b86267395e4a5e157",
+    "edition": "2026-12-30T03:00:00+03:00",
+    "headlines": [
+      {
+        "category": "DÜNYA",
+        "title": "FIFA Kadınlar Şampiyonlar Kupası",
+        "body": "FIFA, Miami'de 2027 yılında yapılacak Kadınlar Şampiyonlar Kupası final aşamasının hakem kadrosunu 23 Aralık'ta duyurdu. Yeni gelişmeler takip ediliyor.",
+        "source": "FIFA",
+        "url": "https://inside.fifa.com/all-stories"
+      },
+      {
+        "category": "TÜRKİYE",
+        "title": "Süper Kupa: İzmir'de yarı final",
+        "body": "Trabzonspor ile Fenerbahçe, beş Ocak Salı günü İzmir'de saat yirmi otuzda karşılaşacak. TFF, karşılaşmanın biletlerinin satışa sunulduğunu duyurmuştu.",
+        "source": "TFF • 25 Aralık",
+        "url": "https://www.tff.org/default.aspx?ftxtID=52254&pageID=267"
+      },
+      {
+        "category": "MANİSA",
+        "title": "Manisa amatör futbolundan sonuç arşivi",
+        "body": "On beş Aralık'taki karşılaşmada Ege Spor ile Turgutlu 1984 Spor iki iki berabere kaldı. Manisa ASKF'nin sonuç tablosu 28 Aralık'ta güncellendi.",
+        "source": "Manisa ASKF",
+        "url": "https://manisaaskf.com.tr/fikstur?group=1&league=1&season=1&week=7"
+      },
+      {
+        "category": "SPOR",
+        "title": "Futbolun kuralları: maç topu",
+        "body": "Futbol topunun çevresi altmış sekiz ile yetmiş santimetre arasındadır. Maç başındaki ağırlığı ise dört yüz on ile dört yüz elli gram arasında olmalıdır.",
+        "source": "IFAB • Oyun kuralı 2",
+        "url": "https://www.theifab.com/laws/latest/the-ball/",
+        "original": {
+          "lang": "en_GB",
+          "text": "All balls must be spherical."
+        }
+      }
+    ],
+    "programme": "03.00 • Spor gündemi ve futbolun kuralları"
+  },
+  {
+    "ref": "741ab33d648460c8a985e00557da5ffc694ab21d",
+    "edition": "2026-12-30T04:00:00+03:00",
+    "headlines": [
+      {
+        "category": "DÜNYA",
+        "title": "Dünya Kupası 2034 için stat hazırlıkları",
+        "body": "FIFA'nın 28 Aralık açıklamasına göre Gianni Infantino, Suudi Arabistan'da kırk yedi bin kişilik Aramco Stadı'nı ziyaret etti. Stat ilk maçına 11 Aralık'ta ev sahipliği yaptı.",
+        "source": "FIFA • 28 Aralık",
+        "url": "https://inside.fifa.com/organisation/president/news/infantino-visits-world-cup-2034-aramco-stadium-al-khobar-saudi-arabia"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "NBA: Boston galibiyet serisini 12 maça çıkardı",
+        "body": "Boston Celtics, 28 Aralık'taki Cleveland Cavaliers maçını 134'e 120 kazandı. Payton Pritchard 28 sayıyla oynadı; Boston'ın galibiyet serisi 12 maça çıktı.",
+        "source": "NBA • 28 Aralık",
+        "url": "https://www.nba.com/game/cle-vs-bos-0022600459"
+      },
+      {
+        "category": "MANİSA",
+        "title": "Amatör futbol: Turgutlu'dan sonuç arşivi",
+        "body": "Manisa ASKF'nin 28 Aralık'ta güncellediği sonuç tablosunda, 25 Aralık'ta Turgutlu 1984 Spor'un Turgutlu Futbol'a iki üç yenildiği kayıtlı.",
+        "source": "Manisa ASKF • 28 Aralık",
+        "url": "https://manisaaskf.com.tr/fikstur"
+      },
+      {
+        "category": "TÜRKİYE",
+        "title": "Basketbol Süper Ligi: Tofaş 77-65 Karşıyaka",
+        "body": "Türkiye Basketbol Federasyonu, 27 Aralık'taki 13. hafta karşılaşmasında Tofaş'ın Karşıyaka'yı 77'ye 65 mağlup ettiğini duyurdu.",
+        "source": "TBF • 27 Aralık",
+        "url": "https://www.tbf.org.tr/ligler/national-teams/haber/turkiye-sigorta-basketbol-super-ligi-nde-13-hafta-devam-ediyor-2026-12-27"
+      },
+      {
+        "category": "TÜRKİYE",
+        "title": "Sultanlar Ligi: Manisa'nın sıradaki maçı Kuzeyboru",
+        "body": "TVF'nin 29 Aralık takviminde Manisa Büyükşehir Belediye Spor'un Kuzeyboru ile 2 Ocak Cumartesi günü saat 13.00'te karşılaşacağı yer alıyor.",
+        "source": "TVF • 29 Aralık",
+        "url": "https://tvf.org.tr/"
+      }
+    ],
+    "programme": "04.00 • Türk ve dünya spor gündemi"
+  },
+  {
+    "ref": "4a59f1768395b5b748d56e88bbe2240b532ba677",
+    "edition": "2026-12-30T05:00:00+03:00",
+    "headlines": [
+      {
+        "category": "TÜRKİYE",
+        "title": "Voleybol okulları için sertifika süresi uzatıldı",
+        "body": "TVF, 29 Aralık duyurusunda tüm voleybol okullarının yeterlilik başvurusu için son tarihi 31 Mart 2027'ye kadar uzattığını açıkladı.",
+        "source": "TVF • 29 Aralık",
+        "url": "https://tvf.org.tr/icerik/voleybol-okullari-denetim-ve-yeterlilik-sertifikasi-zorunlulugu-hakkinda-duyuru-1"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "NBA: Denver, DeMar DeRozan ile yollarını ayırdı",
+        "body": "Denver Nuggets, 28 Aralık açıklamasında DeMar DeRozan'ı serbest bıraktığını duyurdu. Altı kez All-Star seçilen oyuncu bu sezon Denver formasıyla 26 maça çıktı.",
+        "source": "Denver Nuggets • 28 Aralık",
+        "url": "https://www.nba.com/nuggets/news/nuggets-waive-demar-derozan"
+      },
+      {
+        "category": "TÜRKİYE",
+        "title": "U18 basketbol: Bugünün İstanbul programı",
+        "body": "TBF'nin 30 Aralık takviminde Fenerbahçe–Teşvikiye Spor saat 17.00'de, Beşiktaş–Darüşşafaka ise saat 20.00'de oynanacak karşılaşmalar arasında.",
+        "source": "TBF • 30 Aralık fikstürü",
+        "url": "https://www.tbf.org.tr/istanbul/"
+      },
+      {
+        "category": "MANİSA",
+        "title": "Amatör futbol: Turgutlu'dan sonuç arşivi",
+        "body": "Manisa ASKF'nin 28 Aralık'ta güncellediği sonuç tablosunda, 25 Aralık'ta Turgutlu 1984 Spor'un Turgutlu Futbol'a iki üç yenildiği kayıtlı.",
+        "source": "Manisa ASKF • 28 Aralık",
+        "url": "https://manisaaskf.com.tr/fikstur"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "NBA'in Ocak ayında iki Avrupa karşılaşması var",
+        "body": "NBA'in 29 Aralık'ta güncellediği takvimde San Antonio Spurs ve New Orleans Pelicans, 14 Ocak'ta Paris'te, 17 Ocak'ta Manchester'da karşılaşacak.",
+        "source": "NBA • 29 Aralık takvim",
+        "url": "https://www.nba.com/news/key-dates"
+      }
+    ],
+    "programme": "04.00 • Türk ve dünya spor gündemi"
+  },
+  {
+    "ref": "dfabb15b2eb5c56355e2a92b559a4611200cc751",
+    "edition": "2026-12-30T06:00:00+03:00",
+    "headlines": [
+      {
+        "category": "MANİSA",
+        "title": "Altyapı futbolunda Manisa'nın 30 Aralık programı",
+        "body": "ASKF'nin 25 Aralık bülteninde bugün Soma Spor–İshakçelebi Belediyesi U17 maçı saat 15.00'te Atatürk'te, Manisa 2014–Gölmarmara U14 maçı aynı saatte Kovalık'ta yer alıyor.",
+        "source": "Manisa ASKF • 25 Aralık bülteni",
+        "url": "https://manisaaskf.com.tr/haftalik-bultenler/18hafta-bulten"
+      },
+      {
+        "category": "TÜRKİYE",
+        "title": "U19 Gelişim Ligi'nde 16. hafta bugün devam ediyor",
+        "body": "TFF'nin 30 Aralık fikstüründe Sakaryaspor–Fatih Karagümrük ve İstanbulspor–Esenler Erokspor karşılaşmaları saat 14.00'te oynanacak maçlar arasında bulunuyor.",
+        "source": "TFF • 30 Aralık fikstürü",
+        "url": "https://www.tff.org/Default.aspx?hafta=16&pageId=1751"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "Premier Lig'de haftanın oyuncusu João Pedro",
+        "body": "Premier Lig'in 29 Aralık açıklamasına göre Chelsea'nin Coventry karşısındaki üç bir galibiyetinde üç gol atan João Pedro, taraftar oylamasında yüzde 59 oyla seçildi.",
+        "source": "Premier League • 29 Aralık",
+        "url": "https://www.premierleague.com/en/news/4809446"
+      },
+      {
+        "category": "TÜRKİYE",
+        "title": "Veteran voleybol turnuvasının ikinci ayağı Bursa'da",
+        "body": "TVF, 29 Aralık duyurusunda turnuvanın ikinci bölümünün 29–31 Ocak 2027'de Bursa Atıcılar Spor Kompleksi'nde, son başvuru tarihinin ise 15 Ocak olduğunu açıkladı.",
+        "source": "TVF • 29 Aralık",
+        "url": "https://tvf.org.tr/icerik/veteranlar-turnuvasi-hakkinda-duyuru1"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "NBA All-Star ilk taraftar oyları açıklandı",
+        "body": "Indiana Pacers'ın 29 Aralık açıklamasına göre Tyrese Haliburton ve Pascal Siakam, Doğu Konferansı'nda ilk 20'ye girdi. Oylama 19 Ocak'a kadar sürecek.",
+        "source": "Indiana Pacers • 29 Aralık",
+        "url": "https://www.nba.com/pacers/news/haliburton-siakam-both-top-20-in-east-in-first-fan-returns-for-2027-all-star-voting"
+      }
+    ],
+    "programme": "06.00 • Manisa, Türkiye ve dünya spor gündemi"
+  },
+  {
+    "ref": "5a241cdb3556bdc95020acd7faa5530b56c1eabb",
+    "edition": "2026-12-30T07:00:00+03:00",
+    "headlines": [
+      {
+        "category": "MANİSA",
+        "title": "Manisa U17 futbolunda bugün üç maç",
+        "body": "ASKF'nin 25 Aralık tarihli bültenine göre saat 15.00'te Genç Çıkrıkçı–Ahmetli Belediyesi, Salihli Anka–Salihli Ayyıldız ve Manisa Başakşehir–Şehitler Okulu maçları programda.",
+        "source": "Manisa ASKF • 25 Aralık bülteni",
+        "url": "https://manisaaskf.com.tr/haftalik-bultenler/18hafta-bulten"
+      },
+      {
+        "category": "MANİSA",
+        "title": "U14 play-off maçları bugün devam ediyor",
+        "body": "ASKF takviminde saat 14.00'te Mavitaş FK–Kasaba Spor Çobanisa'da; saat 15.00'te Salihli Belediyesi–A. Kavaklıdere Gölmarmara'da yer alıyor. Bunlar ilan edilen fikstür.",
+        "source": "Manisa ASKF • 25 Aralık bülteni",
+        "url": "https://manisaaskf.com.tr/haftalik-bultenler/18hafta-bulten"
+      },
+      {
+        "category": "TÜRKİYE",
+        "title": "Voleybol okulları için başvuru süresi uzatıldı",
+        "body": "Türkiye Voleybol Federasyonu 29 Aralık'ta voleybol okullarının yeterlilik sertifikası için başvuru son tarihinin 31 Mart 2027'ye uzatıldığını duyurdu.",
+        "source": "TVF • 29 Aralık",
+        "url": "https://tvf.org.tr/icerik/voleybol-okullari-denetim-ve-yeterlilik-sertifikasi-zorunlulugu-hakkinda-duyuru-1"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "NBA'de Boston, Cleveland karşısında serisini uzattı",
+        "body": "NBA'nin 28 Aralık maç kaydına göre Boston Celtics, Cleveland Cavaliers'ı 134-120 yenerek art arda 12. galibiyetini aldı. Payton Pritchard 28 sayı kaydetti.",
+        "source": "NBA • 28 Aralık maç kaydı",
+        "url": "https://www.nba.com/game/0022600459-cavaliers-vs-celtics-boston-ma-12-28-2026?watch="
+      }
+    ],
+    "programme": "07.00 • Manisa, Türkiye ve dünya spor gündemi"
+  },
+  {
+    "ref": "f567e0ec5927847c83ad49f7cada9bea0d2466c0",
+    "edition": "2026-12-30T08:00:00+03:00",
+    "headlines": [
+      {
+        "category": "MANİSA",
+        "title": "Manisa'da bugün U19 futbolunda üç karşılaşma",
+        "body": "25 Aralık tarihli ASKF bülteninde Anadolu 45–Manisa 1965 Nurlupınar saat 11.00; Çınaroba–Manisaspor ve T. Egeli–Ege Spor saat 13.00'te futbol programında yer alıyor.",
+        "source": "Manisa ASKF • 25 Aralık bülteni",
+        "url": "https://manisaaskf.com.tr/haftalik-bultenler/18hafta-bulten"
+      },
+      {
+        "category": "TÜRKİYE",
+        "title": "Gaziantep Safir kadın futbolunda Süper Lig'e yükseldi",
+        "body": "TFF'nin 29 Aralık duyurusuna göre Genç Ülküm'ü 2-0 geçen Gaziantep Safir, 37 puana ulaşarak bitime bir hafta kala 1. Lig B Grubu şampiyonluğunu garantiledi.",
+        "source": "TFF • 29 Aralık",
+        "url": "https://www.tff.org/Default.aspx?ftxtId=52275&pageId=200"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "Premier Lig'de bu akşam Manchester United–Sunderland",
+        "body": "29 Aralık tarihli Premier Lig ön haberine göre Manchester United ile Sunderland bugün Old Trafford'da TSİ 22.30'da karşılaşacak. Aston Villa–Liverpool TSİ 23.15'te.",
+        "source": "Premier League • 29 Aralık ön haber",
+        "url": "https://www.premierleague.com/en/news/4809617/preview-sunderland-travel-to-old-trafford"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "Buz hokeyinde Detroit, Buffalo'yu 6-2 yendi",
+        "body": "Detroit Red Wings'in 29 Aralık açıklamasına göre 28 Aralık maçında Buffalo Sabres'ın yedi maçlık galibiyet serisi sona erdi. Kasper ve Raymond ikişer gol attı.",
+        "source": "Detroit Red Wings / NHL • 29 Aralık",
+        "url": "https://www.nhl.com/redwings/news/recap-a-solid-game-overall-from-red-wings-produces-6-2-victory-over-sabres"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "2026 arazi koşularının şampiyonları değerlendirildi",
+        "body": "World Athletics'in 29 Aralık yıl sonu değerlendirmesinde, Ocak ayındaki dünya kros şampiyonasında Jacob Kiplimo'nun üçüncü üst üste zaferi ve Agnes Ngetich'in altını öne çıktı.",
+        "source": "World Athletics • 29 Aralık",
+        "url": "https://www.worldathletics.org/en/news/series/2026-review-cross-country"
+      }
+    ],
+    "programme": "08.00 • Sabah Haberleri | Manisa, Türkiye ve dünya"
+  },
+  {
+    "ref": "c747645054e183d44ef0d527935816bad9dc8dec",
+    "edition": "2026-12-30T08:10:00+03:00",
+    "headlines": [
+      {
+        "category": "MANİSA",
+        "title": "Atatepe'deki maçların sonuçları",
+        "body": "Manisa ASKF'nin 28 Aralık'ta güncellenen 25 Aralık kayıtlarında Turgutlu Futbol SK 3-2, Gençordu 7-1 galip. Gençlikgücü'nün 571 Yıldırım maçı hükmen 3-0.",
+        "source": "Manisa ASKF • 28 Aralık güncellemesi",
+        "url": "https://manisaaskf.com.tr/fikstur"
+      },
+      {
+        "category": "TÜRKİYE",
+        "title": "U16 Gelişim Ligi'nde Pendikspor ve Fenerbahçe buluşuyor",
+        "body": "Türkiye Futbol Federasyonu'nun fikstüründe 30 Aralık Çarşamba günü Orfa Yapı Pendikspor ile Fenerbahçe U16 karşılaşması saat 13.00'te programda yer alıyor.",
+        "source": "TFF • 30 Aralık fikstürü",
+        "url": "https://www.tff.org/Default.aspx?hafta=2&pageId=1753"
+      },
+      {
+        "category": "TÜRKİYE",
+        "title": "Basketbolda Federasyon Kupası eşleşmeleri açıklandı",
+        "body": "TBF'nin 29 Aralık duyurusuna göre 2027 Erkekler Federasyon Kupası kura çekimi Basketbol Gelişim Merkezi'nde gerçekleştirildi. Türkiye Basketbol Ligi takımları yarışacak.",
+        "source": "TBF • 29 Aralık",
+        "url": "https://www.tbf.org.tr/ligler/16949/haberler"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "Buz hokeyinde Nashville, Tampa Bay'i 5-4 yendi",
+        "body": "NHL'nin 30 Aralık raporuna göre Nashville Predators, Filip Forsberg'in bitime iki saniye kala eşitliği sağlamasının ardından seri atışlarda Tampa Bay'i 5-4 geçti.",
+        "source": "NHL • 30 Aralık",
+        "url": "https://www.nhl.com/news/nashville-predators-tampa-bay-lightning-game-recap-december-29-2026"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "NBA'de Atlanta, Chicago'yu bir sayı farkla geçti",
+        "body": "NBA'nin 29 Aralık tarihli maç özeti kaydına göre Atlanta Hawks, Chicago Bulls karşısında 112-111 galip geldi. Ligin resmi sonuç ekranı da skoru doğruluyor.",
+        "source": "NBA • 29 Aralık",
+        "url": "https://www.nba.com/watch/video/game-recap-hawks-112-bulls-111-dec-29?collection=2026-27-game-recaps&plsrc=nba"
+      }
+    ],
+    "programme": "08.10 • Yeni spor haberleri"
+  },
+  {
+    "ref": "5569b5add79a09bce9f86ac0fcba2b91d629302d",
+    "edition": "2026-12-30T09:00:00+03:00",
+    "headlines": [
+      {
+        "category": "MANİSA",
+        "title": "Manisa'nın Sultanlar Ligi'nde yeni yıl fikstürü",
+        "body": "Kadınlar voleybolunda Manisa Büyükşehir Belediyespor, iki Ocak Cumartesi günü saat on üçte Aksaray deplasmanında Kuzeyboru ile karşılaşacak. Sekiz Ocak'ta ise Beşiktaş'a konuk olacak.",
+        "source": "TVF • 29 Aralık fikstürü",
+        "url": "https://fikstur.tvf.org.tr/FHS/MjAyNi0yMDI3/Sw==/U1VMVEFOTEFS/Vm9kYWZvbmUgU3VsdGFubGFyIExpZ2k="
+      },
+      {
+        "category": "TÜRKİYE",
+        "title": "Futsal Ligi başvurularında son gün 6 Ocak",
+        "body": "Türkiye Futbol Federasyonu, yeni sezon Futsal Ligi için başvuruları altı Ocak saat on yediye kadar alıyor. Yedi takımın mücadele edeceği sezonda katılımcılar eleme karşılaşmaları sonucunda belirlenecek.",
+        "source": "TFF • Aralık duyurusu",
+        "url": "https://www.tff.org/default.aspx?ftxtID=52237&pageID=687"
+      },
+      {
+        "category": "TÜRKİYE",
+        "title": "Sultanlar Ligi'nin skor lideri Anna Lazareva",
+        "body": "Voleybol Federasyonu'nun yirmi dokuz Aralık akşamı güncellenen istatistiklerinde, Türk Hava Yolları oyuncusu Anna Lazareva üç yüz on iki sayıyla skor sıralamasında zirvede bulunuyor.",
+        "source": "TVF • 29 Aralık 19.00",
+        "url": "https://tvf.org.tr/?lig=2.Lig+Bayan+B+Grubu"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "Buz hokeyinde Carolina 30 galibiyete ulaştı",
+        "body": "Carolina Hurricanes, Pittsburgh Penguins'i yediye dört yenerek bu sezon otuz galibiyete ulaşan ilk takım oldu. Otuz Aralık tarihli kulüp raporuna göre Seth Jarvis iki gol attı.",
+        "source": "NHL / Carolina • 30 Aralık",
+        "url": "https://www.nhl.com/hurricanes/news/recap-canes-find-a-way-to-win-in-pittsburgh"
+      }
+    ],
+    "programme": "09.00 • Spor Gündemi"
+  },
+  {
+    "ref": "9e28586dbac70f4da8f992f357866a29b3b8c182",
+    "edition": "2026-12-30T10:00:00+03:00",
+    "headlines": [
+      {
+        "category": "MANİSA",
+        "title": "Turgutlu'da bugün Kadınlar Süper Ligi karşılaşması",
+        "body": "Turgutlu Belediyespor, bugün saat 15.00'te Yıldırım Beyazıt Spor Salonu'nda Melikgazi Basketbol'u ağırlayacak.",
+        "source": "TBF • 30 Aralık maç programı",
+        "url": "https://www.tbf.org.tr/res/Dosya/Hakem%20G%C3%B6revlendirme%20B%C3%BClteni%202627-16.pdf"
+      },
+      {
+        "category": "MANİSA",
+        "title": "Manisa U16 basketbolunda 31 Aralık programı",
+        "body": "TBF fikstüründe Manisa Gençler Spor B–Cesur Yıldızlar, Ahmetli Basketbol–Soma Ilgaz Spor ve Yeni Yıldızlar Spor–Manisa Akademi Spor B karşılaşmaları yer alıyor. Saatler kesinleşmiş değil.",
+        "source": "TBF Manisa • 31 Aralık fikstürü",
+        "url": "https://tbf.org.tr/manisa/"
+      },
+      {
+        "category": "TÜRKİYE",
+        "title": "Sakarya'da voleybol antrenör eğitimleri tamamlandı",
+        "body": "TVF'nin 28 Aralık duyurusuna göre 22–27 Aralık tarihlerindeki birinci ve üçüncü kademe uygulama eğitimlerine 100 kursiyer katıldı.",
+        "source": "TVF • 28 Aralık",
+        "url": "https://tvf.org.tr/icerik/birinci-ve-ucuncu-kademe-antrenor-uygulama-egitim-kurslari-sakaryada-yapildi"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "NBA'de Dallas, Miami'yi 115–99 yendi",
+        "body": "NBA'in 29 Aralık maç raporunda Dallas Mavericks'in Miami Heat karşısında 115–99 galip geldiği, Cooper Flagg'in 39 sayı ile triple-double yaptığı bildirildi.",
+        "source": "NBA • 29 Aralık maç raporu",
+        "url": "https://www.nba.com/game/mia-vs-dal-0022600465"
+      }
+    ],
+    "programme": "10.00 • Spor Gündemi"
+  },
+  {
+    "ref": "65554ecc7c11c0c9b8bed8546f237d679520d675",
+    "edition": "2026-12-30T11:00:00+03:00",
+    "headlines": [
+      {
+        "category": "MANİSA",
+        "title": "Anadolu45, Kadınlar 3. Ligi katılımcıları arasında",
+        "body": "TFF'nin 25 Aralık'ta duyurduğu 70 takımlı bölgesel Kadınlar 3. Ligi listesinde Manisa temsilcisi Anadolu45 SK yer alıyor.",
+        "source": "TFF • 25 Aralık katılımcı listesi",
+        "url": "https://www.tff.org/default.aspx?2147pg=1&ftxtID=52257&pageID=341"
+      },
+      {
+        "category": "TÜRKİYE",
+        "title": "Uludağ, kar voleybolu turnuvasına hazırlanıyor",
+        "body": "TVF duyurusuna göre 18–21 Mart 2027'de düzenlenecek Uludağ Kupası'nda kadınlar ve erkeklerde 16'şar takım ana tabloda yer alacak. Kayıtlar 3 Mart'ta kapanıyor.",
+        "source": "TVF • 28 Aralık",
+        "url": "https://tvf.org.tr/icerik/kar-voleybolu-heyecani-2027de-uludagda-devam-ediyor"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "Buz hokeyi: Vegas, Chicago karşısında 5–2 galip",
+        "body": "Vegas Golden Knights, 29 Aralık'ta Chicago Blackhawks'ı 5–2 yendi. Kulübün 30 Aralık raporuna göre Jonas Rondbjerg iki gol atarken Adin Hill 28 kurtarış yaptı.",
+        "source": "NHL / Vegas • 30 Aralık",
+        "url": "https://www.nhl.com/goldenknights/news/topic/game-recaps/shorthanded-goals-give-vegas-victory-in-chicago"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "Atletizmde yılın son salon yarışmaları",
+        "body": "World Athletics takviminde 30 Aralık'ta New York, Toronto, Osijek ve Zagreb'de atletizm organizasyonları kayıtlı. Bunlar sonuç değil, planlanan müsabakalar.",
+        "source": "World Athletics • 30 Aralık takvimi",
+        "url": "https://www.worldathletics.org/en/competitions/calendar-results?offset=2000"
+      }
+    ],
+    "programme": "11.00 • Spor Gündemi"
+  },
+  {
+    "ref": "3795bbba222b1c51da194c766b82df9445030ad0",
+    "edition": "2026-12-30T12:00:00+03:00",
+    "headlines": [
+      {
+        "category": "MANİSA",
+        "title": "Manisa FK, ikinci yarıya Boluspor maçıyla girecek",
+        "body": "TFF maç kaydında Manisa FK–Boluspor için 10 Ocak 2027, saat 19.00 ve Manisa 19 Mayıs Stadı bilgileri yer alıyor. 21. hafta rakibi Vanspor.",
+        "source": "TFF • 20. ve 21. hafta fikstürü",
+        "url": "https://www.tff.org/Default.aspx?macId=318286&pageID=29"
+      },
+      {
+        "category": "TÜRKİYE",
+        "title": "Genç masa tenisçilerinin milli takım seçmeleri tamamlandı",
+        "body": "TMTF'nin 28 Aralık raporuna göre Ankara'da 25–27 Aralık'ta yapılan seçmelerde tek erkeklerde Görkem Öçal, tek kadınlarda Büşra Demir birinci oldu.",
+        "source": "TMTF • 28 Aralık şampiyona sonuçları",
+        "url": "https://tmtf.gov.tr/haberler/gencler-milli-takim-secme-turkiye-sampiyonasi-sona-erdi"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "Premier Lig'de Aston Villa, Liverpool'u ağırlıyor",
+        "body": "Aston Villa–Liverpool karşılaşması bu akşam Villa Park'ta İngiltere saatiyle 20.15, Türkiye saatiyle 23.15'te başlayacak.",
+        "source": "Premier League • 30 Aralık fikstürü",
+        "url": "https://www.premierleague.com/en/news/4782776/liverpool-ticket-details"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "Buz hokeyinde Utah, Winter Classic'e galibiyetle gidiyor",
+        "body": "NHL'nin 30 Aralık yayınına göre Utah Mammoth, New Jersey Devils'i 5–2 geçti. 31 Aralık'ta Rice-Eccles Stadı'ndaki açık hava Winter Classic maçında Colorado ile karşılaşacak.",
+        "source": "NHL • 30 Aralık",
+        "url": "https://www.nhl.com/news/topic/winter-classic/winter-classic-blog-utah-mammoth-mackenzie-weegar-december-29-2026"
+      }
+    ],
+    "programme": "12.00 • Öğle Spor Gündemi"
+  },
+  {
+    "ref": "c72c0e83064a01965fff1e0b92f6e4f5923333cc",
+    "edition": "2026-12-30T13:00:00+03:00",
+    "headlines": [
+      {
+        "category": "MANİSA",
+        "title": "Manisa temsilcileri Bölgesel Amatör Lig'de ilk devreyi tamamladı",
+        "body": "27 Aralık: Nurlupınar 2–1, Manisaspor 2–1, Akhisar 45 4–1 kazandı. Nurlupınar 37 puanla 10. grup lideri.",
+        "source": "TFF • 27 Aralık / 13. hafta",
+        "url": "https://www.tff.org/Default.aspx?grupID=3947&hafta=17&hafta=25%2C4%2C8&pageID=1596"
+      },
+      {
+        "category": "MANİSA",
+        "title": "Basketbol ikinci liginde Manisa ve Akhisar'ın hafta sonu sonuçları",
+        "body": "26 Aralık Manisa BBSK 91–79 Antalya; 27 Aralık Giresun Kerasus 70–65 Akhisar Belediye.",
+        "source": "TBF • 27 Aralık sonuçları",
+        "url": "https://tbf.org.tr/haber/turkiye-basketbol-2-ligi-nde-12-hafta-devam-ediyor-2026-12-27"
+      },
+      {
+        "category": "TÜRKİYE",
+        "title": "Erkek hentbol milli takımı dünya şampiyonasına hazırlanıyor",
+        "body": "Almanya 2027: Türkiye C grubunda 14 Ocak İspanya, 16 Ocak Hırvatistan, 18 Ocak Şili ile oynayacak.",
+        "source": "IHF • 2027 resmî fikstürü",
+        "url": "https://www.ihf.info/competitions/men/308/30th-ihf-mens-world-handball-championship-2027-germany/263667/team-matches/1635"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "NBA'de Lakers, Houston Rockets'ı 131–113 yendi",
+        "body": "29 Aralık yerel saatli karşılaşmada Lakers 25. galibiyetini aldı. Rockets'ın derecesi 22 galibiyet, 10 mağlubiyet.",
+        "source": "NBA / Lakers • 29 Aralık yerel saat",
+        "url": "https://www.nba.com/lakers/?pk_vid=fa19bee9510c4659"
+      }
+    ],
+    "programme": "13.00 • Gün Ortası Spor Gündemi"
+  },
+  {
+    "ref": "831021b6d5e6e4b8860e185eaabbf222842d8f10",
+    "edition": "2026-12-30T14:00:00+03:00",
+    "headlines": [
+      {
+        "category": "MANİSA",
+        "title": "Bugün Manisa'da U17 liginde saat 15.00 karşılaşmaları",
+        "body": "25 Aralık bülteni: Genç Çıkrıkçı–Ahmetli Belediye (Atatepe), Salihli Anka–Salihli Ayyıldız (A.İ. Karayiğit) ve Manisa Başakşehir–Şehitler Okul (Sekizeylül).",
+        "source": "Manisa ASKF • 25 Aralık bülteni",
+        "url": "https://manisaaskf.com.tr/haftalik-bultenler/18hafta-bulten"
+      },
+      {
+        "category": "TÜRKİYE",
+        "title": "Sultanlar Ligi'nde yeni yılın ilk haftasının hakemleri açıklandı",
+        "body": "TVF, 2–6 Ocak maçlarının hakemlerini duyurdu. 2 Ocak 13.00 Kuzeyboru–Manisa BBSK maçında İsmail Yıldırım ve Halid Cerit görevli.",
+        "source": "TVF • 30 Aralık",
+        "url": "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "Premier League'de Leeds, Hull karşısında beş golle kazandı",
+        "body": "29 Aralık, 18. hafta: Hull City 0–5 Leeds United; Tottenham 1–1 Brighton; Everton 0–0 Manchester City.",
+        "source": "Premier League • 29 Aralık sonuçları",
+        "url": "https://www.premierleague.com/en/matches/goals/2026-27"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "NHL: Seattle Kraken, Philadelphia Flyers'ı 3–1 geçti",
+        "body": "29 Aralık yerel saatli maçta Seattle dört maçlık galibiyet hasretine son verdi. Jordan Eberle'nin serisi dört maçta altı puana ulaştı.",
+        "source": "NHL • 30 Aralık maç raporu",
+        "url": "https://www.nhl.com/news/philadelphia-flyers-seattle-kraken-game-recap-december-29-2026"
+      }
+    ],
+    "programme": "14.00 • Öğleden Sonra Spor Gündemi"
+  },
+  {
+    "ref": "7f0b86c293ee094815611b813e97ed59f7ffbb1c",
+    "edition": "2026-12-30T15:00:00+03:00",
+    "headlines": [
+      {
+        "category": "MANİSA",
+        "title": "Ali Şentürk Bigaspor ile anlaştı",
+        "body": "Daha önce Manisaspor forması giyen hücum oyuncusu, Çanakkale ekibiyle yarım sezonluk profesyonel sözleşme imzaladı.",
+        "source": "DHA / Kalenin Sesi (30.12.2026)",
+        "url": "https://www.dha.com.tr/yerel-haberler/canakkale/bigaspora-manisadan-transfer-3009422"
+      },
+      {
+        "category": "TÜRKİYE",
+        "title": "Voleybol okullarına ek süre",
+        "body": "Federasyon, yeterlilik sertifikası başvuruları için son tarihi 31 Mart 2027 olarak güncelledi.",
+        "source": "Türkiye Voleybol Federasyonu (29.12.2026)",
+        "url": "https://tvf.org.tr/icerik/voleybol-okullari-denetim-ve-yeterlilik-sertifikasi-zorunlulugu-hakkinda-duyuru-1"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "Calgary Flames 5–1 San Jose Sharks",
+        "body": "Matt Coronato iki gol attı. Calgary'nin galibiyetiyle San Jose'nin yedi maçlık kazanma serisi sona erdi.",
+        "source": "NHL / Calgary Flames (29–30.12.2026)",
+        "url": "https://www.nhl.com/news/san-jose-sharks-calgary-flames-game-recap-december-29-2026"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "Indiana Pacers 120–118 LA Clippers",
+        "body": "Üçüncü çeyrekte 23 sayı geriye düşen Indiana, karşılaşmayı iki sayı farkla kazandı.",
+        "source": "NBA resmî maç özeti (29.12.2026)",
+        "url": "https://www.nba.com/watch/list/collection/2026-27-game-recaps"
+      }
+    ],
+    "programme": "15.00 • Fotoğraflı Spor Gündemi"
+  },
+  {
+    "ref": "35196eb6f719d71445ca36f81189bf859b1caf49",
+    "edition": "2026-12-30T16:00:00+03:00",
+    "headlines": [
+      {
+        "category": "MANİSA",
+        "title": "Manisa FK ikinci yarıya hazırlanıyor; 10 Ocak'ta Boluspor'u ağırlayacak",
+        "body": "Siyah-beyazlılar 29 Aralık'ta Nestor El Maestro yönetiminde çift idman yaptı. İlk devreyi 21 puanla 13. sırada bitiren Manisa FK, 10 Ocak saat 19.00'da Boluspor'u konuk edecek.",
+        "source": "DHA / Fotomaç (29–30.12.2026)",
+        "url": "https://www.dha.com.tr/yerel-haberler/manisa/manisa-fk-ikinci-yari-hazirliklarina-basladi-3008874"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "Premier League 18. hafta: 30 Aralık akşamı yedi maç programda",
+        "body": "TSİ 22.30'da Fulham–Arsenal ve Manchester United–Sunderland dahil beş maç; 23.15'te Aston Villa–Liverpool ile Ipswich Town–Chelsea oynanacak. 18. hafta tamamlanacak.",
+        "source": "Premier League (resmî fikstür)",
+        "url": "https://www.premierleague.com/en/matches/goals/2026-27"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "Atlanta Hawks 112–111 Chicago Bulls; Alexander-Walker 28 sayı attı",
+        "body": "29 Aralık maçında Nickeil Alexander-Walker son çeyrekte 17, toplamda 28 sayı üretti. Dyson Daniels 18 sayı ve 15 ribaundla oynadı. Atlanta 19. galibiyetini elde etti.",
+        "source": "NBA maç raporu (29.12.2026)",
+        "url": "https://www.nba.com/game/chi-vs-atl-0022600462"
+      },
+      {
+        "category": "MANİSA",
+        "title": "Manisa BBSK 2 Ocak saat 13.00'te Kuzeyboru deplasmanına çıkıyor",
+        "body": "Manisa Büyükşehir Belediye Spor, 2 Ocak Cumartesi 13.00'te Aksaray Spor Salonu'nda Kuzeyboru ile oynayacak. İsmail Yıldırım başhakem, Halid Cerit yardımcı hakem olacak.",
+        "source": "Türkiye Voleybol Federasyonu (30.12.2026)",
+        "url": "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53"
+      }
+    ],
+    "programme": "16.00 • Fotoğraflı Spor Gündemi"
+  },
+  {
+    "ref": "d9bf716bbe2f99a3b0c76e4c78a53b096018412e",
+    "edition": "2026-12-30T17:00:00+03:00",
+    "headlines": [
+      {
+        "category": "KAYALIOĞLUSPOR",
+        "title": "Akhisar grubunda Kayalıoğluspor 18 puanla üçüncü",
+        "body": "27 Aralık tarihli tabloda Akhisar 1922 22, Karakurt 19, Kayalıoğluspor 18 puanda. Sarı-kırmızılılar 10 Ocak saat 13.00'te Karabulutspor ile karşılaşmayı planlıyor.",
+        "source": "Manisa ASKF (27.12.2026)",
+        "url": "https://manisaaskf.com.tr/puan-durumlari?group=28&league=4&season=1"
+      },
+      {
+        "category": "MANİSA",
+        "title": "Manisa futbolunda devre arası: Bigaspor, Ali Şentürk'ü kadrosuna kattı",
+        "body": "30 Aralık'ta açıklanan transferle eski Manisaspor futbolcusu Ali Şentürk, 3. Lig 2. Grup ekibi Bigaspor ile sezonun kalan bölümü için anlaştı.",
+        "source": "DHA (30.12.2026)",
+        "url": "https://www.dha.com.tr/yerel-haberler/canakkale/bigaspora-manisadan-transfer-3009422"
+      },
+      {
+        "category": "TÜRKİYE",
+        "title": "Anadolu Efes, Barcelona'yı bu akşam 20.30'da ağırlıyor",
+        "body": "Avrupa Ligi 20. hafta karşılaşması Basketbol Gelişim Merkezi'nde. Efes, 19. hafta sonunda 7 galibiyet; Barcelona 9 galibiyet elde etmişti.",
+        "source": "Anadolu Efes SK (29.12.2026)",
+        "url": "https://anadoluefessk.org/en/news/99SjyqIQ8Bgu473yuPFnEQ%3D%3D"
+      },
+      {
+        "category": "DÜNYA",
+        "title": "Indiana 120–118 LA Clippers; NBA'de 23 sayılık geri dönüş",
+        "body": "29 Aralık'ta Indiana son çeyrekte 40 sayı üretti; Pascal Siakam 26 sayı kaydetti. Kelly Oubre Jr. galibiyet üçlüğünü attı.",
+        "source": "NBA maç raporu (29.12.2026)",
+        "url": "https://www.nba.com/game/lac-vs-ind-0022600464"
+      },
+      {
+        "category": "TÜRKİYE",
+        "title": "Voleybol okullarının yeterlilik sertifikası süresi 31 Mart'a uzatıldı",
+        "body": "Türkiye Voleybol Federasyonu 29 Aralık'ta voleybol okullarının başvuru süresini 31 Mart 2027'ye uzattı. Ücretli ve ücretsiz eğitim kurumları düzenleme kapsamında.",
+        "source": "Türkiye Voleybol Federasyonu",
+        "url": "https://tvf.org.tr/icerik/voleybol-okullari-denetim-ve-yeterlilik-sertifikasi-zorunlulugu-hakkinda-duyuru-1"
+      }
+    ],
+    "programme": "17.00 • Münevver Şimşek | 30 Dakika Spor Gündemi"
+  },
+  {
+    "ref": "a8e355bbbce1fc30b3601b8bd157a1dfb43652f0",
+    "edition": "2026-12-30T18:00:00+03:00",
+    "headlines": [
+      {
+        "category": "MANİSA FUTBOL",
+        "title": "Manisa FK ikinci yarıya hazırlanıyor",
+        "body": "Nestor El Maestro yönetimindeki siyah-beyazlılar, topla dayanıklılık ve dar alan oyunları üzerinde çalıştı. Trendyol 1. Lig'in ikinci devresi için hazırlıklar Manisa'da sürüyor.",
+        "source": "İhlas Haber Ajansı / Spor.com.tr",
+        "url": "https://spor.com.tr/futbol/manisa-fk-ikinci-devre-hazirliklari-nestor-el-maestro/"
+      },
+      {
+        "category": "SATRANÇ",
+        "title": "İstanbul'da dünya yıldırım satrancı şampiyonasının final günü",
+        "body": "Dünya Yıldırım Satranç Şampiyonası'nın ikinci gününde saat 14.00'te başlayan programda açık kategoride altı, kadınlarda beş tur planlandı. İlk dört sıradaki sporcular eleme maçlarına çıkacak.",
+        "source": "FIDE",
+        "url": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/"
+      },
+      {
+        "category": "TÜRKİYE BASKETBOL",
+        "title": "Türk takımları bu akşam Avrupa kupalarında parkede",
+        "body": "TOFAŞ saat 20.00'de Slask Wroclaw ile, Anadolu Efes 20.30'da Barcelona ile, Beşiktaş Fuzul ise 22.00'de Bayern Münih ile karşılaşacak. Üç mücadele de Türkiye saatiyle oynanacak.",
+        "source": "Türkgün / TRT Spor",
+        "url": "https://www.turkgun.com/basketbol/30-aralik-2026-basketbol-maclari-saat-kacta-hangi-kanalda/430748"
+      },
+      {
+        "category": "İNGİLTERE FUTBOL",
+        "title": "Arsenal yılın son maçında zirvedeki farkı açmak istiyor",
+        "body": "Manchester City'nin puan kaybının ardından lider Arsenal bu akşam 22.30'da Fulham'a konuk olacak. Manchester United aynı saatte Sunderland'i ağırlayacak; Aston Villa-Liverpool saat 23.15'te.",
+        "source": "Sporx",
+        "url": "https://www.sporx.com/premier-lig-de-yilin-son-gecesi-muthis-maclar-var-SXHBQ1189326SXQ"
+      },
+      {
+        "category": "NBA",
+        "title": "Alperen Şengün 28 sayı attı; Lakers kazandı",
+        "body": "Los Angeles Lakers, bu sabah Houston Rockets'ı 131-113 mağlup etti. Alperen Şengün karşılaşmada 28 sayı, 8 ribaund ve 6 asist; Luka Doncic ise 40 sayı ve 10 asist kaydetti.",
+        "source": "NBA - resmî maç istatistikleri",
+        "url": "https://www.nba.com/lakers/game/0022600470-rockets-vs-lakers-los-angeles-ca-12-29-2026/box-score"
+      }
+    ],
+    "programme": "18.00 • Münevver Şimşek | Spor Gündemi ve Hava Durumu"
+  },
+  {
+    "ref": "87190a09438166b50fe9d30ed76ec090053d2893",
+    "edition": "2026-12-30T18:00:00+03:00",
+    "headlines": [
+      {
+        "category": "SATRANÇ",
+        "title": "Ediz Gürel dünya yıldırım satrancı yarı finalinde 1,5-0,5 önde",
+        "body": "İstanbul’da 19 turu 13,5 puanla dördüncü bitiren Ediz Gürel yarı finale yükseldi. Hans Niemann karşısında ilk oyunu kazandı, ikinciyi berabere bitirdi. 18.03 itibarıyla skor 1,5-0,5.",
+        "source": "FIDE resmî yarışma sonuçları",
+        "url": "https://s2.chess-results.com/tnr1576578.aspx?SNode=S0&art=2&lan=1"
+      },
+      {
+        "category": "MANİSA BASKETBOL",
+        "title": "Turgutlu Belediyespor evinde 69-73 mağlup oldu",
+        "body": "Melikgazi Basketbol, Kadınlar Basketbol Süper Ligi’nin 13. haftasında Turgutlu’yu 73-69 yendi. Turgutlu son çeyreğe 54-53 önde girdi. Nihan Dabakoğlu 19, Ronahi Kıran 17 sayı üretti.",
+        "source": "Anadolu Ajansı / Ensonhaber",
+        "url": "https://www.ensonhaber.com/melikgazi-basketbol-turgutlu-belediyesporu-yendi-h1595673"
+      },
+      {
+        "category": "MANİSA VOLEYBOL",
+        "title": "Manisa BBSK genç kızlarda il şampiyonu",
+        "body": "Manisa Büyükşehir Belediyespor, Turgutlu Belediyesi Kültür ve Sanat ile Salihli Değerli Zamanlar’ı 3-0’lık skorlarla geçti. Şampiyon takım Manisa’yı Bölge Şampiyonası’nda temsil edecek.",
+        "source": "İHA / Haber365",
+        "url": "https://www.haber365.com/haber/manisanin-genc-voleybolcularindan-set-vermeden-gelen-sampiyonluk-515934"
+      },
+      {
+        "category": "AVUSTRALYA FUTBOL",
+        "title": "Perth Glory deplasmanda Brisbane Roar’ı 3-1 yendi",
+        "body": "Avustralya A-League’in 10. haftasında Perth Glory’nin gollerinden ikisini Will Freney, diğerini Giovanni De Abreu kaydetti. Freney A-League kariyerinde ilk kez gol sevinci yaşadı.",
+        "source": "A-Leagues resmî maç raporu",
+        "url": "https://aleagues.com.au/news/news-brisbane-roar-perth-glory-match-report/"
+      },
+      {
+        "category": "TÜRKİYE BASKETBOL",
+        "title": "Türk takımları bu akşam Avrupa kupalarında parkede",
+        "body": "TOFAŞ saat 20.00'de Slask Wroclaw ile, Anadolu Efes 20.30'da Barcelona ile, Beşiktaş Fuzul ise 22.00'de Bayern Münih ile karşılaşacak. Üç mücadele de Türkiye saatiyle oynanacak.",
+        "source": "Türkgün / TRT Spor",
+        "url": "https://www.turkgun.com/basketbol/30-aralik-2026-basketbol-maclari-saat-kacta-hangi-kanalda/430748"
+      }
+    ],
+    "programme": "18.00 • Münevver Şimşek | Spor Gündemi ve Hava Durumu"
+  }
+]
