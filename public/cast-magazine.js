@@ -68,7 +68,10 @@ export function drawMagazineStats(ctx,pages,startedAt,now=Date.now()){
 }
 export function drawMagazine(ctx,{video,logo,sponsor,sponsorName='',showcase=null,bulletin=null,match,phase,page,now=Date.now(),startedAt=now,caption='',title='',showLogo=true,test=false,news=false,overlay=false,tvStats=false,pages=[]}={}){
  const left=900,right=380;
- if(!overlay){box(ctx,0,0,1280,720,'#151820');box(ctx,0,30,left,585,'#101216');if(!bulletin?.media){if(video?.readyState>=2)contained(ctx,video,0,30,left,585);else label(ctx,'KAMERA BEKLENİYOR',450,295,28,'#d7dae2','center')}}box(ctx,0,0,left,30,'#171f2b');box(ctx,0,0,left,4,'#ffce28');
+ // Programme transitions are not camera failures. Keep the league cards and
+ // crawl alive, and use the transparent TV mark rather than a camera warning.
+ const programmeTransition=tvStats&&!bulletin?.media&&!(video?.readyState>=2)&&!overlay;
+ if(!overlay){box(ctx,0,0,1280,720,'#151820');box(ctx,0,30,left,585,'#101216');if(!bulletin?.media){if(video?.readyState>=2)contained(ctx,video,0,30,left,585);else if(programmeTransition){if(showLogo&&!showcase?.media&&!sponsor){ctx.save();ctx.globalAlpha=.72;contained(ctx,logo,310,172,280,280);ctx.restore()}}else label(ctx,'KAMERA BEKLENİYOR',450,295,28,'#d7dae2','center')}}box(ctx,0,0,left,30,'#171f2b');box(ctx,0,0,left,4,'#ffce28');
  // Reference layout: sponsor occupies the large left picture area. Keep a
  // visible border of live camera around the acknowledgement, and never crop.
  if(bulletin?.media){
@@ -84,7 +87,7 @@ export function drawMagazine(ctx,{video,logo,sponsor,sponsorName='',showcase=nul
  }
  else if(showcase?.media){box(ctx,26,108,848,465,'rgba(16,18,25,.82)');const color=showcase.kind==='video'?'#171821':sponsorPanelColor(showcase.name);box(ctx,32,114,836,453,color);const caption=showcase.rehearsal?'REKLAM PROVASI · YAYIN YOK':showcase.kind==='video'?'KULÜP TANITIMI':'YAYIN SPONSORUMUZ';label(ctx,caption,450,142,18,color==='#f7f5ef'?'#7c152c':'#fff','center',800);contained(ctx,showcase.media,56,162,788,388);}
  else if(sponsor){box(ctx,26,108,848,465,'rgba(16,18,25,.82)');const color=sponsorPanelColor(sponsorName);box(ctx,32,114,836,453,color);label(ctx,'YAYIN SPONSORUMUZ',450,142,18,color==='#390761'?'#fff':'#7c152c','center',800);contained(ctx,sponsor,56,162,788,388);}
- if(showLogo&&!bulletin?.media)contained(ctx,logo,14,38,89,80);
+ if(showLogo&&!bulletin?.media&&(!programmeTransition||showcase?.media||sponsor))contained(ctx,logo,14,38,89,80);
  if(test)label(ctx,'DENEME · YAYIN YOK',880,15,15,'#ffda66','right',260);
  box(ctx,left,0,right,615,'#77132a');box(ctx,left,0,right,8,'#ffcf28');
  box(ctx,left+9,15,right-18,58,'#a31a35');label(ctx,page?.league||'MANİSA AMATÖR',left+20,43,22,'#ffdc55','left',right-40);

@@ -84,3 +84,16 @@ test('TV-only analytics band rotates verified standings scores and fixtures whil
  const live=fake();drawBroadcastFrame(live.canvas,{...opts,clockRunning:true,clockPhase:'first',newsNow:now});assert.ok(!live.calls.some(x=>x[1]==='SPOR VERİLERİ'));assert.ok(live.calls.some(x=>x[1]==='12:00'));
  const waiting=fake();drawBroadcastFrame(waiting.canvas,{...opts,bulletin:null,tvStats:true,newsNow:now});assert.ok(waiting.calls.some(x=>x[1]==='SPOR VERİLERİ'));
 });
+
+test('programme transition shows centered translucent official logo, not camera wait text; live camera, sponsor, crawl and match stay independent',()=>{
+ const logo={width:256,height:256},pages=magazinePages(),base={logo,match,clockRunning:false,clockPhase:'ready',magazinePagesData:pages,magazineStartedAt:now,newsNow:now,newsTicker:castNewsState(['Kayan haber'],now),test:false};
+ const f=fake(),original=f.ctx.drawImage;let alpha=null;f.ctx.drawImage=function(...args){if(args[0]===logo&&args[3]===280)alpha=this.globalAlpha;original(...args)};
+ drawBroadcastFrame(f.canvas,{...base,tvStats:true,bulletin:null});
+ assert.ok(!f.calls.some(x=>x[1]==='KAMERA BEKLENİYOR'));const mark=f.calls.find(x=>x[0]==='image'&&x[1]===logo&&x[4]===280);
+ assert.deepEqual(mark.slice(2),[310,172,280,280]);assert.equal(alpha,.72);
+ for(const text of ['SPOR VERİLERİ','GÜNDEM','Kayan haber','18:00','PUAN DURUMU'])assert.ok(f.calls.some(x=>x[1]===text),text);
+ const actual=fake();drawBroadcastFrame(actual.canvas,base);assert.ok(actual.calls.some(x=>x[1]==='KAMERA BEKLENİYOR'));
+ const hidden=fake();drawBroadcastFrame(hidden.canvas,{...base,tvStats:true,showLogo:false});assert.ok(!hidden.calls.some(x=>x[0]==='image'&&x[1]===logo&&x[4]===280));
+ const live=fake(),camera={readyState:2,videoWidth:1280,videoHeight:720};drawBroadcastFrame(live.canvas,{...base,tvStats:true,video:camera});assert.ok(live.calls.some(x=>x[0]==='image'&&x[1]===camera));assert.ok(!live.calls.some(x=>x[0]==='image'&&x[1]===logo&&x[4]===280));
+ const sponsor={width:300,height:100},advert=fake();drawBroadcastFrame(advert.canvas,{...base,tvStats:true,sponsor});assert.ok(advert.calls.some(x=>x[0]==='image'&&x[1]===sponsor));assert.ok(!advert.calls.some(x=>x[0]==='image'&&x[1]===logo&&x[4]===280));
+});
