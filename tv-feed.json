@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "edition": "2026-12-30T20:00:00+03:00",
+  "edition": "2026-12-30T20:20:00+03:00",
   "status": "verified",
   "headlines": [
     {
@@ -96,12 +96,13 @@
     "notes": "Kulübün yetkili YouTube Studio hesabından resmi İndir; kullanıcı tarafından yeniden yayınlanması istendi. Orijinal görüntüler korunarak 480p30, ses filtreleme ve seviye payı."
   },
   "longProgramme": {
-    "title": "20.00 • Kültür, Sanat ve Gerçek Yaşam Kuşağı",
-    "seconds": 738,
-    "bytes": 42061006,
-    "sha256": "52e27830e917cf9cc5154979397b7fb324d2b2198e7225804e8148166253a607",
-    "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ee1bcea96017d407570c5c54c02fa9b125cc4218/staging/variety-20261230-2000/programme.mp4",
-    "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ee1bcea96017d407570c5c54c02fa9b125cc4218/staging/variety-20261230-2000/rights.json",
-    "notes": "Haber değil: Akdeniz’e Açılan Kamera (1896–1897), İstanbul’a Doğru (1897) doğrudan art arda; Manisa’nın Mesir kültürü; ardından NASA uzayda bir astronotun günü (Türkçe altyazılı). 4 bölüm tek dosyada, yaklaşık 12:18, yayın kullanıcı müdahalesi olmadan bitişte geçer."
+    "title": "20.20 • Kültür Sanat | Sardes ve Bin Tepe: Lidya’nın İzinde",
+    "seconds": 446,
+    "bytes": 48554195,
+    "sha256": "1ea0d898a20d234990c69b9e70b5f0abc626100abed30d0da1b9850af9d4ca6d",
+    "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7b1713d45c004b5f09f3bc45e2fa3bb8d7974446/staging/sardes-20261230-2020/programme.mp4",
+    "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7b1713d45c004b5f09f3bc45e2fa3bb8d7974446/staging/sardes-20261230-2020/rights.json",
+    "notes": "Yeni özgün Manisa kültür belgeseli; doğal Münevver Şimşek V4 sunumu, 12 gerçek lisanslı arşiv görseli, aynı Türkçe kadın sesi, UNESCO 2025 ve arkeoloji kaynakları, ekran tarihleri rakamla. Tam 7 dakika 26 saniye; haber değil.",
+    "presenter": "Münevver Şimşek"
   }
 }

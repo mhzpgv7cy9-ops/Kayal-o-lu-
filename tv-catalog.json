@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T17:08:48Z",
+  "updatedAt": "2026-12-30T17:20:39Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -578,6 +578,21 @@
       "creator": "Kayalıoğluspor TV; kamu malı ve açık lisanslı kayıtların hakları kaynak listesinde",
       "notes": "Haber değil: Akdeniz’e Açılan Kamera (1896–1897), İstanbul’a Doğru (1897) doğrudan art arda; Manisa’nın Mesir kültürü; ardından NASA uzayda bir astronotun günü (Türkçe altyazılı). 4 bölüm tek dosyada, yaklaşık 12:18, yayın kullanıcı müdahalesi olmadan bitişte geçer.",
       "publishedAt": "2026-12-30T17:08:48Z"
+    },
+    {
+      "id": "1ea0d898a20d234990c69b9e70b5f0abc626100abed30d0da1b9850af9d4ca6d",
+      "sha256": "1ea0d898a20d234990c69b9e70b5f0abc626100abed30d0da1b9850af9d4ca6d",
+      "title": "20.20 • Kültür Sanat | Sardes ve Bin Tepe: Lidya’nın İzinde",
+      "type": "programme",
+      "date": "2026-12-30",
+      "durationSeconds": 446,
+      "bytes": 48554195,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7b1713d45c004b5f09f3bc45e2fa3bb8d7974446/staging/sardes-20261230-2020/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7b1713d45c004b5f09f3bc45e2fa3bb8d7974446/staging/sardes-20261230-2020/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV özgün derleme; fotoğraf lisansları haklar dosyasında",
+      "notes": "Yeni özgün Manisa kültür belgeseli; doğal Münevver Şimşek V4 sunumu, 12 gerçek lisanslı arşiv görseli, aynı Türkçe kadın sesi, UNESCO 2025 ve arkeoloji kaynakları, ekran tarihleri rakamla. Tam 7 dakika 26 saniye; haber değil.",
+      "publishedAt": "2026-12-30T17:20:39Z"
     }
   ],
   "retiredIds": [
