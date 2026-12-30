@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T19:10:21.237Z",
+  "updatedAt": "2026-12-30T19:19:37.189Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -758,6 +758,81 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "22.06 TSİ doğrulanmış sonuçlar; özgün yazılı grafikler, sessiz AAC; amatör branş yok.",
       "publishedAt": "2026-12-30T19:09:58.950Z"
+    },
+    {
+      "id": "c7b86f1fb397ab582362bf8b922b44ec9a636cadc420de785cdcc509b84efa57",
+      "sha256": "c7b86f1fb397ab582362bf8b922b44ec9a636cadc420de785cdcc509b84efa57",
+      "title": "13.00 • Kış Sporunun Hafızası | Kızak yarışı, 1920’ler",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 354,
+      "bytes": 55191727,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4203b02fd2096e83eca9ffb06b38b3959e369e2f/staging/winter-sport-20261231-1300/part-01/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4203b02fd2096e83eca9ffb06b38b3959e369e2f/staging/winter-sport-20261231-1300/part-01/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV; Norveç Millî Kütüphanesi tarihî film arşivi",
+      "notes": "Gerçek hakları doğrulanmış tarihî kış sporu görüntüleri, özgün Türkçe anlatım ve özgün düşük seviyeli fon. Kaynak/CC BY atıfları görüntüde ve haklar belgesinde. Tam çözümleme ve uzak SHA doğrulandı.",
+      "publishedAt": "2026-12-30T19:19:37.189Z"
+    },
+    {
+      "id": "9e4e437cf6966887686f3822c2f3095a9ed4be3badb0202656bbc53297908cd1",
+      "sha256": "9e4e437cf6966887686f3822c2f3095a9ed4be3badb0202656bbc53297908cd1",
+      "title": "13.00 • Kış Sporunun Hafızası | Holmenkollen kayak, 1921",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 365,
+      "bytes": 55998153,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4203b02fd2096e83eca9ffb06b38b3959e369e2f/staging/winter-sport-20261231-1300/part-02/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4203b02fd2096e83eca9ffb06b38b3959e369e2f/staging/winter-sport-20261231-1300/part-02/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV; Norveç Millî Kütüphanesi tarihî film arşivi",
+      "notes": "Gerçek hakları doğrulanmış tarihî kış sporu görüntüleri, özgün Türkçe anlatım ve özgün düşük seviyeli fon. Kaynak/CC BY atıfları görüntüde ve haklar belgesinde. Tam çözümleme ve uzak SHA doğrulandı.",
+      "publishedAt": "2026-12-30T19:19:37.189Z"
+    },
+    {
+      "id": "647b6738343d66326be97577d95b76e3327be95f4c120108dd06bbc197a18922",
+      "sha256": "647b6738343d66326be97577d95b76e3327be95f4c120108dd06bbc197a18922",
+      "title": "13.00 • Kış Sporunun Hafızası | Sonja Henie ve Arne Lie, 1925",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 208,
+      "bytes": 32727850,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4203b02fd2096e83eca9ffb06b38b3959e369e2f/staging/winter-sport-20261231-1300/part-03/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4203b02fd2096e83eca9ffb06b38b3959e369e2f/staging/winter-sport-20261231-1300/part-03/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV; Norveç Millî Kütüphanesi tarihî film arşivi",
+      "notes": "Gerçek hakları doğrulanmış tarihî kış sporu görüntüleri, özgün Türkçe anlatım ve özgün düşük seviyeli fon. Kaynak/CC BY atıfları görüntüde ve haklar belgesinde. Tam çözümleme ve uzak SHA doğrulandı.",
+      "publishedAt": "2026-12-30T19:19:37.189Z"
+    },
+    {
+      "id": "7d78e571d76f3674f2d527d61e977ac663fc80bdf195aa914a1ad85979512842",
+      "sha256": "7d78e571d76f3674f2d527d61e977ac663fc80bdf195aa914a1ad85979512842",
+      "title": "13.00 • Kış Sporunun Hafızası | Kongsberg kayak, 1927",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 231,
+      "bytes": 35893002,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4203b02fd2096e83eca9ffb06b38b3959e369e2f/staging/winter-sport-20261231-1300/part-04/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4203b02fd2096e83eca9ffb06b38b3959e369e2f/staging/winter-sport-20261231-1300/part-04/rights.json",
+      "license": "CC-BY-4.0",
+      "creator": "Kayalıoğluspor TV; Norveç Millî Kütüphanesi tarihî film arşivi",
+      "notes": "Gerçek hakları doğrulanmış tarihî kış sporu görüntüleri, özgün Türkçe anlatım ve özgün düşük seviyeli fon. Kaynak/CC BY atıfları görüntüde ve haklar belgesinde. Tam çözümleme ve uzak SHA doğrulandı.",
+      "publishedAt": "2026-12-30T19:19:37.189Z"
+    },
+    {
+      "id": "9d204f308f76d57f0d8949d76d5e032b15fa23e4c0eab594d6310f9be785615a",
+      "sha256": "9d204f308f76d57f0d8949d76d5e032b15fa23e4c0eab594d6310f9be785615a",
+      "title": "22.19 • Gece Futbol Bülteni | Münevver Şimşek",
+      "type": "programme",
+      "date": "2026-12-30",
+      "durationSeconds": 172,
+      "bytes": 4161977,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/1caf72deed58a6dae2d9a6ed140bd9a4a7188906/staging/night-voiced-20261230-2210/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/1caf72deed58a6dae2d9a6ed140bd9a4a7188906/staging/night-voiced-20261230-2210/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV; CC BY stadyum görselleri haklar belgesinde",
+      "notes": "22.10 TSİ itibarıyla doğrulanmış 8 profesyonel futbol haberi, Türkiye transferi, İngiltere/İskoçya/Portekiz maç öncesi ve tamamlanan BAE/Avustralya maçları. Münevver Şimşek kurgusal sunucu, gerçek Türkçe seslendirme, atıflı gerçek arşiv stadyum görselleri ve özgün skor grafikleri. Henüz başlamamış maçlara skor atfedilmedi. Amatör branş yok. Tam decode & uzak SHA256 doğrulandı.",
+      "publishedAt": "2026-12-30T19:19:37.189Z"
     }
   ],
   "retiredIds": [
@@ -781,7 +856,8 @@
     "303773c97314ed3de0f176b1b1bbf73315fad663eb8ed8ed604206ac1e814e64",
     "eb0157e9447f3c09687607a50f00e1cc45ff463682a0423cf5344acc38bbed16",
     "1516e95e145941c03a18150d863c60849938f7c10fa896ae077655f1582c416a",
-    "81e1cb0bef67c34beeadf17dbe931f6e298199d04d3ec8c0408d1195b258dea4"
+    "81e1cb0bef67c34beeadf17dbe931f6e298199d04d3ec8c0408d1195b258dea4",
+    "ba6eda907ebffb80e01df821e0dd0f8b06ec1c14dde82bef313a47e0a5f09e75"
   ],
   "hiddenArchiveIds": [
     "608429586d95a4244f9d0eb2b10a9b1ebffbfdf460ea5083af411155f46e3635",

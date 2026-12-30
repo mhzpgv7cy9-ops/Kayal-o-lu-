@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2026-12-30T21:57:08+03:00",
+  "updatedAt": "2026-12-30T22:19:37+03:00",
   "days": [
     {
       "date": "2026-12-31",
@@ -31,7 +31,11 @@
           "items": [
             "934ae7abdcbc4c20ccc873aaac1a5558ef5c5ab2d21a156d37b3054c08130704",
             "5121bd1efb3395fdc5556dd3e690c84ed04ceaf47c5c3c249099c6ed0236d4aa",
-            "76615613524ecbb7f9d64ed6359e2ada9c9483a3e78e0a441287e6acdbe1c1ff"
+            "76615613524ecbb7f9d64ed6359e2ada9c9483a3e78e0a441287e6acdbe1c1ff",
+            "c7b86f1fb397ab582362bf8b922b44ec9a636cadc420de785cdcc509b84efa57",
+            "9e4e437cf6966887686f3822c2f3095a9ed4be3badb0202656bbc53297908cd1",
+            "647b6738343d66326be97577d95b76e3327be95f4c120108dd06bbc197a18922",
+            "7d78e571d76f3674f2d527d61e977ac663fc80bdf195aa914a1ad85979512842"
           ]
         },
         "panorama": {
