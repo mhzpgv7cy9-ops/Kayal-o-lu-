@@ -33,18 +33,18 @@
     }
   ],
   "documentary": {
-    "title": "Sporun Arşivi • Birmingham 1902 • Bölüm 2/2",
-    "seconds": 209,
-    "sha256": "b2fe0452959484e071c6ac04ab4154a66d2f147cd2b38c824c3ddf212680b6ee",
+    "title": "Sporun Arşivi • Princeton–Yale 1903",
+    "sha256": "a11f41ef55792685de4c78e5fffb22b9a74b7a8d660e8d1d6dea3a982917e9bc",
+    "seconds": 224,
     "license": "Public Domain",
-    "creator": "Mitchell & Kenyon / Wikimedia Commons",
+    "creator": "Edison Films / Library of Congress",
     "sources": [
-      "https://commons.wikimedia.org/wiki/File:Champion_Athletes_at_Birmingham_(1902).webm"
+      "https://www.loc.gov/item/00563607/",
+      "https://blogs.loc.gov/now-see-hear/2015/09/as-a-matter-of-fact-we-are-ready-for-some-football/",
+      "https://blogs.loc.gov/families/2024/11/not-a-passing-fad-football-at-the-library-of-congress/",
+      "https://commons.wikimedia.org/wiki/File:Princeton_and_Yale_football_game_(1903).webm"
     ],
-    "sourceSha256": [
-      "b946e5beb7b2a014fa1477d5ecf3dc420c9a9b0a639bdddedc75ac30f84271ae"
-    ],
-    "notes": "1902 tarihli özgün sessiz kamu malı belgeselin ikinci ve son 208,8 saniyesi, özgün görüntü oranı ve kaynak atfı korunarak 480p30 yayın formatına düzenlendi. Yalnızca yeni yerel Türkçe yapay zekâ anlatımı eklendi. Kaynak ses akışı yok, müzik yok. Samuel Symington Jones zaman bilgisi Commons kaynak açıklamasından; Bölüm 1 ile aynı filmin bütününü tamamlar."
+    "notes": "1903 tarihli gerçek Amerikan futbolu arşiv kaydı, kamu malı. Orijinal sessiz film korunarak özgün Türkçe anlatım ve hafif özgün fon eklendi; görüntü ve ses 720p30/AAC olarak yeniden kodlandı. Kaynak ve arşiv tarihi ekranda; 1903 footage public domain, yeni katkıların lisansı değiştirilmemiştir. Metin: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/8e889123ebeb4081ee0dbb1298d26aefb5c74bc8/staging/princeton-yale-1903-script.txt"
   },
   "programme": {
     "title": "15.00 • Fotoğraflı Spor Gündemi",

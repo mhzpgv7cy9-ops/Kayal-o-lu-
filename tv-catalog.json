@@ -633,6 +633,21 @@
       "creator": "Kayalıoğluspor TV (derleme); ayrı görseller kendi lisanslarında",
       "notes": "Dört doğrulanmış spor haberi. Fotoğraflar güncel olayın değil, açıkça belirtilen arşiv görüntüleridir; orantılı yeniden boyutlandırılmıştır. Manisaspor–Antalyaspor • 2011: AntalyasporFC / Wikimedia Commons, CC BY-SA 3.0; Türkiye–Sırbistan • Avrupa Şampiyonası 2015: Sander van Ginkel / Wikimedia Commons, CC0 1.0; Calgary–San Jose • 2006: pointnshoot / Wikimedia Commons, CC BY 2.0; Clippers–Pacers • 2011: Diario de un pixel / Wikimedia Commons, CC BY 2.0. Her fotoğraf kendi lisansını korur; CC0 teknik uyum alanı yalnız CC0 fotoğrafa aittir. Kulüp markasına yeni lisans verilmez. Metin: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/dd5927618825a7f8c34a67cc3fdd9271837e39ed/staging/news-20261230-1500-script.txt; tam atıf: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/dd5927618825a7f8c34a67cc3fdd9271837e39ed/staging/news-20261230-1500.json. Türkçe ve özgün İngilizce yapay ses.",
       "publishedAt": "2026-12-30T15:00:00+03:00"
+    },
+    {
+      "id": "a11f41ef55792685de4c78e5fffb22b9a74b7a8d660e8d1d6dea3a982917e9bc",
+      "sha256": "a11f41ef55792685de4c78e5fffb22b9a74b7a8d660e8d1d6dea3a982917e9bc",
+      "title": "Sporun Arşivi • Princeton–Yale 1903",
+      "type": "documentary",
+      "date": "2026-12-30",
+      "durationSeconds": 224,
+      "bytes": 9591216,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/8e889123ebeb4081ee0dbb1298d26aefb5c74bc8/staging/princeton-yale-1903.mp4",
+      "source": "https://www.loc.gov/item/00563607/; https://blogs.loc.gov/now-see-hear/2015/09/as-a-matter-of-fact-we-are-ready-for-some-football/; https://blogs.loc.gov/families/2024/11/not-a-passing-fad-football-at-the-library-of-congress/; https://commons.wikimedia.org/wiki/File:Princeton_and_Yale_football_game_(1903).webm",
+      "license": "Public Domain",
+      "creator": "Edison Films / Library of Congress",
+      "notes": "1903 tarihli gerçek Amerikan futbolu arşiv kaydı, kamu malı. Orijinal sessiz film korunarak özgün Türkçe anlatım ve hafif özgün fon eklendi; görüntü ve ses 720p30/AAC olarak yeniden kodlandı. Kaynak ve arşiv tarihi ekranda; 1903 footage public domain, yeni katkıların lisansı değiştirilmemiştir. Metin: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/8e889123ebeb4081ee0dbb1298d26aefb5c74bc8/staging/princeton-yale-1903-script.txt",
+      "publishedAt": "2026-12-30T15:00:00+03:00"
     }
   ]
 }
