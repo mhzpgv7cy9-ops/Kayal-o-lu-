@@ -1,0 +1,98 @@
+{
+  "title": "Sahada Yer Açmak — Bölüm 2 (Temiz)",
+  "duration_s": 493.866667,
+  "bytes": 84296432,
+  "sha256": "59deefca57af3c589c2e0dfe3f5f2b8598eb8b79f8569e249e469e622134d58f",
+  "audio_stream_payload_hash": "SHA256=5bb1633b8e880f202ef9472a9a9b278ea87c9aff165289b1367e45f170784bbf",
+  "audio_unchanged": true,
+  "frames": 14816,
+  "original_frames": 14816,
+  "credit_card_s": 8.266666666666667,
+  "full_decode": "PASS",
+  "chapters": [
+    {
+      "chapter": "06-pickleball",
+      "source_key": "pickleball",
+      "source_sha256": "960a1a200d6d757b831a1255f1e34d08fe223a8422c25a4e87cfb91e93d0c121",
+      "frames": 2284,
+      "original_frames": 2284,
+      "replaced_source_range_s": [
+        12,
+        22
+      ],
+      "picture_sha256": "5b1c5a966056f1cd51cac103f4a9a0a84562d0e2feaf296dff86c58b97deec53",
+      "bytes": 11588172,
+      "decode": "PASS"
+    },
+    {
+      "chapter": "07-powerlift",
+      "source_key": "powerlift",
+      "source_sha256": "889a37657771bf0d882c06f8f5ac802d7733b77115a8bf2cd939a0f30744b0ab",
+      "frames": 2298,
+      "original_frames": 2298,
+      "replaced_source_range_s": [
+        3,
+        13
+      ],
+      "picture_sha256": "eed9f407ace37bf9fd9ff61ed2fe4cd25eb5aa89d3b8b5ce6f51b94e3bd34cbb",
+      "bytes": 12273768,
+      "decode": "PASS"
+    },
+    {
+      "chapter": "08-volley",
+      "source_key": "volley",
+      "source_sha256": "2a90aa338796202098fbc0583d16e2689f04d7b7db978b081f5642a664de23d2",
+      "frames": 3289,
+      "original_frames": 3289,
+      "replaced_source_range_s": [
+        4,
+        14
+      ],
+      "picture_sha256": "99f6275fc37579ad95708153efe11696585471df1c65cd2e4be1bff64c7d6052",
+      "bytes": 16941504,
+      "decode": "PASS"
+    },
+    {
+      "chapter": "09-swim",
+      "source_key": "swim",
+      "source_sha256": "d36893083171bd226078ad1e2ac27e3f5b179b4244477ec95941c8c55db47ceb",
+      "frames": 1090,
+      "original_frames": 1090,
+      "replaced_source_range_s": [
+        2,
+        12
+      ],
+      "picture_sha256": "352081dac9fbd78ae01aded8edb9c9217d2b015e0d0e852a78969b38f3736741",
+      "bytes": 5710044,
+      "decode": "PASS"
+    },
+    {
+      "chapter": "10-basketball",
+      "source_key": "basketball_c",
+      "source_sha256": "d943e7110bbef8ee83aa43f431f0a7ee54fae8e204c3fb264fa2f5a8535bdaa9",
+      "frames": 3447,
+      "original_frames": 3447,
+      "replaced_source_range_s": [
+        2,
+        12
+      ],
+      "picture_sha256": "ecefb57e74b7d14a1f19c7286780b9eff7975ae7b621974783d4d7929f2c28a1",
+      "bytes": 17562930,
+      "decode": "PASS"
+    },
+    {
+      "chapter": "11-basketball",
+      "source_key": "basketball_b",
+      "source_sha256": "084683ef8fc64dccf77d8a30a5d409555ea4e266c9c6c99dd2d5516c15b41b85",
+      "frames": 2408,
+      "original_frames": 2408,
+      "replaced_source_range_s": [
+        8,
+        18
+      ],
+      "picture_sha256": "2c7b3aaddfd4defb3ba67c193d453a98027a0a77b26f2ac593f5c1c06d26461b",
+      "bytes": 12664011,
+      "decode": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,961 @@
+{
+  "title": "Gerçek Yaşam: Sahada Yer Açmak — Engelsiz Sporun Kültürü",
+  "schedule": "2026-12-31T18:00:00+03:00",
+  "source_event": "Haziran 2026, San Antonio; real archived adaptive sports competition. Not a live event.",
+  "terms": "https://www.dvidshub.net/about/copyright",
+  "disclaimer": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.",
+  "disclaimer_tr": "ABD Savaş Bakanlığına ait görsel bilgilerin kullanımı, Bakanlığın onayını ima etmez veya teşkil etmez.",
+  "rights_note": "Editorial public-domain sports footage only. Source credits and required non-endorsement disclaimer appear on separate ~8–10 second closing cards, original source audio excluded, no music. Outside sponsor overlays must not imply DVIDS or depicted individuals endorse sponsor brands.",
+  "sources": [
+    {
+      "name": "basketball_a",
+      "page": "https://www.dvidshub.net/video/1011201/warrior-games-2026-wheelchair-basketball",
+      "media": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111778251/DOD_111778251.mp4",
+      "rights": "DVIDS PUBLIC DOMAIN; federal official duty work, editorial reuse under DVIDS copyright terms; remove all source audio and do not imply endorsement",
+      "credit": "Sgt. Keyona Smith",
+      "topic": "Tekerlekli sandalye basketbolu",
+      "page_duration": "00:03:44",
+      "actual_duration": 224.6,
+      "size": 248812962,
+      "sha256": "698ac6d1f22908f79306b491809470e7474d4ad9789e9c7cf8714d4accc6020d",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "30/1",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "name": "basketball_b",
+      "page": "https://www.dvidshub.net/video/1010882/wheelchair-basketball-b-roll-warrior-games-2026-team-air-force",
+      "media": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111773994/DOD_111773994.mp4",
+      "rights": "DVIDS PUBLIC DOMAIN; federal official duty work, editorial reuse under DVIDS copyright terms; remove all source audio and do not imply endorsement",
+      "credit": "Anthony Beauchamp",
+      "topic": "Tekerlekli sandalye basketbolu",
+      "page_duration": "00:05:13",
+      "actual_duration": 313.2129,
+      "size": 387420208,
+      "sha256": "084683ef8fc64dccf77d8a30a5d409555ea4e266c9c6c99dd2d5516c15b41b85",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 3840,
+          "height": 2160,
+          "avg_frame_rate": "30000/1001",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "name": "cycle",
+      "page": "https://www.dvidshub.net/video/1010876/cycling-b-roll-warrior-games-2026-team-marine-corps",
+      "media": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111773820/DOD_111773820.mp4",
+      "rights": "DVIDS PUBLIC DOMAIN; federal official duty work, editorial reuse under DVIDS copyright terms; remove all source audio and do not imply endorsement",
+      "credit": "Sgt. James Heffron",
+      "topic": "Bisiklet",
+      "page_duration": "00:02:11",
+      "actual_duration": 131.68155,
+      "size": 161280001,
+      "sha256": "7a411f37cccb3e33ffe57761bf5dbcd3831f03f15025bff64655bf53d3a289e0",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "60000/1001",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "name": "track",
+      "page": "https://www.dvidshub.net/video/1011572/260617-cy500-9108-warrior-games-2026-track-field",
+      "media": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111784895/DOD_111784895.mp4",
+      "rights": "DVIDS PUBLIC DOMAIN; federal official duty work, editorial reuse under DVIDS copyright terms; remove all source audio and do not imply endorsement",
+      "credit": "Sgt. James Heffron",
+      "topic": "Atletizm",
+      "page_duration": "00:02:05",
+      "actual_duration": 125.758967,
+      "size": 155562611,
+      "sha256": "17333cb3293efbc571b8c0d4174271319bcd1b18651b0ec5cf2b5dcf9952a9e6",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "60000/1001",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "name": "swim",
+      "page": "https://www.dvidshub.net/video/1011821/warrior-games-2026",
+      "media": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111789700/DOD_111789700.mp4",
+      "rights": "DVIDS PUBLIC DOMAIN; federal official duty work, editorial reuse under DVIDS copyright terms; remove all source audio and do not imply endorsement",
+      "credit": "SrA Mark Colmenares",
+      "topic": "Yüzme",
+      "page_duration": "00:01:19",
+      "actual_duration": 79.866667,
+      "size": 89282172,
+      "sha256": "d36893083171bd226078ad1e2ac27e3f5b179b4244477ec95941c8c55db47ceb",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "avg_frame_rate": "60/1",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "name": "rugby",
+      "page": "https://www.dvidshub.net/video/1011609/260617-cy500-8759-warrior-games-2026-wheelchair-rugby",
+      "media": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111785966/DOD_111785966.mp4",
+      "rights": "DVIDS PUBLIC DOMAIN; federal official duty work, editorial reuse under DVIDS copyright terms; remove all source audio and do not imply endorsement",
+      "credit": "Sgt. James Heffron",
+      "topic": "Tekerlekli sandalye ragbisi",
+      "page_duration": "00:01:30",
+      "actual_duration": 90.406983,
+      "size": 113288708,
+      "sha256": "e9528732dff75aa5cd7392c2d960922e9d0c787f8f9e596514f17051845ab7fc",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "60000/1001",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "name": "pickleball",
+      "page": "https://www.dvidshub.net/video/1011384/warrior-games-2026-pickleball-match",
+      "media": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111781177/DOD_111781177.mp4",
+      "rights": "DVIDS PUBLIC DOMAIN; federal official duty work, editorial reuse under DVIDS copyright terms; remove all source audio and do not imply endorsement",
+      "credit": "Sgt. Keyona Smith",
+      "topic": "Pickleball",
+      "page_duration": "00:05:07",
+      "actual_duration": 307.5,
+      "size": 288826087,
+      "sha256": "960a1a200d6d757b831a1255f1e34d08fe223a8422c25a4e87cfb91e93d0c121",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "30/1",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "name": "powerlift",
+      "page": "https://www.dvidshub.net/video/1011766/2026-warrior-games",
+      "media": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111789067/DOD_111789067.mp4",
+      "rights": "DVIDS PUBLIC DOMAIN; federal official duty work, editorial reuse under DVIDS copyright terms; remove all source audio and do not imply endorsement",
+      "credit": "Staff Sgt. Deonte Rowell",
+      "topic": "Kuvvet sporları",
+      "page_duration": "00:02:29",
+      "actual_duration": 149.516033,
+      "size": 178675563,
+      "sha256": "889a37657771bf0d882c06f8f5ac802d7733b77115a8bf2cd939a0f30744b0ab",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 3840,
+          "height": 2160,
+          "avg_frame_rate": "60000/1001",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "name": "basketball_c",
+      "page": "https://www.dvidshub.net/video/1011753/air-force-warrior-games-athletes-compete-basketball-b-roll",
+      "media": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111788904/DOD_111788904.mp4",
+      "rights": "DVIDS PUBLIC DOMAIN; federal official duty work, editorial reuse under DVIDS copyright terms; remove all source audio and do not imply endorsement",
+      "credit": "A1C Andrew Ross",
+      "topic": "Tekerlekli sandalye basketbolu",
+      "page_duration": "00:02:06",
+      "actual_duration": 126.042583,
+      "size": 156273716,
+      "sha256": "d943e7110bbef8ee83aa43f431f0a7ee54fae8e204c3fb264fa2f5a8535bdaa9",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "60000/1001",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "name": "rowing_b",
+      "page": "https://www.dvidshub.net/video/1011646/260618-cy500-6645-warrior-games-2026-rowing",
+      "media": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111786443/DOD_111786443.mp4",
+      "rights": "DVIDS PUBLIC DOMAIN; federal official duty work, editorial reuse under DVIDS copyright terms; remove all source audio and do not imply endorsement",
+      "credit": "Sgt. James Heffron",
+      "topic": "Salon küreği",
+      "page_duration": "00:01:50",
+      "actual_duration": 110.176733,
+      "size": 133502884,
+      "sha256": "80b9093df960b9368eb673bfcfc30b9b69cd62c01ef84cc539d48706e13ff120",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "60000/1001"
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "name": "volley",
+      "page": "https://www.dvidshub.net/video/1011786/air-force-warrior-games-athletes-compete-volleyball-b-roll",
+      "media": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111789280/DOD_111789280.mp4",
+      "rights": "DVIDS PUBLIC DOMAIN; federal official duty work, editorial reuse under DVIDS copyright terms; remove all source audio and do not imply endorsement",
+      "credit": "A1C Andrew Ross",
+      "topic": "Oturarak voleybol",
+      "page_duration": "00:04:18",
+      "actual_duration": 258.992067,
+      "size": 316965190,
+      "sha256": "2a90aa338796202098fbc0583d16e2689f04d7b7db978b081f5642a664de23d2",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "60000/1001",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ]
+    }
+  ],
+  "chapter_picture_qa": [
+    {
+      "chapter": "01-basketball",
+      "source_key": "basketball_a",
+      "source_url": "https://www.dvidshub.net/video/1011201/warrior-games-2026-wheelchair-basketball",
+      "source_credit": "Sgt. Keyona Smith",
+      "source_sha256": "698ac6d1f22908f79306b491809470e7474d4ad9789e9c7cf8714d4accc6020d",
+      "clip_start_s": 7,
+      "clip_duration_s": 167.0,
+      "video_only": true,
+      "picture_sha256": "f580a4f53fe6bab22efec6de3b600a7a8eebc0116cc65b0f57c97d542d1090ec",
+      "bytes": 26200034,
+      "decode": "PASS",
+      "frames": 5010
+    },
+    {
+      "chapter": "02-cycle",
+      "source_key": "cycle",
+      "source_url": "https://www.dvidshub.net/video/1010876/cycling-b-roll-warrior-games-2026-team-marine-corps",
+      "source_credit": "Sgt. James Heffron",
+      "source_sha256": "7a411f37cccb3e33ffe57761bf5dbcd3831f03f15025bff64655bf53d3a289e0",
+      "clip_start_s": 1,
+      "clip_duration_s": 83.0,
+      "video_only": true,
+      "picture_sha256": "8107cb0d93855d76bae2c8cba29315c977652e14b9d865dae8d55aee6992a493",
+      "bytes": 13298286,
+      "decode": "PASS",
+      "frames": 2490
+    },
+    {
+      "chapter": "03-track",
+      "source_key": "track",
+      "source_url": "https://www.dvidshub.net/video/1011572/260617-cy500-9108-warrior-games-2026-track-field",
+      "source_credit": "Sgt. James Heffron",
+      "source_sha256": "17333cb3293efbc571b8c0d4174271319bcd1b18651b0ec5cf2b5dcf9952a9e6",
+      "clip_start_s": 1,
+      "clip_duration_s": 82.0,
+      "video_only": true,
+      "picture_sha256": "e58d1bc84d62bf8ee69333267148fc298f05535265ed5e33a4bc3af2d75de09a",
+      "bytes": 12938011,
+      "decode": "PASS",
+      "frames": 2460
+    },
+    {
+      "chapter": "04-rowing",
+      "source_key": "rowing_b",
+      "source_url": "https://www.dvidshub.net/video/1011646/260618-cy500-6645-warrior-games-2026-rowing",
+      "source_credit": "Sgt. James Heffron",
+      "source_sha256": "80b9093df960b9368eb673bfcfc30b9b69cd62c01ef84cc539d48706e13ff120",
+      "clip_start_s": 2,
+      "clip_duration_s": 83.0,
+      "video_only": true,
+      "picture_sha256": "d03ad77e426a6c7ed189bb87ea341423158eb3d1f24fa977fdc2d8532cd652b7",
+      "bytes": 12636966,
+      "decode": "PASS",
+      "frames": 2490
+    },
+    {
+      "chapter": "05-rugby",
+      "source_key": "rugby",
+      "source_url": "https://www.dvidshub.net/video/1011609/260617-cy500-8759-warrior-games-2026-wheelchair-rugby",
+      "source_credit": "Sgt. James Heffron",
+      "source_sha256": "e9528732dff75aa5cd7392c2d960922e9d0c787f8f9e596514f17051845ab7fc",
+      "clip_start_s": 1,
+      "clip_duration_s": 82.0,
+      "video_only": true,
+      "picture_sha256": "0c8ea216f175f90a53f22fcee9df7b99312cb59c50f60199660420699521143e",
+      "bytes": 12882107,
+      "decode": "PASS",
+      "frames": 2460
+    },
+    {
+      "chapter": "06-pickleball",
+      "source_key": "pickleball",
+      "source_url": "https://www.dvidshub.net/video/1011384/warrior-games-2026-pickleball-match",
+      "source_credit": "Sgt. Keyona Smith",
+      "source_sha256": "960a1a200d6d757b831a1255f1e34d08fe223a8422c25a4e87cfb91e93d0c121",
+      "clip_start_s": 12,
+      "clip_duration_s": 82.0,
+      "video_only": true,
+      "picture_sha256": "b7ac6c12c70c2384ebdc57b22f1ecee79d12e3238ae7e5012da9fb17bd4d9ee3",
+      "bytes": 12482334,
+      "decode": "PASS",
+      "frames": 2460
+    },
+    {
+      "chapter": "07-powerlift",
+      "source_key": "powerlift",
+      "source_url": "https://www.dvidshub.net/video/1011766/2026-warrior-games",
+      "source_credit": "Staff Sgt. Deonte Rowell",
+      "source_sha256": "889a37657771bf0d882c06f8f5ac802d7733b77115a8bf2cd939a0f30744b0ab",
+      "clip_start_s": 3,
+      "clip_duration_s": 82.0,
+      "video_only": true,
+      "picture_sha256": "a99c3a08a70e4dfe95bac740b0034820632026c863eb7da7f1ef48790d1f7174",
+      "bytes": 13070105,
+      "decode": "PASS",
+      "frames": 2460
+    },
+    {
+      "chapter": "08-volley",
+      "source_key": "volley",
+      "source_url": "https://www.dvidshub.net/video/1011786/air-force-warrior-games-athletes-compete-volleyball-b-roll",
+      "source_credit": "A1C Andrew Ross",
+      "source_sha256": "2a90aa338796202098fbc0583d16e2689f04d7b7db978b081f5642a664de23d2",
+      "clip_start_s": 4,
+      "clip_duration_s": 110.0,
+      "video_only": true,
+      "picture_sha256": "1d8eff69f6416eba9969f19ef48206352253e17120e7564a1f31294753c88a2d",
+      "bytes": 16965014,
+      "decode": "PASS",
+      "frames": 3300,
+      "source_ranges_s": [
+        [
+          4,
+          98
+        ],
+        [
+          140,
+          156
+        ]
+      ],
+      "editorial_revision": "Replaced dark huddle/blurred view with different clear archival shot from the same exact official source"
+    },
+    {
+      "chapter": "09-swim",
+      "source_key": "swim",
+      "source_url": "https://www.dvidshub.net/video/1011821/warrior-games-2026",
+      "source_credit": "SrA Mark Colmenares",
+      "source_sha256": "d36893083171bd226078ad1e2ac27e3f5b179b4244477ec95941c8c55db47ceb",
+      "clip_start_s": 2,
+      "clip_duration_s": 43.0,
+      "video_only": true,
+      "picture_sha256": "cc2c5ea75675df670e0d263fdbc6529ebc687c941d8494c847c122f51e47dffb",
+      "bytes": 6479194,
+      "decode": "PASS",
+      "frames": 1290
+    },
+    {
+      "chapter": "10-basketball",
+      "source_key": "basketball_c",
+      "source_url": "https://www.dvidshub.net/video/1011753/air-force-warrior-games-athletes-compete-basketball-b-roll",
+      "source_credit": "A1C Andrew Ross",
+      "source_sha256": "d943e7110bbef8ee83aa43f431f0a7ee54fae8e204c3fb264fa2f5a8535bdaa9",
+      "clip_start_s": 2,
+      "clip_duration_s": 120.0,
+      "video_only": true,
+      "picture_sha256": "326f5ad524c0378e602fe4aad9ab21eac9914ab15e4ea65af868af1db62a3a7c",
+      "bytes": 18020125,
+      "decode": "PASS",
+      "frames": 3600
+    },
+    {
+      "chapter": "11-basketball",
+      "source_key": "basketball_b",
+      "source_url": "https://www.dvidshub.net/video/1010882/wheelchair-basketball-b-roll-warrior-games-2026-team-air-force",
+      "source_credit": "Anthony Beauchamp",
+      "source_sha256": "084683ef8fc64dccf77d8a30a5d409555ea4e266c9c6c99dd2d5516c15b41b85",
+      "clip_start_s": 8,
+      "clip_duration_s": 85.0,
+      "video_only": true,
+      "picture_sha256": "58070aeee94a6055b5c07216a0518e3e4e59cb4f305ed97c68db108430ff5642",
+      "bytes": 13451863,
+      "decode": "PASS",
+      "frames": 2550
+    }
+  ],
+  "edition": "Clean documentary picture, all prior editorial headings removed; actual venue signs, scoreboard and uniform numbers remain. Native 16:9 1280x720, no crop/stretch, original Turkish narration packet-for-packet preserved.",
+  "original_edition_part_manifest": [
+    {
+      "title": "Sahada Yer Açmak — Bölüm 1",
+      "duration_s": 470.233333,
+      "bytes": 81149893,
+      "sha256": "be971eee3be89fdbb413f819bd02d4e3008bbcb007a3277b83f128e8aaa449ca",
+      "chapters": [
+        {
+          "chapter": "01-basketball",
+          "offset_s": 0.0,
+          "frames": 4979,
+          "duration_s": 165.96666666666667,
+          "paragraphs": [
+            "basketball_open_01",
+            "basketball_open_02",
+            "basketball_open_03",
+            "basketball_open_04"
+          ],
+          "original_voice_seconds": [
+            41.69,
+            41.88,
+            42.33,
+            39.4
+          ],
+          "atempo": 1.0
+        },
+        {
+          "chapter": "02-cycle",
+          "offset_s": 165.96666666666667,
+          "frames": 2392,
+          "duration_s": 79.73333333333333,
+          "paragraphs": [
+            "cycle_01",
+            "cycle_02"
+          ],
+          "original_voice_seconds": [
+            38.89,
+            40.52
+          ],
+          "atempo": 1.0
+        },
+        {
+          "chapter": "03-track",
+          "offset_s": 245.7,
+          "frames": 2274,
+          "duration_s": 75.8,
+          "paragraphs": [
+            "track_01",
+            "track_02"
+          ],
+          "original_voice_seconds": [
+            38.81,
+            36.64
+          ],
+          "atempo": 1.0
+        },
+        {
+          "chapter": "04-rowing",
+          "offset_s": 321.5,
+          "frames": 2246,
+          "duration_s": 74.86666666666666,
+          "paragraphs": [
+            "rowing_01",
+            "rowing_02"
+          ],
+          "original_voice_seconds": [
+            36.76,
+            37.76
+          ],
+          "atempo": 1.0
+        },
+        {
+          "chapter": "05-rugby",
+          "offset_s": 396.3666666666667,
+          "frames": 2216,
+          "duration_s": 73.86666666666666,
+          "paragraphs": [
+            "rugby_01",
+            "rugby_02"
+          ],
+          "original_voice_seconds": [
+            37.0,
+            36.52
+          ],
+          "atempo": 1.0
+        }
+      ],
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "profile": "Constrained Baseline",
+          "width": 1280,
+          "height": 720,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "30/1",
+          "nb_frames": "14107",
+          "sample_rate": null,
+          "channels": null,
+          "duration": "470.233333",
+          "bit_rate": "1249486"
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "profile": "LC",
+          "width": null,
+          "height": null,
+          "pix_fmt": null,
+          "r_frame_rate": "0/0",
+          "nb_frames": "22041",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "470.233000",
+          "bit_rate": "124153"
+        }
+      ],
+      "full_decode": "PASS"
+    },
+    {
+      "title": "Sahada Yer Açmak — Bölüm 2",
+      "duration_s": 493.866667,
+      "bytes": 84775750,
+      "sha256": "90a0922d698532ec904f010ec8a6f8ac816b4250c8464f9e9e94dc985fa076fe",
+      "chapters": [
+        {
+          "chapter": "06-pickleball",
+          "offset_s": 0.0,
+          "frames": 2284,
+          "duration_s": 76.13333333333334,
+          "paragraphs": [
+            "pickleball_01",
+            "pickleball_02"
+          ],
+          "original_voice_seconds": [
+            36.76,
+            39.04
+          ],
+          "atempo": 1.0
+        },
+        {
+          "chapter": "07-powerlift",
+          "offset_s": 76.13333333333334,
+          "frames": 2298,
+          "duration_s": 76.6,
+          "paragraphs": [
+            "powerlift_01",
+            "powerlift_02"
+          ],
+          "original_voice_seconds": [
+            37.24,
+            39.04
+          ],
+          "atempo": 1.0
+        },
+        {
+          "chapter": "08-volley",
+          "offset_s": 152.73333333333335,
+          "frames": 3289,
+          "duration_s": 109.63333333333334,
+          "paragraphs": [
+            "volley_01",
+            "volley_02",
+            "volley_03"
+          ],
+          "original_voice_seconds": [
+            36.44,
+            36.96,
+            35.75
+          ],
+          "atempo": 1.0
+        },
+        {
+          "chapter": "09-swim",
+          "offset_s": 262.3666666666667,
+          "frames": 1090,
+          "duration_s": 36.333333333333336,
+          "paragraphs": [
+            "swim_01"
+          ],
+          "original_voice_seconds": [
+            36.16
+          ],
+          "atempo": 1.0
+        },
+        {
+          "chapter": "10-basketball",
+          "offset_s": 298.7,
+          "frames": 3447,
+          "duration_s": 114.9,
+          "paragraphs": [
+            "basketball_close_01",
+            "basketball_close_02",
+            "basketball_close_03"
+          ],
+          "original_voice_seconds": [
+            36.84,
+            35.88,
+            41.69
+          ],
+          "atempo": 1.0
+        },
+        {
+          "chapter": "11-basketball",
+          "offset_s": 413.6,
+          "frames": 2408,
+          "duration_s": 80.26666666666667,
+          "paragraphs": [
+            "basketball_close_04",
+            "basketball_close_05"
+          ],
+          "original_voice_seconds": [
+            38.29,
+            41.64
+          ],
+          "atempo": 1.0
+        }
+      ],
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "profile": "Constrained Baseline",
+          "width": 1280,
+          "height": 720,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "30/1",
+          "nb_frames": "14816",
+          "sample_rate": null,
+          "channels": null,
+          "duration": "493.866667",
+          "bit_rate": "1242256"
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "profile": "LC",
+          "width": null,
+          "height": null,
+          "pix_fmt": null,
+          "r_frame_rate": "0/0",
+          "nb_frames": "23150",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "493.866000",
+          "bit_rate": "124052"
+        }
+      ],
+      "full_decode": "PASS"
+    }
+  ],
+  "clean_part_manifest": [
+    {
+      "title": "Sahada Yer Açmak — Bölüm 1 (Temiz)",
+      "duration_s": 470.233333,
+      "bytes": 80324558,
+      "sha256": "641237b3946a04cca8b55622976b83e605678c2d96313c20eb65f47365464462",
+      "audio_stream_payload_hash": "SHA256=b470f0c2a9dd4d4f3e488c08062e206cb393f5246e686f171af77dae2c3f3cc1",
+      "audio_unchanged": true,
+      "frames": 14107,
+      "original_frames": 14107,
+      "credit_card_s": 9.866666666666667,
+      "full_decode": "PASS",
+      "chapters": [
+        {
+          "chapter": "01-basketball",
+          "source_key": "basketball_a",
+          "source_sha256": "698ac6d1f22908f79306b491809470e7474d4ad9789e9c7cf8714d4accc6020d",
+          "frames": 4979,
+          "original_frames": 4979,
+          "replaced_source_range_s": [
+            7,
+            17
+          ],
+          "picture_sha256": "01af132594960e00870f3087fc6b1923cef211801ad72350cfc8275e779da62d",
+          "bytes": 26098945,
+          "decode": "PASS"
+        },
+        {
+          "chapter": "02-cycle",
+          "source_key": "cycle",
+          "source_sha256": "7a411f37cccb3e33ffe57761bf5dbcd3831f03f15025bff64655bf53d3a289e0",
+          "frames": 2392,
+          "original_frames": 2392,
+          "replaced_source_range_s": [
+            1,
+            11
+          ],
+          "picture_sha256": "232dbc9736716f28d6d4f62e71c2721a2f2a316e5e50432ee531c32e0c819a8f",
+          "bytes": 12474491,
+          "decode": "PASS"
+        },
+        {
+          "chapter": "03-track",
+          "source_key": "track",
+          "source_sha256": "17333cb3293efbc571b8c0d4174271319bcd1b18651b0ec5cf2b5dcf9952a9e6",
+          "frames": 2274,
+          "original_frames": 2274,
+          "replaced_source_range_s": [
+            1,
+            11
+          ],
+          "picture_sha256": "f6b02e809231e2c14a73bc34fb55ccf5534341678bda898de15f0085468926ee",
+          "bytes": 11901223,
+          "decode": "PASS"
+        },
+        {
+          "chapter": "04-rowing",
+          "source_key": "rowing_b",
+          "source_sha256": "80b9093df960b9368eb673bfcfc30b9b69cd62c01ef84cc539d48706e13ff120",
+          "frames": 2246,
+          "original_frames": 2246,
+          "replaced_source_range_s": [
+            2,
+            12
+          ],
+          "picture_sha256": "8b50b5f570bf4748818da0883f8ff2fc1e66c97e12a800d45d2914b3f47fd248",
+          "bytes": 11502231,
+          "decode": "PASS"
+        },
+        {
+          "chapter": "05-rugby",
+          "source_key": "rugby",
+          "source_sha256": "e9528732dff75aa5cd7392c2d960922e9d0c787f8f9e596514f17051845ab7fc",
+          "frames": 2216,
+          "original_frames": 2216,
+          "replaced_source_range_s": [
+            1,
+            11
+          ],
+          "picture_sha256": "4ec6dd648ed7c8131308f310a8af093bf893cc2f1c81f479ba0bc5ef424484f1",
+          "bytes": 11440313,
+          "decode": "PASS"
+        }
+      ]
+    },
+    {
+      "title": "Sahada Yer Açmak — Bölüm 2 (Temiz)",
+      "duration_s": 493.866667,
+      "bytes": 84296432,
+      "sha256": "59deefca57af3c589c2e0dfe3f5f2b8598eb8b79f8569e249e469e622134d58f",
+      "audio_stream_payload_hash": "SHA256=5bb1633b8e880f202ef9472a9a9b278ea87c9aff165289b1367e45f170784bbf",
+      "audio_unchanged": true,
+      "frames": 14816,
+      "original_frames": 14816,
+      "credit_card_s": 8.266666666666667,
+      "full_decode": "PASS",
+      "chapters": [
+        {
+          "chapter": "06-pickleball",
+          "source_key": "pickleball",
+          "source_sha256": "960a1a200d6d757b831a1255f1e34d08fe223a8422c25a4e87cfb91e93d0c121",
+          "frames": 2284,
+          "original_frames": 2284,
+          "replaced_source_range_s": [
+            12,
+            22
+          ],
+          "picture_sha256": "5b1c5a966056f1cd51cac103f4a9a0a84562d0e2feaf296dff86c58b97deec53",
+          "bytes": 11588172,
+          "decode": "PASS"
+        },
+        {
+          "chapter": "07-powerlift",
+          "source_key": "powerlift",
+          "source_sha256": "889a37657771bf0d882c06f8f5ac802d7733b77115a8bf2cd939a0f30744b0ab",
+          "frames": 2298,
+          "original_frames": 2298,
+          "replaced_source_range_s": [
+            3,
+            13
+          ],
+          "picture_sha256": "eed9f407ace37bf9fd9ff61ed2fe4cd25eb5aa89d3b8b5ce6f51b94e3bd34cbb",
+          "bytes": 12273768,
+          "decode": "PASS"
+        },
+        {
+          "chapter": "08-volley",
+          "source_key": "volley",
+          "source_sha256": "2a90aa338796202098fbc0583d16e2689f04d7b7db978b081f5642a664de23d2",
+          "frames": 3289,
+          "original_frames": 3289,
+          "replaced_source_range_s": [
+            4,
+            14
+          ],
+          "picture_sha256": "99f6275fc37579ad95708153efe11696585471df1c65cd2e4be1bff64c7d6052",
+          "bytes": 16941504,
+          "decode": "PASS"
+        },
+        {
+          "chapter": "09-swim",
+          "source_key": "swim",
+          "source_sha256": "d36893083171bd226078ad1e2ac27e3f5b179b4244477ec95941c8c55db47ceb",
+          "frames": 1090,
+          "original_frames": 1090,
+          "replaced_source_range_s": [
+            2,
+            12
+          ],
+          "picture_sha256": "352081dac9fbd78ae01aded8edb9c9217d2b015e0d0e852a78969b38f3736741",
+          "bytes": 5710044,
+          "decode": "PASS"
+        },
+        {
+          "chapter": "10-basketball",
+          "source_key": "basketball_c",
+          "source_sha256": "d943e7110bbef8ee83aa43f431f0a7ee54fae8e204c3fb264fa2f5a8535bdaa9",
+          "frames": 3447,
+          "original_frames": 3447,
+          "replaced_source_range_s": [
+            2,
+            12
+          ],
+          "picture_sha256": "ecefb57e74b7d14a1f19c7286780b9eff7975ae7b621974783d4d7929f2c28a1",
+          "bytes": 17562930,
+          "decode": "PASS"
+        },
+        {
+          "chapter": "11-basketball",
+          "source_key": "basketball_b",
+          "source_sha256": "084683ef8fc64dccf77d8a30a5d409555ea4e266c9c6c99dd2d5516c15b41b85",
+          "frames": 2408,
+          "original_frames": 2408,
+          "replaced_source_range_s": [
+            8,
+            18
+          ],
+          "picture_sha256": "2c7b3aaddfd4defb3ba67c193d453a98027a0a77b26f2ac593f5c1c06d26461b",
+          "bytes": 12664011,
+          "decode": "PASS"
+        }
+      ]
+    }
+  ]
+}
