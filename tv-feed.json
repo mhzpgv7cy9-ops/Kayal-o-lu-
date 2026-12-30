@@ -1,48 +1,41 @@
 {
   "version": 1,
-  "edition": "2026-12-30T08:10:00+03:00",
+  "edition": "2026-12-30T09:00:00+03:00",
   "status": "verified",
   "headlines": [
     {
       "category": "MANİSA",
-      "title": "Atatepe'deki maçların sonuçları",
-      "body": "Manisa ASKF'nin 28 Aralık'ta güncellenen 25 Aralık kayıtlarında Turgutlu Futbol SK 3-2, Gençordu 7-1 galip. Gençlikgücü'nün 571 Yıldırım maçı hükmen 3-0.",
-      "source": "Manisa ASKF • 28 Aralık güncellemesi",
-      "url": "https://manisaaskf.com.tr/fikstur"
+      "title": "Manisa'nın Sultanlar Ligi'nde yeni yıl fikstürü",
+      "body": "Kadınlar voleybolunda Manisa Büyükşehir Belediyespor, iki Ocak Cumartesi günü saat on üçte Aksaray deplasmanında Kuzeyboru ile karşılaşacak. Sekiz Ocak'ta ise Beşiktaş'a konuk olacak.",
+      "source": "TVF • 29 Aralık fikstürü",
+      "url": "https://fikstur.tvf.org.tr/FHS/MjAyNi0yMDI3/Sw==/U1VMVEFOTEFS/Vm9kYWZvbmUgU3VsdGFubGFyIExpZ2k="
     },
     {
       "category": "TÜRKİYE",
-      "title": "U16 Gelişim Ligi'nde Pendikspor ve Fenerbahçe buluşuyor",
-      "body": "Türkiye Futbol Federasyonu'nun fikstüründe 30 Aralık Çarşamba günü Orfa Yapı Pendikspor ile Fenerbahçe U16 karşılaşması saat 13.00'te programda yer alıyor.",
-      "source": "TFF • 30 Aralık fikstürü",
-      "url": "https://www.tff.org/Default.aspx?hafta=2&pageId=1753"
+      "title": "Futsal Ligi başvurularında son gün 6 Ocak",
+      "body": "Türkiye Futbol Federasyonu, yeni sezon Futsal Ligi için başvuruları altı Ocak saat on yediye kadar alıyor. Yedi takımın mücadele edeceği sezonda katılımcılar eleme karşılaşmaları sonucunda belirlenecek.",
+      "source": "TFF • Aralık duyurusu",
+      "url": "https://www.tff.org/default.aspx?ftxtID=52237&pageID=687"
     },
     {
       "category": "TÜRKİYE",
-      "title": "Basketbolda Federasyon Kupası eşleşmeleri açıklandı",
-      "body": "TBF'nin 29 Aralık duyurusuna göre 2027 Erkekler Federasyon Kupası kura çekimi Basketbol Gelişim Merkezi'nde gerçekleştirildi. Türkiye Basketbol Ligi takımları yarışacak.",
-      "source": "TBF • 29 Aralık",
-      "url": "https://www.tbf.org.tr/ligler/16949/haberler"
+      "title": "Sultanlar Ligi'nin skor lideri Anna Lazareva",
+      "body": "Voleybol Federasyonu'nun yirmi dokuz Aralık akşamı güncellenen istatistiklerinde, Türk Hava Yolları oyuncusu Anna Lazareva üç yüz on iki sayıyla skor sıralamasında zirvede bulunuyor.",
+      "source": "TVF • 29 Aralık 19.00",
+      "url": "https://tvf.org.tr/?lig=2.Lig+Bayan+B+Grubu"
     },
     {
       "category": "DÜNYA",
-      "title": "Buz hokeyinde Nashville, Tampa Bay'i 5-4 yendi",
-      "body": "NHL'nin 30 Aralık raporuna göre Nashville Predators, Filip Forsberg'in bitime iki saniye kala eşitliği sağlamasının ardından seri atışlarda Tampa Bay'i 5-4 geçti.",
-      "source": "NHL • 30 Aralık",
-      "url": "https://www.nhl.com/news/nashville-predators-tampa-bay-lightning-game-recap-december-29-2026"
-    },
-    {
-      "category": "DÜNYA",
-      "title": "NBA'de Atlanta, Chicago'yu bir sayı farkla geçti",
-      "body": "NBA'nin 29 Aralık tarihli maç özeti kaydına göre Atlanta Hawks, Chicago Bulls karşısında 112-111 galip geldi. Ligin resmi sonuç ekranı da skoru doğruluyor.",
-      "source": "NBA • 29 Aralık",
-      "url": "https://www.nba.com/watch/video/game-recap-hawks-112-bulls-111-dec-29?collection=2026-27-game-recaps&plsrc=nba"
+      "title": "Buz hokeyinde Carolina 30 galibiyete ulaştı",
+      "body": "Carolina Hurricanes, Pittsburgh Penguins'i yediye dört yenerek bu sezon otuz galibiyete ulaşan ilk takım oldu. Otuz Aralık tarihli kulüp raporuna göre Seth Jarvis iki gol attı.",
+      "source": "NHL / Carolina • 30 Aralık",
+      "url": "https://www.nhl.com/hurricanes/news/recap-canes-find-a-way-to-win-in-pittsburgh"
     }
   ],
   "documentary": {
-    "title": "Sporun Arşivi • Birmingham 1902 • Bölüm 1/2",
+    "title": "Sporun Arşivi • Birmingham 1902 • Bölüm 2/2",
     "seconds": 209,
-    "sha256": "3bc8dbc455f46950bba95a11d88e548949e3547702c1a16b1366bc37fd45830a",
+    "sha256": "b2fe0452959484e071c6ac04ab4154a66d2f147cd2b38c824c3ddf212680b6ee",
     "license": "Public Domain",
     "creator": "Mitchell & Kenyon / Wikimedia Commons",
     "sources": [
@@ -51,22 +44,21 @@
     "sourceSha256": [
       "b946e5beb7b2a014fa1477d5ecf3dc420c9a9b0a639bdddedc75ac30f84271ae"
     ],
-    "notes": "1902 tarihli özgün sessiz kamu malı belgeselin ilk 208,8 saniyesi, kadraj değiştirilmeden ve kaynak atfı korunarak 480p30 yayın formatına düzenlendi. Yalnızca yeni yerel Türkçe yapay zekâ anlatımı eklendi; kaynak ses akışı yok, müzik yok. Orijinal Arthur Duffey zaman bilgisi Commons açıklamasından. Bölüm 2 aynı filmin devamıdır."
+    "notes": "1902 tarihli özgün sessiz kamu malı belgeselin ikinci ve son 208,8 saniyesi, özgün görüntü oranı ve kaynak atfı korunarak 480p30 yayın formatına düzenlendi. Yalnızca yeni yerel Türkçe yapay zekâ anlatımı eklendi. Kaynak ses akışı yok, müzik yok. Samuel Symington Jones zaman bilgisi Commons kaynak açıklamasından; Bölüm 1 ile aynı filmin bütününü tamamlar."
   },
   "programme": {
-    "title": "08.10 • Yeni spor haberleri",
-    "seconds": 57,
-    "sha256": "642d83e06614eebd141ae3449d501f62a5f31b9931f627b0b33476a27b3cdf5f",
+    "title": "09.00 • Spor Gündemi",
+    "seconds": 92,
+    "sha256": "26b6c8a27258aa446a9e3afcbf94426bdfa73cd7caf5e577e5e20ac8a18e4143",
     "license": "CC0-1.0",
     "creator": "Kayalıoğluspor TV",
     "sources": [
-      "https://manisaaskf.com.tr/fikstur",
-      "https://www.tff.org/Default.aspx?hafta=2&pageId=1753",
-      "https://www.tbf.org.tr/ligler/16949/haberler",
-      "https://www.nhl.com/news/nashville-predators-tampa-bay-lightning-game-recap-december-29-2026",
-      "https://www.nba.com/watch/video/game-recap-hawks-112-bulls-111-dec-29?collection=2026-27-game-recaps&plsrc=nba"
+      "https://fikstur.tvf.org.tr/FHS/MjAyNi0yMDI3/Sw==/U1VMVEFOTEFS/Vm9kYWZvbmUgU3VsdGFubGFyIExpZ2k=",
+      "https://www.tff.org/default.aspx?ftxtID=52237&pageID=687",
+      "https://tvf.org.tr/?lig=2.Lig+Bayan+B+Grubu",
+      "https://www.nhl.com/hurricanes/news/recap-canes-find-a-way-to-win-in-pittsburgh"
     ],
-    "notes": "Özgün bilgi grafikleri, mevcut transparan kulüp TV logosu ve açık lisanslı EMA Lightning (Apache-2.0) ile çevrimdışı Türkçe yapay zekâ seslendirme. Üçüncü taraf görüntü veya müzik kullanılmadı; CC0 alanı teknik uyum işaretidir, kulüp markasına yeni lisans vermez. Tam çözümleme kontrolü başarılı."
+    "notes": "Dört gerçek haberin doğrulanmış özgün haber metinleri; kaynaklar belirtilmiş, ekran grafikleri özgün, ses EMA Lightning Apache-2.0 ile çevrimdışı Türkçe sentetik spiker. Üçüncü taraf görüntü veya müzik kullanılmadı. CC0 alanı teknik uyum işaretidir; kulüp markasına yeni lisans vermez."
   },
   "feature": {
     "title": "Chamonix 1924 Kış Olimpiyatları (1925)",

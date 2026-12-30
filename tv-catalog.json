@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T05:55:19.764Z",
+  "updatedAt": "2026-12-30T06:14:54.810Z",
   "items": [
     {
       "id": "db9d2bad382b528c27ada519521332492426d1400c58a0af4361cdd2e06fce8c",
@@ -532,6 +532,20 @@
       "notes": "1902 tarihli özgün sessiz kamu malı belgeselin ikinci ve son 208,8 saniyesi, özgün görüntü oranı ve kaynak atfı korunarak 480p30 yayın formatına düzenlendi. Yalnızca yeni yerel Türkçe yapay zekâ anlatımı eklendi. Kaynak ses akışı yok, müzik yok. Samuel Symington Jones zaman bilgisi Commons kaynak açıklamasından; Bölüm 1 ile aynı filmin bütününü tamamlar.",
       "creator": "Mitchell & Kenyon / Wikimedia Commons",
       "publishedAt": "2026-12-30T05:29:01Z"
+    },
+    {
+      "id": "26b6c8a27258aa446a9e3afcbf94426bdfa73cd7caf5e577e5e20ac8a18e4143",
+      "title": "09.00 • Spor Gündemi",
+      "type": "programme",
+      "date": "2026-12-30",
+      "durationSeconds": 91,
+      "bytes": 8898335,
+      "sha256": "26b6c8a27258aa446a9e3afcbf94426bdfa73cd7caf5e577e5e20ac8a18e4143",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/a3630445debf3e5c975fbb158d324b285598feee/staging/news-20261230-0900.mp4",
+      "source": "https://fikstur.tvf.org.tr/FHS/MjAyNi0yMDI3/Sw==/U1VMVEFOTEFS/Vm9kYWZvbmUgU3VsdGFubGFyIExpZ2k=; https://www.tff.org/default.aspx?ftxtID=52237&pageID=687; https://tvf.org.tr/?lig=2.Lig+Bayan+B+Grubu; https://www.nhl.com/hurricanes/news/recap-canes-find-a-way-to-win-in-pittsburgh",
+      "license": "Club-owned",
+      "notes": "Özgün Türkçe spiker metni ve grafikler. Kaynaklar resmi. Kulüp TV markası korunur. Haber metni: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/a3630445debf3e5c975fbb158d324b285598feee/staging/news-20261230-0900-script.txt",
+      "publishedAt": "2026-12-30T06:14:54.810Z"
     }
   ]
 }
