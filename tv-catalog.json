@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T13:58:55Z",
+  "updatedAt": "2026-12-30T14:47:03.297Z",
   "items": [
     {
       "id": "db9d2bad382b528c27ada519521332492426d1400c58a0af4361cdd2e06fce8c",
@@ -737,6 +737,21 @@
       "license": "Club-owned",
       "notes": "30 dakika, 6 branş/dosya, 38 sahne, gerçek kulüp ve açık lisanslı arşiv görüntüleri; lisansları ayrı korunur. Aynı sentetik kadın EMA sesi; İngilizce takma adlar yaklaşık telaffuz. Kurgusal Münevver Şimşek; yapay zekâ etiketi. Güncelleme mevcut yayını kesmez.",
       "publishedAt": "2026-12-30T13:58:55Z"
+    },
+    {
+      "id": "f71ce69115aa44a852724a7c6edc48fe081db81c4702e3fdc4da80822e79167c",
+      "sha256": "f71ce69115aa44a852724a7c6edc48fe081db81c4702e3fdc4da80822e79167c",
+      "title": "Gerçek Yaşam | Uzayda Bir Astronotun Günü",
+      "type": "feature",
+      "date": "2026-12-30",
+      "durationSeconds": 270,
+      "bytes": 18350125,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d6725f6be6e0f704c4a83ceda4bc3edc86ffc4c3/staging/reality-20261230/reality.mp4",
+      "source": "https://www.nasa.gov/international-space-station/suni-iss-tour/; https://commons.wikimedia.org/wiki/File:Station_Tour-_Harmony,_Tranquility,_Unity.webm; https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d6725f6be6e0f704c4a83ceda4bc3edc86ffc4c3/staging/reality-20261230/sources.json",
+      "license": "Public Domain",
+      "creator": "NASA Johnson",
+      "notes": "2012 gerçek ISS yaşamı, Sunita Williams'ın kendi kurgusuz turu; özgün İngilizce konuşma, Türkçe açıklayıcı altyazılar. 4 dk 30 sn bölüm; NASA desteği ima edilmez, video orijinali kamu malı. Ek müzik yok.",
+      "publishedAt": "2026-12-30T14:47:03.296Z"
     }
   ],
   "retiredIds": [
