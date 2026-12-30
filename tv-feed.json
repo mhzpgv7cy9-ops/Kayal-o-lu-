@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "edition": "2026-12-31T01:10:00+03:00",
+  "edition": "2026-12-31T01:20:00+03:00",
   "status": "verified",
   "headlines": [
     {
       "source": "Sportradar canlı maç verileri",
-      "category": "İNGİLTERE • CANLI",
+      "category": "İNGİLTERE • MAÇ SONU",
       "title": "Aston Villa 2-5 Liverpool",
-      "body": "Mac Allister 62, Chiesa 71, Lewis Koumas 87 ve Florian Wirtz 89’da gol attı. Liverpool 2-0 geriden 5-2 öne geçti. Maç sürüyor.",
+      "body": "Liverpool 2-0 geriden döndü. Nyoni 45+9, Mac Allister 62, Chiesa 71, Lewis Koumas 87 ve Florian Wirtz 89’da gol attı. Maç 5-2 bitti.",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
     },
     {
