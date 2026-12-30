@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "edition": "2026-12-30T17:00:00+03:00",
+  "edition": "2026-12-30T18:00:00+03:00",
   "status": "verified",
   "headlines": [
     {
@@ -75,13 +75,13 @@
     "notes": "Kulübün yetkili YouTube Studio hesabından resmi İndir; kullanıcı tarafından yeniden yayınlanması istendi. Orijinal görüntüler korunarak 480p30, ses filtreleme ve seviye payı."
   },
   "longProgramme": {
-    "title": "17.00 • Münevver Şimşek | 30 Dakika Spor Gündemi",
-    "seconds": 1800,
-    "bytes": 89991089,
-    "sha256": "d2e975fd0946b10fd41f964ad9da2917e7e29882a95f70beae805e37d457305b",
-    "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/08600c3a3e5cb93d0ca22365435a2f9a861435f1/staging/news-long-20261230/news-long-20261230.mp4",
-    "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/08600c3a3e5cb93d0ca22365435a2f9a861435f1/staging/news-long-20261230/sources.json; https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/08600c3a3e5cb93d0ca22365435a2f9a861435f1/staging/news-long-20261230/media.json; https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/08600c3a3e5cb93d0ca22365435a2f9a861435f1/staging/news-long-20261230/script.json",
+    "title": "18.00 • Münevver Şimşek | Spor Gündemi ve Hava Durumu",
+    "seconds": 198,
+    "bytes": 11817089,
+    "sha256": "eb0157e9447f3c09687607a50f00e1cc45ff463682a0423cf5344acc38bbed16",
+    "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f9ac420003196692099d4622fdccf1af978e8447/staging/news-20261230-1800-final/complete.mp4",
+    "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f9ac420003196692099d4622fdccf1af978e8447/staging/news-20261230-1800-final/sources.json; https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f9ac420003196692099d4622fdccf1af978e8447/staging/news-20261230-1800-final/media-used.json; https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f9ac420003196692099d4622fdccf1af978e8447/staging/news-20261230-1800-final/script.json; https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f9ac420003196692099d4622fdccf1af978e8447/staging/news-20261230-1800-final/weather-data.json; https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f9ac420003196692099d4622fdccf1af978e8447/staging/news-20261230-1800-final/weather-voice.log",
     "presenter": "Münevver Şimşek",
-    "notes": "V14 katalog üzerinden, tek bütün; eski kısa legacy programme yok."
+    "notes": "Geçiş bülteni, 17 ilçelik sesli kapanış hava durumu; V14 tek katalog öğesi."
   }
 }

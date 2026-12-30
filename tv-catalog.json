@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T14:47:03.297Z",
+  "updatedAt": "2026-12-30T14:53:56.446Z",
   "items": [
     {
       "id": "db9d2bad382b528c27ada519521332492426d1400c58a0af4361cdd2e06fce8c",
@@ -752,6 +752,21 @@
       "creator": "NASA Johnson",
       "notes": "2012 gerçek ISS yaşamı, Sunita Williams'ın kendi kurgusuz turu; özgün İngilizce konuşma, Türkçe açıklayıcı altyazılar. 4 dk 30 sn bölüm; NASA desteği ima edilmez, video orijinali kamu malı. Ek müzik yok.",
       "publishedAt": "2026-12-30T14:47:03.296Z"
+    },
+    {
+      "id": "eb0157e9447f3c09687607a50f00e1cc45ff463682a0423cf5344acc38bbed16",
+      "sha256": "eb0157e9447f3c09687607a50f00e1cc45ff463682a0423cf5344acc38bbed16",
+      "title": "18.00 • Münevver Şimşek | Spor Gündemi ve Hava Durumu",
+      "type": "programme",
+      "date": "2026-12-30",
+      "durationSeconds": 198,
+      "bytes": 11817089,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f9ac420003196692099d4622fdccf1af978e8447/staging/news-20261230-1800-final/complete.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f9ac420003196692099d4622fdccf1af978e8447/staging/news-20261230-1800-final/sources.json; https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f9ac420003196692099d4622fdccf1af978e8447/staging/news-20261230-1800-final/media-used.json; https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f9ac420003196692099d4622fdccf1af978e8447/staging/news-20261230-1800-final/script.json; https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f9ac420003196692099d4622fdccf1af978e8447/staging/news-20261230-1800-final/weather-data.json; https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f9ac420003196692099d4622fdccf1af978e8447/staging/news-20261230-1800-final/weather-voice.log",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV özgün derleme; ilgili fotoğraf hakları ayrı",
+      "notes": "Geçiş bülteni 3:18, 4 doğrulanmış haber, kurgu Münevver Şimşek, aynı EMA kadın sesi, doğrudan ilgili gerçek açık lisanslı fotoğraflar tarihleriyle, 17 ilçeli sesli NOAA GFS 18.00 hava durumu kapanıştan hemen önce. Tam 198 saniye; daha eski bültenler otomatik sırada yok.",
+      "publishedAt": "2026-12-30T14:53:56.446Z"
     }
   ],
   "retiredIds": [
@@ -770,6 +785,7 @@
     "f0077c636aaa50643681383cca1b220a9dee303ab3b19d47d053167dcbe3fd86",
     "3b0f8ca22f0858aeb17ff7bae1933e4da15ce5babb68c0ad0dd4215b13948387",
     "3b70a026395d776c0717e8078909b245a5384d890912710eeae8f5ccef77f97a",
-    "5676b1854476a3b0e3f47f516d73de5300f5193df2c714f5e001b720b32c6a44"
+    "5676b1854476a3b0e3f47f516d73de5300f5193df2c714f5e001b720b32c6a44",
+    "d2e975fd0946b10fd41f964ad9da2917e7e29882a95f70beae805e37d457305b"
   ]
 }
