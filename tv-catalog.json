@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T17:05:26Z",
+  "updatedAt": "2026-12-30T17:08:48Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -563,6 +563,21 @@
       "creator": "Kayalıoğluspor TV özgün derleme; açık lisanslı fotoğrafların hakları kaynak listesinde",
       "notes": "49 haber ve analiz, 101 sahne; özgün haber jeneriği, tek kadın sunucu Münevver Şimşek, her hikâyede stüdyoya dönüş, hakları doğrulanmış gerçek fotoğraflar ve 19 Aralık kulüp maç videosu, 17 ilçelik saat 21.00 sesli hava tahmini. Tam 45 dakika. Satranç final eşleşmesi 19.17 itibarıyla; yeni gelişmeler canlı haber bandında.",
       "publishedAt": "2026-12-30T16:55:10Z"
+    },
+    {
+      "id": "52e27830e917cf9cc5154979397b7fb324d2b2198e7225804e8148166253a607",
+      "sha256": "52e27830e917cf9cc5154979397b7fb324d2b2198e7225804e8148166253a607",
+      "title": "20.00 • Kültür, Sanat ve Gerçek Yaşam Kuşağı",
+      "type": "programme",
+      "date": "2026-12-30",
+      "durationSeconds": 738,
+      "bytes": 42061006,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ee1bcea96017d407570c5c54c02fa9b125cc4218/staging/variety-20261230-2000/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ee1bcea96017d407570c5c54c02fa9b125cc4218/staging/variety-20261230-2000/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV; kamu malı ve açık lisanslı kayıtların hakları kaynak listesinde",
+      "notes": "Haber değil: Akdeniz’e Açılan Kamera (1896–1897), İstanbul’a Doğru (1897) doğrudan art arda; Manisa’nın Mesir kültürü; ardından NASA uzayda bir astronotun günü (Türkçe altyazılı). 4 bölüm tek dosyada, yaklaşık 12:18, yayın kullanıcı müdahalesi olmadan bitişte geçer.",
+      "publishedAt": "2026-12-30T17:08:48Z"
     }
   ],
   "retiredIds": [
