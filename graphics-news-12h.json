@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T20:14:20+03:00",
+  "checkedAt": "2026-12-30T20:39:24+03:00",
   "headlines": [
+    {
+      "category": "SATRANÇ KADINLAR",
+      "title": "Zhu Jiner dünya yıldırım satranç şampiyonu",
+      "body": "Çinli büyükusta Zhu Jiner, İstanbul’daki kadınlar finalinde Bodhana Sivanandan karşısında 4 oyun üzerinden 3–1 kazandı. İlk ve üçüncü oyunlar berabere, ikinci ve dördüncü oyunlar Zhu’nun galibiyetiyle tamamlandı.",
+      "source": "FIDE resmî sonuçları",
+      "url": "https://s2.chess-results.com/tnr1576577.aspx?SNode=S0&art=2&lan=1",
+      "publishedAt": "2026-12-30T20:30:43+03:00"
+    },
     {
       "category": "SON DAKİKA",
       "title": "Dünya yıldırım finalinin ilk oyununda Carlsen kazandı",
@@ -9,14 +17,6 @@
       "source": "FIDE resmî sonuçları",
       "url": "https://chess-results.com/tnr1576578.aspx?lan=1&art=2",
       "publishedAt": "2026-12-30T19:55:21+03:00"
-    },
-    {
-      "category": "SATRANÇ KADINLAR",
-      "title": "Kadınlar yıldırım finalinde Zhu Jiner ikinci oyunu kazandı",
-      "body": "İstanbul'daki kadınlar dünya yıldırım satranç finalinde ilk oyun berabere bitti. Çinli Zhu Jiner, İngiliz Bodhana Sivanandan karşısında ikinci oyunu kazanarak seriye 1,5–0,5'lik avantajla başladı.",
-      "source": "FIDE resmî sonuçları",
-      "url": "https://chess-results.com/tnr1576577.aspx?lan=1&art=2",
-      "publishedAt": "2026-12-30T19:41:08+03:00"
     },
     {
       "category": "DÜNYA DART",

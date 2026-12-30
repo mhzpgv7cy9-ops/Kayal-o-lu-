@@ -1,0 +1,152 @@
+{
+  "title": "Mahallenin Hafızası | Or Yehuda Tarım Okulu",
+  "programme": {
+    "sha256": "a3a4f545b4a6425a5f27c4f9297f5d0ee91f69f0d1b278301765660b78220775",
+    "durationSeconds": 157.9,
+    "frames": 4737,
+    "bytes": 4586144,
+    "scenes": [
+      {
+        "name": "intro",
+        "frames": 290,
+        "seconds": 9.666666666666666,
+        "title": "Mahallenin Hafızası"
+      },
+      {
+        "name": "rum",
+        "frames": 689,
+        "seconds": 22.966666666666665,
+        "title": "Kayalıoğlu’nun geçmişinden"
+      },
+      {
+        "name": "colony",
+        "frames": 705,
+        "seconds": 23.5,
+        "title": "Toprakla başlayan eğitim"
+      },
+      {
+        "name": "building",
+        "frames": 625,
+        "seconds": 20.833333333333332,
+        "title": "Okulun inşası"
+      },
+      {
+        "name": "students",
+        "frames": 619,
+        "seconds": 20.633333333333333,
+        "title": "Farklı öğrenciler, ortak eğitim"
+      },
+      {
+        "name": "war",
+        "frames": 757,
+        "seconds": 25.233333333333334,
+        "title": "Savaş döneminde okul"
+      },
+      {
+        "name": "republic",
+        "frames": 725,
+        "seconds": 24.166666666666668,
+        "title": "Cumhuriyet döneminde Kayalıoğlu"
+      },
+      {
+        "name": "close",
+        "frames": 327,
+        "seconds": 10.9,
+        "title": "Mahallenin Hafızası"
+      }
+    ]
+  },
+  "offairTestNotForBroadcast": {
+    "sha256": "ee0fe88682080ba0f25808f669491026a90bf27cb0bc8736ce14db6a99523c20",
+    "durationSeconds": 7.9,
+    "frames": 237,
+    "bytes": 163237,
+    "scenes": [
+      {
+        "name": "offair-test",
+        "frames": 237,
+        "seconds": 7.9,
+        "title": "Ekran ve ses testi"
+      }
+    ]
+  },
+  "photo": {
+    "name": "school",
+    "caption": "Or Yehuda Tarım Okulu • 2017’de yüklenen fotoğraf",
+    "author": "Renkligil (mesaj)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Or_Yehouda_Agricultural_School.jpeg",
+    "image": "school.jpg",
+    "metadataDate": "2017 yükleme tarihi"
+  },
+  "sources": [
+    "https://dergipark.org.tr/tr/pub/cbayarsos/article/340968",
+    "https://dergipark.org.tr/tr/download/article-file/345939",
+    "https://dergipark.org.tr/tr/download/article-file/4742",
+    "https://izkakulturyayinlari.com/wp-content/uploads/2024/12/izmirin-kurtulusunun-100-yildonumunde-100-fotografla-eski-izmirde-yasam.pdf#page=69"
+  ],
+  "script": [
+    {
+      "name": "intro",
+      "kind": "studio",
+      "title": "Mahallenin Hafızası",
+      "narration": "Kayalıoğluspor TV'de Mahallenin Hafızası'na hoş geldiniz. Ben Münevver Şimşek. Bu bölümde kendi mahallemizin geçmişine, Or Yehuda Tarım Okulunun hikâyesine bakıyoruz."
+    },
+    {
+      "name": "rum",
+      "kind": "report",
+      "title": "Kayalıoğlu’nun geçmişinden",
+      "year": "1860’LAR",
+      "detail": "Önceden Rumlara ait çiftlik",
+      "narration": "Kayalıoğlu'nun köy tarihi yalnızca Cumhuriyet döneminden başlamıyor. Rahmi Taşçıoğlu'nun köy araştırması, bin sekiz yüz altmışlı yıllarda bu çevrede Rumlara ait bir çiftlik olduğunu kaydediyor. Daha sonra tarım eğitimi veren bir Yahudi kuruluşu çiftliği satın aldı. Bu nedenle Kayalıoğlu'nun geçmişi, farklı toplulukların tarım ve eğitim etrafında şekillendirdiği bir yerleşim hikâyesini barındırıyor."
+    },
+    {
+      "name": "colony",
+      "kind": "report",
+      "title": "Toprakla başlayan eğitim",
+      "year": "1899",
+      "detail": "Or Yehuda tarım yerleşiminin kuruluşu",
+      "narration": "Tarihçi Ahmet Asker'in araştırmasında, Or Yehuda tarım yerleşiminin kuruluş yılı bin sekiz yüz doksan dokuz olarak veriliyor. Tarım alanında eğitim görmüş gençlerin yetiştirilmesi, bu girişimin başlıca amaçlarından biriydi. Çiftlik, Akhisar ile Manisa arasındaki ulaşım imkânlarına yakın bir konumdaydı. Öğrenciler yalnız sınıfta değil, doğrudan üretim yapılan toprak üzerinde uygulamalı eğitim alıyordu."
+    },
+    {
+      "name": "building",
+      "kind": "report",
+      "title": "Okulun inşası",
+      "year": "1904 – 1905",
+      "detail": "İnşaat izni ve okulun tamamlanması",
+      "narration": "Aynı araştırmaya göre, yirmi yedi Mayıs bin dokuz yüz dört tarihli iradenin ardından okulun inşasına başlandı. Bin dokuz yüz beşte bina tamamlandı. Tarım yerleşiminin kuruluş tarihiyle bugünkü okul binasının tamamlanma tarihi böylece birbirinden ayrılıyor. Or Yehuda, bölge çiftçilerinin de ziyaret ettiği bir eğitim ve üretim merkezi olarak gelişti."
+    },
+    {
+      "name": "students",
+      "kind": "report",
+      "title": "Farklı öğrenciler, ortak eğitim",
+      "year": "1908",
+      "detail": "Müslüman öğrenciler de kabul edildi",
+      "narration": "Bin dokuz yüz sekizden itibaren Müslüman öğrencilerin de okula kabul edildiğine ilişkin kayıtlar bulunuyor. Burada eğitim gören gençlerin hedefi, yaşadıkları bölgenin tarımsal üretimine katkıda bulunabilmekti. Eğitim, çiftçilik ve yerleşim tarihinin birbirine bağlandığı bu okul, Akhisar çevresindeki farklı toplulukların tarihini anlamak için önemli bir örnek."
+    },
+    {
+      "name": "war",
+      "kind": "report",
+      "title": "Savaş döneminde okul",
+      "year": "1915",
+      "detail": "Seydiköy Ziraat Okulu’na ilişkin girişimler",
+      "narration": "Birinci Dünya Savaşı sırasında tarımsal üretimin azalması, okulun da kaderini etkiledi. İzmir Valisi Rahmi Bey, Seydiköy'deki devlet ziraat okulunun Or Yehuda'ya taşınmasını gündeme getirdi. Çiftlik yöneticileri bu girişime karşı çıktı. Konuya ilişkin müzakereler, dönemin Alman diplomatik kayıtlarına da yansıdı. Tarihçiler bu belgeler aracılığıyla savaş yıllarında bölgedeki tarım ve eğitim sisteminin nasıl değiştiğini araştırıyor."
+    },
+    {
+      "name": "republic",
+      "kind": "report",
+      "title": "Cumhuriyet döneminde Kayalıoğlu",
+      "year": "CUMHURİYET DÖNEMİ",
+      "detail": "Mübadil aileler • Eski yapının ilkokul dönemi",
+      "narration": "Taşçıoğlu'nun araştırmasına göre Kurtuluş Savaşı'nın ardından Drama, Ravka ve Pirlepe'den gelen aileler yerleşimin yeni döneminde yer aldı. Eski çiftlik binası bir dönem ilkokul olarak kullanıldı. Bu tarih, Kayalıoğlu'nda farklı dönemlerden kalan tarım, göç ve eğitim hikâyelerinin aynı yerde nasıl birleştiğini gösteriyor. Bugün ekranda gördüğümüz gerçek fotoğraf, okulun daha yakın dönemdeki görüntüsünü belgeliyor."
+    },
+    {
+      "name": "close",
+      "kind": "studio",
+      "title": "Mahallenin Hafızası",
+      "narration": "Kendi mahallemizin geçmişini öğrenmek, yaşadığımız yerin kültürel mirasını anlamanın bir yoludur. Kayalıoğluspor TV'de Mahallenin Hafızası'nın bir sonraki bölümünde yeniden görüşmek üzere."
+    }
+  ],
+  "method": "Özgün Türkçe anlatım, V4 hayalî yapay zekâ sunucu, gerçek kamu malı fotoğraf ve özgün numaralı grafikler; müzik yok."
+}
