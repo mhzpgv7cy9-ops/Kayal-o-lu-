@@ -4,18 +4,32 @@
   "status": "verified",
   "headlines": [
     {
-      "category": "MANİSA FUTBOL",
-      "title": "Manisa FK ikinci yarıya hazırlanıyor",
-      "body": "Nestor El Maestro yönetimindeki siyah-beyazlılar, topla dayanıklılık ve dar alan oyunları üzerinde çalıştı. Trendyol 1. Lig'in ikinci devresi için hazırlıklar Manisa'da sürüyor.",
-      "source": "İhlas Haber Ajansı / Spor.com.tr",
-      "url": "https://spor.com.tr/futbol/manisa-fk-ikinci-devre-hazirliklari-nestor-el-maestro/"
+      "category": "SATRANÇ",
+      "title": "Ediz Gürel dünya yıldırım satrancı yarı finalinde 1,5-0,5 önde",
+      "body": "İstanbul’da 19 turu 13,5 puanla dördüncü bitiren Ediz Gürel yarı finale yükseldi. Hans Niemann karşısında ilk oyunu kazandı, ikinciyi berabere bitirdi. 18.03 itibarıyla skor 1,5-0,5.",
+      "source": "FIDE resmî yarışma sonuçları",
+      "url": "https://s2.chess-results.com/tnr1576578.aspx?SNode=S0&art=2&lan=1"
     },
     {
-      "category": "SATRANÇ",
-      "title": "İstanbul'da dünya yıldırım satrancı şampiyonasının final günü",
-      "body": "Dünya Yıldırım Satranç Şampiyonası'nın ikinci gününde saat 14.00'te başlayan programda açık kategoride altı, kadınlarda beş tur planlandı. İlk dört sıradaki sporcular eleme maçlarına çıkacak.",
-      "source": "FIDE",
-      "url": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/"
+      "category": "MANİSA BASKETBOL",
+      "title": "Turgutlu Belediyespor evinde 69-73 mağlup oldu",
+      "body": "Melikgazi Basketbol, Kadınlar Basketbol Süper Ligi’nin 13. haftasında Turgutlu’yu 73-69 yendi. Turgutlu son çeyreğe 54-53 önde girdi. Nihan Dabakoğlu 19, Ronahi Kıran 17 sayı üretti.",
+      "source": "Anadolu Ajansı / Ensonhaber",
+      "url": "https://www.ensonhaber.com/melikgazi-basketbol-turgutlu-belediyesporu-yendi-h1595673"
+    },
+    {
+      "category": "MANİSA VOLEYBOL",
+      "title": "Manisa BBSK genç kızlarda il şampiyonu",
+      "body": "Manisa Büyükşehir Belediyespor, Turgutlu Belediyesi Kültür ve Sanat ile Salihli Değerli Zamanlar’ı 3-0’lık skorlarla geçti. Şampiyon takım Manisa’yı Bölge Şampiyonası’nda temsil edecek.",
+      "source": "İHA / Haber365",
+      "url": "https://www.haber365.com/haber/manisanin-genc-voleybolcularindan-set-vermeden-gelen-sampiyonluk-515934"
+    },
+    {
+      "category": "AVUSTRALYA FUTBOL",
+      "title": "Perth Glory deplasmanda Brisbane Roar’ı 3-1 yendi",
+      "body": "Avustralya A-League’in 10. haftasında Perth Glory’nin gollerinden ikisini Will Freney, diğerini Giovanni De Abreu kaydetti. Freney A-League kariyerinde ilk kez gol sevinci yaşadı.",
+      "source": "A-Leagues resmî maç raporu",
+      "url": "https://aleagues.com.au/news/news-brisbane-roar-perth-glory-match-report/"
     },
     {
       "category": "TÜRKİYE BASKETBOL",
@@ -23,20 +37,6 @@
       "body": "TOFAŞ saat 20.00'de Slask Wroclaw ile, Anadolu Efes 20.30'da Barcelona ile, Beşiktaş Fuzul ise 22.00'de Bayern Münih ile karşılaşacak. Üç mücadele de Türkiye saatiyle oynanacak.",
       "source": "Türkgün / TRT Spor",
       "url": "https://www.turkgun.com/basketbol/30-aralik-2026-basketbol-maclari-saat-kacta-hangi-kanalda/430748"
-    },
-    {
-      "category": "İNGİLTERE FUTBOL",
-      "title": "Arsenal yılın son maçında zirvedeki farkı açmak istiyor",
-      "body": "Manchester City'nin puan kaybının ardından lider Arsenal bu akşam 22.30'da Fulham'a konuk olacak. Manchester United aynı saatte Sunderland'i ağırlayacak; Aston Villa-Liverpool saat 23.15'te.",
-      "source": "Sporx",
-      "url": "https://www.sporx.com/premier-lig-de-yilin-son-gecesi-muthis-maclar-var-SXHBQ1189326SXQ"
-    },
-    {
-      "category": "NBA",
-      "title": "Alperen Şengün 28 sayı attı; Lakers kazandı",
-      "body": "Los Angeles Lakers, bu sabah Houston Rockets'ı 131-113 mağlup etti. Alperen Şengün karşılaşmada 28 sayı, 8 ribaund ve 6 asist; Luka Doncic ise 40 sayı ve 10 asist kaydetti.",
-      "source": "NBA - resmî maç istatistikleri",
-      "url": "https://www.nba.com/lakers/game/0022600470-rockets-vs-lakers-los-angeles-ca-12-29-2026/box-score"
     }
   ],
   "documentary": {

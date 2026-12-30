@@ -1,7 +1,39 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T17:43:00+03:00",
+  "checkedAt": "2026-12-30T18:27:59+03:00",
   "headlines": [
+    {
+      "category": "SATRANÇ KADINLAR",
+      "title": "Bodhana Sivanandan dünya yıldırım satrancı finaline yükseldi",
+      "body": "İstanbul'daki şampiyonada İngiliz Bodhana Sivanandan, Lu Miaoyi karşısında ilk üç oyunda 2,5 puanla finale yükseldi. 18.20 itibarıyla Zhu Jiner-Tan Zhongyi eşleşmesi 1,5-1,5.",
+      "source": "FIDE resmî yarışma sonuçları",
+      "url": "https://s2.chess-results.com/tnr1576577.aspx?SNode=S0&art=2&lan=1",
+      "publishedAt": "2026-12-30T18:20:21+03:00"
+    },
+    {
+      "category": "SATRANÇ",
+      "title": "Ediz Gürel dünya yıldırım satrancı yarı finalinde 1,5-0,5 önde",
+      "body": "İstanbul’da 19 turu 13,5 puanla dördüncü bitiren Ediz Gürel yarı finale yükseldi. Hans Niemann karşısında ilk oyunu kazandı, ikinciyi berabere bitirdi. 18.03 itibarıyla skor 1,5-0,5.",
+      "source": "FIDE resmî yarışma sonuçları",
+      "url": "https://s2.chess-results.com/tnr1576578.aspx?SNode=S0&art=2&lan=1",
+      "publishedAt": "2026-12-30T18:03:47+03:00"
+    },
+    {
+      "category": "MANİSA BASKETBOL",
+      "title": "Turgutlu Belediyespor evinde 69-73 mağlup oldu",
+      "body": "Melikgazi Basketbol, Kadınlar Basketbol Süper Ligi’nin 13. haftasında Turgutlu’yu 73-69 yendi. Turgutlu son çeyreğe 54-53 önde girdi. Nihan Dabakoğlu 19, Ronahi Kıran 17 sayı üretti.",
+      "source": "Anadolu Ajansı / Ensonhaber",
+      "url": "https://www.ensonhaber.com/melikgazi-basketbol-turgutlu-belediyesporu-yendi-h1595673",
+      "publishedAt": "2026-12-30T17:55:00+03:00"
+    },
+    {
+      "category": "KADIN BASKETBOL",
+      "title": "Çimsa ÇBK Mersin başkentte sekizinci galibiyetini aldı",
+      "body": "Kadınlar Basketbol Süper Ligi’nde Çimsa ÇBK Mersin, Ormanspor’u deplasmanda 91-85 yendi. Beren Burke 25, Büşra Akbaş 18 sayı üretti. Mersin ilk yarıyı 46-33 önde kapatmıştı.",
+      "source": "Anadolu Ajansı / Ajansspor",
+      "url": "https://ajansspor.com/haber/halkbank-kadinlar-basketbol-super-ligi-742529",
+      "publishedAt": "2026-12-30T16:27:00+03:00"
+    },
     {
       "category": "MANİSA SPOR",
       "title": "Manisa spor okullarının 2027 kayıt programı açıklandı",
@@ -27,20 +59,44 @@
       "publishedAt": "2026-12-30T14:00:00+03:00"
     },
     {
+      "category": "AVUSTRALYA FUTBOL",
+      "title": "Perth Glory deplasmanda Brisbane Roar’ı 3-1 yendi",
+      "body": "Avustralya A-League’in 10. haftasında Perth Glory’nin gollerinden ikisini Will Freney, diğerini Giovanni De Abreu kaydetti. Freney A-League kariyerinde ilk kez gol sevinci yaşadı.",
+      "source": "A-Leagues resmî maç raporu",
+      "url": "https://aleagues.com.au/news/news-brisbane-roar-perth-glory-match-report/",
+      "publishedAt": "2026-12-30T13:52:20+03:00"
+    },
+    {
+      "category": "MANİSA VOLEYBOL",
+      "title": "Manisa BBSK genç kızlarda il şampiyonu",
+      "body": "Manisa Büyükşehir Belediyespor, Turgutlu Belediyesi Kültür ve Sanat ile Salihli Değerli Zamanlar’ı 3-0’lık skorlarla geçti. Şampiyon takım Manisa’yı Bölge Şampiyonası’nda temsil edecek.",
+      "source": "İHA / Haber365",
+      "url": "https://www.haber365.com/haber/manisanin-genc-voleybolcularindan-set-vermeden-gelen-sampiyonluk-515934",
+      "publishedAt": "2026-12-30T12:55:00+03:00"
+    },
+    {
+      "category": "KADIN FUTBOL",
+      "title": "Perth Glory kadınlarda yılı lider tamamladı",
+      "body": "Brisbane Roar deplasmanında Ella Lincoln’ün 88. dakika golüyle 1-0 kazanan Perth Glory, 18 puanla averaj üstünlüğü sayesinde zirveye çıktı. Takım beşinci maç üst üste gol yemedi.",
+      "source": "A-Leagues resmî maç raporu",
+      "url": "https://aleagues.com.au/news/glory-regain-top-spot-after-lincoln-late-show-against-roar/",
+      "publishedAt": "2026-12-30T12:18:45+03:00"
+    },
+    {
+      "category": "TÜRKİYE FUTBOL",
+      "title": "Alanyaspor’un devre arası kampı 2 Ocak’ta başlayacak",
+      "body": "Başkan Hasan Çavuşoğlu, takımın 2 Ocak’tan itibaren Belek’te altı günlük kamp yapacağını açıkladı. Teknik ekibin takviye planlaması sürerken ikinci yarı hazırlıkları Cengiz Aydoğan Tesisleri’nde başlıyor.",
+      "source": "İHA / Spor.com.tr",
+      "url": "https://spor.com.tr/futbol/alanyaspor-cavusoglu-devre-arasi-transfer/",
+      "publishedAt": "2026-12-30T12:05:00+03:00"
+    },
+    {
       "category": "SU SPORLARI",
       "title": "Paletli yüzme şampiyonasının sonuçları paylaşıldı",
       "body": "Federasyonun açıklamasına göre 24-27 Aralık’ta İzmir’de yapılan sezonun ilk Türkiye Şampiyonası’na 497 sporcu katıldı. Ege Şükür beş, Zeynep Nisa Karaca dört altın madalya kazandı.",
       "source": "A Spor / TSSF",
       "url": "https://www.aspor.com.tr/diger-sporlar/2026/12/30/sualti-sporlarinda-sezonun-ilk-sampiyonlari-madalyalarini-aldilar",
       "publishedAt": "2026-12-30T12:01:00+03:00"
-    },
-    {
-      "category": "SATRANÇ",
-      "title": "İstanbul'da dünya yıldırım satrancı şampiyonasının final günü",
-      "body": "Dünya Yıldırım Satranç Şampiyonası'nın ikinci gününde saat 14.00'te başlayan programda açık kategoride altı, kadınlarda beş tur planlandı. İlk dört sıradaki sporcular eleme maçlarına çıkacak.",
-      "source": "Sporx / FIDE",
-      "url": "https://www.sporx.com/ediz-gurel-kimdir-kac-yasinda-dunya-yildirim-satranc-finali-bugun-saat-kacta-hangi-kanalda-SXHBQ1189347SXQ",
-      "publishedAt": "2026-12-30T11:21:00+03:00"
     },
     {
       "category": "NBA",
@@ -53,7 +109,7 @@
     {
       "category": "KADIN BASKETBOL",
       "title": "Kadınlar Basketbol Süper Ligi’nde İstanbul’da iki maç",
-      "body": "Galatasaray Çağdaş Faktoring saat 18.30’da İstanbul Gençlikspor’u, Fenerbahçe Tarfin saat 19.00’da Nesibe Aydın Okulları’nı ağırlayacak.",
+      "body": "Kadınlar Basketbol Süper Ligi’nin 13. haftasında İstanbul’da Galatasaray Çağdaş Faktoring-İstanbul Gençlikspor saat 18.30; Fenerbahçe Tarfin-Nesibe Aydın Okulları 19.00 programında.",
       "source": "DHA / Son Gelişme",
       "url": "https://songelisme.com/30-aralik-carsamba-dha-spor-gundemi/",
       "publishedAt": "2026-12-30T10:24:00+03:00"
