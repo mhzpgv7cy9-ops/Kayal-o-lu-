@@ -12,7 +12,7 @@
     },
     {
       "category": "DÜNYA",
-      "title": "NBA: Boston Cleveland karşısında 12. galibiyetini aldı",
+      "title": "NBA: Boston galibiyet serisini 12 maça çıkardı",
       "body": "Boston Celtics, 28 Aralık'taki Cleveland Cavaliers maçını 134'e 120 kazandı. Payton Pritchard 28 sayıyla oynadı; Boston'ın galibiyet serisi 12 maça çıktı.",
       "source": "NBA • 28 Aralık",
       "url": "https://www.nba.com/game/cle-vs-bos-0022600459"
@@ -52,21 +52,19 @@
     "notes": "Orijinal ses kaldırıldı; özgün Türkçe başlıklar ve görünür kaynak kredisi eklendi."
   },
   "programme": {
-    "title": "03.00 • Spor gündemi ve futbolun kuralları",
-    "seconds": 46,
-    "sha256": "2fe1fb11d2f04afe03152e8d99c4d68325446dc4fa8792a56db74df4186221d0",
+    "title": "04.00 • Türk ve dünya spor gündemi",
+    "seconds": 52,
+    "sha256": "feaeb21c00839ce76274902e9686607a9c90f5f015f7c7eabc3e1b21ef2344e7",
     "license": "CC0-1.0",
-    "creator": "Kayalıoğluspor TV; CC0 arşiv: Samson Ssemakadde",
+    "creator": "Kayalıoğluspor TV",
     "sources": [
-      "https://inside.fifa.com/all-stories",
-      "https://www.tff.org/default.aspx?ftxtID=52254&pageID=267",
-      "https://manisaaskf.com.tr/fikstur?group=1&league=1&season=1&week=7",
-      "https://www.theifab.com/laws/latest/the-ball/",
-      "https://commons.wikimedia.org/wiki/File:Butambala_football_team_players_training.webm",
-      "https://commons.wikimedia.org/wiki/File:Buluuli_team.webm",
-      "https://huggingface.co/canberkkkkkk/ema-lightning"
+      "https://inside.fifa.com/organisation/president/news/infantino-visits-world-cup-2034-aramco-stadium-al-khobar-saudi-arabia",
+      "https://www.nba.com/game/cle-vs-bos-0022600459",
+      "https://manisaaskf.com.tr/fikstur",
+      "https://www.tbf.org.tr/ligler/national-teams/haber/turkiye-sigorta-basketbol-super-ligi-nde-13-hafta-devam-ediyor-2026-12-27",
+      "https://tvf.org.tr/"
     ],
-    "notes": "CC0 ibaresi arşiv görüntüsüne aittir. Özgün haber grafikleri, lisanslı arşiv görüntüsü, Apache-2.0 EMA Lightning sentetik Türkçe spiker; orijinal arşiv sesi kaldırıldı."
+    "notes": "Özgün bilgi grafikleri ve yapay zekâ Türkçe seslendirme. Üçüncü taraf video, müzik veya fotoğraf kullanılmadı; CC0 alanı uyum işaretidir, kulüp markasına yeni lisans vermez."
   },
   "feature": {
     "title": "Chamonix 1924 Kış Olimpiyatları (1925)",
