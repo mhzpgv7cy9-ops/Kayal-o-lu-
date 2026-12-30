@@ -36,3 +36,5 @@ ayarlarından bir Türkçe sistem sesi yüklenebilir. Ses yoksa haber kartları 
 Video kaynakları: https://kayaliogluspor.vercel.app/media/ks-tv-program-sources.txt
 FFmpeg gerekirse https://github.com/eugeneware/ffmpeg-static/releases/tag/b6.1.1
 adresinden SHA-256 doğrulaması ile indirilir; FFmpeg'in kendi lisansı geçerlidir.
+
+Sürüm 3: FFmpeg yazı filtresi olmayan eski Mac'lerde de arşiv, logo ve ses çalışır. Hazır saatlik video bültenleri ve kısa belgeler kullanılır; hareketli ek altyazı görünmeyebilir. Arşivi yeniden hazırlarken doğrulanmış indirilen dosyalar kullanılır.

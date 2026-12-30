@@ -13,7 +13,7 @@ test('hourly public feed validates schema, source and limits without executing a
 test('Mac hourly programme output uses one encoder, independent updater and atomic local text/media; match transport untouched',()=>{
  const p=r('desktop-playout/hourly-playout.pl'),main=r('desktop-playout/kayalicast24.pl');
  assert.match(p,/hourly_updater\(\$ff\)/);assert.match(p,/hourly_writer\(\$ff,\$parts,\$limit\)/);assert.match(p,/drawtext=.*reload=30:expansion=none/);
- assert.match(p,/hourly_write\('hourly-ready.json'/);assert.match(p,/sha256_hex\(\$bytes\) eq \$doc->\{sha256\}/);
+ assert.match(p,/hourly_write\('hourly-ready.json'/);assert.match(p,/hourly_file_sha\("\$raw\.part"\) ne \$v->\{sha256\}/);assert.match(p,/hourly_has_drawtext\(\$ff\)/);assert.match(p,/hourly_prepared_media\(\$ff,'programme'/);assert.match(p,/hourly_prepared_media\(\$ff,'documentary'/);assert.match(p,/if \$native_text/);
  assert.match(main,/--hourly-stream/);assert.match(main,/archive-parts.json/);assert.match(main,/'-d','-i','-s',@args/);
  assert.match(r('public/tv-schedule-view.js'),/refreshHourly\(\)/);
  assert.equal(JSON.parse(r('vercel.json')).git.deploymentEnabled['*'],false);

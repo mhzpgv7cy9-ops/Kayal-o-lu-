@@ -8,7 +8,7 @@ mkdir -p "$BASE"
 PANEL='http://127.0.0.1:18756'
 ping_panel() { /usr/bin/curl --silent --fail --max-time 2 "$PANEL/ping" 2>/dev/null || true; }
 OLD=$(ping_panel)
-if [ "$OLD" = 'KayaliCast24-v1' ]; then
+if [ "$OLD" = 'KayaliCast24-v1' ] || [ "$OLD" = 'KayaliCast24-v2' ]; then
   # Ask the verified old loopback panel to quit using its own CSRF token.
   # /quit refuses while an encoder/preparation is active; never kill that process.
   TOKEN=$(/usr/bin/curl --silent --fail --max-time 3 "$PANEL/" | /usr/bin/perl -ne 'while (/<input type="hidden" name="token" value="([a-f0-9]{64})">/g){$t{$1}=1}END{print((keys %t)[0]) if keys(%t)==1}' || true)
@@ -25,24 +25,25 @@ if [ "$OLD" = 'KayaliCast24-v1' ]; then
     exit 0
   fi
   for i in {1..8}; do
-    [ "$(ping_panel)" != 'KayaliCast24-v1' ] && break
+    [ "$(ping_panel)" != "$OLD" ] && break
     sleep 1
   done
   unset CODE
 fi
-if [ "$(ping_panel)" != 'KayaliCast24-v2' ]; then
-  if [ "$(ping_panel)" = 'KayaliCast24-v1' ]; then
+if [ "$(ping_panel)" != 'KayaliCast24-v3' ]; then
+  CURRENT=$(ping_panel)
+  if [ "$CURRENT" = 'KayaliCast24-v1' ] || [ "$CURRENT" = 'KayaliCast24-v2' ]; then
     echo 'Eski motor halen çalışıyor. Güvenlik için yeni motor başlatılmadı.'
     /usr/bin/open "$PANEL/"
     exit 0
   fi
   /usr/bin/nohup /usr/bin/perl "$PWD/kayalicast24.pl" "$BASE" >"$BASE/panel.log" 2>&1 </dev/null &
   for i in {1..20}; do
-    [ "$(ping_panel)" = 'KayaliCast24-v2' ] && break
+    [ "$(ping_panel)" = 'KayaliCast24-v3' ] && break
     sleep 1
   done
 fi
-if [ "$(ping_panel)" = 'KayaliCast24-v2' ]; then
+if [ "$(ping_panel)" = 'KayaliCast24-v3' ]; then
   /usr/bin/open "$PANEL/"
 else
   echo 'KayalıCast 24 saat paneli açılamadı. Başka bir uygulama 18756 portunu kullanıyor olabilir.'

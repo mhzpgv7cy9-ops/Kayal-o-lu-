@@ -36,7 +36,7 @@ def run():
                 if p.poll() is not None: raise AssertionError(p.stderr.read())
                 try:
                     status,_,body=request('GET','/ping')
-                    if status==200 and body==b'KayaliCast24-v2\n':break
+                    if status==200 and body==b'KayaliCast24-v3\n':break
                 except OSError:pass
                 time.sleep(.1)
             else:raise AssertionError('panel not ready')
