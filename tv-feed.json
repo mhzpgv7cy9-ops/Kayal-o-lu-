@@ -4,11 +4,18 @@
   "status": "verified",
   "headlines": [
     {
-      "category": "SATRANÇ",
-      "title": "Ediz Gürel dünya yıldırım satrancı yarı finalinde 1,5-0,5 önde",
-      "body": "İstanbul’da 19 turu 13,5 puanla dördüncü bitiren Ediz Gürel yarı finale yükseldi. Hans Niemann karşısında ilk oyunu kazandı, ikinciyi berabere bitirdi. 18.03 itibarıyla skor 1,5-0,5.",
+      "category": "SON DAKİKA",
+      "title": "Millî satranççı Ediz Gürel dünya yıldırım finalinde",
+      "body": "Ediz Gürel, Hans Niemann karşısında ilk ve üçüncü oyunları kazandı, ikinci oyunda berabere kaldı. 18.53 itibarıyla 2,5-0,5 üstünlükle finale yükseldi.",
       "source": "FIDE resmî yarışma sonuçları",
       "url": "https://s2.chess-results.com/tnr1576578.aspx?SNode=S0&art=2&lan=1"
+    },
+    {
+      "category": "SATRANÇ KADINLAR",
+      "title": "Dünya yıldırım satrancında Zhu-Sivanandan finali",
+      "body": "Zhu Jiner yarı finalde Tan Zhongyi'yi 2,5-1,5 geçti. 11 yaşındaki Bodhana Sivanandan Lu Miaoyi karşısında 2,5-0,5 kazandı. İki isim finalde karşılaşacak.",
+      "source": "FIDE resmî yarışma sonuçları",
+      "url": "https://s2.chess-results.com/tnr1576577.aspx?SNode=S0&art=2&lan=1"
     },
     {
       "category": "MANİSA BASKETBOL",
@@ -30,13 +37,6 @@
       "body": "Avustralya A-League’in 10. haftasında Perth Glory’nin gollerinden ikisini Will Freney, diğerini Giovanni De Abreu kaydetti. Freney A-League kariyerinde ilk kez gol sevinci yaşadı.",
       "source": "A-Leagues resmî maç raporu",
       "url": "https://aleagues.com.au/news/news-brisbane-roar-perth-glory-match-report/"
-    },
-    {
-      "category": "TÜRKİYE BASKETBOL",
-      "title": "Türk takımları bu akşam Avrupa kupalarında parkede",
-      "body": "TOFAŞ saat 20.00'de Slask Wroclaw ile, Anadolu Efes 20.30'da Barcelona ile, Beşiktaş Fuzul ise 22.00'de Bayern Münih ile karşılaşacak. Üç mücadele de Türkiye saatiyle oynanacak.",
-      "source": "Türkgün / TRT Spor",
-      "url": "https://www.turkgun.com/basketbol/30-aralik-2026-basketbol-maclari-saat-kacta-hangi-kanalda/430748"
     }
   ],
   "documentary": {
