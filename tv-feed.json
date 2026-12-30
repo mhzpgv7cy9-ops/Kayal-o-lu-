@@ -80,15 +80,5 @@
     "sha256": "423f6d4397b2c58ced597aa1ef258121a4af261e79118b2dc78ab6ec12f8c05e",
     "source": "https://www.youtube.com/watch?v=fyFSvqkbQ6o",
     "notes": "Kulübün yetkili YouTube Studio hesabından resmi İndir; kullanıcı tarafından yeniden yayınlanması istendi. Orijinal görüntüler korunarak 480p30, ses filtreleme ve seviye payı."
-  },
-  "longProgramme": {
-    "title": "20.00 • Münevver Şimşek | Spor Gündemi",
-    "seconds": 2700,
-    "bytes": 75569436,
-    "sha256": "81e1cb0bef67c34beeadf17dbe931f6e298199d04d3ec8c0408d1195b258dea4",
-    "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/72b1004d811684cc2945ea526901f9be9bfe64cf/staging/news-20261230-2000/bulletin.mp4",
-    "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/72b1004d811684cc2945ea526901f9be9bfe64cf/staging/news-20261230-2000/script.txt; https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/72b1004d811684cc2945ea526901f9be9bfe64cf/staging/news-20261230-2000/script.json; https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/72b1004d811684cc2945ea526901f9be9bfe64cf/staging/news-20261230-2000/sources.json; https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/72b1004d811684cc2945ea526901f9be9bfe64cf/staging/news-20261230-2000/actual-media-rights.json; https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/72b1004d811684cc2945ea526901f9be9bfe64cf/staging/news-20261230-2000/weather-data.json; https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/72b1004d811684cc2945ea526901f9be9bfe64cf/staging/news-20261230-2000/timing.json; https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/72b1004d811684cc2945ea526901f9be9bfe64cf/staging/news-20261230-2000/probe.json",
-    "presenter": "Münevver Şimşek",
-    "notes": "49 haber ve analiz, 101 sahne; özgün haber jeneriği, tek kadın sunucu Münevver Şimşek, her hikâyede stüdyoya dönüş, hakları doğrulanmış gerçek fotoğraflar ve 19 Aralık kulüp maç videosu, 17 ilçelik saat 21.00 sesli hava tahmini. Tam 45 dakika. Satranç final eşleşmesi 19.17 itibarıyla; yeni gelişmeler canlı haber bandında."
   }
 }
