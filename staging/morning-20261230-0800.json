@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "edition": "2026-12-30T08:00:00+03:00",
+  "status": "verified",
+  "headlines": [
+    {
+      "category": "MANİSA",
+      "title": "Manisa'da bugün U19 futbolunda üç karşılaşma",
+      "body": "25 Aralık tarihli ASKF bülteninde Anadolu 45–Manisa 1965 Nurlupınar saat 11.00; Çınaroba–Manisaspor ve T. Egeli–Ege Spor saat 13.00'te futbol programında yer alıyor.",
+      "source": "Manisa ASKF • 25 Aralık bülteni",
+      "url": "https://manisaaskf.com.tr/haftalik-bultenler/18hafta-bulten"
+    },
+    {
+      "category": "TÜRKİYE",
+      "title": "Gaziantep Safir kadın futbolunda Süper Lig'e yükseldi",
+      "body": "TFF'nin 29 Aralık duyurusuna göre Genç Ülküm'ü 2-0 geçen Gaziantep Safir, 37 puana ulaşarak bitime bir hafta kala 1. Lig B Grubu şampiyonluğunu garantiledi.",
+      "source": "TFF • 29 Aralık",
+      "url": "https://www.tff.org/Default.aspx?ftxtId=52275&pageId=200"
+    },
+    {
+      "category": "DÜNYA",
+      "title": "Premier Lig'de bu akşam Manchester United–Sunderland",
+      "body": "29 Aralık tarihli Premier Lig ön haberine göre Manchester United ile Sunderland bugün Old Trafford'da TSİ 22.30'da karşılaşacak. Aston Villa–Liverpool TSİ 23.15'te.",
+      "source": "Premier League • 29 Aralık ön haber",
+      "url": "https://www.premierleague.com/en/news/4809617/preview-sunderland-travel-to-old-trafford"
+    },
+    {
+      "category": "DÜNYA",
+      "title": "Buz hokeyinde Detroit, Buffalo'yu 6-2 yendi",
+      "body": "Detroit Red Wings'in 29 Aralık açıklamasına göre 28 Aralık maçında Buffalo Sabres'ın yedi maçlık galibiyet serisi sona erdi. Kasper ve Raymond ikişer gol attı.",
+      "source": "Detroit Red Wings / NHL • 29 Aralık",
+      "url": "https://www.nhl.com/redwings/news/recap-a-solid-game-overall-from-red-wings-produces-6-2-victory-over-sabres"
+    },
+    {
+      "category": "DÜNYA",
+      "title": "2026 arazi koşularının şampiyonları değerlendirildi",
+      "body": "World Athletics'in 29 Aralık yıl sonu değerlendirmesinde, Ocak ayındaki dünya kros şampiyonasında Jacob Kiplimo'nun üçüncü üst üste zaferi ve Agnes Ngetich'in altını öne çıktı.",
+      "source": "World Athletics • 29 Aralık",
+      "url": "https://www.worldathletics.org/en/news/series/2026-review-cross-country"
+    }
+  ],
+  "programme": {
+    "title": "08.00 • Sabah Haberleri | Manisa, Türkiye ve dünya",
+    "seconds": 186,
+    "sha256": "608429586d95a4244f9d0eb2b10a9b1ebffbfdf460ea5083af411155f46e3635",
+    "license": "CC0-1.0",
+    "creator": "Kayalıoğluspor TV",
+    "sources": [
+      "https://manisaaskf.com.tr/haftalik-bultenler/18hafta-bulten",
+      "https://www.youtube.com/watch?v=fyFSvqkbQ6o",
+      "https://www.tff.org/Default.aspx?ftxtId=52275&pageId=200",
+      "https://www.tff.org/Default.aspx?ftxtId=52270&pageId=200",
+      "https://www.premierleague.com/en/news/4809617/preview-sunderland-travel-to-old-trafford",
+      "https://www.premierleague.com/en/news/4790704",
+      "https://www.nhl.com/redwings/news/recap-a-solid-game-overall-from-red-wings-produces-6-2-victory-over-sabres",
+      "https://www.worldathletics.org/en/news/series/2026-review-cross-country"
+    ],
+    "notes": "Özgün hareketli bilgi grafikleri ve açık lisanslı EMA Lightning (Apache-2.0) ile çevrimdışı Türkçe yapay zekâ seslendirmesi. Kulübün 19 Aralık tarihli kendi maç arşivinden 15,47 saniye (kaynak sesi çıkarıldı, skor maç sonu olarak belirtildi). Üçüncü taraf fotoğraf/video veya müzik kullanılmadı. CC0 alanı yalnızca yayın yazılımıyla uyum işaretidir; kulübün sahip olduğu marka ve görüntülere üçüncü kişiler için yeni lisans verilmez."
+  },
+  "media": {
+    "path": "staging/morning-20261230-0800.mp4",
+    "gitBlobSha": "c4dc0b9bb8f0dba7ac7cfdd39f983346696f7447",
+    "bytes": 8785765,
+    "durationSeconds": 186.454362,
+    "video": "H.264 1280x720 30fps yuv420p",
+    "audio": "AAC stereo 48kHz nominal 128kbps",
+    "meanVolumeDb": -21.8,
+    "maxVolumeDb": -5.2,
+    "fullDecode": "passed"
+  },
+  "sourceRights": {
+    "graphics": "Original Kayalıoğluspor TV production; no protected external photos or footage.",
+    "archive": {
+      "url": "https://www.youtube.com/watch?v=fyFSvqkbQ6o",
+      "owner": "Kayalıoğluspor TV",
+      "repositoryCommit": "dfabb15b2eb5c56355e2a92b559a4611200cc751",
+      "sourceSha256": "423f6d4397b2c58ced597aa1ef258121a4af261e79118b2dc78ab6ec12f8c05e",
+      "startSeconds": 45,
+      "outputDurationSeconds": 15.466666666666667,
+      "sourceAudioUsed": false,
+      "permission": "Club-owned archive originally downloaded via YouTube Studio and authorized by user for broadcast; no subsequent license transfer."
+    },
+    "voice": {
+      "model": "EMA Lightning 1.3.0",
+      "license": "Apache-2.0",
+      "url": "https://huggingface.co/canberkkkkkk/ema-lightning",
+      "acousticSha256": "95aec03dafbe0e1d69bca774ab597c779464729a14bc99bfcb52480090c7dfe6",
+      "decoderSha256": "9595819b173f411340f63d11332695121a97f8bf1f6d8b6fef0b21cf99c7ad67"
+    },
+    "music": "None; original narration only."
+  },
+  "segments": [
+    {
+      "type": "opening",
+      "category": "SABAH HABERLERİ",
+      "title": "Güne sporla başlıyoruz",
+      "source": "Kayalıoğluspor TV",
+      "summary": [
+        "MANİSA • TÜRKİYE • DÜNYA",
+        "30 ARALIK 2026  /  08.00"
+      ],
+      "narration": "Günaydın, sayın seyirciler. Kayalıoğluspor Televizyonundasınız. Otuz Aralık Çarşamba sabahı, Manisa amatör futbolundan Türkiye ve dünya sporuna uzanan gündemle karşınızdayız."
+    },
+    {
+      "type": "fixture",
+      "category": "MANİSA",
+      "title": "Amatör futbol: bugünün programı",
+      "source": "Manisa ASKF • 25 Aralık 2026",
+      "url": "https://manisaaskf.com.tr/haftalik-bultenler/18hafta-bulten",
+      "summary": [
+        "11.00  U19  Anadolu 45 – M. 1965 Nurlupınar | Sekizeylül",
+        "13.00  U19  Çınaroba – Manisaspor | Sekizeylül",
+        "13.00  U19  T. Egeli – Ege Spor | Atatepe",
+        "15.00  U17  Soma 301 Karaelmas – S. Seyrantepe | Linyit"
+      ],
+      "narration": "Manisa'da amatör futbolun altyapı kategorilerinde müsabakalar sürüyor. Amatör Spor Kulüpleri Federasyonu'nun yirmi beş Aralık tarihli on sekizinci hafta bültenine göre, bugün saat on birde Anadolu kırk beş ile Manisa bin dokuz yüz altmış beş Nurlupınar, Sekizeylül sahasında programda. Saat on üçte aynı sahada Çınaroba ile Manisaspor karşılaşacak. Atatepe'de ise T. Egeli Spor'un rakibi Ege Spor. Saat on beşte Soma üç yüz bir Karaelmas, Salihli Seyrantepe ile Linyit sahasında karşılaşacak. Bunlar ilan edilen fikstür; henüz maç sonucu değil."
+    },
+    {
+      "type": "archive",
+      "category": "KULÜP ARŞİVİ",
+      "title": "19 Aralık: Kayalıoğluspor 4–0 Gölmarmaraspor",
+      "source": "Kayalıoğluspor TV • Kulübe ait arşiv",
+      "url": "https://www.youtube.com/watch?v=fyFSvqkbQ6o",
+      "summary": [
+        "MANİSA 1. AMATÖR LİG | 9. HAFTA",
+        "19 ARALIK 2026 • ARŞİV MAÇI"
+      ],
+      "narration": "Kayalıoğlu'ndan arşivimize dönüyoruz. On dokuz Aralık'ta kendi sahamızda Gölmarmaraspor'u dört sıfır mağlup eden sarı kırmızılı ekibin maçından bu görüntüleri hatırlıyoruz. Bu görüntüler yeni bir karşılaşmaya değil, kulübümüzün on dokuz Aralık tarihli müsabakasına ait."
+    },
+    {
+      "type": "score",
+      "category": "TÜRKİYE",
+      "title": "Gaziantep Safir'den Süper Lig bileti",
+      "source": "TFF • 29 Aralık 2026",
+      "url": "https://www.tff.org/Default.aspx?ftxtId=52275&pageId=200",
+      "summary": [
+        "GAZİANTEP SAFİR   2 – 0   GENÇ ÜLKÜM",
+        "37 PUAN   |   5 PUAN FARK",
+        "KADINLAR 1. LİG • B GRUBU"
+      ],
+      "narration": "Türkiye'de kadın futbolundan sevindirici bir gelişme. Türkiye Futbol Federasyonu'nun yirmi dokuz Aralık duyurusuna göre Gaziantep Safir Spor Kulübü, Kadınlar Birinci Ligi B Grubu'nda şampiyonluğu bitime bir hafta kala garantiledi. Genç Ülküm karşısında iki sıfırlık galibiyet, Gaziantep temsilcisini otuz yedi puana taşıdı. İkinci sırayla arasındaki beş puanlık farkı koruyan kulüp, Kadın Futbol Süper Ligi'ne yükseldi. A Grubu'ndan yükselen takım ise son hafta sonunda belli olacak."
+    },
+    {
+      "type": "digital",
+      "category": "TÜRKİYE",
+      "title": "Amatör futbolun dijital ekranları yenilendi",
+      "source": "TFF • 28 Aralık 2026",
+      "url": "https://www.tff.org/Default.aspx?ftxtId=52270&pageId=200",
+      "summary": [
+        "DİJİTAL LİSANS",
+        "ESAME VE QR KOD",
+        "MAÇ RAPORLARI"
+      ],
+      "narration": "Amatör kulüpleri ilgilendiren bir başka gelişme de federasyondan. Yirmi sekiz Aralık'ta açıklanan yenilemeyle TFF Amatör Futbol uygulamasının arayüzü değişti. Kulüpler lisans başvurusu ve yenilemelerini, futbolcu transferlerini ve esame girişlerini dijital olarak yapabiliyor. Hakemler maç kontrol ve rapor işlemlerini aynı sistemde gerçekleştirebiliyor. Bu bilgiler federasyonun açıklamasına dayanıyor."
+    },
+    {
+      "type": "fixture",
+      "category": "DÜNYA",
+      "title": "İngiltere'de futbol bu akşam devam ediyor",
+      "source": "Premier League • 29 Aralık ön haber / 21 Aralık fikstür",
+      "url": "https://www.premierleague.com/en/news/4809617/preview-sunderland-travel-to-old-trafford",
+      "extraUrl": "https://www.premierleague.com/en/news/4790704",
+      "summary": [
+        "22.30 TSİ | Manchester United – Sunderland",
+        "Old Trafford • 30 Aralık",
+        "23.15 TSİ | Aston Villa – Liverpool"
+      ],
+      "narration": "Dünya futbolunda İngiltere'ye geçiyoruz. Premier Lig'in yirmi dokuz Aralık tarihli ön haberine göre Manchester United, bu akşam Old Trafford'da Sunderland'i konuk edecek. Türkiye saatiyle yirmi iki otuzda başlayacak mücadele öncesinde Sunderland'in ligdeki son dört maçı yenilgisiz geçmişti. Akşamın bir diğer karşılaşmasında Aston Villa ile Liverpool saat yirmi üç on beşte karşılaşacak. Bunlar açıklanan başlangıç saatleri."
+    },
+    {
+      "type": "score",
+      "category": "DÜNYA",
+      "title": "Detroit, Buffalo'nun galibiyet serisini bitirdi",
+      "source": "Detroit Red Wings / NHL • 29 Aralık",
+      "url": "https://www.nhl.com/redwings/news/recap-a-solid-game-overall-from-red-wings-produces-6-2-victory-over-sabres",
+      "summary": [
+        "DETROIT RED WINGS   6 – 2   BUFFALO SABRES",
+        "28 ARALIK MAÇI | NHL",
+        "KASPER VE RAYMOND İKİŞER GOL"
+      ],
+      "narration": "Buz hokeyinde Kuzey Amerika'dan bir sonuç. Detroit Red Wings'in yirmi dokuz Aralık tarihli maç raporuna göre Detroit, bir önceki gün Buffalo Sabres'ı altı iki mağlup etti. Buffalo'nun yedi maçlık galibiyet serisini bitiren karşılaşmada Marco Kasper ve Lucas Raymond ikişer golle galibiyete katkıda bulundu."
+    },
+    {
+      "type": "athletics",
+      "category": "DÜNYA",
+      "title": "Atletizmde 2026'nın kros yıldızları",
+      "source": "World Athletics • 29 Aralık yıl sonu dosyası",
+      "url": "https://www.worldathletics.org/en/news/series/2026-review-cross-country",
+      "summary": [
+        "28:18 | Jacob Kiplimo • Uganda",
+        "31:28 | Agnes Ngetich • Kenya",
+        "2026 DÜNYA KROS ŞAMPİYONASI | OCAK"
+      ],
+      "narration": "Atletizm dünyası da yılın sonunda iki bin yirmi altıya dönüp bakıyor. Dünya Atletizm Birliği'nin yirmi dokuz Aralık tarihli kros değerlendirmesinde, Ocak ayındaki dünya şampiyonasında Uganda'lı Jacob Kiplimo'nun üst üste üçüncü şampiyonluğu öne çıktı. Kadınlarda Kenya'lı Agnes Ngetich, otuz bir dakika yirmi sekiz saniyelik derecesiyle altın madalyaya uzanmıştı. Bu sonuçlar bugünkü yarışlar değil, yıl sonu değerlendirmesinden."
+    },
+    {
+      "type": "closing",
+      "category": "SABAH HABERLERİ",
+      "title": "Bir sonraki bültende görüşmek üzere",
+      "source": "Kayalıoğluspor TV",
+      "summary": [
+        "GÜNÜN SPOR GÜNDEMİ",
+        "MANİSA • TÜRKİYE • DÜNYA"
+      ],
+      "narration": "Sabah spor haberlerinin sonuna geldik. Gün boyunca yeni gelişmeleri doğruladıkça sizlere aktarmaya devam edeceğiz. Kayalıoğluspor Televizyonundan günaydın, iyi seyirler."
+    }
+  ],
+  "recheck": "Confirm all fixtures and fresh developments at 07:35 TSİ before intended 08:00 promotion; do not imply programme is on air until observed. Actual news footage was not licensed/available for outside stories; original informational graphics clearly labeled."
+}
