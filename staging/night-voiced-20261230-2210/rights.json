@@ -1,0 +1,137 @@
+{
+  "title": "Gece Futbol Bülteni",
+  "as_of": "2026-12-30 22.10 TSİ",
+  "file": "gece-futbol-20261230-2210.mp4",
+  "duration_seconds": 172.433333,
+  "video_frames": 5173,
+  "bytes": 4161977,
+  "sha256": "9d204f308f76d57f0d8949d76d5e032b15fa23e4c0eab594d6310f9be785615a",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "has_b_frames": 0,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "172.433333",
+        "nb_read_frames": "5173"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "172.433000",
+        "nb_read_frames": "8083"
+      }
+    ],
+    "format": {
+      "duration": "172.433333",
+      "size": "4161977"
+    }
+  },
+  "full_decode": "PASS",
+  "audio_mean_dbfs": -21.9,
+  "audio_peak_dbfs": -4.5,
+  "silence_over_one_second": 0,
+  "source_notes": "Eight source-confirmed professional football topics. 22.10 TSİ as-of, pre-match fixtures not later results. Same Münevver female synthetic voice throughout, prior approved V4 identity, actual archival photographs labelled and attributed; no music or unlicensed match footage. Pronunciation aliases approximate foreign phonetics in one Turkish voice.",
+  "sources": [
+    {
+      "title": "GECE FUTBOL BÜLTENİ • 30 ARALIK • 22.10",
+      "source": "Premier League • SPFL • UAE Pro League • A-Leagues",
+      "urls": []
+    },
+    {
+      "title": "GENÇLERBİRLİĞİ'NDEN ORTA SAHAYA TRANSFER",
+      "source": "Anadolu Ajansı • 30 Aralık",
+      "urls": [
+        "https://www.aa.com.tr/tr/spor/genclerbirliginden-orta-sahaya-transfer/4176134"
+      ]
+    },
+    {
+      "title": "PREMIER LEAGUE | 22.30 FİKSTÜRÜ",
+      "source": "Premier League • Resmî maç önü verileri",
+      "urls": [
+        "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool",
+        "https://www.premierleague.com/en/news/4809617/preview-sunderland-travel-to-old-trafford"
+      ]
+    },
+    {
+      "title": "PREMIER LEAGUE | GECENİN DİĞER MAÇLARI",
+      "source": "Premier League • 18. hafta",
+      "urls": [
+        "https://www.premierleague.com/en/news/4810955/closing-the-year-against-the-reds-at-villa-park",
+        "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool"
+      ]
+    },
+    {
+      "title": "İSKOÇYA VE PORTEKİZ FİKSTÜRÜ",
+      "source": "SPFL ve Liga Portugal • resmî fikstür",
+      "urls": [
+        "https://spfl.co.uk/league/premiership/fixtures",
+        "https://www.ligaportugal.pt/news/29486/media-kits-16.a-jornada-liga-portugal-betclic"
+      ]
+    },
+    {
+      "title": "BİRLEŞİK ARAP EMİRLİKLERİ | SONUÇ",
+      "source": "UAE Pro League • resmî maç raporu",
+      "urls": [
+        "https://uaeproleague.ae/en/news-and-gallery/jazira-6"
+      ]
+    },
+    {
+      "title": "KÖRFEZ'DEN İKİ MAÇ SONUCU",
+      "source": "UAE Pro League • iki resmî maç raporu",
+      "urls": [
+        "https://uaeproleague.ae/en/news-and-gallery/kalbaa-2",
+        "https://www.uaeproleague.ae/en/news-and-gallery/whada"
+      ]
+    },
+    {
+      "title": "AVUSTRALYA | TAMAMLANAN MAÇLAR",
+      "source": "Perth Glory ve A-Leagues • resmî raporlar",
+      "urls": [
+        "https://perthglory.com.au/news/alm-match-report-freney-at-the-double-as-glory-claim-vital-first-away-win-of-the-season/",
+        "https://aleagues.com.au/news/glory-regain-top-spot-after-lincoln-late-show-against-roar/"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "story": "03-england",
+      "file": "old-trafford.jpg",
+      "archive_label": "OLD TRAFFORD • ARŞİV 2011",
+      "credit": "Alexander Kachkaev / CC BY 3.0",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Old_Trafford_stadium_-_panoramio.jpg",
+      "changes": "resized to fit; no event footage"
+    },
+    {
+      "story": "04-england-late",
+      "file": "villa-park.jpg",
+      "archive_label": "VILLA PARK • ARŞİV 2008",
+      "credit": "Ian Wilson / CC BY 2.0",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Villa_Park.jpg",
+      "changes": "resized to fit; no event footage"
+    }
+  ],
+  "chunks": [
+    {
+      "filename": "staging-chunks/chunk-00.bin",
+      "bytes": 3000000,
+      "sha256": "7922ae8007398f623699029f01cf0d36440b5a907d47aaaa212ec734c7fae816"
+    },
+    {
+      "filename": "staging-chunks/chunk-01.bin",
+      "bytes": 1161977,
+      "sha256": "ac58a7d11c6065e939bce142a08e5198aa67a0323150f13a3b77485f813401a5"
+    }
+  ]
+}
