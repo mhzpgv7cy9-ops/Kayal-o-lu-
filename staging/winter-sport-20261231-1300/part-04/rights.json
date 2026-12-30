@@ -1,0 +1,61 @@
+{
+  "chapter": {
+    "id": "04",
+    "file": "ski1927.webm",
+    "title": "KONGSBERG KAYAK MİRASI",
+    "place": "KONGSBERG • 1927",
+    "year": "1927",
+    "type": "ULUSAL KAYAK YARIŞI",
+    "credit": "Hans Berge • Landsrendet 1927 paa Kongsberg • Norveç Millî Kütüphanesi • CC BY 4.0 • Kurgu/ses eklendi • creativecommons.org/licenses/by/4.0/",
+    "rightsUrl": "https://commons.wikimedia.org/wiki/File:Landsrendet_1927_paa_Kongsberg_(1927).webm",
+    "license": "CC BY 4.0; credit, license short link and changes displayed continuously; silent original",
+    "urn": "no-nb_digifilm_16840721_20181002",
+    "factSource": "https://snl.no/Kongsberg_Idrettsforening",
+    "cues": [
+      [
+        2,
+        "Kış sporunun hafızası belgeselimizin son durağı, Norveç'in Kongsberg bölgesi. Bin dokuz yüz yirmi yedi yılında düzenlenen kayak yarışlarını izliyoruz. Bölgedeki spor kulübü, bin sekiz yüz doksan dokuz yılında kurulmuş ve özellikle kayakla atlama dalında önemli bir gelenek oluşturmuştu."
+      ],
+      [
+        45,
+        "Kongsberg sporcuları arasında uluslararası başarılara ulaşan Ruud kardeşler de bulunuyordu. Sigmund Ruud, bin dokuz yüz yirmi sekiz olimpiyatlarında gümüş madalya kazandı ve bir yıl sonra dünya şampiyonu oldu. Bölgenin kayak kültürü, sonraki yıllarda başka şampiyonların yetişmesine de zemin hazırladı."
+      ],
+      [
+        89,
+        "Kayakla atlama tekniği yirminci yüzyıl boyunca büyük değişim geçirdi. Sporcuların havadaki duruşu, kayakların konumu ve rampanın yapısı giderek geliştirildi. Bu gelişim, mesafe ve performans kadar sporcu güvenliğinin de önem kazanmasını sağladı."
+      ],
+      [
+        133,
+        "Kongsberg'in kayak geçmişi, sporun yalnızca büyük şehirlerde gelişmediğini gösteriyor. Küçük yerleşimlerde kurulan kulüpler, yetiştirdikleri sporcular ve düzenledikleri yarışlarla uluslararası spor tarihine katkı sunabiliyor. Amatör sporun taşıdığı değer de tam olarak burada ortaya çıkıyor."
+      ],
+      [
+        184,
+        "Kayalıoğluspor TV'de yüz yıl öncesinin gerçek spor görüntüleriyle çıktığımız bu yolculuğun sonuna geldik. Karla kaplı yamaçlardan buz pistine, seyircilerin ortak heyecanından sporcuların emeklerine kadar uzanan bu hikaye, sporun kuşakları birbirine bağlayan gücünü hatırlatıyor."
+      ]
+    ],
+    "sha256": "16faacf206ba58574e5df73fe0542151ad621ea0a6f5b979a97063d6c098ff77",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Landsrendet_1927_paa_Kongsberg_%281927%29.webm",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vp9",
+          "codec_type": "video",
+          "width": 768,
+          "height": 576,
+          "r_frame_rate": "18/1"
+        }
+      ],
+      "format": {
+        "duration": "231.499000",
+        "size": "52047451"
+      }
+    },
+    "duration": 231.499
+  },
+  "narration": "original Turkish EMA female synthetic voice (offline)",
+  "music": "original quiet procedural pad, no external music",
+  "reproduction": "original video-only footage; archive license in chapter; source credit visible",
+  "finalSha256": "7d78e571d76f3674f2d527d61e977ac663fc80bdf195aa914a1ad85979512842"
+}

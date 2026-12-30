@@ -1,0 +1,65 @@
+{
+  "chapter": {
+    "id": "02",
+    "file": "ski1921.webm",
+    "title": "HOLMENKOLLEN KAYAK",
+    "place": "OSLO • 1921",
+    "year": "1921",
+    "type": "KAYAK SPORU",
+    "credit": "Hans Berge • Norveç Millî Kütüphanesi • Public Domain Mark 1.0",
+    "rightsUrl": "https://commons.wikimedia.org/wiki/File:Holmenkollen,_ca._1921.webm",
+    "license": "Public Domain Mark 1.0 by copyright holder; Hans Berge died 1934; silent original; circa 1921",
+    "urn": "no-nb_digifilm_800079_20190228",
+    "factSource": "https://www.skiforeningen.no/medlemsskap/ditt-medlemskap/skiforeningens-historie/",
+    "cues": [
+      [
+        2,
+        "Şimdi yaklaşık bin dokuz yüz yirmi bir yılına, Oslo'nun Holmenkollen bölgesine gidiyoruz. Norveç'in en köklü kayak merkezlerinden birinde sporcular karla kaplı arazide buluşuyor. Kayak, bu coğrafyada uzun yıllar ulaşım, doğayla iç içe yaşam ve spor amacıyla kullanılan bir araçtı."
+      ],
+      [
+        56,
+        "Norveç'te kayak kültürünü yaygınlaştırmak için kurulan kayak derneği, bin sekiz yüz seksen üç yılından itibaren açık hava sporlarının gelişmesine katkıda bulundu. Holmenkollen de zamanla yarışların, antrenmanların ve kış turizminin simge merkezlerinden biri haline geldi."
+      ],
+      [
+        111,
+        "Kayakla atlamada sporcu, eğimli rampadan hız kazanarak havalanır ve mümkün olduğunca kontrollü bir iniş yapmayı hedefler. Sporun modern döneminde sadece sıçrama mesafesi değil, uçuş ve iniş tekniği de değerlendirilir. Eski filmlerden günümüze değişimin en dikkat çekici olduğu alanlardan biri, sporcuların havadaki duruşudur."
+      ],
+      [
+        171,
+        "Kayak dallarının her biri farklı beceriler gerektirir. Uzun mesafede dayanıklılık, iniş yarışlarında hız ve dönüş kontrolü, atlamadaysa zamanlama ve denge öne çıkar. Bütün bu disiplinlerin ortak noktası, karlı zeminde hareketin sürekli değişen koşullara uyarlanmasıdır."
+      ],
+      [
+        233,
+        "Yüz yıl önce bir kayak yarışını görüntüleyen kameraman, ağır ekipmanıyla sınırlı açılardan çekim yapabiliyordu. Bugünün kamera teknolojisiyle atlayışın her anını, farklı açılardan ve ağır çekimde incelemek mümkün. Bu eski çekimlerin değeri ise, sporun o dönemdeki görünümünü doğrudan aktarmalarından geliyor."
+      ],
+      [
+        297,
+        "Holmenkollen, sadece sporcuların yarıştığı bir yer değil, kış sporuna ilgi duyan insanların buluşma noktalarından biri. Bir sonraki durağımızda karın üzerinden buz pistine geçiyoruz. Norveçli genç patenci Sonya Heni'nin, dünya çapında başarılarla dolu kariyerinin henüz başlarına bakacağız."
+      ]
+    ],
+    "sha256": "3202797d0b90efb3f037c8051ac038ae5e8cc4c48fdd4043198c6e103a5b83bd",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Holmenkollen%2C_ca._1921.webm",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vp9",
+          "codec_type": "video",
+          "width": 768,
+          "height": 576,
+          "r_frame_rate": "15/1"
+        }
+      ],
+      "format": {
+        "duration": "365.001000",
+        "size": "78552598"
+      }
+    },
+    "duration": 365.001
+  },
+  "narration": "original Turkish EMA female synthetic voice (offline)",
+  "music": "original quiet procedural pad, no external music",
+  "reproduction": "original video-only footage; archive license in chapter; source credit visible",
+  "finalSha256": "9e4e437cf6966887686f3822c2f3095a9ed4be3badb0202656bbc53297908cd1"
+}
