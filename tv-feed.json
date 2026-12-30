@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "edition": "2026-12-30T14:00:00+03:00",
+  "edition": "2026-12-30T15:00:00+03:00",
   "status": "verified",
   "headlines": [
     {
       "category": "MANİSA",
-      "title": "Bugün Manisa'da U17 liginde saat 15.00 karşılaşmaları",
-      "body": "25 Aralık bülteni: Genç Çıkrıkçı–Ahmetli Belediye (Atatepe), Salihli Anka–Salihli Ayyıldız (A.İ. Karayiğit) ve Manisa Başakşehir–Şehitler Okul (Sekizeylül).",
-      "source": "Manisa ASKF • 25 Aralık bülteni",
-      "url": "https://manisaaskf.com.tr/haftalik-bultenler/18hafta-bulten"
+      "title": "Ali Şentürk Bigaspor ile anlaştı",
+      "body": "Daha önce Manisaspor forması giyen hücum oyuncusu, Çanakkale ekibiyle yarım sezonluk profesyonel sözleşme imzaladı.",
+      "source": "DHA / Kalenin Sesi (30.12.2026)",
+      "url": "https://www.dha.com.tr/yerel-haberler/canakkale/bigaspora-manisadan-transfer-3009422"
     },
     {
       "category": "TÜRKİYE",
-      "title": "Sultanlar Ligi'nde yeni yılın ilk haftasının hakemleri açıklandı",
-      "body": "TVF, 2–6 Ocak maçlarının hakemlerini duyurdu. 2 Ocak 13.00 Kuzeyboru–Manisa BBSK maçında İsmail Yıldırım ve Halid Cerit görevli.",
-      "source": "TVF • 30 Aralık",
-      "url": "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53"
+      "title": "Voleybol okullarına ek süre",
+      "body": "Federasyon, yeterlilik sertifikası başvuruları için son tarihi 31 Mart 2027 olarak güncelledi.",
+      "source": "Türkiye Voleybol Federasyonu (29.12.2026)",
+      "url": "https://tvf.org.tr/icerik/voleybol-okullari-denetim-ve-yeterlilik-sertifikasi-zorunlulugu-hakkinda-duyuru-1"
     },
     {
       "category": "DÜNYA",
-      "title": "Premier League'de Leeds, Hull karşısında beş golle kazandı",
-      "body": "29 Aralık, 18. hafta: Hull City 0–5 Leeds United; Tottenham 1–1 Brighton; Everton 0–0 Manchester City.",
-      "source": "Premier League • 29 Aralık sonuçları",
-      "url": "https://www.premierleague.com/en/matches/goals/2026-27"
+      "title": "Calgary Flames 5–1 San Jose Sharks",
+      "body": "Matt Coronato iki gol attı. Calgary'nin galibiyetiyle San Jose'nin yedi maçlık kazanma serisi sona erdi.",
+      "source": "NHL / Calgary Flames (29–30.12.2026)",
+      "url": "https://www.nhl.com/news/san-jose-sharks-calgary-flames-game-recap-december-29-2026"
     },
     {
       "category": "DÜNYA",
-      "title": "NHL: Seattle Kraken, Philadelphia Flyers'ı 3–1 geçti",
-      "body": "29 Aralık yerel saatli maçta Seattle dört maçlık galibiyet hasretine son verdi. Jordan Eberle'nin serisi dört maçta altı puana ulaştı.",
-      "source": "NHL • 30 Aralık maç raporu",
-      "url": "https://www.nhl.com/news/philadelphia-flyers-seattle-kraken-game-recap-december-29-2026"
+      "title": "Indiana Pacers 120–118 LA Clippers",
+      "body": "Üçüncü çeyrekte 23 sayı geriye düşen Indiana, karşılaşmayı iki sayı farkla kazandı.",
+      "source": "NBA resmî maç özeti (29.12.2026)",
+      "url": "https://www.nba.com/watch/list/collection/2026-27-game-recaps"
     }
   ],
   "documentary": {
@@ -47,18 +47,28 @@
     "notes": "1902 tarihli özgün sessiz kamu malı belgeselin ikinci ve son 208,8 saniyesi, özgün görüntü oranı ve kaynak atfı korunarak 480p30 yayın formatına düzenlendi. Yalnızca yeni yerel Türkçe yapay zekâ anlatımı eklendi. Kaynak ses akışı yok, müzik yok. Samuel Symington Jones zaman bilgisi Commons kaynak açıklamasından; Bölüm 1 ile aynı filmin bütününü tamamlar."
   },
   "programme": {
-    "title": "14.00 • Öğleden Sonra Spor Gündemi",
-    "seconds": 95,
-    "sha256": "3b0f8ca22f0858aeb17ff7bae1933e4da15ce5babb68c0ad0dd4215b13948387",
+    "title": "15.00 • Fotoğraflı Spor Gündemi",
+    "seconds": 119,
+    "sha256": "3b70a026395d776c0717e8078909b245a5384d890912710eeae8f5ccef77f97a",
     "license": "CC0-1.0",
-    "creator": "Kayalıoğluspor TV",
+    "creator": "Kayalıoğluspor TV; kaynak fotoğraf sahipleri",
     "sources": [
-      "https://manisaaskf.com.tr/haftalik-bultenler/18hafta-bulten",
-      "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53",
-      "https://www.premierleague.com/en/matches/goals/2026-27",
-      "https://www.nhl.com/news/philadelphia-flyers-seattle-kraken-game-recap-december-29-2026"
+      "https://www.dha.com.tr/yerel-haberler/canakkale/bigaspora-manisadan-transfer-3009422",
+      "https://www.kaleninsesi.com/bigasporda-yeni-transfer-imzayi-atti-1",
+      "https://commons.wikimedia.org/wiki/File:Manisaspor_(2011-2012).jpg",
+      "https://creativecommons.org/licenses/by-sa/3.0/",
+      "https://tvf.org.tr/icerik/voleybol-okullari-denetim-ve-yeterlilik-sertifikasi-zorunlulugu-hakkinda-duyuru-1",
+      "https://commons.wikimedia.org/wiki/File:European_Women%27s_Championship_Volleyball_2016_(26000252440).jpg",
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.nhl.com/news/san-jose-sharks-calgary-flames-game-recap-december-29-2026",
+      "https://www.nhl.com/flames/news/flames-score-early-often-in-win-over-sharks",
+      "https://commons.wikimedia.org/wiki/File:FLAMES_ON_ICE.jpg",
+      "https://creativecommons.org/licenses/by/2.0/",
+      "https://www.nba.com/watch/list/collection/2026-27-game-recaps",
+      "https://commons.wikimedia.org/wiki/File:Blake_Griffin_and_Baron_Davis.jpg",
+      "https://creativecommons.org/licenses/by/2.0/"
     ],
-    "notes": "Dört tarihli ve doğrulanmış haber; özgün Türkçe spiker metni ve branşa uygun bilgi grafikleri. EMA Lightning Apache-2.0 yerel yapay ses, üçüncü taraf görüntü/müzik yok. CC0 teknik uyum alanı; kulüp markasına yeni lisans verilmez."
+    "notes": "Dört doğrulanmış spor haberi. Fotoğraflar güncel olayın değil, açıkça belirtilen arşiv görüntüleridir; orantılı yeniden boyutlandırılmıştır. Manisaspor–Antalyaspor • 2011: AntalyasporFC / Wikimedia Commons, CC BY-SA 3.0; Türkiye–Sırbistan • Avrupa Şampiyonası 2015: Sander van Ginkel / Wikimedia Commons, CC0 1.0; Calgary–San Jose • 2006: pointnshoot / Wikimedia Commons, CC BY 2.0; Clippers–Pacers • 2011: Diario de un pixel / Wikimedia Commons, CC BY 2.0. Her fotoğraf kendi lisansını korur; CC0 teknik uyum alanı yalnız CC0 fotoğrafa aittir. Kulüp markasına yeni lisans verilmez. Metin: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/dd5927618825a7f8c34a67cc3fdd9271837e39ed/staging/news-20261230-1500-script.txt; tam atıf: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/dd5927618825a7f8c34a67cc3fdd9271837e39ed/staging/news-20261230-1500.json. Türkçe ve özgün İngilizce yapay ses."
   },
   "feature": {
     "title": "Chamonix 1924 Kış Olimpiyatları (1925)",

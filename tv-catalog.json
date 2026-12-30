@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T14:00:00+03:00",
+  "updatedAt": "2026-12-30T15:00:00+03:00",
   "items": [
     {
       "id": "db9d2bad382b528c27ada519521332492426d1400c58a0af4361cdd2e06fce8c",
@@ -618,6 +618,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "Dört tarihli ve doğrulanmış haber; özgün Türkçe spiker metni ve branşa uygun bilgi grafikleri. EMA Lightning Apache-2.0 yerel yapay ses, üçüncü taraf görüntü/müzik yok. CC0 teknik uyum alanı; kulüp markasına yeni lisans verilmez. Metin: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/081c3fb3555dc2fd9ef04848b219409e9e6f3808/staging/news-20261230-1400-script.txt",
       "publishedAt": "2026-12-30T14:00:00+03:00"
+    },
+    {
+      "id": "3b70a026395d776c0717e8078909b245a5384d890912710eeae8f5ccef77f97a",
+      "sha256": "3b70a026395d776c0717e8078909b245a5384d890912710eeae8f5ccef77f97a",
+      "title": "15.00 • Fotoğraflı Spor Gündemi",
+      "type": "programme",
+      "date": "2026-12-30",
+      "durationSeconds": 119,
+      "bytes": 6619683,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/dd5927618825a7f8c34a67cc3fdd9271837e39ed/staging/news-20261230-1500.mp4",
+      "source": "https://www.dha.com.tr/yerel-haberler/canakkale/bigaspora-manisadan-transfer-3009422; https://www.kaleninsesi.com/bigasporda-yeni-transfer-imzayi-atti-1; https://commons.wikimedia.org/wiki/File:Manisaspor_(2011-2012).jpg; https://creativecommons.org/licenses/by-sa/3.0/; https://tvf.org.tr/icerik/voleybol-okullari-denetim-ve-yeterlilik-sertifikasi-zorunlulugu-hakkinda-duyuru-1; https://commons.wikimedia.org/wiki/File:European_Women%27s_Championship_Volleyball_2016_(26000252440).jpg; https://creativecommons.org/publicdomain/zero/1.0/; https://www.nhl.com/news/san-jose-sharks-calgary-flames-game-recap-december-29-2026; https://www.nhl.com/flames/news/flames-score-early-often-in-win-over-sharks; https://commons.wikimedia.org/wiki/File:FLAMES_ON_ICE.jpg; https://creativecommons.org/licenses/by/2.0/; https://www.nba.com/watch/list/collection/2026-27-game-recaps; https://commons.wikimedia.org/wiki/File:Blake_Griffin_and_Baron_Davis.jpg; https://creativecommons.org/licenses/by/2.0/",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV (derleme); ayrı görseller kendi lisanslarında",
+      "notes": "Dört doğrulanmış spor haberi. Fotoğraflar güncel olayın değil, açıkça belirtilen arşiv görüntüleridir; orantılı yeniden boyutlandırılmıştır. Manisaspor–Antalyaspor • 2011: AntalyasporFC / Wikimedia Commons, CC BY-SA 3.0; Türkiye–Sırbistan • Avrupa Şampiyonası 2015: Sander van Ginkel / Wikimedia Commons, CC0 1.0; Calgary–San Jose • 2006: pointnshoot / Wikimedia Commons, CC BY 2.0; Clippers–Pacers • 2011: Diario de un pixel / Wikimedia Commons, CC BY 2.0. Her fotoğraf kendi lisansını korur; CC0 teknik uyum alanı yalnız CC0 fotoğrafa aittir. Kulüp markasına yeni lisans verilmez. Metin: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/dd5927618825a7f8c34a67cc3fdd9271837e39ed/staging/news-20261230-1500-script.txt; tam atıf: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/dd5927618825a7f8c34a67cc3fdd9271837e39ed/staging/news-20261230-1500.json. Türkçe ve özgün İngilizce yapay ses.",
+      "publishedAt": "2026-12-30T15:00:00+03:00"
     }
   ]
 }
