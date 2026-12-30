@@ -1,21 +1,28 @@
 {
   "version": 1,
-  "edition": "2026-12-30T04:00:00+03:00",
-  "status": "no-new",
+  "edition": "2026-12-30T05:00:00+03:00",
+  "status": "verified",
   "headlines": [
     {
-      "category": "DÜNYA",
-      "title": "Dünya Kupası 2034 için stat hazırlıkları",
-      "body": "FIFA'nın 28 Aralık açıklamasına göre Gianni Infantino, Suudi Arabistan'da kırk yedi bin kişilik Aramco Stadı'nı ziyaret etti. Stat ilk maçına 11 Aralık'ta ev sahipliği yaptı.",
-      "source": "FIFA • 28 Aralık",
-      "url": "https://inside.fifa.com/organisation/president/news/infantino-visits-world-cup-2034-aramco-stadium-al-khobar-saudi-arabia"
+      "category": "TÜRKİYE",
+      "title": "Voleybol okulları için sertifika süresi uzatıldı",
+      "body": "TVF, 29 Aralık duyurusunda tüm voleybol okullarının yeterlilik başvurusu için son tarihi 31 Mart 2027'ye kadar uzattığını açıkladı.",
+      "source": "TVF • 29 Aralık",
+      "url": "https://tvf.org.tr/icerik/voleybol-okullari-denetim-ve-yeterlilik-sertifikasi-zorunlulugu-hakkinda-duyuru-1"
     },
     {
       "category": "DÜNYA",
-      "title": "NBA: Boston galibiyet serisini 12 maça çıkardı",
-      "body": "Boston Celtics, 28 Aralık'taki Cleveland Cavaliers maçını 134'e 120 kazandı. Payton Pritchard 28 sayıyla oynadı; Boston'ın galibiyet serisi 12 maça çıktı.",
-      "source": "NBA • 28 Aralık",
-      "url": "https://www.nba.com/game/cle-vs-bos-0022600459"
+      "title": "NBA: Denver, DeMar DeRozan ile yollarını ayırdı",
+      "body": "Denver Nuggets, 28 Aralık açıklamasında DeMar DeRozan'ı serbest bıraktığını duyurdu. Altı kez All-Star seçilen oyuncu bu sezon Denver formasıyla 26 maça çıktı.",
+      "source": "Denver Nuggets • 28 Aralık",
+      "url": "https://www.nba.com/nuggets/news/nuggets-waive-demar-derozan"
+    },
+    {
+      "category": "TÜRKİYE",
+      "title": "U18 basketbol: Bugünün İstanbul programı",
+      "body": "TBF'nin 30 Aralık takviminde Fenerbahçe–Teşvikiye Spor saat 17.00'de, Beşiktaş–Darüşşafaka ise saat 20.00'de oynanacak karşılaşmalar arasında.",
+      "source": "TBF • 30 Aralık fikstürü",
+      "url": "https://www.tbf.org.tr/istanbul/"
     },
     {
       "category": "MANİSA",
@@ -25,35 +32,28 @@
       "url": "https://manisaaskf.com.tr/fikstur"
     },
     {
-      "category": "TÜRKİYE",
-      "title": "Basketbol Süper Ligi: Tofaş 77-65 Karşıyaka",
-      "body": "Türkiye Basketbol Federasyonu, 27 Aralık'taki 13. hafta karşılaşmasında Tofaş'ın Karşıyaka'yı 77'ye 65 mağlup ettiğini duyurdu.",
-      "source": "TBF • 27 Aralık",
-      "url": "https://www.tbf.org.tr/ligler/national-teams/haber/turkiye-sigorta-basketbol-super-ligi-nde-13-hafta-devam-ediyor-2026-12-27"
-    },
-    {
-      "category": "TÜRKİYE",
-      "title": "Sultanlar Ligi: Manisa'nın sıradaki maçı Kuzeyboru",
-      "body": "TVF'nin 29 Aralık takviminde Manisa Büyükşehir Belediye Spor'un Kuzeyboru ile 2 Ocak Cumartesi günü saat 13.00'te karşılaşacağı yer alıyor.",
-      "source": "TVF • 29 Aralık",
-      "url": "https://tvf.org.tr/"
+      "category": "DÜNYA",
+      "title": "NBA'in Ocak ayında iki Avrupa karşılaşması var",
+      "body": "NBA'in 29 Aralık'ta güncellediği takvimde San Antonio Spurs ve New Orleans Pelicans, 14 Ocak'ta Paris'te, 17 Ocak'ta Manchester'da karşılaşacak.",
+      "source": "NBA • 29 Aralık takvim",
+      "url": "https://www.nba.com/news/key-dates"
     }
   ],
   "documentary": {
-    "title": "Spor arşivi: Uzayda Dünya Kupası • Türkçe altyazılı",
-    "seconds": 31,
-    "sha256": "858b2af43451c743a89eb4f7279b50c579374e2f19591113fa81cab249380d0b",
-    "license": "Public Domain",
-    "creator": "NASA Johnson / Wikimedia Commons",
+    "title": "Dünyadan futbol: Uganda • Devre arası ve serbest vuruş",
+    "seconds": 45,
+    "sha256": "86736afdb6c29815eda5c27daaac54a61875cb018d5a50904ae58ab3830fea0f",
+    "license": "CC0-1.0",
+    "creator": "Samson Ssemakadde / Wikimedia Commons",
     "sources": [
-      "https://commons.wikimedia.org/wiki/File:Astronauts_to_Watch_World_Cup_Aboard_Space_Station.webm",
-      "https://www.nasa.gov/image-article/astronauts-watch-world-cup-aboard-international-space-station/"
+      "https://commons.wikimedia.org/wiki/File:Buluuli_team.webm",
+      "https://commons.wikimedia.org/wiki/File:Buddu_Player_taking_a_free_kick_against_Buluuli.webm"
     ],
-    "sourceSha256": "4f0bac5f24bd64f6da47d68534fbd0740c9a8fc082f210056d202b3d58762d94",
-    "notes": "11 Haziran 2014 tarihli NASA yapımı görüntüden orijinal İngilizce konuşmanın 30.8 saniyelik bölümü. Son logo jeneriği çıkarıldı, Türkçe başlık ve kaynak kredisi eklendi, konuşma ses seviyesi dengelendi. NASA yüklemesinin İngilizce altyazısı Türkçeye çevrildi ve konuşma aralarına göre zamanlandı.",
-    "subtitleLanguage": "tr",
-    "spokenLanguage": "en",
-    "captionSource": "https://filmot.com/sidebyside/sLwW3pdXkFo/en/en/English/English/Astronauts%2Bto%2BWatch%2BWorld%2BCup%2BAboard%2BSpace%2BStation"
+    "sourceSha256": [
+      "7691907414000d7c64865634d99fbc9412fa16d15dcfea548bd0e6a9facbb806",
+      "973371890a7024c4417409cbd3e02127f00a9a28738c15e44b1d500a451d9ebc"
+    ],
+    "notes": "2026 Uganda amatör futbolundan iki CC0 özgün çekim. Türkçe bağlam ve kaynak kredileri eklendi; özgün ortam sesinin arka plan müziği içerip içermediği kulakla teyit edilemediğinden ses çıkarıldı. Yerel olarak sıfırdan sentezlenen özgün enstrümantal TV fonu eklendi; hiçbir eser ya da müzik kaydı kullanılmadı."
   },
   "programme": {
     "title": "04.00 • Türk ve dünya spor gündemi",
