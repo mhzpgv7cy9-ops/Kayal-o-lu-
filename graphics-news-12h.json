@@ -1,14 +1,38 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T19:34:21+03:00",
+  "checkedAt": "2026-12-30T20:14:20+03:00",
   "headlines": [
     {
       "category": "SON DAKİKA",
-      "title": "Ediz Gürel, dünya yıldırım finalinde Carlsen ile eşleşti",
-      "body": "İstanbul'daki Dünya Yıldırım Satranç Şampiyonası açık kategori finalinin eşleşmesi kesinleşti. Büyükusta Ediz Gürel'in finaldeki rakibi Norveçli Magnus Carlsen oldu. Yarı finalde Hans Niemann'ı 2,5-0,5 mağlup etmişti.",
+      "title": "Dünya yıldırım finalinin ilk oyununda Carlsen kazandı",
+      "body": "İstanbul'da oynanan Dünya Yıldırım Satranç Şampiyonası açık kategori finalinde Norveçli Magnus Carlsen, millî büyükusta Ediz Gürel karşısında ilk oyunu kazandı. 19:55 itibarıyla final serisinin durumu 1–0.",
       "source": "FIDE resmî sonuçları",
-      "url": "https://s2.chess-results.com/tnr1576578.aspx?SNode=S0&art=2&lan=1",
-      "publishedAt": "2026-12-30T19:16:51+03:00"
+      "url": "https://chess-results.com/tnr1576578.aspx?lan=1&art=2",
+      "publishedAt": "2026-12-30T19:55:21+03:00"
+    },
+    {
+      "category": "SATRANÇ KADINLAR",
+      "title": "Kadınlar yıldırım finalinde Zhu Jiner ikinci oyunu kazandı",
+      "body": "İstanbul'daki kadınlar dünya yıldırım satranç finalinde ilk oyun berabere bitti. Çinli Zhu Jiner, İngiliz Bodhana Sivanandan karşısında ikinci oyunu kazanarak seriye 1,5–0,5'lik avantajla başladı.",
+      "source": "FIDE resmî sonuçları",
+      "url": "https://chess-results.com/tnr1576577.aspx?lan=1&art=2",
+      "publishedAt": "2026-12-30T19:41:08+03:00"
+    },
+    {
+      "category": "DÜNYA DART",
+      "title": "Gary Anderson, set vermeden dünya şampiyonasında çeyrek finalde",
+      "body": "İskoç dartçı Gary Anderson, Londra'da Kuzey İrlandalı Daryl Gurney'i 4-0 mağlup etti. Üç ok ortalaması 100,82 olan eski iki dünya şampiyonu, son sekiz sporcu arasına adını yazdırdı.",
+      "source": "Flashscore canlı haber / Calendarts",
+      "url": "https://www.flashscoreusa.com/news/pdc-world-darts-championship-day-seventeen-live-updates-december-30/pOYZmiEj/",
+      "publishedAt": "2026-12-30T19:32:00+03:00"
+    },
+    {
+      "category": "KADIN BASKETBOL",
+      "title": "Emlak Konut, BOTAŞ deplasmanından galibiyetle döndü",
+      "body": "Halkbank Kadınlar Basketbol Süper Ligi'nin 13. haftasında Emlak Konut, BOTAŞ'ı 74-62 yendi. Ankara'daki karşılaşmanın devresini 37-31 önde bitiren konuk ekip, son periyodu 22-13 kazanarak farkı açtı.",
+      "source": "KKTC App / Shensuan Sports canlı skor",
+      "url": "https://kktc.app/basketbol/mac/botas-k-emlak-konut-k-521867",
+      "publishedAt": "2026-12-30T20:03:56+03:00"
     },
     {
       "category": "DÜNYA DART",
@@ -17,14 +41,6 @@
       "source": "DPA / Flashscore canlı haber",
       "url": "https://www.welt.de/article6b352e6a05caf6f0d9126340",
       "publishedAt": "2026-12-30T19:16:42+03:00"
-    },
-    {
-      "category": "SATRANÇ KADINLAR",
-      "title": "Dünya yıldırım satrancında Zhu-Sivanandan finali",
-      "body": "Zhu Jiner yarı finalde Tan Zhongyi'yi 2,5-1,5 geçti. 11 yaşındaki Bodhana Sivanandan Lu Miaoyi karşısında 2,5-0,5 kazandı. İki isim finalde karşılaşacak.",
-      "source": "FIDE resmî yarışma sonuçları",
-      "url": "https://s2.chess-results.com/tnr1576577.aspx?SNode=S0&art=2&lan=1",
-      "publishedAt": "2026-12-30T18:44:37+03:00"
     },
     {
       "category": "MANİSA BASKETBOL",
