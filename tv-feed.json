@@ -1,8 +1,29 @@
 {
   "version": 1,
-  "edition": "2026-12-31T00:29:00+03:00",
+  "edition": "2026-12-31T00:35:00+03:00",
   "status": "verified",
   "headlines": [
+    {
+      "category": "İNGİLTERE • CANLI",
+      "title": "Aston Villa 2-1 Liverpool",
+      "body": "54. dakika civarı: Pau Torres 21, John McGinn 26 (penaltı), Treymaurice Nyoni 45+9’da gol attı. Tyrone Mings 40’ta kırmızı kart gördü.",
+      "source": "Sportradar canlı maç verileri",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
+    },
+    {
+      "category": "İNGİLTERE • CANLI",
+      "title": "Ipswich Town 0-2 Chelsea",
+      "body": "62. dakika civarı: Moisés Caicedo 37 ve 50’de iki gol attı; Chelsea 2 farklı önde.",
+      "source": "Sportradar canlı maç verileri",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
+    },
+    {
+      "category": "İNGİLTERE • MAÇ SONU",
+      "title": "Crystal Palace 0-2 Bournemouth",
+      "body": "David Brooks 72’de, Justin Kluivert 90+2’de penaltıdan gol attı. Bournemouth deplasmanda 2-0 kazandı.",
+      "source": "Sportradar canlı maç verileri",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
+    },
     {
       "category": "İNGİLTERE • MAÇ SONU",
       "title": "Manchester United 2-0 Sunderland",
@@ -14,27 +35,6 @@
       "category": "İNGİLTERE • MAÇ SONU",
       "title": "Fulham 1-2 Arsenal",
       "body": "Calvin Bassey 12’de ev sahibini öne geçirdi. Piero Hincapié 20, Christos Tzolis 41’de Arsenal’in gollerini attı. Arsenal 7 isabetli şut çekti.",
-      "source": "Sportradar canlı maç verileri",
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
-    },
-    {
-      "category": "İNGİLTERE • MAÇ SONU",
-      "title": "Coventry 1-3 Brentford",
-      "body": "Jaidon Anthony 5, Jack Rudoni 27, Igor Thiago 45 (penaltı), Fabio Carvalho 87’de gol attı. Frank Onyeka 66’da ikinci sarıdan atıldı.",
-      "source": "Sportradar canlı maç verileri",
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
-    },
-    {
-      "category": "İNGİLTERE • MAÇ SONU",
-      "title": "Newcastle 2-2 Nottingham Forest",
-      "body": "Harvey Barnes 10 ve 20’de Newcastle’ı öne geçirdi. Liam Delap 49 ve Morgan Gibbs-White 62’de skoru eşitledi. Dan Burn 90+3’te kırmızı gördü.",
-      "source": "Sportradar canlı maç verileri",
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
-    },
-    {
-      "category": "İNGİLTERE • CANLI",
-      "title": "Crystal Palace 0-2 Bournemouth",
-      "body": "95. dakika civarı: David Brooks 72’de, Justin Kluivert 90+2’de penaltıdan gol attı. Mücadele sürüyor.",
       "source": "Sportradar canlı maç verileri",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
     }

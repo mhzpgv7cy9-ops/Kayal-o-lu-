@@ -1,7 +1,31 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T00:29:00+03:00",
+  "checkedAt": "2026-12-31T00:35:00+03:00",
   "headlines": [
+    {
+      "category": "İNGİLTERE • CANLI",
+      "title": "Aston Villa 2-1 Liverpool",
+      "body": "54. dakika civarı: Pau Torres 21, John McGinn 26 (penaltı), Treymaurice Nyoni 45+9’da gol attı. Tyrone Mings 40’ta kırmızı kart gördü.",
+      "source": "Sportradar canlı maç verileri",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
+      "publishedAt": "2026-12-31T00:35:00+03:00"
+    },
+    {
+      "category": "İNGİLTERE • CANLI",
+      "title": "Ipswich Town 0-2 Chelsea",
+      "body": "62. dakika civarı: Moisés Caicedo 37 ve 50’de iki gol attı; Chelsea 2 farklı önde.",
+      "source": "Sportradar canlı maç verileri",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
+      "publishedAt": "2026-12-31T00:35:00+03:00"
+    },
+    {
+      "category": "İNGİLTERE • MAÇ SONU",
+      "title": "Crystal Palace 0-2 Bournemouth",
+      "body": "David Brooks 72’de, Justin Kluivert 90+2’de penaltıdan gol attı. Bournemouth deplasmanda 2-0 kazandı.",
+      "source": "Sportradar canlı maç verileri",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
+      "publishedAt": "2026-12-31T00:35:00+03:00"
+    },
     {
       "category": "İNGİLTERE • MAÇ SONU",
       "title": "Manchester United 2-0 Sunderland",
@@ -35,30 +59,6 @@
       "publishedAt": "2026-12-31T00:29:00+03:00"
     },
     {
-      "category": "İNGİLTERE • CANLI",
-      "title": "Crystal Palace 0-2 Bournemouth",
-      "body": "95. dakika civarı: David Brooks 72’de, Justin Kluivert 90+2’de penaltıdan gol attı. Mücadele sürüyor.",
-      "source": "Sportradar canlı maç verileri",
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
-      "publishedAt": "2026-12-31T00:29:00+03:00"
-    },
-    {
-      "category": "İNGİLTERE • CANLI",
-      "title": "Aston Villa 2-1 Liverpool",
-      "body": "48. dakika civarı: Pau Torres 21, John McGinn 26 (penaltı), Treymaurice Nyoni 45+9’da gol attı. Tyrone Mings 40’ta kırmızı kart gördü.",
-      "source": "Sportradar canlı maç verileri",
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
-      "publishedAt": "2026-12-31T00:29:00+03:00"
-    },
-    {
-      "category": "İNGİLTERE • CANLI",
-      "title": "Ipswich Town 0-2 Chelsea",
-      "body": "56. dakika civarı: Moisés Caicedo 37 ve 50’de iki gol kaydetti. İlk golde Malo Gusto, ikinci golde Morgan Rogers asist yaptı.",
-      "source": "Sportradar canlı maç verileri",
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
-      "publishedAt": "2026-12-31T00:29:00+03:00"
-    },
-    {
       "category": "İSKOÇYA • CANLI",
       "title": "Celtic ikinci golü buldu",
       "body": "00.10 TSİ canlı maç raporunda Camilo Durán, kurtarılan penaltının dönüşünde Celtic’i Dundee United karşısında 2-1 öne geçirdi.",
@@ -68,11 +68,11 @@
     },
     {
       "category": "İSKOÇYA • CANLI",
-      "title": "Rangers 2-0 Dundee",
-      "body": "53. dakika raporunda Rangers önde; Kim Min-Su ilk yarıda iki gol attı. Dundee kalecisi Owen Goodman kırmızı kart gördü.",
+      "title": "Rangers 3-0 Dundee",
+      "body": "Kim Min-Su ilk yarıda iki gol attı; James Penrice üçüncü golü kaydetti. Son doğrulanan canlı skor 3-0.",
       "source": "The Scottish Sun canlı maç raporu",
       "url": "https://www.thescottishsun.co.uk/sport/17261379/rangers-vs-dundee-live-score-team-news-updates/",
-      "publishedAt": "2026-12-31T00:00:00+03:00"
+      "publishedAt": "2026-12-31T00:35:00+03:00"
     },
     {
       "category": "PORTEKİZ • DEVRE",

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "Profesyonel ligler",
-  "checkedAt": "2026-12-30T17:48:37+03:00",
+  "checkedAt": "2026-12-31T00:35:00+03:00",
   "groups": [
     {
       "id": 101,
@@ -2325,7 +2325,7 @@
       },
       "fixture": {
         "week": 18,
-        "fixtureAt": "2026-12-30T17:48:37+03:00",
+        "fixtureAt": "2026-12-31T00:35:00+03:00",
         "matches": [
           {
             "home": "Hull City",
@@ -2354,56 +2354,56 @@
           {
             "home": "Coventry City",
             "away": "Brentford",
-            "score": "—",
-            "status": "Programlandı",
+            "score": "1 - 3",
+            "status": "Oynandı",
             "date": "2026-12-30",
             "time": "22:30"
           },
           {
             "home": "Crystal Palace",
             "away": "AFC Bournemouth",
-            "score": "—",
-            "status": "Programlandı",
+            "score": "0 - 2",
+            "status": "Oynandı",
             "date": "2026-12-30",
             "time": "22:30"
           },
           {
             "home": "Fulham",
             "away": "Arsenal",
-            "score": "—",
-            "status": "Programlandı",
+            "score": "1 - 2",
+            "status": "Oynandı",
             "date": "2026-12-30",
             "time": "22:30"
           },
           {
             "home": "Manchester United",
             "away": "Sunderland",
-            "score": "—",
-            "status": "Programlandı",
+            "score": "2 - 0",
+            "status": "Oynandı",
             "date": "2026-12-30",
             "time": "22:30"
           },
           {
             "home": "Newcastle United",
             "away": "Nottingham Forest",
-            "score": "—",
-            "status": "Programlandı",
+            "score": "2 - 2",
+            "status": "Oynandı",
             "date": "2026-12-30",
             "time": "22:30"
           },
           {
-            "home": "Aston Villa",
-            "away": "Liverpool",
-            "score": "—",
-            "status": "Programlandı",
+            "home": "CANLI Aston Villa 2",
+            "away": "1 Liverpool",
+            "score": "2 - 1",
+            "status": "CANLI 54 dk • 2 - 1",
             "date": "2026-12-30",
             "time": "23:15"
           },
           {
-            "home": "Ipswich Town",
-            "away": "Chelsea",
-            "score": "—",
-            "status": "Programlandı",
+            "home": "CANLI Ipswich Town 0",
+            "away": "2 Chelsea",
+            "score": "0 - 2",
+            "status": "CANLI 62 dk • 0 - 2",
             "date": "2026-12-30",
             "time": "23:15"
           }
