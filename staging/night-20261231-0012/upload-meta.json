@@ -1,0 +1,19 @@
+{
+  "bytes": 7726860,
+  "sha256": "c3394f129125fde8630312c5ccd94d94d080d332da20bf025c706dcbed6a483a",
+  "durationSeconds": 265,
+  "actualDuration": 264.96666666666664,
+  "frames": 7949,
+  "chunks": [
+    {
+      "name": "chunk-00.bin",
+      "bytes": 6240000,
+      "gitBlobSha": "d4c801914786ba49d7e1b7762cd53748a3fd99ae"
+    },
+    {
+      "name": "chunk-01.bin",
+      "bytes": 1486860,
+      "gitBlobSha": "4a48bf2adaa39384e98abc0f374870f601d9b46d"
+    }
+  ]
+}

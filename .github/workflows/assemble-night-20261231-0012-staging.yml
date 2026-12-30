@@ -1,0 +1,43 @@
+name: Assemble isolated midnight news edition
+on:
+  push:
+    branches: ['staging/night-20261231-0012']
+    paths:
+      - 'staging/night-20261231-0012/manifest.sha256'
+permissions:
+  contents: write
+concurrency:
+  group: isolated-night-20261231-0012
+  cancel-in-progress: false
+jobs:
+  assemble:
+    if: github.ref == 'refs/heads/staging/night-20261231-0012'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/night-20261231-0012
+          fetch-depth: 1
+          sparse-checkout: staging/night-20261231-0012
+      - name: Verify exact media bytes and SHA256
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd staging/night-20261231-0012
+          sha256sum -c chunks.sha256
+          cat chunk-*.bin > programme.mp4
+          sha256sum -c manifest.sha256
+          test "$(stat -c%s programme.mp4)" -eq 7726860
+          echo "Verified exact byte count 7726860"
+      - name: Commit verified MP4 only to isolated staging branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/staging/night-20261231-0012
+          git config user.name "KayaliCast staging assembler"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add staging/night-20261231-0012/programme.mp4
+          git rm staging/night-20261231-0012/chunk-*.bin
+          git commit -m "Assemble verified midnight news edition"
+          git push origin HEAD:refs/heads/staging/night-20261231-0012

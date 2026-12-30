@@ -1,0 +1,969 @@
+{
+  "edition": "2026-12-31T00:07:00+03:00",
+  "source": [
+    "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
+    "Sportradar live game incidents and team statistics; queried 00.07 TSİ",
+    "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live"
+  ],
+  "photo_sources": {
+    "coventry": [
+      {
+        "file": "coventry-verified.jpg",
+        "title": "File:Ricoh Arena - geograph.org.uk - 901396.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Ricoh_Arena_-_geograph.org.uk_-_901396.jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "author": "Julieanne Savage",
+        "date": "2008",
+        "desc": "Coventry stadı",
+        "changes": "Resized; archival venue photo; not this match."
+      },
+      {
+        "file": "coventry-player-5.jpg",
+        "title": "File:Igor Thiago 05092026 (1).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Igor_Thiago_05092026_%281%29.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "author": "Timmy96",
+        "date": "05.09.2026",
+        "desc": "Igor Thiago",
+        "changes": "Resized for factual editorial news; photo not from tonight’s match."
+      }
+    ],
+    "palace": [
+      {
+        "title": "File:London Selhurst Park crystal palace stadium aerialview.JPG",
+        "url": "https://commons.wikimedia.org/wiki/File:London_Selhurst_Park_crystal_palace_stadium_aerialview.JPG",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/London_Selhurst_Park_crystal_palace_stadium_aerialview.JPG/960px-London_Selhurst_Park_crystal_palace_stadium_aerialview.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/4/47/London_Selhurst_Park_crystal_palace_stadium_aerialview.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0 de",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "author": "Arne Müseler",
+        "desc": "Selhurst Park, London, England, United Kingdom",
+        "date": "2023-09-09",
+        "restrictions": "",
+        "size": 15185579,
+        "mime": "image/jpeg",
+        "width": 4497,
+        "height": 3368,
+        "file": "palace-1.jpg"
+      },
+      {
+        "title": "File:London - Selhurst Park (stadium of Crystal Palace FC) - team shop - panoramio.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:London_-_Selhurst_Park_(stadium_of_Crystal_Palace_FC)_-_team_shop_-_panoramio.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/2/2b/London_-_Selhurst_Park_%28stadium_of_Crystal_Palace_FC%29_-_team_shop_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/2/2b/London_-_Selhurst_Park_%28stadium_of_Crystal_Palace_FC%29_-_team_shop_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "jeffwarder",
+        "desc": "London - Selhurst Park (stadium of Crystal Palace FC) - team shop",
+        "date": "Taken on 1 January 2008",
+        "restrictions": "",
+        "size": 121198,
+        "mime": "image/jpeg",
+        "width": 896,
+        "height": 672,
+        "file": "palace-2.jpg"
+      },
+      {
+        "title": "File:London - Selhurst Park (stadium of Crystal Palace FC) - Holmesdale Stand - panoramio - jeffwarder.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:London_-_Selhurst_Park_(stadium_of_Crystal_Palace_FC)_-_Holmesdale_Stand_-_panoramio_-_jeffwarder.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/1/19/London_-_Selhurst_Park_%28stadium_of_Crystal_Palace_FC%29_-_Holmesdale_Stand_-_panoramio_-_jeffwarder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/1/19/London_-_Selhurst_Park_%28stadium_of_Crystal_Palace_FC%29_-_Holmesdale_Stand_-_panoramio_-_jeffwarder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "jeffwarder",
+        "desc": "London - Selhurst Park (stadium of Crystal Palace FC) - Holmesdale Stand",
+        "date": "Taken on 1 January 2008",
+        "restrictions": "",
+        "size": 237757,
+        "mime": "image/jpeg",
+        "width": 896,
+        "height": 672,
+        "file": "palace-3.jpg"
+      },
+      {
+        "file": "palace-player-6.jpg",
+        "title": "File:Mathias Jensen, Keane Lewis-Potter and David Brooks 27122025 (1).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mathias_Jensen%2C_Keane_Lewis-Potter_and_David_Brooks_27122025_%281%29.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "author": "Timmy96",
+        "date": "27.12.2025",
+        "desc": "David Brooks • Brentford–Bournemouth",
+        "changes": "Resized for factual editorial news; photo not from tonight’s match."
+      }
+    ],
+    "fulham": [
+      {
+        "file": "fulham-verified.jpg",
+        "title": "File:Craven Cottage, Fulham FC Stadium - panoramio.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Craven_Cottage%2C_Fulham_FC_Stadium_-_panoramio.jpg",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "author": "Heikki Immonen",
+        "date": "2011",
+        "desc": "Craven Cottage",
+        "changes": "Resized; archival venue photo; not this match."
+      },
+      {
+        "file": "fulham-player-4.jpg",
+        "title": "File:Calvin Bassey 07112026 (1).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Calvin_Bassey_07112026_%281%29.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "author": "Timmy96",
+        "date": "07.11.2026",
+        "desc": "Calvin Bassey",
+        "changes": "Resized for factual editorial news; photo not from tonight’s match."
+      }
+    ],
+    "united": [
+      {
+        "file": "old-trafford.jpg",
+        "title": "File:Old Trafford stadium - panoramio.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Old_Trafford_stadium_-_panoramio.jpg",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "author": "Alexander Kachkaev",
+        "date": "2011",
+        "desc": "Old Trafford stadium - panoramio.jpg",
+        "changes": "Resized; archival venue photo; not today’s game."
+      },
+      {
+        "file": "united-player-2.jpg",
+        "title": "File:Amir Murillo Marcus Rashford England v Panama 27 June 26-079.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Amir_Murillo_Marcus_Rashford_England_v_Panama_27_June_26-079.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "author": "Bryan Berlin / WikiPortraits",
+        "date": "27.06.2026",
+        "desc": "Marcus Rashford • İngiltere–Panama",
+        "changes": "Resized for factual editorial news; photo not from tonight’s match."
+      },
+      {
+        "file": "united-player-3.jpg",
+        "title": "File:Josip Stanisic Bruno Fernandes Croatia v Portugal 2 July 2026-145.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Josip_Stanisic_Bruno_Fernandes_Croatia_v_Portugal_2_July_2026-145.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "author": "Bryan Berlin / WikiPortraits",
+        "date": "02.07.2026",
+        "desc": "Bruno Fernandes • Hırvatistan–Portekiz",
+        "changes": "Resized for factual editorial news; photo not from tonight’s match."
+      }
+    ],
+    "newcastle": [
+      {
+        "file": "newcastle-verified.jpg",
+        "title": "File:St James Park Newcastle viewed from downriver.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:St_James_Park_Newcastle_viewed_from_downriver.jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "author": "Peter McDermott",
+        "date": "2008",
+        "desc": "St James’ Park",
+        "changes": "Resized; archival venue photo; not this match."
+      },
+      {
+        "file": "newcastle-player-0.jpg",
+        "title": "File:Harvey Barnes 07112026 (1).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Harvey_Barnes_07112026_%281%29.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "author": "Timmy96",
+        "date": "07.11.2026",
+        "desc": "Harvey Barnes",
+        "changes": "Resized for factual editorial news; photo not from tonight’s match."
+      },
+      {
+        "file": "newcastle-player-1.jpg",
+        "title": "File:Harvey Barnes 07112026 (3).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Harvey_Barnes_07112026_%283%29.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "author": "Timmy96",
+        "date": "07.11.2026",
+        "desc": "Harvey Barnes",
+        "changes": "Resized for factual editorial news; photo not from tonight’s match."
+      }
+    ],
+    "villa": [
+      {
+        "title": "File:Birmingham aston villa park stadium.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Birmingham_aston_villa_park_stadium.jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Birmingham_aston_villa_park_stadium.jpg/960px-Birmingham_aston_villa_park_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Birmingham_aston_villa_park_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0 de",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "author": "Arne Müseler",
+        "desc": "Villa Park, Birmingham, England, United Kingdom (aerial view, 2023)",
+        "date": "2023-08-02",
+        "restrictions": "",
+        "size": 16214913,
+        "mime": "image/jpeg",
+        "width": 4631,
+        "height": 3468,
+        "file": "villa-1.jpg"
+      },
+      {
+        "title": "File:Villa Park from Witton Station - sign - Witton for Villa Park - Aston Villa Football Club - North Stand (7951596006).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Villa_Park_from_Witton_Station_-_sign_-_Witton_for_Villa_Park_-_Aston_Villa_Football_Club_-_North_Stand_(7951596006).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Villa_Park_from_Witton_Station_-_sign_-_Witton_for_Villa_Park_-_Aston_Villa_Football_Club_-_North_Stand_%287951596006%29.jpg/960px-Villa_Park_from_Witton_Station_-_sign_-_Witton_for_Villa_Park_-_Aston_Villa_Football_Club_-_North_Stand_%287951596006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Villa_Park_from_Witton_Station_-_sign_-_Witton_for_Villa_Park_-_Aston_Villa_Football_Club_-_North_Stand_%287951596006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Elliott Brown from Birmingham, United Kingdom",
+        "desc": "This is Witton Station, the closest train station to Villa Park, home of Aston Villa FC (Aston Station is further away from the stadium).\nThe station first opened in 1837. The current shelters date to the 1950s.\nSign - Witton for Villa Park - Aston Villa Football Club\nViews of Villa Park from Witton Station. Earlier I returned to get new shots of t",
+        "date": "2012-09-07 11:40",
+        "restrictions": "",
+        "size": 3296170,
+        "mime": "image/jpeg",
+        "width": 4288,
+        "height": 3216,
+        "file": "villa-2.jpg"
+      },
+      {
+        "title": "File:Villa Park from Witton Station - sign - Witton for Villa Park - Aston Villa Football Club - Doug Ellis Stand (7951602602).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Villa_Park_from_Witton_Station_-_sign_-_Witton_for_Villa_Park_-_Aston_Villa_Football_Club_-_Doug_Ellis_Stand_(7951602602).jpg",
+        "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Villa_Park_from_Witton_Station_-_sign_-_Witton_for_Villa_Park_-_Aston_Villa_Football_Club_-_Doug_Ellis_Stand_%287951602602%29.jpg/960px-Villa_Park_from_Witton_Station_-_sign_-_Witton_for_Villa_Park_-_Aston_Villa_Football_Club_-_Doug_Ellis_Stand_%287951602602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Villa_Park_from_Witton_Station_-_sign_-_Witton_for_Villa_Park_-_Aston_Villa_Football_Club_-_Doug_Ellis_Stand_%287951602602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Elliott Brown from Birmingham, United Kingdom",
+        "desc": "This is Witton Station, the closest train station to Villa Park, home of Aston Villa FC (Aston Station is further away from the stadium).\nThe station first opened in 1837. The current shelters date to the 1950s.\nSign - Witton for Villa Park - Aston Villa Football Club\nViews of Villa Park from Witton Station. Earlier I returned to get new shots of t",
+        "date": "2012-09-07 11:40",
+        "restrictions": "",
+        "size": 3827500,
+        "mime": "image/jpeg",
+        "width": 4288,
+        "height": 3216,
+        "file": "villa-3.jpg"
+      },
+      {
+        "file": "villa-park.jpg",
+        "title": "File:Villa Park.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Villa_Park.jpg",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "author": "Ian Wilson",
+        "date": "2008",
+        "desc": "Villa Park.jpg",
+        "changes": "Resized; archival venue photo; not today’s game."
+      },
+      {
+        "file": "villa-player-7.jpg",
+        "title": "File:Pau Torres April 2026 (cropped).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Pau_Torres_April_2026_%28cropped%29.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "author": "MintyGel",
+        "date": "16.04.2026",
+        "desc": "Pau Torres",
+        "changes": "Resized for factual editorial news; photo not from tonight’s match."
+      }
+    ],
+    "ipswich": [
+      {
+        "file": "ipswich-verified.jpg",
+        "title": "File:2002-07-16 Portman Road.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:2002-07-16_Portman_Road.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "author": "Ian Hunneybell",
+        "date": "2007",
+        "desc": "Portman Road",
+        "changes": "Resized; archival venue photo; not this match."
+      },
+      {
+        "file": "ipswich-player-8.jpg",
+        "title": "File:Moisés Caicedo 20042025 (1).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mois%C3%A9s_Caicedo_20042025_%281%29.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "author": "Timmy96",
+        "date": "20.04.2025",
+        "desc": "Moisés Caicedo",
+        "changes": "Resized for factual editorial news; photo not from tonight’s match."
+      }
+    ],
+    "scotland": [
+      {
+        "file": "scotland-verified.jpg",
+        "title": "File:Ibrox Stadium - geograph.org.uk - 2354509.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Ibrox_Stadium_-_geograph.org.uk_-_2354509.jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "author": "Jim Smillie",
+        "date": "2011",
+        "desc": "Ibrox",
+        "changes": "Resized; archival venue photo; not this match."
+      }
+    ],
+    "celtic": []
+  },
+  "archive_video": {
+    "file": "manutd-2011.webm",
+    "title": "Manchester United Practice Session at Red Bull Arena",
+    "date": "2011-07-26",
+    "author": "cbetancourt",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Manchester_United_Practice_Session_at_Red_Bull_Arena.webm",
+    "original_source": "https://www.youtube.com/watch?v=Wx9a7xERMrc",
+    "modification": "14-second opening source excerpt, no audio, encoded VP9; programme uses 1s–13s, resized, on-screen title and CC credit; illustrative archive training, not the diagram's actual application.",
+    "sha256": "36cc3180924ffbbb5cacb45b58a630bf0a940e76e28e19b6bdf61da0a8b6102e",
+    "size": 3798153
+  },
+  "editorial": "Each photo has archival date and legal credit on screen; no actual current goals or copyrighted sports telecast, no music. Photo adaptations retain original CC license, no implied endorsement. Original AI synthetic anchor and charts. Scores as-of 00.07, Scotland halftime as-of 23.38. No claims of full time.",
+  "shots": [
+    {
+      "name": "01-intro",
+      "frames": 741,
+      "shots": [
+        {
+          "file": "01-intro-intro.mp4",
+          "frames": 180
+        },
+        {
+          "file": "01-intro-00-summary.mp4",
+          "frames": 471
+        },
+        {
+          "file": "01-intro-return.mp4",
+          "frames": 90
+        }
+      ]
+    },
+    {
+      "name": "02-newcastle",
+      "frames": 828,
+      "shots": [
+        {
+          "file": "02-newcastle-intro.mp4",
+          "frames": 105
+        },
+        {
+          "file": "02-newcastle-00-photo.mp4",
+          "frames": 111
+        },
+        {
+          "file": "02-newcastle-01-photo.mp4",
+          "frames": 111
+        },
+        {
+          "file": "02-newcastle-02-photo.mp4",
+          "frames": 111
+        },
+        {
+          "file": "02-newcastle-03-timeline.mp4",
+          "frames": 149
+        },
+        {
+          "file": "02-newcastle-04-stats.mp4",
+          "frames": 151
+        },
+        {
+          "file": "02-newcastle-return.mp4",
+          "frames": 90
+        }
+      ]
+    },
+    {
+      "name": "03-united",
+      "frames": 778,
+      "shots": [
+        {
+          "file": "03-united-intro.mp4",
+          "frames": 105
+        },
+        {
+          "file": "03-united-00-photo.mp4",
+          "frames": 88
+        },
+        {
+          "file": "03-united-01-photo.mp4",
+          "frames": 88
+        },
+        {
+          "file": "03-united-02-photo.mp4",
+          "frames": 88
+        },
+        {
+          "file": "03-united-03-video.mp4",
+          "frames": 79
+        },
+        {
+          "file": "03-united-04-timeline.mp4",
+          "frames": 119
+        },
+        {
+          "file": "03-united-05-stats.mp4",
+          "frames": 121
+        },
+        {
+          "file": "03-united-return.mp4",
+          "frames": 90
+        }
+      ]
+    },
+    {
+      "name": "04-fulham",
+      "frames": 815,
+      "shots": [
+        {
+          "file": "04-fulham-intro.mp4",
+          "frames": 105
+        },
+        {
+          "file": "04-fulham-00-photo.mp4",
+          "frames": 131
+        },
+        {
+          "file": "04-fulham-01-photo.mp4",
+          "frames": 131
+        },
+        {
+          "file": "04-fulham-02-timeline.mp4",
+          "frames": 178
+        },
+        {
+          "file": "04-fulham-03-stats.mp4",
+          "frames": 180
+        },
+        {
+          "file": "04-fulham-return.mp4",
+          "frames": 90
+        }
+      ]
+    },
+    {
+      "name": "05-coventry",
+      "frames": 835,
+      "shots": [
+        {
+          "file": "05-coventry-intro.mp4",
+          "frames": 105
+        },
+        {
+          "file": "05-coventry-00-photo.mp4",
+          "frames": 136
+        },
+        {
+          "file": "05-coventry-01-photo.mp4",
+          "frames": 136
+        },
+        {
+          "file": "05-coventry-02-timeline.mp4",
+          "frames": 183
+        },
+        {
+          "file": "05-coventry-03-stats.mp4",
+          "frames": 185
+        },
+        {
+          "file": "05-coventry-return.mp4",
+          "frames": 90
+        }
+      ]
+    },
+    {
+      "name": "06-palace",
+      "frames": 582,
+      "shots": [
+        {
+          "file": "06-palace-intro.mp4",
+          "frames": 105
+        },
+        {
+          "file": "06-palace-00-photo.mp4",
+          "frames": 67
+        },
+        {
+          "file": "06-palace-01-photo.mp4",
+          "frames": 67
+        },
+        {
+          "file": "06-palace-02-photo.mp4",
+          "frames": 67
+        },
+        {
+          "file": "06-palace-03-timeline.mp4",
+          "frames": 91
+        },
+        {
+          "file": "06-palace-04-stats.mp4",
+          "frames": 95
+        },
+        {
+          "file": "06-palace-return.mp4",
+          "frames": 90
+        }
+      ]
+    },
+    {
+      "name": "07-villa",
+      "frames": 786,
+      "shots": [
+        {
+          "file": "07-villa-intro.mp4",
+          "frames": 105
+        },
+        {
+          "file": "07-villa-00-photo.mp4",
+          "frames": 103
+        },
+        {
+          "file": "07-villa-01-photo.mp4",
+          "frames": 103
+        },
+        {
+          "file": "07-villa-02-photo.mp4",
+          "frames": 103
+        },
+        {
+          "file": "07-villa-03-timeline.mp4",
+          "frames": 139
+        },
+        {
+          "file": "07-villa-04-stats.mp4",
+          "frames": 143
+        },
+        {
+          "file": "07-villa-return.mp4",
+          "frames": 90
+        }
+      ]
+    },
+    {
+      "name": "08-ipswich",
+      "frames": 660,
+      "shots": [
+        {
+          "file": "08-ipswich-intro.mp4",
+          "frames": 105
+        },
+        {
+          "file": "08-ipswich-00-photo.mp4",
+          "frames": 98
+        },
+        {
+          "file": "08-ipswich-01-photo.mp4",
+          "frames": 98
+        },
+        {
+          "file": "08-ipswich-02-timeline.mp4",
+          "frames": 133
+        },
+        {
+          "file": "08-ipswich-03-stats.mp4",
+          "frames": 136
+        },
+        {
+          "file": "08-ipswich-return.mp4",
+          "frames": 90
+        }
+      ]
+    },
+    {
+      "name": "09-scotland",
+      "frames": 817,
+      "shots": [
+        {
+          "file": "09-scotland-intro.mp4",
+          "frames": 105
+        },
+        {
+          "file": "09-scotland-00-photo.mp4",
+          "frames": 264
+        },
+        {
+          "file": "09-scotland-01-summary.mp4",
+          "frames": 358
+        },
+        {
+          "file": "09-scotland-return.mp4",
+          "frames": 90
+        }
+      ]
+    },
+    {
+      "name": "10-close",
+      "frames": 403,
+      "shots": [
+        {
+          "file": "10-close-intro.mp4",
+          "frames": 105
+        },
+        {
+          "file": "10-close-close.mp4",
+          "frames": 298
+        }
+      ]
+    }
+  ],
+  "update": {
+    "edition": "2026-12-31T00:12:00+03:00",
+    "source": [
+      "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
+      "Sportradar live game incidents and team statistics; queried 00.12 TSİ",
+      "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live"
+    ],
+    "photo_sources": {
+      "coventry": [
+        {
+          "file": "coventry-verified.jpg",
+          "title": "File:Ricoh Arena - geograph.org.uk - 901396.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Ricoh_Arena_-_geograph.org.uk_-_901396.jpg",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "author": "Julieanne Savage",
+          "date": "2008",
+          "desc": "Coventry stadı",
+          "changes": "Resized; archival venue photo; not this match."
+        },
+        {
+          "file": "coventry-player-5.jpg",
+          "title": "File:Igor Thiago 05092026 (1).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Igor_Thiago_05092026_%281%29.jpg",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Timmy96",
+          "date": "05.09.2026",
+          "desc": "Igor Thiago",
+          "changes": "Resized for factual editorial news; photo not from tonight’s match."
+        }
+      ],
+      "palace": [
+        {
+          "title": "File:London Selhurst Park crystal palace stadium aerialview.JPG",
+          "url": "https://commons.wikimedia.org/wiki/File:London_Selhurst_Park_crystal_palace_stadium_aerialview.JPG",
+          "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/London_Selhurst_Park_crystal_palace_stadium_aerialview.JPG/960px-London_Selhurst_Park_crystal_palace_stadium_aerialview.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/4/47/London_Selhurst_Park_crystal_palace_stadium_aerialview.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "CC BY-SA 3.0 de",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+          "author": "Arne Müseler",
+          "desc": "Selhurst Park, London, England, United Kingdom",
+          "date": "2023-09-09",
+          "restrictions": "",
+          "size": 15185579,
+          "mime": "image/jpeg",
+          "width": 4497,
+          "height": 3368,
+          "file": "palace-1.jpg"
+        },
+        {
+          "title": "File:London - Selhurst Park (stadium of Crystal Palace FC) - team shop - panoramio.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:London_-_Selhurst_Park_(stadium_of_Crystal_Palace_FC)_-_team_shop_-_panoramio.jpg",
+          "download": "https://upload.wikimedia.org/wikipedia/commons/2/2b/London_-_Selhurst_Park_%28stadium_of_Crystal_Palace_FC%29_-_team_shop_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/2/2b/London_-_Selhurst_Park_%28stadium_of_Crystal_Palace_FC%29_-_team_shop_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "jeffwarder",
+          "desc": "London - Selhurst Park (stadium of Crystal Palace FC) - team shop",
+          "date": "Taken on 1 January 2008",
+          "restrictions": "",
+          "size": 121198,
+          "mime": "image/jpeg",
+          "width": 896,
+          "height": 672,
+          "file": "palace-2.jpg"
+        },
+        {
+          "title": "File:London - Selhurst Park (stadium of Crystal Palace FC) - Holmesdale Stand - panoramio - jeffwarder.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:London_-_Selhurst_Park_(stadium_of_Crystal_Palace_FC)_-_Holmesdale_Stand_-_panoramio_-_jeffwarder.jpg",
+          "download": "https://upload.wikimedia.org/wikipedia/commons/1/19/London_-_Selhurst_Park_%28stadium_of_Crystal_Palace_FC%29_-_Holmesdale_Stand_-_panoramio_-_jeffwarder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/1/19/London_-_Selhurst_Park_%28stadium_of_Crystal_Palace_FC%29_-_Holmesdale_Stand_-_panoramio_-_jeffwarder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "jeffwarder",
+          "desc": "London - Selhurst Park (stadium of Crystal Palace FC) - Holmesdale Stand",
+          "date": "Taken on 1 January 2008",
+          "restrictions": "",
+          "size": 237757,
+          "mime": "image/jpeg",
+          "width": 896,
+          "height": 672,
+          "file": "palace-3.jpg"
+        },
+        {
+          "file": "palace-player-6.jpg",
+          "title": "File:Mathias Jensen, Keane Lewis-Potter and David Brooks 27122025 (1).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Mathias_Jensen%2C_Keane_Lewis-Potter_and_David_Brooks_27122025_%281%29.jpg",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Timmy96",
+          "date": "27.12.2025",
+          "desc": "David Brooks • Brentford–Bournemouth",
+          "changes": "Resized for factual editorial news; photo not from tonight’s match."
+        }
+      ],
+      "fulham": [
+        {
+          "file": "fulham-verified.jpg",
+          "title": "File:Craven Cottage, Fulham FC Stadium - panoramio.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Craven_Cottage%2C_Fulham_FC_Stadium_-_panoramio.jpg",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "author": "Heikki Immonen",
+          "date": "2011",
+          "desc": "Craven Cottage",
+          "changes": "Resized; archival venue photo; not this match."
+        },
+        {
+          "file": "fulham-player-4.jpg",
+          "title": "File:Calvin Bassey 07112026 (1).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Calvin_Bassey_07112026_%281%29.jpg",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Timmy96",
+          "date": "07.11.2026",
+          "desc": "Calvin Bassey",
+          "changes": "Resized for factual editorial news; photo not from tonight’s match."
+        }
+      ],
+      "united": [
+        {
+          "file": "old-trafford.jpg",
+          "title": "File:Old Trafford stadium - panoramio.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Old_Trafford_stadium_-_panoramio.jpg",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "author": "Alexander Kachkaev",
+          "date": "2011",
+          "desc": "Old Trafford stadium - panoramio.jpg",
+          "changes": "Resized; archival venue photo; not today’s game."
+        },
+        {
+          "file": "united-player-2.jpg",
+          "title": "File:Amir Murillo Marcus Rashford England v Panama 27 June 26-079.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Amir_Murillo_Marcus_Rashford_England_v_Panama_27_June_26-079.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "author": "Bryan Berlin / WikiPortraits",
+          "date": "27.06.2026",
+          "desc": "Marcus Rashford • İngiltere–Panama",
+          "changes": "Resized for factual editorial news; photo not from tonight’s match."
+        },
+        {
+          "file": "united-player-3.jpg",
+          "title": "File:Josip Stanisic Bruno Fernandes Croatia v Portugal 2 July 2026-145.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Josip_Stanisic_Bruno_Fernandes_Croatia_v_Portugal_2_July_2026-145.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "author": "Bryan Berlin / WikiPortraits",
+          "date": "02.07.2026",
+          "desc": "Bruno Fernandes • Hırvatistan–Portekiz",
+          "changes": "Resized for factual editorial news; photo not from tonight’s match."
+        }
+      ],
+      "newcastle": [
+        {
+          "file": "newcastle-verified.jpg",
+          "title": "File:St James Park Newcastle viewed from downriver.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:St_James_Park_Newcastle_viewed_from_downriver.jpg",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "author": "Peter McDermott",
+          "date": "2008",
+          "desc": "St James’ Park",
+          "changes": "Resized; archival venue photo; not this match."
+        },
+        {
+          "file": "newcastle-player-0.jpg",
+          "title": "File:Harvey Barnes 07112026 (1).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Harvey_Barnes_07112026_%281%29.jpg",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Timmy96",
+          "date": "07.11.2026",
+          "desc": "Harvey Barnes",
+          "changes": "Resized for factual editorial news; photo not from tonight’s match."
+        },
+        {
+          "file": "newcastle-player-1.jpg",
+          "title": "File:Harvey Barnes 07112026 (3).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Harvey_Barnes_07112026_%283%29.jpg",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Timmy96",
+          "date": "07.11.2026",
+          "desc": "Harvey Barnes",
+          "changes": "Resized for factual editorial news; photo not from tonight’s match."
+        }
+      ],
+      "villa": [
+        {
+          "title": "File:Birmingham aston villa park stadium.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Birmingham_aston_villa_park_stadium.jpg",
+          "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Birmingham_aston_villa_park_stadium.jpg/960px-Birmingham_aston_villa_park_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Birmingham_aston_villa_park_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "CC BY-SA 3.0 de",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+          "author": "Arne Müseler",
+          "desc": "Villa Park, Birmingham, England, United Kingdom (aerial view, 2023)",
+          "date": "2023-08-02",
+          "restrictions": "",
+          "size": 16214913,
+          "mime": "image/jpeg",
+          "width": 4631,
+          "height": 3468,
+          "file": "villa-1.jpg"
+        },
+        {
+          "title": "File:Villa Park from Witton Station - sign - Witton for Villa Park - Aston Villa Football Club - North Stand (7951596006).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Villa_Park_from_Witton_Station_-_sign_-_Witton_for_Villa_Park_-_Aston_Villa_Football_Club_-_North_Stand_(7951596006).jpg",
+          "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Villa_Park_from_Witton_Station_-_sign_-_Witton_for_Villa_Park_-_Aston_Villa_Football_Club_-_North_Stand_%287951596006%29.jpg/960px-Villa_Park_from_Witton_Station_-_sign_-_Witton_for_Villa_Park_-_Aston_Villa_Football_Club_-_North_Stand_%287951596006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Villa_Park_from_Witton_Station_-_sign_-_Witton_for_Villa_Park_-_Aston_Villa_Football_Club_-_North_Stand_%287951596006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "author": "Elliott Brown from Birmingham, United Kingdom",
+          "desc": "This is Witton Station, the closest train station to Villa Park, home of Aston Villa FC (Aston Station is further away from the stadium).\nThe station first opened in 1837. The current shelters date to the 1950s.\nSign - Witton for Villa Park - Aston Villa Football Club\nViews of Villa Park from Witton Station. Earlier I returned to get new shots of t",
+          "date": "2012-09-07 11:40",
+          "restrictions": "",
+          "size": 3296170,
+          "mime": "image/jpeg",
+          "width": 4288,
+          "height": 3216,
+          "file": "villa-2.jpg"
+        },
+        {
+          "title": "File:Villa Park from Witton Station - sign - Witton for Villa Park - Aston Villa Football Club - Doug Ellis Stand (7951602602).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Villa_Park_from_Witton_Station_-_sign_-_Witton_for_Villa_Park_-_Aston_Villa_Football_Club_-_Doug_Ellis_Stand_(7951602602).jpg",
+          "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Villa_Park_from_Witton_Station_-_sign_-_Witton_for_Villa_Park_-_Aston_Villa_Football_Club_-_Doug_Ellis_Stand_%287951602602%29.jpg/960px-Villa_Park_from_Witton_Station_-_sign_-_Witton_for_Villa_Park_-_Aston_Villa_Football_Club_-_Doug_Ellis_Stand_%287951602602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Villa_Park_from_Witton_Station_-_sign_-_Witton_for_Villa_Park_-_Aston_Villa_Football_Club_-_Doug_Ellis_Stand_%287951602602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "author": "Elliott Brown from Birmingham, United Kingdom",
+          "desc": "This is Witton Station, the closest train station to Villa Park, home of Aston Villa FC (Aston Station is further away from the stadium).\nThe station first opened in 1837. The current shelters date to the 1950s.\nSign - Witton for Villa Park - Aston Villa Football Club\nViews of Villa Park from Witton Station. Earlier I returned to get new shots of t",
+          "date": "2012-09-07 11:40",
+          "restrictions": "",
+          "size": 3827500,
+          "mime": "image/jpeg",
+          "width": 4288,
+          "height": 3216,
+          "file": "villa-3.jpg"
+        },
+        {
+          "file": "villa-park.jpg",
+          "title": "File:Villa Park.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Villa_Park.jpg",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "author": "Ian Wilson",
+          "date": "2008",
+          "desc": "Villa Park.jpg",
+          "changes": "Resized; archival venue photo; not today’s game."
+        },
+        {
+          "file": "villa-player-7.jpg",
+          "title": "File:Pau Torres April 2026 (cropped).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Pau_Torres_April_2026_%28cropped%29.jpg",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "MintyGel",
+          "date": "16.04.2026",
+          "desc": "Pau Torres",
+          "changes": "Resized for factual editorial news; photo not from tonight’s match."
+        }
+      ],
+      "ipswich": [
+        {
+          "file": "ipswich-verified.jpg",
+          "title": "File:2002-07-16 Portman Road.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:2002-07-16_Portman_Road.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "author": "Ian Hunneybell",
+          "date": "2007",
+          "desc": "Portman Road",
+          "changes": "Resized; archival venue photo; not this match."
+        },
+        {
+          "file": "ipswich-player-8.jpg",
+          "title": "File:Moisés Caicedo 20042025 (1).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Mois%C3%A9s_Caicedo_20042025_%281%29.jpg",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "Timmy96",
+          "date": "20.04.2025",
+          "desc": "Moisés Caicedo",
+          "changes": "Resized for factual editorial news; photo not from tonight’s match."
+        }
+      ],
+      "scotland": [
+        {
+          "file": "scotland-verified.jpg",
+          "title": "File:Ibrox Stadium - geograph.org.uk - 2354509.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Ibrox_Stadium_-_geograph.org.uk_-_2354509.jpg",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "author": "Jim Smillie",
+          "date": "2011",
+          "desc": "Ibrox",
+          "changes": "Resized; archival venue photo; not this match."
+        }
+      ],
+      "celtic": []
+    },
+    "archive_video": {
+      "file": "manutd-2011.webm",
+      "title": "Manchester United Practice Session at Red Bull Arena",
+      "date": "2011-07-26",
+      "author": "cbetancourt",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Manchester_United_Practice_Session_at_Red_Bull_Arena.webm",
+      "original_source": "https://www.youtube.com/watch?v=Wx9a7xERMrc",
+      "modification": "14-second opening source excerpt, no audio, encoded VP9; programme uses 1s–13s, resized, on-screen title and CC credit; illustrative archive training, not the diagram's actual application.",
+      "sha256": "36cc3180924ffbbb5cacb45b58a630bf0a940e76e28e19b6bdf61da0a8b6102e",
+      "size": 3798153
+    },
+    "editorial": "Each photo has archival date and legal credit on screen; no actual current goals or copyrighted sports telecast, no music. Photo adaptations retain original CC license, no implied endorsement. Original AI synthetic anchor and charts. Scores as-of 00.12. No claims of full time.",
+    "shots": [
+      {
+        "name": "01-update",
+        "frames": 704,
+        "shots": [
+          {
+            "file": "01-update-intro.mp4",
+            "frames": 105
+          },
+          {
+            "file": "01-update-00-photo.mp4",
+            "frames": 117
+          },
+          {
+            "file": "01-update-01-photo.mp4",
+            "frames": 117
+          },
+          {
+            "file": "01-update-02-photo.mp4",
+            "frames": 117
+          },
+          {
+            "file": "01-update-03-timeline.mp4",
+            "frames": 158
+          },
+          {
+            "file": "01-update-return.mp4",
+            "frames": 90
+          }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "sha256": "c3394f129125fde8630312c5ccd94d94d080d332da20bf025c706dcbed6a483a",
+    "bytes": 7726860,
+    "frames": 7949,
+    "durationSeconds": 264.966667,
+    "video": "H264 1280x720 30fps",
+    "audio": "AAC stereo 48kHz",
+    "lufs": -16.1,
+    "truePeakDbfs": -2.5,
+    "decode": "PASS",
+    "visual": "Contact sheet checked; real stadium and player archive photos, no rebroadcast of current match footage.",
+    "latestSnapshot": "2026-12-31T00:12:00+03:00"
+  }
+}
