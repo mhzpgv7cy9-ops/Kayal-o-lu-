@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T08:08:39.809Z",
+  "updatedAt": "2026-12-30T09:03:02.775Z",
   "items": [
     {
       "id": "db9d2bad382b528c27ada519521332492426d1400c58a0af4361cdd2e06fce8c",
@@ -574,6 +574,20 @@
       "license": "Club-owned",
       "notes": "Özgün Türkçe spiker metni ve grafikler. Kaynaklar resmi. Kulüp TV markası korunur. Haber metni: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/1060a59656b5367e5ddad6c723ba10d522588321/staging/news-20261230-1100-script.txt",
       "publishedAt": "2026-12-30T08:08:39.809Z"
+    },
+    {
+      "id": "7c8dfbbbd279cd8d691adf2d61e6755f31da335ba8c8f358fc459e4b4d84e442",
+      "title": "12.00 • Öğle Spor Gündemi",
+      "type": "programme",
+      "date": "2026-12-30",
+      "durationSeconds": 104,
+      "bytes": 9782956,
+      "sha256": "7c8dfbbbd279cd8d691adf2d61e6755f31da335ba8c8f358fc459e4b4d84e442",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c509eec13a2998fc5ed0be9a16ed12918fae73ac/staging/news-20261230-1200.mp4",
+      "source": "https://www.tff.org/Default.aspx?macId=318286&pageID=29; https://www.tff.org/Default.aspx?macId=318296&pageID=29; https://tmtf.gov.tr/haberler/gencler-milli-takim-secme-turkiye-sampiyonasi-sona-erdi; https://www.premierleague.com/en/news/4782776/liverpool-ticket-details; https://www.nhl.com/news/topic/winter-classic/winter-classic-blog-utah-mammoth-mackenzie-weegar-december-29-2026",
+      "license": "Club-owned",
+      "notes": "Özgün Türkçe spiker metni ve grafikler. Kaynaklar resmi. Kulüp TV markası korunur. Haber metni: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c509eec13a2998fc5ed0be9a16ed12918fae73ac/staging/news-20261230-1200-script.txt",
+      "publishedAt": "2026-12-30T09:03:02.775Z"
     }
   ]
 }

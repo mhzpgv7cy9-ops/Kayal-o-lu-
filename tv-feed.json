@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "edition": "2026-12-30T11:00:00+03:00",
+  "edition": "2026-12-30T12:00:00+03:00",
   "status": "verified",
   "headlines": [
     {
       "category": "MANİSA",
-      "title": "Anadolu45, Kadınlar 3. Ligi katılımcıları arasında",
-      "body": "TFF'nin 25 Aralık'ta duyurduğu 70 takımlı bölgesel Kadınlar 3. Ligi listesinde Manisa temsilcisi Anadolu45 SK yer alıyor.",
-      "source": "TFF • 25 Aralık katılımcı listesi",
-      "url": "https://www.tff.org/default.aspx?2147pg=1&ftxtID=52257&pageID=341"
+      "title": "Manisa FK, ikinci yarıya Boluspor maçıyla girecek",
+      "body": "TFF maç kaydında Manisa FK–Boluspor için 10 Ocak 2027, saat 19.00 ve Manisa 19 Mayıs Stadı bilgileri yer alıyor. 21. hafta rakibi Vanspor.",
+      "source": "TFF • 20. ve 21. hafta fikstürü",
+      "url": "https://www.tff.org/Default.aspx?macId=318286&pageID=29"
     },
     {
       "category": "TÜRKİYE",
-      "title": "Uludağ, kar voleybolu turnuvasına hazırlanıyor",
-      "body": "TVF duyurusuna göre 18–21 Mart 2027'de düzenlenecek Uludağ Kupası'nda kadınlar ve erkeklerde 16'şar takım ana tabloda yer alacak. Kayıtlar 3 Mart'ta kapanıyor.",
-      "source": "TVF • 28 Aralık",
-      "url": "https://tvf.org.tr/icerik/kar-voleybolu-heyecani-2027de-uludagda-devam-ediyor"
+      "title": "Genç masa tenisçilerinin milli takım seçmeleri tamamlandı",
+      "body": "TMTF'nin 28 Aralık raporuna göre Ankara'da 25–27 Aralık'ta yapılan seçmelerde tek erkeklerde Görkem Öçal, tek kadınlarda Büşra Demir birinci oldu.",
+      "source": "TMTF • 28 Aralık şampiyona sonuçları",
+      "url": "https://tmtf.gov.tr/haberler/gencler-milli-takim-secme-turkiye-sampiyonasi-sona-erdi"
     },
     {
       "category": "DÜNYA",
-      "title": "Buz hokeyi: Vegas, Chicago karşısında 5–2 galip",
-      "body": "Vegas Golden Knights, 29 Aralık'ta Chicago Blackhawks'ı 5–2 yendi. Kulübün 30 Aralık raporuna göre Jonas Rondbjerg iki gol atarken Adin Hill 28 kurtarış yaptı.",
-      "source": "NHL / Vegas • 30 Aralık",
-      "url": "https://www.nhl.com/goldenknights/news/topic/game-recaps/shorthanded-goals-give-vegas-victory-in-chicago"
+      "title": "Premier Lig'de Aston Villa, Liverpool'u ağırlıyor",
+      "body": "Aston Villa–Liverpool karşılaşması bu akşam Villa Park'ta İngiltere saatiyle 20.15, Türkiye saatiyle 23.15'te başlayacak.",
+      "source": "Premier League • 30 Aralık fikstürü",
+      "url": "https://www.premierleague.com/en/news/4782776/liverpool-ticket-details"
     },
     {
       "category": "DÜNYA",
-      "title": "Atletizmde yılın son salon yarışmaları",
-      "body": "World Athletics takviminde 30 Aralık'ta New York, Toronto, Osijek ve Zagreb'de atletizm organizasyonları kayıtlı. Bunlar sonuç değil, planlanan müsabakalar.",
-      "source": "World Athletics • 30 Aralık takvimi",
-      "url": "https://www.worldathletics.org/en/competitions/calendar-results?offset=2000"
+      "title": "Buz hokeyinde Utah, Winter Classic'e galibiyetle gidiyor",
+      "body": "NHL'nin 30 Aralık yayınına göre Utah Mammoth, New Jersey Devils'i 5–2 geçti. 31 Aralık'ta Rice-Eccles Stadı'ndaki açık hava Winter Classic maçında Colorado ile karşılaşacak.",
+      "source": "NHL • 30 Aralık",
+      "url": "https://www.nhl.com/news/topic/winter-classic/winter-classic-blog-utah-mammoth-mackenzie-weegar-december-29-2026"
     }
   ],
   "documentary": {
@@ -47,19 +47,19 @@
     "notes": "1902 tarihli özgün sessiz kamu malı belgeselin ikinci ve son 208,8 saniyesi, özgün görüntü oranı ve kaynak atfı korunarak 480p30 yayın formatına düzenlendi. Yalnızca yeni yerel Türkçe yapay zekâ anlatımı eklendi. Kaynak ses akışı yok, müzik yok. Samuel Symington Jones zaman bilgisi Commons kaynak açıklamasından; Bölüm 1 ile aynı filmin bütününü tamamlar."
   },
   "programme": {
-    "title": "11.00 • Spor Gündemi",
-    "seconds": 101,
-    "sha256": "3d2d35e59a2e4b42a5e9f954cdd58922023fba9a67ba84fda3c7e0a2b9ca5bf8",
+    "title": "12.00 • Öğle Spor Gündemi",
+    "seconds": 104,
+    "sha256": "7c8dfbbbd279cd8d691adf2d61e6755f31da335ba8c8f358fc459e4b4d84e442",
     "license": "CC0-1.0",
     "creator": "Kayalıoğluspor TV",
     "sources": [
-      "https://www.tff.org/default.aspx?2147pg=1&ftxtID=52257&pageID=341",
-      "https://www.tff.org/Resources/TFF/Auto/6e0abb4d31b4408b802cf35b63740c8b.pdf",
-      "https://tvf.org.tr/icerik/kar-voleybolu-heyecani-2027de-uludagda-devam-ediyor",
-      "https://www.nhl.com/goldenknights/news/topic/game-recaps/shorthanded-goals-give-vegas-victory-in-chicago",
-      "https://www.worldathletics.org/en/competitions/calendar-results?offset=2000"
+      "https://www.tff.org/Default.aspx?macId=318286&pageID=29",
+      "https://www.tff.org/Default.aspx?macId=318296&pageID=29",
+      "https://tmtf.gov.tr/haberler/gencler-milli-takim-secme-turkiye-sampiyonasi-sona-erdi",
+      "https://www.premierleague.com/en/news/4782776/liverpool-ticket-details",
+      "https://www.nhl.com/news/topic/winter-classic/winter-classic-blog-utah-mammoth-mackenzie-weegar-december-29-2026"
     ],
-    "notes": "Dört doğrulanmış yeni haber için özgün tam Türkçe spiker metinleri, spor branşlarına özel özgün bilgi grafikleri ve Apache-2.0 EMA Lightning ile yerel sentetik ses. Üçüncü taraf görüntü/müzik yok. CC0 teknik uyum işareti, kulüp markasına yeni lisans verilmez."
+    "notes": "Dört yeni doğrulanmış haber, özgün tam Türkçe spiker metni ve spor branşlarına uygun özgün bilgi grafikleri. Yerel EMA Lightning Apache-2.0 yapay ses, üçüncü taraf görüntü veya müzik yok. CC0 teknik uyum alanı; kulüp markasına yeni lisans verilmez."
   },
   "feature": {
     "title": "Chamonix 1924 Kış Olimpiyatları (1925)",
