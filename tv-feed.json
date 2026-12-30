@@ -1,42 +1,35 @@
 {
   "version": 1,
-  "edition": "2026-12-30T06:00:00+03:00",
+  "edition": "2026-12-30T07:00:00+03:00",
   "status": "verified",
   "headlines": [
     {
       "category": "MANİSA",
-      "title": "Altyapı futbolunda Manisa'nın 30 Aralık programı",
-      "body": "ASKF'nin 25 Aralık bülteninde bugün Soma Spor–İshakçelebi Belediyesi U17 maçı saat 15.00'te Atatürk'te, Manisa 2014–Gölmarmara U14 maçı aynı saatte Kovalık'ta yer alıyor.",
+      "title": "Manisa U17 futbolunda bugün üç maç",
+      "body": "ASKF'nin 25 Aralık tarihli bültenine göre saat 15.00'te Genç Çıkrıkçı–Ahmetli Belediyesi, Salihli Anka–Salihli Ayyıldız ve Manisa Başakşehir–Şehitler Okulu maçları programda.",
+      "source": "Manisa ASKF • 25 Aralık bülteni",
+      "url": "https://manisaaskf.com.tr/haftalik-bultenler/18hafta-bulten"
+    },
+    {
+      "category": "MANİSA",
+      "title": "U14 play-off maçları bugün devam ediyor",
+      "body": "ASKF takviminde saat 14.00'te Mavitaş FK–Kasaba Spor Çobanisa'da; saat 15.00'te Salihli Belediyesi–A. Kavaklıdere Gölmarmara'da yer alıyor. Bunlar ilan edilen fikstür.",
       "source": "Manisa ASKF • 25 Aralık bülteni",
       "url": "https://manisaaskf.com.tr/haftalik-bultenler/18hafta-bulten"
     },
     {
       "category": "TÜRKİYE",
-      "title": "U19 Gelişim Ligi'nde 16. hafta bugün devam ediyor",
-      "body": "TFF'nin 30 Aralık fikstüründe Sakaryaspor–Fatih Karagümrük ve İstanbulspor–Esenler Erokspor karşılaşmaları saat 14.00'te oynanacak maçlar arasında bulunuyor.",
-      "source": "TFF • 30 Aralık fikstürü",
-      "url": "https://www.tff.org/Default.aspx?hafta=16&pageId=1751"
-    },
-    {
-      "category": "DÜNYA",
-      "title": "Premier Lig'de haftanın oyuncusu João Pedro",
-      "body": "Premier Lig'in 29 Aralık açıklamasına göre Chelsea'nin Coventry karşısındaki üç bir galibiyetinde üç gol atan João Pedro, taraftar oylamasında yüzde 59 oyla seçildi.",
-      "source": "Premier League • 29 Aralık",
-      "url": "https://www.premierleague.com/en/news/4809446"
-    },
-    {
-      "category": "TÜRKİYE",
-      "title": "Veteran voleybol turnuvasının ikinci ayağı Bursa'da",
-      "body": "TVF, 29 Aralık duyurusunda turnuvanın ikinci bölümünün 29–31 Ocak 2027'de Bursa Atıcılar Spor Kompleksi'nde, son başvuru tarihinin ise 15 Ocak olduğunu açıkladı.",
+      "title": "Voleybol okulları için başvuru süresi uzatıldı",
+      "body": "Türkiye Voleybol Federasyonu 29 Aralık'ta voleybol okullarının yeterlilik sertifikası için başvuru son tarihinin 31 Mart 2027'ye uzatıldığını duyurdu.",
       "source": "TVF • 29 Aralık",
-      "url": "https://tvf.org.tr/icerik/veteranlar-turnuvasi-hakkinda-duyuru1"
+      "url": "https://tvf.org.tr/icerik/voleybol-okullari-denetim-ve-yeterlilik-sertifikasi-zorunlulugu-hakkinda-duyuru-1"
     },
     {
       "category": "DÜNYA",
-      "title": "NBA All-Star ilk taraftar oyları açıklandı",
-      "body": "Indiana Pacers'ın 29 Aralık açıklamasına göre Tyrese Haliburton ve Pascal Siakam, Doğu Konferansı'nda ilk 20'ye girdi. Oylama 19 Ocak'a kadar sürecek.",
-      "source": "Indiana Pacers • 29 Aralık",
-      "url": "https://www.nba.com/pacers/news/haliburton-siakam-both-top-20-in-east-in-first-fan-returns-for-2027-all-star-voting"
+      "title": "NBA'de Boston, Cleveland karşısında serisini uzattı",
+      "body": "NBA'nin 28 Aralık maç kaydına göre Boston Celtics, Cleveland Cavaliers'ı 134-120 yenerek art arda 12. galibiyetini aldı. Payton Pritchard 28 sayı kaydetti.",
+      "source": "NBA • 28 Aralık maç kaydı",
+      "url": "https://www.nba.com/game/0022600459-cavaliers-vs-celtics-boston-ma-12-28-2026?watch="
     }
   ],
   "documentary": {
@@ -56,19 +49,17 @@
     "notes": "2026 Uganda amatör futbolundan iki CC0 özgün çekim. Türkçe bağlam ve kaynak kredileri eklendi; özgün ortam sesinin arka plan müziği içerip içermediği kulakla teyit edilemediğinden ses çıkarıldı. Yerel olarak sıfırdan sentezlenen özgün enstrümantal TV fonu eklendi; hiçbir eser ya da müzik kaydı kullanılmadı."
   },
   "programme": {
-    "title": "06.00 • Manisa, Türkiye ve dünya spor gündemi",
-    "seconds": 58,
-    "sha256": "1816c99836f8782f237e4c62d19c989c66861de4cf891d29957c3b7f56511d9c",
+    "title": "07.00 • Manisa, Türkiye ve dünya spor gündemi",
+    "seconds": 45,
+    "sha256": "2b025fe32f91df08b3a35e565ab8a8fe31ec696016b176345acddb5f2b8274b3",
     "license": "CC0-1.0",
     "creator": "Kayalıoğluspor TV",
     "sources": [
       "https://manisaaskf.com.tr/haftalik-bultenler/18hafta-bulten",
-      "https://www.tff.org/Default.aspx?hafta=16&pageId=1751",
-      "https://www.premierleague.com/en/news/4809446",
-      "https://tvf.org.tr/icerik/veteranlar-turnuvasi-hakkinda-duyuru1",
-      "https://www.nba.com/pacers/news/haliburton-siakam-both-top-20-in-east-in-first-fan-returns-for-2027-all-star-voting"
+      "https://tvf.org.tr/icerik/voleybol-okullari-denetim-ve-yeterlilik-sertifikasi-zorunlulugu-hakkinda-duyuru-1",
+      "https://www.nba.com/game/0022600459-cavaliers-vs-celtics-boston-ma-12-28-2026?watch="
     ],
-    "notes": "Özgün bilgi grafikleri ve açık lisanslı EMA Lightning (Apache-2.0) ile çevrimdışı Türkçe yapay zekâ seslendirmesi. Üçüncü taraf video, müzik veya fotoğraf kullanılmadı; CC0 alanı uyum işaretidir, kulüp markasına yeni lisans vermez."
+    "notes": "Özgün bilgi grafikleri ve açık lisanslı EMA Lightning (Apache-2.0) ile çevrimdışı Türkçe yapay zekâ seslendirmesi. Üçüncü taraf video, müzik veya fotoğraf kullanılmadı; CC0 alanı uyum işaretidir, kulüp markasına yeni lisans vermez. Dört ayrı haber, 45,154 sn, 720p30 H.264 ve AAC 48 kHz stereo. Tam medya çözümleme kontrolü başarılı."
   },
   "feature": {
     "title": "Chamonix 1924 Kış Olimpiyatları (1925)",
