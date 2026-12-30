@@ -1,0 +1,88 @@
+{
+  "source": {
+    "key": "polo",
+    "file": "polo.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6c/European_Hardcourt_Bike_Polo_Championship_2013.webm/European_Hardcourt_Bike_Polo_Championship_2013.webm.480p.vp9.webm",
+    "sha256": "a94f71cc4716dd79760a51ef846766124b737803aa2d43ef3e80bf701aff3110",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vp9",
+          "codec_type": "video",
+          "width": 854,
+          "height": 480,
+          "r_frame_rate": "30000/1001"
+        }
+      ],
+      "format": {
+        "duration": "1287.119000",
+        "size": "173386063"
+      }
+    }
+  },
+  "chapter": {
+    "id": "02",
+    "source": "polo",
+    "start": 429,
+    "duration": 429,
+    "title": "BİSİKLETİN İKİ YÜZÜ",
+    "topic": "BİSİKLET POLOSU • TAKTİK",
+    "sub": "Kraków, Polonya • 2013 Avrupa şampiyonası, ilk final • Edisons – Call Me Daddy",
+    "credit": "Video: Szymon Furmaniak • CC BY 3.0 • creativecommons.org/licenses/by/3.0/ • Bölümlere ayrıldı; anlatım ve grafik eklendi.",
+    "rightsUrl": "https://commons.wikimedia.org/wiki/File:European_Hardcourt_Bike_Polo_Championship_2013.webm",
+    "factSources": [
+      "https://www.nahardcourt.com/rules/",
+      "https://www.poloham.org/about"
+    ],
+    "cues": [
+      [
+        2,
+        "Krakov'daki bisiklet polosu finalinin ikinci bölümündeyiz. Oyunda ilk bakışta karmaşık görünen hareketlerin arkasında, diğer takım sporlarına benzeyen sade bir taktik yapı var. Topu kontrol etmek, pas seçeneği yaratmak, rakibin önünü kapatmak ve gol fırsatı bulmak."
+      ],
+      [
+        49,
+        "Üçe üç oyunun en önemli özelliklerinden biri, her oyuncunun çok yönlü olmasını gerektirmesi. Futbolun aksine, sürekli benzer bir görevde kalmak yerine oyuncular hücum ve savunma rollerini sık sık değiştiriyor. Takım arkadaşları arasındaki uyum, oyunun hızını doğrudan etkiliyor."
+      ],
+      [
+        100,
+        "Pas verirken bisikletin yönü ve topun konumu birlikte önem taşır. Sopayla topa uygun açıdan dokunmak için oyuncunun kendisini doğru yerleştirmesi gerekir. Rakip baskısı altında bunu yapmak daha zordur. Bu yüzden basit görünen bir pas, bisiklet sürme ve top hakimiyetini birleştiren bir beceriye dönüşüyor."
+      ],
+      [
+        153,
+        "Bu oyunda küçük alanlarda yapılan savunma, futbolun dar alan oyunlarıyla kıyaslanabilir. Topu taşıyan oyuncunun önü kapatıldığında, takım arkadaşının pas istasyonu olması veya diğer tarafta boş bir bölgeye hareket etmesi gerekir. Aynı temel düşünce, farklı bir spor dalında karşımıza çıkıyor."
+      ],
+      [
+        204,
+        "Sert zeminde oynanan oyunlarda bariyerler de alanın bir parçası. Futboldaki taç çizgisinin aksine, topun bir kenara ulaşması her zaman oyunun durduğu anlamına gelmez. Oyuncular topu tekrar kontrol etmeye çalışırken konumlarını ve hızlarını dikkatle ayarlar."
+      ],
+      [
+        253,
+        "Bisiklet polosunun özgün yapısı, oyuncuların bir arada hareket etme alışkanlığını geliştirir. Bir hücumda topa sahip olmayan sporcuların görevi, takım arkadaşına seçenek sunmak ve rakibin savunma düzenini bozacak boşluklar yaratmaktır. Oyun yalnızca topa sahip oyuncunun hareketlerinden oluşmaz."
+      ],
+      [
+        303,
+        "Kale önündeki mücadelelerde zamanlama önem kazanıyor. Savunma yapan takım, topun yaklaşabileceği yönleri takip etmeye çalışır. Hücum eden takım ise rakibin savunma düzeninde bir boşluk arar. Bu noktada hız kadar sabır ve topun kontrolü de fark yaratır."
+      ],
+      [
+        352,
+        "Bisiklet polosu, küçük bir saha ve sınırlı sayıda oyuncuyla ortaya çıkan yoğun bir takım mücadelesi. Bir sonraki bölümde finalin son kısmını izlerken, bu sporun topluluk ve organizasyon tarafını da ele alacağız."
+      ],
+      [
+        402,
+        "Oyunun temelini anlamak için yalnızca topun gittiği yöne değil, diğer oyuncuların nerede konumlandığına da dikkat edelim."
+      ]
+    ]
+  },
+  "priorEditionSha256": "d8eec577fabf133d61e6802b1de5adc6e60f5f007af3dc8aa115b5de5c3c3625",
+  "license": "CC BY 3.0 Unported",
+  "sourceRightsURL": "https://commons.wikimedia.org/wiki/File:European_Hardcourt_Bike_Polo_Championship_2013.webm",
+  "changes": "All added programme graphics, logo, title, bottom banner removed; original footage shown without text. Native aspect ratio preserved, track 4:3 fully visible with same-scene blurred side-fill; no artificial stretch. Original-source title cards were not present in inspected intervals. Original Turkish narration and original procedural background retained from previous approved edition; separate 4-second CC BY citation card appended, no narration cut.",
+  "attributionCard": "polo-card.png",
+  "creditDuration": 4,
+  "footageDuration": 428.96666666666664,
+  "totalDuration": 432.96666666666664,
+  "oldAudioSHA256": "d8eec577fabf133d61e6802b1de5adc6e60f5f007af3dc8aa115b5de5c3c3625",
+  "finalSHA256": "59d428a7f32c6d1c921e924b48589c1df22c0723fb196608ee5f7d85a07e4d7a"
+}
