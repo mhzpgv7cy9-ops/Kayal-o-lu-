@@ -1,0 +1,58 @@
+{
+  "programme": "Çizginin Canlanışı | 2/3: Çizgi Hareket Kazanıyor",
+  "source": {
+    "stem": "blackton",
+    "filename": "Humorous_Phases_of_Funny_Faces.ogv",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Humorous_Phases_of_Funny_Faces.ogv",
+    "page": "https://commons.wikimedia.org/wiki/File:Humorous_Phases_of_Funny_Faces.ogv",
+    "sha256": "2da6879046844fe385d2d4d5b2d7590905a9122c2fa16ed89d94e02bd7c384b0",
+    "bytes": 19887591,
+    "sourceDuration": 183.116267,
+    "format": "Original archived video-only Theora; no audio or music downloaded.",
+    "rights": "Public-domain original film; credited author died in 1938, 1941 or 1934 respectively; source publication dates 1902, 1906 and 1914. Commons file identifies public-domain rights. For Gertie this source is the 1914 film in a silent archived print; Commons current file is expressly video-only.",
+    "facts": [
+      "https://www.loc.gov/item/00694006/",
+      "https://www.loc.gov/loc/lcib/9906/animate.html",
+      "https://www.loc.gov/exhibits/cartoonamerica/cartoon-zip.html",
+      "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/"
+    ]
+  },
+  "rights": "Public-domain original film; credited author died in 1938, 1941 or 1934 respectively; source publication dates 1902, 1906 and 1914. Commons file identifies public-domain rights. For Gertie this source is the 1914 film in a silent archived print; Commons current file is expressly video-only.",
+  "facts": [
+    "https://www.loc.gov/item/00694006/",
+    "https://www.loc.gov/loc/lcib/9906/animate.html",
+    "https://www.loc.gov/exhibits/cartoonamerica/cartoon-zip.html",
+    "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/"
+  ],
+  "sourceRangeSeconds": [
+    0,
+    183
+  ],
+  "edits": "Clean archive footage only, removed all added titles/borders/logo and all visually verified full-frame source intertitle cards. Replaced card frames only with nearby actual frame or recorded motion from same source, gentle 6-frame crossfade; no events fabricated. Intact original 4:3 center with low contrast blurred fill from same image, no distortion. Original source-embedded scene labels retained. Exact existing Turkish narration and original ambience AAC packets copied without re-encoding; outside TV graphics untouched.",
+  "cardReview": {
+    "stem": "blackton",
+    "duration": 183,
+    "review": "Whole original source 1fps/2-second contact sheets and 0.1s boundary visual inspection. Opening title animation/publisher card through 23.2s; original scene at 23.3s. The End appears from 181.5s; conservative frame buffers. No mid-film text card.",
+    "cards": [
+      {
+        "a": 0,
+        "b": 702,
+        "mode": "motion",
+        "sourceA": 705,
+        "sourceB": 1407,
+        "reason": "Opening source publication title and chalk title animation removed; exact adjacent real drawing sequence fills same duration."
+      },
+      {
+        "a": 5442,
+        "b": 5490,
+        "mode": "hold",
+        "sourceFrame": 5440,
+        "reason": "Original The End card removed; hold last preceding actual image of artist erasing the board."
+      }
+    ]
+  },
+  "audioRights": "Original Turkish EMA female synthetic narration, original locally composed ambient bed. No third-party music.",
+  "audioPacketSHA256": "SHA256=a86fbc9c88d7cd6cd6564b4c8f206d08212555fcec710e009fe6e0ff4aca3e58",
+  "fullDecodePassed": true,
+  "programmeLedger": "Kultur-Sanat-31-Aralik-Senaryo-Kaynak.json"
+}
