@@ -40,20 +40,18 @@
     }
   ],
   "documentary": {
-    "title": "Dünyadan futbol: Uganda • Devre arası ve serbest vuruş",
-    "seconds": 45,
-    "sha256": "86736afdb6c29815eda5c27daaac54a61875cb018d5a50904ae58ab3830fea0f",
+    "title": "Manisa amatör futbolu • Puan durumu, skorlar ve fikstür",
+    "seconds": 70,
+    "sha256": "d939cb0ab97ccadd5b685c646ab4d8ecac5b04479243ca0f84acf704efde1b82",
     "license": "CC0-1.0",
-    "creator": "Samson Ssemakadde / Wikimedia Commons",
+    "creator": "Kayalıoğluspor TV",
     "sources": [
-      "https://commons.wikimedia.org/wiki/File:Buluuli_team.webm",
-      "https://commons.wikimedia.org/wiki/File:Buddu_Player_taking_a_free_kick_against_Buluuli.webm"
+      "https://manisaaskf.com.tr/puan-durumlari?group=0&league=4&season=1",
+      "https://manisaaskf.com.tr/puan-durumlari?group=0&league=5&season=1",
+      "https://manisaaskf.com.tr/haftalik-bultenler/18hafta-bulten",
+      "https://github.com/mhzpgv7cy9-ops/Kayal-o-lu-/blob/main/public/cast-league-snapshot.js"
     ],
-    "sourceSha256": [
-      "7691907414000d7c64865634d99fbc9412fa16d15dcfea548bd0e6a9facbb806",
-      "973371890a7024c4417409cbd3e02127f00a9a28738c15e44b1d500a451d9ebc"
-    ],
-    "notes": "2026 Uganda amatör futbolundan iki CC0 özgün çekim. Türkçe bağlam ve kaynak kredileri eklendi; özgün ortam sesinin arka plan müziği içerip içermediği kulakla teyit edilemediğinden ses çıkarıldı. Yerel olarak sıfırdan sentezlenen özgün enstrümantal TV fonu eklendi; hiçbir eser ya da müzik kaydı kullanılmadı."
+    "notes": "Özgün web reji tasarımı renkleri ve bölümleriyle 10'ar saniyede dönen yedi önceden hazırlanmış ekran. 9 grup puan durumu, ASKF uygulama kaydındaki Akhisar/Merkez B/Salihli skorları, Akhisar 11. hafta planlı fikstürü ve bugünkü altyapı fikstürü. Güncel tablo kaynağı 27.12.2026; fikstür bülteni 25.12.2026. Orijinal transparan kulüp logosu, sentetik Türkçe anlatım, müzik ve üçüncü taraf görüntü yok. Bu video etkileşimli reji değildir; sponsor/aktif canlı saat taklidi kullanılmadı. CC0 alanı teknik uyum işaretidir, markaya yeni lisans vermez."
   },
   "programme": {
     "title": "08.00 • Sabah Haberleri | Manisa, Türkiye ve dünya",
