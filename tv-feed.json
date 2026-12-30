@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "edition": "2026-12-30T20:43:00+03:00",
+  "edition": "2026-12-30T20:58:00+03:00",
   "status": "verified",
   "headlines": [
     {
@@ -96,13 +96,13 @@
     "notes": "Kulübün yetkili YouTube Studio hesabından resmi İndir; kullanıcı tarafından yeniden yayınlanması istendi. Orijinal görüntüler korunarak 480p30, ses filtreleme ve seviye payı."
   },
   "longProgramme": {
-    "title": "20.43 • Mahallenin Hafızası | Or Yehuda Tarım Okulu",
-    "seconds": 159,
-    "bytes": 4669577,
-    "sha256": "bc553414e11b111a5c95cfb52cb196cf1339b370fc35e593a7b4bbc1db733056",
-    "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d214f8be45aee4f0dcd8d088749cd0426831b8bd/staging/or-yehuda-20261230/programme.mp4",
-    "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d214f8be45aee4f0dcd8d088749cd0426831b8bd/staging/or-yehuda-20261230/rights.json",
-    "notes": "Kayalıoğlu’nun yerel tarihini anlatan özgün 2 dakika 39 saniyelik program. Gerçek Or Yehuda okul fotoğrafı (2017’de yüklenen, kamu malı), Ahmet Asker 2017 ve Rahmi Taşçıoğlu monografi kaynakları. Yeni doğal Münevver V4 açılış/kapanış, tek Türkçe kadın sesi; ekrandaki yıllar rakamla, seslendirme noktalama işareti isimlerinden arındırıldı; kapanış konuşması kesilmesin diye 1.1s sessiz son kare.",
+    "title": "20.58 • Kültür Sanat | Bir Kentin Hafızası: San Francisco 1906",
+    "seconds": 1271,
+    "bytes": 85021977,
+    "sha256": "772de8ca91c21c896829393a76390f83ef0d5a96d5fd9ccec19883e6b528664c",
+    "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/a4e1d2c528d6df8153d2f16a1f78c1c9864b0ca1/staging/city-20261230-2050/programme.mp4",
+    "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/a4e1d2c528d6df8153d2f16a1f78c1c9864b0ca1/staging/city-20261230-2050/rights.json",
+    "notes": "1906 San Francisco öncesi ve sonrası gerçek kamu malı arşiv filmleri (Library of Congress), 20:59 belge + doğal Münevver V4 açılışı, özgün Türkçe anlatım ve alçak sesli özgün ambiyans; toplam 21:11. Ses ve görüntü tam çözümleme, uzak SHA256 doğrulandı.",
     "presenter": "Münevver Şimşek"
   }
 }

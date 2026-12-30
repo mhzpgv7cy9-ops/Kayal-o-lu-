@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T17:42:27Z",
+  "updatedAt": "2026-12-30T17:55:20.465Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -638,6 +638,21 @@
       "creator": "Kayalıoğluspor TV; kamu malı gerçek okul fotoğrafı",
       "notes": "Kayalıoğlu’nun yerel tarihini anlatan özgün 2 dakika 39 saniyelik program. Gerçek Or Yehuda okul fotoğrafı (2017’de yüklenen, kamu malı), Ahmet Asker 2017 ve Rahmi Taşçıoğlu monografi kaynakları. Yeni doğal Münevver V4 açılış/kapanış, tek Türkçe kadın sesi; ekrandaki yıllar rakamla, seslendirme noktalama işareti isimlerinden arındırıldı; kapanış konuşması kesilmesin diye 1.1s sessiz son kare.",
       "publishedAt": "2026-12-30T17:42:27Z"
+    },
+    {
+      "id": "772de8ca91c21c896829393a76390f83ef0d5a96d5fd9ccec19883e6b528664c",
+      "sha256": "772de8ca91c21c896829393a76390f83ef0d5a96d5fd9ccec19883e6b528664c",
+      "title": "20.58 • Kültür Sanat | Bir Kentin Hafızası: San Francisco 1906",
+      "type": "programme",
+      "date": "2026-12-30",
+      "durationSeconds": 1271,
+      "bytes": 85021977,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/a4e1d2c528d6df8153d2f16a1f78c1c9864b0ca1/staging/city-20261230-2050/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/a4e1d2c528d6df8153d2f16a1f78c1c9864b0ca1/staging/city-20261230-2050/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV; kamu malı Miles Brothers ve Library of Congress arşiv filmleri",
+      "notes": "1906 San Francisco öncesi ve sonrası gerçek kamu malı arşiv filmleri (Library of Congress), 20:59 belge + doğal Münevver V4 açılışı, özgün Türkçe anlatım ve alçak sesli özgün ambiyans; toplam 21:11. Ses ve görüntü tam çözümleme, uzak SHA256 doğrulandı.",
+      "publishedAt": "2026-12-30T17:55:20.465Z"
     }
   ],
   "retiredIds": [
