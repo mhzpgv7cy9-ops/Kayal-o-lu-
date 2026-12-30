@@ -1,0 +1,195 @@
+{
+  "tempo": 1.007311111111111,
+  "scenes": [
+    {
+      "name": "scene-00",
+      "frames": 441,
+      "seconds": 14.7
+    },
+    {
+      "name": "scene-01",
+      "frames": 1464,
+      "seconds": 48.8
+    },
+    {
+      "name": "scene-02",
+      "frames": 1562,
+      "seconds": 52.06666666666667
+    },
+    {
+      "name": "scene-03",
+      "frames": 1589,
+      "seconds": 52.96666666666667
+    },
+    {
+      "name": "scene-04",
+      "frames": 1486,
+      "seconds": 49.53333333333333
+    },
+    {
+      "name": "scene-05",
+      "frames": 1466,
+      "seconds": 48.86666666666667
+    },
+    {
+      "name": "scene-06",
+      "frames": 1308,
+      "seconds": 43.6
+    },
+    {
+      "name": "scene-07",
+      "frames": 1452,
+      "seconds": 48.4
+    },
+    {
+      "name": "scene-08",
+      "frames": 1286,
+      "seconds": 42.86666666666667
+    },
+    {
+      "name": "scene-09",
+      "frames": 1345,
+      "seconds": 44.833333333333336
+    },
+    {
+      "name": "scene-10",
+      "frames": 1260,
+      "seconds": 42.0
+    },
+    {
+      "name": "scene-11",
+      "frames": 1170,
+      "seconds": 39.0
+    },
+    {
+      "name": "scene-12",
+      "frames": 1199,
+      "seconds": 39.96666666666667
+    },
+    {
+      "name": "scene-13",
+      "frames": 1255,
+      "seconds": 41.833333333333336
+    },
+    {
+      "name": "scene-14",
+      "frames": 1431,
+      "seconds": 47.7
+    },
+    {
+      "name": "scene-15",
+      "frames": 1461,
+      "seconds": 48.7
+    },
+    {
+      "name": "scene-extra-1",
+      "frames": 1510,
+      "seconds": 50.333333333333336
+    },
+    {
+      "name": "scene-extra-2",
+      "frames": 1582,
+      "seconds": 52.733333333333334
+    },
+    {
+      "name": "scene-16",
+      "frames": 1470,
+      "seconds": 49.0
+    },
+    {
+      "name": "scene-17",
+      "frames": 1464,
+      "seconds": 48.8
+    },
+    {
+      "name": "scene-18",
+      "frames": 1472,
+      "seconds": 49.06666666666667
+    },
+    {
+      "name": "scene-19",
+      "frames": 1582,
+      "seconds": 52.733333333333334
+    },
+    {
+      "name": "scene-20",
+      "frames": 1541,
+      "seconds": 51.36666666666667
+    },
+    {
+      "name": "scene-21",
+      "frames": 1580,
+      "seconds": 52.666666666666664
+    },
+    {
+      "name": "scene-22",
+      "frames": 1476,
+      "seconds": 49.2
+    },
+    {
+      "name": "scene-23",
+      "frames": 1470,
+      "seconds": 49.0
+    },
+    {
+      "name": "scene-24",
+      "frames": 1552,
+      "seconds": 51.733333333333334
+    },
+    {
+      "name": "scene-25",
+      "frames": 1607,
+      "seconds": 53.56666666666667
+    },
+    {
+      "name": "scene-26",
+      "frames": 1613,
+      "seconds": 53.766666666666666
+    },
+    {
+      "name": "scene-27",
+      "frames": 1671,
+      "seconds": 55.7
+    },
+    {
+      "name": "scene-28",
+      "frames": 1517,
+      "seconds": 50.56666666666667
+    },
+    {
+      "name": "scene-extra-3",
+      "frames": 1436,
+      "seconds": 47.86666666666667
+    },
+    {
+      "name": "scene-29",
+      "frames": 1653,
+      "seconds": 55.1
+    },
+    {
+      "name": "scene-30",
+      "frames": 1551,
+      "seconds": 51.7
+    },
+    {
+      "name": "scene-31",
+      "frames": 1583,
+      "seconds": 52.766666666666666
+    },
+    {
+      "name": "scene-32",
+      "frames": 1565,
+      "seconds": 52.166666666666664
+    },
+    {
+      "name": "scene-33",
+      "frames": 1590,
+      "seconds": 53.0
+    },
+    {
+      "name": "scene-34",
+      "frames": 340,
+      "seconds": 11.333333333333334
+    }
+  ]
+}
