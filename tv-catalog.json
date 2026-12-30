@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T15:55:00+03:00",
+  "updatedAt": "2026-12-30T16:00:00+03:00",
   "items": [
     {
       "id": "db9d2bad382b528c27ada519521332492426d1400c58a0af4361cdd2e06fce8c",
@@ -708,6 +708,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "Kullanıcı tarafından yetkilendirilmiş Kayalıoğluspor TV 19 Aralık Gölmarmara maç videosu; yeni kesitler, lig tablosu ve özgün Türkçe anlatım. Orijinal ses kaldırıldı. Deniz Kerem Kaçar değerlendirmesi kullanıcı tarafından 25 Aralık sağlanan görüşme özetine dayanır. Metin: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/92081ea030d835ec840bc1e5f72ebff1f0a13b1c/staging/kayaliogluspor-ozel-20261230-script.txt; dosya kaynakları: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/92081ea030d835ec840bc1e5f72ebff1f0a13b1c/staging/kayaliogluspor-ozel-20261230.json",
       "publishedAt": "2026-12-30T15:55:00+03:00"
+    },
+    {
+      "id": "5676b1854476a3b0e3f47f516d73de5300f5193df2c714f5e001b720b32c6a44",
+      "sha256": "5676b1854476a3b0e3f47f516d73de5300f5193df2c714f5e001b720b32c6a44",
+      "title": "16.00 • Fotoğraflı Spor Gündemi",
+      "type": "programme",
+      "date": "2026-12-30",
+      "durationSeconds": 92,
+      "bytes": 3278838,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/456037841ecb4d03eab784968e7e69cd8d9285ca/staging/news-20261230-1600.mp4",
+      "source": "https://www.dha.com.tr/yerel-haberler/manisa/manisa-fk-ikinci-yari-hazirliklarina-basladi-3008874; https://www.fotomac.com.tr/birincilig/2026/12/30/manisadan-top-basi; https://yerel-haberler.haberturk.com/manisa-haberleri/manisa-fknin-ikinci-yari-mesaisi-basladi-119563849; https://commons.wikimedia.org/wiki/File:Manisa_19_May%C4%B1s_Stadyumu.jpg; https://creativecommons.org/licenses/by-sa/3.0/; https://www.premierleague.com/en/matches/goals/2026-27; https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27; https://commons.wikimedia.org/wiki/File:Fulham_v_Everton_10052025_(9).jpg; https://creativecommons.org/publicdomain/zero/1.0/; https://www.nba.com/game/chi-vs-atl-0022600462; https://commons.wikimedia.org/wiki/File:State_Farm_Arena_-_Bulls_VS_Hawks_NBA_Game.jpg; https://creativecommons.org/licenses/by-sa/4.0/; https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53; https://commons.wikimedia.org/wiki/File:Manisa_BB_WV_TWVL_20261004_(4).JPG; https://creativecommons.org/licenses/by-sa/4.0/",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV (derleme); ayrı görseller kendi lisanslarında",
+      "notes": "Dört branş/lig sıralı doğrulanmış haber. Gerçek, açıkça etiketli arşiv fotoğrafları; orantılı boyutlandırıldı. Manisa 19 Mayıs Stadyumu · 2013: Sabri76 / Wikimedia Commons, CC BY-SA 3.0; Fulham–Everton · 10 Mayıs 2025: Timmy96 / Wikimedia Commons, CC0 1.0; Atlanta–Chicago · 1 Mart 2019: Bama in ATL / Wikimedia Commons, CC BY-SA 4.0; Fenerbahçe–Manisa BBSK · 4 Ekim 2026: Zafer Batık / Wikimedia Commons, CC BY-SA 4.0. Fotoğraflar kendi lisanslarını korur; CC0 teknik uyum alanı yalnız CC0 fotoğrafa ait, kulüp markasına yeni lisans verilmez. Özgün yapay Türkçe kadın ses ve native English female cue aynı sentetik referans tınısına yaklaştırıldı; tam kimlik eşitliği iddia edilmez. 14 İngilizce ifade ASR testinden geçti. Metin: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/456037841ecb4d03eab784968e7e69cd8d9285ca/staging/news-20261230-1600-script.txt; tam atıf: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/456037841ecb4d03eab784968e7e69cd8d9285ca/staging/news-20261230-1600.json",
+      "publishedAt": "2026-12-30T16:00:00+03:00"
     }
   ],
   "retiredIds": [
