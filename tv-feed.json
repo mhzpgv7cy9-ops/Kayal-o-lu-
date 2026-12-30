@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "edition": "2026-12-30T12:00:00+03:00",
+  "edition": "2026-12-30T13:00:00+03:00",
   "status": "verified",
   "headlines": [
     {
       "category": "MANİSA",
-      "title": "Manisa FK, ikinci yarıya Boluspor maçıyla girecek",
-      "body": "TFF maç kaydında Manisa FK–Boluspor için 10 Ocak 2027, saat 19.00 ve Manisa 19 Mayıs Stadı bilgileri yer alıyor. 21. hafta rakibi Vanspor.",
-      "source": "TFF • 20. ve 21. hafta fikstürü",
-      "url": "https://www.tff.org/Default.aspx?macId=318286&pageID=29"
+      "title": "Manisa temsilcileri Bölgesel Amatör Lig'de ilk devreyi tamamladı",
+      "body": "27 Aralık: Nurlupınar 2–1, Manisaspor 2–1, Akhisar 45 4–1 kazandı. Nurlupınar 37 puanla 10. grup lideri.",
+      "source": "TFF • 27 Aralık / 13. hafta",
+      "url": "https://www.tff.org/Default.aspx?grupID=3947&hafta=17&hafta=25%2C4%2C8&pageID=1596"
+    },
+    {
+      "category": "MANİSA",
+      "title": "Basketbol ikinci liginde Manisa ve Akhisar'ın hafta sonu sonuçları",
+      "body": "26 Aralık Manisa BBSK 91–79 Antalya; 27 Aralık Giresun Kerasus 70–65 Akhisar Belediye.",
+      "source": "TBF • 27 Aralık sonuçları",
+      "url": "https://tbf.org.tr/haber/turkiye-basketbol-2-ligi-nde-12-hafta-devam-ediyor-2026-12-27"
     },
     {
       "category": "TÜRKİYE",
-      "title": "Genç masa tenisçilerinin milli takım seçmeleri tamamlandı",
-      "body": "TMTF'nin 28 Aralık raporuna göre Ankara'da 25–27 Aralık'ta yapılan seçmelerde tek erkeklerde Görkem Öçal, tek kadınlarda Büşra Demir birinci oldu.",
-      "source": "TMTF • 28 Aralık şampiyona sonuçları",
-      "url": "https://tmtf.gov.tr/haberler/gencler-milli-takim-secme-turkiye-sampiyonasi-sona-erdi"
+      "title": "Erkek hentbol milli takımı dünya şampiyonasına hazırlanıyor",
+      "body": "Almanya 2027: Türkiye C grubunda 14 Ocak İspanya, 16 Ocak Hırvatistan, 18 Ocak Şili ile oynayacak.",
+      "source": "IHF • 2027 resmî fikstürü",
+      "url": "https://www.ihf.info/competitions/men/308/30th-ihf-mens-world-handball-championship-2027-germany/263667/team-matches/1635"
     },
     {
       "category": "DÜNYA",
-      "title": "Premier Lig'de Aston Villa, Liverpool'u ağırlıyor",
-      "body": "Aston Villa–Liverpool karşılaşması bu akşam Villa Park'ta İngiltere saatiyle 20.15, Türkiye saatiyle 23.15'te başlayacak.",
-      "source": "Premier League • 30 Aralık fikstürü",
-      "url": "https://www.premierleague.com/en/news/4782776/liverpool-ticket-details"
-    },
-    {
-      "category": "DÜNYA",
-      "title": "Buz hokeyinde Utah, Winter Classic'e galibiyetle gidiyor",
-      "body": "NHL'nin 30 Aralık yayınına göre Utah Mammoth, New Jersey Devils'i 5–2 geçti. 31 Aralık'ta Rice-Eccles Stadı'ndaki açık hava Winter Classic maçında Colorado ile karşılaşacak.",
-      "source": "NHL • 30 Aralık",
-      "url": "https://www.nhl.com/news/topic/winter-classic/winter-classic-blog-utah-mammoth-mackenzie-weegar-december-29-2026"
+      "title": "NBA'de Lakers, Houston Rockets'ı 131–113 yendi",
+      "body": "29 Aralık yerel saatli karşılaşmada Lakers 25. galibiyetini aldı. Rockets'ın derecesi 22 galibiyet, 10 mağlubiyet.",
+      "source": "NBA / Lakers • 29 Aralık yerel saat",
+      "url": "https://www.nba.com/lakers/?pk_vid=fa19bee9510c4659"
     }
   ],
   "documentary": {
@@ -47,19 +47,19 @@
     "notes": "1902 tarihli özgün sessiz kamu malı belgeselin ikinci ve son 208,8 saniyesi, özgün görüntü oranı ve kaynak atfı korunarak 480p30 yayın formatına düzenlendi. Yalnızca yeni yerel Türkçe yapay zekâ anlatımı eklendi. Kaynak ses akışı yok, müzik yok. Samuel Symington Jones zaman bilgisi Commons kaynak açıklamasından; Bölüm 1 ile aynı filmin bütününü tamamlar."
   },
   "programme": {
-    "title": "12.00 • Öğle Spor Gündemi",
-    "seconds": 104,
-    "sha256": "7c8dfbbbd279cd8d691adf2d61e6755f31da335ba8c8f358fc459e4b4d84e442",
+    "title": "13.00 • Gün Ortası Spor Gündemi",
+    "seconds": 100,
+    "sha256": "f0077c636aaa50643681383cca1b220a9dee303ab3b19d47d053167dcbe3fd86",
     "license": "CC0-1.0",
     "creator": "Kayalıoğluspor TV",
     "sources": [
-      "https://www.tff.org/Default.aspx?macId=318286&pageID=29",
-      "https://www.tff.org/Default.aspx?macId=318296&pageID=29",
-      "https://tmtf.gov.tr/haberler/gencler-milli-takim-secme-turkiye-sampiyonasi-sona-erdi",
-      "https://www.premierleague.com/en/news/4782776/liverpool-ticket-details",
-      "https://www.nhl.com/news/topic/winter-classic/winter-classic-blog-utah-mammoth-mackenzie-weegar-december-29-2026"
+      "https://www.tff.org/Default.aspx?grupID=3947&hafta=17&hafta=25%2C4%2C8&pageID=1596",
+      "https://tbf.org.tr/haber/turkiye-basketbol-2-ligi-nde-12-hafta-devam-ediyor-2026-12-27",
+      "https://www.ihf.info/competitions/men/308/30th-ihf-mens-world-handball-championship-2027-germany/263667/team-matches/1635",
+      "https://www.ihf.info/index.php/media-center/news/all-turkish-handball-waiting-turkiye-ready-make-historic-debut-big-stage",
+      "https://www.nba.com/lakers/?pk_vid=fa19bee9510c4659"
     ],
-    "notes": "Dört yeni doğrulanmış haber, özgün tam Türkçe spiker metni ve spor branşlarına uygun özgün bilgi grafikleri. Yerel EMA Lightning Apache-2.0 yapay ses, üçüncü taraf görüntü veya müzik yok. CC0 teknik uyum alanı; kulüp markasına yeni lisans verilmez."
+    "notes": "Dört tarihli ve doğrulanmış haber, özgün Türkçe tam spiker metni, spor branşlarına uygun özgün bilgi grafikleri. Yerel EMA Lightning Apache-2.0 yapay ses; üçüncü taraf görüntü veya müzik yok. CC0 teknik uyum alanı; kulüp markasına yeni lisans verilmez."
   },
   "feature": {
     "title": "Chamonix 1924 Kış Olimpiyatları (1925)",

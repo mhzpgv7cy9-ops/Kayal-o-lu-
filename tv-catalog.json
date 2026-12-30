@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T09:03:02.775Z",
+  "updatedAt": "2026-12-30T13:00:00+03:00",
   "items": [
     {
       "id": "db9d2bad382b528c27ada519521332492426d1400c58a0af4361cdd2e06fce8c",
@@ -588,6 +588,21 @@
       "license": "Club-owned",
       "notes": "Özgün Türkçe spiker metni ve grafikler. Kaynaklar resmi. Kulüp TV markası korunur. Haber metni: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c509eec13a2998fc5ed0be9a16ed12918fae73ac/staging/news-20261230-1200-script.txt",
       "publishedAt": "2026-12-30T09:03:02.775Z"
+    },
+    {
+      "id": "f0077c636aaa50643681383cca1b220a9dee303ab3b19d47d053167dcbe3fd86",
+      "sha256": "f0077c636aaa50643681383cca1b220a9dee303ab3b19d47d053167dcbe3fd86",
+      "title": "13.00 • Gün Ortası Spor Gündemi",
+      "type": "programme",
+      "date": "2026-12-30",
+      "durationSeconds": 100,
+      "bytes": 9127252,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c5e92d2eda98ca5b41e72decc3a2c9cd095b6df6/staging/news-20261230-1300.mp4",
+      "source": "https://www.tff.org/Default.aspx?grupID=3947&hafta=17&hafta=25%2C4%2C8&pageID=1596; https://tbf.org.tr/haber/turkiye-basketbol-2-ligi-nde-12-hafta-devam-ediyor-2026-12-27; https://www.ihf.info/competitions/men/308/30th-ihf-mens-world-handball-championship-2027-germany/263667/team-matches/1635; https://www.ihf.info/index.php/media-center/news/all-turkish-handball-waiting-turkiye-ready-make-historic-debut-big-stage; https://www.nba.com/lakers/?pk_vid=fa19bee9510c4659",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Dört tarihli ve doğrulanmış haber, özgün Türkçe tam spiker metni, spor branşlarına uygun özgün bilgi grafikleri. Yerel EMA Lightning Apache-2.0 yapay ses; üçüncü taraf görüntü veya müzik yok. CC0 teknik uyum alanı; kulüp markasına yeni lisans verilmez. Metin: https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/64839047ffb8d8ebc91506311d06af143b99a50c/staging/news-20261230-1300-script.txt",
+      "publishedAt": "2026-12-30T13:00:00+03:00"
     }
   ]
 }
