@@ -3,6 +3,8 @@ KAYALICAST 24 SAAT • MAC
 1. ZIP dosyasını açın. KayaliCast24.command dosyasını çift tıklayın.
    macOS uyarırsa dosyayı inceleyin, Finder'da Control-tık > Aç seçin.
    Güvenlik ayarlarını kapatmayın. Kaynak kod aynı klasörde kayalicast24.pl olarak okunabilir.
+   Önceki yerel motor boşta ise yeni sürüm güvenli şekilde onun yerine açılır.
+   Arşiv hazırlanıyorsa veya yerel yayın aktifse güncelleme durur; motoru zorla kapatmaz.
 2. KayalıCast yerel tarayıcı paneli açılır (127.0.0.1:18756). Arşivi hazırla
    düğmesi güncel yayın arşivindeki videoları ve gerekirse ücretsiz FFmpeg'i doğrulanmış
    kaynaklardan indirip 720p30 H.264 / AAC 128 kbps program döngüsünü hazırlar.
