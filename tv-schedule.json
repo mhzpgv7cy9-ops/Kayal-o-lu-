@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "timezone": "Europe/Istanbul",
+  "updatedAt": "2026-12-30T20:54:20+03:00",
+  "days": [
+    {
+      "date": "2026-12-31",
+      "slots": {
+        "morning": {
+          "programId": "2026-12-31-morning",
+          "items": []
+        },
+        "headlines": {
+          "programId": "2026-12-31-headlines",
+          "items": []
+        },
+        "documentary": {
+          "programId": "2026-12-31-documentary",
+          "items": []
+        },
+        "noon": {
+          "programId": "2026-12-31-noon",
+          "items": []
+        },
+        "sportsdoc": {
+          "programId": "2026-12-31-sportsdoc",
+          "items": []
+        },
+        "panorama": {
+          "programId": "2026-12-31-panorama",
+          "items": []
+        },
+        "culture": {
+          "programId": "2026-12-31-culture",
+          "items": []
+        },
+        "brief": {
+          "programId": "2026-12-31-brief",
+          "items": []
+        },
+        "tactics": {
+          "programId": "2026-12-31-tactics",
+          "items": []
+        },
+        "variety": {
+          "programId": "2026-12-31-variety",
+          "items": []
+        },
+        "main": {
+          "programId": "2026-12-31-main",
+          "items": []
+        },
+        "league": {
+          "programId": "2026-12-31-league",
+          "items": []
+        },
+        "breaking": {
+          "programId": "2026-12-31-breaking",
+          "items": []
+        },
+        "night": {
+          "programId": "2026-12-31-night",
+          "items": []
+        }
+      }
+    }
+  ]
+}
