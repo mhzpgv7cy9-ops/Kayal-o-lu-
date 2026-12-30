@@ -1,0 +1,54 @@
+name: Assemble isolated rights-cleared bicycle documentary
+on:
+  push:
+    branches: ['staging/bike-20261231']
+    paths:
+      - 'staging/bike-20261231/part-*/manifest.sha256'
+permissions:
+  contents: write
+concurrency:
+  group: isolated-bike-20261231
+  cancel-in-progress: false
+jobs:
+  assemble:
+    if: github.ref == 'refs/heads/staging/bike-20261231'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/bike-20261231
+          fetch-depth: 1
+          sparse-checkout: staging/bike-20261231
+      - name: Verify chunk manifests and assemble only new chapters
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd staging/bike-20261231
+          for d in part-01 part-02 part-03 part-04; do
+            test -f "$d/manifest.sha256" || continue
+            (
+              cd "$d"
+              if test ! -f programme.mp4; then
+                sha256sum -c chunks.sha256
+                cat chunk-*.bin > programme.mp4
+              fi
+              sha256sum -c manifest.sha256
+              python -c 'import json,os; m=json.load(open("upload-meta.json")); n=os.stat("programme.mp4").st_size; assert n==m["bytes"] and n<95000000; print("Verified byte count",n)'
+            )
+          done
+      - name: Commit exact immutable MP4 files to this staging branch only
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/staging/bike-20261231
+          git config user.name "KayaliCast staging assembler"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for d in staging/bike-20261231/part-{01,02,03,04}; do
+            test -f "$d/programme.mp4" || continue
+            git add "$d/programme.mp4"
+            if compgen -G "$d/chunk-*.bin" > /dev/null; then git rm "$d"/chunk-*.bin; fi
+          done
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Assemble rights-cleared bicycle documentary chapters"
+          git push origin HEAD:refs/heads/staging/bike-20261231
