@@ -64,5 +64,17 @@
       "https://huggingface.co/canberkkkkkk/ema-lightning"
     ],
     "notes": "CC0 ibaresi arşiv görüntüsüne aittir. Özgün haber grafikleri, lisanslı arşiv görüntüsü, Apache-2.0 EMA Lightning sentetik Türkçe spiker; orijinal arşiv sesi kaldırıldı."
+  },
+  "feature": {
+    "title": "Chamonix 1924 Kış Olimpiyatları (1925)",
+    "creator": "Jean de Rovera • Wikimedia Commons",
+    "license": "Public Domain",
+    "silent": true,
+    "seconds": 2236,
+    "bytes": 82951508,
+    "sha256": "a0be3ba1ca3a119fc56a6179c0ac3495f613a2171fae36a21de9a952f9b3e053",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2d/The_Olympic_Games_Held_at_Chamonix_in_1924_%281925%29_by_Jean_de_Rovera.webm/The_Olympic_Games_Held_at_Chamonix_in_1924_%281925%29_by_Jean_de_Rovera.webm.360p.vp9.webm",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Olympic_Games_Held_at_Chamonix_in_1924_(1925)_by_Jean_de_Rovera.webm",
+    "notes": "37 dakika 16 saniye, 1925 tarihli orijinal sessiz film. Kamu malı. Kaynak videoda ses/müzik akışı yok."
   }
 }
