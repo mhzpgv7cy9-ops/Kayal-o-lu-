@@ -1,0 +1,32 @@
+{
+  "id": "c7b86f1fb397ab582362bf8b922b44ec9a636cadc420de785cdcc509b84efa57",
+  "title": "13.00 • Kış Sporunun Hafızası | Kızak yarışı, 1920’ler",
+  "newSha256": "099db36df84d42306adb0857b2d447b5d41bd55e1b9fb40a37d6dd0ff70a0d8f",
+  "bytes": 57056561,
+  "frames": 10644,
+  "durationSeconds": 354.8,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "videoCodec": "h264",
+  "pixelFormat": "yuv420p",
+  "audioCodec": "aac",
+  "audioRate": 48000,
+  "audioChannels": 2,
+  "audioPacketHash": "0,a,SHA256=1c3de531889add997387a69c28f36c2d8958d9d67962203a8c2317044afc1ea4",
+  "sameAudioPackets": true,
+  "sourceSha256": "c7b86f1fb397ab582362bf8b922b44ec9a636cadc420de785cdcc509b84efa57",
+  "fullDecode": "PASS",
+  "visualReplacement": {
+    "replace": [
+      [
+        0,
+        12.6,
+        15
+      ]
+    ],
+    "note": "Opening archive metadata and black lead-in replaced; actual vignette and scene transitions retained."
+  },
+  "credit5s": false
+}

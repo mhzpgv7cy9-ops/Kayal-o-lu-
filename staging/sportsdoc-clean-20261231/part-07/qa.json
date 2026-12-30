@@ -1,0 +1,33 @@
+{
+  "id": "7d78e571d76f3674f2d527d61e977ac663fc80bdf195aa914a1ad85979512842",
+  "title": "13.00 • Kış Sporunun Hafızası | Kongsberg kayak, 1927",
+  "newSha256": "016ded2be6c0b135aba4daff37a454fe2522a1f96a88a4e27a56637bdb86ab4d",
+  "bytes": 41713815,
+  "frames": 6944,
+  "durationSeconds": 231.466667,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "videoCodec": "h264",
+  "pixelFormat": "yuv420p",
+  "audioCodec": "aac",
+  "audioRate": 48000,
+  "audioChannels": 2,
+  "audioPacketHash": "0,a,SHA256=54dfac065fd753e4b004a96c137edb2bf559e6171808c9eb32683b35a8af4290",
+  "sameAudioPackets": true,
+  "sourceSha256": "7d78e571d76f3674f2d527d61e977ac663fc80bdf195aa914a1ad85979512842",
+  "fullDecode": "PASS",
+  "visualReplacement": {
+    "replace": [
+      [
+        0,
+        12.35,
+        12.5
+      ]
+    ],
+    "credit": true,
+    "note": "Opening archival title removed. Original archive slate identifies collection entry [Kongsberg idrettsforening, 1926]; catalogue file named Landsrendet 1927; no new claim about exact year. CC BY author, title, institution, license and modification in 5-second separate credit."
+  },
+  "credit5s": true
+}

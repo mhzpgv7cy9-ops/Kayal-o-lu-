@@ -1,0 +1,162 @@
+{
+  "originalCatalogue": {
+    "id": "7d78e571d76f3674f2d527d61e977ac663fc80bdf195aa914a1ad85979512842",
+    "sha256": "7d78e571d76f3674f2d527d61e977ac663fc80bdf195aa914a1ad85979512842",
+    "title": "13.00 • Kış Sporunun Hafızası | Kongsberg kayak, 1927",
+    "type": "programme",
+    "date": "2026-12-31",
+    "durationSeconds": 231,
+    "bytes": 35893002,
+    "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4203b02fd2096e83eca9ffb06b38b3959e369e2f/staging/winter-sport-20261231-1300/part-04/programme.mp4",
+    "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4203b02fd2096e83eca9ffb06b38b3959e369e2f/staging/winter-sport-20261231-1300/part-04/rights.json",
+    "license": "CC-BY-4.0",
+    "creator": "Kayalıoğluspor TV; Norveç Millî Kütüphanesi tarihî film arşivi",
+    "notes": "Gerçek hakları doğrulanmış tarihî kış sporu görüntüleri, özgün Türkçe anlatım ve özgün düşük seviyeli fon. Kaynak/CC BY atıfları görüntüde ve haklar belgesinde. Tam çözümleme ve uzak SHA doğrulandı.",
+    "publishedAt": "2026-12-30T19:19:37.189Z"
+  },
+  "originalRights": {
+    "chapter": {
+      "id": "04",
+      "file": "ski1927.webm",
+      "title": "KONGSBERG KAYAK MİRASI",
+      "place": "KONGSBERG • 1927",
+      "year": "1927",
+      "type": "ULUSAL KAYAK YARIŞI",
+      "credit": "Hans Berge • Landsrendet 1927 paa Kongsberg • Norveç Millî Kütüphanesi • CC BY 4.0 • Kurgu/ses eklendi • creativecommons.org/licenses/by/4.0/",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:Landsrendet_1927_paa_Kongsberg_(1927).webm",
+      "license": "CC BY 4.0; credit, license short link and changes displayed continuously; silent original",
+      "urn": "no-nb_digifilm_16840721_20181002",
+      "factSource": "https://snl.no/Kongsberg_Idrettsforening",
+      "cues": [
+        [
+          2,
+          "Kış sporunun hafızası belgeselimizin son durağı, Norveç'in Kongsberg bölgesi. Bin dokuz yüz yirmi yedi yılında düzenlenen kayak yarışlarını izliyoruz. Bölgedeki spor kulübü, bin sekiz yüz doksan dokuz yılında kurulmuş ve özellikle kayakla atlama dalında önemli bir gelenek oluşturmuştu."
+        ],
+        [
+          45,
+          "Kongsberg sporcuları arasında uluslararası başarılara ulaşan Ruud kardeşler de bulunuyordu. Sigmund Ruud, bin dokuz yüz yirmi sekiz olimpiyatlarında gümüş madalya kazandı ve bir yıl sonra dünya şampiyonu oldu. Bölgenin kayak kültürü, sonraki yıllarda başka şampiyonların yetişmesine de zemin hazırladı."
+        ],
+        [
+          89,
+          "Kayakla atlama tekniği yirminci yüzyıl boyunca büyük değişim geçirdi. Sporcuların havadaki duruşu, kayakların konumu ve rampanın yapısı giderek geliştirildi. Bu gelişim, mesafe ve performans kadar sporcu güvenliğinin de önem kazanmasını sağladı."
+        ],
+        [
+          133,
+          "Kongsberg'in kayak geçmişi, sporun yalnızca büyük şehirlerde gelişmediğini gösteriyor. Küçük yerleşimlerde kurulan kulüpler, yetiştirdikleri sporcular ve düzenledikleri yarışlarla uluslararası spor tarihine katkı sunabiliyor. Amatör sporun taşıdığı değer de tam olarak burada ortaya çıkıyor."
+        ],
+        [
+          184,
+          "Kayalıoğluspor TV'de yüz yıl öncesinin gerçek spor görüntüleriyle çıktığımız bu yolculuğun sonuna geldik. Karla kaplı yamaçlardan buz pistine, seyircilerin ortak heyecanından sporcuların emeklerine kadar uzanan bu hikaye, sporun kuşakları birbirine bağlayan gücünü hatırlatıyor."
+        ]
+      ],
+      "sha256": "16faacf206ba58574e5df73fe0542151ad621ea0a6f5b979a97063d6c098ff77",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Landsrendet_1927_paa_Kongsberg_%281927%29.webm",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "codec_type": "video",
+            "width": 768,
+            "height": 576,
+            "r_frame_rate": "18/1"
+          }
+        ],
+        "format": {
+          "duration": "231.499000",
+          "size": "52047451"
+        }
+      },
+      "duration": 231.499
+    },
+    "narration": "original Turkish EMA female synthetic voice (offline)",
+    "music": "original quiet procedural pad, no external music",
+    "reproduction": "original video-only footage; archive license in chapter; source credit visible",
+    "finalSha256": "7d78e571d76f3674f2d527d61e977ac663fc80bdf195aa914a1ad85979512842"
+  },
+  "newEdits": "Removed inserted club frame/logo/title/credit strip; retained entire original central image with same-scene blurred sides. Manually reviewed original historical title-card ranges replaced with nearby genuine footage from same film; never represented as newly filmed. Original AAC packets copied unchanged; no new music. Source identification and archival disclaimers retained here. CC BY attribution in separate 5s closing card only, if required.",
+  "changes": {
+    "replace": [
+      [
+        0,
+        12.35,
+        12.5
+      ]
+    ],
+    "credit": true,
+    "note": "Opening archival title removed. Original archive slate identifies collection entry [Kongsberg idrettsforening, 1926]; catalogue file named Landsrendet 1927; no new claim about exact year. CC BY author, title, institution, license and modification in 5-second separate credit."
+  },
+  "replacementTimeline": [
+    [
+      375,
+      370,
+      "same-film nearby footage"
+    ],
+    [
+      370,
+      6424,
+      "original"
+    ],
+    [
+      0,
+      150,
+      "credit"
+    ]
+  ],
+  "attribution": {
+    "id": "04",
+    "file": "ski1927.webm",
+    "title": "KONGSBERG KAYAK MİRASI",
+    "place": "KONGSBERG • 1927",
+    "year": "1927",
+    "type": "ULUSAL KAYAK YARIŞI",
+    "credit": "Hans Berge • Landsrendet 1927 paa Kongsberg • Norveç Millî Kütüphanesi • CC BY 4.0 • Kurgu/ses eklendi • creativecommons.org/licenses/by/4.0/",
+    "rightsUrl": "https://commons.wikimedia.org/wiki/File:Landsrendet_1927_paa_Kongsberg_(1927).webm",
+    "license": "CC BY 4.0; credit, license short link and changes displayed continuously; silent original",
+    "urn": "no-nb_digifilm_16840721_20181002",
+    "factSource": "https://snl.no/Kongsberg_Idrettsforening",
+    "cues": [
+      [
+        2,
+        "Kış sporunun hafızası belgeselimizin son durağı, Norveç'in Kongsberg bölgesi. Bin dokuz yüz yirmi yedi yılında düzenlenen kayak yarışlarını izliyoruz. Bölgedeki spor kulübü, bin sekiz yüz doksan dokuz yılında kurulmuş ve özellikle kayakla atlama dalında önemli bir gelenek oluşturmuştu."
+      ],
+      [
+        45,
+        "Kongsberg sporcuları arasında uluslararası başarılara ulaşan Ruud kardeşler de bulunuyordu. Sigmund Ruud, bin dokuz yüz yirmi sekiz olimpiyatlarında gümüş madalya kazandı ve bir yıl sonra dünya şampiyonu oldu. Bölgenin kayak kültürü, sonraki yıllarda başka şampiyonların yetişmesine de zemin hazırladı."
+      ],
+      [
+        89,
+        "Kayakla atlama tekniği yirminci yüzyıl boyunca büyük değişim geçirdi. Sporcuların havadaki duruşu, kayakların konumu ve rampanın yapısı giderek geliştirildi. Bu gelişim, mesafe ve performans kadar sporcu güvenliğinin de önem kazanmasını sağladı."
+      ],
+      [
+        133,
+        "Kongsberg'in kayak geçmişi, sporun yalnızca büyük şehirlerde gelişmediğini gösteriyor. Küçük yerleşimlerde kurulan kulüpler, yetiştirdikleri sporcular ve düzenledikleri yarışlarla uluslararası spor tarihine katkı sunabiliyor. Amatör sporun taşıdığı değer de tam olarak burada ortaya çıkıyor."
+      ],
+      [
+        184,
+        "Kayalıoğluspor TV'de yüz yıl öncesinin gerçek spor görüntüleriyle çıktığımız bu yolculuğun sonuna geldik. Karla kaplı yamaçlardan buz pistine, seyircilerin ortak heyecanından sporcuların emeklerine kadar uzanan bu hikaye, sporun kuşakları birbirine bağlayan gücünü hatırlatıyor."
+      ]
+    ],
+    "sha256": "16faacf206ba58574e5df73fe0542151ad621ea0a6f5b979a97063d6c098ff77",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Landsrendet_1927_paa_Kongsberg_%281927%29.webm",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vp9",
+          "codec_type": "video",
+          "width": 768,
+          "height": 576,
+          "r_frame_rate": "18/1"
+        }
+      ],
+      "format": {
+        "duration": "231.499000",
+        "size": "52047451"
+      }
+    },
+    "duration": 231.499
+  }
+}

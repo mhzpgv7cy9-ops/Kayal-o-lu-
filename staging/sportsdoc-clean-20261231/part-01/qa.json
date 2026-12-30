@@ -1,0 +1,52 @@
+{
+  "id": "934ae7abdcbc4c20ccc873aaac1a5558ef5c5ab2d21a156d37b3054c08130704",
+  "title": "13.00 • Sporun Görsel Hafızası | Antik Olimpiyatların 1924 canlandırması",
+  "newSha256": "f2125d69efeb880264edb6a87b32239eab3a9260f500c6dd2c27768d5e3c7a0d",
+  "bytes": 32556829,
+  "frames": 14565,
+  "durationSeconds": 485.5,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "videoCodec": "h264",
+  "pixelFormat": "yuv420p",
+  "audioCodec": "aac",
+  "audioRate": 48000,
+  "audioChannels": 2,
+  "audioPacketHash": "0,a,SHA256=4e1a0347b0cdcdffa6b1875b888ce1ae71f99d8ec35226a9be0b31c63101cb48",
+  "sameAudioPackets": true,
+  "sourceSha256": "934ae7abdcbc4c20ccc873aaac1a5558ef5c5ab2d21a156d37b3054c08130704",
+  "fullDecode": "PASS",
+  "visualReplacement": {
+    "replace": [
+      [
+        0,
+        22,
+        22
+      ],
+      [
+        337.5,
+        340,
+        340
+      ],
+      [
+        364.75,
+        367.5,
+        367.5
+      ],
+      [
+        426.25,
+        428.9,
+        429
+      ],
+      [
+        472,
+        485.5,
+        458
+      ]
+    ],
+    "note": "Opening studio/IOC title sequence, Jumping, Running, Fighting with weapons, Athletes at rest, closing credits removed; original dark scene transitions retained."
+  },
+  "credit5s": false
+}

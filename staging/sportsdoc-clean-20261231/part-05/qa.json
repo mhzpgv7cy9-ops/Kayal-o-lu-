@@ -1,0 +1,32 @@
+{
+  "id": "9e4e437cf6966887686f3822c2f3095a9ed4be3badb0202656bbc53297908cd1",
+  "title": "13.00 • Kış Sporunun Hafızası | Holmenkollen kayak, 1921",
+  "newSha256": "6f20f5ca503f25c50268f5589e857b813ddea23c40d38624111112493ff66b17",
+  "bytes": 63115676,
+  "frames": 10950,
+  "durationSeconds": 365.0,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "videoCodec": "h264",
+  "pixelFormat": "yuv420p",
+  "audioCodec": "aac",
+  "audioRate": 48000,
+  "audioChannels": 2,
+  "audioPacketHash": "0,a,SHA256=9e1f18321886269a33d1ae3ac9746420a1cf9cac77624381410afd95be75dd41",
+  "sameAudioPackets": true,
+  "sourceSha256": "9e4e437cf6966887686f3822c2f3095a9ed4be3badb0202656bbc53297908cd1",
+  "fullDecode": "PASS",
+  "visualReplacement": {
+    "replace": [
+      [
+        0,
+        22.65,
+        23
+      ]
+    ],
+    "note": "Opening archival metadata and preservation disclaimer moved into rights ledger; transition fades preserved."
+  },
+  "credit5s": false
+}

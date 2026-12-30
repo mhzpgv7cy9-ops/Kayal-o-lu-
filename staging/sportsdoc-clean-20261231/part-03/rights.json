@@ -1,0 +1,82 @@
+{
+  "originalCatalogue": {
+    "id": "76615613524ecbb7f9d64ed6359e2ada9c9483a3e78e0a441287e6acdbe1c1ff",
+    "sha256": "76615613524ecbb7f9d64ed6359e2ada9c9483a3e78e0a441287e6acdbe1c1ff",
+    "title": "13.00 • Sporun Görsel Hafızası | Oslo Frogner 1927",
+    "type": "programme",
+    "date": "2026-12-31",
+    "durationSeconds": 348,
+    "bytes": 51427220,
+    "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e74dda5f1f681743ed20293ae7c55608fe4aa3ce/staging/sports-history-20261231-1300/part-05/programme.mp4",
+    "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e74dda5f1f681743ed20293ae7c55608fe4aa3ce/staging/sports-history-20261231-1300/part-05/rights.json",
+    "license": "Club-owned",
+    "creator": "Kayalıoğluspor TV; hakları doğrulanmış tarihî spor arşivleri",
+    "notes": "Gerçek tarihi spor arşivi veya açıkça belirtilmiş tarihî canlandırma, kaynak hakları doğrulanmış, özgün Türkçe anlatım ve yerel özgün ambiyans; tam çözümleme ve SHA doğrulandı.",
+    "publishedAt": "2026-12-30T18:57:08.355Z"
+  },
+  "originalRights": {
+    "programme": "Sporun Görsel Hafızası",
+    "source": {
+      "id": "05",
+      "file": "frogner1927.webm",
+      "title": "SPORUN TOPLUMSAL YÜZÜ",
+      "place": "OSLO • 1927",
+      "year": "1927",
+      "credit": "Hans Berge • Norveç Ulusal Kütüphanesi • PDM-owner (kamu malı)",
+      "type": "GERÇEK STADYUM ETKİNLİĞİ",
+      "duration": 348.188,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Idrettsm%C3%B8nstring_Frogner_stadion_%281927%29.webm",
+      "sha256": "6f7716a23e2f09ec777a923b1b8a688b92bc0cbd13f83ada55c81b11681c41b9",
+      "license": "PDM-owner declaration; National Library URN no-nb_digifilm_800916_20211123, Hans Berge 1877–1934; video-only",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:Idrettsm%C3%B8nstring_Frogner_stadion_(1927).webm",
+      "factSource": "https://urn.nb.no/URN:NBN:no-nb_digifilm_800916_20211123"
+    },
+    "mediaRights": "PDM-owner declaration; National Library URN no-nb_digifilm_800916_20211123, Hans Berge 1877–1934; video-only",
+    "edits": "Preserved complete original video imagery; no original soundtrack; added Turkish original synthetic narration, original locally synthesized pad, branded side panels and factual labeling. Visual-only archival download; no third-party music.",
+    "rightsSource": "https://commons.wikimedia.org/wiki/File:Idrettsm%C3%B8nstring_Frogner_stadion_(1927).webm",
+    "factualSource": "https://urn.nb.no/URN:NBN:no-nb_digifilm_800916_20211123",
+    "sourceCheckpoint": "libfile_bc1970d04aa08191ab8c60bf6f0870c9",
+    "voiceCheckpoint": "libfile_5dcfaac614c481919b2dc61aa90f56ca",
+    "fullDecode": "PASS",
+    "audioVerification": "[Parsed_ebur128_0 @ 0x7f0abc003240] Summary:\n\n  Integrated loudness:\n    I:         -18.1 LUFS\n    Threshold: -32.7 LUFS\n\n  Loudness range:\n    LRA:        21.6 LU\n    Threshold: -42.7 LUFS\n    LRA low:   -39.0 LUFS\n    LRA high:  -17.4 LUFS\n\n  True peak:\n    Peak:       -2.4 dBFS\n[out#0/null @ 0x5584248cd540] video:0KiB audio:65276KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:05:48.17 bitrate=N/A speed=49.5x    \n"
+  },
+  "newEdits": "Removed inserted club frame/logo/title/credit strip; retained entire original central image with same-scene blurred sides. Manually reviewed original historical title-card ranges replaced with nearby genuine footage from same film; never represented as newly filmed. Original AAC packets copied unchanged; no new music. Source identification and archival disclaimers retained here. CC BY attribution in separate 5s closing card only, if required.",
+  "changes": {
+    "replace": [
+      [
+        0,
+        22.85,
+        24
+      ]
+    ],
+    "note": "Opening archival metadata and preservation disclaimer removed from picture, retained in rights ledger."
+  },
+  "replacementTimeline": [
+    [
+      720,
+      686,
+      "same-film nearby footage"
+    ],
+    [
+      686,
+      9759,
+      "original"
+    ]
+  ],
+  "attribution": {
+    "id": "05",
+    "file": "frogner1927.webm",
+    "title": "SPORUN TOPLUMSAL YÜZÜ",
+    "place": "OSLO • 1927",
+    "year": "1927",
+    "credit": "Hans Berge • Norveç Ulusal Kütüphanesi • PDM-owner (kamu malı)",
+    "type": "GERÇEK STADYUM ETKİNLİĞİ",
+    "duration": 348.188,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Idrettsm%C3%B8nstring_Frogner_stadion_%281927%29.webm",
+    "sha256": "6f7716a23e2f09ec777a923b1b8a688b92bc0cbd13f83ada55c81b11681c41b9",
+    "license": "PDM-owner declaration; National Library URN no-nb_digifilm_800916_20211123, Hans Berge 1877–1934; video-only",
+    "rightsUrl": "https://commons.wikimedia.org/wiki/File:Idrettsm%C3%B8nstring_Frogner_stadion_(1927).webm",
+    "factSource": "https://urn.nb.no/URN:NBN:no-nb_digifilm_800916_20211123"
+  },
+  "historicalArchiveDisclaimer": "Original introductory note: it is uncertain whether surviving footage is complete. Earlier factual narrative retained."
+}

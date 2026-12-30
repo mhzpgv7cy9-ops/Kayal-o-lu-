@@ -1,0 +1,26 @@
+{
+  "id": "5121bd1efb3395fdc5556dd3e690c84ed04ceaf47c5c3c249099c6ed0236d4aa",
+  "title": "13.00 • Sporun Görsel Hafızası | Türkiye–SSCB 1924",
+  "newSha256": "b6cdf2dc90612264f3da93e8ab9fbe1e78cbf2f0cb841a9c85edf1bdc785cabf",
+  "bytes": 9277461,
+  "frames": 1515,
+  "durationSeconds": 50.5,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "videoCodec": "h264",
+  "pixelFormat": "yuv420p",
+  "audioCodec": "aac",
+  "audioRate": 48000,
+  "audioChannels": 2,
+  "audioPacketHash": "0,a,SHA256=202307e0e8016d8ab92c03b1c2504c2af0c9181dad3d8b6197fd02ecb9be7c16",
+  "sameAudioPackets": true,
+  "sourceSha256": "5121bd1efb3395fdc5556dd3e690c84ed04ceaf47c5c3c249099c6ed0236d4aa",
+  "fullDecode": "PASS",
+  "visualReplacement": {
+    "replace": [],
+    "note": "No separate historical intertitle visible in manual 2-second scan, retain complete film."
+  },
+  "credit5s": false
+}

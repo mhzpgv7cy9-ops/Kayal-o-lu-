@@ -1,0 +1,241 @@
+[
+  {
+    "id": "934ae7abdcbc4c20ccc873aaac1a5558ef5c5ab2d21a156d37b3054c08130704",
+    "title": "13.00 • Sporun Görsel Hafızası | Antik Olimpiyatların 1924 canlandırması",
+    "newSha256": "f2125d69efeb880264edb6a87b32239eab3a9260f500c6dd2c27768d5e3c7a0d",
+    "bytes": 32556829,
+    "frames": 14565,
+    "durationSeconds": 485.5,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "videoCodec": "h264",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "aac",
+    "audioRate": 48000,
+    "audioChannels": 2,
+    "audioPacketHash": "0,a,SHA256=4e1a0347b0cdcdffa6b1875b888ce1ae71f99d8ec35226a9be0b31c63101cb48",
+    "sameAudioPackets": true,
+    "sourceSha256": "934ae7abdcbc4c20ccc873aaac1a5558ef5c5ab2d21a156d37b3054c08130704",
+    "fullDecode": "PASS",
+    "visualReplacement": {
+      "replace": [
+        [
+          0,
+          22,
+          22
+        ],
+        [
+          337.5,
+          340,
+          340
+        ],
+        [
+          364.75,
+          367.5,
+          367.5
+        ],
+        [
+          426.25,
+          428.9,
+          429
+        ],
+        [
+          472,
+          485.5,
+          458
+        ]
+      ],
+      "note": "Opening studio/IOC title sequence, Jumping, Running, Fighting with weapons, Athletes at rest, closing credits removed; original dark scene transitions retained."
+    },
+    "credit5s": false
+  },
+  {
+    "id": "5121bd1efb3395fdc5556dd3e690c84ed04ceaf47c5c3c249099c6ed0236d4aa",
+    "title": "13.00 • Sporun Görsel Hafızası | Türkiye–SSCB 1924",
+    "newSha256": "b6cdf2dc90612264f3da93e8ab9fbe1e78cbf2f0cb841a9c85edf1bdc785cabf",
+    "bytes": 9277461,
+    "frames": 1515,
+    "durationSeconds": 50.5,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "videoCodec": "h264",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "aac",
+    "audioRate": 48000,
+    "audioChannels": 2,
+    "audioPacketHash": "0,a,SHA256=202307e0e8016d8ab92c03b1c2504c2af0c9181dad3d8b6197fd02ecb9be7c16",
+    "sameAudioPackets": true,
+    "sourceSha256": "5121bd1efb3395fdc5556dd3e690c84ed04ceaf47c5c3c249099c6ed0236d4aa",
+    "fullDecode": "PASS",
+    "visualReplacement": {
+      "replace": [],
+      "note": "No separate historical intertitle visible in manual 2-second scan, retain complete film."
+    },
+    "credit5s": false
+  },
+  {
+    "id": "76615613524ecbb7f9d64ed6359e2ada9c9483a3e78e0a441287e6acdbe1c1ff",
+    "title": "13.00 • Sporun Görsel Hafızası | Oslo Frogner 1927",
+    "newSha256": "2ce05738d972ff3403ff59409b733de5e8f5daf1b17a814758803c76ce21c4d2",
+    "bytes": 65119640,
+    "frames": 10445,
+    "durationSeconds": 348.166667,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "videoCodec": "h264",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "aac",
+    "audioRate": 48000,
+    "audioChannels": 2,
+    "audioPacketHash": "0,a,SHA256=0117b81f9001387f93e883b4bcf725113d1967d6111615a39fb95dea2203bf0b",
+    "sameAudioPackets": true,
+    "sourceSha256": "76615613524ecbb7f9d64ed6359e2ada9c9483a3e78e0a441287e6acdbe1c1ff",
+    "fullDecode": "PASS",
+    "visualReplacement": {
+      "replace": [
+        [
+          0,
+          22.85,
+          24
+        ]
+      ],
+      "note": "Opening archival metadata and preservation disclaimer removed from picture, retained in rights ledger."
+    },
+    "credit5s": false
+  },
+  {
+    "id": "c7b86f1fb397ab582362bf8b922b44ec9a636cadc420de785cdcc509b84efa57",
+    "title": "13.00 • Kış Sporunun Hafızası | Kızak yarışı, 1920’ler",
+    "newSha256": "099db36df84d42306adb0857b2d447b5d41bd55e1b9fb40a37d6dd0ff70a0d8f",
+    "bytes": 57056561,
+    "frames": 10644,
+    "durationSeconds": 354.8,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "videoCodec": "h264",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "aac",
+    "audioRate": 48000,
+    "audioChannels": 2,
+    "audioPacketHash": "0,a,SHA256=1c3de531889add997387a69c28f36c2d8958d9d67962203a8c2317044afc1ea4",
+    "sameAudioPackets": true,
+    "sourceSha256": "c7b86f1fb397ab582362bf8b922b44ec9a636cadc420de785cdcc509b84efa57",
+    "fullDecode": "PASS",
+    "visualReplacement": {
+      "replace": [
+        [
+          0,
+          12.6,
+          15
+        ]
+      ],
+      "note": "Opening archive metadata and black lead-in replaced; actual vignette and scene transitions retained."
+    },
+    "credit5s": false
+  },
+  {
+    "id": "9e4e437cf6966887686f3822c2f3095a9ed4be3badb0202656bbc53297908cd1",
+    "title": "13.00 • Kış Sporunun Hafızası | Holmenkollen kayak, 1921",
+    "newSha256": "6f20f5ca503f25c50268f5589e857b813ddea23c40d38624111112493ff66b17",
+    "bytes": 63115676,
+    "frames": 10950,
+    "durationSeconds": 365.0,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "videoCodec": "h264",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "aac",
+    "audioRate": 48000,
+    "audioChannels": 2,
+    "audioPacketHash": "0,a,SHA256=9e1f18321886269a33d1ae3ac9746420a1cf9cac77624381410afd95be75dd41",
+    "sameAudioPackets": true,
+    "sourceSha256": "9e4e437cf6966887686f3822c2f3095a9ed4be3badb0202656bbc53297908cd1",
+    "fullDecode": "PASS",
+    "visualReplacement": {
+      "replace": [
+        [
+          0,
+          22.65,
+          23
+        ]
+      ],
+      "note": "Opening archival metadata and preservation disclaimer moved into rights ledger; transition fades preserved."
+    },
+    "credit5s": false
+  },
+  {
+    "id": "647b6738343d66326be97577d95b76e3327be95f4c120108dd06bbc197a18922",
+    "title": "13.00 • Kış Sporunun Hafızası | Sonja Henie ve Arne Lie, 1925",
+    "newSha256": "10f6238533aefa9737fb3d14e0323b40a55e6fb24a6c24a94b52a2d3367dd433",
+    "bytes": 37653418,
+    "frames": 6265,
+    "durationSeconds": 208.833333,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "videoCodec": "h264",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "aac",
+    "audioRate": 48000,
+    "audioChannels": 2,
+    "audioPacketHash": "0,a,SHA256=dfcc49b418c262517ab22bb3625034731beb5e797aea61b2a45b0946db1b921e",
+    "sameAudioPackets": true,
+    "sourceSha256": "647b6738343d66326be97577d95b76e3327be95f4c120108dd06bbc197a18922",
+    "fullDecode": "PASS",
+    "visualReplacement": {
+      "replace": [
+        [
+          0,
+          7.9,
+          8.1
+        ]
+      ],
+      "note": "Opening archival catalogue identification removed; retained genuine figure skating."
+    },
+    "credit5s": false
+  },
+  {
+    "id": "7d78e571d76f3674f2d527d61e977ac663fc80bdf195aa914a1ad85979512842",
+    "title": "13.00 • Kış Sporunun Hafızası | Kongsberg kayak, 1927",
+    "newSha256": "016ded2be6c0b135aba4daff37a454fe2522a1f96a88a4e27a56637bdb86ab4d",
+    "bytes": 41713815,
+    "frames": 6944,
+    "durationSeconds": 231.466667,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "videoCodec": "h264",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "aac",
+    "audioRate": 48000,
+    "audioChannels": 2,
+    "audioPacketHash": "0,a,SHA256=54dfac065fd753e4b004a96c137edb2bf559e6171808c9eb32683b35a8af4290",
+    "sameAudioPackets": true,
+    "sourceSha256": "7d78e571d76f3674f2d527d61e977ac663fc80bdf195aa914a1ad85979512842",
+    "fullDecode": "PASS",
+    "visualReplacement": {
+      "replace": [
+        [
+          0,
+          12.35,
+          12.5
+        ]
+      ],
+      "credit": true,
+      "note": "Opening archival title removed. Original archive slate identifies collection entry [Kongsberg idrettsforening, 1926]; catalogue file named Landsrendet 1927; no new claim about exact year. CC BY author, title, institution, license and modification in 5-second separate credit."
+    },
+    "credit5s": true
+  }
+]

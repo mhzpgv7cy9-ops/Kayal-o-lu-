@@ -1,0 +1,32 @@
+{
+  "id": "76615613524ecbb7f9d64ed6359e2ada9c9483a3e78e0a441287e6acdbe1c1ff",
+  "title": "13.00 • Sporun Görsel Hafızası | Oslo Frogner 1927",
+  "newSha256": "2ce05738d972ff3403ff59409b733de5e8f5daf1b17a814758803c76ce21c4d2",
+  "bytes": 65119640,
+  "frames": 10445,
+  "durationSeconds": 348.166667,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "videoCodec": "h264",
+  "pixelFormat": "yuv420p",
+  "audioCodec": "aac",
+  "audioRate": 48000,
+  "audioChannels": 2,
+  "audioPacketHash": "0,a,SHA256=0117b81f9001387f93e883b4bcf725113d1967d6111615a39fb95dea2203bf0b",
+  "sameAudioPackets": true,
+  "sourceSha256": "76615613524ecbb7f9d64ed6359e2ada9c9483a3e78e0a441287e6acdbe1c1ff",
+  "fullDecode": "PASS",
+  "visualReplacement": {
+    "replace": [
+      [
+        0,
+        22.85,
+        24
+      ]
+    ],
+    "note": "Opening archival metadata and preservation disclaimer removed from picture, retained in rights ledger."
+  },
+  "credit5s": false
+}

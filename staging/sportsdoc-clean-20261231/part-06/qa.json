@@ -1,0 +1,32 @@
+{
+  "id": "647b6738343d66326be97577d95b76e3327be95f4c120108dd06bbc197a18922",
+  "title": "13.00 • Kış Sporunun Hafızası | Sonja Henie ve Arne Lie, 1925",
+  "newSha256": "10f6238533aefa9737fb3d14e0323b40a55e6fb24a6c24a94b52a2d3367dd433",
+  "bytes": 37653418,
+  "frames": 6265,
+  "durationSeconds": 208.833333,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "videoCodec": "h264",
+  "pixelFormat": "yuv420p",
+  "audioCodec": "aac",
+  "audioRate": 48000,
+  "audioChannels": 2,
+  "audioPacketHash": "0,a,SHA256=dfcc49b418c262517ab22bb3625034731beb5e797aea61b2a45b0946db1b921e",
+  "sameAudioPackets": true,
+  "sourceSha256": "647b6738343d66326be97577d95b76e3327be95f4c120108dd06bbc197a18922",
+  "fullDecode": "PASS",
+  "visualReplacement": {
+    "replace": [
+      [
+        0,
+        7.9,
+        8.1
+      ]
+    ],
+    "note": "Opening archival catalogue identification removed; retained genuine figure skating."
+  },
+  "credit5s": false
+}

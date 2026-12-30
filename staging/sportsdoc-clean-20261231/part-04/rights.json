@@ -1,0 +1,164 @@
+{
+  "originalCatalogue": {
+    "id": "c7b86f1fb397ab582362bf8b922b44ec9a636cadc420de785cdcc509b84efa57",
+    "sha256": "c7b86f1fb397ab582362bf8b922b44ec9a636cadc420de785cdcc509b84efa57",
+    "title": "13.00 • Kış Sporunun Hafızası | Kızak yarışı, 1920’ler",
+    "type": "programme",
+    "date": "2026-12-31",
+    "durationSeconds": 354,
+    "bytes": 55191727,
+    "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4203b02fd2096e83eca9ffb06b38b3959e369e2f/staging/winter-sport-20261231-1300/part-01/programme.mp4",
+    "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4203b02fd2096e83eca9ffb06b38b3959e369e2f/staging/winter-sport-20261231-1300/part-01/rights.json",
+    "license": "Club-owned",
+    "creator": "Kayalıoğluspor TV; Norveç Millî Kütüphanesi tarihî film arşivi",
+    "notes": "Gerçek hakları doğrulanmış tarihî kış sporu görüntüleri, özgün Türkçe anlatım ve özgün düşük seviyeli fon. Kaynak/CC BY atıfları görüntüde ve haklar belgesinde. Tam çözümleme ve uzak SHA doğrulandı.",
+    "publishedAt": "2026-12-30T19:19:37.189Z"
+  },
+  "originalRights": {
+    "chapter": {
+      "id": "01",
+      "file": "sled1920.webm",
+      "title": "KARDA HIZ VE DENGE",
+      "place": "OSLO • 1920'LER",
+      "year": "1920'ler",
+      "type": "KIZAK YARIŞI",
+      "credit": "Hans Berge • Norveç Millî Kütüphanesi • Public Domain Mark 1.0",
+      "rightsUrl": "https://commons.wikimedia.org/wiki/File:Akekonkurranse_i_Korketrekkeren_(1920).webm",
+      "license": "Public Domain Mark 1.0 by copyright holder; Hans Berge (died 1934); source silent; archival catalogue date 1920, municipality dates first competition to 1922, hence broad 1920s label",
+      "urn": "no-nb_digifilm_138841_20180808",
+      "factSource": "https://www.oslo.kommune.no/get-file/766284/95d9448bfcec81e5ff18b50c6a544ac27852abcb22191991d3f65e8eefc83aed",
+      "cues": [
+        [
+          2,
+          "Kayalıoğluspor TV'de kış sporunun hafızasına yolculuk ediyoruz. İlk durağımız Norveç'in başkenti Oslo. Yirminci yüzyılın başlarında çekilen bu film, Korketrekken adlı kızak parkurunda toplanan insanları ve kar üzerinde yapılan yarışları gösteriyor. Kış mevsimi, burada yalnızca bir doğa olayı değil, bir spor kültürünün de parçası."
+        ],
+        [
+          54,
+          "Karda kızakla kaymak, Kuzey Avrupa'da hem günlük hayatın hem de eğlencenin bir parçasıydı. Zamanla yarış düzeni, başlangıç ve bitiş noktaları, süre ölçümü ve sporcu hazırlığıyla birlikte ayrı bir yarış geleneği gelişti. Eğlenceden organize spora uzanan bu dönüşümün izlerini eski görüntülerde bulabiliyoruz."
+        ],
+        [
+          112,
+          "Oslo'nun Korketrekken parkuru, on dokuzuncu yüzyılın sonlarına kadar uzanan bir geçmişe sahip. Kentin karlı yamaçları, kızak ve kayak meraklılarını bir araya getiriyordu. Norveç'te kış sporunun yaygınlaşmasında, şehir ile dağ arasındaki ulaşımın gelişmesi de önemli rol oynadı."
+        ],
+        [
+          170,
+          "Kızak sporunda yalnızca hız belirleyici değildir. Virajları doğru dönmek, dengeyi korumak ve yüzeydeki değişimlere uyum sağlamak da önem taşır. Çağdaş yarışlarda özellikle güvenlik standartları, pist tasarımı ve ekipman teknolojisi çok gelişti. Yüz yıl öncesinin koşullarını bugünün kurallarıyla karıştırmamak gerekir."
+        ],
+        [
+          231,
+          "Bu görüntülerde sporun toplumsal boyutu da dikkat çekiyor. Bir yarışın çevresinde toplanan seyirciler, sporcuların dışında da bir hareketlilik oluşturuyor. Bugün mahalle sahalarındaki karşılaşmalarda gördüğümüz ortak heyecan, farklı mevsimlerde ve farklı coğrafyalarda da kendini gösteriyor."
+        ],
+        [
+          296,
+          "Karlı yamaçlardaki bu yarış geleneği, Norveç'in spor geçmişinin önemli parçalarından biri. Bir sonraki bölümde, kayak sporunun en tanınmış merkezlerinden Holmenkollen'e uzanacağız. Orada kayakla atlamanın ilk dönemlerine ait görüntüler bizi bekliyor."
+        ]
+      ],
+      "sha256": "cc8b7ad67833d39e6ab71f8645858e43a0cac1ffdd5d91b6edac106777817c62",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Akekonkurranse_i_Korketrekkeren_%281920%29.webm",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "codec_type": "video",
+            "width": 766,
+            "height": 576,
+            "r_frame_rate": "15/1"
+          }
+        ],
+        "format": {
+          "duration": "354.813000",
+          "size": "66586207"
+        }
+      },
+      "duration": 354.813
+    },
+    "narration": "original Turkish EMA female synthetic voice (offline)",
+    "music": "original quiet procedural pad, no external music",
+    "reproduction": "original video-only footage; archive license in chapter; source credit visible",
+    "finalSha256": "c7b86f1fb397ab582362bf8b922b44ec9a636cadc420de785cdcc509b84efa57"
+  },
+  "newEdits": "Removed inserted club frame/logo/title/credit strip; retained entire original central image with same-scene blurred sides. Manually reviewed original historical title-card ranges replaced with nearby genuine footage from same film; never represented as newly filmed. Original AAC packets copied unchanged; no new music. Source identification and archival disclaimers retained here. CC BY attribution in separate 5s closing card only, if required.",
+  "changes": {
+    "replace": [
+      [
+        0,
+        12.6,
+        15
+      ]
+    ],
+    "note": "Opening archive metadata and black lead-in replaced; actual vignette and scene transitions retained."
+  },
+  "replacementTimeline": [
+    [
+      450,
+      378,
+      "same-film nearby footage"
+    ],
+    [
+      378,
+      10266,
+      "original"
+    ]
+  ],
+  "attribution": {
+    "id": "01",
+    "file": "sled1920.webm",
+    "title": "KARDA HIZ VE DENGE",
+    "place": "OSLO • 1920'LER",
+    "year": "1920'ler",
+    "type": "KIZAK YARIŞI",
+    "credit": "Hans Berge • Norveç Millî Kütüphanesi • Public Domain Mark 1.0",
+    "rightsUrl": "https://commons.wikimedia.org/wiki/File:Akekonkurranse_i_Korketrekkeren_(1920).webm",
+    "license": "Public Domain Mark 1.0 by copyright holder; Hans Berge (died 1934); source silent; archival catalogue date 1920, municipality dates first competition to 1922, hence broad 1920s label",
+    "urn": "no-nb_digifilm_138841_20180808",
+    "factSource": "https://www.oslo.kommune.no/get-file/766284/95d9448bfcec81e5ff18b50c6a544ac27852abcb22191991d3f65e8eefc83aed",
+    "cues": [
+      [
+        2,
+        "Kayalıoğluspor TV'de kış sporunun hafızasına yolculuk ediyoruz. İlk durağımız Norveç'in başkenti Oslo. Yirminci yüzyılın başlarında çekilen bu film, Korketrekken adlı kızak parkurunda toplanan insanları ve kar üzerinde yapılan yarışları gösteriyor. Kış mevsimi, burada yalnızca bir doğa olayı değil, bir spor kültürünün de parçası."
+      ],
+      [
+        54,
+        "Karda kızakla kaymak, Kuzey Avrupa'da hem günlük hayatın hem de eğlencenin bir parçasıydı. Zamanla yarış düzeni, başlangıç ve bitiş noktaları, süre ölçümü ve sporcu hazırlığıyla birlikte ayrı bir yarış geleneği gelişti. Eğlenceden organize spora uzanan bu dönüşümün izlerini eski görüntülerde bulabiliyoruz."
+      ],
+      [
+        112,
+        "Oslo'nun Korketrekken parkuru, on dokuzuncu yüzyılın sonlarına kadar uzanan bir geçmişe sahip. Kentin karlı yamaçları, kızak ve kayak meraklılarını bir araya getiriyordu. Norveç'te kış sporunun yaygınlaşmasında, şehir ile dağ arasındaki ulaşımın gelişmesi de önemli rol oynadı."
+      ],
+      [
+        170,
+        "Kızak sporunda yalnızca hız belirleyici değildir. Virajları doğru dönmek, dengeyi korumak ve yüzeydeki değişimlere uyum sağlamak da önem taşır. Çağdaş yarışlarda özellikle güvenlik standartları, pist tasarımı ve ekipman teknolojisi çok gelişti. Yüz yıl öncesinin koşullarını bugünün kurallarıyla karıştırmamak gerekir."
+      ],
+      [
+        231,
+        "Bu görüntülerde sporun toplumsal boyutu da dikkat çekiyor. Bir yarışın çevresinde toplanan seyirciler, sporcuların dışında da bir hareketlilik oluşturuyor. Bugün mahalle sahalarındaki karşılaşmalarda gördüğümüz ortak heyecan, farklı mevsimlerde ve farklı coğrafyalarda da kendini gösteriyor."
+      ],
+      [
+        296,
+        "Karlı yamaçlardaki bu yarış geleneği, Norveç'in spor geçmişinin önemli parçalarından biri. Bir sonraki bölümde, kayak sporunun en tanınmış merkezlerinden Holmenkollen'e uzanacağız. Orada kayakla atlamanın ilk dönemlerine ait görüntüler bizi bekliyor."
+      ]
+    ],
+    "sha256": "cc8b7ad67833d39e6ab71f8645858e43a0cac1ffdd5d91b6edac106777817c62",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Akekonkurranse_i_Korketrekkeren_%281920%29.webm",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vp9",
+          "codec_type": "video",
+          "width": 766,
+          "height": 576,
+          "r_frame_rate": "15/1"
+        }
+      ],
+      "format": {
+        "duration": "354.813000",
+        "size": "66586207"
+      }
+    },
+    "duration": 354.813
+  }
+}
