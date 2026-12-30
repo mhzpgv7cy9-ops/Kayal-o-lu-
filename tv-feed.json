@@ -5,31 +5,31 @@
   "headlines": [
     {
       "category": "MANİSA",
-      "title": "Ali Şentürk Bigaspor ile anlaştı",
-      "body": "Daha önce Manisaspor forması giyen hücum oyuncusu, Çanakkale ekibiyle yarım sezonluk profesyonel sözleşme imzaladı.",
+      "title": "FUTBOL • 3. Lig 2. Grup: Ali Şentürk Bigaspor'da",
+      "body": "Manisaspor'un eski hücum oyuncusu Ali Şentürk, Çanakkale temsilcisi Bigaspor ile yarım sezonluk profesyonel sözleşme imzaladı. Transfer 30 Aralık'ta duyuruldu.",
       "source": "DHA / Kalenin Sesi (30.12.2026)",
       "url": "https://www.dha.com.tr/yerel-haberler/canakkale/bigaspora-manisadan-transfer-3009422"
     },
     {
+      "category": "DÜNYA",
+      "title": "BASKETBOL • NBA: Indiana Pacers 120–118 LA Clippers",
+      "body": "29 Aralık'ta üçüncü çeyreğin sonlarında 23 sayı geriye düşen Indiana, farkı kapatarak 120-118 kazandı. Pacers, bu sonuçla sezonun 15. galibiyetini aldı.",
+      "source": "NBA resmî maç özeti (29.12.2026)",
+      "url": "https://www.nba.com/watch/list/collection/2026-27-game-recaps"
+    },
+    {
       "category": "TÜRKİYE",
-      "title": "Voleybol okullarına ek süre",
-      "body": "Federasyon, yeterlilik sertifikası başvuruları için son tarihi 31 Mart 2027 olarak güncelledi.",
+      "title": "VOLEYBOL • Türkiye: Spor okullarına ek süre",
+      "body": "Federasyon, voleybol okullarının yeterlilik sertifikası başvurularını 31 Aralık'tan 31 Mart 2027'ye uzattı. Ücretli ve ücretsiz eğitim veren okullar denetime tabi.",
       "source": "Türkiye Voleybol Federasyonu (29.12.2026)",
       "url": "https://tvf.org.tr/icerik/voleybol-okullari-denetim-ve-yeterlilik-sertifikasi-zorunlulugu-hakkinda-duyuru-1"
     },
     {
       "category": "DÜNYA",
-      "title": "Calgary Flames 5–1 San Jose Sharks",
-      "body": "Matt Coronato iki gol attı. Calgary'nin galibiyetiyle San Jose'nin yedi maçlık kazanma serisi sona erdi.",
+      "title": "BUZ HOKEYİ • NHL: Calgary Flames 5–1 San Jose Sharks",
+      "body": "29 Aralık'taki maçta Matt Coronato iki gol attı, Dustin Wolf 21 kurtarış yaptı. San Jose'nin 7 maçlık galibiyet serisi sona erdi. Calgary, 31 Aralık'ta Winnipeg Jets'i ağırlayacak.",
       "source": "NHL / Calgary Flames (29–30.12.2026)",
       "url": "https://www.nhl.com/news/san-jose-sharks-calgary-flames-game-recap-december-29-2026"
-    },
-    {
-      "category": "DÜNYA",
-      "title": "Indiana Pacers 120–118 LA Clippers",
-      "body": "Üçüncü çeyrekte 23 sayı geriye düşen Indiana, karşılaşmayı iki sayı farkla kazandı.",
-      "source": "NBA resmî maç özeti (29.12.2026)",
-      "url": "https://www.nba.com/watch/list/collection/2026-27-game-recaps"
     }
   ],
   "documentary": {
