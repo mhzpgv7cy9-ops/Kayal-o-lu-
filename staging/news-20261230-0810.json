@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "edition": "2026-12-30T08:10:00+03:00",
+  "status": "verified",
+  "headlines": [
+    {
+      "category": "MANİSA",
+      "title": "Atatepe'deki maçların sonuçları",
+      "body": "Manisa ASKF'nin 28 Aralık'ta güncellenen 25 Aralık kayıtlarında Turgutlu Futbol SK 3-2, Gençordu 7-1 galip. Gençlikgücü'nün 571 Yıldırım maçı hükmen 3-0.",
+      "source": "Manisa ASKF • 28 Aralık güncellemesi",
+      "url": "https://manisaaskf.com.tr/fikstur"
+    },
+    {
+      "category": "TÜRKİYE",
+      "title": "U16 Gelişim Ligi'nde Pendikspor ve Fenerbahçe buluşuyor",
+      "body": "Türkiye Futbol Federasyonu'nun fikstüründe 30 Aralık Çarşamba günü Orfa Yapı Pendikspor ile Fenerbahçe U16 karşılaşması saat 13.00'te programda yer alıyor.",
+      "source": "TFF • 30 Aralık fikstürü",
+      "url": "https://www.tff.org/Default.aspx?hafta=2&pageId=1753"
+    },
+    {
+      "category": "TÜRKİYE",
+      "title": "Basketbolda Federasyon Kupası eşleşmeleri açıklandı",
+      "body": "TBF'nin 29 Aralık duyurusuna göre 2027 Erkekler Federasyon Kupası kura çekimi Basketbol Gelişim Merkezi'nde gerçekleştirildi. Türkiye Basketbol Ligi takımları yarışacak.",
+      "source": "TBF • 29 Aralık",
+      "url": "https://www.tbf.org.tr/ligler/16949/haberler"
+    },
+    {
+      "category": "DÜNYA",
+      "title": "Buz hokeyinde Nashville, Tampa Bay'i 5-4 yendi",
+      "body": "NHL'nin 30 Aralık raporuna göre Nashville Predators, Filip Forsberg'in bitime iki saniye kala eşitliği sağlamasının ardından seri atışlarda Tampa Bay'i 5-4 geçti.",
+      "source": "NHL • 30 Aralık",
+      "url": "https://www.nhl.com/news/nashville-predators-tampa-bay-lightning-game-recap-december-29-2026"
+    },
+    {
+      "category": "DÜNYA",
+      "title": "NBA'de Atlanta, Chicago'yu bir sayı farkla geçti",
+      "body": "NBA'nin 29 Aralık tarihli maç özeti kaydına göre Atlanta Hawks, Chicago Bulls karşısında 112-111 galip geldi. Ligin resmi sonuç ekranı da skoru doğruluyor.",
+      "source": "NBA • 29 Aralık",
+      "url": "https://www.nba.com/watch/video/game-recap-hawks-112-bulls-111-dec-29?collection=2026-27-game-recaps&plsrc=nba"
+    }
+  ],
+  "programme": {
+    "title": "08.10 • Yeni spor haberleri",
+    "seconds": 57,
+    "sha256": "642d83e06614eebd141ae3449d501f62a5f31b9931f627b0b33476a27b3cdf5f",
+    "license": "CC0-1.0",
+    "creator": "Kayalıoğluspor TV",
+    "sources": [
+      "https://manisaaskf.com.tr/fikstur",
+      "https://www.tff.org/Default.aspx?hafta=2&pageId=1753",
+      "https://www.tbf.org.tr/ligler/16949/haberler",
+      "https://www.nhl.com/news/nashville-predators-tampa-bay-lightning-game-recap-december-29-2026",
+      "https://www.nba.com/watch/video/game-recap-hawks-112-bulls-111-dec-29?collection=2026-27-game-recaps&plsrc=nba"
+    ],
+    "notes": "Özgün bilgi grafikleri, mevcut transparan kulüp TV logosu ve açık lisanslı EMA Lightning (Apache-2.0) ile çevrimdışı Türkçe yapay zekâ seslendirme. Üçüncü taraf görüntü veya müzik kullanılmadı; CC0 alanı teknik uyum işaretidir, kulüp markasına yeni lisans vermez. Tam çözümleme kontrolü başarılı."
+  },
+  "media": {
+    "path": "staging/news-20261230-0810.mp4",
+    "gitBlobSha": "d463efff82ac66abf06f600d5827ae76f22580a4",
+    "bytes": 5030906,
+    "durationSeconds": 56.688,
+    "video": "H264 1280x720 30fps",
+    "audio": "AAC 48k stereo",
+    "fullDecode": "passed"
+  }
+}
