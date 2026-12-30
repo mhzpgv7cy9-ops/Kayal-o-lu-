@@ -3,7 +3,7 @@
 // with silence during replay, or when there is no authorised microphone.
 // Media is sent via bounded HTTPS requests; no persistent server process.
 import {createCastVoiceProcessor,normalizeCastVoice,castVoiceEnabled,castVoiceSignalMissing} from './cast-voice.js?v=211';
-import {createAdaptiveBitrate} from './cast-adaptive.js?v=211';
+import {createAdaptiveBitrate} from './cast-adaptive.js?v=232';
 const MAX_MEDIA=2_900_000;
 export const DASH_FORMAT=Object.freeze({container:'webm',width:1280,height:720,frameRate:30,codecs:'vp8,opus'});
 export const DASH_PROFILES=Object.freeze({
@@ -12,6 +12,7 @@ export const DASH_PROFILES=Object.freeze({
  '1080p30':Object.freeze({...DASH_FORMAT,width:1920,height:1080,bitrate:6_800_000}),
  '1080p60':Object.freeze({...DASH_FORMAT,width:1920,height:1080,frameRate:60,bitrate:6_800_000})
 });
+export const CAST_TV_PROFILE=Object.freeze({...DASH_PROFILES['720p30'],bitrate:2500000,tvOnly:true});
 export function dashProfile(value){return Object.prototype.hasOwnProperty.call(DASH_PROFILES,value)?DASH_PROFILES[value]:DASH_PROFILES['720p30']}
 
 export function encodeBase64(bytes){
@@ -93,10 +94,10 @@ export function createCastAudioBitrateMeter(){
 const castVideoCapabilities=new WeakMap();
 export async function chooseCastVideoEncoding(media,profile){
  let choices=castVideoCapabilities.get(media);if(!choices){choices=new Map();castVideoCapabilities.set(media,choices)}
- const key=[profile.width,profile.height,profile.frameRate,profile.bitrate].join(':');if(choices.has(key))return choices.get(key);
+ const key=[profile.width,profile.height,profile.frameRate,profile.bitrate,profile.tvOnly===true].join(':');if(choices.has(key))return choices.get(key);
  const chosen=(async()=>{
-  const rates=[profile.bitrate,...(profile.height===1080?[profile.frameRate===60?5_000_000:2_800_000]:[])];
-  for(const bitrate of [...new Set(rates)])for(const mode of profile.height===1080?['variable','constant']:['variable']){
+  const rates=[profile.bitrate,...(profile.tvOnly?[1_200_000]:profile.height===1080?[profile.frameRate===60?5_000_000:2_800_000]:[])];
+  for(const bitrate of [...new Set(rates)])for(const mode of profile.tvOnly?['constant','variable']:profile.height===1080?['variable','constant']:['variable']){
    try{
     const cfg={codec:'vp8',width:profile.width,height:profile.height,framerate:profile.frameRate,bitrate,...(mode==='constant'?{bitrateMode:mode}:{}),latencyMode:'realtime',hardwareAcceleration:'no-preference'};
     const support=await globalThis.VideoEncoder.isConfigSupported(cfg);

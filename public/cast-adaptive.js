@@ -24,6 +24,7 @@ export function initialCastVideoBitrate(mbps,maximum,audioBitrate=128000){return
 // Full HD has the 6.8 Mbps capability ceiling, but ordinary starts return to
 // the known stable rates. A deliberate in-session high setting may raise that ceiling.
 export function safeCastVideoCeiling(profile){
+ if(profile.tvOnly===true)return Math.min(profile.bitrate,2500000);
  const safe=profile.height===1080?(profile.frameRate===60?5000000:2800000):(profile.frameRate===60?3000000:1200000);
  return Math.min(profile.bitrate,safe);
 }

@@ -275,7 +275,7 @@ export function createCastYouTubeHandler({env=process.env,fetchImpl=globalThis.f
    await rate(owner,action,10,3600);
    const e=await recordFor(owner,cfg);if(!e?.record.refresh)throw new YtError(401,'Uzun yayın için Google hesabını yeniden bağlayın ve çevrimdışı erişime izin verin.');
    const {record}=e,channelId=b.channelId,privacy=b.privacy??'private',ext=b.container??'webm',title=text(b.title),width=b.width??1280,height=b.height??720,frameRate=b.frameRate??30,codecs=b.codecs??'vp8,opus',audioBitrate=b.audioBitrate,videoBitrate=b.videoBitrate;
-   if(videoBitrate!==undefined&&![DASH_BITRATES[height+'-'+frameRate],...(height===1080?[6800000]:[])].includes(videoBitrate))throw new YtError(400,'Geçersiz görüntü bit hızı.');
+   if(videoBitrate!==undefined&&![DASH_BITRATES[height+'-'+frameRate],...(height===1080?[6800000]:height===720&&frameRate===30?[2500000]:[])].includes(videoBitrate))throw new YtError(400,'Geçersiz görüntü bit hızı.');
    if(audioBitrate!==undefined&&![96_000,128_000,160_000].includes(audioBitrate))throw new YtError(400,'Geçersiz ses bit hızı.');
    if(b.confirm!==true||channelId!=='UC5hDAWoPiNP-qc9fmiwo7CA'||!record.channels.some(c=>c.id===channelId)||!['private','unlisted','public'].includes(privacy)||!title||!['webm','mp4'].includes(ext)||!(((width===1280&&height===720)||(width===1920&&height===1080))&&[30,60].includes(frameRate))||!(ext==='webm'?/^(?:vp8|vp9|vp09[.0-9]+),opus$/:/^avc1\.[0-9a-fA-F]{6},mp4a\.40\.2$/).test(codecs))throw new YtError(400,'Kanal, yayın başlığı, görünürlük, codec ve açık onay gerekli.');
    const id=randomBytes(32).toString('hex'),createdAt=now();

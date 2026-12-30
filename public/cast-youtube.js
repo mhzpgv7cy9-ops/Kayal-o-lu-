@@ -1,4 +1,4 @@
-import {createCastLiveControl} from './cast-live-control.js?v=211';
+import {createCastLiveControl} from './cast-live-control.js?v=232';
 // Google chooses and authenticates the YouTube channel. The app never asks for
 // a Google password, stores an OAuth token, or sends a stream key to a room.
 const STUDIO='https://studio.youtube.com/';

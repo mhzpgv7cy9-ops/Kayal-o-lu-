@@ -1,6 +1,6 @@
-import {DASH_FORMAT,dashProfile,encodeBase64,openCastAudio,loadCastEncoder,chooseCastVideoEncoding,chooseCastAudioEncoding,createCastLiveEncoder} from './cast-live-encoder.js?v=211';
+import {DASH_FORMAT,CAST_TV_PROFILE,dashProfile,encodeBase64,openCastAudio,loadCastEncoder,chooseCastVideoEncoding,chooseCastAudioEncoding,createCastLiveEncoder} from './cast-live-encoder.js?v=232';
 import {benchmarkCastVideo} from './cast-device.js?v=211';
-import {chooseCastProfile,measureCastUpload,initialCastVideoBitrate,safeCastVideoCeiling,castLiveQualityCeiling,CAST_PROFILE_CHOICES} from './cast-adaptive.js?v=211';
+import {chooseCastProfile,measureCastUpload,initialCastVideoBitrate,safeCastVideoCeiling,castLiveQualityCeiling,CAST_PROFILE_CHOICES} from './cast-adaptive.js?v=232';
 const make=(doc,tag,text)=>{const e=doc.createElement(tag);if(text!=null)e.textContent=text;return e};
 const pause=ms=>new Promise(r=>setTimeout(r,ms));
 const CLUB_CHANNEL='UC5hDAWoPiNP-qc9fmiwo7CA';
@@ -71,7 +71,8 @@ export function createCastLiveControl(doc,{request,getProgramCanvas,getProgramAu
    audio=openCastAudio(doc);let media,mbps=null,videoMode='variable',hardwareAcceleration='no-preference',benchmarkNote='';
    setPhase('preparing','Upload ve kamera kapasitesi ölçülüyor…');
    mbps=await measureCastUpload(request,{encode:encodeBase64});assertCurrent(gen);
-   if(automatic){
+   if(getProgramSourceInfo(false).tvOnly===true&&(automatic||videoQuality.value==='720p30')){profile=CAST_TV_PROFILE;media=await loadCastEncoder(profile);assertCurrent(gen);benchmarkNote='Kamerasız TV için sabit 30 FPS';}
+   else if(automatic){
     const caps=getProgramSourceInfo(true);if(mbps>=4.5&&Math.min(caps.width||0,caps.height||0)>=1080){const larger=await measureCastUpload(request,{bytes:1024*1024,encode:encodeBase64});assertCurrent(gen);if(larger!==null)mbps=larger}
     const requested=chooseCastProfile(mbps??0,getProgramSourceInfo(true));await prepareProgramSource(dashProfile(requested));assertCurrent(gen);
     const actual=getProgramSourceInfo(false),preferred=chooseCastProfile(mbps??0,actual);

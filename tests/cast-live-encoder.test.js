@@ -142,3 +142,21 @@ test('live quality changes are in-session and paired monitor uses an independent
  assert.match(get('public/cast-peer.js'),/qualityAuto.*qualitySmooth.*qualityBalanced.*qualityHigh/);
  assert.match(get('public/broadcast-studio.js'),/peerPreview.commandWithAck\(1,command\)/);
 });
+
+test('TV-only 720p30 attempts constant 2.5 Mbps without changing the match profile, with safe fallback',async()=>{
+ const {chooseCastVideoEncoding,CAST_TV_PROFILE}=await import('../public/cast-live-encoder.js');const {safeCastVideoCeiling,initialCastVideoBitrate}=await import('../public/cast-adaptive.js');const prior=globalThis.VideoEncoder;
+ class Quality{constructor(options){this.options=options}}
+ const media={Quality,canEncodeVideo:async()=>true};
+ try{
+  globalThis.VideoEncoder={isConfigSupported:async config=>({supported:true,config})};
+  assert.deepEqual(await chooseCastVideoEncoding(media,CAST_TV_PROFILE),{bitrate:2500000,mode:'constant'});
+  assert.equal(safeCastVideoCeiling(CAST_TV_PROFILE),2500000);assert.equal(initialCastVideoBitrate(10,2500000),2500000);assert.ok(initialCastVideoBitrate(2,2500000)<1200000);
+  assert.deepEqual(await chooseCastVideoEncoding(media,dashProfile('720p30')),{bitrate:1200000,mode:'variable'});
+  globalThis.VideoEncoder={isConfigSupported:async config=>({supported:config.bitrate<=1200000&&config.bitrateMode!=='constant',config})};
+  assert.deepEqual(await chooseCastVideoEncoding({...media},CAST_TV_PROFILE),{bitrate:1200000,mode:'variable'});
+ }finally{if(prior===undefined)delete globalThis.VideoEncoder;else globalThis.VideoEncoder=prior}
+ const src=readFileSync(new URL('../public/broadcast-studio.js',import.meta.url),'utf8');
+ assert.match(src,/programNeedsAwake\(\).*bulletinStartedAt.*livePhase/);
+ assert.match(src,/bulletinStartedAt=Date.now\(\);void keepAwake\(\)/);
+ assert.match(src,/livePhase=p;if\(p!=='idle'&&p!=='stopping'\)void keepAwake/);
+});
