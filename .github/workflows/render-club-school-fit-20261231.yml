@@ -1,0 +1,71 @@
+name: Fit full club school finale into 546 seconds (isolated staging)
+on:
+  push:
+    branches: ['staging/club-school-fit-20261231']
+    paths: ['staging/club-school-fit-20261231/source.json', '.github/workflows/render-club-school-fit-20261231.yml']
+permissions:
+  contents: write
+concurrency:
+  group: club-school-fit-20261231
+  cancel-in-progress: false
+jobs:
+  fit:
+    if: github.ref == 'refs/heads/staging/club-school-fit-20261231'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/club-school-fit-20261231
+          fetch-depth: 1
+          sparse-checkout: staging/club-school-fit-20261231
+      - name: Preserve every scene and narrated sentence with mild pitch-preserving tempo adjustment
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$GITHUB_WORKSPACE/staging/club-school-fit-20261231"
+          work="$RUNNER_TEMP/fit"
+          mkdir -p "$work"
+          cd "$work"
+          python - "$root" <<'PY'
+          import pathlib,json,subprocess,sys,hashlib
+          root=pathlib.Path(sys.argv[1]);s=json.loads((root/'source.json').read_text())
+          dest=pathlib.Path('source.mp4')
+          subprocess.run(['curl','-fsSL','--retry','3','--max-time','120',s['rawUrl'],'-o',str(dest)],check=True)
+          assert hashlib.sha256(dest.read_bytes()).hexdigest()==s['sha256'] and dest.stat().st_size==s['bytes']
+          PY
+          python - <<'PY'
+          import subprocess,json,pathlib
+          d=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-show_format','-of','json','source.mp4']))
+          v,a=d['streams']; vd=float(v['duration']);ad=float(a['duration']);target=545.8
+          # Finish both complete streams a fraction early, pad only the final frame/quiet tail.
+          vr=vd/(target-0.067); ar=ad/(target-0.067)
+          assert 1.0<=vr<=1.18 and 1.0<=ar<=1.18,(vr,ar)
+          vf=f'setpts=PTS/{vr:.12f},fps=30,tpad=stop_mode=clone:stop_duration=0.18,trim=end_frame=16374,setpts=N/(30*TB)'
+          af=f'atempo={ar:.12f},apad=whole_dur=545.8,atrim=duration=545.8,asetpts=N/SR/TB'
+          subprocess.run(['ffmpeg','-nostdin','-v','error','-xerror','-y','-i','source.mp4','-vf',vf,'-af',af,'-map','0:v','-map','0:a','-c:v','libx264','-preset','veryfast','-crf','26','-pix_fmt','yuv420p','-r','30','-g','300','-keyint_min','30','-sc_threshold','0','-bf','0','-c:a','aac','-ar','48000','-ac','2','-b:a','128k','-movflags','+faststart','programme.mp4'],check=True)
+          pathlib.Path('rate.json').write_text(json.dumps({'sourceVideoDuration':vd,'sourceAudioDuration':ad,'videoTempo':vr,'audioTempo':ar,'targetSeconds':target,'wholeProgrammePreserved':True,'pitchPreserved':True}))
+          PY
+          ffmpeg -nostdin -hide_banner -v info -xerror -threads 2 -i programme.mp4 -map 0:v -map 0:a -af ebur128=peak=true -f null - 2> ebur.log
+          ffprobe -v error -show_streams -show_format -of json programme.mp4 > "$root/probe.json"
+          python - "$root" <<'PY'
+          import pathlib,json,hashlib,sys,re,math
+          root=pathlib.Path(sys.argv[1]);p=pathlib.Path('programme.mp4');d=json.loads((root/'probe.json').read_text());v,a=d['streams'];s=json.loads(pathlib.Path('rate.json').read_text());src=json.loads((root/'source.json').read_text())
+          assert v['codec_name']=='h264' and v['width']==1280 and v['height']==720 and v['avg_frame_rate']=='30/1' and int(v['nb_frames'])==16374
+          assert a['codec_name']=='aac' and a['sample_rate']=='48000' and int(a['channels'])==2
+          dur=float(d['format']['duration']);assert 545.78<=dur<=546.0 and abs(float(v['duration'])-float(a['duration']))<0.09
+          log=pathlib.Path('ebur.log').read_text().split('Summary:')[-1]
+          loud=float(re.search(r'I:\s+(-?[0-9.]+) LUFS',log).group(1));peak=float(re.search(r'Peak:\s+(-?[0-9.]+) dBFS',log).group(1));assert -19<=loud<=-14 and peak<=-1
+          sha=hashlib.sha256(p.read_bytes()).hexdigest()
+          meta={'id':'club-school-20261231-part-4-fit','title':'Amatör Kulübün Okulu | 4. Bölüm: Mahalleden sürdürülebilir kulübe','actualDuration':dur,'durationSeconds':dur,'frames':int(v['nb_frames']),'bytes':p.stat().st_size,'sha256':sha,'format':'1280x720 H264 30fps AAC 48k stereo','fullDecodePassed':True,'integratedLUFS':loud,'truePeakDbTP':peak,'tempoAdjustment':s,'source':src}
+          (root/'qa.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2));(root/'manifest.sha256').write_text(sha+'  programme.mp4\n')
+          print('FIT_QA_PASS',json.dumps(meta,ensure_ascii=False))
+          PY
+          cp programme.mp4 "$root/"
+          (cd "$root"; sha256sum -c manifest.sha256)
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add staging/club-school-fit-20261231
+          git commit -m 'Verified full-length content tempo-fit finale, 545.8 seconds'
+          git push origin HEAD:refs/heads/staging/club-school-fit-20261231
