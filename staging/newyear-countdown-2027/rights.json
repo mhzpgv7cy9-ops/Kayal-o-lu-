@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "title": "2027 Yılbaşı Özel • Sesli geri sayım",
+  "date": "2027-01-01",
+  "durationSeconds": 17,
+  "sha256": "b81f3b95f11a6b70d3fc4311f0e21819708fba46002abd9340caade8a8e35c9b",
+  "bytes": 2206479,
+  "license": "Club-owned",
+  "sources": [
+    {
+      "asset": "Kayalıoğluspor TV club-provided existing logo",
+      "provenance": "Existing project asset, ks-tv-playout-logo.png; transparent original shape retained."
+    },
+    {
+      "asset": "Original animated countdown graphics",
+      "creator": "Kayalıoğluspor TV project",
+      "notes": "Own original program graphic layout; no third-party footage."
+    },
+    {
+      "asset": "Synthetic Turkish narration",
+      "model": "Yazgı-TTS-1 male-03",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/erkamk/yazgi-tts-1/tree/744c2a5101cc53c482fcc9a6202287b359d55017",
+      "notes": "Original script On–Bir and Hoş geldin 2027, Mutlu yıllar Özmacırlar; local synthesis. No protected music. Original simple clock ticks and short sound burst, no third-party audio."
+    }
+  ],
+  "qa": {
+    "fps": 30,
+    "frames": 510,
+    "fullDecode": "PASS",
+    "speechASR": "On, Dokuz, Sekiz, Yedi, Altı, Beş, Dört, Üç, İki, Bir, Hoş geldin 2027, Mutlu yıllar Özmacırlar.",
+    "voiceStarts": "0.112–0.121 seconds after corresponding visual digit, greeting after 10s",
+    "LUFS": -16.3,
+    "truePeakDbTP": -2.3
+  },
+  "notes": "Single-use, manual-only emergency stock option (not assigned to automatic schedule). Exact timing on local device requires countdown timer and known total viewer latency."
+}
