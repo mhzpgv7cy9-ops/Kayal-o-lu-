@@ -1,0 +1,51 @@
+name: Apollo 11 historical-science programme (isolated staging)
+on:
+  push:
+    branches: ['staging/apollo11-20261231']
+    paths: ['staging/apollo11-20261231/input.b64', '.github/workflows/render-apollo11-20261231.yml']
+permissions:
+  contents: write
+concurrency:
+  group: apollo11-20261231
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.ref == 'refs/heads/staging/apollo11-20261231'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/apollo11-20261231
+          fetch-depth: 1
+          sparse-checkout: staging/apollo11-20261231
+      - name: Verify source bundle and render original Turkish narration onto archival footage
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$GITHUB_WORKSPACE/staging/apollo11-20261231"
+          work="$RUNNER_TEMP/apollo11"
+          mkdir -p "$work"
+          base64 -d "$root/input.b64" > "$work/input.zip"
+          cd "$work"
+          echo 'e4c8d49a3644b322cd0c5905d18af1d75f16369e20b32e760164106853f81e1b  input.zip' | sha256sum -c -
+          unzip -q input.zip
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg fonts-dejavu-core
+          fi
+          bash ema/restore.sh
+          EMA_THREADS=3 ema/venv/bin/python ema/render.py --feed script.json --out voices --speed .96 --seed 72 --skip-existing > narrate.log
+          tail -n 1 narrate.log
+          python3 render.py --download --plan
+          python3 render.py
+          (cd out; sha256sum -c manifest.sha256)
+          cp out/* "$root/"
+          cp script.json sources.json narrate.log "$root/"
+          (cd "$root"; sha256sum -c manifest.sha256)
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add staging/apollo11-20261231
+          git commit -m "Verified original Turkish Apollo 11 documentary in three parts"
+          git push origin HEAD:refs/heads/staging/apollo11-20261231
