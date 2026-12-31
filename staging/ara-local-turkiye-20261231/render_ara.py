@@ -27,7 +27,21 @@ def header(row):
  textfit(d,35,675,row['source'],1200,20,False)
  return im,d
 def card(row,variant=0):
- im,d=header(row);rr=row['rows'];n=row['name']
+ n=row['name'];rr=row['rows']
+ if n=='01a-remembrance':
+  im=Image.new('RGB',(1280,720),'#0a0a0a');d=ImageDraw.Draw(im)
+  def centered(y,t,size,bold=True,color='#efefef'):
+   font=ft(d,t,1160,size,bold);d.text(((1280-d.textlength(t,font=font))/2,y),t,font=font,fill=color)
+  centered(62,'ACIMIZ BÜYÜK',40)
+  d.line((280,139,1000,139),fill='#626262',width=2)
+  centered(196,'Muhammet Enes Akgün',50)
+  centered(263,'20 yaşında',27,False,'#bebebe')
+  centered(345,'Ramazan Akadar',50)
+  centered(412,'22 yaşında',27,False,'#bebebe')
+  centered(520,'Ailelerine ve spor camiamıza başsağlığı diliyoruz.',31,False)
+  centered(610,'31 ARALIK 2026  |  KAYALIOĞLUSPOR TV',22,False,'#b8b8b8')
+  out=P/'frames'/f"{n}-{variant}.png";im.save(out);return out
+ im,d=header(row)
  if variant==0:
   rh=min(94,414//len(rr));sy=219
   for i,line in enumerate(rr):

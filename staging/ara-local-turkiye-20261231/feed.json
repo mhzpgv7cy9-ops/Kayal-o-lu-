@@ -1,0 +1,392 @@
+{
+  "state": "FINAL_RESEARCH_VERIFIED",
+  "date": "2026-12-31",
+  "slot": "16:00",
+  "researchCutoff": "2026-12-31T13:57:00+03:00",
+  "headlines": [
+    {
+      "name": "01-open",
+      "display_title": "ARA HABER • 31 ARALIK 2026",
+      "subtitle": "16.00 Ara Haber | Yılın son günü",
+      "category": "MANİSA VE TÜRKİYE",
+      "rows": [
+        "Akhisar futbol camiasının acı kaybı",
+        "Manisa'da yıl sonu hizmet planı",
+        "2027 bütçesi ve çalışma hayatı kararları",
+        "Kasım dış ticaret göstergeleri"
+      ],
+      "stat": [
+        "16.00",
+        "ARA HABER",
+        "31 Aralık 2026"
+      ],
+      "photos": [],
+      "source": "Kayalıoğluspor TV • Haber servisi",
+      "narration": "İyi günler sevgili izleyiciler. Kayalıoğluspor Televizyonu'nda ara haberlerle karşınızdayız. Ben Münevver Şimşek. Yılın son günü Akhisar futbol camiasına ulaşan acı haberle bültenimize başlıyoruz. Eski futbolcumuz Muhammet Enes Akgün ve Karabulutspor oyuncusu Ramazan Akadar, Denizli'deki trafik kazasında hayatlarını kaybetti. Ailelerinin ve sevenlerinin acısını paylaşıyoruz. Ardından Manisa gündemi, yeni yılın kamu kararları ve Türkiye'nin dış ticaret verileriyle devam edeceğiz."
+    },
+    {
+      "name": "01a-remembrance",
+      "display_title": "ACIMIZ BÜYÜK",
+      "subtitle": "Akhisar futbol camiasının acı kaybı",
+      "category": "BAŞSAĞLIĞI",
+      "rows": [
+        "Muhammet Enes Akgün • 20 yaşında",
+        "Ramazan Akadar • 22 yaşında",
+        "Karabulutspor futbolcuları",
+        "Ailelerine ve spor camiamıza başsağlığı"
+      ],
+      "stat": [
+        "31",
+        "ARALIK",
+        "2026"
+      ],
+      "photos": [],
+      "source": "Karabulutspor açıklaması • 31 Aralık 2026",
+      "narration": "Denizli'nin Acıpayam ilçesindeki bir trafik kazası, Akhisar futbol ailesini yasa boğdu. Yirmi yaşındaki Muhammet Enes Akgün ile yirmi iki yaşındaki Ramazan Akadar yaşamını yitirdi. İki genç futbolcunun da Karabulutspor'da forma giydiği, kulübün yayınladığı başsağlığı mesajıyla duyuruldu. Muhammet Enes Akgün, Kayalıoğluspor için de hepimizin tanıdığı bir isimdi. Geçen sezon sarı kırmızılı formamızı giyen genç futbolcu, on iki Aralık iki bin yirmi beş tarihli maç haberinde yer alan Sazobaspor karşılaşmasında takımımızın ikinci golünü yetmiş beşinci dakikada kaydetmişti. Kayalıoğluspor'un iki sıfır kazandığı o mücadele, onun emek verdiği günlerden biriydi. Bugün iki genç sporcuya veda etmenin derin üzüntüsünü yaşıyoruz. Kayalıoğluspor Televizyonu olarak Muhammet Enes Akgün'e ve Ramazan Akadar'a Allah'tan rahmet; ailelerine, yakınlarına, Karabulutspor camiasına ve bütün Akhisar futbol ailesine sabır ve başsağlığı diliyoruz."
+    },
+    {
+      "name": "02-local-market",
+      "display_title": "AKHİSAR'DA PAZARA EK BİR GÜN",
+      "subtitle": "30 Aralık duyurusu • 31 Aralık uygulaması",
+      "category": "YEREL GÜNDEM",
+      "rows": [
+        "Çarşamba Pazarı • 31 Aralık Perşembe de açık",
+        "Akhisar Pazarcılar Odası Başkanı Mustafa Güral'ın duyurusu",
+        "Ek pazar günü yılbaşı alışverişi için düzenlendi"
+      ],
+      "stat": [
+        "31",
+        "ARALIK",
+        "Ek ziyaret günü"
+      ],
+      "photos": [
+        "akhisar"
+      ],
+      "source": "Akhisar Pazarcılar Odası açıklaması • Akhisar Haber",
+      "narration": "Akhisar'da yılbaşı alışverişi yapan vatandaşları ilgilendiren bir gelişmeyi aktaralım. Akhisar Pazarcılar Odası Başkanı Mustafa Güral, dün yaptığı açıklamada, olağan Çarşamba Pazarı'nın Perşembe günü de hizmet vereceğini duyurdu. Böylece bugün, otuz bir Aralık'ta da alışveriş yapma imkânı bulunuyor. Bu yılın son alışveriş gününde yerel esnafın ve üreticinin ürünlerini vatandaşlarla buluşturan pazar, alışılmış çarşamba programına bir gün daha eklemiş oluyor. Alışverişe gitmeden önce güncel kapanış saatinin ilgili birimden öğrenilmesi yerinde olur. Yeni yıl hazırlığında mahalle pazarları, esnaf ile tüketicinin doğrudan buluştuğu önemli alışveriş noktaları arasında yer alıyor."
+    },
+    {
+      "name": "03-local-service",
+      "display_title": "MANİSA'DA YILBAŞI HİZMET HAZIRLIĞI",
+      "subtitle": "30 Aralık kamu açıklaması • Bu gece için plan",
+      "category": "YEREL KAMU HİZMETLERİ",
+      "rows": [
+        "6.422 personel • 1.687 ekip planlandı",
+        "Sağlık, trafik, altyapı ve gıda denetimleri",
+        "Yılbaşı süresince koordinasyon",
+        "Acil durumlarda 112"
+      ],
+      "stat": [
+        "6.422",
+        "PERSONEL",
+        "İl genelinde planlanan"
+      ],
+      "photos": [
+        "municipality"
+      ],
+      "source": "Manisa Valiliği açıklaması • 30 Aralık",
+      "narration": "Manisa'da yeni yılı karşılarken kamu kurumlarının hazırlık planı duyuruldu. Valiliğin dün kamuoyuyla paylaştığı yılbaşı planına göre il genelinde güvenlik, sağlık, trafik, altyapı ve gıda denetimi alanlarında altı bin dört yüz yirmi iki personel ile bin altı yüz seksen yedi ekip görevlendirilecek. Valilik, vatandaşların yeni yılı güven içinde karşılaması için ilgili kurumlar arasında koordinasyon sağlandığını bildirdi. Belediye hizmetleri ile ulaşım, enerji ve iletişim alanında görev yapan kuruluşların da ihtiyaç halinde müdahaleye hazır olması planlandı. Yılbaşı süresince kamu hizmetlerinin devamlılığı için açıklanan bu sayılar görevlendirme planına ait. Özellikle yeni yıl kutlamaları için dışarı çıkacak vatandaşların trafik kurallarına uyması ve acil yardım araçlarına geçiş hakkı tanıması önem taşıyor. Acil yardım gerektiren bir durumda yüz on iki numaralı Acil Çağrı Merkezi'nden yardım istenebilir."
+    },
+    {
+      "name": "03a-library-culture",
+      "display_title": "MANİSA'DA KÜLTÜR VE KÜTÜPHANE TAKVİMİ",
+      "subtitle": "Şehzadeler • Yeni yıl için açıklanan program",
+      "category": "YEREL KÜLTÜR VE SANAT",
+      "rows": [
+        "31 Aralık: kütüphane 08.00–19.00",
+        "1 Ocak 2027: kapalı • 2 Ocak normal düzen",
+        "3 Ocak Pazar • 20.00 Türk Sanat Müziği konseri",
+        "Ferdi Zeyrek Millet Çarşısı • Ücretsiz"
+      ],
+      "stat": [
+        "03",
+        "OCAK",
+        "20.00 • Ücretsiz konser"
+      ],
+      "photos": [],
+      "source": "Şehzadeler Belediyesi • 29 ve 30 Aralık duyuruları",
+      "narration": "Manisa'da kültür ve sanat takvimine kısa bir bakalım. Şehzadeler Belediyesi Kütüphanesi, dün ilan edilen yeni yıl çalışma düzeni kapsamında bugün akşam saat yediye kadar hizmet verecek. Bir Ocak resmi tatilinde kapalı olacak kütüphane, iki Ocak Cumartesi günü olağan çalışma düzenine dönecek. Sessiz çalışma salonu normal günlerde sabah sekizden gece on bire kadar açık. Sesli çalışma salonu, okuma salonu ve çocuk kütüphanesinin olağan saatleri ise sabah on ile akşam yedi. Yeni yılın ilk hafta sonu için bir de müzik etkinliği duyuruldu. Şehzadeler Belediyesi Türk Sanat Müziği korosu, üç Ocak Pazar günü saat yirmide Ferdi Zeyrek Millet Çarşısı'nda konser verecek. Kültür Bakanlığı sanatçısı Aydın Özen yönetimindeki yaklaşık kırk kişilik koronun otuz eser seslendirmesi planlanıyor. Konsere giriş ücretsiz."
+    },
+    {
+      "name": "03b-izmir-culture",
+      "display_title": "İZMİR'DE ÇOCUKLAR MÜZİKLE YENİ YILI KARŞILADI",
+      "subtitle": "31 Aralık • Ahmed Adnan Saygun Sanat Merkezi",
+      "category": "EGE • KÜLTÜR VE SANAT",
+      "rows": [
+        "7–10 yaş grubu için ücretsiz atölye",
+        "Müzik eğitmeni İlknur Diyar",
+        "Ukulele, ritim çalışmaları ve dans",
+        "İzmir Büyükşehir Belediyesi'nin 31 Aralık açıklaması"
+      ],
+      "stat": [
+        "7–10",
+        "YAŞ",
+        "Çocuk müzik atölyesi"
+      ],
+      "photos": [
+        "saygun"
+      ],
+      "source": "İzmir Büyükşehir Belediyesi • 31 Aralık",
+      "narration": "Ege'nin kültür sanat gündeminde İzmir'den bir haber daha var. İzmir Büyükşehir Belediyesi'nin bugün yayımladığı açıklamaya göre Ahmed Adnan Saygun Sanat Merkezi'nde çocuklara yönelik yeni yıl şarkıları atölyesi gerçekleştirildi. Yedi ile on yaş arasındaki çocuklar, müzik eğitmeni İlknur Diyar eşliğinde ücretsiz düzenlenen çalışmaya katıldı. Atölyede ukulele eşliğinde şarkılar söylendi; ritim oyunları, dans ve hareket çalışmaları bir araya getirildi. Müzikle tanışma fırsatı sunan etkinlikte çocuklar ve aileleri de yeni yıl öncesinde bir araya geldi. Sanat merkezinin programındaki bu çalışma, erken yaşlarda müzikle ilişki kurmayı ve çocukların etkin katılımını teşvik eden bir kültür etkinliği oldu."
+    },
+    {
+      "name": "04-budget",
+      "display_title": "2027 MERKEZİ YÖNETİM BÜTÇESİ YAYIMLANDI",
+      "subtitle": "31 Aralık 2026 • 33477 Mükerrer | Kanun no. 7600",
+      "category": "TÜRKİYE • KAMU EKONOMİSİ",
+      "rows": [
+        "Genel bütçe ödenekleri: 27,064 trilyon TL",
+        "Genel bütçe tahmini gelirleri: 23,183 trilyon TL",
+        "Özel bütçeli idarelerin ödeneği: 2,359 trilyon TL",
+        "Düzenleyici ve denetleyici kurumlar: 115,22 milyar TL"
+      ],
+      "stat": [
+        "7600",
+        "SAYILI KANUN",
+        "2027 yılı bütçe çerçevesi"
+      ],
+      "photos": [
+        "tbmm"
+      ],
+      "source": "Resmî Gazete • 31 Aralık • 7600 sayılı Kanun",
+      "narration": "Türkiye gündeminde yılın son gününün en önemli resmi yayınlarından biri yeni bütçe kanunu. Türkiye Büyük Millet Meclisi tarafından yirmi bir Aralık'ta kabul edilen iki bin yirmi yedi yılı Merkezi Yönetim Bütçe Kanunu, bugün Resmî Gazete'nin birinci mükerrer sayısında yayımlandı. Kanunda genel bütçe kapsamındaki kamu idarelerine yaklaşık yirmi yedi trilyon altmış dört milyar lira ödenek ayrıldığı belirtiliyor. Genel bütçe gelirleri ise yaklaşık yirmi üç trilyon yüz seksen üç milyar lira olarak tahmin edildi. Bunların yanı sıra özel bütçeli idarelere yaklaşık iki trilyon üç yüz elli dokuz milyar, düzenleyici ve denetleyici kurumlara da yaklaşık yüz on beş milyar lira ödenek verildi. Bu rakamlar bütçe kanunundaki farklı idare türlerine ait. Hazine yardımları ve bütçe içi transferler nedeniyle bunları basitçe toplamak, merkezi yönetim bütçesinin gerçekleşmiş harcamasını göstermez. Genel bütçe ödenekleriyle öngörülen gelirler arasındaki farkın net borçlanmayla karşılanması kanunda düzenleniyor. İki bin yirmi yedi yılı içerisindeki gerçekleşmeler ise bütçe uygulama sonuçları açıklandıkça belli olacak."
+    },
+    {
+      "name": "05-work-safety",
+      "display_title": "İŞYERLERİNDE ACİL DURUM YÖNETMELİĞİ YENİLENDİ",
+      "subtitle": "31 Aralık 2026 • Resmî Gazete",
+      "category": "TÜRKİYE • ÇALIŞMA HAYATI",
+      "rows": [
+        "500+ çalışan: OED 1 Ocak 2027'den itibaren",
+        "200–499 çalışan: 1 Ocak 2028",
+        "100–199 çalışan: 1 Ocak 2029",
+        "Yangın tatbikatı: her yıl • Diğer tatbikatlar risk sınıfına göre"
+      ],
+      "stat": [
+        "100+",
+        "ÇALIŞAN",
+        "Kademeli uygulama"
+      ],
+      "photos": [
+        "aed",
+        "factory"
+      ],
+      "source": "Çalışma ve Sosyal Güvenlik Bakanlığı • Resmî Gazete",
+      "narration": "Çalışma hayatını ilgilendiren yeni bir düzenleme de bugün yayımlandı. İşyerlerinde acil durumlara ilişkin yönetmelikte yapılan değişiklikle, acil durumlarda uyarı, müdahale, tahliye ve ilk yardım ekipmanlarının kolay erişilebilir koşullarda tutulması öngörülüyor. Yüz ve üzeri çalışanı bulunan işyerlerine taşınabilir otomatik şok cihazı bulundurma yükümlülüğü getirildi. Bu cihazın acil durum planlarına da eklenmesi gerekiyor. Uygulama işyerlerindeki çalışan sayısına göre kademeli başlayacak. Beş yüz ve üzeri çalışanı bulunan işyerleri için tarih bir Ocak iki bin yirmi yedi. İki yüz ile dört yüz doksan dokuz çalışanı olanlar için bir Ocak iki bin yirmi sekiz. Yüz ile yüz doksan dokuz çalışanı olan işyerleri içinse bir Ocak iki bin yirmi dokuz. Patlayıcı ortam oluşabilecek alanlar ve yer altı maden çalışma alanları konusunda özel istisnalar bulunuyor. Genel yönetmelik kapsamında yangın tatbikatının her yıl yapılması öngörülürken, diğer acil durumların tatbikatları da işyerinin risk sınıfına göre düzenleniyor. Mevcut acil durum planlarının bir yıl içerisinde gözden geçirilmesi isteniyor. İşletmeler kendi çalışma koşullarına uygulanacak hükümleri ilgili yönetmelik ve iş sağlığı güvenliği uzmanları aracılığıyla değerlendirebilecek."
+    },
+    {
+      "name": "06-farm-credit",
+      "display_title": "TARIMSAL ÜRETİME YENİ FİNANSMAN ÇERÇEVESİ",
+      "subtitle": "12190 sayılı Cumhurbaşkanı Kararı • 31 Aralık",
+      "category": "TÜRKİYE • TARIM VE KIRSAL KALKINMA",
+      "rows": [
+        "Hazine faiz destekli tarım kredileri",
+        "1 Ocak 2027 – 31 Aralık 2029",
+        "Ziraat Bankası ve Tarım Kredi Kooperatifleri",
+        "Konu ve üst limitler karara tabi"
+      ],
+      "stat": [
+        "2027–29",
+        "TARIM KREDİSİ",
+        "3 yıllık dönem"
+      ],
+      "photos": [
+        "olive"
+      ],
+      "source": "Resmî Gazete • Karar 12190, madde 3",
+      "narration": "Akhisar ve Manisa gibi üretimle geçimini sağlayan bölgeler için de önemli bir karar var. Bugünkü Resmî Gazete'de yayımlanan on iki bin yüz doksan sayılı karar, tarımsal üretim için Hazine faiz destekli yatırım ve işletme kredilerinin yeni çerçevesini belirledi. Ziraat Bankası ile Tarım Kredi Kooperatifleri, ilgili şartları sağlayan üreticiler için bir Ocak iki bin yirmi yedi ile otuz bir Aralık iki bin yirmi dokuz arasında destekli kredi kullandırabilecek. Karar, kredi konularına göre geçerli indirim oranlarını ve kredi üst limitlerini belirleyen ek hükümler içeriyor. Her başvuru sahibine otomatik kredi verilmesi anlamına gelmiyor. Üretim konusu, başvuru sahibinin durumu ve yetkili kurumların değerlendirmesi önemli olacak. Üç yıllık bu düzenlemenin amacı, tarım sektöründeki yatırım ve işletme finansmanı ihtiyaçlarına uygun koşullar sağlamak. Üreticilerin bir yatırım planına başlamadan önce kendi koşullarını ilgili kurumdan öğrenmesi, bütçesini buna göre oluşturması yararına."
+    },
+    {
+      "name": "07-rural",
+      "display_title": "KIRSAL KALKINMADA YENİ DÖNEM",
+      "subtitle": "12195 sayılı Cumhurbaşkanı Kararı • 31 Aralık",
+      "category": "TÜRKİYE • TARIM VE KIRSAL KALKINMA",
+      "rows": [
+        "2027–2029 Kırsal Kalkınma Yatırım Programı",
+        "Kadın ve genç girişimciler ile tarımsal örgütler öncelikli",
+        "Akıllı tarım, veri yönetimi ve yenilenebilir enerji yatırımları",
+        "Uygulama ayrıntıları ilgili tebliğle belirlenecek"
+      ],
+      "stat": [
+        "2027–29",
+        "KIRSAL YATIRIM",
+        "Yeni karar çerçevesi"
+      ],
+      "photos": [
+        "olive"
+      ],
+      "source": "Resmî Gazete • Karar 12195, madde 1–2",
+      "narration": "Tarıma ilişkin bir başka başlık kırsal kalkınma destekleri. On iki bin yüz doksan beş sayılı karar, iki bin yirmi yedi ile iki bin yirmi dokuz yılları arasındaki Kırsal Kalkınma Yatırım Programı için yeni çerçeveyi oluşturuyor. Kararın kapsamına, tarımsal amaçlı örgütler, kadın ve genç girişimciler öncelikli olmak üzere gerçek ve tüzel kişilerin tarıma dayalı yatırımları giriyor. Kırsal alanda farklı gelir kaynakları oluşturulması, küçük ve orta boy işletmelerin desteklenmesi, tarımsal altyapının güçlendirilmesi ve yeni teknolojilerin yaygınlaşması amaçlanıyor. Akıllı tarım uygulamaları, sensör ve veri yönetimi, otomasyon, üretimi izleyen teknolojiler ve ilgili tesislerde yenilenebilir enerji kullanımı da yatırım konuları arasında. Hangi yatırım konularının hangi illerde uygulanacağı ve başvuru şartları gibi ayrıntılar yayımlanacak tebliğle belirlenecek. Bu nedenle bugün yayımlanan karar, Manisa'da belirli bir başvurunun açıldığı şeklinde yorumlanmamalı. İlgili uygulama çağrıları yayımlandığında hangi projelerin destek kapsamına girebileceği daha net anlaşılacak."
+    },
+    {
+      "name": "08-rd",
+      "display_title": "TEKNOLOJİ VE AR-GE ÇALIŞANLARI İÇİN TAKVİM",
+      "subtitle": "12189 sayılı karar • 1 Ocak 2027 yürürlük",
+      "category": "TÜRKİYE • TEKNOLOJİ VE EKONOMİ",
+      "rows": [
+        "31 Mart 2027'ye dek bilişim personeli: %100",
+        "Diğer personel: %75",
+        "1 Nisan 2027 – 31 Aralık 2028: tüm personel %80",
+        "Oranlar merkez dışında geçirilen teşvik kapsamındaki sürelere ilişkin"
+      ],
+      "stat": [
+        "%80",
+        "YENİ ORAN",
+        "1 Nisan 2027 sonrası"
+      ],
+      "photos": [
+        "factory"
+      ],
+      "source": "Resmî Gazete • Karar 12189",
+      "narration": "Teknoloji geliştirme bölgelerinde, araştırma geliştirme ve tasarım merkezlerinde çalışanları ilgilendiren vergi teşviki düzenlemesi de bugün yayımlandı. On iki bin yüz seksen dokuz sayılı karar uyarınca, merkez veya bölge dışında geçirilen ve gelir vergisi stopajı teşvikine konu edilebilecek süreler bakımından geçerli oran otuz bir Mart iki bin yirmi yediye kadar bilişim personelinde yüzde yüz, diğer personelde yüzde yetmiş beş olarak uygulanacak. Bir Nisan iki bin yirmi yediden otuz bir Aralık iki bin yirmi sekize kadar ise oran bütün personel için yüzde seksen olacak. Burada söz konusu olan, teşvik kapsamında dikkate alınabilecek merkez dışı sürelerin oranı. Bütün çalışanların iş yerinden uzakta çalışma hakkının aynı oranda otomatik olarak tanındığı anlamına gelmiyor. Karar bir Ocak itibarıyla yürürlüğe girecek. Teknoloji ve araştırma yatırımlarında faaliyet gösteren işletmeler uygulamanın kendi çalışma düzenlerine etkisini ilgili mevzuat çerçevesinde değerlendirebilecek."
+    },
+    {
+      "name": "09-trade",
+      "display_title": "KASIMDA İHRACAT VE İTHALAT ARTTI",
+      "subtitle": "TÜİK ve Ticaret Bakanlığı • 31 Aralık 10.00",
+      "category": "TÜRKİYE • EKONOMİ",
+      "rows": [
+        "İhracat: 24,565 milyar $ / +%9,1",
+        "İthalat: 34,986 milyar $ / +%14,6",
+        "Dış ticaret açığı: 10,421 milyar $ / +%30,1",
+        "Enerji ve parasal olmayan altın hariç açık: 1,980 milyar $"
+      ],
+      "stat": [
+        "10,421",
+        "MİLYAR $",
+        "Kasım dış ticaret açığı"
+      ],
+      "photos": [
+        "port1",
+        "port2"
+      ],
+      "source": "Türkiye İstatistik Kurumu • Ticaret Bakanlığı",
+      "narration": "Türkiye ekonomisinden yılın son gününün açıklanan dış ticaret verilerine geçiyoruz. Türkiye İstatistik Kurumu ve Ticaret Bakanlığı iş birliğiyle hazırlanan kasım ayı geçici dış ticaret istatistikleri bugün saat onda yayımlandı. Genel ticaret sistemi hesabına göre Türkiye'nin kasım ihracatı geçen yılın aynı ayına göre yüzde dokuz tam onda bir artarak yirmi dört milyar beş yüz altmış beş milyon dolara ulaştı. Aynı ay ithalat da yüzde on dört tam onda altı artarak otuz dört milyar dokuz yüz seksen altı milyon dolar oldu. Böylece ithalat değerinin ihracatı aşan kısmı, yani dış ticaret açığı on milyar dört yüz yirmi bir milyon dolar olarak gerçekleşti. Geçen yılın kasım ayına göre bu açık yüzde otuz tam onda bir arttı. Enerji ürünleri ile parasal olmayan altın dışarıda bırakıldığında ise kasım ayının dış ticaret açığı bir milyar dokuz yüz seksen milyon dolar. Farklı hesapların ayrı tutulması önemli; toplam dış ticaret açığı ile enerji ve altın dışındaki açık aynı gösterge değil."
+    },
+    {
+      "name": "10-trade-year",
+      "display_title": "İLK 11 AYDA DIŞ TİCARET VE ÜRETİM",
+      "subtitle": "TÜİK • Ocak–Kasım 2026 | Genel ticaret sistemi",
+      "category": "TÜRKİYE • EKONOMİ",
+      "rows": [
+        "11 aylık ihracat: 261,355 milyar $ / +%5,8",
+        "Kasım ihracatında imalat sanayii payı: %93,3",
+        "Kasım ithalatında ara malları payı: %73,3",
+        "İlk 11 ay: Almanya en büyük ihracat pazarı, Çin en büyük ithalat kaynağı"
+      ],
+      "stat": [
+        "261,355",
+        "MİLYAR $",
+        "11 aylık ihracat"
+      ],
+      "photos": [
+        "port2",
+        "factory"
+      ],
+      "source": "Türkiye İstatistik Kurumu • Ticaret Bakanlığı",
+      "narration": "Aynı veri setine yılın ilk on bir ayı açısından baktığımızda ihracatın iki yüz altmış bir milyar üç yüz elli beş milyon dolara ulaştığını görüyoruz. Bu, geçen yılın ocak kasım dönemine göre yüzde beş tam onda sekiz artış anlamına geliyor. Kasım ayında ihracatın yüzde doksan üç tam onda üçünü imalat sanayisi ürünleri oluşturdu. İthalatın ise yüzde yetmiş üç tam onda üçü ara mallarından meydana geldi. Bu ayrım, dışarıdan alınan malların önemli bölümünün üretim süreçlerinde kullanılabilecek girdiler olduğunu gösteriyor. Ocak kasım döneminde Türkiye'nin en büyük ihracat pazarı Almanya, en fazla ithalat yaptığı ülke ise Çin oldu. Manisa da geniş bir imalat sanayisi ve tarımsal üretim altyapısına sahip bir il. Açıklanan bu göstergeler Türkiye genelindeki toplamları ifade ediyor. Yılın tamamına ilişkin aralık verileri yayımlandığında iki bin yirmi altının toplam dış ticaret tablosu da netleşecek."
+    },
+    {
+      "name": "99-close",
+      "display_title": "YILIN SON ARA HABERİ • 31 ARALIK",
+      "subtitle": "Manisa ve Türkiye gündemi",
+      "category": "KAYALIOĞLUSPOR TV",
+      "rows": [
+        "2027 bütçe ve çalışma hayatı kararları yayımlandı",
+        "Kırsal kalkınma ve tarımsal finansman yeni çerçevesi",
+        "Kasım dış ticaret verileri açıklandı"
+      ],
+      "stat": [
+        "2027",
+        "YENİ YIL",
+        "Sağlık, huzur, dayanışma"
+      ],
+      "photos": [],
+      "source": "Kayalıoğluspor TV • Haber servisi",
+      "narration": "Kayalıoğluspor Televizyonu ara haberlerinde aktardığımız gelişmeler şimdilik bu kadar. Yeni gelişmelerle ana haberlerimizde yeniden karşınızda olacağız. Bugün aramızdan ayrılan iki genç futbolcuyu bir kez daha saygıyla anıyoruz. Ben Münevver Şimşek. Hepinize sağlıklı ve huzurlu bir akşamüstü diliyorum. Yayınımız devam ediyor."
+    }
+  ],
+  "photos": {
+    "port1": {
+      "file": "port-izmir-1.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Port_of_%C4%B0zmir%2C_2013_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Port_of_İzmir,_2013_01.jpg",
+      "label": "İZMİR LİMANI • 27 EYLÜL 2013",
+      "credit": "SusaTom • CC0",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Liman arşivi; bugünkü dış ticaret verisinin çekimi değil."
+    },
+    "port2": {
+      "file": "port-izmir-2.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/9/92/Port_of_%C4%B0zmir%2C_2013_03.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Port_of_İzmir,_2013_03.jpg",
+      "label": "İZMİR LİMANI • 27 EYLÜL 2013",
+      "credit": "SusaTom • CC0",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "İzmir yük limanı arşiv görüntüsü."
+    },
+    "aed": {
+      "file": "aed.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/4/43/Saver_One_AED.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Saver_One_AED.jpg",
+      "label": "OTOMATİK DIŞ DEFİBRİLATÖR • 25 ŞUBAT 2015",
+      "credit": "Anatoliy Smaga • CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Cihaz örneği; yeni düzenleme belirli bir markayı zorunlu kılmıyor."
+    },
+    "factory": {
+      "file": "manisa-factory.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Vestel_City_Manisa.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Vestel_City_Manisa.jpg",
+      "label": "MANİSA SANAYİSİ • 8 NİSAN 2015",
+      "credit": "Teun1988 • CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vestel üretim alanı arşivi; işletmenin yeni yönetmeliğe uyumuna dair tespit değildir."
+    },
+    "municipality": {
+      "file": "manisa-municipality.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Manisabb.jpg/1280px-Manisabb.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Manisabb.jpg",
+      "label": "MANİSA BÜYÜKŞEHİR BELEDİYESİ • 15 KASIM 2024",
+      "credit": "Horrificdetective • CC BY 4.0",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "Belediye binası arşivi."
+    },
+    "akhisar": {
+      "file": "akhisar-street.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Akhisar_General_view_6174.jpg/960px-Akhisar_General_view_6174.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Akhisar_General_view_6174.jpg",
+      "label": "AKHİSAR SOKAKLARI • 20 MART 2007",
+      "credit": "Dosseman • CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "İlçenin arşiv görünümü; bugünkü pazar veya olay görüntüsü değildir."
+    },
+    "olive": {
+      "file": "olive-grove.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Pelitk%C3%B6yde_bir_zeytinlik%2C_T%C3%BCrkiye.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pelitköyde_bir_zeytinlik,_Türkiye.jpg",
+      "label": "PELİTKÖY, BALIKESİR • ZEYTİNLİK • 2010 ARŞİVİ",
+      "credit": "Ollios • CC BY 3.0",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "note": "Ege zeytin tarımı arşivi; yeni kredi/destek başvurusu veya Kayalıoğlu çekimi değildir."
+    },
+    "tbmm": {
+      "file": "tbmm.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/TBMM_meclis_binas%C4%B1_1.jpg/1280px-TBMM_meclis_binas%C4%B1_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:TBMM_meclis_binası_1.jpg",
+      "label": "TÜRKİYE BÜYÜK MİLLET MECLİSİ • 2023",
+      "credit": "Modern primat • CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Meclis binası arşiv görüntüsü; kanunun kabul edildiği oturum görüntüsü değil."
+    },
+    "saygun": {
+      "file": "saygun-arts-center.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Ahmet_Adnan_Saygun_Art_Center_in_Izmir.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ahmet_Adnan_Saygun_Art_Center_in_Izmir.jpg",
+      "label": "AHMED ADNAN SAYGUN SANAT MERKEZİ • 19 OCAK 2008",
+      "credit": "Ender Yıldırım (Enderender)",
+      "license": "PD, author release",
+      "note": "Sanat merkezi arşiv fotoğrafı; bugünkü çocuk atölyesi görüntüsü değildir."
+    }
+  }
+}

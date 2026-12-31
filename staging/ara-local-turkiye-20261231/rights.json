@@ -1,0 +1,89 @@
+{
+  "visuals": {
+    "port1": {
+      "file": "port-izmir-1.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Port_of_%C4%B0zmir%2C_2013_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Port_of_İzmir,_2013_01.jpg",
+      "label": "İZMİR LİMANI • 27 EYLÜL 2013",
+      "credit": "SusaTom • CC0",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Liman arşivi; bugünkü dış ticaret verisinin çekimi değil."
+    },
+    "port2": {
+      "file": "port-izmir-2.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/9/92/Port_of_%C4%B0zmir%2C_2013_03.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Port_of_İzmir,_2013_03.jpg",
+      "label": "İZMİR LİMANI • 27 EYLÜL 2013",
+      "credit": "SusaTom • CC0",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "İzmir yük limanı arşiv görüntüsü."
+    },
+    "aed": {
+      "file": "aed.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/4/43/Saver_One_AED.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Saver_One_AED.jpg",
+      "label": "OTOMATİK DIŞ DEFİBRİLATÖR • 25 ŞUBAT 2015",
+      "credit": "Anatoliy Smaga • CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Cihaz örneği; yeni düzenleme belirli bir markayı zorunlu kılmıyor."
+    },
+    "factory": {
+      "file": "manisa-factory.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Vestel_City_Manisa.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Vestel_City_Manisa.jpg",
+      "label": "MANİSA SANAYİSİ • 8 NİSAN 2015",
+      "credit": "Teun1988 • CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vestel üretim alanı arşivi; işletmenin yeni yönetmeliğe uyumuna dair tespit değildir."
+    },
+    "municipality": {
+      "file": "manisa-municipality.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Manisabb.jpg/1280px-Manisabb.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Manisabb.jpg",
+      "label": "MANİSA BÜYÜKŞEHİR BELEDİYESİ • 15 KASIM 2024",
+      "credit": "Horrificdetective • CC BY 4.0",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "Belediye binası arşivi."
+    },
+    "akhisar": {
+      "file": "akhisar-street.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Akhisar_General_view_6174.jpg/960px-Akhisar_General_view_6174.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Akhisar_General_view_6174.jpg",
+      "label": "AKHİSAR SOKAKLARI • 20 MART 2007",
+      "credit": "Dosseman • CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "İlçenin arşiv görünümü; bugünkü pazar veya olay görüntüsü değildir."
+    },
+    "olive": {
+      "file": "olive-grove.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Pelitk%C3%B6yde_bir_zeytinlik%2C_T%C3%BCrkiye.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pelitköyde_bir_zeytinlik,_Türkiye.jpg",
+      "label": "PELİTKÖY, BALIKESİR • ZEYTİNLİK • 2010 ARŞİVİ",
+      "credit": "Ollios • CC BY 3.0",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "note": "Ege zeytin tarımı arşivi; yeni kredi/destek başvurusu veya Kayalıoğlu çekimi değildir."
+    },
+    "tbmm": {
+      "file": "tbmm.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/TBMM_meclis_binas%C4%B1_1.jpg/1280px-TBMM_meclis_binas%C4%B1_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:TBMM_meclis_binası_1.jpg",
+      "label": "TÜRKİYE BÜYÜK MİLLET MECLİSİ • 2023",
+      "credit": "Modern primat • CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Meclis binası arşiv görüntüsü; kanunun kabul edildiği oturum görüntüsü değil."
+    },
+    "saygun": {
+      "file": "saygun-arts-center.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Ahmet_Adnan_Saygun_Art_Center_in_Izmir.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ahmet_Adnan_Saygun_Art_Center_in_Izmir.jpg",
+      "label": "AHMED ADNAN SAYGUN SANAT MERKEZİ • 19 OCAK 2008",
+      "credit": "Ender Yıldırım (Enderender)",
+      "license": "PD, author release",
+      "note": "Sanat merkezi arşiv fotoğrafı; bugünkü çocuk atölyesi görüntüsü değildir."
+    }
+  },
+  "presenter": "Existing approved synthetic Münevver V4 rig and same Turkish EMA voice; original editorial graphics",
+  "remembrance": "Original all-black remembrance card, text only, no likeness or third-party news footage",
+  "music": "None",
+  "rights": "All third-party photographic material explicitly licensed or author public-domain release; attributions displayed as applicable; original studio and facts"
+}
