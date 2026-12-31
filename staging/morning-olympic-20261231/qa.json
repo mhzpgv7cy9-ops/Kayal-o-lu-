@@ -1,0 +1,18 @@
+{
+  "id": "morning-olympic-20261231",
+  "title": "Günaydın Özmacırlar | 2026 Olimpik ve Paralimpik Spor Dosyası",
+  "actualDuration": 719.221029,
+  "durationSeconds": 719.221,
+  "frames": 21576,
+  "bytes": 34163882,
+  "sha256": "f58483959a31475b75730f2cfaf6fc56e90389dea2ff7b2e914ca4c7daeeb947",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "levels": {
+    "mean_volume": -22.0,
+    "max_volume": -4.7
+  },
+  "dialogueTurns": 32,
+  "originalDataGraphics": 25,
+  "musicAdded": false
+}
