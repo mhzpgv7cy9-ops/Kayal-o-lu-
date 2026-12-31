@@ -118,3 +118,4 @@ jobs:
           git add "staging/press-fanatik-20261231"
           git commit -m "Verified original Turkish Fanatik press review (isolated)"
           git push origin HEAD:refs/heads/staging/press-fanatik-20261231
+# re-run verified dialogue normalization
