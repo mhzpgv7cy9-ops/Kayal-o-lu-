@@ -39,7 +39,7 @@ jobs:
           cd "$GITHUB_WORKSPACE"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          for i in 1 2 3 4 5; do
+          for i in 2 3 4 5; do
             cd "$work"
             rm -rf local/voices local/adjusted local/cues local/clips local/photos local/cards
             rm -f local/programme.mp4 local/programme.wav
