@@ -1,0 +1,83 @@
+name: İlmek İlmek Anadolu, exact-time isolated culture documentary
+on:
+  push:
+    branches: ['staging/culture-rugs-20261231']
+    paths: ['staging/culture-rugs-20261231/script.json','.github/workflows/render-culture-rugs-20261231.yml','staging/culture-rugs-20261231/retry.json']
+permissions:
+  contents: write
+concurrency:
+  group: culture-rugs-20261231
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.ref == 'refs/heads/staging/culture-rugs-20261231'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/culture-rugs-20261231
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify each authentic public-domain Met textile artwork and preserve source records
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$GITHUB_WORKSPACE/staging/culture-rugs-20261231"
+          work="$RUNNER_TEMP/rugs"
+          mkdir -p "$work"
+          cp "$root/"{script.json,script-tr.md,rights.json,fetch.py,render.py,qa.py} "$work/"
+          cd "$work"
+          python3 -m venv env
+          env/bin/python -m pip install --disable-pip-version-check 'numpy==2.3.5' 'Pillow==12.0.0'
+          if [ -s "$root/media-rights.json" ]; then
+            cp -r "$root/media" "$root/metadata" "$root/media-rights.json" .
+            env/bin/python -c 'import json,pathlib,hashlib; a=json.load(open("media-rights.json")); s=json.load(open("script.json")); assert set(x["id"] for x in a)==set(x["image"] for x in s); assert all(x["isPublicDomain"] and hashlib.sha256(pathlib.Path(x["preparedFile"]).read_bytes()).hexdigest()==x["preparedSha256"] for x in a); print("preserved authentic photos verified")'
+          else env/bin/python fetch.py; fi
+          cp -r media metadata media-rights.json "$root/"
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add staging/culture-rugs-20261231/media staging/culture-rugs-20261231/metadata staging/culture-rugs-20261231/media-rights.json
+          if ! git diff --cached --quiet; then git commit -m 'Preserve verified Met CC0 Anatolian rug photographs and object metadata'; git push origin HEAD:refs/heads/staging/culture-rugs-20261231; fi
+      - name: Restore verified free Turkish offline narrator
+        shell: bash
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/rugs";cd "$work"
+          u='https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2882a82079e67ca8e51da1dcfdf6a62debcb4bd8/staging/noon-sport-20261231/input.zip'
+          if ! curl -fsSL --retry 2 --max-time 120 "$u" -o recovery.zip; then
+            cd "$GITHUB_WORKSPACE"
+            git fetch --depth 1 origin 2882a82079e67ca8e51da1dcfdf6a62debcb4bd8
+            git show 2882a82079e67ca8e51da1dcfdf6a62debcb4bd8:staging/noon-sport-20261231/input.zip > "$work/recovery.zip"
+            cd "$work"
+          fi
+          echo '4826dafab0e40acf0296694b408e83c568b9d38ff8bb5f83ba245b3c1c24a158  recovery.zip' | sha256sum -c -
+          unzip -q recovery.zip 'ema/*'
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
+          bash ema/restore.sh
+          mkdir -p wav
+          EMA_THREADS=3 ema/venv/bin/python ema/render.py --feed script.json --out wav --speed .96 --seed 249 --skip-existing > tts.log
+      - name: Render authentic visual essay with exact 19m15s duration and source-audio true-peak mastering
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/rugs"
+          VIDEO_THREADS=3 env/bin/python render.py
+          env/bin/python qa.py
+          sha256sum -c manifest.sha256
+      - name: Commit verified immutable video and technical QA only to staging
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$GITHUB_WORKSPACE/staging/culture-rugs-20261231"
+          cd "$RUNNER_TEMP/rugs"
+          cp programme.mp4 qa.json probe.json master.json loudness.log shot-manifest.json timing.json segment-levels.json manifest.sha256 tts.log contact.jpg "$root/"
+          cd "$root"
+          sha256sum -c manifest.sha256
+          cd "$GITHUB_WORKSPACE"
+          git add staging/culture-rugs-20261231/{programme.mp4,qa.json,probe.json,master.json,loudness.log,shot-manifest.json,timing.json,segment-levels.json,manifest.sha256,tts.log,contact.jpg}
+          git commit -m 'Verified exact-time original Anatolian carpet documentary, authentic CC0 photos and safe Turkish narration'
+          git push origin HEAD:refs/heads/staging/culture-rugs-20261231
