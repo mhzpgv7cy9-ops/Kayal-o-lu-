@@ -1,0 +1,200 @@
+[
+  {
+    "id": 1,
+    "file": "Elm Park 1913.jpg",
+    "label": "Reading taraftarları • Elm Park, 1913",
+    "expectedLicense": "Public domain"
+  },
+  {
+    "id": 2,
+    "file": "Newcastle fan 1905.jpg",
+    "label": "Newcastle United taraftarı • Kupa finali, 1905",
+    "expectedLicense": "Public domain"
+  },
+  {
+    "id": 3,
+    "file": "CrystalPalace1905.jpg",
+    "label": "Crystal Palace • İngiltere Kupa Finali, 1905",
+    "expectedLicense": "Public domain"
+  },
+  {
+    "id": 4,
+    "file": "Facupfinal1901-A.jpg",
+    "label": "Crystal Palace • İngiltere Kupa Finali, 1901",
+    "expectedLicense": "Public domain"
+  },
+  {
+    "id": 5,
+    "file": "MillwallCrystalPalace1922.jpg",
+    "label": "Millwall–Crystal Palace • The Den, 1922",
+    "expectedLicense": "Public domain"
+  },
+  {
+    "id": 6,
+    "file": "Fa cup final crowd tickets.jpg",
+    "label": "Wembley girişleri • 28 Nisan 1923",
+    "expectedLicense": "Public domain"
+  },
+  {
+    "id": 7,
+    "file": "1890 FA Cup final official programme.jpg",
+    "label": "İngiltere Kupa Finali programı • 1890",
+    "expectedLicense": "Public domain"
+  },
+  {
+    "id": 8,
+    "file": "1901 facup programme.jpg",
+    "label": "İngiltere Kupa Finali programı • 1901",
+    "expectedLicense": "Public domain"
+  },
+  {
+    "id": 9,
+    "file": "1913 fa cup final programme.jpg",
+    "label": "Aston Villa–Sunderland • Kupa programı, 1913",
+    "expectedLicense": "Public domain"
+  },
+  {
+    "id": 10,
+    "file": "1925 fa cup final programme.jpg",
+    "label": "İngiltere Kupa Finali programı • 1925",
+    "expectedLicense": "Public domain"
+  },
+  {
+    "id": 11,
+    "file": "Football aux JO 1900 - USFSA contre Upton Park.jpg",
+    "label": "Club Français–Upton Park • Paris, 1900",
+    "expectedLicense": "Public domain"
+  },
+  {
+    "id": 12,
+    "file": "Le Havre AC contre Standard AC le 14 avril 1901.jpg",
+    "label": "Le Havre–Standard Athletic Club • Fransa, 1901",
+    "expectedLicense": "Public domain"
+  },
+  {
+    "id": 13,
+    "file": "Galatasaray-Fenerbahçe match ticket (15 June 1923).jpg",
+    "label": "Galatasaray–Fenerbahçe maç bileti • 15 Haziran 1923",
+    "expectedLicense": "Public domain"
+  },
+  {
+    "id": 14,
+    "file": "Turkey 1923.jpg",
+    "label": "İlk Türkiye–Romanya maçı • İstanbul, 26 Ekim 1923",
+    "expectedLicense": "Public domain"
+  },
+  {
+    "id": 15,
+    "file": "Uruguay argentina saludan.jpg",
+    "label": "Uruguay ve Arjantin takımları • Dünya Kupası finali, 1930",
+    "expectedLicense": "Public domain"
+  },
+  {
+    "id": 16,
+    "file": "Fans uruguayos celebrando.jpg",
+    "label": "Uruguay taraftarlarının kutlaması • Montevideo, 1930",
+    "expectedLicense": "Public domain"
+  },
+  {
+    "id": 17,
+    "file": "Boca gira 1925 madrid.jpg",
+    "label": "Boca Juniors • Madrid, 1925",
+    "expectedLicense": "Public domain"
+  },
+  {
+    "id": 18,
+    "file": "Gasometro multitud 1941.jpg",
+    "label": "San Lorenzo–Boca Juniors • Buenos Aires, 1941",
+    "expectedLicense": "Public domain"
+  },
+  {
+    "id": 19,
+    "file": "France v chile.jpg",
+    "label": "Fransa Millî Takımı • Şili maçı, Montevideo, 1930",
+    "expectedLicense": "Public domain"
+  },
+  {
+    "id": 20,
+    "file": "Tottenham Hotspurs tegen Atletico Madrid 5-1 Nr 2, 3 en 4 supporters Atletico , Bestanddeelnr 915-1591.jpg",
+    "label": "Atlético Madrid taraftarları • 1963 | Harry Pot, Anefo",
+    "expectedLicense": "CC0"
+  },
+  {
+    "id": 21,
+    "file": "EK voetbal in West Duitsland Engeland tegen Nederland 1-3 supporters op tribu, Bestanddeelnr 934-2665.jpg",
+    "label": "İngiltere–Hollanda taraftarları • 1988 | Rob Bogaerts, Anefo",
+    "expectedLicense": "CC0"
+  },
+  {
+    "id": 22,
+    "file": "Lens B - Sedan (27-01-2018) 32.jpg",
+    "label": "Lens B–Sedan • Stade François-Blin, Avion, 2018",
+    "expectedLicense": "CC0"
+  },
+  {
+    "id": 23,
+    "file": "Fans at AC Milan vs. Torino FC (2023).jpg",
+    "label": "Milan–Torino • Milano, 2023",
+    "expectedLicense": "CC0"
+  },
+  {
+    "id": 24,
+    "file": "Fans Servette FC.jpg",
+    "label": "Servette–Lausanne-Sport • İsviçre, 2011",
+    "expectedLicense": "CC0"
+  },
+  {
+    "id": 25,
+    "file": "Ugandan football fans.jpg",
+    "label": "Uganda millî takımı taraftarları • 2024",
+    "expectedLicense": "CC0"
+  },
+  {
+    "id": 26,
+    "file": "Estadio-ferro-las-flores-7.jpg",
+    "label": "Ferrocarril Roca kulübünün sahası • Las Flores, 2017",
+    "expectedLicense": "CC0"
+  },
+  {
+    "id": 27,
+    "file": "Football fans during the 2025 Buganda clans finals at Muteesa II stadium.webm",
+    "label": "Buganda klanlar finali taraftarları • Muteesa II, 2025",
+    "expectedLicense": "CC0"
+  },
+  {
+    "id": 28,
+    "file": "2025 Bika football finals.webm",
+    "label": "Bika futbol finali • Muteesa II, 2025",
+    "expectedLicense": "CC0"
+  },
+  {
+    "id": 29,
+    "file": "Spectators during a football match.webm",
+    "label": "Futbol maçı seyircileri • Uganda, 2026",
+    "expectedLicense": "CC0"
+  },
+  {
+    "id": 30,
+    "file": "Football teams arriving at the pitch for inspection.webm",
+    "label": "Takımlar saha kontrolüne çıkıyor • Uganda, 2026",
+    "expectedLicense": "CC0"
+  },
+  {
+    "id": 31,
+    "file": "Buganda sub county football winners.webm",
+    "label": "Buganda yerel futbol galipleri • Uganda, 2026",
+    "expectedLicense": "CC0"
+  },
+  {
+    "id": 32,
+    "file": "2026 Wakiso district schools football finals.webm",
+    "label": "Wakiso okullar arası futbol finalleri • Uganda, 2026",
+    "expectedLicense": "CC0"
+  },
+  {
+    "id": 33,
+    "file": "Buluuli team.webm",
+    "label": "Buluuli takımının devre arası konuşması • Uganda, 2026",
+    "expectedLicense": "CC0"
+  }
+]
