@@ -1,0 +1,326 @@
+{
+  "goal": {
+    "source": "https://commons.wikimedia.org/wiki/File:Association_football_goal_in_training_football_field.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Association_football_goal_in_training_football_field.jpg",
+    "sha256Original": "1f5868339fdb43ad679dd3211e57b7b76e15be7969e07034eb15c97d70bc6ac6",
+    "sha256": "976b4d911131446ca644a095b8e7b76d6cc8aa86138a0a7bdd9da30455e82e90",
+    "path": "media/goal.jpg",
+    "label": "Antrenman sahasında kale • 04.07.2016",
+    "author": "Santeri Viinamäki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Arşiv fotoğrafı | creativecommons.org/licenses/by-sa/4.0/ | Boyut/biçim düzenlendi.",
+    "changes": "Fotoğraf bütünlüğü korundu, yalnızca boyut/biçim."
+  },
+  "cambridge": {
+    "source": "https://commons.wikimedia.org/wiki/File:Players_warm_up.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Players_warm_up.jpg",
+    "sha256Original": "d1643949b9688728ae979094016ec9121dd481ffec56547e4899c56366a2a474",
+    "sha256": "e1b676f40ae4b3f92048864c6f430e60c703cf69ceace7f6c8d8f32708c7ecda",
+    "path": "media/cambridge.jpg",
+    "label": "Cambridge United maç öncesi ısınma • 21.04.2007",
+    "author": "CU4ever",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "note": "Arşiv fotoğrafı | creativecommons.org/licenses/by-sa/3.0/ | Boyut/biçim düzenlendi.",
+    "changes": "Fotoğraf bütünlüğü korundu, yalnızca boyut/biçim."
+  },
+  "training": {
+    "source": "https://commons.wikimedia.org/wiki/File:Daily_training_football.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Daily_training_football.jpg",
+    "sha256Original": "a82c47ad70f64c070245113a4aaabbd07976b75f9110b345b02574ac61a83581",
+    "sha256": "d9f0c209b647df0a1b5fe8507fd4065328641061c87e7fdd36e72a4bae31e3a4",
+    "path": "media/training.jpg",
+    "label": "Etiyopya futbol çalışması • 12.03.2019",
+    "author": "Menkir-tibeb",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Arşiv fotoğrafı | creativecommons.org/licenses/by-sa/4.0/ | Boyut/biçim düzenlendi.",
+    "changes": "Fotoğraf bütünlüğü korundu, yalnızca boyut/biçim."
+  },
+  "card-4-2": {
+    "path": "media/card-4-2.jpg",
+    "label": "Özgün eğitim kartı",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün tasarım",
+    "note": "Eğitim amaçlı kurgusal örnek ve genel yaklaşım.",
+    "source": "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+    "sources": [
+      "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+      "https://www.fifatrainingcentre.com/en/practice/training-perspectives/session-design-tool/principles-of-effective-session-design.php",
+      "https://www.fifatrainingcentre.com/en/environment/research-brief/coaching-development/3ps-for-coach-observation.php",
+      "https://www.fifatrainingcentre.com/en/environment/coaching-competencies/when-to-tell-and-when-to-ask.php",
+      "https://www.uefa.com/development/grassroots/overview/",
+      "https://editorial.uefa.com/resources/028b-1a8000ab4813-8294900416bd-1000/uefa_grassroots_charter_2023_edition_en.pdf",
+      "https://www.theifab.com/laws/latest/the-referee/",
+      "https://theifab.com/laws/latest/notes-on-the-laws/"
+    ],
+    "sha256": "e0d45f3ecd2455479c10af859222e112afd15cfd6de2481f3ba42ce826233644"
+  },
+  "card-4-3": {
+    "path": "media/card-4-3.jpg",
+    "label": "Özgün eğitim kartı",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün tasarım",
+    "note": "Eğitim amaçlı kurgusal örnek ve genel yaklaşım.",
+    "source": "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+    "sources": [
+      "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+      "https://www.fifatrainingcentre.com/en/practice/training-perspectives/session-design-tool/principles-of-effective-session-design.php",
+      "https://www.fifatrainingcentre.com/en/environment/research-brief/coaching-development/3ps-for-coach-observation.php",
+      "https://www.fifatrainingcentre.com/en/environment/coaching-competencies/when-to-tell-and-when-to-ask.php",
+      "https://www.uefa.com/development/grassroots/overview/",
+      "https://editorial.uefa.com/resources/028b-1a8000ab4813-8294900416bd-1000/uefa_grassroots_charter_2023_edition_en.pdf",
+      "https://www.theifab.com/laws/latest/the-referee/",
+      "https://theifab.com/laws/latest/notes-on-the-laws/"
+    ],
+    "sha256": "c41575cc9246f5dbfdcad95aeaedca1d0ed7a36112f6352bceeb4e0cc7833d7a"
+  },
+  "card-4-4": {
+    "path": "media/card-4-4.jpg",
+    "label": "Özgün eğitim kartı",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün tasarım",
+    "note": "Eğitim amaçlı kurgusal örnek ve genel yaklaşım.",
+    "source": "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+    "sources": [
+      "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+      "https://www.fifatrainingcentre.com/en/practice/training-perspectives/session-design-tool/principles-of-effective-session-design.php",
+      "https://www.fifatrainingcentre.com/en/environment/research-brief/coaching-development/3ps-for-coach-observation.php",
+      "https://www.fifatrainingcentre.com/en/environment/coaching-competencies/when-to-tell-and-when-to-ask.php",
+      "https://www.uefa.com/development/grassroots/overview/",
+      "https://editorial.uefa.com/resources/028b-1a8000ab4813-8294900416bd-1000/uefa_grassroots_charter_2023_edition_en.pdf",
+      "https://www.theifab.com/laws/latest/the-referee/",
+      "https://theifab.com/laws/latest/notes-on-the-laws/"
+    ],
+    "sha256": "938b5fdb2f555ce90d7ed8eed0ee08dc94714275b1f03dc51129533f7095f214"
+  },
+  "card-4-5": {
+    "path": "media/card-4-5.jpg",
+    "label": "Özgün eğitim kartı",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün tasarım",
+    "note": "Eğitim amaçlı kurgusal örnek ve genel yaklaşım.",
+    "source": "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+    "sources": [
+      "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+      "https://www.fifatrainingcentre.com/en/practice/training-perspectives/session-design-tool/principles-of-effective-session-design.php",
+      "https://www.fifatrainingcentre.com/en/environment/research-brief/coaching-development/3ps-for-coach-observation.php",
+      "https://www.fifatrainingcentre.com/en/environment/coaching-competencies/when-to-tell-and-when-to-ask.php",
+      "https://www.uefa.com/development/grassroots/overview/",
+      "https://editorial.uefa.com/resources/028b-1a8000ab4813-8294900416bd-1000/uefa_grassroots_charter_2023_edition_en.pdf",
+      "https://www.theifab.com/laws/latest/the-referee/",
+      "https://theifab.com/laws/latest/notes-on-the-laws/"
+    ],
+    "sha256": "65065fc9a1f99b66e055ad70946b24729c80d9a87c7c0dcfe762934e365c8ab4"
+  },
+  "card-4-8": {
+    "path": "media/card-4-8.jpg",
+    "label": "Özgün eğitim kartı",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün tasarım",
+    "note": "Eğitim amaçlı kurgusal örnek ve genel yaklaşım.",
+    "source": "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+    "sources": [
+      "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+      "https://www.fifatrainingcentre.com/en/practice/training-perspectives/session-design-tool/principles-of-effective-session-design.php",
+      "https://www.fifatrainingcentre.com/en/environment/research-brief/coaching-development/3ps-for-coach-observation.php",
+      "https://www.fifatrainingcentre.com/en/environment/coaching-competencies/when-to-tell-and-when-to-ask.php",
+      "https://www.uefa.com/development/grassroots/overview/",
+      "https://editorial.uefa.com/resources/028b-1a8000ab4813-8294900416bd-1000/uefa_grassroots_charter_2023_edition_en.pdf",
+      "https://www.theifab.com/laws/latest/the-referee/",
+      "https://theifab.com/laws/latest/notes-on-the-laws/"
+    ],
+    "sha256": "0f70f9a7057dca0ceb0dff3320e817cea6ecb95d68675378ca364c740a99470f"
+  },
+  "card-4-9": {
+    "path": "media/card-4-9.jpg",
+    "label": "Özgün eğitim kartı",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün tasarım",
+    "note": "Eğitim amaçlı kurgusal örnek ve genel yaklaşım.",
+    "source": "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+    "sources": [
+      "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+      "https://www.fifatrainingcentre.com/en/practice/training-perspectives/session-design-tool/principles-of-effective-session-design.php",
+      "https://www.fifatrainingcentre.com/en/environment/research-brief/coaching-development/3ps-for-coach-observation.php",
+      "https://www.fifatrainingcentre.com/en/environment/coaching-competencies/when-to-tell-and-when-to-ask.php",
+      "https://www.uefa.com/development/grassroots/overview/",
+      "https://editorial.uefa.com/resources/028b-1a8000ab4813-8294900416bd-1000/uefa_grassroots_charter_2023_edition_en.pdf",
+      "https://www.theifab.com/laws/latest/the-referee/",
+      "https://theifab.com/laws/latest/notes-on-the-laws/"
+    ],
+    "sha256": "168947033b761f263d8dfcc0f139a93fa6062db9ed188902a10cdece057e4e2c"
+  },
+  "card-4-10": {
+    "path": "media/card-4-10.jpg",
+    "label": "Özgün eğitim kartı",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün tasarım",
+    "note": "Eğitim amaçlı kurgusal örnek ve genel yaklaşım.",
+    "source": "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+    "sources": [
+      "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+      "https://www.fifatrainingcentre.com/en/practice/training-perspectives/session-design-tool/principles-of-effective-session-design.php",
+      "https://www.fifatrainingcentre.com/en/environment/research-brief/coaching-development/3ps-for-coach-observation.php",
+      "https://www.fifatrainingcentre.com/en/environment/coaching-competencies/when-to-tell-and-when-to-ask.php",
+      "https://www.uefa.com/development/grassroots/overview/",
+      "https://editorial.uefa.com/resources/028b-1a8000ab4813-8294900416bd-1000/uefa_grassroots_charter_2023_edition_en.pdf",
+      "https://www.theifab.com/laws/latest/the-referee/",
+      "https://theifab.com/laws/latest/notes-on-the-laws/"
+    ],
+    "sha256": "3d2e97930d1ef745dc5e3d984764f3988b1c5ea48cebf6914128df8e152d429e"
+  },
+  "card-4-11": {
+    "path": "media/card-4-11.jpg",
+    "label": "Özgün eğitim kartı",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün tasarım",
+    "note": "Eğitim amaçlı kurgusal örnek ve genel yaklaşım.",
+    "source": "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+    "sources": [
+      "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+      "https://www.fifatrainingcentre.com/en/practice/training-perspectives/session-design-tool/principles-of-effective-session-design.php",
+      "https://www.fifatrainingcentre.com/en/environment/research-brief/coaching-development/3ps-for-coach-observation.php",
+      "https://www.fifatrainingcentre.com/en/environment/coaching-competencies/when-to-tell-and-when-to-ask.php",
+      "https://www.uefa.com/development/grassroots/overview/",
+      "https://editorial.uefa.com/resources/028b-1a8000ab4813-8294900416bd-1000/uefa_grassroots_charter_2023_edition_en.pdf",
+      "https://www.theifab.com/laws/latest/the-referee/",
+      "https://theifab.com/laws/latest/notes-on-the-laws/"
+    ],
+    "sha256": "46439059c9f11a0d44aae39f4949b29749ca1564554a34b67902f62a7009f56a"
+  },
+  "card-4-12": {
+    "path": "media/card-4-12.jpg",
+    "label": "Özgün eğitim kartı",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün tasarım",
+    "note": "Eğitim amaçlı kurgusal örnek ve genel yaklaşım.",
+    "source": "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+    "sources": [
+      "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+      "https://www.fifatrainingcentre.com/en/practice/training-perspectives/session-design-tool/principles-of-effective-session-design.php",
+      "https://www.fifatrainingcentre.com/en/environment/research-brief/coaching-development/3ps-for-coach-observation.php",
+      "https://www.fifatrainingcentre.com/en/environment/coaching-competencies/when-to-tell-and-when-to-ask.php",
+      "https://www.uefa.com/development/grassroots/overview/",
+      "https://editorial.uefa.com/resources/028b-1a8000ab4813-8294900416bd-1000/uefa_grassroots_charter_2023_edition_en.pdf",
+      "https://www.theifab.com/laws/latest/the-referee/",
+      "https://theifab.com/laws/latest/notes-on-the-laws/"
+    ],
+    "sha256": "62d8cfc011609100c0b6da4db8a074191a616df11b12fe00531ab1299bb750da"
+  },
+  "card-4-13": {
+    "path": "media/card-4-13.jpg",
+    "label": "Özgün eğitim kartı",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün tasarım",
+    "note": "Eğitim amaçlı kurgusal örnek ve genel yaklaşım.",
+    "source": "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+    "sources": [
+      "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+      "https://www.fifatrainingcentre.com/en/practice/training-perspectives/session-design-tool/principles-of-effective-session-design.php",
+      "https://www.fifatrainingcentre.com/en/environment/research-brief/coaching-development/3ps-for-coach-observation.php",
+      "https://www.fifatrainingcentre.com/en/environment/coaching-competencies/when-to-tell-and-when-to-ask.php",
+      "https://www.uefa.com/development/grassroots/overview/",
+      "https://editorial.uefa.com/resources/028b-1a8000ab4813-8294900416bd-1000/uefa_grassroots_charter_2023_edition_en.pdf",
+      "https://www.theifab.com/laws/latest/the-referee/",
+      "https://theifab.com/laws/latest/notes-on-the-laws/"
+    ],
+    "sha256": "173f4fe7a6328ce4e172dffecf8526e39f1870f672c4516ec4874f8410dae0bf"
+  },
+  "card-4-14": {
+    "path": "media/card-4-14.jpg",
+    "label": "Özgün eğitim kartı",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün tasarım",
+    "note": "Eğitim amaçlı kurgusal örnek ve genel yaklaşım.",
+    "source": "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+    "sources": [
+      "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+      "https://www.fifatrainingcentre.com/en/practice/training-perspectives/session-design-tool/principles-of-effective-session-design.php",
+      "https://www.fifatrainingcentre.com/en/environment/research-brief/coaching-development/3ps-for-coach-observation.php",
+      "https://www.fifatrainingcentre.com/en/environment/coaching-competencies/when-to-tell-and-when-to-ask.php",
+      "https://www.uefa.com/development/grassroots/overview/",
+      "https://editorial.uefa.com/resources/028b-1a8000ab4813-8294900416bd-1000/uefa_grassroots_charter_2023_edition_en.pdf",
+      "https://www.theifab.com/laws/latest/the-referee/",
+      "https://theifab.com/laws/latest/notes-on-the-laws/"
+    ],
+    "sha256": "3205855284572d52287302f4eab6de5420872f3cf217b2994ecd7ef0b6cb5fd6"
+  },
+  "card-4-16": {
+    "path": "media/card-4-16.jpg",
+    "label": "Özgün eğitim kartı",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün tasarım",
+    "note": "Eğitim amaçlı kurgusal örnek ve genel yaklaşım.",
+    "source": "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+    "sources": [
+      "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+      "https://www.fifatrainingcentre.com/en/practice/training-perspectives/session-design-tool/principles-of-effective-session-design.php",
+      "https://www.fifatrainingcentre.com/en/environment/research-brief/coaching-development/3ps-for-coach-observation.php",
+      "https://www.fifatrainingcentre.com/en/environment/coaching-competencies/when-to-tell-and-when-to-ask.php",
+      "https://www.uefa.com/development/grassroots/overview/",
+      "https://editorial.uefa.com/resources/028b-1a8000ab4813-8294900416bd-1000/uefa_grassroots_charter_2023_edition_en.pdf",
+      "https://www.theifab.com/laws/latest/the-referee/",
+      "https://theifab.com/laws/latest/notes-on-the-laws/"
+    ],
+    "sha256": "d947b31ce2f4b05c17db2ba30d16186110ad887b776c1b076ff91ca13a954e10"
+  },
+  "card-4-17": {
+    "path": "media/card-4-17.jpg",
+    "label": "Özgün eğitim kartı",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün tasarım",
+    "note": "Eğitim amaçlı kurgusal örnek ve genel yaklaşım.",
+    "source": "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+    "sources": [
+      "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+      "https://www.fifatrainingcentre.com/en/practice/training-perspectives/session-design-tool/principles-of-effective-session-design.php",
+      "https://www.fifatrainingcentre.com/en/environment/research-brief/coaching-development/3ps-for-coach-observation.php",
+      "https://www.fifatrainingcentre.com/en/environment/coaching-competencies/when-to-tell-and-when-to-ask.php",
+      "https://www.uefa.com/development/grassroots/overview/",
+      "https://editorial.uefa.com/resources/028b-1a8000ab4813-8294900416bd-1000/uefa_grassroots_charter_2023_edition_en.pdf",
+      "https://www.theifab.com/laws/latest/the-referee/",
+      "https://theifab.com/laws/latest/notes-on-the-laws/"
+    ],
+    "sha256": "9477d6ba82bf52152aa8a9aedd20fbfb94469ff310039117997b63ad4b28032d"
+  },
+  "card-4-18": {
+    "path": "media/card-4-18.jpg",
+    "label": "Özgün eğitim kartı",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün tasarım",
+    "note": "Eğitim amaçlı kurgusal örnek ve genel yaklaşım.",
+    "source": "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+    "sources": [
+      "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+      "https://www.fifatrainingcentre.com/en/practice/training-perspectives/session-design-tool/principles-of-effective-session-design.php",
+      "https://www.fifatrainingcentre.com/en/environment/research-brief/coaching-development/3ps-for-coach-observation.php",
+      "https://www.fifatrainingcentre.com/en/environment/coaching-competencies/when-to-tell-and-when-to-ask.php",
+      "https://www.uefa.com/development/grassroots/overview/",
+      "https://editorial.uefa.com/resources/028b-1a8000ab4813-8294900416bd-1000/uefa_grassroots_charter_2023_edition_en.pdf",
+      "https://www.theifab.com/laws/latest/the-referee/",
+      "https://theifab.com/laws/latest/notes-on-the-laws/"
+    ],
+    "sha256": "5b384e00fcdea63fb7f1779a0afdd7ba6cca2be25b163eb15f02761d5f53bcf1"
+  },
+  "card-4-19": {
+    "path": "media/card-4-19.jpg",
+    "label": "Özgün eğitim kartı",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün tasarım",
+    "note": "Eğitim amaçlı kurgusal örnek ve genel yaklaşım.",
+    "source": "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+    "sources": [
+      "https://inside.fifa.com/advancing-football/football-for-schools/coach-educators",
+      "https://www.fifatrainingcentre.com/en/practice/training-perspectives/session-design-tool/principles-of-effective-session-design.php",
+      "https://www.fifatrainingcentre.com/en/environment/research-brief/coaching-development/3ps-for-coach-observation.php",
+      "https://www.fifatrainingcentre.com/en/environment/coaching-competencies/when-to-tell-and-when-to-ask.php",
+      "https://www.uefa.com/development/grassroots/overview/",
+      "https://editorial.uefa.com/resources/028b-1a8000ab4813-8294900416bd-1000/uefa_grassroots_charter_2023_edition_en.pdf",
+      "https://www.theifab.com/laws/latest/the-referee/",
+      "https://theifab.com/laws/latest/notes-on-the-laws/"
+    ],
+    "sha256": "838b0b9a20bb87c9cc7ae5c2ae351da0baf0e13fbf4d1cc36ae61fcd96524920"
+  }
+}
