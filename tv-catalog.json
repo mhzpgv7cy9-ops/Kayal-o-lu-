@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T08:26:51Z",
+  "updatedAt": "2026-12-31T08:36:10Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -1901,6 +1901,36 @@
       "creator": "Kayalıoğluspor TV • Münevver Şimşek (yapay zekâ)",
       "notes": "31 Aralık sabahının doğrulanmış Akhisar, Manisa, tarım ve kamu hizmetleri haberleri. AFAD 08.20 ML3.6 verileri; özgün anlatım, lisanslı tarihli görseller ve özgün stüdyo grafikleri. Gerçek süre 8:12.",
       "publishedAt": "2026-12-31T08:26:51Z"
+    },
+    {
+      "id": "8c17ac0ed857b6f1a579629f828a67ef861ae75ca0344087ccbe7a8d0d1166b4",
+      "sha256": "8c17ac0ed857b6f1a579629f828a67ef861ae75ca0344087ccbe7a8d0d1166b4",
+      "title": "14.00 • Spor Panorama | İngiltere futbolu",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 740,
+      "bytes": 33861622,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/48060a2d91dc2371d4b45ebdffe5ce79acf8a60c/staging/panorama-english-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/48060a2d91dc2371d4b45ebdffe5ce79acf8a60c/staging/panorama-english-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV • Derya Akın / Kerem Yalçın",
+      "notes": "31 Aralık gazete gündemi ve 30 Aralık doğrulanmış resmî Premier League sonuçları, özgün iki sunucu yorumu ve bilgi grafikleri.",
+      "publishedAt": "2026-12-31T08:36:10Z"
+    },
+    {
+      "id": "68e5f672f7b03a00a62ac09882a876bef23641c66975071e66cec471b5512f2f",
+      "sha256": "68e5f672f7b03a00a62ac09882a876bef23641c66975071e66cec471b5512f2f",
+      "title": "14.00 • Spor Panorama | Dünya sporları",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 637,
+      "bytes": 34282442,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/dcb3c8a7e15c6cf5730d8d4ac4ee1c4a5b677371/staging/panorama-international-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/dcb3c8a7e15c6cf5730d8d4ac4ee1c4a5b677371/staging/panorama-international-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV • Derya Akın / Kerem Yalçın",
+      "notes": "31 Aralık güncel kaynaklı spor analizi; tenis, darts, kayak, kriket, Dakar ve NHL; tarihli lisanslı arşiv görselleri ve özgün bilgi grafikleri.",
+      "publishedAt": "2026-12-31T08:36:10Z"
     }
   ],
   "retiredIds": [
