@@ -1,0 +1,35 @@
+name: Verify open media pool for 19.00 news (isolated)
+on:
+  push:
+    branches: ['staging/ana-haber-world-20261231']
+    paths: ['.github/workflows/preflight-ana-world-media.yml']
+permissions:
+  contents: write
+jobs:
+  preflight:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 24
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/ana-haber-world-20261231
+          fetch-depth: 1
+          sparse-checkout: staging-ana-world
+      - shell: bash
+        run: |
+          set -euo pipefail
+          root="$GITHUB_WORKSPACE/staging-ana-world"
+          mkdir -p "$RUNNER_TEMP/media-review"
+          cp "$root"/{assets.json,fetch_assets.py} "$RUNNER_TEMP/media-review/"
+          cd "$RUNNER_TEMP/media-review"
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq; sudo apt-get install -y ffmpeg; fi
+          python3 -m venv venv
+          venv/bin/python -m pip install --disable-pip-version-check 'Pillow==12.0.0'
+          venv/bin/python fetch_assets.py --preflight | tee preflight.log
+          cp asset-lock.json asset-contact-*.jpg preflight.log "$root/"
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add staging-ana-world/asset-lock.json staging-ana-world/asset-contact-*.jpg staging-ana-world/preflight.log
+          git commit -m 'Verify footage and photograph source licenses for the evening news'
+          git push origin HEAD:refs/heads/staging/ana-haber-world-20261231
