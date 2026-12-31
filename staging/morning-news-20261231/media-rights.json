@@ -1,1 +1,37 @@
-{}
+{
+  "stat-news-02m": {
+    "path": "media/stat-news-02m.jpg",
+    "label": "31 Aralık 2026",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Güncel spor sonuçları"
+  },
+  "stat-news-04m": {
+    "path": "media/stat-news-04m.jpg",
+    "label": "31 Aralık 2026",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Güncel spor sonuçları"
+  },
+  "stat-news-05f": {
+    "path": "media/stat-news-05f.jpg",
+    "label": "31 Aralık 2026",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Güncel spor sonuçları"
+  },
+  "stat-news-07f": {
+    "path": "media/stat-news-07f.jpg",
+    "label": "31 Aralık 2026",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Güncel spor sonuçları"
+  },
+  "stat-news-08m": {
+    "path": "media/stat-news-08m.jpg",
+    "label": "31 Aralık 2026",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Güncel spor sonuçları"
+  }
+}
