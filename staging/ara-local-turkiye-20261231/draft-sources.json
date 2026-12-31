@@ -1,0 +1,80 @@
+{
+  "state": "DRAFT_ONLY",
+  "editorialPolicy": "Preliminary facts verified before 12:10, no false claim of 12:05+ event. Refresh before production, no duplicate noon script.",
+  "source_map": {
+    "02-local-market": {
+      "timing": "announced Dec30, today applicable; not new as of 12:08",
+      "urls": [
+        "https://www.akhisarhaber.net/akhisarda-carsamba-pazari-persembe-gunu-de-acik/20577"
+      ],
+      "notes": "Pazarcılar Odası Başkanı Mustafa Güral direct statement reproduced by local press. Exact opening/closing hours not given."
+    },
+    "03-local-service": {
+      "timing": "Dec30 official authority announcement relayed by IHA; plans relevant tonight",
+      "urls": [
+        "https://yerel-haberler.haberturk.com/manisa-haberleri/manisada-yilbasinda-6-bin-422-personel-sahada-olacak-119566856",
+        "https://www.manisahaberleri.com/manisada-2027-icin-genis-guvenlik-onlemi",
+        "https://www.nethaber.com.tr/haber/manisa-yilbasi-tedbirleri-aciklandi-6-bin-422-personel-sahada-1081180"
+      ],
+      "notes": "Planned personnel totals 6422, 1687 teams. No active incidents asserted."
+    },
+    "04-budget": {
+      "timing": "Dec31 first supplement, accepted Dec21",
+      "urls": [
+        "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M1-1.htm"
+      ],
+      "notes": "Law 7600 articles 1–3; general budget appropriations 27,063,965,309,000 TL, expected revenues 23,182,878,626,000 TL; separate special budget 2,358,571,921,000, regulators 115,219,571,000. Do not add due transfers."
+    },
+    "05-work-safety": {
+      "timing": "published and effective today with OED staged implementation",
+      "urls": [
+        "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-16.htm"
+      ],
+      "notes": "article 9 transitional provision; exclusions for explosive areas/underground mines; existing plans 1 year; drills risk classes."
+    },
+    "06-farm-credit": {
+      "timing": "Dec31 publication, period Jan1 2027 through Dec31 2029",
+      "urls": [
+        "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-8.pdf",
+        "https://resmigazete.gov.tr/eskiler/2026/12/20261231.pdf#page=171"
+      ],
+      "notes": "12190, article3; subject to eligibility, rate/limits appendix. Not guaranteed loan."
+    },
+    "07-rural": {
+      "timing": "Dec31 publication, 2027–29 programme",
+      "urls": [
+        "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-13.pdf",
+        "https://resmigazete.gov.tr/eskiler/2026/12/20261231.pdf#page=199",
+        "https://resmigazete.gov.tr/eskiler/2026/12/20261231.pdf#page=200"
+      ],
+      "notes": "12195 articles1–2; eligible rural groups & female young entrepreneurs prioritized; scope and provinces to be specified by communique; no active local call assumed."
+    },
+    "08-rd": {
+      "timing": "Dec31 published; Jan1 2027 effective",
+      "urls": [
+        "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-7.pdf#page=1"
+      ],
+      "notes": "12189, article1; 100% IT, 75% other until 31 Mar 2027; 80% thereafter through 31 Dec 2028; fiscal incentive eligible time not remote entitlement."
+    },
+    "09-trade": {
+      "timing": "Dec31 10:00 published according to calendar and primary portal",
+      "urls": [
+        "https://veriportali.tuik.gov.tr/T%C3%9C%C4%B0K.%C4%B0%C5%9Fg%C3%BCc%C3%BC",
+        "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
+        "https://www.dunya.com/ekonomik-veriler/ihracat-artti-ithalat-hizlandi-dis-ticaret-aciginda-yuzde-301lik-artis-haberi-852730",
+        "https://www.endeks24.com/dis-ticaret-acigi-kasimda-yuzde-30-1-artarak-10-42-milyar-dolara-cikti"
+      ],
+      "notes": "Official portal lists exact 31 Dec release; body inaccessible through text search, multiple independent releases quote same figures. GTS only."
+    },
+    "10-trade-year": {
+      "timing": "same 10:00 release, distinct year-to-date data",
+      "urls": [
+        "https://www.cumhuriyet.com.tr/ekonomi/tuik-verileri-aciklandi-turkiye-kasimda-en-cok-hangi-ulkelerle-ticaret-yapti-2569487",
+        "https://www.ekoturk.com/ekonomi-verileri/dis-ticaret-acigi-kasimda-yillik-yuzde-30-1-artti",
+        "https://www.dunya.com/ekonomik-veriler/ihracat-artti-ithalat-hizlandi-dis-ticaret-aciginda-yuzde-301lik-artis-haberi-852730",
+        "https://veriportali.tuik.gov.tr/T%C3%9C%C4%B0K.%C4%B0%C5%9Fg%C3%BCc%C3%BC"
+      ],
+      "notes": "261,355 billion USD year-to-date, +5.8%; monthly manufacturing share 93.3%, import intermediate goods 73.3%; export Germany, import China."
+    }
+  }
+}
