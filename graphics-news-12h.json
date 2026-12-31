@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T10:02:09Z",
+  "checkedAt": "2026-12-31T10:54:23Z",
   "headlines": [
+    {
+      "source": "Karabulutspor duyurusu / Akhisar Haber / beIN SPORTS arşivi",
+      "url": "https://www.akhisarhaber.net/denizlide-feci-kaza-iki-akhisarli-genci-hayattan-kopardi/20584",
+      "publishedAt": "2026-12-31T12:06:00+03:00",
+      "category": "AKHİSAR • BAŞIMIZ SAĞ OLSUN",
+      "title": "Karabulutspor’un iki futbolcusunu kaybettik",
+      "body": "Denizli Acıpayam’daki trafik kazasında Muhammet Enes Akgün ve Ramazan Akadar hayatlarını kaybetti. Akgün geçen sezon Kayalıoğluspor formasını giymişti. Ailelerine ve spor camiamıza başsağlığı diliyoruz."
+    },
     {
       "source": "ESPN • A-League",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard?dates=20261231",
@@ -121,30 +129,6 @@
       "category": "DÜNYA DART",
       "title": "Ryan Joyce, Dave Chisnall'ı 4-3 yenerek son sekizde",
       "body": "Joyce 3-0 öne geçti; Chisnall eşitledi. Son sette kazanan Joyce, 1 Ocak'ta Alan Soutar ile karşılaşacak. Diğer eşleşme Luke Littler–Rob Cross. 31 Aralık'ta maç oynanmayacak."
-    },
-    {
-      "source": "Sportradar canlı maç verileri",
-      "category": "İNGİLTERE • MAÇ SONU",
-      "title": "Aston Villa 2-5 Liverpool",
-      "body": "Liverpool 2-0 geriden döndü. Nyoni 45+9, Mac Allister 62, Chiesa 71, Lewis Koumas 87 ve Florian Wirtz 89’da gol attı. Maç 5-2 bitti.",
-      "publishedAt": "2026-12-31T01:20:00+03:00",
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
-    },
-    {
-      "publishedAt": "2026-12-31T01:09:00+03:00",
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
-      "body": "Moisés Caicedo 37 ve 50’de, Morgan Rogers 78’de, João Pedro 83’te gol attı. Chelsea mücadeleyi 4-0 kazandı.",
-      "title": "Ipswich Town 0-4 Chelsea",
-      "category": "İNGİLTERE • MAÇ SONU",
-      "source": "Sportradar canlı maç verileri"
-    },
-    {
-      "body": "Estoril 3. dakikada Yanis Begraoui ile öne geçti. Steven Baseya 60’ta beraberliği sağladı. Karşılaşma 1-1 bitti.",
-      "publishedAt": "2026-12-31T01:09:00+03:00",
-      "url": "https://www.fotmob.com/matches/estoril-vs-alverca/2kgbgx",
-      "source": "Sportradar canlı maç verileri",
-      "title": "Estoril 1-1 Alverca",
-      "category": "PORTEKİZ • MAÇ SONU"
     }
   ]
 }
