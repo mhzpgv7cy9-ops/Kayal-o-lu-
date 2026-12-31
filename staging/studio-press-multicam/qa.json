@@ -1,0 +1,32 @@
+{
+  "sha256": "6db0ae45ac8ca35741190181e7520023995118cf4be0b23cccfe755f3beeaa00",
+  "bytes": 2262049,
+  "duration": 13.233333,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "30/1",
+      "nb_frames": "397",
+      "channels": null,
+      "sample_rate": null
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "width": null,
+      "height": null,
+      "r_frame_rate": "0/0",
+      "nb_frames": "622",
+      "channels": 2,
+      "sample_rate": "48000"
+    }
+  ],
+  "full_av_decode": "pass",
+  "visual_review": "26 frames across 5 cuts including opening and final wide, individual close-ups, angled two-up; identity references untouched, no swapped speaker; lips approximate",
+  "source_audio_packet_sha256": "4cd4021b30840ea0c62c2dd26f8ec1031b1b1eb174ecaa78a8e6abd7ce95512a",
+  "output_audio_packet_sha256": "4cd4021b30840ea0c62c2dd26f8ec1031b1b1eb174ecaa78a8e6abd7ce95512a",
+  "programme": "synthetic studio demo only; no newspaper reporting fabricated; original generated presenter assets, original previously approved audio, no music"
+}

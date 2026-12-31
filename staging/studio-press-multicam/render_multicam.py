@@ -102,8 +102,8 @@ def split(n):
  return im
 def decorate(im,t,mode):
  d=ImageDraw.Draw(im);im.paste(logo,(1186,22),logo)
- d.rounded_rectangle((21,22,307,62),radius=7,fill='#151c27');d.text((36,30),'SPORUN MANŞETLERİ',font=fnt(22,True),fill='#eac66a')
- d.rounded_rectangle((22,68,216,94),radius=5,fill='#6c1823');d.text((32,71),'STÜDYO PROVASI',font=fnt(15,True),fill='white')
+ d.rounded_rectangle((21,22,307,62),radius=7,fill='#151c27');d.text((36,30),cfg.get('title','SPORUN MANŞETLERİ'),font=fnt(22,True),fill='#eac66a')
+ d.rounded_rectangle((22,68,216,94),radius=5,fill='#6c1823');d.text((32,71),cfg.get('badge','STÜDYO PROVASI'),font=fnt(15,True),fill='white')
  k=active(t); d.rectangle((0,647,W,H),fill='#111c2b');d.rectangle((0,647,W,650),fill='#d7a73d'); 
  if mode in ('wide','split'):
   d.text((31,663),names['f'],font=fnt(25,True),fill='#f7f7f2');d.text((693,663),names['m'],font=fnt(25,True),fill='#f7f7f2')
