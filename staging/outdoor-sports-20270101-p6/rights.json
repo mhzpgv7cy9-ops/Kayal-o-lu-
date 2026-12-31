@@ -1,0 +1,838 @@
+{
+  "license": "National Park Service public-domain B-roll, explicit full-use grant on each linked source archive page; no implied NPS endorsement.",
+  "creditOnSeparateEndCard": true,
+  "rightsURL": "https://www.nps.gov/deva/learn/photosmultimedia/b-roll-footage.htm",
+  "assets": [
+    {
+      "id": "s093-0",
+      "group": "climb",
+      "page": "https://www.nps.gov/media/video/view.htm?id=A45A7B7C-295C-4718-B5FA-FE30882C291F",
+      "rightsPage": "https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm",
+      "title": "Yosemite Stock Footage 2021",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/787c8143-9811-4037-ac56-8c873be9b798720p.mp4",
+      "date": null,
+      "vtt": null,
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30000/1001",
+            "duration": "733.199133",
+            "nb_frames": "21974",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "733.172000",
+            "nb_frames": "34369",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "733.199133",
+          "size": "216364008"
+        }
+      },
+      "file": "s093.mp4",
+      "start": 330,
+      "seconds": 43,
+      "sourceDuration": 733.199133,
+      "sourceContainerSize": 216364008,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "0da6c14788f438d9a871b700cb0e730fac03b61cf40af47c1a15e04ac96aaf94",
+      "videoOnlyExtractBytes": 206968783
+    },
+    {
+      "group": "winter",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd16.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=28C63B5C-155D-451F-67AB4AAFB5D21403",
+      "title": "Winter Hiking in Grand Canyon",
+      "description": "B-roll Video. Using crampons, a lone male dressed in winter hiking gear walks up the slick and snowy Bright Angel Trail.  (24fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/4ea7e8f1-c221-4e67-87ab-dd30d48b3323720p.mp4",
+      "vtt": null,
+      "id": "s076-1",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "15.557208",
+            "nb_frames": "373",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "15.540000",
+            "nb_frames": "730",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "15.557208",
+          "size": "2317074"
+        }
+      },
+      "file": "s076.mp4",
+      "start": 0.4,
+      "seconds": 13,
+      "sourceDuration": 15.557208,
+      "sourceContainerSize": 2317074,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "d0edfcceea98323b06f591bffe7bd9fde9c1d358f2d91d92dfa21970d5a74f26",
+      "videoOnlyExtractBytes": 2125358
+    },
+    {
+      "id": "s101-2",
+      "group": "terrain",
+      "title": "Mosaic Canyon - silent",
+      "page": "https://www.nps.gov/media/video/view.htm?id=BEB855EF-9E28-4D45-3077A632DA293D46",
+      "rightsPage": "https://www.nps.gov/deva/learn/photosmultimedia/b-roll-footage.htm",
+      "url": "https://www.nps.gov/nps-audiovideo/legacy/deva/BEB855EF-9E28-4D45-3077A632DA293D46/deva-MosaicCanyon_1280x720.mp4",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30/1",
+            "duration": "94.800000",
+            "nb_frames": "2844",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "94.876735",
+            "nb_frames": "4086",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "94.876735",
+          "size": "27701950"
+        }
+      },
+      "file": "s101.mp4",
+      "start": 0.4,
+      "seconds": 45,
+      "sourceDuration": 94.876735,
+      "sourceContainerSize": 27701950,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "d4d298e86f02eeeadd0afeb652faefe384b68e2a843af9ba1eacdc554fe8f813",
+      "videoOnlyExtractBytes": 27641570
+    },
+    {
+      "id": "s102-3",
+      "group": "terrain",
+      "title": "Sand Dunes - silent",
+      "page": "https://www.nps.gov/media/video/view.htm?id=59981D55-ADAE-9906-71049E116C8A0EC7",
+      "rightsPage": "https://www.nps.gov/deva/learn/photosmultimedia/b-roll-footage.htm",
+      "url": "https://www.nps.gov/nps-audiovideo/legacy/deva/59981D55-ADAE-9906-71049E116C8A0EC7/deva-SandDunesBRoll_1280x720.mp4",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30/1",
+            "duration": "202.100000",
+            "nb_frames": "6063",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "202.176145",
+            "nb_frames": "8707",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "202.176145",
+          "size": "47421525"
+        }
+      },
+      "file": "s102.mp4",
+      "start": 30,
+      "seconds": 26,
+      "sourceDuration": 202.176145,
+      "sourceContainerSize": 47421525,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "6adc902a9afb00e8c57f5aec4a7ab48e7b6ead97a1f82a22dba46281a0e3d3a9",
+      "videoOnlyExtractBytes": 47293015
+    },
+    {
+      "id": "s102-4",
+      "group": "terrain",
+      "title": "Sand Dunes - silent",
+      "page": "https://www.nps.gov/media/video/view.htm?id=59981D55-ADAE-9906-71049E116C8A0EC7",
+      "rightsPage": "https://www.nps.gov/deva/learn/photosmultimedia/b-roll-footage.htm",
+      "url": "https://www.nps.gov/nps-audiovideo/legacy/deva/59981D55-ADAE-9906-71049E116C8A0EC7/deva-SandDunesBRoll_1280x720.mp4",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30/1",
+            "duration": "202.100000",
+            "nb_frames": "6063",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "202.176145",
+            "nb_frames": "8707",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "202.176145",
+          "size": "47421525"
+        }
+      },
+      "file": "s102.mp4",
+      "start": 150,
+      "seconds": 50,
+      "sourceDuration": 202.176145,
+      "sourceContainerSize": 47421525,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "6adc902a9afb00e8c57f5aec4a7ab48e7b6ead97a1f82a22dba46281a0e3d3a9",
+      "videoOnlyExtractBytes": 47293015
+    },
+    {
+      "id": "s103-5",
+      "group": "hike",
+      "page": "https://npgallery.nps.gov/AssetDetail/99ba7527-b163-432d-a1c4-f949b0140520",
+      "rightsPage": "https://npgallery.nps.gov/AssetDetail/99ba7527-b163-432d-a1c4-f949b0140520",
+      "title": "Acadia Hiking and Trails",
+      "description": "People hiking through forests and mountain tops.",
+      "date": "2023-08-09",
+      "url": "https://npgallery.nps.gov/GetAsset/99ba7527-b163-432d-a1c4-f949b0140520/original",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "avg_frame_rate": "24000/1001",
+            "duration": "33.324958",
+            "nb_frames": "799",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "33.324958",
+            "nb_frames": "1564",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "33.324958",
+          "size": "58692403"
+        }
+      },
+      "credit": "NPS Video",
+      "license": "Public domain: Full Granting Rights",
+      "file": "s103.mp4",
+      "start": 8,
+      "seconds": 24,
+      "sourceDuration": 33.324958,
+      "sourceContainerSize": 58692403,
+      "videoOnlyExtractSha256": "8796fcf985b56a6d658a85800b54c6b2c88fcc54cb04ad6d55e7b0c3ee0a107b",
+      "videoOnlyExtractBytes": 57210815
+    },
+    {
+      "id": "s104-6",
+      "group": "hike",
+      "page": "https://npgallery.nps.gov/AssetDetail/98e923e4-d794-4399-b345-da0bf102588f",
+      "rightsPage": "https://npgallery.nps.gov/AssetDetail/98e923e4-d794-4399-b345-da0bf102588f",
+      "title": "Acadia Visitor Activities",
+      "description": "Hiking, kayaking and canoeing, enjoying scenery.",
+      "date": "2023-08-09",
+      "url": "https://npgallery.nps.gov/GetAsset/98e923e4-d794-4399-b345-da0bf102588f/original",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "avg_frame_rate": "24000/1001",
+            "duration": "88.797042",
+            "nb_frames": "2129",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "88.797042",
+            "nb_frames": "4164",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "88.797042",
+          "size": "170198237"
+        }
+      },
+      "credit": "NPS Video",
+      "license": "Public domain: Full Granting Rights",
+      "file": "s104.mp4",
+      "start": 8,
+      "seconds": 78,
+      "sourceDuration": 88.797042,
+      "sourceContainerSize": 170198237,
+      "videoOnlyExtractSha256": "92f8a1de5c0ccf4adc2b815891dcae224af288222639611d074967b3bbb228d1",
+      "videoOnlyExtractBytes": 166415758
+    },
+    {
+      "id": "s097-7",
+      "group": "hike",
+      "title": "Walking Through Sage",
+      "page": "https://www.nps.gov/media/video/view.htm?id=8934D6D7-7F3C-4708-B136-3BB0C995567D",
+      "rightsPage": "https://www.nps.gov/blca/learn/photosmultimedia/b-roll.htm",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/2f963116-a829-4b0a-82ed-c6c05e2195f1720p.mp4",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30000/1001",
+            "duration": "59.726333",
+            "nb_frames": "1790",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "59.678667",
+            "nb_frames": "2799",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "59.726333",
+          "size": "18851466"
+        }
+      },
+      "file": "s097.mp4",
+      "start": 0.4,
+      "seconds": 57,
+      "sourceDuration": 59.726333,
+      "sourceContainerSize": 18851466,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "111a03d0cb72bc8e966df7f02a27df249b0c81de5012c70464e527cbf9d8eac5",
+      "videoOnlyExtractBytes": 18085796
+    },
+    {
+      "id": "s100-8",
+      "group": "kayak",
+      "title": "Kayaking at Lake Fork",
+      "page": "https://www.nps.gov/media/video/view.htm?id=0EF65718-3B2F-417F-88CE-4F44F5425686",
+      "rightsPage": "https://www.nps.gov/cure/learn/photosmultimedia/b-roll.htm",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/043fd591-8f8a-4a3d-8897-acf8c99d6922720p.mp4",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "60000/1001",
+            "duration": "21.021000",
+            "nb_frames": "1260",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "20.980000",
+            "nb_frames": "985",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "21.021000",
+          "size": "10876512"
+        }
+      },
+      "file": "s100.mp4",
+      "start": 0.4,
+      "seconds": 19,
+      "sourceDuration": 21.021,
+      "sourceContainerSize": 10876512,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "57b352ebc958a7193e4fc97536c8d9485d3d704b9b899432affe94d6a2a27d04",
+      "videoOnlyExtractBytes": 10602123
+    },
+    {
+      "id": "s094-9",
+      "group": "climb",
+      "title": "Yosemite Stock Footage 2009",
+      "page": "https://www.nps.gov/media/video/view.htm?id=01964B37-C8B7-8B9D-A2DB28BD3EBDF07E",
+      "rightsPage": "https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/f5245bd5-5858-4a3d-82a4-5f62e6e21672720p.mp4",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30000/1001",
+            "duration": "196.462933",
+            "nb_frames": "5888",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "196.446667",
+            "nb_frames": "9210",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "196.462933",
+          "size": "59895489"
+        }
+      },
+      "file": "s094.mp4",
+      "start": 9,
+      "seconds": 48,
+      "sourceDuration": 196.462933,
+      "sourceContainerSize": 59895489,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "fd5e8d7789fdab0f4ba362fe4c250a53104209ebe41037238bd46de75d5f0472",
+      "videoOnlyExtractBytes": 57377235
+    },
+    {
+      "id": "s094-10",
+      "group": "climb",
+      "title": "Yosemite Stock Footage 2009",
+      "page": "https://www.nps.gov/media/video/view.htm?id=01964B37-C8B7-8B9D-A2DB28BD3EBDF07E",
+      "rightsPage": "https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/f5245bd5-5858-4a3d-82a4-5f62e6e21672720p.mp4",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30000/1001",
+            "duration": "196.462933",
+            "nb_frames": "5888",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "196.446667",
+            "nb_frames": "9210",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "196.462933",
+          "size": "59895489"
+        }
+      },
+      "file": "s094.mp4",
+      "start": 98,
+      "seconds": 39,
+      "sourceDuration": 196.462933,
+      "sourceContainerSize": 59895489,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "fd5e8d7789fdab0f4ba362fe4c250a53104209ebe41037238bd46de75d5f0472",
+      "videoOnlyExtractBytes": 57377235
+    },
+    {
+      "id": "s094-11",
+      "group": "climb",
+      "title": "Yosemite Stock Footage 2009",
+      "page": "https://www.nps.gov/media/video/view.htm?id=01964B37-C8B7-8B9D-A2DB28BD3EBDF07E",
+      "rightsPage": "https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/f5245bd5-5858-4a3d-82a4-5f62e6e21672720p.mp4",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30000/1001",
+            "duration": "196.462933",
+            "nb_frames": "5888",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "196.446667",
+            "nb_frames": "9210",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "196.462933",
+          "size": "59895489"
+        }
+      },
+      "file": "s094.mp4",
+      "start": 150,
+      "seconds": 45,
+      "sourceDuration": 196.462933,
+      "sourceContainerSize": 59895489,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "fd5e8d7789fdab0f4ba362fe4c250a53104209ebe41037238bd46de75d5f0472",
+      "videoOnlyExtractBytes": 57377235
+    },
+    {
+      "id": "s094-12",
+      "group": "climb",
+      "title": "Yosemite Stock Footage 2009",
+      "page": "https://www.nps.gov/media/video/view.htm?id=01964B37-C8B7-8B9D-A2DB28BD3EBDF07E",
+      "rightsPage": "https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/f5245bd5-5858-4a3d-82a4-5f62e6e21672720p.mp4",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30000/1001",
+            "duration": "196.462933",
+            "nb_frames": "5888",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "196.446667",
+            "nb_frames": "9210",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "196.462933",
+          "size": "59895489"
+        }
+      },
+      "file": "s094.mp4",
+      "start": 58,
+      "seconds": 40,
+      "sourceDuration": 196.462933,
+      "sourceContainerSize": 59895489,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "fd5e8d7789fdab0f4ba362fe4c250a53104209ebe41037238bd46de75d5f0472",
+      "videoOnlyExtractBytes": 57377235
+    },
+    {
+      "id": "s093-13",
+      "group": "climb",
+      "page": "https://www.nps.gov/media/video/view.htm?id=A45A7B7C-295C-4718-B5FA-FE30882C291F",
+      "rightsPage": "https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm",
+      "title": "Yosemite Stock Footage 2021",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/787c8143-9811-4037-ac56-8c873be9b798720p.mp4",
+      "date": null,
+      "vtt": null,
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30000/1001",
+            "duration": "733.199133",
+            "nb_frames": "21974",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "733.172000",
+            "nb_frames": "34369",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "733.199133",
+          "size": "216364008"
+        }
+      },
+      "file": "s093.mp4",
+      "start": 500,
+      "seconds": 35,
+      "sourceDuration": 733.199133,
+      "sourceContainerSize": 216364008,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "0da6c14788f438d9a871b700cb0e730fac03b61cf40af47c1a15e04ac96aaf94",
+      "videoOnlyExtractBytes": 206968783
+    },
+    {
+      "id": "s093-14",
+      "group": "climb",
+      "page": "https://www.nps.gov/media/video/view.htm?id=A45A7B7C-295C-4718-B5FA-FE30882C291F",
+      "rightsPage": "https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm",
+      "title": "Yosemite Stock Footage 2021",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/787c8143-9811-4037-ac56-8c873be9b798720p.mp4",
+      "date": null,
+      "vtt": null,
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30000/1001",
+            "duration": "733.199133",
+            "nb_frames": "21974",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "733.172000",
+            "nb_frames": "34369",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "733.199133",
+          "size": "216364008"
+        }
+      },
+      "file": "s093.mp4",
+      "start": 250,
+      "seconds": 32,
+      "sourceDuration": 733.199133,
+      "sourceContainerSize": 216364008,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "0da6c14788f438d9a871b700cb0e730fac03b61cf40af47c1a15e04ac96aaf94",
+      "videoOnlyExtractBytes": 206968783
+    }
+  ],
+  "factSources": [
+    "https://www.nps.gov/acad/planyourvisit/hiking.htm",
+    "https://www.nps.gov/acad/planyourvisit/safety.htm",
+    "https://home.nps.gov/deva/planyourvisit/safety.htm",
+    "https://www.nps.gov/yose/planyourvisit/bears.htm",
+    "https://www.nps.gov/articles/leave-no-trace-seven-principles.htm"
+  ],
+  "sequence": [
+    {
+      "name": "p6s1",
+      "narration": "Doğa sporlarını diğer birçok spor dalından ayıran özelliklerden biri, içinde bulunduğumuz çevrenin sürekli değişmesidir. Aynı patika farklı bir mevsimde bambaşka bir deneyime dönüşebilir. Ekranda Yosemiti Milli Parkı'nın kış manzarası ile Büyük Kanyon'daki karlı bir patikada yürüyen sporcunun arşiv görüntülerini görüyoruz. Kar, buz ve soğuk hava, yalnızca görüşümüzü değil, zeminde hareket etme biçimimizi de etkiler. Kış koşulları özel hazırlık ve deneyim gerektirebilir. Bir parkın yazın yürünebilir görünen bir yolu, başka bir mevsimde tamamen farklı koşullara sahip olabilir. Bu yüzden mevsim, doğa sporlarına uygun etkinlik seçiminin en önemli unsurlarından biridir."
+    },
+    {
+      "name": "p6s2",
+      "narration": "Karlı ve soğuk bir manzaranın ardından Amerika'daki Ölüm Vadisi Milli Parkı'nın gerçek arşiv görüntülerine geçiyoruz. Burada güneşin ve rüzgârın biçimlendirdiği farklı kaya ve kum yüzeyleri görülüyor. Sıcak havada hareket etmek, özellikle gölgenin az olduğu alanlarda kişiyi daha fazla zorlayabilir. Doğa sporlarında sıcaklığın yüksek olduğu zamanlarda ağır etkinliklerden kaçınmak ve parkın güncel uyarılarını dikkate almak önemlidir. Bir yerin görüntülerini güzel bulmak, oranın her zaman fiziksel etkinlik için uygun olduğunu göstermez. İnsan bedeninin koşullara vereceği tepki kişiden kişiye değişir. Böyle alanlarda planlama ve koşulları önceden değerlendirmek, spor bilincinin ayrılmaz parçalarıdır."
+    },
+    {
+      "name": "p6s3",
+      "narration": "Kum tepelerinin üzerindeki izler ve rüzgârın şekillendirdiği yüzey bize farklı bir hareket zemini gösteriyor. Sert bir patika üzerinde yürümek ile ayakların kuma gömülebildiği bir yerde ilerlemek aynı fiziksel deneyimi sunmaz. Zeminin biçimi ve desteği, insanın adım uzunluğunu ve dengeyi kurma biçimini etkileyebilir. Doğal bir alanın her kısmı yürüyüşe uygun veya ziyaretçilere açık değildir. Bazı yüzeyler hassas bitki örtüsünü ya da hayvanların yaşam izlerini barındırabilir. Bu nedenle doğa sporcularının yerel kurallara uyması ve izin verilen güzergâhları kullanması önemlidir. Manzarayı görebilmek için her zaman en yüksek veya en uzak bölgeye gitmek gerekmez."
+    },
+    {
+      "name": "p6s4",
+      "narration": "Şimdi Amerika'nın kuzeydoğusundaki Akadya Milli Parkı'na ait arşiv görüntülerine bakıyoruz. Ormanlık patikalar, kıyı manzaraları ve kayalık alanlar aynı doğal çevre içerisinde bulunabiliyor. Burada yürüyüş yapan ziyaretçilerin farklı amaçlarla doğayla buluştuğunu görüyoruz. Kıyılardaki koşullar da iç bölgelerdeki koşullardan farklı olabilir. Bir yürüyüşün zorluğunu yalnızca toplam uzunluğuna bakarak değerlendirmek yeterli değildir. Patikanın biçimi, iniş ve çıkışları, zemindeki değişimler ve hava koşulları da deneyimi etkiler. Bu nedenle kişilerin kendilerine uygun bir güzergâh seçmeleri önemlidir. Doğada hareket etmek, birbirinden farklı ortamlarda yapılabilecek çok çeşitli etkinlikleri kapsar."
+    },
+    {
+      "name": "p6s5",
+      "narration": "Akadya'da insanlar yürüyüşün yanı sıra çeşitli açık hava faaliyetleri de yapabiliyor. Ekrandaki arşivde ziyaretçilerin sahil çevresinden, patikalardan ve farklı doğal alanlardan geçtiği görülüyor. Bir etkinliğin keyfini çıkarmak için kişinin mutlaka yüksek bir sportif performans hedeflemesi gerekmez. Kısa bir doğa yürüyüşü de fiziksel hareketle çevreyi tanımayı birleştirebilir. Aynı alanı paylaşan insanlar, farklı hızlarda ilerliyor veya farklı amaçlarla durabiliyor olabilir. Diğer ziyaretçilere saygı göstermek ve doğal alanın özelliklerini korumak, ortak bir spor kültürünün parçasıdır. Çocuklarla, arkadaşlarla veya farklı deneyimlere sahip kişilerle yapılan etkinliklerde de ortak koşullara uygun bir plan oluşturmak önemlidir."
+    },
+    {
+      "name": "p6s6",
+      "narration": "Ormanlık arazide ilerleyen bir park görevlisi ve bir kayakla suya açılan sporcu, doğayla hareket halinde kurulan ilişkinin farklı örnekleri olarak karşımıza çıkıyor. Bu iki etkinliğin aynı becerileri ve hazırlığı gerektirdiğini söyleyemeyiz. Patika yürüyüşünde zeminin biçimi ve çevredeki koşullar, su sporlarında ise suyun hareketi ve kullanılan araç önemli rol oynar. Her spor dalı için gerekli eğitim ve malzemeler farklı olabilir. Ortak olan, insanların etkinliği gerçekleştirdikleri çevreye dikkat etmesidir. Sporun en değerli yanlarından biri, kişilerin kendi becerilerini tanıyarak zaman içerisinde geliştirebilmesidir. Bunun için her zaman daha büyük bir zorluk seçmek değil, doğru zorluk düzeyini seçmek gerekir."
+    },
+    {
+      "name": "p6s7",
+      "narration": "Yosemiti'nin eski arşiv kayıtlarında şelalelerin yakınındaki patikalarda ve açık alanlarda yürüyen ziyaretçileri görüyoruz. Birçok insan için doğa sporları, yaşadığı yerden uzaklaşmanın ötesinde, fiziksel hareket ile doğal güzellikleri anlamanın birleştiği bir deneyimdir. Yürüyüş sırasında görülen su, bitkiler ve kaya biçimleri, çevrenin çok farklı parçalarını oluşturur. Parkların içinde belirli kurallara göre düzenlenmiş patikalar, insanların bu alanı koruyarak deneyimlemesine yardımcı olur. Sporcuların sadece kendi hedeflerini değil, çevreyi ve başka insanları da dikkate alması önemlidir. Doğa ile spor arasındaki bağ, uzun süreli bir saygı ve sorumluluk anlayışıyla güçlenir."
+    },
+    {
+      "name": "p6s8",
+      "narration": "Bir doğal alanda karşılaşılan ulaşım ve seyir olanakları, farklı fiziksel deneyim seviyelerine sahip insanların da çevreyi tanımasına imkân verebilir. Bazı kişiler uzun patikalarda yürürken bazıları daha kısa ve uygun güzergâhları tercih edebilir. İnsanların doğayla ilişki kurma biçimleri her zaman aynı değildir. Bir sporcunun deneyimi, sadece kilometre veya hızla değerlendirildiğinde bu çeşitlilik gözden kaçabilir. Güvenli ve kendine uygun bir hareket biçimini seçmek herkes için önemlidir. Bir doğa etkinliğinin ortak hedefi, koşulları doğru değerlendirerek ve çevreye zarar vermeden hareket edebilmek olabilir. Bu anlayış, sporu daha kapsayıcı ve uzun süre sürdürülebilir bir etkinliğe dönüştürür."
+    },
+    {
+      "name": "p6s9",
+      "narration": "Doğa sporları sırasında insanlar başka canlıların yaşam alanlarını da paylaşırlar. Arşiv görüntüleri bize Yosemiti Milli Parkı'nda bulunan bazı yaban hayvanlarını ve yiyeceklerin saklanması için kullanılan park donanımını gösteriyor. Bu tür alanlarda hayvanların kendi doğal davranışlarını sürdürmesi önemlidir. Onları beslemek, yaklaşmak ya da uygunsuz biçimde yiyecek bırakmak hem insanlar hem hayvanlar için sorun yaratabilir. Parkın güncel kuralları ve yetkililerin uyarıları takip edilmelidir. Doğayla temas etmek, diğer canlıların yaşam alanındaki sınırları anlamakla birlikte daha değerli hale gelir. Sporcuların bırakacağı en iyi iz, çoğu zaman çevrenin mümkün olduğunca az etkilenmesidir."
+    },
+    {
+      "name": "p6s10",
+      "narration": "Kışın karlı patikaları, sıcak ve kurak vadileri, ormanlık yürüyüş yollarını, kayalık arazideki sporu ve akarsuların hareketini izleyerek bu belgesel dizisinin sonuna geldik. Doğada spor yapmak, insanın yalnızca fiziksel gücünü değil, aynı zamanda sabrını, sorumluluk duygusunu ve çevreyle ilişkisini de geliştirebilir. Herkes kendi deneyimine uygun bir hareket biçimi seçebilir. Önemli olan, koşullara saygı göstermek, gerekli hazırlığı yapmak ve doğayı korumaktır. İzlediğiniz görüntüler gerçek ve kamu malı Milli Parklar Kurumu arşivlerinden seçildi. Bu belgeselimizde yarışlardan farklı, doğayla birlikte yapılan sporları ele aldık. Başka bir spor yolculuğunda yeniden buluşmak üzere."
+    }
+  ],
+  "voiceStats": [
+    {
+      "name": "p6s1",
+      "seconds": 38.85,
+      "tempo": 1,
+      "originalVoiceSha256": "f759d8d13a66893589e39a1027cb28bef5c8cc5650de5d9bf6b1082613d5e7d8"
+    },
+    {
+      "name": "p6s2",
+      "seconds": 40.77,
+      "tempo": 1,
+      "originalVoiceSha256": "dc38c5dfebf155cd8ac4be76e74645c9fed4df255bedcb0b537c77530fba2593"
+    },
+    {
+      "name": "p6s3",
+      "seconds": 38.61,
+      "tempo": 1,
+      "originalVoiceSha256": "dcdcef87e2432c351352ddbbf880fa18e47b8967b59bce2622605706c6481657"
+    },
+    {
+      "name": "p6s4",
+      "seconds": 40.61,
+      "tempo": 1,
+      "originalVoiceSha256": "8b5476854d468642545373ca60dd829d7d668b765ce835e8abd02862083bcf64"
+    },
+    {
+      "name": "p6s5",
+      "seconds": 42.98,
+      "tempo": 1,
+      "originalVoiceSha256": "2af4eafdb9043a42be47a6f51dcda0173c3c808c2207ff615e46f434704aeb4f"
+    },
+    {
+      "name": "p6s6",
+      "seconds": 42.05,
+      "tempo": 1,
+      "originalVoiceSha256": "f59d7a588319cfd611503a2d3c9fe3663cf3fe1d4faff5679f6d8098449683bc"
+    },
+    {
+      "name": "p6s7",
+      "seconds": 39.89,
+      "tempo": 1,
+      "originalVoiceSha256": "b83033828366e5994b80f1816ec25e738abb3023d62511a3b1a61485e7120ecc"
+    },
+    {
+      "name": "p6s8",
+      "seconds": 40.81,
+      "tempo": 1,
+      "originalVoiceSha256": "2593bac7351b372eb754d73b92cd529e0e4034ea6426578385ff31f9bddccbdd"
+    },
+    {
+      "name": "p6s9",
+      "seconds": 40.46,
+      "tempo": 1,
+      "originalVoiceSha256": "4531ea83a24a5407a153c224af30e3e80b073c3c2c6a655c02621f56e4e2003b"
+    },
+    {
+      "name": "p6s10",
+      "seconds": 40.4,
+      "tempo": 1,
+      "originalVoiceSha256": "df91c00468fe1e7ab209ae1ad6974239245eaaba522e918e449931da77d1a0f1"
+    }
+  ],
+  "audio": "Original Turkish educational narration rendered offline with same female EMA voice; source video stream only copied from explicit public-domain B-roll URLs, all source audio discarded and none retained; no music.",
+  "visualTreatment": "Real B-roll footage; exact distinct intervals at archived speed; proportional full-image fit and same-image soft side fill where applicable; no added decorative text, only separate 6-second credit."
+}

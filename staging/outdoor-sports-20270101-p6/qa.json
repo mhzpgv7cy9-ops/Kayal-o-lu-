@@ -1,0 +1,21 @@
+{
+  "title": "Doğada Spor | Mevsimler, Doğa ve Sorumluluk",
+  "part": 6,
+  "file": "dogada-spor-p6.mp4",
+  "durationSeconds": 600.0,
+  "sizeBytes": 54851922,
+  "sha256": "d791e4564c616cf620ca992407ba65de26503fb53c1bb464cf97465be7003d90",
+  "format": "H264 1280x720 30fps AAC48k stereo",
+  "fullDecodePassed": true,
+  "frames": 18000,
+  "loudness": {
+    "integratedLUFS": -18.6,
+    "truePeakDBTP": -4.0
+  },
+  "sourceAudioUsed": false,
+  "sourceAudioRetained": false,
+  "voiceSeconds": 405.43,
+  "visualSourceSeconds": 594,
+  "creditSeconds": 6,
+  "sourceCount": 15
+}
