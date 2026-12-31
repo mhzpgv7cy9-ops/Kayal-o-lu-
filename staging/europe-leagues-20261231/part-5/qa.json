@@ -4,10 +4,10 @@
   "durationSeconds": 314.021029,
   "actualDuration": 314.021029,
   "frames": 9420,
-  "bytes": 13907418,
-  "sha256": "3e4747162de42a59599176690ccf79a6293a9c37565a883a6d65a1c54bcdca29",
+  "bytes": 13894119,
+  "sha256": "7f92cb16b6f6e3e0e7bd86fea3ef0eb38518b41220825effe54c926b200ba1b6",
   "fullDecodePassed": true,
   "format": "1280x720 H264 30fps AAC 48k stereo",
-  "integratedLUFS": -16.6,
+  "integratedLUFS": -16.7,
   "truePeakDbTP": -4.2
 }
