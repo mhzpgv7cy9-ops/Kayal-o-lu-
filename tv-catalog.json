@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T14:08:01Z",
+  "updatedAt": "2026-12-31T14:19:11Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2501,6 +2501,36 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "26:47.233; 19 haber, 54 kaynak medya, 40 görsel/sunum sahnesi. 16.32 TSİ editoryal kapanış. Bağımsız SHA/tam decode, −18.9 LUFS, −3.1dBTP. Yerel/spor/hava bölümlerinin arasına yerleşecek.",
       "publishedAt": "2026-12-31T14:08:01Z"
+    },
+    {
+      "id": "7fdb4b7767defd28e8192fa05f0b40df00f0548a19c3b278acb7225399adc3eb",
+      "sha256": "7fdb4b7767defd28e8192fa05f0b40df00f0548a19c3b278acb7225399adc3eb",
+      "title": "Münevver Şimşek ile Ana Haber | Manisa ve Akhisar",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 743,
+      "bytes": 18542129,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ced9cc504568696b5364ff215fbde4c6915e884f/staging/main-local-levelled-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ced9cc504568696b5364ff215fbde4c6915e884f/staging/main-local-levelled-20261231/rights.json",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "742.8s, 16 özgün haber/sunum parçası, 6 lisanslı arşiv fotoğrafı. 17.15 tazelik kontrolü, bağımsız raw SHA/tam decode −18.8 LUFS/−2.1dBTP.",
+      "publishedAt": "2026-12-31T14:19:11Z"
+    },
+    {
+      "id": "784d4885b292c061509721f6c1db521fb86cfb7db65027d34364eb5240499eb7",
+      "sha256": "784d4885b292c061509721f6c1db521fb86cfb7db65027d34364eb5240499eb7",
+      "title": "Ana Haber | Manisa 17 İlçe Hava Durumu • 31 Aralık",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 333,
+      "bytes": 16941534,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/0745faa28b0fdd3a43358f972390e1eaadc22411/staging/manisa-weather-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/0745faa28b0fdd3a43358f972390e1eaadc22411/staging/manisa-weather-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "333.4s. MGM 17:04 alımı/17:02 ölçümleri, 1–3 Ocak 51/51 tahmin doğrulandı. Bağımsız tam decode ve SHA, −16.7 LUFS/−4.1dBTP.",
+      "publishedAt": "2026-12-31T14:19:11Z"
     }
   ],
   "retiredIds": [
