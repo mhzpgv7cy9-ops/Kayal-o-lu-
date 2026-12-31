@@ -1,0 +1,296 @@
+[
+  {
+    "id": "tortum",
+    "name": "Tortum Gölü Panoramik Fotoğraf.jpg",
+    "label": "Erzurum–Artvin yolu çevresi: Tortum Gölü • 2018",
+    "allowed": [
+      "CC BY-SA 4.0"
+    ],
+    "note": "Coğrafi bağlam; kazanın görüntüsü değildir."
+  },
+  {
+    "id": "serdarli",
+    "name": "Serdarlıödik.jpg",
+    "label": "Erzurum, Tortum ilçesi • 2006",
+    "allowed": [
+      "CC BY-SA 3.0"
+    ],
+    "note": "Coğrafi bağlam; kazanın görüntüsü değildir."
+  },
+  {
+    "id": "ankara-justice",
+    "name": "Ankara Adliyesi.jpg",
+    "label": "Ankara Adliyesi • 2020",
+    "allowed": [
+      "CC0"
+    ],
+    "note": "Kurum binasına ait tarihli fotoğraf."
+  },
+  {
+    "id": "justice-statue",
+    "name": "Yargıtay önü adalet heykeli.jpg",
+    "label": "Ankara, Yargıtay önündeki adalet heykeli",
+    "allowed": [
+      "Public domain"
+    ],
+    "note": "Tarihî kurum fotoğrafı."
+  },
+  {
+    "id": "ankara-metro",
+    "name": "Ankara Metrosunun hareket edişi.webm",
+    "label": "Ankara Metrosu • 2023",
+    "allowed": [
+      "CC BY 4.0"
+    ],
+    "note": "Önceki bir metro seferi; klip kısaltılmış, özgün ses kaldırılmıştır."
+  },
+  {
+    "id": "marmaray",
+    "name": "Marmaray tüneli.webm",
+    "label": "Marmaray tüneli • 2024",
+    "allowed": [
+      "CC BY 4.0"
+    ],
+    "note": "Önceki tarihli tünel görüntüsü; klip kısaltılmış, ses kaldırılmıştır."
+  },
+  {
+    "id": "izmir-metro",
+    "name": "Izmir metrosu - bolge duragi.jpg",
+    "label": "İzmir Metrosu, Bölge istasyonu • 2006",
+    "allowed": [
+      "CC BY-SA 3.0"
+    ],
+    "note": "Önceki tarihli istasyon fotoğrafı."
+  },
+  {
+    "id": "kyiv",
+    "name": "Kyiv mainsquare.jpg",
+    "label": "Kiev, Bağımsızlık Meydanı (tarihî kent görünümü)",
+    "allowed": [
+      "Public domain"
+    ],
+    "note": "Kent fotoğrafı; güncel ateşkese ilişkin kayıt değildir."
+  },
+  {
+    "id": "kyiv-2014",
+    "name": "Maidan 2014 mar 9.JPG",
+    "label": "Kiev, Bağımsızlık Meydanı • 9 Mart 2014",
+    "allowed": [
+      "CC0"
+    ],
+    "note": "Tarihli kent görünümü."
+  },
+  {
+    "id": "unifil-2013",
+    "name": "Irishamylebanon.jpg",
+    "label": "Lübnan'da BM görevindeki İrlanda personeli • 19 Eylül 2013",
+    "allowed": [
+      "CC BY 2.0"
+    ],
+    "note": "Önceki BM Barış Gücü görevi; bugünkü çekilme görüntüsü değil."
+  },
+  {
+    "id": "unifil-peace",
+    "name": "UNIFIL (8878884418).jpg",
+    "label": "UNIFIL, Uluslararası Barış Gücü Günü • 2013",
+    "allowed": [
+      "CC BY 2.0"
+    ],
+    "note": "Önceki tarihli BM görevi fotoğrafı."
+  },
+  {
+    "id": "hormuz",
+    "name": "Iss064e046338.jpg",
+    "label": "Hürmüz Boğazı'nın uzaydan görünümü • 24 Mart 2021",
+    "allowed": [
+      "Public domain"
+    ],
+    "note": "NASA coğrafi görüntüsü; olay anını göstermez."
+  },
+  {
+    "id": "hormuz-night",
+    "name": "ISS-46 Gulf of Oman with Strait of Hormuz at night.jpg",
+    "label": "Umman Körfezi, ISS • 23 Ocak 2016",
+    "allowed": [
+      "Public domain"
+    ],
+    "note": "NASA coğrafi görüntüsü."
+  },
+  {
+    "id": "copper",
+    "name": "Pure polished copper.jpg",
+    "label": "Saf bakır örneği • gerçek fotoğraf",
+    "allowed": [
+      "CC0"
+    ],
+    "note": "Ürün türünün fiziksel örneği."
+  },
+  {
+    "id": "cathode",
+    "name": "Bundles of cathode copper.png",
+    "label": "Taşımaya hazır bakır katotları",
+    "allowed": [
+      "CC BY-SA 3.0"
+    ],
+    "note": "Malzemeye ilişkin tarihli fotoğraf; yeni tarife uygulaması değil."
+  },
+  {
+    "id": "berlaymont",
+    "name": "Berlaymont wide from Schuman Roundabout 7-9.jpg",
+    "label": "Avrupa Komisyonu, Berlaymont • 29 Temmuz 2009",
+    "allowed": [
+      "CC BY 3.0"
+    ],
+    "note": "Kurum binası fotoğrafı."
+  },
+  {
+    "id": "central-bank",
+    "name": "Central Bank of the Republic of Turkey Tower, Istanbul..jpg",
+    "label": "TCMB Kulesi, İstanbul • 28 Ekim 2026",
+    "allowed": [
+      "CC BY-SA 4.0"
+    ],
+    "note": "Merkez Bankası binasına ait tarihli fotoğraf."
+  },
+  {
+    "id": "ankara-central",
+    "name": "TC Merkez Bankası ön.JPG",
+    "label": "Türkiye Cumhuriyet Merkez Bankası, Ankara ön cephesi",
+    "allowed": [
+      "CC BY-SA 3.0",
+      "CC BY-SA 4.0",
+      "CC BY-SA 2.5",
+      "CC BY 3.0",
+      "CC0",
+      "Public domain"
+    ],
+    "note": "Kurum binasının tarihli fotoğrafı."
+  },
+  {
+    "id": "auckland",
+    "name": "Auckland skyline PA01.jpg",
+    "label": "Auckland kent görünümü • 25 Aralık 2025",
+    "allowed": [
+      "CC0"
+    ],
+    "note": "Yeni yıl kutlaması değil; kent görünümü."
+  },
+  {
+    "id": "sky-tower",
+    "name": "Sky Tower, Auckland PA01.jpg",
+    "label": "Auckland Sky Tower • 29 Ocak 2026",
+    "allowed": [
+      "CC0"
+    ],
+    "note": "Kent simgesine ait tarihli fotoğraf."
+  },
+  {
+    "id": "sydney-fireworks",
+    "name": "Sydney welcomes 2025.jpg",
+    "label": "Sydney'nin 2025'e giriş kutlaması • 1 Ocak 2025",
+    "allowed": [
+      "CC BY-SA 4.0"
+    ],
+    "note": "2027 kutlamasının görüntüsü değildir."
+  },
+  {
+    "id": "sydney-harbour",
+    "name": "Harbour bridge from Opera house.JPG",
+    "label": "Sydney Harbour Bridge • 1 Nisan 2013",
+    "allowed": [
+      "CC0"
+    ],
+    "note": "Kent simgesinin tarihli fotoğrafı."
+  },
+  {
+    "id": "sydney-clip",
+    "name": "2012-2013 9PM New Year Fireworks time lapse in Sydney Australia from Shark Island.webm",
+    "label": "Sydney yılbaşı gösterisi • 31 Aralık 2012",
+    "allowed": [
+      "CC BY 3.0",
+      "CC BY 4.0"
+    ],
+    "note": "2012 kaydından kısaltılmış, ses kaldırılmıştır; 2027 kutlaması değil."
+  },
+  {
+    "id": "lozan",
+    "name": "Lozan Gate, May 2019.jpg",
+    "label": "Kültürpark, Lozan Kapısı • Mayıs 2019",
+    "allowed": [
+      "CC BY-SA 4.0"
+    ],
+    "note": "Festival alanının önceki tarihli fotoğrafı."
+  },
+  {
+    "id": "kulturpark",
+    "name": "Kültürpark aerial view 01.jpg",
+    "label": "İzmir Kültürpark • havadan görünüm, 2018",
+    "allowed": [
+      "CC BY-SA 4.0"
+    ],
+    "note": "Kültürpark'ın tarihli fotoğrafı."
+  },
+  {
+    "id": "izmir-clock",
+    "name": "İzmir Clock Tower, March 2013.jpg",
+    "label": "İzmir Saat Kulesi • Mart 2013",
+    "allowed": [
+      "CC0"
+    ],
+    "note": "Kent görünümü."
+  },
+  {
+    "id": "akm",
+    "name": "Akm Night photo.jpg",
+    "label": "Atatürk Kültür Merkezi, İstanbul • gece görünümü",
+    "allowed": [
+      "CC0"
+    ],
+    "note": "Önceki tarihli bina fotoğrafı."
+  },
+  {
+    "id": "musikverein",
+    "name": "Wien - Haus des Wiener Musikvereins (2).JPG",
+    "label": "Musikverein konser binası, Viyana • 2020",
+    "allowed": [
+      "CC BY-SA 4.0"
+    ],
+    "note": "Konser salonunun dış görünümü; bugünkü konserin kaydı değil."
+  },
+  {
+    "id": "vienna-alt",
+    "name": "Wien - Musikverein - Exterior - 2018-08-24.jpg",
+    "label": "Musikverein, Viyana • 24 Ağustos 2018",
+    "allowed": [
+      "CC BY-SA 4.0"
+    ],
+    "note": "Salon binası fotoğrafı."
+  },
+  {
+    "id": "greece",
+    "name": "Top Hellenic Parliament building from Acropolis Athens Greece.jpg",
+    "label": "Yunanistan Parlamentosu, Atina • 17 Mayıs 2015",
+    "allowed": [
+      "CC0"
+    ],
+    "note": "Kurum binası fotoğrafı."
+  },
+  {
+    "id": "greece-inside",
+    "name": "Vouli, inside hellenic Parliament, Athens, Greece.jpg",
+    "label": "Yunanistan Parlamentosu genel kurul salonu • 18 Mayıs 2015",
+    "allowed": [
+      "CC0"
+    ],
+    "note": "Tarihli kurum fotoğrafı."
+  },
+  {
+    "id": "mobile",
+    "name": "Digital media use.jpg",
+    "label": "Akıllı telefon kullanımına ait CC0 fotoğraf",
+    "allowed": [
+      "CC0"
+    ],
+    "note": "Konunun genel bağlamı; haberdeki kişiler değil."
+  }
+]
