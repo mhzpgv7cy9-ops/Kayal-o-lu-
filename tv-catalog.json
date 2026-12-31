@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T15:37:03Z",
+  "updatedAt": "2026-12-31T16:32:55Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2490,7 +2490,7 @@
     {
       "id": "57be23773ce4dd5e634bb3cfd8a7552db4759442634797d23fbba6f02384105a",
       "sha256": "57be23773ce4dd5e634bb3cfd8a7552db4759442634797d23fbba6f02384105a",
-      "title": "Münevver Şimşek ile Ana Haber | Türkiye, Dünya, Ekonomi, Kültür Sanat",
+      "title": "Münevver Şimşek'le Ana Haber | Türkiye, Dünya, Ekonomi, Kültür Sanat",
       "type": "programme",
       "date": "2026-12-31",
       "durationSeconds": 1607,
@@ -2505,7 +2505,7 @@
     {
       "id": "7fdb4b7767defd28e8192fa05f0b40df00f0548a19c3b278acb7225399adc3eb",
       "sha256": "7fdb4b7767defd28e8192fa05f0b40df00f0548a19c3b278acb7225399adc3eb",
-      "title": "Münevver Şimşek ile Ana Haber | Manisa ve Akhisar",
+      "title": "Münevver Şimşek'le Ana Haber | Manisa ve Akhisar",
       "type": "programme",
       "date": "2026-12-31",
       "durationSeconds": 743,
@@ -2700,7 +2700,7 @@
     {
       "id": "78b9029294f7f236f0ff90b506a4a12c6d3392f9f6915993f41ddbbb9d62208c",
       "sha256": "78b9029294f7f236f0ff90b506a4a12c6d3392f9f6915993f41ddbbb9d62208c",
-      "title": "Münevver Şimşek ile Ana Haber | Spor",
+      "title": "Münevver Şimşek'le Ana Haber | Spor",
       "type": "programme",
       "date": "2026-12-31",
       "durationSeconds": 878,
@@ -2805,7 +2805,7 @@
     {
       "id": "a07fabd775c8948e220152f0ef37bb78a27b3d906caf5b7f2a6ae4b62728ba27",
       "sha256": "a07fabd775c8948e220152f0ef37bb78a27b3d906caf5b7f2a6ae4b62728ba27",
-      "title": "Münevver Şimşek ile Ana Haber | Manisa ve Akhisar",
+      "title": "Münevver Şimşek'le Ana Haber | Manisa ve Akhisar",
       "type": "programme",
       "date": "2026-12-31",
       "durationSeconds": 720,
