@@ -26,7 +26,7 @@ jobs:
           curl -fsSL --retry 2 "$url/programme.mp4" -o "$RUNNER_TEMP/orig.mp4"
           echo '180d39b525a1f729c4ecfdf688c1e2db547d9f4af2cb7dc87c51f7e9f783e364  '"$RUNNER_TEMP/orig.mp4" | sha256sum -c -
           for f in feed.json sources.json rights.json script.txt media-rights.json; do curl -fsSL --retry 2 "$url/$f" -o "$f"; done
-          ffmpeg -nostdin -v error -y -i "$RUNNER_TEMP/orig.mp4" -map 0:v -map 0:a -c:v copy -af 'volume=-0.8dB' -c:a aac -ar 48000 -ac 2 -b:a 128k -t 336.7 -movflags +faststart programme.mp4
+          ffmpeg -nostdin -v error -y -i "$RUNNER_TEMP/orig.mp4" -map 0:v -map 0:a -c:v copy -af 'volume=-1.8dB' -c:a aac -ar 48000 -ac 2 -b:a 128k -t 336.7 -movflags +faststart programme.mp4
           ffmpeg -nostdin -v info -xerror -i programme.mp4 -map 0:v -map 0:a -af ebur128=peak=true -f null - 2> audio-qa.log
           ffprobe -v error -show_streams -show_format -of json programme.mp4 > probe.json
           python3 - <<'PY'
@@ -39,7 +39,7 @@ jobs:
           vh=hashv(p);assert vh==hashv(pathlib.Path(os.environ['RUNNER_TEMP'])/'orig.mp4')
           log=pathlib.Path('audio-qa.log').read_text().rsplit('Summary:',1)[-1]
           lufs=float(re.search(r'I:\s+(-?[\d.]+) LUFS',log).group(1));peak=float(re.search(r'Peak:\s+(-?[\d.]+) dBFS',log).group(1))
-          assert -18.5<lufs<-15 and peak<=-1.0,(lufs,peak)
+          assert -19.2<lufs<-15 and peak<=-1.0,(lufs,peak)
           hash=hashlib.sha256(p.read_bytes()).hexdigest()
           meta={'id':'sinemada-ne-var-levelled-20270101','durationSeconds':dur,'actualDuration':dur,'frames':10101,'bytes':p.stat().st_size,'sha256':hash,'fullDecodePassed':True,'integratedLUFS':lufs,'truePeakDBTP':peak,'videoBitstreamSHA256':vh,'videoUnchanged':True,'sourceSHA256':'180d39b525a1f729c4ecfdf688c1e2db547d9f4af2cb7dc87c51f7e9f783e364','format':'1280x720 H264 30fps AAC 48k stereo 128k'}
           pathlib.Path('qa.json').write_text(json.dumps(meta,indent=2));pathlib.Path('manifest.sha256').write_text(hash+'  programme.mp4\n');print(meta)
