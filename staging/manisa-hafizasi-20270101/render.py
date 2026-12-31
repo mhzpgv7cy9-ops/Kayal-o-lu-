@@ -52,6 +52,7 @@ def acquire(pair):
  authors=text_nodes(t,'//td[@id="fileinfotpl_aut"]/following-sibling::td[1]')
  if not authors:authors=text_nodes(t,'//td[@id="fileinfotpl_src"]/following-sibling::td[1]')
  author=normalized(authors[0]) if authors else ''
+ if title=='Mesir Macunu Festivali 2010 Manisa Turkey.JPG' and 'RKTanitim' in author:author='RKTanitim (rktanitim.com)'
  if not author or author.lower() in ('own work','self-photographed','unknown'):raise ValueError('Missing creator '+title)
  if len(author)>200:
   verified={'Asie Mineure. Sardes. Tombeau d\'Allyattea ? - (Ka.IV.20).jpg':['Sandor Alexander Swoboda'],'Sardis - Walsh Robert & Allom Thomas - 1836.jpg':['Robert Walsh','Thomas Allom']}
@@ -119,7 +120,7 @@ def card(im,rec,row,variant,k):
   bg=ImageOps.fit(im,(1280,650),method=Image.Resampling.LANCZOS,centering=(.5,.48))
  canvas=Image.new('RGB',(W,H),(15,19,18));canvas.paste(bg,(0,0));d=ImageDraw.Draw(canvas)
  d.rectangle((0,650,1280,720),fill=(18,24,24));d.rectangle((0,650,1280,653),fill=(184,151,91))
- subtitle=row['display']+'  •  Arşiv fotoğrafı'
+ subtitle=row['display']+'  •  Arşiv görseli'
  d.text((18,659),subtitle,font=fit(d,subtitle,1244,23,True),fill='#e9e0cf')
  line=rec['creator']+'  |  '+rec['licence']+'  |  '+rec['licenceUrl'].replace('https://','')+'  |  Wikimedia Commons'
  d.text((18,689),line,font=fit(d,line,1240,19),fill='#deded6')
