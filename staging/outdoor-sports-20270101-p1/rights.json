@@ -1,0 +1,719 @@
+{
+  "license": "National Park Service public-domain B-roll, explicit full-use grant on each linked source archive page; no implied NPS endorsement.",
+  "creditOnSeparateEndCard": true,
+  "rightsURL": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd_index.htm",
+  "assets": [
+    {
+      "group": "hike",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd17.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=32ABAD1B-155D-451F-678F6F97DE08D953",
+      "title": "Ranger-led Hike Down Switchbacks into Grand Canyon 01",
+      "description": "B-roll video. This file is made up of 5 short scenes of a ranger-guided group hike descending the South Kaibab Trail. Long shots and close-ups are included. (1080p - 23.976 fps)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/0771438d-5fc2-4839-8ddc-723a3ba77137720p.mp4",
+      "vtt": null,
+      "id": "s001",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "101.559792",
+            "nb_frames": "2435",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "101.598667",
+            "nb_frames": "4764",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "101.598667",
+          "size": "31787898"
+        }
+      },
+      "file": "s001.mp4",
+      "seconds": 100,
+      "start": 0.4,
+      "sourceDuration": 101.598667,
+      "sourceContainerSize": 31787898,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "a5e389ab5cebb162fa22c0b5c51c7411f01e8191c47cef6f883bded812c944e7",
+      "videoOnlyExtractBytes": 30539850
+    },
+    {
+      "group": "hike",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd17.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=3961B82C-155D-451F-67F8F2572995A422",
+      "title": "Ranger-led Hike Down Switchbacks into the Canyon 02",
+      "description": "B-roll video. This file is made up of 6 short scenes of a ranger-guided group hike descending the South Kaibab Trail. Long shots and close-ups are included. (1080p - 24 fps)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/5d878af8-d70f-4fd3-aaff-e49d746a9874720p.mp4",
+      "vtt": null,
+      "id": "s002",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "96.513083",
+            "nb_frames": "2314",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "96.564000",
+            "nb_frames": "4528",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "96.564000",
+          "size": "37750264"
+        }
+      },
+      "file": "s002.mp4",
+      "seconds": 95,
+      "start": 0.4,
+      "sourceDuration": 96.564,
+      "sourceContainerSize": 37750264,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "338b9ded1d4a82aff45a0f012f4c89ba2ab4e8e528d90ea08446d9d754033e20",
+      "videoOnlyExtractBytes": 36564112
+    },
+    {
+      "group": "hike",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd17.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=2E0C08A1-155D-451F-67676FFAFAEB1F97",
+      "title": "Group of Hikers Viewing the Landscape from Cedar Ridge on South Kaibab Trail",
+      "description": "B-roll video. This file is made of 5 short scenes of group and individual reaction shots. The first two scenes were taken from a jib arm moving into and away from this ranger-led group.  (1080p - 24 fps)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/46da34b5-045f-42ce-b9b7-4363287020d5720p.mp4",
+      "vtt": null,
+      "id": "s003",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "93.968875",
+            "nb_frames": "2253",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "93.961333",
+            "nb_frames": "4406",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "93.968875",
+          "size": "27681102"
+        }
+      },
+      "file": "s003.mp4",
+      "seconds": 92,
+      "start": 0.4,
+      "sourceDuration": 93.968875,
+      "sourceContainerSize": 27681102,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "397fbb2e1d1dac54bdd72442badc44a8da5da0567d94931afb6ff25c595edeac",
+      "videoOnlyExtractBytes": 26526758
+    },
+    {
+      "group": "hike",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd17.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=0F991144-155D-451F-6763FB42B0070450",
+      "title": "Ranger Led Hike to Cedar Ridge",
+      "description": "B-roll video. This clip shows the group of hikers involved in a ranger-guided hike down the crowded South Kaibab Trail to Cedar Ridge and ends with a shot of a ranger interpreting the surroundings. (1080p, 24fps)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/7e4d7685-1289-4172-af7b-117df37c0118720p.mp4",
+      "vtt": null,
+      "id": "s004",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24/1",
+            "duration": "60.541667",
+            "nb_frames": "1453",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "60.553333",
+            "nb_frames": "2840",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "60.553333",
+          "size": "25775101"
+        }
+      },
+      "file": "s004.mp4",
+      "seconds": 59,
+      "start": 0.4,
+      "sourceDuration": 60.553333,
+      "sourceContainerSize": 25775101,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "e2c52fcdeee5339ef9a3eaa2021d7f976eb755049d80f10bb6c3ccb868ccf3dd",
+      "videoOnlyExtractBytes": 25030929
+    },
+    {
+      "group": "hike",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd27.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=E6AE3F4E-155D-451F-6791AB2F55C12AFA",
+      "title": "Hikers Near Bright Angel Trailhead",
+      "description": "B-roll video. The Bright Angel Trail is considered the park’s premier hiking trail. Well maintained, graded for stock, with regular drinking water and covered resthouses, it is without question the safest trail in Grand Canyon National Park. (1080p, 24fps)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/22251fe2-0673-419f-90f1-9946b03c2a9c720p.mp4",
+      "vtt": null,
+      "id": "s005",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "58.183125",
+            "nb_frames": "1395",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "58.164000",
+            "nb_frames": "2728",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "58.183125",
+          "size": "20562544"
+        }
+      },
+      "file": "s005.mp4",
+      "seconds": 56,
+      "start": 0.4,
+      "sourceDuration": 58.183125,
+      "sourceContainerSize": 20562544,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "NPS Video",
+      "videoOnlyExtractSha256": "ca5a632a49f711e10c6689f8d131f29908d92ddc9ab668069d48ad85323a03fd",
+      "videoOnlyExtractBytes": 19847704
+    },
+    {
+      "group": "river",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd08.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=8CBA74D0-155D-451F-678BFC9B12A95583",
+      "title": "River Close Up",
+      "description": "B-roll Video. This clip highlights the Escalante Hiking Route as it follows the Colorado River near 75-mile Canyon. (24 fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/008a5147-7b14-49a1-9871-13aeb03325aa720p.mp4",
+      "vtt": null,
+      "id": "s065",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "36.494792",
+            "nb_frames": "875",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "36.532000",
+            "nb_frames": "1714",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "36.532000",
+          "size": "9183500"
+        }
+      },
+      "file": "s065.mp4",
+      "seconds": 34,
+      "start": 0.4,
+      "sourceDuration": 36.532,
+      "sourceContainerSize": 9183500,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "NPS Video: Richard Burton",
+      "videoOnlyExtractSha256": "16aa95cbf82f1603c0717622e620340fcd1603567dc90b4e7fb93fabf6baa418",
+      "videoOnlyExtractBytes": 8734100
+    },
+    {
+      "group": "hike",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd24.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=382140E7-155D-451F-67D4CB3629A8EBE3",
+      "title": "Bright Angel Creek - Kaibab Suspension Bridge in the Distance",
+      "description": "B-roll video. Bright Angel Creek is a major Grand Canyon tributary that flows about 10 miles down Bright Angel Canyon to its confluence with the Colorado River near Phantom Ranch and the Bright Angel Campground. (1080p, 24fps)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/578767f6-db33-4547-953f-5c5b92ad150e720p.mp4",
+      "vtt": null,
+      "id": "s079",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "31.906875",
+            "nb_frames": "765",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "31.860000",
+            "nb_frames": "1495",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "31.906875",
+          "size": "9922727"
+        }
+      },
+      "file": "s079.mp4",
+      "seconds": 29,
+      "start": 0.4,
+      "sourceDuration": 31.906875,
+      "sourceContainerSize": 9922727,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "fd04270b75d5eba142bcbf80fe51db0b9f4b170c8f1a8f297959c8195ef24f1d",
+      "videoOnlyExtractBytes": 9524770
+    },
+    {
+      "group": "hike",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd24.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=38C37E77-155D-451F-676F4AED730F49A1",
+      "title": "Bright Angel Campground - Summer",
+      "description": "B-roll video. Bright Angel Campground is at the bottom of the Grand Canyon, by the idyllic Bright Angel Creek. Surrounded by towering cliffs and shaded by tall cottonwood trees, this camp area is a popular place to spot wildlife as well. (1080p, 24fps)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/2819c2c8-69a7-43c3-b462-21c5c6913979720p.mp4",
+      "vtt": null,
+      "id": "s082",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "25.608917",
+            "nb_frames": "614",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "25.566667",
+            "nb_frames": "1200",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "25.608917",
+          "size": "9976693"
+        }
+      },
+      "file": "s082.mp4",
+      "seconds": 23,
+      "start": 0.4,
+      "sourceDuration": 25.608917,
+      "sourceContainerSize": 9976693,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "9a51a697ef1e48eef206da3879a336d5b66a2cedd5931bc9764aad901c387a80",
+      "videoOnlyExtractBytes": 9657184
+    },
+    {
+      "group": "hike",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd13.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=C8171FCA-155D-451F-6781FA517ADF0CF9",
+      "title": "Hikers Approaching Nankoweap Granaries",
+      "description": "B-roll Video. This scene starts on the Colorado River, then zooms out to reveal a large group of hikers on a trail approaching the Nankoweap granary site. (24fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/e6991c11-31d1-44db-a316-58a2c0365f95720p.mp4",
+      "vtt": null,
+      "id": "s089",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "38.163125",
+            "nb_frames": "915",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "38.132000",
+            "nb_frames": "1789",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "38.163125",
+          "size": "6911441"
+        }
+      },
+      "file": "s089.mp4",
+      "seconds": 36,
+      "start": 0.4,
+      "sourceDuration": 38.163125,
+      "sourceContainerSize": 6911441,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "060dbb56c99db467eb8583d1c962f41f8c31a35bd8e9c578d4bb074c611b5af1",
+      "videoOnlyExtractBytes": 6442381
+    },
+    {
+      "group": "hike",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd13.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=C8F06A11-155D-451F-6781672A1E31E934",
+      "title": "Hikers Approaching Nankoweap granaries - Static Shot",
+      "description": "B-roll Video. Static shot, with no zooming or panning. Hikers approaching the Nankoweap granaries. (24fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/9e9d70a7-8228-4034-9ebb-e6fbb180cec6720p.mp4",
+      "vtt": null,
+      "id": "s090",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "13.722042",
+            "nb_frames": "329",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "13.705333",
+            "nb_frames": "644",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "13.722042",
+          "size": "1089905"
+        }
+      },
+      "file": "s090.mp4",
+      "seconds": 11,
+      "start": 0.4,
+      "sourceDuration": 13.722042,
+      "sourceContainerSize": 1089905,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "373c05b4c281ed83e4d648bc5921b2651bca58f63da3ebe772ef78ab538a1ecd",
+      "videoOnlyExtractBytes": 920685
+    },
+    {
+      "group": "hike",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd13.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=C9510756-155D-451F-679BA3802359AA97",
+      "title": "Nankoweap Granaries - Hikers, Pan to River",
+      "description": "B-roll Video. Hikers at the Nankoweap granaries. View starts on the cliffside then pans east to the Colorado River. (24fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/21d921ec-e6de-410a-b361-b76d7978dd93720p.mp4",
+      "vtt": null,
+      "id": "s091",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "17.517500",
+            "nb_frames": "420",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "17.502667",
+            "nb_frames": "822",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "17.517500",
+          "size": "3641159"
+        }
+      },
+      "file": "s091.mp4",
+      "seconds": 15,
+      "start": 0.4,
+      "sourceDuration": 17.5175,
+      "sourceContainerSize": 3641159,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "099b9e4c1e48d92878f4f51a3dea4e7547a8098d03b69da068cb438fd5658555",
+      "videoOnlyExtractBytes": 3425363
+    },
+    {
+      "group": "hike",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd13.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=CA15D214-155D-451F-6723C842BC70AE0B",
+      "title": "River to Nankoweap Granaries",
+      "description": "B-roll video. This clip starts close up on a motor boat going downstream, then zooms out to end on hikers below the Nankoweap granaries (24fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/5af4a61b-b95f-4901-825b-af1e8c12b677720p.mp4",
+      "vtt": null,
+      "id": "s092",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "46.254542",
+            "nb_frames": "1109",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "46.238667",
+            "nb_frames": "2169",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "46.254542",
+          "size": "9577251"
+        }
+      },
+      "file": "s092.mp4",
+      "seconds": 44,
+      "start": 0.4,
+      "sourceDuration": 46.254542,
+      "sourceContainerSize": 9577251,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "e293de70642f1477b7d7f8fe34f4c4a5be2559aa49d93f9f9aba0f68f2bb9763",
+      "videoOnlyExtractBytes": 9008659
+    }
+  ],
+  "factSources": [
+    "https://www.nps.gov/grca/planyourvisit/hike-smart.htm",
+    "https://www.nps.gov/articles/leave-no-trace-seven-principles.htm",
+    "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd13.htm",
+    "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd17.htm"
+  ],
+  "sequence": [
+    {
+      "name": "p1s1",
+      "narration": "Bir doğa sporcusu için yol, hedefe ulaşmanın ötesinde başlı başına bir deneyimdir. Bugün sizi Amerika Birleşik Devletleri'ndeki Büyük Kanyon'un gerçek arşiv görüntüleriyle patikaların dünyasına götürüyoruz. Bu bölümde yürüyüşün hareket düzeni, dayanıklılık, grup uyumu ve araziyi okuma üzerine konuşacağız. Kanyonun güney kenarından içeri doğru inen yürüyüşçüler, dar virajlardan ve farklı eğimlerden geçiyor. Burada tek bir hız herkes için doğru değildir. Her insanın kondisyonu, yükü ve yürüyüş deneyimi farklıdır. Bu nedenle bir doğa yolculuğunun başarısı yalnızca mesafeyle ölçülmez. Rotayı güvenli ve çevreye zarar vermeden tamamlamak, varış noktasına en hızlı ulaşmaktan çok daha değerlidir."
+    },
+    {
+      "name": "p1s2",
+      "narration": "Bir yamaçta açılmış virajlı patika, uzaklardan bakıldığında bir çizgi gibi görünür. O çizginin üzerinde yürürken ise her adım yeni bir denge kurmayı gerektirir. İniş sırasında bacak kasları bedenin hızını kontrol ederken, çıkışlarda vücudu yer çekimine karşı taşımak gerekir. Eğimin değişmesiyle yürüyüş ritmi de değişir. Ekipte bulunan insanların aynı tempoya zorlanması yerine, birlikte sürdürebildikleri bir hızın seçilmesi önemlidir. Öndeki kişinin sık sık geride kalanları kontrol etmesi, küçük gecikmelerin büyük ayrılıklara dönüşmesini önler. Bu görüntülerde insanların arazinin kıvrımlarını takip ederek ilerleyişini izliyoruz. Patikanın sınırına saygı göstermek, hem güvenli hareketin hem de doğal yaşam alanlarını korumanın temelidir."
+    },
+    {
+      "name": "p1s3",
+      "narration": "Doğa yürüyüşü bir yarış parkurunda başlayan kronometre kadar basit bir zaman hesabına sahip değildir. Gidilecek mesafe aynı kalsa bile zemin, yükselti, sıcaklık ve dinlenme ihtiyacı yolculuğun süresini değiştirir. Kayalık bir zeminde adımların daha dikkatli seçilmesi gerekebilir. Düz ve gölgeli bir bölüme çıkıldığında ise tempo doğal biçimde değişir. Bir grup içerisinde farklı deneyimlere sahip insanlar bulunuyorsa, en hızlı kişinin performansı bütün grubun hızını belirlememelidir. Yürüyüş boyunca kısa molalar vermek, çevrenin farkında kalmaya yardımcı olur. Kanyonun içlerine inildikçe çevredeki manzara ve duyulan sesler değişir. Sporun bu biçiminde zihinsel dikkat, fiziksel dayanıklılık kadar öne çıkar."
+    },
+    {
+      "name": "p1s4",
+      "narration": "Yürüyüşçüler zaman zaman durup manzarayı inceliyor. Bu duraklar, yola devam etmeden önce bedenin dinlenmesine ve arazinin anlaşılmasına fırsat verir. Dağ veya kanyon gibi geniş bir doğal alana bakarken, gözün ilk algıladığı mesafe ile gerçekte yürünecek mesafe aynı olmayabilir. Patika bir kayanın arkasına dönebilir, küçük görünen bir sırtın boyunca uzanabilir veya dar bir geçitten geçebilir. Yolculuğun önceden planlanması bu nedenle önemlidir. Harita ve belirlenmiş güzergâh, rota hakkında bilgi verir; fakat güncel hava koşulları ve yerel park uyarıları da dikkate alınmalıdır. Tarihi arşiv görüntülerinin bugünkü patika koşullarını göstermediğini özellikle hatırlatalım."
+    },
+    {
+      "name": "p1s5",
+      "narration": "Doğada spor yapmak, hareket kadar çevreyle ilişki kurmayı da içerir. Birçok insan, kent yaşamında görmeye alışmadığı kaya şekilleri, bitkiler ve uzak ufuklarla karşılaşırken yürüyüşün farklı bir yönünü keşfeder. Bu deneyim, ziyaret edilen yerin korunmasını daha anlamlı kılar. Patikadan kestirme bir yol açmak erozyonu artırabilir ve bitkilere zarar verebilir. Başkalarının geçişini engellememek, doğal ses ortamına saygı göstermek ve çöpleri geride bırakmamak, basit ama önemli davranışlardır. Bir doğa sporcusunun gittiği yer, yalnızca kişisel bir spor alanı değildir. Başka canlıların yaşam alanı ve gelecek kuşakların da görme hakkı bulunan ortak bir çevredir."
+    },
+    {
+      "name": "p1s6",
+      "narration": "Kanyonun kenarından başlayıp derinliklerine doğru ilerlemek, her seviyede başka bir manzara ile karşılaşmak demektir. Ekranda önce geniş patika ve ardından kayalarla çevrili nehir koridoru görülüyor. Buradaki yolculuğun bazı bölümlerinde yaya hareketinin yanında dinlenme ve kamp alanları da önemli yer tutar. Gün boyu hareket edecek bir sporcu, kendi ihtiyaçlarını ve taşıdığı malzemelerin ağırlığını düşünmek zorundadır. Gereksiz yük yorgunluğu artırabilir; ihtiyaç duyulan malzemelerin eksik bırakılması da sorun yaratabilir. Bu yüzden hazırlık, sadece yola çıkmadan önce yapılan bir iş değil, yürüyüş boyunca sürdürülen bir farkındalıktır. Bir sonraki mola yerini ve geri dönüş seçeneğini bilmek bunun parçalarındandır."
+    },
+    {
+      "name": "p1s7",
+      "narration": "Bir yürüyüş planında dönüş yolu en az gidiş kadar önem taşır. Büyük Kanyon gibi alanlarda, ilk bölümde yokuş aşağı inmek kolay görünebilir. Fakat geri dönüşte aynı yükseltiyi çıkmak daha fazla fiziksel çaba gerektirebilir. Bu farkı hesaba katmayan bir plan, sporcunun dönüş sırasında beklediğinden çok daha fazla zorlanmasına neden olabilir. Uzak alanlarda ulaşım ve iletişim seçenekleri de sınırlı olabilir. Bu nedenle uzun ve deneyim gerektiren rotalarda, güncel bilgi edinmeden ve yeterli hazırlık yapmadan yola çıkmak doğru değildir. Her doğa yolculuğu için geçerli tek bir güvenlik reçetesi bulunmaz. Yerel kurallar, eğitimli rehberlerin önerileri ve kişisel kondisyon birlikte değerlendirilmelidir."
+    },
+    {
+      "name": "p1s8",
+      "narration": "Yürüyüşün sosyal yönü de en az fiziksel yönü kadar zengindir. Bir arada ilerleyen kişiler yol boyunca farklı gözlemler yapar, birbirlerine yardım eder ve ortak bir ritim oluştururlar. Özellikle uzun rotalarda acele etmek yerine sabırlı olmak önem kazanır. Kulüp sporlarında alıştığımız takım ruhu, burada farklı biçimde karşımıza çıkar. Bir kişinin zorlandığını fark etmek ve gerektiğinde hedefi yeniden değerlendirmek, ortak sorumluluğun göstergesidir. Doğada en iyi karar bazen planlanan mesafeyi tamamlamak değil, güvenli bir noktada geri dönmektir. Sporu yalnızca kazanmak ya da kaybetmek üzerinden değerlendirmediğimizde, doğa yürüyüşünün kendine özgü değerini daha iyi anlayabiliriz."
+    },
+    {
+      "name": "p1s9",
+      "narration": "Kanyon içerisinde yapılan yürüyüşler, zamanında burada yaşamış insanların bıraktığı izlerle de karşılaşabilir. Ekrandaki arşiv kayıtları, nehre yakın bir yamaçta bulunan eski tahıl depolarına doğru ilerleyen ziyaretçileri gösteriyor. Bu yapılar, yerel toplulukların geçmişteki yaşamı ve bilgisiyle ilişkilidir. Doğa sporlarına kültürel mirasa saygı duyarak yaklaşmak bu nedenle gereklidir. Arkeolojik alanlarda mevcut kurallara uymak, hiçbir parçayı yerinden almamak ve yapılara zarar vermemek önemlidir. Bir patikanın hikâyesi yalnızca kayaçların ve suyun hikâyesi değildir. İnsanların geçmişten bugüne o çevreyle kurduğu ilişkiyi de barındırır. Spor bizi bu hikâyeye yaklaştırabilir, ancak ona sahip olduğumuz anlamına gelmez."
+    },
+    {
+      "name": "p1s10",
+      "narration": "Bu ilk bölümde Büyük Kanyon'un patikalarında bir doğa yürüyüşünün farklı yönlerini gördük. Fiziksel dayanıklılık, denge, dikkat, grup uyumu, dinlenme ve çevreye saygı aynı yolculuğun parçalarıydı. Doğada hareket etmek için çok uzak ve zor bir rota seçmek şart değildir. Kendi deneyiminize uygun, izin verilen ve koşulları bildiğiniz kısa bir yürüyüş de değerli bir spor deneyimi sağlayabilir. Bugünkü görüntüler, Amerikan Milli Parklar Kurumunun kamuya açık ve kamu malı arşivinden seçildi. Gerçek yolculukların kaydını izledik; herhangi bir güncel park güvenliği duyurusu yapmadık. Bir sonraki bölümde kayalık araziyi, yükseltiyi ve tırmanış sporunun kendine özgü hareketlerini ele alacağız."
+    }
+  ],
+  "voiceStats": [
+    {
+      "name": "p1s1",
+      "seconds": 40.85,
+      "tempo": 1,
+      "originalVoiceSha256": "bca51752c3fdbcab7da7023120d423b5f66eb03ec12b4bc5f4a102482a2db163"
+    },
+    {
+      "name": "p1s2",
+      "seconds": 43.49,
+      "tempo": 1,
+      "originalVoiceSha256": "f2eaab053b0f6f90bf285af1276455b7847c4f2c2a7c63c7b29f23acba8a59df"
+    },
+    {
+      "name": "p1s3",
+      "seconds": 41.61,
+      "tempo": 1,
+      "originalVoiceSha256": "89a4fdad01747eb06e6eeeb3323ed1f2ad981b1283d7308f62009250e21ce870"
+    },
+    {
+      "name": "p1s4",
+      "seconds": 39.48,
+      "tempo": 1,
+      "originalVoiceSha256": "82e86111554a56fd8fec5e8965404993f2f89480dba2cdadc15e03a4f416e91b"
+    },
+    {
+      "name": "p1s5",
+      "seconds": 39.12,
+      "tempo": 1,
+      "originalVoiceSha256": "8db309a1a0239d55bd8281f8df70d01c319b57491b87416eb10fde520e9f64e1"
+    },
+    {
+      "name": "p1s6",
+      "seconds": 42.02,
+      "tempo": 1,
+      "originalVoiceSha256": "5390f609865f76e4b7a7ab883159baa1158365932741931cdde26097d076c123"
+    },
+    {
+      "name": "p1s7",
+      "seconds": 41.33,
+      "tempo": 1,
+      "originalVoiceSha256": "1f1632a380be06a7fc23b47bea5489eb38e0be981d373f4020586fab02e8614d"
+    },
+    {
+      "name": "p1s8",
+      "seconds": 40.33,
+      "tempo": 1,
+      "originalVoiceSha256": "3ee0d1b5091e26abad0acd7aab9f10639a1b3f2297f6241c551186e840e1d847"
+    },
+    {
+      "name": "p1s9",
+      "seconds": 42.73,
+      "tempo": 1,
+      "originalVoiceSha256": "a0e0ae370440a9f7c6b3e984b41f7044d3bdc12549f239fdf583e9f567b72d2a"
+    },
+    {
+      "name": "p1s10",
+      "seconds": 40.38,
+      "tempo": 1,
+      "originalVoiceSha256": "97adc5df07241e7d7b8be586824c4682da7897ce510fa613d867dfa46852dff8"
+    }
+  ],
+  "audio": "Original Turkish educational narration rendered offline with same female EMA voice; source video stream only copied from explicit public-domain B-roll URLs, all source audio discarded and none retained; no music.",
+  "visualTreatment": "Real B-roll footage; exact distinct intervals at archived speed; proportional full-image fit and same-image soft side fill where applicable; no added decorative text, only separate 6-second credit."
+}

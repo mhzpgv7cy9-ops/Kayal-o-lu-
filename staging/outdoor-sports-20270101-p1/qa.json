@@ -1,0 +1,21 @@
+{
+  "title": "Doğada Spor | Patikada Birlikte",
+  "part": 1,
+  "file": "dogada-spor-p1.mp4",
+  "durationSeconds": 600.0,
+  "sizeBytes": 55843049,
+  "sha256": "0bb43fa81a921197c82864d25158a01f8872fce1fb4bbd0d803b5354c742c106",
+  "format": "H264 1280x720 30fps AAC48k stereo",
+  "fullDecodePassed": true,
+  "frames": 18000,
+  "loudness": {
+    "integratedLUFS": -17.8,
+    "truePeakDBTP": -3.5
+  },
+  "sourceAudioUsed": false,
+  "sourceAudioRetained": false,
+  "voiceSeconds": 411.34,
+  "visualSourceSeconds": 594,
+  "creditSeconds": 6,
+  "sourceCount": 12
+}
