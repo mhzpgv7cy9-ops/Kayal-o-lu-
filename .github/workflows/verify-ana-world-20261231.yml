@@ -1,0 +1,67 @@
+name: Independent 31 December 19.00 raw verification
+on:
+  push:
+    branches: ['staging/ana-haber-world-qa-20261231']
+    paths: ['.github/workflows/verify-ana-world-20261231.yml']
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: staging/ana-haber-world-qa-20261231
+        fetch-depth: 1
+        sparse-checkout: staging-ana-world
+    - name: Independently verify original immutable MP4 from raw URL
+      shell: bash
+      run: |
+        set -euo pipefail
+        if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
+        root="$GITHUB_WORKSPACE/staging-ana-world"
+        mkdir -p "$RUNNER_TEMP/raw-verify"; cd "$RUNNER_TEMP/raw-verify"
+        base='https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c1db21b1ecaf370a73f5c7d71bed836dda457da2/staging-ana-world'
+        for f in programme.mp4 qa.json rights.json manifest.sha256; do curl -fsSL --retry 3 --max-time 240 "$base/$f" -o "$f"; done
+        sha256sum -c manifest.sha256
+        ffprobe -v error -show_streams -show_format -of json programme.mp4 > probe.json
+        ffmpeg -v error -xerror -threads 2 -i programme.mp4 -map 0:v -map 0:a -f null -
+        ffmpeg -hide_banner -nostats -i programme.mp4 -map 0:a -af "silencedetect=n=-45dB:d=1.7,ebur128=peak=true,volumedetect" -vn -f null - 2> audio.log
+        ffmpeg -v error -ss 5 -i programme.mp4 -t 20 -vn -c:a libmp3lame -b:a 128k "$root/voice-inspection.mp3"
+        python3 - "$root" <<'PY'
+        import pathlib,json,hashlib,re,sys,subprocess,array
+        dest=pathlib.Path(sys.argv[1]);p=pathlib.Path('programme.mp4')
+        e=json.loads(pathlib.Path('qa.json').read_text());r=json.loads(pathlib.Path('rights.json').read_text())
+        assert not r['musicUsed'] and not r['sourceAudioUsed']
+        assert len(r['rightsMedia'])==e['assetCount']==54
+        assert all(not x['Restrictions'] and not x['sourceAudioUsed'] and x['license'] in ('Public domain','CC0','CC BY 2.0','CC BY 3.0','CC BY 4.0','CC BY-SA 3.0','CC BY-SA 4.0') for x in r['rightsMedia'])
+        assert len(r['stories'])==e['stories']==19
+        assert all(x['sourceUrls'] and len(x['assets'])>=2 for x in r['stories'])
+        d=json.loads(pathlib.Path('probe.json').read_text());v,a=d['streams']
+        assert p.stat().st_size==e['bytes'] and hashlib.sha256(p.read_bytes()).hexdigest()==e['sha256']
+        assert v['codec_name']=='h264' and v['width']==1280 and v['height']==720 and v['r_frame_rate']=='30/1'
+        assert a['codec_name']=='aac' and a['sample_rate']=='48000' and a['channels']==2
+        assert int(v['nb_frames'])==e['frames'] and abs(float(v['duration'])-float(a['duration']))<.1
+        l=pathlib.Path('audio.log').read_text()
+        mean=float(re.search(r'mean_volume: (-?[0-9.]+) dB',l).group(1));pk=float(re.search(r'max_volume: (-?[0-9.]+) dB',l).group(1))
+        silent=[float(x) for x in re.findall(r'silence_duration: ([0-9.]+)',l)]
+        tp=re.findall(r'Peak:\s*(-?[0-9.]+) dBFS',l)
+        integrated=re.findall(r'I:\s*(-?[0-9.]+) LUFS',l)
+        assert not silent and -32<mean<-8
+        # Check the decoded signal rather than infer clipping from rounded peak.
+        z=subprocess.Popen(['ffmpeg','-v','error','-i',str(p),'-map','0:a','-f','s16le','-'],stdout=subprocess.PIPE)
+        count=near=full=0
+        for b in iter(lambda:z.stdout.read(262144),b''):
+          aa=array.array('h');aa.frombytes(b)
+          count+=len(aa);near+=sum(abs(n)>=32760 for n in aa);full+=sum(n>=32767 or n<=-32768 for n in aa)
+        assert z.wait()==0
+        q={'immutableCommit':'c1db21b1ecaf370a73f5c7d71bed836dda457da2','rawFetchVerified':True,'fullDecodePassed':True,'file':'programme.mp4','bytes':p.stat().st_size,'sha256':e['sha256'],'actualDuration':float(d['format']['duration']),'frames':int(v['nb_frames']),'stories':e['stories'],'sourceAssetCount':e['assetCount'],'meanAudioDb':mean,'maxAudioDb':pk,'truePeakDb':float(tp[-1]) if tp else None,'integratedLufs':float(integrated[-1]) if integrated else None,'fullScaleSamples':full,'nearFullScaleSamples':near,'decodedSampleCount':count,'silencesOver1_7s':silent}
+        print('INDEPENDENT_QA_PASS',json.dumps(q,ensure_ascii=False));(dest/'independent-qa.json').write_text(json.dumps(q,ensure_ascii=False,indent=2))
+        PY
+        cd "$GITHUB_WORKSPACE"
+        git config user.name 'github-actions[bot]'
+        git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+        git add staging-ana-world/independent-qa.json staging-ana-world/voice-inspection.mp3
+        git commit -m 'Independent raw and audio QA of 19.00 Ana Haber'
+        git push origin HEAD:refs/heads/staging/ana-haber-world-qa-20261231
