@@ -1,0 +1,78 @@
+name: Render 31 December Tribun and Sport Culture (isolated staging)
+on:
+  push:
+    branches: ['staging/tribun-culture-20261231']
+    paths: ['.github/workflows/render-tribun-culture-20261231.yml','staging-tribun/feed.json','staging-tribun/fetch.py','staging-tribun/render.py','staging-tribun/assets.json']
+permissions:
+  contents: write
+concurrency:
+  group: tribun-culture-render-20261231
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.ref == 'refs/heads/staging/tribun-culture-20261231'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/tribun-culture-20261231
+          fetch-depth: 1
+          sparse-checkout: staging-tribun
+      - name: Render original documentary in isolated scratch
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$GITHUB_WORKSPACE/staging-tribun"
+          work="$RUNNER_TEMP/tribun"
+          mkdir -p "$work"
+          cp "$root"/{feed.json,assets.json,fetch.py,render.py} "$work/"
+          cd "$work"
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg
+          fi
+          curl -fsSL --retry 3 --max-time 180 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2e517e0b4e62659a26eb3caf7eda3fc51e3c6615/staging/noon-local-20261231/source.zip' -o voice-source.zip
+          echo 'cc748ec9616c07a1dca25555fd2d33a4d5b1b8ffd21e97a2ac78ae62f23b896c  voice-source.zip' | sha256sum -c -
+          unzip -q voice-source.zip 'ema/*'
+          python3 fetch.py > asset-fetch.log 2>&1 & assetpid=$!
+          (
+            python3 -m venv visualenv
+            visualenv/bin/python -m pip install --disable-pip-version-check 'numpy==2.3.5' 'Pillow==12.0.0'
+          ) & vispid=$!
+          bash ema/restore.sh
+          wait "$assetpid" || { cat asset-fetch.log; exit 1; }
+          cat asset-fetch.log
+          wait "$vispid"
+          EMA_THREADS=2 ema/venv/bin/python ema/render.py --feed feed-final.json --out voice --seed 42 --speed .96 --skip-existing | tee voice.log
+          OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 visualenv/bin/python render.py
+          python3 - "$work" "$root" <<'PY'
+          import pathlib, hashlib, json, sys, shutil
+          w=pathlib.Path(sys.argv[1]);r=pathlib.Path(sys.argv[2]);o=w/'output'
+          manifest=[json.loads((o/f'chapter-{i}-manifest.json').read_text()) for i in (1,2,3)]
+          total=sum(m['duration'] for m in manifest)
+          assert 1000 < total < 2400,total
+          assert sum(len(m['scenes']) for m in manifest)==24
+          voice=[json.loads(s) for s in (w/'voice.log').read_text().splitlines()]
+          assert len(voice)==24 and all(v['seconds']>15 for v in voice)
+          for x in ('rights.json','feed-final.json','script-tr.md','asset-fetch.log','voice.log'):
+            shutil.copyfile(w/x,r/x)
+          for m in manifest:
+            p=o/m['file']
+            assert hashlib.sha256(p.read_bytes()).hexdigest()==m['sha256']
+            shutil.copyfile(p,r/p.name)
+          for i in (1,2,3):
+            for suf in ('manifest.json','loudness.txt','qa.jpg'):
+              name=f'chapter-{i}-{suf}';shutil.copyfile(o/name,r/name)
+          report={'programme':'Tribünlerin Hikâyesi','totalDuration':total,'fullDecodePassed':True,'sourceMediaCount':len(json.loads((w/'rights.json').read_text())['sourceMedia']),'voiceParagraphCount':len(voice),'chapters':manifest}
+          (r/'qa.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          (r/'manifest.sha256').write_text(''.join(m['sha256']+'  '+m['file']+'\n' for m in manifest))
+          print('DOCUMENTARY_QA_PASS',json.dumps(report,ensure_ascii=False))
+          PY
+          (cd "$root"; sha256sum -c manifest.sha256)
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add staging-tribun/
+          git commit -m 'Verified original Turkish supporter culture documentary with archived PD and CC0 visuals'
+          git push origin HEAD:refs/heads/staging/tribun-culture-20261231
