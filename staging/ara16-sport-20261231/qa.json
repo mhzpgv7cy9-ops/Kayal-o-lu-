@@ -1,0 +1,15 @@
+{
+  "id": "ara16-sport-20261231",
+  "title": "Ara Haber | Spor Masası, 31 Aralık 2026",
+  "actualDuration": 652.954362,
+  "durationSeconds": 652.954,
+  "frames": 19588,
+  "bytes": 31637069,
+  "sha256": "9a6b79a7f25e2d18d94dc5194bf6703f1e983e6d582f7b6f26e9e7930dcfb3e7",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "levels": {
+    "mean_volume": -20.3,
+    "max_volume": -4.1
+  }
+}

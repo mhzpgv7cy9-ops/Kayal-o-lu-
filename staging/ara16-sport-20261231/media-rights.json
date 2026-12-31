@@ -1,0 +1,257 @@
+{
+  "cup": {
+    "path": "media/cup.jpg",
+    "label": "31 Aralık 2026",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün bilgi grafiği",
+    "note": "Doğrulanmış bilgiler; özgün tasarım.",
+    "source": "https://www.tff.org/default.aspx?ftxtID=52176&pageID=267",
+    "sources": [
+      "https://www.tff.org/default.aspx?ftxtID=52176&pageID=267",
+      "https://www.aa.com.tr/tr/spor/yeni-adana-stadyumunun-cimleri-turkcell-super-kupa-yari-final-maci-icin-hazirlaniyor/4176635"
+    ],
+    "sha256": "3b1187e73a3f0dc148d7229587d140928b722cc067c5c48d1fdc8dc76e22401b"
+  },
+  "fener": {
+    "path": "media/fener.jpg",
+    "label": "31 Aralık 2026",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün bilgi grafiği",
+    "note": "Doğrulanmış bilgiler; özgün tasarım.",
+    "source": "https://m.aa.com.tr/tr/spor/fenerbahce-futbolda-2026ya-tek-kupa-sigdirdi/4176553",
+    "sources": [
+      "https://m.aa.com.tr/tr/spor/fenerbahce-futbolda-2026ya-tek-kupa-sigdirdi/4176553",
+      "https://www.tff.org/default.aspx?ftxtID=52176&pageID=267"
+    ],
+    "sha256": "17fd0922237c9662c16382cfcb832a35e2797f5a45080f18e2afbd012c79c1c2"
+  },
+  "ausgoals": {
+    "path": "media/ausgoals.jpg",
+    "label": "31 Aralık 2026",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün bilgi grafiği",
+    "note": "Doğrulanmış bilgiler; özgün tasarım.",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard?dates=20261231",
+    "sources": [
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard?dates=20261231"
+    ],
+    "sha256": "f44b035b48f6cc1b56e4678f4ec41e228e8c3e878dce8f3a2342cd4851835faa"
+  },
+  "womenscore": {
+    "path": "media/womenscore.jpg",
+    "label": "31 Aralık 2026",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün bilgi grafiği",
+    "note": "Doğrulanmış bilgiler; özgün tasarım.",
+    "source": "https://aleagues.com.au/news/super-sub-scores-nye-winner-as-city-title-defence-kicks-into-gear/",
+    "sources": [
+      "https://aleagues.com.au/news/super-sub-scores-nye-winner-as-city-title-defence-kicks-into-gear/"
+    ],
+    "sha256": "86820a10c7d9274b348f42154b54e7598d1675894bf11dad1159e7f46541763d"
+  },
+  "roncard": {
+    "path": "media/roncard.jpg",
+    "label": "31 Aralık 2026",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün bilgi grafiği",
+    "note": "Doğrulanmış bilgiler; özgün tasarım.",
+    "source": "https://www.spl.com.sa/en/news/we-deserve-this-ronaldo-reigns-again-as-al-nassr-seal-saudi-super-cup",
+    "sources": [
+      "https://www.spl.com.sa/en/news/we-deserve-this-ronaldo-reigns-again-as-al-nassr-seal-saudi-super-cup",
+      "https://m.aa.com.tr/tr/spor/cristiano-ronaldo-yeni-yila-1000-gol-hedefinden-8-gol-uzakta-giriyor/4176560"
+    ],
+    "sha256": "d986f849c5031d8e48c5465292fb79a1037961a716a17a21abba35c58b355ed2"
+  },
+  "tenniscup": {
+    "path": "media/tenniscup.jpg",
+    "label": "31 Aralık 2026",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün bilgi grafiği",
+    "note": "Doğrulanmış bilgiler; özgün tasarım.",
+    "source": "https://www.unitedcup.com/en/media/news/united-cup-2027-perth-media-day-1",
+    "sources": [
+      "https://www.unitedcup.com/en/media/news/united-cup-2027-perth-media-day-1",
+      "https://www.unitedcup.com/en/about/overview"
+    ],
+    "sha256": "a20c0276da861452091579a1bececc84734f4673f199345621e7812e488469b9"
+  },
+  "tennisopening": {
+    "path": "media/tennisopening.jpg",
+    "label": "31 Aralık 2026",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün bilgi grafiği",
+    "note": "Doğrulanmış bilgiler; özgün tasarım.",
+    "source": "https://www.unitedcup.com/en/media/news/united-cup-2027-perth-media-day-1",
+    "sources": [
+      "https://www.unitedcup.com/en/media/news/united-cup-2027-perth-media-day-1",
+      "https://www.unitedcup.com/en/about/overview",
+      "https://www.unitedcup.com/en/scores/schedule?day=1"
+    ],
+    "sha256": "f9bdde6ec350bff86c2b4c3234017304d6bc8c0dbbc81c06046f9402cc7f87d9"
+  },
+  "skitime": {
+    "path": "media/skitime.jpg",
+    "label": "31 Aralık 2026",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün bilgi grafiği",
+    "note": "Doğrulanmış bilgiler; özgün tasarım.",
+    "source": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/35f1c1e1-5e10-4803-8b7b-c0236301c1ec.pdf",
+    "sources": [
+      "https://assets.fis-ski.com/DB/v2/download/competition-attachment/35f1c1e1-5e10-4803-8b7b-c0236301c1ec.pdf"
+    ],
+    "sha256": "7b7673d5b051e1b193095796c0faa5119758f3f5d74047432b4db41f24305cd0"
+  },
+  "tour": {
+    "path": "media/tour.jpg",
+    "label": "31 Aralık 2026",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün bilgi grafiği",
+    "note": "Doğrulanmış bilgiler; özgün tasarım.",
+    "source": "https://www.fis-ski.com/cross-country/news/2026-27/tickets-for-the-world-cup-2026-27",
+    "sources": [
+      "https://www.fis-ski.com/cross-country/news/2026-27/tickets-for-the-world-cup-2026-27"
+    ],
+    "sha256": "24c2d6df5fb6f85a1972f2c6c2e93d694df76cb347b0fe07da7523edd4165400"
+  },
+  "archerycard": {
+    "path": "media/archerycard.jpg",
+    "label": "31 Aralık 2026",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün bilgi grafiği",
+    "note": "Doğrulanmış bilgiler; özgün tasarım.",
+    "source": "https://www.aa.com.tr/tr/spor/dunya-sampiyonu-para-okcu-busra-unun-yeni-hedefi-akademide-iz-birakmak/4176366",
+    "sources": [
+      "https://www.aa.com.tr/tr/spor/dunya-sampiyonu-para-okcu-busra-unun-yeni-hedefi-akademide-iz-birakmak/4176366"
+    ],
+    "sha256": "c8f43c23658dcc5b23f947ea1bc3430ce39342399872ecde49e6ccd456e79c46"
+  },
+  "close": {
+    "path": "media/close.jpg",
+    "label": "31 Aralık 2026",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün bilgi grafiği",
+    "note": "Doğrulanmış bilgiler; özgün tasarım.",
+    "source": "https://www.tff.org/default.aspx?ftxtID=52176&pageID=267",
+    "sources": [
+      "https://www.tff.org/default.aspx?ftxtID=52176&pageID=267",
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard?dates=20261231",
+      "https://www.unitedcup.com/en/about/overview",
+      "https://assets.fis-ski.com/DB/v2/download/competition-attachment/35f1c1e1-5e10-4803-8b7b-c0236301c1ec.pdf"
+    ],
+    "sha256": "bb6eb94814b24287c8356d28e3ea0347627506d5a08a51a6f5b2e1aab279a1c0"
+  },
+  "ccstadium": {
+    "file": "Centralcoast_stadium.jpg",
+    "author": "MaximilianJp",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Centralcoast_stadium.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Centralcoast_stadium.jpg/960px-Centralcoast_stadium.jpg",
+    "sha256Original": "fbc7e4015a40dc29aae648d32c2a9596745c4e5102a4d05524bd4063a6126f53",
+    "sha256": "1afc5b5fe74b6e29b3146295f5c8ba21afa4d8d87ea6ce09cd56bf7dd531bd4f",
+    "label": "Gosford stadyumu • 06.02.2009",
+    "description": "Gosford Central Coast Stadium (polytec adının sonradan sponsorlukla değiştiği aynı tesis)",
+    "changes": "Boyut ve dosya biçimi düzenlendi; fotoğrafın tamamı ve bağlamı korundu.",
+    "path": "media/ccstadium.jpg",
+    "note": "Arşiv fotoğrafı | creativecommons.org/licenses/by-sa/3.0/ | Boyut/biçim düzenlendi."
+  },
+  "melbourne": {
+    "file": "Melbourne_City_v_Sydney_FC_03-01-26.png",
+    "author": "Sydneyfc4me",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Melbourne_City_v_Sydney_FC_03-01-26.png",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Melbourne_City_v_Sydney_FC_03-01-26.png/960px-Melbourne_City_v_Sydney_FC_03-01-26.png.png",
+    "sha256Original": "254c7277ccc42ba013de91a737e1c4de196f914bd29489fd2411a0c76b201fdd",
+    "sha256": "8f4dbf83f08dd73fa5f522d3ab333f22bfa9f1d02ca9ace455cd80102326e632",
+    "label": "Melbourne City–Sydney FC • 03.01.2026",
+    "description": "Melbourne City'nin farklı karşılaşması, arşiv",
+    "changes": "Boyut ve dosya biçimi düzenlendi; fotoğrafın tamamı ve bağlamı korundu.",
+    "path": "media/melbourne.jpg",
+    "note": "Arşiv fotoğrafı | creativecommons.org/licenses/by/4.0/ | Boyut/biçim düzenlendi."
+  },
+  "ski-stadium": {
+    "file": "20230608_Olympiaschanze_Garmisch-Partenkirchen.jpg",
+    "author": "Flocci Nivis",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:20230608_Olympiaschanze_Garmisch-Partenkirchen.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/20230608_Olympiaschanze_Garmisch-Partenkirchen.jpg/960px-20230608_Olympiaschanze_Garmisch-Partenkirchen.jpg",
+    "sha256Original": "2ddfcd1b49739a5df9eaf9b282631c82bead7fc7e4ecfd8a370f57c264e56bee",
+    "sha256": "506020f49de45482fdc18d5458ababcc4b507709f63f529df1db8c471aaa5cfa",
+    "label": "Garmisch-Partenkirchen • 08.06.2023",
+    "description": "Bugünkü kayakla atlama yarışmasının tesisi",
+    "changes": "Boyut ve dosya biçimi düzenlendi; fotoğrafın tamamı ve bağlamı korundu.",
+    "path": "media/ski-stadium.jpg",
+    "note": "Arşiv fotoğrafı | creativecommons.org/licenses/by/4.0/ | Boyut/biçim düzenlendi."
+  },
+  "kvandal": {
+    "file": "Eirin_Kvandal_2291.jpg",
+    "author": "Stein Langørgen",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Eirin_Kvandal_2291.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Eirin_Kvandal_2291.jpg/960px-Eirin_Kvandal_2291.jpg",
+    "sha256Original": "68d96487400ddc6db2bbee921483d634a1720b6920f8e3f5fbb6132bd31adf6f",
+    "sha256": "6b998b62cb3f20200dfa5c3c41254bf0478d911fbdfdbcbbc8aad6b0b986f31f",
+    "label": "Eirin Kvandal • Trondheim 2025",
+    "description": "İlk kadınlar Dört Tepe turnuvası ilk etabını kazanan sporcu, arşiv",
+    "changes": "Boyut ve dosya biçimi düzenlendi; fotoğrafın tamamı ve bağlamı korundu.",
+    "path": "media/kvandal.jpg",
+    "note": "Arşiv fotoğrafı | creativecommons.org/licenses/by/4.0/ | Boyut/biçim düzenlendi."
+  },
+  "gauff": {
+    "file": "Gauff_2026_United_Cup_SF.jpg",
+    "author": "QWisps",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Gauff_2026_United_Cup_SF.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Gauff_2026_United_Cup_SF.jpg/960px-Gauff_2026_United_Cup_SF.jpg",
+    "sha256Original": "12f26eabc23238b0e803d93c3fc09f42aba639ba2e676165132cf5d326f20bfc",
+    "sha256": "3fc228c1c2bac77a53ba61c55c16039b6d45ff045932f75cc548bd6b1778c764",
+    "label": "Coco Gauff • United Cup 2026",
+    "description": "2027 United Cup ABD kadrosundaki Coco Gauff önceki turnuva, arşiv",
+    "changes": "Boyut ve dosya biçimi düzenlendi; fotoğrafın tamamı ve bağlamı korundu.",
+    "path": "media/gauff.jpg",
+    "note": "Arşiv fotoğrafı | creativecommons.org/licenses/by-sa/4.0/ | Boyut/biçim düzenlendi."
+  },
+  "adana": {
+    "path": "media/adana.jpg",
+    "label": "Yeni Adana Stadyumu • 16.10.2021",
+    "author": "Seyhan668",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Arşiv fotoğrafı | creativecommons.org/licenses/by-sa/4.0/ | Boyut/biçim düzenlendi.",
+    "source": "https://commons.wikimedia.org/wiki/File:New_Adana_Stadium_I.png",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/New_Adana_Stadium_I.png",
+    "sha256Original": "08d0b8f74dfff1fd9c66cb6b744ff94140667bb90f31bd58dd11af69b8bb1638",
+    "sha256": "3384133928c5b11f4bc014ce418ff41290f9e6a6114984cc016cf780b9d99ee5",
+    "changes": "Boyut ve dosya biçimi düzenlendi; tam görüntü korundu."
+  },
+  "goztepe": {
+    "path": "media/goztepe.jpg",
+    "label": "Gürsel Aksel Stadyumu • 03.04.2020",
+    "author": "Estin Giç Giç",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Arşiv fotoğrafı | creativecommons.org/licenses/by-sa/4.0/ | Boyut/biçim düzenlendi.",
+    "source": "https://commons.wikimedia.org/wiki/File:G%C3%B6ztepe_Stadyumu.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/G%C3%B6ztepe_Stadyumu.jpg",
+    "sha256Original": "6fe5b8850f7d9844e6d9a146279e6bb0f9d593509c482b4b09dbc6ee86e1213c",
+    "sha256": "d365ce08c30c743718aa856d086bd1f03fda9a26624dd0d30fff70b6cdc46bdc",
+    "changes": "Boyut ve dosya biçimi düzenlendi; tam görüntü korundu."
+  },
+  "ronaldo": {
+    "path": "media/ronaldo.jpg",
+    "label": "Cristiano Ronaldo • 19.09.2023",
+    "author": "Meghdad Madadi / Tasnim News Agency",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "Arşiv fotoğrafı | creativecommons.org/licenses/by/4.0/ | Boyut/biçim düzenlendi.",
+    "source": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_with_Al_Nassr%2C_19_September_2023_-_02.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Cristiano_Ronaldo_with_Al_Nassr%2C_19_September_2023_-_02.jpg",
+    "sha256Original": "6d03e13f9938ab604b645b40166657daab63e1d080a1b1184dc5c6833eace645",
+    "sha256": "919d4a240c7979246732d214de3e205c1fee4b879084f6fc0bbe34f4a8006978",
+    "changes": "Boyut ve dosya biçimi düzenlendi; tam görüntü korundu."
+  }
+}
