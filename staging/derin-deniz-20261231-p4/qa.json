@@ -1,0 +1,19 @@
+{
+  "title": "Derin Deniz | Derin su resifleri ve milyonlarca tepe",
+  "part": 4,
+  "file": "derin-deniz-p4.mp4",
+  "durationSeconds": 480.0,
+  "sizeBytes": 35580746,
+  "sha256": "c0f38a9bbedf590817474b99774dcabb2f53e9445fe98d8fc6e981ea1dfa5668",
+  "format": "H264 1280x720 30fps AAC 48k stereo",
+  "fullDecodePassed": true,
+  "frames": 14400,
+  "loudness": {
+    "integratedLUFS": -17.8,
+    "truePeakDBTP": -3.6
+  },
+  "sourceAudioUsed": false,
+  "voiceSeconds": 395.96,
+  "visualSourceSeconds": 480,
+  "sourceCount": 2
+}
