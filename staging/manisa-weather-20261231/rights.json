@@ -6,14 +6,14 @@
   "legend": "https://www.mgm.gov.tr/site/yardim1.aspx?=Simgeler2",
   "retrievedTSI": "2026-12-31T17:04:26.584513+03:00",
   "dailyValidity": [
-    "2026-12-31",
     "2027-01-01",
-    "2027-01-02"
+    "2027-01-02",
+    "2027-01-03"
   ],
   "dataRights": "Original selection and transformation of factual publicly published meteorological values. No official MGM logo, weather-icon artwork, map imagery, third-party clips or recordings reproduced; no affiliation or endorsement implied. Public source attributed on screen. No use of paid meteorological products.",
   "method": "MGM district centre IDs verified, daily forecast dates and temperatures separately checked against each raw API response; station observations labelled actual measurements with source UTC timestamp converted to Türkiye time. Missing and stale values disclosed; same station shared for Şehzadeler/Yunusemre only when verified. Retrieval time is not claimed publication time.",
   "rawSourceManifest": "source-manifest.json",
-  "forecastSHA256": "db1a528dfede78cf4bc2179e3ff3acee98f8f0b77ea86f7c4bed14155232a74e",
+  "forecastSHA256": "088788d8380d7af62a86f5d6b636ae654a9883dd41ca880ed7ea0f250f5f9cce",
   "sourceManifestSHA256": "d2ea53bf259114c1e49eed0f616d552ad5b9d5125f3f43d60da5b0074b098df5",
   "graphic": "Original animated PIL/NumPy design, custom-drawn weather symbols",
   "voice": "Original Turkish script via offline EMA Lightning synthetic female voice, Apache-2.0 model; deterministic source PCM gain envelope for safety",
