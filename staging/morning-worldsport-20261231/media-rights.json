@@ -1,170 +1,258 @@
 {
   "sport": {
     "path": "media/sport.png",
-    "label": "Dünya sporunda 2026",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.formula1.com/en/results/2026/drivers",
+      "https://www.motogp.com/en/news/2026/11/22/bezzecchi-wins-in-portugal-as-marc-marquez-finishes-p8-to-clinch-his-8th-motogp-title/1186076",
+      "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more",
+      "https://www.letour.fr/en/news/2026/van-der-poel-and-pogacar-illuminate-paris/1356643",
+      "https://www.world.rugby/news/1050209/world-rugby-mens-rankings-2026-climbers-and-fallers"
+    ]
   },
   "f1drivers": {
     "path": "media/f1drivers.png",
-    "label": "Formula 1 | Pilotlar",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.formula1.com/en/results/2026/drivers"
+    ]
   },
   "f1team": {
     "path": "media/f1team.png",
-    "label": "Formula 1 | Takımlar",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.formula1.com/en/results/2026/team"
+    ]
   },
   "f1final": {
     "path": "media/f1final.png",
-    "label": "Abu Dabi Grand Prix",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+    ]
   },
   "f1return": {
     "path": "media/f1return.png",
-    "label": "Max Verstappen",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK",
+      "https://www.formula1.com/en/latest/article/power-rankings-who-did-our-judges-rate-as-the-best-driver-of-2026.2WwUH8w58veCle7IYChIuM",
+      "https://www.formula1.com/en/results/2026/drivers"
+    ]
   },
   "f1calendar": {
     "path": "media/f1calendar.png",
-    "label": "Formula 1 | 2027",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.formula1.com/en/racing/2027",
+      "https://corp.formula1.com/2027-calendar-announced-with-10-sprint-events/"
+    ]
   },
   "f1turkey": {
     "path": "media/f1turkey.png",
-    "label": "Türkiye Grand Prix",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.formula1.com/en/racing/2027"
+    ]
   },
   "motocrown": {
     "path": "media/motocrown.png",
-    "label": "MotoGP | Marc Márquez",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.motogp.com/en/news/2026/11/22/bezzecchi-wins-in-portugal-as-marc-marquez-finishes-p8-to-clinch-his-8th-motogp-title/1186076",
+      "https://www.motogp.com/en/news/2026/11/23/marc-marquez-stats-from-a-history-making-2026-season/1184719"
+    ]
   },
   "motoreturn": {
     "path": "media/motoreturn.png",
-    "label": "Marc Márquez",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.motogp.com/en/news/2026/11/23/marc-marquez-stats-from-a-history-making-2026-season/1184719"
+    ]
   },
   "motoval": {
     "path": "media/motoval.png",
-    "label": "Valensiya | MotoGP",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.motogp.com/en/news/2026/08/28/fernandez-menangi-gp-valencia-marc-marquez-akhiri-kiprah-motogp-dengan-podium/1268368"
+    ]
   },
   "motocal": {
     "path": "media/motocal.png",
-    "label": "MotoGP | 2027",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.motogp.com/en/news/2026/01/16/1062014"
+    ]
   },
   "wta1": {
     "path": "media/wta1.png",
-    "label": "Elena Rybakina",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more"
+    ]
   },
   "wtatop": {
     "path": "media/wtatop.png",
-    "label": "Kadınlar tenisi",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more"
+    ]
   },
   "wtafinal": {
     "path": "media/wtafinal.png",
-    "label": "Mirra Andreeva",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more",
+      "https://www.wtatennis.com/news/4609878/rankings-watch-andreeva-ends-year-at-no-2-andreescu-continues-resurgence"
+    ]
   },
   "wtadoubles": {
     "path": "media/wtadoubles.png",
-    "label": "Kateřina Siniaková",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more"
+    ]
   },
   "aocal": {
     "path": "media/aocal.png",
-    "label": "Australian Open 2027",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://ausopen.com/articles/news/australian-open-2027-dates-announced",
+      "https://ausopen.com/articles/news/australian-summer-tennis-calendar-locked-2027",
+      "https://ausopen.com/schedule"
+    ]
   },
   "tour": {
     "path": "media/tour.png",
-    "label": "Tadej Pogačar",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.letour.fr/en/news/2026/van-der-poel-and-pogacar-illuminate-paris/1356643",
+      "https://www.letour.fr/en/rankings?hasCookies=false&hasIframeResizer=true&isWebview=true"
+    ]
   },
   "tourjerseys": {
     "path": "media/tourjerseys.png",
-    "label": "Tour de France | Mayolar",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.letour.fr/en/news/2026/van-der-poel-and-pogacar-illuminate-paris/1356643"
+    ]
   },
   "uciitt": {
     "path": "media/uciitt.png",
-    "label": "Dünya Yol Bisikleti Şampiyonası",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.uci.org/article/2026-uci-road-world-championships-opening-day-powered-by-reusser-and-evenepoel/2Js0tpqYB9BNm0KwTEJede"
+    ]
   },
   "uciroad": {
     "path": "media/uciroad.png",
-    "label": "Montréal | Elit yol yarışları",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.uci.org/article/2026-uci-road-world-championships-mcnulty-caps-off-memorable-montreal-week/2KpLkDUvxDo9fDXPeYyEbs",
+      "https://www.uci.org/article/2026-uci-road-world-championships-vollering-takes-her-rainbow/41KpnHPtUQfZkn4NOf9pTv"
+    ]
   },
   "tourcal": {
     "path": "media/tourcal.png",
-    "label": "Tour de France | 2027",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.letour.fr/en/news/2026/news-detail/1333023",
+      "https://www.letour.fr/en/parcours-general"
+    ]
   },
   "ucical": {
     "path": "media/ucical.png",
-    "label": "Dünya Bisiklet Şampiyonaları",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.uci.org/event-hub/2027-uci-cycling-world-championships/3eK8O5bGa5sfvNlGaTPCb3?tab=about-the-event0"
+    ]
   },
   "rugby": {
     "path": "media/rugby.png",
-    "label": "Erkekler ragbi | Dünya sıralaması",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.world.rugby/news/1050209/world-rugby-mens-rankings-2026-climbers-and-fallers",
+      "https://www.world.rugby/news/1049949/triumphant-france-go-top-of-world-rugby-mens-rankings-for-second-time-in-history?lang=es"
+    ]
   },
   "rwc": {
     "path": "media/rwc.png",
-    "label": "Ragbi Dünya Kupası 2027",
+    "label": "YIL SONU DOSYASI",
     "author": "Kayalıoğluspor TV",
-    "license": "Original data graphic; factual information only",
-    "note": "Not event footage or a screenshot of any official broadcast."
+    "license": "Özgün grafik",
+    "note": "2026 • Dünya sporları",
+    "sources": [
+      "https://www.rugbyworldcup.com/en/news/976797/about-mens-rugby-world-cup-2027",
+      "https://www.rugbyworldcup.com/en/news/1020949/mens-rugby-world-cup-2027-schedule-revealed-with-first-tickets-available-from-18-february"
+    ]
   }
 }

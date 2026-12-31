@@ -74,7 +74,7 @@ jobs:
           h=hashlib.sha256(p.read_bytes()).hexdigest(); assert abs(float(v['duration'])-float(a['duration']))<0.1
           levels=(q/'audio-levels.log').read_text(); summary={k:float(re.search(k+r': (-?[0-9.]+) dB',levels).group(1)) for k in ['mean_volume','max_volume']}
           assert summary['mean_volume']>-35 and summary['max_volume']<=0
-          meta={'id':'morning-worldsport-20261231','title':'Günaydın Özmacırlar | 2026 Dünya Sporunda 2026','actualDuration':dur,'durationSeconds':round(dur,3),'frames':int(v['nb_frames']),'bytes':p.stat().st_size,'sha256':h,'fullDecodePassed':True,'format':'1280x720 H264 30fps AAC 48k stereo','levels':summary,'dialogueTurns':44,'originalDataGraphics':24,'musicAdded':False}
+          meta={'id':'morning-worldsport-20261231','title':'Günaydın Özmacırlar | Dünya Sporunda 2026','actualDuration':dur,'durationSeconds':round(dur,3),'frames':int(v['nb_frames']),'bytes':p.stat().st_size,'sha256':h,'fullDecodePassed':True,'format':'1280x720 H264 30fps AAC 48k stereo','levels':summary,'dialogueTurns':44,'originalDataGraphics':24,'musicAdded':False}
           (q/'qa.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2)); (q/'manifest.sha256').write_text(h+'  programme.mp4\n')
           print('WORLDSPORT_YEAR_REVIEW_QA_PASS',json.dumps(meta,ensure_ascii=False))
           PY
