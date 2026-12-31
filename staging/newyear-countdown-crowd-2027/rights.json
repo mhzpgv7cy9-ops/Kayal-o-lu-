@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "title": "2027 Yılbaşı Özel • Coşkulu kalabalık geri sayımı",
+  "date": "2027-01-01",
+  "durationSeconds": 17,
+  "sha256": "2656baf61f5af594a8ccfc47c4fda7506e966b6f5bf0585d04e9ea1594f9fc1a",
+  "bytes": 2647547,
+  "license": "Club-owned",
+  "sources": [
+    {
+      "asset": "Existing user project Kayalıoğluspor TV transparent original logo and own animated video"
+    },
+    {
+      "asset": "Original Turkish four-voice crowd, male-03, female-01, male-01, female-04 separate synthetic voices and original claps/cheers",
+      "model": "Yazgı-TTS-1",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/erkamk/yazgi-tts-1/tree/744c2a5101cc53c482fcc9a6202287b359d55017",
+      "notes": "Original scripts/countdown, no third-party recording or music. Single verified lead says 2027/new year greeting, group responds with applause and cheering."
+    }
+  ],
+  "qa": {
+    "duration": 17,
+    "frames": 510,
+    "video": "1280x720 H264 Constrained Baseline, no B frames, 30fps",
+    "audio": "AAC LC stereo 48k",
+    "fullDecode": "PASS",
+    "ASR": "10, 9, 8, 7, 6, 5, 4, 3, 2, 1; Hoş geldin 2027, Mutlu yıllar Özmacırlar",
+    "LUFS": -16.7,
+    "truePeakDbTP": -2.2
+  },
+  "notes": "Only manual stock special or optional exact clock add-on; NOT in conventional schedule. Supersedes subdued voice sample."
+}
