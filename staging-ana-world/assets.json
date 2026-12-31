@@ -391,5 +391,32 @@
       "CC0"
     ],
     "note": "Turizm bölgesi arşiv fotoğrafı."
+  },
+  {
+    "id": "ankara-metro-clip",
+    "name": "Ankara Metrosunun hareket edişi.webm",
+    "label": "Ankara Metrosu, Meteoroloji İstasyonu • 31 Aralık 2023",
+    "allowed": [
+      "CC BY 4.0"
+    ],
+    "note": "Arşiv video; kaynak sesi kaldırıldı."
+  },
+  {
+    "id": "auckland-fireworks",
+    "name": "2023 New Year's Eve Firework Display Auckland.jpg",
+    "label": "Auckland Sky Tower, 2023 yılbaşı gösterisi",
+    "allowed": [
+      "CC BY-SA 4.0"
+    ],
+    "note": "Önceki kutlama arşivi; 2027 görüntüsü değildir."
+  },
+  {
+    "id": "oil-tanker",
+    "name": "Yasa Vega at Imperial Oil Dartmouth Terminal.jpg",
+    "label": "Petrol tankeri, Halifax Limanı • 2026",
+    "allowed": [
+      "CC BY 4.0"
+    ],
+    "note": "Küresel deniz taşımacılığı örneği; Hürmüz'deki güncel olay görüntüsü değildir."
   }
 ]
