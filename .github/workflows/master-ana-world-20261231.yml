@@ -1,0 +1,73 @@
+name: Final Ana Haber broadcast master, prevent audio overshoot
+on:
+  push:
+    branches: ['staging/ana-haber-world-master-20261231']
+    paths: ['.github/workflows/master-ana-world-20261231.yml']
+permissions:
+  contents: write
+jobs:
+  master:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: staging/ana-haber-world-master-20261231
+        fetch-depth: 1
+        sparse-checkout: staging-ana-world
+    - name: Oversampled true-peak limiting without altering video or editorial duration
+      shell: bash
+      run: |
+        set -euo pipefail
+        if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
+        root="$GITHUB_WORKSPACE/staging-ana-world"
+        mkdir -p "$RUNNER_TEMP/audio-master"; cd "$RUNNER_TEMP/audio-master"
+        base='https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c1db21b1ecaf370a73f5c7d71bed836dda457da2/staging-ana-world'
+        curl -fsSL --retry 3 --max-time 240 "$base/programme.mp4" -o original.mp4
+        echo 'c22c4f0b25f4239943eda0ab9e9bfd19aa7f672f9ca5d934cababac73e6b197d  original.mp4' | sha256sum -c -
+        ffmpeg -v error -y -i original.mp4 -map 0:v -map 0:a -c:v copy -af 'aresample=192000,alimiter=limit=0.50:attack=2:release=45:level=false:latency=true,aresample=48000' -ar 48000 -ac 2 -c:a aac -b:a 128k -movflags +faststart -t 1607.233333 candidate.mp4
+        ffmpeg -hide_banner -nostats -i candidate.mp4 -map 0:a -af "silencedetect=n=-45dB:d=1.7,ebur128=peak=true,volumedetect" -vn -f null - 2> levels.log
+        python3 - <<'PY'
+        import pathlib,re
+        s=pathlib.Path('levels.log').read_text()
+        p=re.findall(r'Peak:\s*(-?[0-9.]+) dBFS',s)
+        i=re.findall(r'I:\s*(-?[0-9.]+) LUFS',s)
+        print('candidate true peak',p[-1], 'integrated',i[-1])
+        pathlib.Path('gain-needed.txt').write_text(str(max(0,float(p[-1])+1.8)))
+        PY
+        gain="$(cat gain-needed.txt)"
+        if python3 -c "import sys;sys.exit(0 if float('$gain')>.05 else 1)"; then
+          ffmpeg -v error -y -i original.mp4 -map 0:v -map 0:a -c:v copy -af "aresample=192000,alimiter=limit=0.50:attack=2:release=45:level=false:latency=true,aresample=48000,volume=-${gain}dB" -ar 48000 -ac 2 -c:a aac -b:a 128k -movflags +faststart -t 1607.233333 candidate2.mp4
+          mv candidate2.mp4 candidate.mp4
+        fi
+        ffmpeg -hide_banner -nostats -i candidate.mp4 -map 0:a -af "silencedetect=n=-45dB:d=1.7,ebur128=peak=true,volumedetect" -vn -f null - 2> levels-final.log
+        ffprobe -v error -show_streams -show_format -of json candidate.mp4 > final-probe.json
+        ffmpeg -v error -xerror -threads 2 -i candidate.mp4 -map 0:v -map 0:a -f null -
+        for file in original candidate;do ffmpeg -v error -i "$file.mp4" -map 0:v -c copy -f hash -hash sha256 - > "$file.video.sha";done
+        cmp original.video.sha candidate.video.sha
+        python3 - "$root" <<'PY'
+        import pathlib,sys,re,json,hashlib,subprocess,array
+        p=pathlib.Path('candidate.mp4');root=pathlib.Path(sys.argv[1])
+        old=json.loads((root/'qa.json').read_text());d=json.loads(pathlib.Path('final-probe.json').read_text());v,a=d['streams'];dur=float(d['format']['duration'])
+        l=pathlib.Path('levels-final.log').read_text();peak=float(re.findall(r'Peak:\s*(-?[0-9.]+) dBFS',l)[-1]);integrated=float(re.findall(r'I:\s*(-?[0-9.]+) LUFS',l)[-1]);mean=float(re.search(r'mean_volume: (-?[0-9.]+) dB',l).group(1));mx=float(re.search(r'max_volume: (-?[0-9.]+) dB',l).group(1));silent=[float(x) for x in re.findall(r'silence_duration: ([0-9.]+)',l)]
+        assert -22<integrated<-13 and peak<=-0.7 and not silent,(integrated,peak,silent)
+        assert v['codec_name']=='h264' and v['width']==1280 and v['height']==720 and v['r_frame_rate']=='30/1'
+        assert int(v['nb_frames'])==old['frames'] and abs(dur-old['actualDuration'])<.1 and abs(float(v['duration'])-float(a['duration']))<.1
+        assert a['codec_name']=='aac' and a['sample_rate']=='48000' and a['channels']==2
+        z=subprocess.Popen(['ffmpeg','-v','error','-i',str(p),'-map','0:a','-f','s16le','-'],stdout=subprocess.PIPE)
+        count=full=0
+        for b in iter(lambda:z.stdout.read(262144),b''):
+          aa=array.array('h');aa.frombytes(b);count+=len(aa);full+=sum(n>=32767 or n<=-32768 for n in aa)
+        assert z.wait()==0 and full==0
+        old['originalMasterSHA256']=old['sha256']; old.update({'actualDuration':dur,'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'truePeakDbTP':peak,'integratedLufs':integrated,'meanAudioDb':mean,'maxAudioDb':mx,'silencesOver1_7s':silent,'decodedFullScaleSamples':full,'decodedSampleCount':count,'videoBitstreamUnchanged':True,'videoBitstreamSHA256':pathlib.Path('candidate.video.sha').read_text().strip(),'fullDecodePassed':True})
+        (root/'qa.json').write_text(json.dumps(old,ensure_ascii=False,indent=2));(root/'manifest.sha256').write_text(old['sha256']+'  programme.mp4\n');(root/'probe.json').write_text(json.dumps(d,indent=2));(root/'audio-levels.txt').write_text(l[-8000:])
+        print('BROADCAST_MASTER_QA_PASS',json.dumps(old,ensure_ascii=False))
+        PY
+        cp candidate.mp4 "$root/programme.mp4"
+        (cd "$root"; sha256sum -c manifest.sha256)
+        cd "$GITHUB_WORKSPACE"
+        git config user.name 'github-actions[bot]'
+        git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+        git add staging-ana-world/{programme.mp4,qa.json,manifest.sha256,probe.json,audio-levels.txt}
+        git commit -m 'Final limited-audio 19.00 broadcast master; exact video bitstream, no full-scale clipping'
+        git push origin HEAD:refs/heads/staging/ana-haber-world-master-20261231
