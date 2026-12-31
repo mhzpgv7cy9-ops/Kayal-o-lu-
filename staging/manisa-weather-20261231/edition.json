@@ -1,0 +1,5 @@
+{
+  "slot": "preflight",
+  "date": "2026-12-31",
+  "purpose": "Source/graphic preflight only; never publish this snapshot; no video rendered."
+}
