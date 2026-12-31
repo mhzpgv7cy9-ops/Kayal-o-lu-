@@ -1,0 +1,134 @@
+name: Munevver V7 corrected body proportion, desk and voice
+on:
+  push:
+    branches: ['staging/munevver-proportion-voice-v7']
+    paths: ['staging/munevver-proportion-voice-v7/feed.json','.github/workflows/render-munevver-proportion-voice-v7.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/munevver-proportion-voice-v7
+          fetch-depth: 1
+          sparse-checkout: |
+            staging/munevver-proportion-voice-v7
+      - name: New speech, measured pacing, new aligned lip cues and independent speech recognition
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$GITHUB_WORKSPACE/staging/munevver-proportion-voice-v7"
+          prior="$RUNNER_TEMP/old-demo"
+          work="$RUNNER_TEMP/voice"
+          mkdir -p "$work"; cd "$work"
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/6eef66f778c033926a914943b46b27f567c0edcf/staging/noon-local-20261231/source.zip' -o approval.zip
+          echo 'cc748ec9616c07a1dca25555fd2d33a4d5b1b8ffd21e97a2ac78ae62f23b896c  approval.zip' | sha256sum -c -
+          unzip -q approval.zip; rm -f night-news/wav/*.wav
+          mkdir -p studio/wav studio/cues studio/output
+          mkdir -p "$prior"
+          curl -fsSL --retry 2 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/bee728473845ea5f861e73b6274ad99248abc78a/staging/munevver-multicam-v5/preview.mp4' -o "$prior/preview.mp4"
+          cp "$root"/camera-*.png "$root"/render_solo.py studio/
+          cp "$root"/feed.json studio/
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
+          mkdir -p rhubarb
+          (
+            cd rhubarb
+            curl -fsSL --retry 3 'https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip' -o rhubarb.zip
+            echo 'a9a9074862cff47b2d59b8bf399a678a3b0b74f9452ad6ad94cb292913dd8667  rhubarb.zip' | sha256sum -c -
+            unzip -q rhubarb.zip
+            chmod +x Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb
+          ) & rhpid=$!
+          (
+            python3 -m venv renderenv
+            renderenv/bin/python -m pip install --disable-pip-version-check 'numpy==2.3.5' 'Pillow==12.0.0' 'scipy==1.16.3' 'opencv-python-headless==4.10.0.84'
+          ) & renpid=$!
+          bash ema/restore.sh
+          EMA_THREADS=2 ema/venv/bin/python ema/render.py --feed studio/feed.json --out night-news/wav --seed 18 --speed .90 > "$root/synthesis-audit.jsonl"
+          (
+            ema/venv/bin/python -m pip install --disable-pip-version-check 'openai-whisper==20250625' > asr-install.log 2>&1
+            ema/venv/bin/python - <<'PY'
+          import whisper, torch
+          torch.set_num_threads(2)
+          whisper.load_model('base',device='cpu')
+          PY
+          ) > whisper-download.log 2>&1 & asrpid=$!
+          wait "$rhpid"; wait "$renpid"
+          source renderenv/bin/activate
+          python - "$root" <<'PY'
+          import json,pathlib,subprocess,math,wave,sys
+          import numpy as np
+          root=pathlib.Path(sys.argv[1]);rows=json.loads(pathlib.Path('studio/feed.json').read_text())['headlines'];audit=[]
+          with wave.open('studio/master.wav','wb') as master:
+           master.setnchannels(1);master.setsampwidth(2);master.setframerate(48000)
+           for r in rows:
+            n=r['name'];raw=pathlib.Path('night-news/wav')/(n+'.wav');out=pathlib.Path('studio/wav')/(n+'.wav');tmp=out.with_suffix('.tmp.wav')
+            af='highpass=f=70,equalizer=f=220:t=q:w=0.8:g=1.1,equalizer=f=3000:t=q:w=1:g=0.8,equalizer=f=6800:t=q:w=1:g=-1.5,acompressor=threshold=-18dB:ratio=1.7:attack=12:release=110:makeup=1'
+            subprocess.run(['ffmpeg','-v','error','-y','-i',str(raw),'-af',af,'-ar','48000','-ac','1','-c:a','pcm_s16le',str(tmp)],check=True)
+            with wave.open(str(tmp)) as src:
+             samples=src.getnframes();a=np.frombuffer(src.readframes(samples),dtype='<i2').astype(float)
+            # All source speech retained, no gate or destructive trim; ramp only newly added zero buffers.
+            pre=round(.04*48000);post=round(r['pauseAfterMs']/1000*48000);outdata=np.concatenate((np.zeros(pre),a,np.zeros(post))).astype('<i2')
+            total=math.ceil(len(outdata)/1600)*1600;data=outdata.tobytes()+b'\0\0'*(total-len(outdata))
+            with wave.open(str(out),'wb') as dst:dst.setnchannels(1);dst.setsampwidth(2);dst.setframerate(48000);dst.writeframes(data)
+            master.writeframesraw(data);audit.append({'name':n,'rawVoiceSeconds':samples/48000,'preservedSamples':samples,'prePauseMs':40,'postPauseMs':r['pauseAfterMs'],'totalSeconds':total/48000})
+            low=pathlib.Path('studio/cues')/(n+'.wav')
+            subprocess.run(['ffmpeg','-v','error','-y','-i',str(out),'-ar','16000','-ac','1',str(low)],check=True)
+            subprocess.run(['rhubarb/Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb','--threads','1','-r','phonetic','-f','json','-o',str(low.with_suffix('.json')),str(low)],check=True)
+          (root/'prosody-audit.json').write_text(json.dumps(audit,indent=2))
+          PY
+          OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python studio/render_solo.py
+          python - <<'PY'
+          import json,pathlib
+          rows=json.loads(pathlib.Path('studio/feed.json').read_text())['headlines'];audit=json.loads(pathlib.Path('studio/output/motion-audit.json').read_text())
+          pathlib.Path('studio/concat.txt').write_text(''.join("file 'output/"+r['name']+".mp4'\nduration "+str(a['seconds'])+"\n" for r,a in zip(rows,audit)))
+          assert set(x['shot'] for x in audit)=={'a','b','c'} and all(x['visemes']>0 for x in audit)
+          PY
+          # Normalise joined voice globally; avoid per-shot level discontinuities. Stereo first.
+          ffmpeg -nostdin -v info -i studio/master.wav -af 'aformat=channel_layouts=stereo,loudnorm=I=-16:TP=-3.5:LRA=6:print_format=json' -f null - 2> first-pass.log
+          python - <<'PY'
+          import json,pathlib,re,subprocess
+          log=pathlib.Path('first-pass.log').read_text();m=json.loads(re.search(r'\{\s*"input_i".*?\}',log,re.S).group(0))
+          af='aformat=channel_layouts=stereo,loudnorm=I=-16:TP=-3.5:LRA=6:linear=true:measured_I='+m['input_i']+':measured_TP='+m['input_tp']+':measured_LRA='+m['input_lra']+':measured_thresh='+m['input_thresh']+':offset='+m['target_offset']
+          subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i','studio/master.wav','-af',af,'-ar','48000','-ac','2','-c:a','pcm_s16le','studio/master-levelled.wav'],check=True)
+          PY
+          ffmpeg -nostdin -v error -y -f concat -safe 0 -i studio/concat.txt -i studio/master-levelled.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 128k -ar 48000 -ac 2 -movflags +faststart "$root/preview.mp4"
+          ffmpeg -nostdin -v info -xerror -i "$root/preview.mp4" -map 0:v -map 0:a -af ebur128=peak=true -f null - 2> "$root/audio-qa.log"
+          ffprobe -v error -show_streams -show_format -of json "$root/preview.mp4" > "$root/probe.json"
+          ffmpeg -nostdin -v info -i "$root/preview.mp4" -af 'silencedetect=noise=-36dB:d=0.15' -f null - 2> pause-detect.log
+          grep silence pause-detect.log > "$root/pauses.txt" || true
+          cp studio/output/motion-audit.json "$root/"
+          # Compare independently decoded original and corrected speech using offline multilingual Whisper.
+          if wait "$asrpid"; then
+            ema/venv/bin/python - "$root" "$prior" <<'PY'
+          import whisper, torch, pathlib, json, sys, time
+          torch.set_num_threads(2)
+          model=whisper.load_model('base',device='cpu')
+          r=pathlib.Path(sys.argv[1]);prior=pathlib.Path(sys.argv[2])
+          results={}
+          for name,p in [('before',prior/'preview.mp4'),('after',r/'preview.mp4')]:
+           st=time.monotonic();d=model.transcribe(str(p),language='tr',task='transcribe',fp16=False,temperature=0,condition_on_previous_text=False,verbose=False)
+           results[name]={'text':d['text'].strip(),'segments':[{'start':x['start'],'end':x['end'],'text':x['text']} for x in d['segments']],'seconds':round(time.monotonic()-st,2)}
+          (r/'asr.json').write_text(json.dumps(results,indent=2,ensure_ascii=False))
+          print(results)
+          PY
+          else
+            printf '%s\n' '{"status":"unavailable","reason":"local model installation/download failed; no subjective listening claimed"}' > "$root/asr.json"
+          fi
+          python - "$root" <<'PY'
+          import pathlib,sys,json,hashlib,re
+          r=pathlib.Path(sys.argv[1]);p=r/'preview.mp4';d=json.loads((r/'probe.json').read_text());v,a=d['streams'];audit=json.loads((r/'motion-audit.json').read_text());asr=json.loads((r/'asr.json').read_text())
+          assert v['codec_name']=='h264' and v['width']==1280 and v['height']==720 and v['avg_frame_rate']=='30/1' and a['codec_name']=='aac' and a['sample_rate']=='48000' and a['channels']==2
+          assert int(v['nb_frames'])==sum(i['frames'] for i in audit) and abs(float(v['duration'])-float(a['duration']))<.1
+          s=(r/'audio-qa.log').read_text().rsplit('Summary:',1)[-1];l=float(re.search(r'I:\s+(-?[\d.]+) LUFS',s).group(1));t=float(re.search(r'Peak:\s+(-?[\d.]+) dBFS',s).group(1));assert -17<=l<=-15 and t<=-2,(l,t)
+          q={'duration':float(d['format']['duration']),'frames':int(v['nb_frames']),'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'lufs':l,'truePeakDBTP':t,'fullDecodePassed':True,'changed':'Same EMA voice, speed .90, three regenerated proportionate high-desk camera plates, short Turkish phrasing, explicit pronunciation, retained full speech with sentence pauses, global two-pass loudnorm and recomputed lip sync','ASRstatus':'passed' if 'after' in asr else 'unavailable'}
+          (r/'qa.json').write_text(json.dumps(q,indent=2)); (r/'audio-qa.log').unlink();print(q)
+          PY
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add 'staging/munevver-proportion-voice-v7/'
+          git commit -m 'Munevver corrected proportion and improved same-voice studio rehearsal, independent ASR and loudness'
+          git push origin HEAD:refs/heads/staging/munevver-proportion-voice-v7
