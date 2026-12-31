@@ -1,9 +1,1 @@
-{
-  "date": "2027-01-01",
-  "slot": "18:00",
-  "title": "Tribün ve Spor Kültürü",
-  "targetTotalSeconds": 3585,
-  "guardCommit": "9af689ba6466c5275079c64922e0d68046a043ff",
-  "voice": "free offline EMA",
-  "noMusic": true
-}
+{"date":"2027-01-01","slot":"18:00","targetTotalSeconds":3585,"retry":"Wikimedia cached standard 960 thumbnail sizes; batch metadata, sequential retrieval, honor 429 Retry-After, verified partial permitted","guardCommit":"9af689ba6466c5275079c64922e0d68046a043ff"}
