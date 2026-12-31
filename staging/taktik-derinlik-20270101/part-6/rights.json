@@ -1,0 +1,25 @@
+{
+  "programme": "Şut seçimi ve ikinci top",
+  "date": "2027-01-01",
+  "editorialSources": [
+    "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/finishing-offering-to-receive-and-score.php",
+    "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/11finishing-exercise-feinting-and-finishing.php",
+    "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/3v3-finishing-waves-attacking-with-speed.php"
+  ],
+  "photo": {
+    "key": "finish",
+    "file": "Ethan Debono 2026.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ethan_Debono_2026.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/69/Ethan_Debono_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "author": "Rcw15",
+    "description": "English: Ethan Debono dribbles the ball at a Newcastle Jets training session",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceSha256": "077ad192e457d886b255d7bbbae0da69a8f12e913235b66a6596f5a220e0cef1",
+    "jpgSha256": "07746b672767476cd4cfc189ce099ee9f58752c2408d9e06cc83c3c82a83bfe8",
+    "note": "Gerçek arşiv fotoğrafı; taktik animasyonları temsilidir. Fotoğrafın kendisi kırpılmadan ölçeklendi."
+  },
+  "visuals": "Original tactical animation; schematic position examples, not actual matches.",
+  "audio": "Original Turkish text, EMA offline synthetic speech; no music or third-party recordings.",
+  "license": "Club-owned programme; one CC0 archive image."
+}

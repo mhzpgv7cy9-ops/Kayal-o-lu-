@@ -1,0 +1,36 @@
+{
+  "part": 6,
+  "title": "Şut seçimi ve ikinci top",
+  "seconds": 597.5,
+  "frames": 17925,
+  "sourceSpeechSeconds": 515.73,
+  "atempo": 0.8704303797468355,
+  "sceneSeconds": [
+    49.8,
+    50.0,
+    50.8,
+    47.6,
+    50.9,
+    50.4,
+    49.5,
+    51.2,
+    50.4,
+    44.5,
+    49.1,
+    53.3
+  ],
+  "bytes": 19387712,
+  "sha256": "abc08aa91abd5a110179eb18e225d8aaec1291eb49f28f6a16fe90486545f274",
+  "fullDecode": "PASS",
+  "voice": "EMA Turkish synthetic female, same voice throughout, offline",
+  "video": "720p30 H264 baseline AAC48k stereo",
+  "sources": [
+    "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/finishing-offering-to-receive-and-score.php",
+    "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/11finishing-exercise-feinting-and-finishing.php",
+    "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/3v3-finishing-waves-attacking-with-speed.php"
+  ],
+  "integratedLUFS": -16.7,
+  "truePeakDbTP": -2.8,
+  "actualDuration": 597.5,
+  "fullDecodePassed": true
+}
