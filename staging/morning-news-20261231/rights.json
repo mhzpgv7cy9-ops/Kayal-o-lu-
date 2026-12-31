@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-31",
+  "checkedAt": "2026-12-31T04:35:00+03:00",
+  "video": "Original synthetic presenters, user-authorized existing Kayalıoğluspor TV logo, source-derived original Turkish dialogue. No music, third-party game footage, newspaper photos, or unlicensed video.",
+  "sources": [
+    {
+      "subject": "World Blitz medals",
+      "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/",
+      "note": "No exact open final score spoken because FIDE and Guardian differ; 18-year-old Ediz and 11-year-old Bodhana verified FIDE. Official ceremony and silver medals."
+    },
+    {
+      "subject": "Efes",
+      "url": "https://anadoluefessk.org/tr/news/nIbjfst8D5wfW3AVfEGxEw%3D%3D"
+    },
+    {
+      "subject": "Efes box score",
+      "url": "https://anadoluefessk.org/en/match/t2cAqwG-qE3ORuEoAJG9gw%3D%3D"
+    },
+    {
+      "subject": "Beşiktaş",
+      "url": "https://spor.com.tr/basketbol/besiktas-fuzul-bayern-munih-74-72-brown-son-saniye-uclugu/",
+      "publishedAt": "2026-12-31T00:20:00+03:00"
+    },
+    {
+      "subject": "Beşiktaş corroboration",
+      "url": "https://www.aspor.com.tr/basketbol/2026/12/30/besiktas-fuzulden-son-saniyede-muthis-geri-donus-bayern-munihi-deplasmanda-devirdi"
+    },
+    {
+      "subject": "TOFAŞ",
+      "url": "https://tofasspor.com/haber-3759-eurocup_12_hafta_tofas_bursa_105_66_slask_wroclaw"
+    },
+    {
+      "subject": "Today's agenda",
+      "url": "https://www.memurlar.net/haber/1188966/31-aralik-2026-dan-onemli-gundem-basliklari.html",
+      "publishedAt": "2026-12-31T00:01:00+03:00"
+    },
+    {
+      "subject": "Resmi Gazete",
+      "url": "https://www.resmigazete.gov.tr/31.12.2026"
+    },
+    {
+      "subject": "Excise decision",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-4.pdf"
+    },
+    {
+      "subject": "Withholding decision",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-5.pdf"
+    },
+    {
+      "subject": "Ceasefire in effect",
+      "url": "https://h.aa.com.tr/en/russia-ukraine-war/new-years-ceasefire-between-russia-ukraine-goes-into-effect/4176306"
+    },
+    {
+      "subject": "Ceasefire independent corroboration",
+      "url": "https://www.reuters.com/world/europe/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says-2026-12-30/"
+    },
+    {
+      "subject": "Izmir event tonight",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/izmirliler-yeni-yila-festival-coskusuyla-girecek/60123/156"
+    },
+    {
+      "subject": "AKM",
+      "url": "https://www.akmistanbul.gov.tr/tr/etkinlik/yeni-yil-konseri"
+    }
+  ],
+  "newspaper": {
+    "fanatik": "https://www.haber7.com/gazete-mansetleri/fanatik",
+    "fotomac": "https://www.haber7.com/gazete-mansetleri/fotomac",
+    "note": "31 Dec text pages verified; cover pixels not reviewed, no reproduction rights."
+  }
+}
