@@ -1,0 +1,869 @@
+{
+  "license": "National Park Service public-domain B-roll, explicit full-use grant on each linked source archive page; no implied NPS endorsement.",
+  "creditOnSeparateEndCard": true,
+  "rightsURL": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd_index.htm",
+  "assets": [
+    {
+      "group": "kayak",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd06.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=5BD54E05-155D-451F-67A7ED1525A5D5BB",
+      "title": "One Red, One Yellow Kayak",
+      "description": "B-roll Video. A close up view of two kayakers running a rapid in Grand Canyon. Videographer zooms in for each run, with a quick pan up to the top of the rapid for the second kayaker. (1080p, 24fps)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/be4c8eb4-a734-42a2-8a08-54e97e8f0a32720p.mp4",
+      "vtt": null,
+      "id": "s022",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "29.320958",
+            "nb_frames": "703",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "29.300000",
+            "nb_frames": "1375",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "29.320958",
+          "size": "15503777"
+        }
+      },
+      "file": "s022.mp4",
+      "seconds": 28,
+      "start": 0.4,
+      "sourceDuration": 29.320958,
+      "sourceContainerSize": 15503777,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "8e27a7b3e3b48dc3ab70c901563278ec8902d3e0bf57f9dba0a52a0dc2fcb6ba",
+      "videoOnlyExtractBytes": 15143277
+    },
+    {
+      "group": "kayak",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd06.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=5C6CDABA-155D-451F-6780D5E1C85821F7",
+      "title": "Two Yellow Kayaks",
+      "description": "B-roll Video. Close up view of one yellow kayaker going down a rapid in Grand Canyon, a quick pan back up to the top, followed by a second run a little further out. (1080p, 24fps)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/7b187273-26c2-4407-ae6b-ff4e23066975720p.mp4",
+      "vtt": null,
+      "id": "s023",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "35.118417",
+            "nb_frames": "842",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "35.102667",
+            "nb_frames": "1647",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "35.118417",
+          "size": "18482611"
+        }
+      },
+      "file": "s023.mp4",
+      "seconds": 33,
+      "start": 0.4,
+      "sourceDuration": 35.118417,
+      "sourceContainerSize": 18482611,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "fc626d2c2d7a45bb327f7272271bee5ec995f7a6831432077b283d2c2c94f032",
+      "videoOnlyExtractBytes": 18050927
+    },
+    {
+      "group": "kayak",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd06.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=5D697069-155D-451F-67B3F6D91C9EAB9B",
+      "title": "Orange Sport Kayak",
+      "description": "B-roll Video. A kayaker in an orange sport kayak catches some air in a big Grand Canyon rapid. After the kayaker leaves the frame, video stays on whitewater rushing by. (1080p, 24fps)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/f96a5b6f-b046-4f5b-b631-e6e1f9b8a799720p.mp4",
+      "vtt": null,
+      "id": "s024",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "14.639625",
+            "nb_frames": "351",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "14.622667",
+            "nb_frames": "687",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "14.639625",
+          "size": "7944936"
+        }
+      },
+      "file": "s024.mp4",
+      "seconds": 12,
+      "start": 0.4,
+      "sourceDuration": 14.639625,
+      "sourceContainerSize": 7944936,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "9df986497ae7fa6f5c67d800b1e17e5d43841d9bfcc02c454f291999502144ae",
+      "videoOnlyExtractBytes": 7764564
+    },
+    {
+      "group": "kayak",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd06.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=5DAB2774-155D-451F-67EEECCBCB73722B",
+      "title": "Orange Kayaker 2",
+      "description": "B-roll Video. This video starts with a landscape view of the inner gorge of the Colorado River in Grand Canyon and zooms into a kayaker about to enter the rapid. (1080p, 24fps)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/65f8d748-e34b-40aa-a569-d9e6620847ef720p.mp4",
+      "vtt": null,
+      "id": "s025",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "16.474792",
+            "nb_frames": "395",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "16.457333",
+            "nb_frames": "773",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "16.474792",
+          "size": "8837246"
+        }
+      },
+      "file": "s025.mp4",
+      "seconds": 14,
+      "start": 0.4,
+      "sourceDuration": 16.474792,
+      "sourceContainerSize": 8837246,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "c13447c9fb6ab071b5dfc77a4001ffe27c234099b028fac7b620e644aa0ff69a",
+      "videoOnlyExtractBytes": 8634362
+    },
+    {
+      "group": "kayak",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd06.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=E5BA9A2D-155D-451F-67FEEBF45E12E616",
+      "title": "Kayaker, Closer",
+      "description": "B-roll Video. This clip starts with detail of running whitewater, then pans to the top of the rapid where an orange kayaker enters. View of the action, close up.\n(24 fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/904eeb9c-35c9-4dc1-a794-b67c031e741d720p.mp4",
+      "vtt": null,
+      "id": "s026",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "22.147125",
+            "nb_frames": "531",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "22.132000",
+            "nb_frames": "1039",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "22.147125",
+          "size": "11881570"
+        }
+      },
+      "file": "s026.mp4",
+      "seconds": 20,
+      "start": 0.4,
+      "sourceDuration": 22.147125,
+      "sourceContainerSize": 11881570,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "960b8f80903c8dc9a1780e34bf79564e841ef05a2e2cad70ea4b59b4365edbaf",
+      "videoOnlyExtractBytes": 11609050
+    },
+    {
+      "group": "kayak",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd06.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=E6600E1C-155D-451F-67922AA0B57FAEC1",
+      "title": "Red Kayaker Charges",
+      "description": "B-roll Video. A red kayak charges through huge waves in a Grand Canyon Rapid. (24fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/ce825641-534c-43ab-92d4-f3a4d8c792a2720p.mp4",
+      "vtt": null,
+      "id": "s027",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "15.432083",
+            "nb_frames": "370",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "15.412000",
+            "nb_frames": "724",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "15.432083",
+          "size": "8373138"
+        }
+      },
+      "file": "s027.mp4",
+      "seconds": 13,
+      "start": 0.4,
+      "sourceDuration": 15.432083,
+      "sourceContainerSize": 8373138,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "edecf168cda5509f69606c3309d0e3ee71e2c79c310f1366ff40c54a5d808c71",
+      "videoOnlyExtractBytes": 8183058
+    },
+    {
+      "group": "kayak",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd06.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=E6CD44DE-155D-451F-67D8E8C8C63F5A65",
+      "title": "Red Kayak, Nose Up",
+      "description": "B-roll Video, A close shot of a red kayak going through big waves in Grand Canyon. The boat is nose up (wheelie style) through most of the rapid, then stays on the rushing whitewater after the boat leaves frame. (24fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/b7b9c807-a10d-4b17-853a-308268416df1720p.mp4",
+      "vtt": null,
+      "id": "s028",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "18.351667",
+            "nb_frames": "440",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "18.334667",
+            "nb_frames": "861",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "18.351667",
+          "size": "9916413"
+        }
+      },
+      "file": "s028.mp4",
+      "seconds": 16,
+      "start": 0.4,
+      "sourceDuration": 18.351667,
+      "sourceContainerSize": 9916413,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "4e58757e4ad899783621b02ea98dd6da2b923e017785f08e13f536dc2a3a1e2e",
+      "videoOnlyExtractBytes": 9690489
+    },
+    {
+      "group": "river",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd12.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=B909A09B-155D-451F-67BC3D625DC283CE",
+      "title": "Rapid in Detail",
+      "description": "B-roll video. This clip views raging whitewater from two different focal lengths. (24fps, 1020p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/268cffa0-05c7-4b7c-8e11-e170644884ef720p.mp4",
+      "vtt": null,
+      "id": "s032",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "15.265250",
+            "nb_frames": "366",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "15.241333",
+            "nb_frames": "716",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "15.265250",
+          "size": "8391741"
+        }
+      },
+      "file": "s032.mp4",
+      "seconds": 13,
+      "start": 0.4,
+      "sourceDuration": 15.26525,
+      "sourceContainerSize": 8391741,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "f917123add54ef2abd051eb21833491b76cb9c42439b51dfac4decb7b2949c29",
+      "videoOnlyExtractBytes": 8203793
+    },
+    {
+      "group": "river",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd12.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=B9CBD124-155D-451F-678FA0EA26D154FC",
+      "title": "Whitewater Boils",
+      "description": "B-roll Video. Zoom right into the action of whitewater on the Colorado River in Grand Canyon. (24fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/f6f0f31f-a601-4cde-9ca1-4c9c29b74bbb720p.mp4",
+      "vtt": null,
+      "id": "s033",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "21.479792",
+            "nb_frames": "515",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "21.449333",
+            "nb_frames": "1007",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "21.479792",
+          "size": "11630810"
+        }
+      },
+      "file": "s033.mp4",
+      "seconds": 19,
+      "start": 0.4,
+      "sourceDuration": 21.479792,
+      "sourceContainerSize": 11630810,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "a0e0db757e8dc02a115042bb7b973f0a2440347d0debdcf7d4e13892befb7a68",
+      "videoOnlyExtractBytes": 11366662
+    },
+    {
+      "group": "river",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd12.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=F46C4D62-155D-451F-674E8DB99EB916B8",
+      "title": "Slow Motion Whitewater Triptych",
+      "description": "B-roll Video. A triptych covering different aspects and angles of whitewater rapids in Grand Canyon. (24fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/a7a63aa1-c522-406e-83d5-b2c5cdf86a7c720p.mp4",
+      "vtt": null,
+      "id": "s034",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "87.879458",
+            "nb_frames": "2107",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "87.860000",
+            "nb_frames": "4120",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "87.879458",
+          "size": "45637217"
+        }
+      },
+      "file": "s034.mp4",
+      "seconds": 85,
+      "start": 0.4,
+      "sourceDuration": 87.879458,
+      "sourceContainerSize": 45637217,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "a12330b871813964a617bcca5fc552d6fa9cdacfe2a64740759d2f4d8f83742b",
+      "videoOnlyExtractBytes": 44558044
+    },
+    {
+      "group": "river",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd12.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=C0526B25-155D-451F-67504740616FBC6E",
+      "title": "Rough Splashy Waters",
+      "description": "B-roll video. A triptych of splashing waves along the rocky shore of Lava Falls Rapid in Grand Canyon.\n(24 fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/ee219b80-1097-4fe6-9ba8-551c15d91105720p.mp4",
+      "vtt": null,
+      "id": "s035",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24/1",
+            "duration": "122.166667",
+            "nb_frames": "2932",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "122.142667",
+            "nb_frames": "5727",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "122.166667",
+          "size": "63084495"
+        }
+      },
+      "file": "s035.mp4",
+      "seconds": 58,
+      "start": 0.4,
+      "sourceDuration": 122.166667,
+      "sourceContainerSize": 63084495,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "bbbe01b52bbfeccd522b5eaf2b449fd08810c0621b169e84c46cae55933272c9",
+      "videoOnlyExtractBytes": 61584435
+    },
+    {
+      "group": "raft",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd22.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=3C0A6C9E-677E-4B49-A67F-F91318AC9858",
+      "title": "Running Granite Rapid at 4000 CFS",
+      "description": "Granite Rapid is located at River Mile 93.5, where Monument Creek meets the Colorado River. This is a fast run because of a 17 foot drop and a narrow river channel caused by the debris flow from Monument creek. The rapid is known for spectacular waves.  \n\nThe footage, from a Grand Canyon National Park Archaeology river mission, was recorded during March 2021, when the river was at a low flow of 4000 cubic feet per second.  ",
+      "date": "2021-07-26",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/b7438c78-ca5b-4ce6-b482-f27cfdd5a9c2720p.mp4",
+      "vtt": "https://www.nps.gov/nps-audiovideo/closed-caption/CB2B2971-0BB1-2CA0-B9C7DE329B63783E.vtt",
+      "id": "s014",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "25/1",
+            "duration": "64.480000",
+            "nb_frames": "1612",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "64.457333",
+            "nb_frames": "3023",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "64.480000",
+          "size": "32748724"
+        }
+      },
+      "file": "s014.mp4",
+      "seconds": 62,
+      "start": 0.4,
+      "sourceDuration": 64.48,
+      "sourceContainerSize": 32748724,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "a62e97e6da0c5156481fa846d317adc037b940640a56e7df53c5c271a6cf9942",
+      "videoOnlyExtractBytes": 31940561
+    },
+    {
+      "group": "raft",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd19.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=01DC34AF-155D-451F-67E98EC0F302CABD",
+      "title": "Paddle Raft in Rapid - B-roll Video",
+      "description": "This clip starts on two inflatable kayaks and a raft on flat water, zooming out, then switches gears showing a paddle team vigorously making their way through a rapid. (B-roll video - 1080p, 24fps)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/2047c9f9-524c-4241-932a-7c4de825ef9a720p.mp4",
+      "vtt": null,
+      "id": "s038",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "103.937167",
+            "nb_frames": "2492",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "103.945333",
+            "nb_frames": "4874",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "103.945333",
+          "size": "32801004"
+        }
+      },
+      "file": "s038.mp4",
+      "seconds": 101,
+      "start": 0.4,
+      "sourceDuration": 103.945333,
+      "sourceContainerSize": 32801004,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "834c68ab708b5c698baefa9b05f1fb124ffec9908e150f1acfa25ee4d17fa6e7",
+      "videoOnlyExtractBytes": 31524104
+    },
+    {
+      "group": "raft",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd19.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=03A2D373-155D-451F-67AE46FEE38D2AC0",
+      "title": "Rafts through Rapids - B-roll Video",
+      "description": "This clip starts very close in and right above a paddle team as they enter a rapid on the Colorado River in Grand Canyon. Zooms out to show a bit of the surrounding landscape. (1080p, 24fps)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/e9043e40-dbf5-4680-9524-0764ce636845720p.mp4",
+      "vtt": null,
+      "id": "s039",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "94.594500",
+            "nb_frames": "2268",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "94.644000",
+            "nb_frames": "4438",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "94.644000",
+          "size": "31274783"
+        }
+      },
+      "file": "s039.mp4",
+      "seconds": 92,
+      "start": 0.4,
+      "sourceDuration": 94.644,
+      "sourceContainerSize": 31274783,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "e5356d0e6979f45940fe39dfa00a430efa646b913d88d35f1d68c2ef7a0c3e2a",
+      "videoOnlyExtractBytes": 30112131
+    },
+    {
+      "group": "river",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd08.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=87CC38B2-155D-451F-6730308847179594",
+      "title": "Close-up Flight Along Inner Gorge and River",
+      "description": "B-roll Video. A close up view of the inner gorge and two riffles on the Colorado River in Grand Canyon. Late afternoon. (24 fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/3d41e04c-4c6b-4ba0-b044-69558db6bfdc720p.mp4",
+      "vtt": null,
+      "id": "s061",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "30.321958",
+            "nb_frames": "727",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "30.302667",
+            "nb_frames": "1422",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "30.321958",
+          "size": "5378099"
+        }
+      },
+      "file": "s061.mp4",
+      "seconds": 28,
+      "start": 0.4,
+      "sourceDuration": 30.321958,
+      "sourceContainerSize": 5378099,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive",
+      "videoOnlyExtractSha256": "63fa311aeb1bf81419511244e2ac861defb3f3dff4d92a3848399498f3a92296",
+      "videoOnlyExtractBytes": 5005135
+    }
+  ],
+  "factSources": [
+    "https://www.canoeicf.com/disciplines/canoe-slalom",
+    "https://www.canoeicf.com/canoe-kayak-difference",
+    "https://home.nps.gov/grca/planyourvisit/overview-lees-ferry-diamond-ck.htm",
+    "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd06.htm"
+  ],
+  "sequence": [
+    {
+      "name": "p5s1",
+      "narration": "Kano ve kayak sporlarında, tek bir sporcunun küçük bir tekne üzerindeki hareketi belirgin biçimde gözlemlenebilir. Burada kayak kelimesini kış sporunda kullandığımız araç için değil, su üzerinde kürekle ilerleyen bir tekne türü için kullanıyoruz. Büyük Kanyon arşivindeki görüntülerde çeşitli renklerde küçük akarsu kayıkları, dalgalar arasından geçiyor. Uluslararası Kano Federasyonu, kano ve kayak arasındaki farkı açıklarken, yarış kayaklarında oturan sporcunun çift palalı kürek, yarış kanolarında ise sporcunun diz çökerek tek palalı kürek kullanmasına dikkat çeker. Doğa gezilerinde kullanılan tekneler farklı biçimlerde olabilir. İzlediğimiz görüntüler, olimpiyat yarışından değil, doğal akarsuda yapılan yolculuklardan alınmıştır."
+    },
+    {
+      "name": "p5s2",
+      "narration": "Bir akarsu kayağında sporcunun bedeniyle tekne arasında yakın bir hareket ilişkisi vardır. Teknenin biçimi ve sporcunun ağırlığı, su üzerindeki davranışını etkileyen unsurlardır. Dalgaların arasında ilerleyen küçük bir kayığın hareketi, geniş bir salın hareketinden farklı görünebilir. Su üzerindeki dengeyi korumak ve yön değişikliklerini kontrol etmek spora özgü eğitim ve deneyim gerektirir. Birkaç saniyelik bir arşiv görüntüsünden tekniğin bütünü öğrenilemez. Bu nedenle burada sporcuların hareketlerini ayrıntılı bir manevra tarifi olarak değil, doğa ile insanın etkileşimini gösteren örnekler olarak izliyoruz. Akarsu sporlarındaki beceri, yalnızca güçlü olmakla değil, dikkat ve sürekli pratikle de ilişkilidir."
+    },
+    {
+      "name": "p5s3",
+      "narration": "Kano slalom, uluslararası alanda yarışması yapılan olimpik bir spor dalıdır. Sporcular, akıntılı bir parkurda belirlenmiş geçiş noktalarından doğru biçimde geçmeye çalışırlar. Sonucun oluşmasında hem süre hem de kural ihlallerinden kaynaklanan zaman cezaları önemlidir. Bu nedenle yalnızca tekneyi hızlı ilerletmek, başarılı bir yarış sonucu için yeterli olmayabilir. Parkur üzerinde dikkat ve yön kontrolü gerekir. Doğal nehirlerde yapılan kayık gezileri ise yarış parkurlarıyla aynı standartlara sahip değildir. Ekrandaki Büyük Kanyon kayıkları bir slalom yarışmasının kapılarından geçmiyor. Bu görüntüler, olimpik disiplinlerin temelindeki hareket ilişkisini anlamamıza yardımcı olan farklı bir doğa sporu deneyimini gösteriyor."
+    },
+    {
+      "name": "p5s4",
+      "narration": "Akarsu sporlarında suyu anlamak, yalnızca gözümüze görünen dalgaları izlemekten ibaret değildir. Nehir yatağının biçimi, eğimi ve daraldığı yerler, suyun akış özelliklerini değiştirebilir. Bir engelin veya daralmanın çevresindeki su, komşu bölümlerinden farklı bir hareket gösterebilir. Ekranda akarsu yüzeyinin farklı açılardan çekilen ayrıntılarını görüyoruz. Suyun köpürmesi, havanın dalgaların içerisine karışmasına bağlı olarak oluşabilir. Bu nedenle uzaktan beyaz görünen bir yüzeyin altında karmaşık hareketler bulunabilir. Akıntının görünüşü, onun güvenli biçimde geçilebileceğini kanıtlamaz. Doğal akarsu koşullarının değerlendirilmesi, eğitim ve yerel bilgi gerektiren ayrı bir uzmanlık alanıdır."
+    },
+    {
+      "name": "p5s5",
+      "narration": "Su yüzeyine farklı açılardan baktığımızda, aynı nehir bölümünün görünümü değişebilir. Bazı kayıtlar hareketin ayrıntısını yakından gösterirken, bazıları daha geniş bir alandaki dalga düzenini ortaya koyar. Bu belgeseldeki arşiv görüntüsünde yan yana yerleştirilmiş farklı kamera açıları, suyun hareketine başka bakışlar sunuyor. İnsan gözü, suyun yüzeyindeki hızlı değişimleri her an aynı ayrıntıyla takip edemeyebilir. Kamera kayıtları bu yüzden antrenman sonrasında hareketleri değerlendirmeye yardımcı olabilir. Sporcu ve eğitmen birlikte belirli bir performansı gözden geçirebilir. Fakat kayıtların tek başına doğrudan eğitim yerine geçmediğini unutmamak gerekir. Bir kaydı izlemek ile güvenli koşullarda uygulama yapmak, birbirinden farklı öğrenme yollarıdır."
+    },
+    {
+      "name": "p5s6",
+      "narration": "Akarsu görüntülerinde dalgaların sürekli biçim değiştirdiği ve kıyıya doğru su damlalarının sıçradığı görülüyor. Bir akarsuyun koşulları zaman içerisinde değişebilir. Yağış, suyun geldiği kaynaklar ve nehir üzerindeki farklı etkenler, akış miktarını etkileyebilir. Spor açısından önemli olan, bu değişkenlik karşısında uygun hazırlığı yapmaktır. Nehirde gerçekleştirilen her etkinliğin, bulunduğu bölgeye ve katılımcıların deneyimine uygun olması gerekir. Uzman eğitmenler, yerel rehberler ve güncel resmi bilgiler, nehir koşullarını değerlendirme konusunda önemli kaynaklardır. Bu arşiv görüntülerindeki dalgaların o günkü görüntüsü, başka bir zamanda aynı noktada aynı koşulların yaşanacağını göstermez."
+    },
+    {
+      "name": "p5s7",
+      "narration": "Bir teknenin içinden çekilmiş arşiv kayıtları bize akarsu üzerindeki hareket hakkında farklı bir bakış açısı kazandırır. Suya yakın kamera, dalgaların tekneye göre hareketini daha belirgin hale getirir. Bir yolculukta insanlar bazen sakin bir nehir bölümünden daha hareketli bir bölüme geçebilirler. Farklı spor araçları ve tekneler bu geçişlere farklı biçimde tepki verebilir. Ekranda küçük kayıkların ve daha büyük bir salın bir arada olduğu görüntüler de yer alıyor. Bu farklılıklar, her teknenin ait olduğu spor dalına özgü hareket biçimine sahip olduğunu hatırlatır. Akarsu sporlarını anlamanın yolu, bütün araçların hareketini aynı kabul etmemekten geçer."
+    },
+    {
+      "name": "p5s8",
+      "narration": "Birden fazla kişi tarafından kürekle hareket ettirilen salın, daha küçük kayıklardan farklı bir takım düzeni bulunur. Kürekçiler ortak ritim içinde çalışırken, teknenin yönü ve dengesine hep birlikte etki edebilirler. Bireysel kayık sporlarında ise sporcunun kendi hareketleri daha doğrudan teknenin davranışına yansıyabilir. Bu iki farklı deneyimin ortak noktası, insanın suyla sürekli ilişki içinde olmasıdır. Su sporlarında başarılı olmak için herkesin aynı kuvvete veya aynı fiziksel özelliklere sahip olması gerekmez. Doğru spor dalı ve koşullar seçildiğinde, farklı insanlar kendilerine uygun bir hareket biçimi bulabilir. Antrenman ve güvenlik eğitimi bu yolculuğun ayrılmaz parçalarıdır."
+    },
+    {
+      "name": "p5s9",
+      "narration": "Yukarıdan çekilmiş görüntüler nehir yatağının biçimini, kıyıdaki kaya oluşumlarını ve suyun çevresiyle kurduğu ilişkiyi görmemize imkân veriyor. Bir nehir, sadece sporcuların hareket ettiği bir kanal değildir. Aynı zamanda canlıların yaşam alanı, su kaynaklarının bir parçası ve bulunduğu yörenin doğal mirasıdır. Suyun içerisinde kullanılan araçların çevreye etkisi, doğa sporlarının sürdürülebilirliği açısından önemlidir. Çöplerin geride bırakılmaması ve doğal alanların korunması, sporcuların ortak sorumlulukları arasındadır. Bir yarışta elde edilen sonuç geçici olabilir, fakat sporun gerçekleştirildiği doğal alanın iyi korunması çok daha uzun süreli bir değere sahiptir."
+    },
+    {
+      "name": "p5s10",
+      "narration": "Bu bölümde kano, kayak ve akarsu sporlarının farklı biçimlerine bakarak suyun davranışı ile insan hareketi arasındaki ilişkiyi ele aldık. Olimpik slalom parkurundan doğal nehir yolculuklarına kadar birbirinden farklı etkinliklerin temelinde dikkat ve kontrol bulunur. Bir sporcunun iyi bir performans göstermesi, çevresinin koşullarını anlamasını da gerektirir. İzlediğimiz bütün görüntüler, kamuya açık Büyük Kanyon arşivlerinden alınmış gerçek nehir kayıtlarıydı. Bunlar günümüze ait bir akıntı raporu veya eğitim dersi değildir. Doğada spor, yalnızca fiziksel hareket değil, aynı zamanda öğrenme ve sorumluluk deneyimidir. Son bölümümüzde mevsimlerin, değişen arazinin ve doğayı koruma anlayışının sporla nasıl bir araya geldiğini göreceğiz."
+    }
+  ],
+  "voiceStats": [
+    {
+      "name": "p5s1",
+      "seconds": 42.96,
+      "tempo": 1,
+      "originalVoiceSha256": "006b14896cd198e1b9a2933ce5adb7d7972e5252658bc2d36cce3211e73d4c18"
+    },
+    {
+      "name": "p5s2",
+      "seconds": 41.9,
+      "tempo": 1,
+      "originalVoiceSha256": "d8d6ab5780f56db72ab891787763278f02125fcbbdb91dc9b24de7ccab4b326f"
+    },
+    {
+      "name": "p5s3",
+      "seconds": 42.7,
+      "tempo": 1,
+      "originalVoiceSha256": "67aee81651ab39ea973bfd41a2a5570eae573564e43e070148a8d0a249aca1eb"
+    },
+    {
+      "name": "p5s4",
+      "seconds": 41.45,
+      "tempo": 1,
+      "originalVoiceSha256": "f1f28e24968e25a3863b81a7565dd3b954f3233b5ead437b45b189fb63406c23"
+    },
+    {
+      "name": "p5s5",
+      "seconds": 44.38,
+      "tempo": 1,
+      "originalVoiceSha256": "0f006989881b03620f26913fe6d32ed2c7ce37ffa04796561d6c3e2793ae9754"
+    },
+    {
+      "name": "p5s6",
+      "seconds": 41.01,
+      "tempo": 1,
+      "originalVoiceSha256": "5cca89a28c8af34535974445632bee6d5bef819245e29d1dac58b7bb5ba13c47"
+    },
+    {
+      "name": "p5s7",
+      "seconds": 38.61,
+      "tempo": 1,
+      "originalVoiceSha256": "aa2e40f9d2e78ad2fbfe1b00e51ced156e69dadad69a92b0dce9074d5feee6a5"
+    },
+    {
+      "name": "p5s8",
+      "seconds": 40.7,
+      "tempo": 1,
+      "originalVoiceSha256": "73cc2076805e437f62093e8db05b7f3f6cfc997280fb5ea22ae9e41cf7a8a894"
+    },
+    {
+      "name": "p5s9",
+      "seconds": 39.28,
+      "tempo": 1,
+      "originalVoiceSha256": "7ffc629409b99d999e6c2a1851f41c64ffa1969f9daef28db4025d110477da43"
+    },
+    {
+      "name": "p5s10",
+      "seconds": 42.89,
+      "tempo": 1,
+      "originalVoiceSha256": "94de2f9c82032118da087873c5a18d5040c4da6197dbaef46ae3fec5b31b3d49"
+    }
+  ],
+  "audio": "Original Turkish educational narration rendered offline with same female EMA voice; source video stream only copied from explicit public-domain B-roll URLs, all source audio discarded and none retained; no music.",
+  "visualTreatment": "Real B-roll footage; exact distinct intervals at archived speed; proportional full-image fit and same-image soft side fill where applicable; no added decorative text, only separate 6-second credit."
+}

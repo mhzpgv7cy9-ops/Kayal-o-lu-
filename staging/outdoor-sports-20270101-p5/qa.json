@@ -1,0 +1,21 @@
+{
+  "title": "Doğada Spor | Kano, Kayak ve Akarsuyu Anlamak",
+  "part": 5,
+  "file": "dogada-spor-p5.mp4",
+  "durationSeconds": 600.0,
+  "sizeBytes": 56139562,
+  "sha256": "06cce51bbb28ad7499519c956dee51fbe899be7e7b9cf0148c76903f8dd8d0c2",
+  "format": "H264 1280x720 30fps AAC48k stereo",
+  "fullDecodePassed": true,
+  "frames": 18000,
+  "loudness": {
+    "integratedLUFS": -17.8,
+    "truePeakDBTP": -2.2
+  },
+  "sourceAudioUsed": false,
+  "sourceAudioRetained": false,
+  "voiceSeconds": 415.88,
+  "visualSourceSeconds": 594,
+  "creditSeconds": 6,
+  "sourceCount": 15
+}
