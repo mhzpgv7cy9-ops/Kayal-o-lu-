@@ -1,0 +1,139 @@
+{
+  "tennis": {
+    "title": "TENİS • SIX KINGS SLAM",
+    "sub": "Arab News • 31 Aralık 2026 | Riyad, 30 Aralık",
+    "lines": [
+      "Lorenzo Musetti – Novak Djokovic",
+      "6–2  5–7  7–6 (7–4)",
+      "Üçüncülük: Alcaraz – Zverev",
+      "6–3  6–1",
+      "Avustralya Açık: 17–31 Ocak 2027"
+    ]
+  },
+  "dartsresults": {
+    "title": "DART • DÜNYA ŞAMPİYONASI",
+    "sub": "30 Aralık son 16 sonuçları",
+    "lines": [
+      "Luke Humphries 4–1 Jermaine Wattimena",
+      "Ross Smith 4–2 Stephen Bunting",
+      "Ryan Joyce 4–3 Dave Chisnall",
+      "Alan Soutar 4–3 Cam Crabtree",
+      "Andrew Gilding 4–3 Martin Schindler",
+      "Gary Anderson 4–0 Daryl Gurney"
+    ]
+  },
+  "dartsqf": {
+    "title": "DART • ÇEYREK FİNAL",
+    "sub": "1 Ocak 2027 • Türkiye saati",
+    "lines": [
+      "15.30 seansı: Alan Soutar – Ryan Joyce",
+      "Gary Anderson – Ross Smith",
+      "22.00 seansı: Luke Humphries – Andrew Gilding",
+      "Luke Littler – Rob Cross",
+      "2 Ocak: Yarı final • 3 Ocak: Final"
+    ]
+  },
+  "skiresults": {
+    "title": "DÖRT TEPE • OBERSTDORF",
+    "sub": "29 Aralık erkekler",
+    "lines": [
+      "1. Marius Lindvik (Norveç) • 308,4",
+      "2. Domen Prevc (Slovenya) • 294,5",
+      "3. Stephan Embacher (Avusturya) • 280,0",
+      "Kadınlar: Eirin Maria Kvandal 1., Nika Prevc 2.",
+      "Selina Freitag • 5. sıra"
+    ]
+  },
+  "skischedule": {
+    "title": "DÖRT TEPE • GARMISCH",
+    "sub": "31 Aralık 2026 • Türkiye saati",
+    "lines": [
+      "16.00 • Kadınlar yarışması",
+      "18.30 • Erkekler elemesi",
+      "1 Ocak • Erkekler yarışması",
+      "Sonraki duraklar: Innsbruck ve Bischofshofen"
+    ]
+  },
+  "cricket": {
+    "title": "KRİKET • AVUSTRALYA – YENİ ZELANDA",
+    "sub": "ICC • 30 Aralık • seri sonuçları",
+    "lines": [
+      "Perth: Beraberlik",
+      "Adelaide: Yeni Zelanda 77 koşu farkla kazandı",
+      "Melbourne: 26–30 Aralık • Beraberlik",
+      "Seri: Yeni Zelanda 1–0 önde",
+      "4 Ocak 2027: Sydney, son test"
+    ]
+  },
+  "dakar": {
+    "title": "MOTOR SPORLARI • DAKAR 2027",
+    "sub": "Resmî rota • 9–23 Ocak 2027",
+    "lines": [
+      "Portekiz → Fas, Marakeş",
+      "7.824 km toplam güzergâh",
+      "4.341 km özel etap",
+      "1 prolog + 12 etap",
+      "11 Ocak transfer • 17 Ocak Agadir dinlenme"
+    ]
+  },
+  "nhl": {
+    "title": "BUZ HOKEYİ • WINTER CLASSIC",
+    "sub": "31 Aralık 2026 | NHL resmî etkinlik programı",
+    "lines": [
+      "Colorado Avalanche – Utah Mammoth",
+      "Rice-Eccles Stadı • Salt Lake City",
+      "31 Aralık 16.00 yerel / 18.00 ABD doğu",
+      "1 Ocak 02.00 TSİ",
+      "Normal sezon • Planlanan karşılaşma"
+    ]
+  },
+  "musetti": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Musetti_2023.png/1280px-Musetti_2023.png",
+    "label": "Musetti: Monte Carlo antrenmanı, 9 Nisan 2023",
+    "author": "LHC88",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Musetti_2023.png",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceSHA256": "6a1a85c3e3229113d21cf8c03f8d644ea8364f5c2d9c96c2c0965120f1540b51",
+    "fallback": "tennis"
+  },
+  "alexandra": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Alexandra_Palace_from_air_2009.jpg/1280px-Alexandra_Palace_from_air_2009.jpg",
+    "label": "Alexandra Palace, Londra, 11 Ekim 2009",
+    "author": "John Bointon",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexandra_Palace_from_air_2009.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceSHA256": "d0e710e47e0611faed72eb0f7b03f8a3db0f5798bce863aeff5eb28cc64dbb71",
+    "fallback": "dartsresults"
+  },
+  "garmisch": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/20230608_Olympiaschanze_Garmisch-Partenkirchen.jpg/1280px-20230608_Olympiaschanze_Garmisch-Partenkirchen.jpg",
+    "label": "Olympiaschanze, Garmisch, 8 Haziran 2023",
+    "author": "Flocci Nivis",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20230608_Olympiaschanze_Garmisch-Partenkirchen.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceSHA256": "e307d3cca39b2ab5dc8ef14b80873d21c37161352c9bbe3e40cfd22d9da38e8b",
+    "fallback": "skischedule"
+  },
+  "mcg": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/7/74/Melbourne_vs._Greater_Western_Sydney_2019-05-26,_MCG_view_(5)_(51196101211).jpg",
+    "label": "Melbourne Cricket Ground, 26 Mayıs 2019 (AFL)",
+    "author": "John Seb Barber",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Melbourne_vs._Greater_Western_Sydney_2019-05-26,_MCG_view_(5)_(51196101211).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceSHA256": "b0e04413c2cb65a9e7089ba2051e7a47e4c55cc18993653194159d44561047d1",
+    "fallback": "cricket"
+  },
+  "utah": {
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Rice_Eccles_Stadium,_Salt_Lake_City,_Utah.jpg/1280px-Rice_Eccles_Stadium,_Salt_Lake_City,_Utah.jpg",
+    "label": "Rice-Eccles Stadı, 29 Ekim 2016 (Amerikan futbolu)",
+    "author": "Byarin",
+    "license": "CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rice_Eccles_Stadium,_Salt_Lake_City,_Utah.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "fallback": "nhl"
+  }
+}

@@ -1,9 +1,0 @@
-const status=document.getElementById('connect-status'),go=document.getElementById('connect-google'),copy=document.getElementById('copy-browser'),field=document.getElementById('browser-link'),url=location.href,ticket=new URLSearchParams(location.hash.slice(1)).get('ticket')||'';
-const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
-if(!/^[a-f0-9]{64}$/.test(ticket)){go.disabled=true;status.textContent='Bağlantı geçersiz. KayalıCast ekranından yeniden başlatın.'}
-else if(standalone){go.hidden=true;copy.hidden=false;field.value=url;status.textContent='Bu pencere kurulu uygulamaya ait. Bağlantıyı kopyalayıp normal Chrome adres çubuğuna yapıştırın.'}
-else history.replaceState(null,'',location.pathname);
-copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(url);status.textContent='Bağlantı kopyalandı. Chrome adres çubuğuna yapıştırın.'}catch{field.hidden=false;field.focus();field.select();status.textContent='Bağlantıyı seçip kopyalayın; Chrome adres çubuğuna yapıştırın.'}});
-go.addEventListener('click',async()=>{if(go.disabled||standalone)return;go.disabled=true;status.textContent='Google izin ekranı hazırlanıyor…';try{
- const r=await fetch('/api/cast-youtube?action=launch',{method:'POST',credentials:'same-origin',cache:'no-store',redirect:'error',headers:{'Content-Type':'application/json'},body:JSON.stringify({ticket})});const data=await r.json();if(!r.ok)throw Error(data.error||'Bağlantı başlatılamadı.');const u=new URL(data.authorizationUrl);if(u.origin!=='https://accounts.google.com'||u.pathname!=='/o/oauth2/v2/auth'||u.username||u.password)throw Error('Google adresi geçersiz.');try{sessionStorage.setItem('ks-youtube-handoff','1')}catch{}location.replace(u.href)
-}catch(e){status.textContent=e.message+' KayalıCast ekranından yeniden bağlanın.'}});
