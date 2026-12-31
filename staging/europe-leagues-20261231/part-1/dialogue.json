@@ -1,0 +1,64 @@
+{
+  "headlines": [
+    {
+      "name": "01-f",
+      "display": "YILIN SON TABLOSU",
+      "narration": "Avrupa Lig Masası'na hoş geldiniz. Önce İngiltere'ye gidiyoruz. Yılın son lig maçlarının tamamlanmasıyla Arsenal, Manchester City ile arasındaki puan farkını altıya çıkardı. Premier League'in resmî değerlendirmesi, geçen akşam Fulham deplasmanından iki bir galip dönen Arsenal'in geriden geldiğini belirtiyor. Liderin galibiyeti tek başına önemli, ama aynı hafta rakiplerinin kaybettiği puanlar farkın büyümesini sağladı. Bu akşam skorların yanı sıra, tablonun bize ne anlattığını konuşacağız.",
+      "media": "europe-1-1"
+    },
+    {
+      "name": "02-m",
+      "display": "PUAN DENGESI",
+      "narration": "Arsenal'in otuz sekiz puanla girdiği karşılaşmadan üç puanla ayrılması, onu kırk bir puana taşıdı. Manchester City, Everton ile golsüz berabere kalınca otuz beşte kaldı. Brighton, Tottenham karşısındaki bir bir beraberlikle otuz dört puanda. Liverpool da Aston Villa'yı mağlup ederek otuz üç puana ulaştı. Üst sırada farkı okumak önemli, çünkü puanlar yaklaşıldığında tek bir maç üç takımı birden farklı konuma taşıyabiliyor.",
+      "media": "europe-1-2"
+    },
+    {
+      "name": "03-f",
+      "display": "GOL YAĞMURU",
+      "narration": "Aston Villa ile Liverpool'un karşılaşması yılın son akşamının öne çıkan sonuçlarından biriydi. Ev sahibi Villa iki sıfır öne geçti, Liverpool ise beş golle karşılık verdi. Sonuç, iki beş. Premier League'in resmî maç değerlendirmesinde Florian Wirtz'in performansı öne çıkarılıyor. Böyle bir skoru okurken yalnızca gol sayısına bakmamak gerekir. İlk gol sonrası oyunun değişmesi, savunmanın çizgisini koruyup koruyamadığı ve takımın topu kazandığında verdiği kararlar da maçın öyküsünü anlatır.",
+      "media": "europe-1-3"
+    },
+    {
+      "name": "04-m",
+      "display": "MANCHESTER UNITED",
+      "narration": "Manchester United, Sunderland'ı iki sıfır yendi. Marcus Rashford açılış golünü tamamladı; Premier League'in değerlendirmesine göre Bruno Fernandes'in ikinci golünde de ona yardımcı oldu. United açısından temiz skor kadar hücumun farklı aşamalarından gelen katkı değerli. Bir takım birkaç iyi sonucun ardından tüm sorunlarını çözdü demek için acele etmemeli. Daha sağlam ölçü, tekrar eden iyi pozisyonlar ve rakibe verilen fırsatların azalmasıdır. Sunderland maçının ardından yeni yıldaki ilk sınav Brighton deplasmanı olacak.",
+      "media": "europe-1-4"
+    },
+    {
+      "name": "05-f",
+      "display": "DIĞER SONUÇLAR",
+      "narration": "Diğer maçlarda Chelsea, Ipswich deplasmanından dört sıfırla döndü. Newcastle United ile Nottingham Forest arasında iki iki beraberlik çıktı. Coventry City evinde Brentford'a üç bir kaybetti, Crystal Palace ise Bournemouth karşısında iki sıfır yenildi. Salı günü Leeds United, Hull City'yi deplasmanda beş sıfır mağlup etmişti. Bu sonuçların her birinin farklı bir tablo etkisi var. Alt sıra, orta bölge ve zirve yarışını aynı başlık altında değerlendirmek yerine ayrı okumak daha doğru.",
+      "media": "europe-1-5"
+    },
+    {
+      "name": "06-m",
+      "display": "YOĞUN FIKSTÜR",
+      "narration": "İngiltere'de yeni yılın ilk gününde lig heyecanı devam ediyor. Premier League, bayram döneminde takımların iki maç arasında en az altmış saat dinlenmesi için takvim düzenlemesi yaptığını açıkladı. Altmış saat kulağa uzun gelse de profesyonel bir futbolcu için doksan dakikalık maç, seyahat, uyku ve bir sonraki hazırlık birlikte düşünüldüğünde kısa bir süre. Teknik ekiplerin oyuncu değişiklikleri ve antrenman yükü, böyle haftalarda daha fazla önem taşıyor.",
+      "media": "europe-1-6"
+    },
+    {
+      "name": "07-f",
+      "display": "YENI YILIN ILK MAÇLARI",
+      "narration": "Resmî fikstüre göre bir Ocak Cuma günü Leeds United, Everton'ı ağırlayacak. İki Ocak Cumartesi günü Brighton ile Manchester United karşılaşırken Arsenal'in rakibi Ipswich Town. Liverpool, Coventry City'yi konuk edecek. Pazar günü Chelsea ile Newcastle ve Manchester City ile Tottenham eşleşmeleri var. Bu takvim ilan edilmiş programı gösteriyor, sonuç tahmini değil. Farklı ülkelerdeki saatleri yanlış çevirmemek için ekranımızda burada sadece Türkiye'den takip edilecek tarihleri veriyoruz.",
+      "media": "europe-1-7"
+    },
+    {
+      "name": "08-m",
+      "display": "BIR MAÇI NASIL OKUYALIM",
+      "narration": "Örneğin bir takım gol yedikten sonra hemen ileri çıkıyorsa, ilk bakışta saldırgan görünür. Ama geride kalan oyuncular birbirinden koparsa, rakibin hızlı atağına açık hâle gelebilir. Bu, herhangi bir takımın bu haftaki maçında kesin olarak yaşadığını söylediğimiz bir olay değil. Futbolu izlerken kullanabileceğimiz genel bir gözlem. Topun olduğu yer kadar topun olmadığı bölgeyi takip ettiğimizde, basit bir sonuç ekranı bile daha anlamlı bir hikâyeye dönüşür.",
+      "media": "europe-1-8"
+    },
+    {
+      "name": "09-f",
+      "display": "FARKLI TAKVIM KOŞULLARI",
+      "narration": "Haftalık puan değişimini incelerken bir başka ayrıntı, iç saha ve deplasman dağılımı. Fulham ile Arsenal karşılaşmasında lider takım deplasmandaydı. Liverpool da Villa'nın sahasında oynadı. Ev sahibi olmanın taraftar desteği ve saha alışkanlığı açısından sağlayabileceği avantajı biliyoruz; fakat her sezon deplasmanda başarılı takımlar da bulunur. Bu nedenle bir ekibin lig sıralamasına baktıktan sonra fikstürünün nerede oynandığını kontrol etmek faydalı. Galibiyet veya beraberlik sayıları aynı olsa bile karşılaşılan rakiplerin seviyesi de farklı olabilir. Bunları ayrı bir gözlem defterine yazmak, sadece skora bakmaktan daha anlamlı bir maç takibi sunar.",
+      "media": "europe-1-9"
+    },
+    {
+      "name": "10-m",
+      "display": "İNGILTERE KAPANIŞ",
+      "narration": "İngiltere'den çıkaracağımız son not şu: Arsenal yeni yıla avantajla giriyor, ama sezonun henüz yarısı bile kesin sonuçlanmış değil. Brighton'ın güçlü konumu, Liverpool'un son galibiyeti ve City'nin takipte kalması üst sıralardaki rekabeti canlı tutuyor. Puan tablosu bugünkü durumu anlatır; geleceğin garantisi değildir. İki ve üç Ocak tarihindeki karşılaşmalar bize yeni bir fotoğraf verecek. Şimdi yıl sonu bilançosunu İspanya'ya taşıyoruz. Orada liderin gol üretimi ve takipçiler arasındaki fark öne çıkıyor.",
+      "media": "europe-1-10"
+    }
+  ]
+}

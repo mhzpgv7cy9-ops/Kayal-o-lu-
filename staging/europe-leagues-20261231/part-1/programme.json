@@ -1,0 +1,15 @@
+{
+  "title": "AVRUPA LİG MASASI",
+  "slot": "İNGILTERE | PREMIER LEAGUE",
+  "names": {
+    "f": "DERYA AKIN",
+    "m": "KEREM YALÇIN"
+  },
+  "pitch": {
+    "f": 0.91,
+    "m": 0.64
+  },
+  "identity": "Fictional AI sports presenters",
+  "output": "europe.mp4",
+  "target": 315
+}

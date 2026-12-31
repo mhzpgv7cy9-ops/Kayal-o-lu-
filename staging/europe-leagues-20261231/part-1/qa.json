@@ -1,0 +1,13 @@
+{
+  "id": "europe-leagues-20261231-part-1",
+  "title": "İngiltere | Premier League",
+  "durationSeconds": 315.021029,
+  "actualDuration": 315.021029,
+  "frames": 9450,
+  "bytes": 14439709,
+  "sha256": "c2856e642a4aafe63c74c98a588657374d49262fd26aa5bf89328dc25a69c91a",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "integratedLUFS": -16.7,
+  "truePeakDbTP": -4.1
+}
