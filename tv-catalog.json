@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T08:36:10Z",
+  "updatedAt": "2026-12-31T08:39:23Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -1931,6 +1931,51 @@
       "creator": "Kayalıoğluspor TV • Derya Akın / Kerem Yalçın",
       "notes": "31 Aralık güncel kaynaklı spor analizi; tenis, darts, kayak, kriket, Dakar ve NHL; tarihli lisanslı arşiv görselleri ve özgün bilgi grafikleri.",
       "publishedAt": "2026-12-31T08:36:10Z"
+    },
+    {
+      "id": "64bcc9cf76ae4fe99a06d8bcf3c8bbd2febbcc946ad5a390190c2ac0c0c70133",
+      "sha256": "64bcc9cf76ae4fe99a06d8bcf3c8bbd2febbcc946ad5a390190c2ac0c0c70133",
+      "title": "18.00 • Tribünlerin Hikâyesi 1/3",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 458,
+      "bytes": 49243752,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d4b9bae1b58c9705679187161630e0fd05e551ba/staging-tribun/Tribunlerin-Hikayesi-Bolum-1.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d4b9bae1b58c9705679187161630e0fd05e551ba/staging-tribun/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Futbolun mahallelerle buluşması; özgün Türkçe anlatım, gerçek kamu malı/CC0 arşiv görüntüleri ve özgün seslendirme. Müzik ve kaynak sesleri kullanılmadı; lisanslar kaynak kaydında.",
+      "publishedAt": "2026-12-31T08:39:23Z"
+    },
+    {
+      "id": "4dae0180d5f37c6ba60117133d59dd5765e68fc1873bde09952fe29c5140a8ad",
+      "sha256": "4dae0180d5f37c6ba60117133d59dd5765e68fc1873bde09952fe29c5140a8ad",
+      "title": "18.00 • Tribünlerin Hikâyesi 2/3",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 478,
+      "bytes": 47928809,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d4b9bae1b58c9705679187161630e0fd05e551ba/staging-tribun/Tribunlerin-Hikayesi-Bolum-2.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d4b9bae1b58c9705679187161630e0fd05e551ba/staging-tribun/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Futbolun mahallelerle buluşması; özgün Türkçe anlatım, gerçek kamu malı/CC0 arşiv görüntüleri ve özgün seslendirme. Müzik ve kaynak sesleri kullanılmadı; lisanslar kaynak kaydında.",
+      "publishedAt": "2026-12-31T08:39:23Z"
+    },
+    {
+      "id": "752fa9c66da3ac25859f8fa40a91a00e6dffb2b44889f63f7469a416b57f2b59",
+      "sha256": "752fa9c66da3ac25859f8fa40a91a00e6dffb2b44889f63f7469a416b57f2b59",
+      "title": "18.00 • Tribünlerin Hikâyesi 3/3",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 492,
+      "bytes": 54960317,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d4b9bae1b58c9705679187161630e0fd05e551ba/staging-tribun/Tribunlerin-Hikayesi-Bolum-3.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d4b9bae1b58c9705679187161630e0fd05e551ba/staging-tribun/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Futbolun mahallelerle buluşması; özgün Türkçe anlatım, gerçek kamu malı/CC0 arşiv görüntüleri ve özgün seslendirme. Müzik ve kaynak sesleri kullanılmadı; lisanslar kaynak kaydında.",
+      "publishedAt": "2026-12-31T08:39:23Z"
     }
   ],
   "retiredIds": [
