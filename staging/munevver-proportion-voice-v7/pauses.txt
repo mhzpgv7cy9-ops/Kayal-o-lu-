@@ -1,14 +1,12 @@
-frame=    0 fps=0.0 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=23.4x    [silencedetect @ 0x563330796e80] silence_start: 1.8371
-[silencedetect @ 0x563330796e80] silence_end: 2.11406 | silence_duration: 0.276958
-[silencedetect @ 0x563330796e80] silence_start: 5.44746
-[silencedetect @ 0x563330796e80] silence_end: 5.96104 | silence_duration: 0.513583
-[silencedetect @ 0x563330796e80] silence_start: 11.9154
-[silencedetect @ 0x563330796e80] silence_end: 12.4735 | silence_duration: 0.558063
-[silencedetect @ 0x563330796e80] silence_start: 16.8992
-[silencedetect @ 0x563330796e80] silence_end: 17.2346 | silence_duration: 0.335333
-[silencedetect @ 0x563330796e80] silence_start: 20.3306
-[silencedetect @ 0x563330796e80] silence_end: 20.9223 | silence_duration: 0.591625
-[silencedetect @ 0x563330796e80] silence_start: 23.5026
-[silencedetect @ 0x563330796e80] silence_end: 23.735 | silence_duration: 0.232396
-[silencedetect @ 0x563330796e80] silence_start: 25.1497
-[silencedetect @ 0x563330796e80] silence_end: 25.6427 | silence_duration: 0.492937
+frame=    1 fps=0.0 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=15.8x    [silencedetect @ 0x55d5b3eb9a40] silence_start: 4.57969
+[silencedetect @ 0x55d5b3eb9a40] silence_end: 5.05221 | silence_duration: 0.472521
+[silencedetect @ 0x55d5b3eb9a40] silence_start: 7.14746
+[silencedetect @ 0x55d5b3eb9a40] silence_end: 7.32742 | silence_duration: 0.179958
+[silencedetect @ 0x55d5b3eb9a40] silence_start: 11.2576
+[silencedetect @ 0x55d5b3eb9a40] silence_end: 11.8067 | silence_duration: 0.549021
+frame=  583 fps=0.0 q=-0.0 size=N/A time=00:00:19.56 bitrate=N/A speed=38.4x    [silencedetect @ 0x55d5b3eb9a40] silence_start: 19.564
+[silencedetect @ 0x55d5b3eb9a40] silence_end: 20.1223 | silence_duration: 0.558312
+[silencedetect @ 0x55d5b3eb9a40] silence_start: 22.701
+[silencedetect @ 0x55d5b3eb9a40] silence_end: 22.935 | silence_duration: 0.234062
+[silencedetect @ 0x55d5b3eb9a40] silence_start: 24.3498
+[silencedetect @ 0x55d5b3eb9a40] silence_end: 24.8533 | silence_duration: 0.5035

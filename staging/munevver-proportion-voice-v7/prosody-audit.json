@@ -1,27 +1,27 @@
 [
   {
     "name": "01-wide",
-    "rawVoiceSeconds": 5.48,
-    "preservedSamples": 263040,
+    "rawVoiceSeconds": 4.6,
+    "preservedSamples": 220800,
     "prePauseMs": 40,
     "postPauseMs": 350,
-    "totalSeconds": 5.9
+    "totalSeconds": 5.0
   },
   {
     "name": "02-front",
-    "rawVoiceSeconds": 6.08,
-    "preservedSamples": 291840,
+    "rawVoiceSeconds": 6.32,
+    "preservedSamples": 303360,
     "prePauseMs": 40,
     "postPauseMs": 390,
-    "totalSeconds": 6.533333333333333
+    "totalSeconds": 6.766666666666667
   },
   {
     "name": "03-side",
-    "rawVoiceSeconds": 8.0,
-    "preservedSamples": 384000,
+    "rawVoiceSeconds": 7.88,
+    "preservedSamples": 378240,
     "prePauseMs": 40,
     "postPauseMs": 370,
-    "totalSeconds": 8.433333333333334
+    "totalSeconds": 8.3
   },
   {
     "name": "04-front",

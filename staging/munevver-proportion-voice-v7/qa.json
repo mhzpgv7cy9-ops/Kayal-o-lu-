@@ -1,10 +1,10 @@
 {
-  "duration": 25.654362,
-  "frames": 769,
-  "bytes": 2360567,
-  "sha256": "701f091f3026f6a1d846d8350d98744d930e99c742791cfdbb80a190b8d06eba",
+  "duration": 24.854362,
+  "frames": 745,
+  "bytes": 2336699,
+  "sha256": "ceb8e49c713db9f1c9fa9f8b638ccc47f8fcb323c5a5d39b697d7fc26d1cf6db",
   "lufs": -16.1,
-  "truePeakDBTP": -3.1,
+  "truePeakDBTP": -2.6,
   "fullDecodePassed": true,
   "changed": "Same EMA voice, speed .90, three regenerated proportionate high-desk camera plates, short Turkish phrasing, explicit pronunciation, retained full speech with sentence pauses, global two-pass loudnorm and recomputed lip sync",
   "ASRstatus": "passed"

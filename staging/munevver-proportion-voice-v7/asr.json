@@ -53,57 +53,47 @@
         "text": " Şimdi haberlerimize geçiyoruz."
       }
     ],
-    "seconds": 2.26
+    "seconds": 3.69
   },
   "after": {
-    "text": "Merhaba, ben Münevver Şimşek. Kayalı Olsport Televizyonunun yeni stüdyosuna hoş geldiniz. Akisar ve Manisadan gelişmeleri, Künçür Sanat Dünyasını ve Spor Gündemini birlikte takip edeceğiz. Football'da Teffefe'nin, Basketball'da NBA'nin açıklamalarını aktaracağız. Takımların haberlerini de ayrıntılarıyla değerlendireceğiz. Her haberden sonra yeniden stüdyomuza döneceğiz. Hazırsanız başlayalım.",
+    "text": "Merhaba, ben Münaver Şimşek. Kayalı oluz, support televizyonuna hoş geldiniz. Manisayla akisardaki gelişmeleri, kültür ve sanat dünyasını, spor gündemini birlikte takip edeceğiz. Football'da TFF'nin, basketball'da MBE'nin açıklamalarını aktaracağız. Takımların haberlerini ayrıntılarıyla değerlendireceğiz. Her haberden sonra yeniden su tüdyomuza döneceğiz. Hazırsanız başlayalım.",
     "segments": [
       {
         "start": 0.0,
-        "end": 2.0,
-        "text": " Merhaba, ben Münevver Şimşek."
+        "end": 4.76,
+        "text": " Merhaba, ben Münaver Şimşek. Kayalı oluz, support televizyonuna hoş geldiniz."
       },
       {
-        "start": 2.0,
-        "end": 5.7,
-        "text": " Kayalı Olsport Televizyonunun yeni stüdyosuna hoş geldiniz."
+        "start": 4.76,
+        "end": 8.96,
+        "text": " Manisayla akisardaki gelişmeleri, kültür ve sanat dünyasını,"
       },
       {
-        "start": 5.7,
-        "end": 8.120000000000001,
-        "text": " Akisar ve Manisadan gelişmeleri,"
+        "start": 8.96,
+        "end": 11.52,
+        "text": " spor gündemini birlikte takip edeceğiz."
       },
       {
-        "start": 8.120000000000001,
-        "end": 12.200000000000001,
-        "text": " Künçür Sanat Dünyasını ve Spor Gündemini birlikte takip edeceğiz."
+        "start": 11.52,
+        "end": 16.4,
+        "text": " Football'da TFF'nin, basketball'da MBE'nin açıklamalarını aktaracağız."
       },
       {
-        "start": 12.200000000000001,
-        "end": 13.92,
-        "text": " Football'da Teffefe'nin,"
+        "start": 16.4,
+        "end": 19.84,
+        "text": " Takımların haberlerini ayrıntılarıyla değerlendireceğiz."
       },
       {
-        "start": 13.92,
-        "end": 17.1,
-        "text": " Basketball'da NBA'nin açıklamalarını aktaracağız."
+        "start": 19.84,
+        "end": 22.8,
+        "text": " Her haberden sonra yeniden su tüdyomuza döneceğiz."
       },
       {
-        "start": 17.1,
-        "end": 20.64,
-        "text": " Takımların haberlerini de ayrıntılarıyla değerlendireceğiz."
-      },
-      {
-        "start": 20.64,
-        "end": 23.6,
-        "text": " Her haberden sonra yeniden stüdyomuza döneceğiz."
-      },
-      {
-        "start": 23.6,
-        "end": 25.400000000000002,
+        "start": 22.8,
+        "end": 24.64,
         "text": " Hazırsanız başlayalım."
       }
     ],
-    "seconds": 2.04
+    "seconds": 3.35
   }
 }
