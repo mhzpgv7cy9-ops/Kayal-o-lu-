@@ -1,0 +1,1472 @@
+{
+  "edition": {
+    "slot": "16:00",
+    "date": "2026-12-31",
+    "notBeforeTSI": "2026-12-31T14:00:00+03:00",
+    "notAfterTSI": "2026-12-31T14:30:00+03:00"
+  },
+  "retrievalStartedTSI": "2026-12-31T14:03:55.001817+03:00",
+  "retrievalFinishedTSI": "2026-12-31T14:04:03.183978+03:00",
+  "forecastType": "MGM daily forecast by district centre, not actual measurement. Daily day validity, no claimed issuance time.",
+  "observationType": "Latest available official station actual observation, actual time from veriZamani, not current forecast. Stale if >120 min at data retrieval.",
+  "centralShared": true,
+  "centralSharedStation": "MGM lists both Şehzadeler and Yunusemre with the same daily forecast and observation station; explicitly disclose shared values.",
+  "districts": [
+    {
+      "district": "Akhisar",
+      "centre": {
+        "merkezId": 94513,
+        "gunlukTahminIstNo": 94513,
+        "sondurumIstNo": 17184,
+        "enlem": 38.9118,
+        "boylam": 27.8233,
+        "yukseklik": 92
+      },
+      "forecast": [
+        {
+          "date": "2026-12-31",
+          "code": "PB",
+          "condition": "Parçalı bulutlu",
+          "low": 1,
+          "high": 15,
+          "station": 94513,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2026-12-31T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-01",
+          "code": "CB",
+          "condition": "Çok bulutlu",
+          "low": 3,
+          "high": 13,
+          "station": 94513,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-01T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "code": "SY",
+          "condition": "Sağanak yağışlı",
+          "low": 7,
+          "high": 15,
+          "station": 94513,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-02T00:00:00+00:00"
+        }
+      ],
+      "observation": {
+        "timeUTC": "2026-12-31T11:02:00+00:00",
+        "timeTSI": "2026-12-31T14:02:00+03:00",
+        "ageMinutesAtRetrieval": 2.1,
+        "fresh": true,
+        "temperature": 9.5,
+        "humidityPct": 61,
+        "station": 17184,
+        "condition": "Az bulutlu",
+        "code": "AB",
+        "source": "MGM station observation"
+      },
+      "regionalConditions": []
+    },
+    {
+      "district": "Ahmetli",
+      "centre": {
+        "merkezId": 94510,
+        "gunlukTahminIstNo": 94510,
+        "sondurumIstNo": 18451,
+        "enlem": 38.5492,
+        "boylam": 27.9269,
+        "yukseklik": 62
+      },
+      "forecast": [
+        {
+          "date": "2026-12-31",
+          "code": "PB",
+          "condition": "Parçalı bulutlu",
+          "low": 2,
+          "high": 14,
+          "station": 94510,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2026-12-31T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-01",
+          "code": "CB",
+          "condition": "Çok bulutlu",
+          "low": 4,
+          "high": 13,
+          "station": 94510,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-01T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "code": "SY",
+          "condition": "Sağanak yağışlı",
+          "low": 7,
+          "high": 16,
+          "station": 94510,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-02T00:00:00+00:00"
+        }
+      ],
+      "observation": {
+        "timeUTC": "2026-12-31T11:02:00+00:00",
+        "timeTSI": "2026-12-31T14:02:00+03:00",
+        "ageMinutesAtRetrieval": 2.1,
+        "fresh": true,
+        "temperature": 10.6,
+        "humidityPct": 63,
+        "station": 18451,
+        "condition": null,
+        "code": "HHY",
+        "source": "MGM station observation"
+      },
+      "regionalConditions": []
+    },
+    {
+      "district": "Alaşehir",
+      "centre": {
+        "merkezId": 94514,
+        "gunlukTahminIstNo": 94514,
+        "sondurumIstNo": 17797,
+        "enlem": 38.373,
+        "boylam": 28.5266,
+        "yukseklik": 189
+      },
+      "forecast": [
+        {
+          "date": "2026-12-31",
+          "code": "PB",
+          "condition": "Parçalı bulutlu",
+          "low": 1,
+          "high": 14,
+          "station": 94514,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2026-12-31T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-01",
+          "code": "CB",
+          "condition": "Çok bulutlu",
+          "low": 3,
+          "high": 14,
+          "station": 94514,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-01T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "code": "SY",
+          "condition": "Sağanak yağışlı",
+          "low": 7,
+          "high": 15,
+          "station": 94514,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-02T00:00:00+00:00"
+        }
+      ],
+      "observation": {
+        "timeUTC": "2026-12-31T11:02:00+00:00",
+        "timeTSI": "2026-12-31T14:02:00+03:00",
+        "ageMinutesAtRetrieval": 2.1,
+        "fresh": true,
+        "temperature": 13.3,
+        "humidityPct": 43,
+        "station": 17797,
+        "condition": "Puslu",
+        "code": "PUS",
+        "source": "MGM station observation"
+      },
+      "regionalConditions": []
+    },
+    {
+      "district": "Demirci",
+      "centre": {
+        "merkezId": 94515,
+        "gunlukTahminIstNo": 94515,
+        "sondurumIstNo": 17746,
+        "enlem": 39.0349,
+        "boylam": 28.6482,
+        "yukseklik": 855
+      },
+      "forecast": [
+        {
+          "date": "2026-12-31",
+          "code": "PB",
+          "condition": "Parçalı bulutlu",
+          "low": 3,
+          "high": 12,
+          "station": 94515,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2026-12-31T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-01",
+          "code": "CB",
+          "condition": "Çok bulutlu",
+          "low": 3,
+          "high": 12,
+          "station": 94515,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-01T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "code": "SY",
+          "condition": "Sağanak yağışlı",
+          "low": 6,
+          "high": 14,
+          "station": 94515,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-02T00:00:00+00:00"
+        }
+      ],
+      "observation": {
+        "timeUTC": "2026-12-31T11:02:00+00:00",
+        "timeTSI": "2026-12-31T14:02:00+03:00",
+        "ageMinutesAtRetrieval": 2.1,
+        "fresh": true,
+        "temperature": 9.5,
+        "humidityPct": 60,
+        "station": 17746,
+        "condition": "Çok bulutlu",
+        "code": "CB",
+        "source": "MGM station observation"
+      },
+      "regionalConditions": []
+    },
+    {
+      "district": "Gölmarmara",
+      "centre": {
+        "merkezId": 94511,
+        "gunlukTahminIstNo": 94511,
+        "sondurumIstNo": 18043,
+        "enlem": 38.6972,
+        "boylam": 27.9481,
+        "yukseklik": 92
+      },
+      "forecast": [
+        {
+          "date": "2026-12-31",
+          "code": "PB",
+          "condition": "Parçalı bulutlu",
+          "low": 1,
+          "high": 13,
+          "station": 94511,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2026-12-31T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-01",
+          "code": "CB",
+          "condition": "Çok bulutlu",
+          "low": 3,
+          "high": 13,
+          "station": 94511,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-01T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "code": "SY",
+          "condition": "Sağanak yağışlı",
+          "low": 6,
+          "high": 15,
+          "station": 94511,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-02T00:00:00+00:00"
+        }
+      ],
+      "observation": {
+        "timeUTC": "2026-12-31T11:02:00+00:00",
+        "timeTSI": "2026-12-31T14:02:00+03:00",
+        "ageMinutesAtRetrieval": 2.1,
+        "fresh": true,
+        "temperature": 10.4,
+        "humidityPct": 81,
+        "station": 18043,
+        "condition": "Çok bulutlu",
+        "code": "CB",
+        "source": "MGM station observation"
+      },
+      "regionalConditions": []
+    },
+    {
+      "district": "Gördes",
+      "centre": {
+        "merkezId": 94516,
+        "gunlukTahminIstNo": 94516,
+        "sondurumIstNo": 18041,
+        "enlem": 38.9366,
+        "boylam": 28.3038,
+        "yukseklik": 622
+      },
+      "forecast": [
+        {
+          "date": "2026-12-31",
+          "code": "PB",
+          "condition": "Parçalı bulutlu",
+          "low": 1,
+          "high": 13,
+          "station": 94516,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2026-12-31T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-01",
+          "code": "CB",
+          "condition": "Çok bulutlu",
+          "low": 3,
+          "high": 12,
+          "station": 94516,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-01T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "code": "SY",
+          "condition": "Sağanak yağışlı",
+          "low": 5,
+          "high": 14,
+          "station": 94516,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-02T00:00:00+00:00"
+        }
+      ],
+      "observation": {
+        "timeUTC": "2026-12-31T11:02:00+00:00",
+        "timeTSI": "2026-12-31T14:02:00+03:00",
+        "ageMinutesAtRetrieval": 2.1,
+        "fresh": true,
+        "temperature": 12.4,
+        "humidityPct": 47,
+        "station": 18041,
+        "condition": "Çok bulutlu",
+        "code": "CB",
+        "source": "MGM station observation"
+      },
+      "regionalConditions": []
+    },
+    {
+      "district": "Kırkağaç",
+      "centre": {
+        "merkezId": 94517,
+        "gunlukTahminIstNo": 94517,
+        "sondurumIstNo": 19137,
+        "enlem": 39.1058,
+        "boylam": 27.6735,
+        "yukseklik": 158
+      },
+      "forecast": [
+        {
+          "date": "2026-12-31",
+          "code": "PB",
+          "condition": "Parçalı bulutlu",
+          "low": 1,
+          "high": 13,
+          "station": 94517,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2026-12-31T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-01",
+          "code": "CB",
+          "condition": "Çok bulutlu",
+          "low": 3,
+          "high": 12,
+          "station": 94517,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-01T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "code": "SY",
+          "condition": "Sağanak yağışlı",
+          "low": 5,
+          "high": 14,
+          "station": 94517,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-02T00:00:00+00:00"
+        }
+      ],
+      "observation": {
+        "timeUTC": "2026-12-31T11:02:00+00:00",
+        "timeTSI": "2026-12-31T14:02:00+03:00",
+        "ageMinutesAtRetrieval": 2.1,
+        "fresh": true,
+        "temperature": 11.5,
+        "humidityPct": 73,
+        "station": 19137,
+        "condition": "Çok bulutlu",
+        "code": "CB",
+        "source": "MGM station observation"
+      },
+      "regionalConditions": []
+    },
+    {
+      "district": "Köprübaşı",
+      "centre": {
+        "merkezId": 94512,
+        "gunlukTahminIstNo": 94512,
+        "sondurumIstNo": 17795,
+        "enlem": 38.7482,
+        "boylam": 28.3992,
+        "yukseklik": 250
+      },
+      "forecast": [
+        {
+          "date": "2026-12-31",
+          "code": "PB",
+          "condition": "Parçalı bulutlu",
+          "low": 1,
+          "high": 14,
+          "station": 94512,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2026-12-31T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-01",
+          "code": "CB",
+          "condition": "Çok bulutlu",
+          "low": 3,
+          "high": 13,
+          "station": 94512,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-01T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "code": "SY",
+          "condition": "Sağanak yağışlı",
+          "low": 6,
+          "high": 15,
+          "station": 94512,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-02T00:00:00+00:00"
+        }
+      ],
+      "observation": {
+        "timeUTC": "2026-12-31T11:02:00+00:00",
+        "timeTSI": "2026-12-31T14:02:00+03:00",
+        "ageMinutesAtRetrieval": 2.1,
+        "fresh": true,
+        "temperature": 12.4,
+        "humidityPct": 62,
+        "station": 17795,
+        "condition": "Çok bulutlu",
+        "code": "CB",
+        "source": "MGM station observation"
+      },
+      "regionalConditions": []
+    },
+    {
+      "district": "Kula",
+      "centre": {
+        "merkezId": 94518,
+        "gunlukTahminIstNo": 94518,
+        "sondurumIstNo": 18042,
+        "enlem": 38.5272,
+        "boylam": 28.6368,
+        "yukseklik": 720
+      },
+      "forecast": [
+        {
+          "date": "2026-12-31",
+          "code": "PB",
+          "condition": "Parçalı bulutlu",
+          "low": 1,
+          "high": 11,
+          "station": 94518,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2026-12-31T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-01",
+          "code": "CB",
+          "condition": "Çok bulutlu",
+          "low": 3,
+          "high": 12,
+          "station": 94518,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-01T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "code": "SY",
+          "condition": "Sağanak yağışlı",
+          "low": 5,
+          "high": 13,
+          "station": 94518,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-02T00:00:00+00:00"
+        }
+      ],
+      "observation": {
+        "timeUTC": "2026-12-31T11:02:00+00:00",
+        "timeTSI": "2026-12-31T14:02:00+03:00",
+        "ageMinutesAtRetrieval": 2.1,
+        "fresh": true,
+        "temperature": 9.5,
+        "humidityPct": 67,
+        "station": 18042,
+        "condition": "Çok bulutlu",
+        "code": "CB",
+        "source": "MGM station observation"
+      },
+      "regionalConditions": []
+    },
+    {
+      "district": "Salihli",
+      "centre": {
+        "merkezId": 94502,
+        "gunlukTahminIstNo": 94502,
+        "sondurumIstNo": 17792,
+        "enlem": 38.4831,
+        "boylam": 28.1234,
+        "yukseklik": 111
+      },
+      "forecast": [
+        {
+          "date": "2026-12-31",
+          "code": "PB",
+          "condition": "Parçalı bulutlu",
+          "low": 2,
+          "high": 15,
+          "station": 94502,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2026-12-31T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-01",
+          "code": "CB",
+          "condition": "Çok bulutlu",
+          "low": 4,
+          "high": 15,
+          "station": 94502,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-01T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "code": "SY",
+          "condition": "Sağanak yağışlı",
+          "low": 7,
+          "high": 16,
+          "station": 94502,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-02T00:00:00+00:00"
+        }
+      ],
+      "observation": {
+        "timeUTC": "2026-12-31T11:02:00+00:00",
+        "timeTSI": "2026-12-31T14:02:00+03:00",
+        "ageMinutesAtRetrieval": 2.1,
+        "fresh": true,
+        "temperature": 11.7,
+        "humidityPct": 52,
+        "station": 17792,
+        "condition": "Çok bulutlu",
+        "code": "CB",
+        "source": "MGM station observation"
+      },
+      "regionalConditions": []
+    },
+    {
+      "district": "Sarıgöl",
+      "centre": {
+        "merkezId": 94503,
+        "gunlukTahminIstNo": 94503,
+        "sondurumIstNo": 18452,
+        "enlem": 38.2453,
+        "boylam": 28.6939,
+        "yukseklik": 203
+      },
+      "forecast": [
+        {
+          "date": "2026-12-31",
+          "code": "PB",
+          "condition": "Parçalı bulutlu",
+          "low": 1,
+          "high": 13,
+          "station": 94503,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2026-12-31T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-01",
+          "code": "CB",
+          "condition": "Çok bulutlu",
+          "low": 3,
+          "high": 13,
+          "station": 94503,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-01T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "code": "SY",
+          "condition": "Sağanak yağışlı",
+          "low": 5,
+          "high": 15,
+          "station": 94503,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-02T00:00:00+00:00"
+        }
+      ],
+      "observation": {
+        "timeUTC": "2026-12-31T11:02:00+00:00",
+        "timeTSI": "2026-12-31T14:02:00+03:00",
+        "ageMinutesAtRetrieval": 2.1,
+        "fresh": true,
+        "temperature": 13.9,
+        "humidityPct": 51,
+        "station": 18452,
+        "condition": "Az bulutlu",
+        "code": "AB",
+        "source": "MGM station observation"
+      },
+      "regionalConditions": []
+    },
+    {
+      "district": "Saruhanlı",
+      "centre": {
+        "merkezId": 94504,
+        "gunlukTahminIstNo": 94504,
+        "sondurumIstNo": 18051,
+        "enlem": 38.738,
+        "boylam": 27.5745,
+        "yukseklik": 37
+      },
+      "forecast": [
+        {
+          "date": "2026-12-31",
+          "code": "PB",
+          "condition": "Parçalı bulutlu",
+          "low": 1,
+          "high": 14,
+          "station": 94504,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2026-12-31T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-01",
+          "code": "CB",
+          "condition": "Çok bulutlu",
+          "low": 3,
+          "high": 14,
+          "station": 94504,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-01T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "code": "SY",
+          "condition": "Sağanak yağışlı",
+          "low": 7,
+          "high": 16,
+          "station": 94504,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-02T00:00:00+00:00"
+        }
+      ],
+      "observation": {
+        "timeUTC": "2026-12-31T11:02:00+00:00",
+        "timeTSI": "2026-12-31T14:02:00+03:00",
+        "ageMinutesAtRetrieval": 2.1,
+        "fresh": true,
+        "temperature": 8.8,
+        "humidityPct": 82,
+        "station": 18051,
+        "condition": "Çok bulutlu",
+        "code": "CB",
+        "source": "MGM station observation"
+      },
+      "regionalConditions": []
+    },
+    {
+      "district": "Selendi",
+      "centre": {
+        "merkezId": 94505,
+        "gunlukTahminIstNo": 94505,
+        "sondurumIstNo": 18453,
+        "enlem": 38.7511,
+        "boylam": 28.8639,
+        "yukseklik": 475
+      },
+      "forecast": [
+        {
+          "date": "2026-12-31",
+          "code": "PB",
+          "condition": "Parçalı bulutlu",
+          "low": 1,
+          "high": 12,
+          "station": 94505,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2026-12-31T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-01",
+          "code": "CB",
+          "condition": "Çok bulutlu",
+          "low": 3,
+          "high": 12,
+          "station": 94505,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-01T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "code": "SY",
+          "condition": "Sağanak yağışlı",
+          "low": 5,
+          "high": 13,
+          "station": 94505,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-02T00:00:00+00:00"
+        }
+      ],
+      "observation": {
+        "timeUTC": "2026-12-31T11:02:00+00:00",
+        "timeTSI": "2026-12-31T14:02:00+03:00",
+        "ageMinutesAtRetrieval": 2.1,
+        "fresh": true,
+        "temperature": 11.5,
+        "humidityPct": 44,
+        "station": 18453,
+        "condition": "Çok bulutlu",
+        "code": "CB",
+        "source": "MGM station observation"
+      },
+      "regionalConditions": []
+    },
+    {
+      "district": "Soma",
+      "centre": {
+        "merkezId": 94506,
+        "gunlukTahminIstNo": 94506,
+        "sondurumIstNo": 18040,
+        "enlem": 39.1886,
+        "boylam": 27.6281,
+        "yukseklik": 166
+      },
+      "forecast": [
+        {
+          "date": "2026-12-31",
+          "code": "PB",
+          "condition": "Parçalı bulutlu",
+          "low": 1,
+          "high": 14,
+          "station": 94506,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2026-12-31T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-01",
+          "code": "CB",
+          "condition": "Çok bulutlu",
+          "low": 3,
+          "high": 14,
+          "station": 94506,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-01T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "code": "SY",
+          "condition": "Sağanak yağışlı",
+          "low": 7,
+          "high": 15,
+          "station": 94506,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-02T00:00:00+00:00"
+        }
+      ],
+      "observation": {
+        "timeUTC": "2026-12-31T11:02:00+00:00",
+        "timeTSI": "2026-12-31T14:02:00+03:00",
+        "ageMinutesAtRetrieval": 2.1,
+        "fresh": true,
+        "temperature": 12.8,
+        "humidityPct": 66,
+        "station": 18040,
+        "condition": "Çok bulutlu",
+        "code": "CB",
+        "source": "MGM station observation"
+      },
+      "regionalConditions": []
+    },
+    {
+      "district": "Şehzadeler",
+      "centre": {
+        "merkezId": 94507,
+        "gunlukTahminIstNo": 94501,
+        "sondurumIstNo": 17186,
+        "enlem": 38.6153,
+        "boylam": 27.4049,
+        "yukseklik": 71
+      },
+      "forecast": [
+        {
+          "date": "2026-12-31",
+          "code": "PB",
+          "condition": "Parçalı bulutlu",
+          "low": 2,
+          "high": 15,
+          "station": 94501,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2026-12-31T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-01",
+          "code": "PB",
+          "condition": "Parçalı bulutlu",
+          "low": 3,
+          "high": 12,
+          "station": 94501,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-01T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "code": "GSY",
+          "condition": "Gök gürültülü sağanak yağışlı",
+          "low": 7,
+          "high": 15,
+          "station": 94501,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-02T00:00:00+00:00"
+        }
+      ],
+      "observation": {
+        "timeUTC": "2026-12-31T11:02:00+00:00",
+        "timeTSI": "2026-12-31T14:02:00+03:00",
+        "ageMinutesAtRetrieval": 2.1,
+        "fresh": true,
+        "temperature": 4.6,
+        "humidityPct": 100,
+        "station": 17186,
+        "condition": "Parçalı bulutlu",
+        "code": "PB",
+        "source": "MGM station observation"
+      },
+      "regionalConditions": []
+    },
+    {
+      "district": "Turgutlu",
+      "centre": {
+        "merkezId": 94509,
+        "gunlukTahminIstNo": 94509,
+        "sondurumIstNo": 18052,
+        "enlem": 38.5312,
+        "boylam": 27.7065,
+        "yukseklik": 45
+      },
+      "forecast": [
+        {
+          "date": "2026-12-31",
+          "code": "PB",
+          "condition": "Parçalı bulutlu",
+          "low": 1,
+          "high": 15,
+          "station": 94509,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2026-12-31T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-01",
+          "code": "CB",
+          "condition": "Çok bulutlu",
+          "low": 4,
+          "high": 14,
+          "station": 94509,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-01T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "code": "SY",
+          "condition": "Sağanak yağışlı",
+          "low": 7,
+          "high": 16,
+          "station": 94509,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-02T00:00:00+00:00"
+        }
+      ],
+      "observation": {
+        "timeUTC": "2026-12-31T11:02:00+00:00",
+        "timeTSI": "2026-12-31T14:02:00+03:00",
+        "ageMinutesAtRetrieval": 2.1,
+        "fresh": true,
+        "temperature": 9.7,
+        "humidityPct": 84,
+        "station": 18052,
+        "condition": "Çok bulutlu",
+        "code": "CB",
+        "source": "MGM station observation"
+      },
+      "regionalConditions": []
+    },
+    {
+      "district": "Yunusemre",
+      "centre": {
+        "merkezId": 94508,
+        "gunlukTahminIstNo": 94501,
+        "sondurumIstNo": 17186,
+        "enlem": 38.6153,
+        "boylam": 27.4049,
+        "yukseklik": 71
+      },
+      "forecast": [
+        {
+          "date": "2026-12-31",
+          "code": "PB",
+          "condition": "Parçalı bulutlu",
+          "low": 2,
+          "high": 15,
+          "station": 94501,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2026-12-31T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-01",
+          "code": "PB",
+          "condition": "Parçalı bulutlu",
+          "low": 3,
+          "high": 12,
+          "station": 94501,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-01T00:00:00+00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "code": "GSY",
+          "condition": "Gök gürültülü sağanak yağışlı",
+          "low": 7,
+          "high": 15,
+          "station": 94501,
+          "source": "MGM daily forecast",
+          "sourceValidTimestamp": "2027-01-02T00:00:00+00:00"
+        }
+      ],
+      "observation": {
+        "timeUTC": "2026-12-31T11:02:00+00:00",
+        "timeTSI": "2026-12-31T14:02:00+03:00",
+        "ageMinutesAtRetrieval": 2.1,
+        "fresh": true,
+        "temperature": 4.6,
+        "humidityPct": 100,
+        "station": 17186,
+        "condition": "Parçalı bulutlu",
+        "code": "PB",
+        "source": "MGM station observation"
+      },
+      "regionalConditions": []
+    }
+  ],
+  "sourceManifest": [
+    {
+      "key": "center-01",
+      "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Akhisar",
+      "sha256": "15232e466899be4fbf129f965784b17995e8d82a03ed2a48cb4dc9f955f1b71e",
+      "bytes": 541,
+      "responseDate": "Thu, 31 Dec 2026 11:03:55 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:55.889898+00:00",
+      "file": "raw/center-01.json"
+    },
+    {
+      "key": "center-02",
+      "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Ahmetli",
+      "sha256": "97587d99df56929aad65f0593263029164becf3ddd5e332f59181f7eea4cbbd5",
+      "bytes": 265,
+      "responseDate": "Thu, 31 Dec 2026 11:03:55 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:55.860137+00:00",
+      "file": "raw/center-02.json"
+    },
+    {
+      "key": "center-03",
+      "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Ala%C5%9Fehir",
+      "sha256": "a17b1c9cb0ea8fe4909a0ea319a3003110630c11e3e75f798f3007c95ddf5f75",
+      "bytes": 267,
+      "responseDate": "Thu, 31 Dec 2026 11:03:55 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:55.891138+00:00",
+      "file": "raw/center-03.json"
+    },
+    {
+      "key": "center-04",
+      "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Demirci",
+      "sha256": "5aba154f71cb621ddba478c50af35f636afe2e87e9c152951f53dbcfc277a722",
+      "bytes": 267,
+      "responseDate": "Thu, 31 Dec 2026 11:03:55 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:55.891884+00:00",
+      "file": "raw/center-04.json"
+    },
+    {
+      "key": "center-05",
+      "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=G%C3%B6lmarmara",
+      "sha256": "f948134f993d23ff9c3067cc87350f65a61cd5f44f8d9d70281542074acf4fac",
+      "bytes": 269,
+      "responseDate": "Thu, 31 Dec 2026 11:03:55 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:55.891708+00:00",
+      "file": "raw/center-05.json"
+    },
+    {
+      "key": "center-06",
+      "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=G%C3%B6rdes",
+      "sha256": "58cc89b3dfaf048c63cd632ade7a6a4dae42a4675e99be2c4e93f47c7b7b7657",
+      "bytes": 267,
+      "responseDate": "Thu, 31 Dec 2026 11:03:56 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:56.330036+00:00",
+      "file": "raw/center-06.json"
+    },
+    {
+      "key": "center-07",
+      "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=K%C4%B1rka%C4%9Fa%C3%A7",
+      "sha256": "f32647a1b582b54d7e3e8b8511f447e6b2bd20ce01fbf4d38e2fceb210c62c68",
+      "bytes": 271,
+      "responseDate": "Thu, 31 Dec 2026 11:03:56 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:56.325359+00:00",
+      "file": "raw/center-07.json"
+    },
+    {
+      "key": "center-08",
+      "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=K%C3%B6pr%C3%BCba%C5%9F%C4%B1",
+      "sha256": "da092f684e778b232fd3a46b329762b3431268ff17fa55e4c463aeff59bbe756",
+      "bytes": 272,
+      "responseDate": "Thu, 31 Dec 2026 11:03:56 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:56.329160+00:00",
+      "file": "raw/center-08.json"
+    },
+    {
+      "key": "center-09",
+      "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Kula",
+      "sha256": "b01a3dd6191ef743760d26371bb5f8702bfd8f796c7134b42fac78c65b17e9d3",
+      "bytes": 263,
+      "responseDate": "Thu, 31 Dec 2026 11:03:56 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:56.319831+00:00",
+      "file": "raw/center-09.json"
+    },
+    {
+      "key": "center-10",
+      "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Salihli",
+      "sha256": "163b09b0c243a4dd96b86768fb6b3186001bb767bbca71d037b6a49ac827a0f2",
+      "bytes": 266,
+      "responseDate": "Thu, 31 Dec 2026 11:03:56 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:56.318606+00:00",
+      "file": "raw/center-10.json"
+    },
+    {
+      "key": "center-11",
+      "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Sar%C4%B1g%C3%B6l",
+      "sha256": "7c5a444471d113d6fd0dbfe07f35a98c27afd8303bbae50f042f2ff3db4934b4",
+      "bytes": 268,
+      "responseDate": "Thu, 31 Dec 2026 11:03:56 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:56.755887+00:00",
+      "file": "raw/center-11.json"
+    },
+    {
+      "key": "center-12",
+      "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Saruhanl%C4%B1",
+      "sha256": "a81f4048e500c4a4735658b228cd4b7fe04abb8bad261da683e156cc616f4d34",
+      "bytes": 267,
+      "responseDate": "Thu, 31 Dec 2026 11:03:56 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:56.777055+00:00",
+      "file": "raw/center-12.json"
+    },
+    {
+      "key": "center-13",
+      "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Selendi",
+      "sha256": "1d320257a68a003984a52c1ab5d4947d0947772de91ac1c01ee94efbb1ded3da",
+      "bytes": 266,
+      "responseDate": "Thu, 31 Dec 2026 11:03:56 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:56.770487+00:00",
+      "file": "raw/center-13.json"
+    },
+    {
+      "key": "center-14",
+      "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Soma",
+      "sha256": "d167eb5ce34b5cdb5701022293774dda00ff8286804557fc18f2b7439623efb8",
+      "bytes": 264,
+      "responseDate": "Thu, 31 Dec 2026 11:03:56 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:56.761764+00:00",
+      "file": "raw/center-14.json"
+    },
+    {
+      "key": "center-15",
+      "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=%C5%9Eehzadeler",
+      "sha256": "f3a46808ed3d1a8ec240b41c33dd5b729f724d2c8d3c40aab4c8b0d7fdd1002e",
+      "bytes": 270,
+      "responseDate": "Thu, 31 Dec 2026 11:03:56 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:56.763509+00:00",
+      "file": "raw/center-15.json"
+    },
+    {
+      "key": "center-16",
+      "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Turgutlu",
+      "sha256": "a19b4d8173240b82abdcf4e02b2104a3a0c936ef95c4c31fdb0f52109242c66d",
+      "bytes": 266,
+      "responseDate": "Thu, 31 Dec 2026 11:03:57 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:57.177604+00:00",
+      "file": "raw/center-16.json"
+    },
+    {
+      "key": "center-17",
+      "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Yunusemre",
+      "sha256": "23994e4d2c0d0ef24ef9df1fbdf6d9fc3d0ce39213b101f11eacb03949cd7247",
+      "bytes": 268,
+      "responseDate": "Thu, 31 Dec 2026 11:03:57 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:57.217038+00:00",
+      "file": "raw/center-17.json"
+    },
+    {
+      "key": "forecast-94501",
+      "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94501",
+      "sha256": "bc64377f5dab40a656c6fa72f0fad986f840565732bba8e97eeedcbfd4c64f03",
+      "bytes": 1110,
+      "responseDate": "Thu, 31 Dec 2026 11:03:57 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:57.645347+00:00",
+      "file": "raw/forecast-94501.json"
+    },
+    {
+      "key": "forecast-94502",
+      "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94502",
+      "sha256": "1925e0bfafc0b34873ff2a84fee2d098b4810e8355a351a070a31249d2736887",
+      "bytes": 1109,
+      "responseDate": "Thu, 31 Dec 2026 11:03:57 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:57.654762+00:00",
+      "file": "raw/forecast-94502.json"
+    },
+    {
+      "key": "forecast-94503",
+      "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94503",
+      "sha256": "989ee929ac63b1ab762af2df1134ed66f6fa3b0a94c243d843b712963b351711",
+      "bytes": 1109,
+      "responseDate": "Thu, 31 Dec 2026 11:03:57 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:57.657263+00:00",
+      "file": "raw/forecast-94503.json"
+    },
+    {
+      "key": "forecast-94504",
+      "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94504",
+      "sha256": "4f550ab63286f3f310add152c10266189c3768c5471981e679e72bfbe998cd61",
+      "bytes": 1110,
+      "responseDate": "Thu, 31 Dec 2026 11:03:57 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:57.661408+00:00",
+      "file": "raw/forecast-94504.json"
+    },
+    {
+      "key": "forecast-94505",
+      "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94505",
+      "sha256": "55adbc9c8ea1ed0ee10cec772ddfc76c2ccdb38bd6947bcf56b968cd73c96d1b",
+      "bytes": 1109,
+      "responseDate": "Thu, 31 Dec 2026 11:03:57 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:57.653268+00:00",
+      "file": "raw/forecast-94505.json"
+    },
+    {
+      "key": "forecast-94506",
+      "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94506",
+      "sha256": "61387e11e67f49e2fa8763decb538ce0afa553bde24a67aa9b1f9a3b0e6fe18a",
+      "bytes": 1110,
+      "responseDate": "Thu, 31 Dec 2026 11:03:58 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:58.079667+00:00",
+      "file": "raw/forecast-94506.json"
+    },
+    {
+      "key": "forecast-94509",
+      "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94509",
+      "sha256": "a78354f5b2b03dc83aa3af89412a1820f55b1f750cc99197dbcf0988be10133c",
+      "bytes": 1110,
+      "responseDate": "Thu, 31 Dec 2026 11:03:58 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:58.079096+00:00",
+      "file": "raw/forecast-94509.json"
+    },
+    {
+      "key": "forecast-94510",
+      "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94510",
+      "sha256": "84672afa224f8ece26236cef8734c29ac21dbfbd7c8a2280f86653fa735f5fe1",
+      "bytes": 1109,
+      "responseDate": "Thu, 31 Dec 2026 11:03:58 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:58.081272+00:00",
+      "file": "raw/forecast-94510.json"
+    },
+    {
+      "key": "forecast-94511",
+      "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94511",
+      "sha256": "d1081163c296c5c74813490c711b7ac7d1f991cf9277b3169ae828f9b2ad0041",
+      "bytes": 1109,
+      "responseDate": "Thu, 31 Dec 2026 11:03:58 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:58.098795+00:00",
+      "file": "raw/forecast-94511.json"
+    },
+    {
+      "key": "forecast-94512",
+      "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94512",
+      "sha256": "bbd9d87b5f7b31a113d75ef02bf692cc9f38016c5652e51606c4200097282ff5",
+      "bytes": 1109,
+      "responseDate": "Thu, 31 Dec 2026 11:03:58 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:58.094774+00:00",
+      "file": "raw/forecast-94512.json"
+    },
+    {
+      "key": "forecast-94513",
+      "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94513",
+      "sha256": "7c2dce46e7c1edfe67b1cab9b0288da5f47b4d6132f70af7826f6ec82897ad63",
+      "bytes": 1109,
+      "responseDate": "Thu, 31 Dec 2026 11:03:58 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:58.524853+00:00",
+      "file": "raw/forecast-94513.json"
+    },
+    {
+      "key": "forecast-94514",
+      "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94514",
+      "sha256": "ac22e8618f81e91058de34fe27c7376b916e956844726ac98423ed06e33c292a",
+      "bytes": 1109,
+      "responseDate": "Thu, 31 Dec 2026 11:03:58 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:58.517335+00:00",
+      "file": "raw/forecast-94514.json"
+    },
+    {
+      "key": "forecast-94515",
+      "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94515",
+      "sha256": "6e975d688c21bc53cb12130c8c3cb2643ddd9ac7db051c1810211532be103998",
+      "bytes": 1109,
+      "responseDate": "Thu, 31 Dec 2026 11:03:58 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:03:58.507015+00:00",
+      "file": "raw/forecast-94515.json"
+    },
+    {
+      "key": "forecast-94516",
+      "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94516",
+      "sha256": "7fc65170ca7e83601c4494dc9d2d79f3af22a87de01e04608923f901e5921f9e",
+      "bytes": 1109,
+      "responseDate": "Thu, 31 Dec 2026 11:04:00 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:04:00.303943+00:00",
+      "file": "raw/forecast-94516.json"
+    },
+    {
+      "key": "forecast-94517",
+      "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94517",
+      "sha256": "d3c4d8616877813153729f11b0f1a2b3e2dfcbda97097abbd128509ec09c0442",
+      "bytes": 1110,
+      "responseDate": "Thu, 31 Dec 2026 11:04:00 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:04:00.234530+00:00",
+      "file": "raw/forecast-94517.json"
+    },
+    {
+      "key": "forecast-94518",
+      "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94518",
+      "sha256": "39c243817d155feb5fdbc3270aa0ef4d573bf7fc8304d956dfba728c232bc6ae",
+      "bytes": 1109,
+      "responseDate": "Thu, 31 Dec 2026 11:04:00 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:04:00.987202+00:00",
+      "file": "raw/forecast-94518.json"
+    },
+    {
+      "key": "observation-17184",
+      "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=17184",
+      "sha256": "0ef03b2e83347bc127e8549dabc8fab1dac76bd8a102c5d9564619d512bf0fb2",
+      "bytes": 509,
+      "responseDate": "Thu, 31 Dec 2026 11:04:00 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:04:01.010324+00:00",
+      "file": "raw/observation-17184.json"
+    },
+    {
+      "key": "observation-17186",
+      "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=17186",
+      "sha256": "6920f495a9b820f35f300c3fadf63a6a7ee344a41cce016dc4dfd671554529b5",
+      "bytes": 497,
+      "responseDate": "Thu, 31 Dec 2026 11:04:01 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:04:01.022445+00:00",
+      "file": "raw/observation-17186.json"
+    },
+    {
+      "key": "observation-17746",
+      "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=17746",
+      "sha256": "2f72c69d40fd0fd8d03a5bb7e008589fb4510431040c5551df974f3ad4efd756",
+      "bytes": 500,
+      "responseDate": "Thu, 31 Dec 2026 11:04:00 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:04:00.651834+00:00",
+      "file": "raw/observation-17746.json"
+    },
+    {
+      "key": "observation-17792",
+      "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=17792",
+      "sha256": "99da4ea1b9040d2ade67f4578a7425cbc78a564b418d4674d6658f2c263625fa",
+      "bytes": 487,
+      "responseDate": "Thu, 31 Dec 2026 11:04:00 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:04:00.736856+00:00",
+      "file": "raw/observation-17792.json"
+    },
+    {
+      "key": "observation-17795",
+      "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=17795",
+      "sha256": "c477b25c294ba5ae70cdbb4c3ddd76f619a7b98b0a2119b624db5d151702b271",
+      "bytes": 495,
+      "responseDate": "Thu, 31 Dec 2026 11:04:01 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:04:01.079321+00:00",
+      "file": "raw/observation-17795.json"
+    },
+    {
+      "key": "observation-17797",
+      "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=17797",
+      "sha256": "937fd28cff8815a0d36e54525a71d3376f2292f9ef5d2631781ae5e2717dd4db",
+      "bytes": 489,
+      "responseDate": "Thu, 31 Dec 2026 11:04:01 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:04:01.157122+00:00",
+      "file": "raw/observation-17797.json"
+    },
+    {
+      "key": "observation-18040",
+      "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=18040",
+      "sha256": "fabccab2b58b7086caa345c74df63c0946d004f6bb1d63f59d1823604f32a2e0",
+      "bytes": 486,
+      "responseDate": "Thu, 31 Dec 2026 11:04:01 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:04:01.423982+00:00",
+      "file": "raw/observation-18040.json"
+    },
+    {
+      "key": "observation-18041",
+      "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=18041",
+      "sha256": "c327fd5ae5c038874f91631830a4f92f2d5694a066c9d9089de36d3cfd4f7ade",
+      "bytes": 487,
+      "responseDate": "Thu, 31 Dec 2026 11:04:01 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:04:01.443649+00:00",
+      "file": "raw/observation-18041.json"
+    },
+    {
+      "key": "observation-18042",
+      "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=18042",
+      "sha256": "7003d3249ea69e4f422eff96fca8130b05444b2b9c06744c6d2ea428544d6549",
+      "bytes": 497,
+      "responseDate": "Thu, 31 Dec 2026 11:04:01 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:04:01.458866+00:00",
+      "file": "raw/observation-18042.json"
+    },
+    {
+      "key": "observation-18043",
+      "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=18043",
+      "sha256": "66e270910f9fea6b3b9fe1cc1c5657e39901e25d58d4818d4b6d194052908fe9",
+      "bytes": 489,
+      "responseDate": "Thu, 31 Dec 2026 11:04:01 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:04:01.511391+00:00",
+      "file": "raw/observation-18043.json"
+    },
+    {
+      "key": "observation-18051",
+      "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=18051",
+      "sha256": "161138900576ef74d1d73716e4d11d8cf6ca85d2edcf0e2f20629be1d4bd3e02",
+      "bytes": 487,
+      "responseDate": "Thu, 31 Dec 2026 11:04:01 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:04:01.584163+00:00",
+      "file": "raw/observation-18051.json"
+    },
+    {
+      "key": "observation-18052",
+      "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=18052",
+      "sha256": "ce2d7934091efdf7c593b05766c48e11d4cc2ad34353420fcc0103e12d45b4c6",
+      "bytes": 488,
+      "responseDate": "Thu, 31 Dec 2026 11:04:01 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:04:01.865792+00:00",
+      "file": "raw/observation-18052.json"
+    },
+    {
+      "key": "observation-18451",
+      "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=18451",
+      "sha256": "646dec5fc741cb4d1cfc9bfcc4c606a5ead351c3d056452b6617e7ecf545a65c",
+      "bytes": 504,
+      "responseDate": "Thu, 31 Dec 2026 11:04:01 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:04:01.881838+00:00",
+      "file": "raw/observation-18451.json"
+    },
+    {
+      "key": "observation-18452",
+      "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=18452",
+      "sha256": "b5249a9365d15c13c7e7e4ee6b093ef5a7d7d10a253ad005f67a9411ba59a2d2",
+      "bytes": 501,
+      "responseDate": "Thu, 31 Dec 2026 11:04:01 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:04:01.884796+00:00",
+      "file": "raw/observation-18452.json"
+    },
+    {
+      "key": "observation-18453",
+      "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=18453",
+      "sha256": "a2b234b165ddf109a3be7fb9728a0473f4c7cc1b34840593df35b9d9df0fbf54",
+      "bytes": 513,
+      "responseDate": "Thu, 31 Dec 2026 11:04:01 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:04:01.946498+00:00",
+      "file": "raw/observation-18453.json"
+    },
+    {
+      "key": "observation-19137",
+      "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=19137",
+      "sha256": "762316dc1f2d2c7caf658f1ffd36c3484cda1b7c6d19720790879314faec5d94",
+      "bytes": 501,
+      "responseDate": "Thu, 31 Dec 2026 11:04:01 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:04:02.003215+00:00",
+      "file": "raw/observation-19137.json"
+    },
+    {
+      "key": "regional-mgm-manisa",
+      "url": "https://izmir.mgm.gov.tr/tahmin-tum-merkezler.aspx?i=MANISA",
+      "sha256": "d659aecb686f7327bbc60f852c579b09fde38d8e24c6aff6dcf38d694c47a523",
+      "bytes": 44439,
+      "responseDate": "Thu, 31 Dec 2026 11:04:02 GMT",
+      "lastModified": null,
+      "retrievedUTC": "2026-12-31T11:04:03.182070+00:00",
+      "file": "raw/regional-mgm-manisa.html"
+    }
+  ],
+  "regionalReference": "Secondary official MGM regional page verified separately where available; primary numerical content from district API.",
+  "unavailableCount": 0
+}
