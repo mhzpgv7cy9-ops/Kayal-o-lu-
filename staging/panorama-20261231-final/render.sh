@@ -1,5 +1,6 @@
 #!/bin/bash
 set -euo pipefail
+if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg; fi
 cd staging/panorama-20261231-final
 FF='ffmpeg -nostdin -hide_banner -loglevel error -y'
 # fixed format 720p30 AAC, no protected music; archive labels at chapter boundaries
