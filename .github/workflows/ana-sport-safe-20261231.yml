@@ -1,0 +1,53 @@
+name: Ana Haber sports true-peak safety (isolated staging)
+on:
+  push:
+    branches: ['staging/ana-sport-safe-20261231']
+    paths: ['.github/workflows/ana-sport-safe-20261231.yml']
+permissions:
+  contents: write
+jobs:
+  safe:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/ana-sport-safe-20261231
+          fetch-depth: 1
+          sparse-checkout: staging/ana-sport-safe-20261231
+      - name: Attenuate AAC while preserving original video frames and duration
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq; sudo apt-get install -y ffmpeg
+          fi
+          root="$GITHUB_WORKSPACE/staging/ana-sport-safe-20261231"
+          mkdir -p "$root"
+          cd "$RUNNER_TEMP"
+          curl -fsSL --max-time 180 --retry 3 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/04074976e1206bb93531b675027ca4e48bf397ab/staging/ana-sport-20261231/programme.mp4' -o original.mp4
+          echo 'e344852ee12e9eb2cf0d9e687181d7b3feeab5b06d80b2215859fa3e6c20793c  original.mp4' | sha256sum -c -
+          ffmpeg -v error -y -i original.mp4 -map 0:v -map 0:a -c:v copy -af volume=-1.7dB -c:a aac -b:a 128k -ar 48000 -ac 2 -t 878.466667 -movflags +faststart "$root/programme.mp4"
+          ffmpeg -nostdin -v error -xerror -threads 2 -i "$root/programme.mp4" -map 0:v -map 0:a -f null -
+          ffmpeg -nostdin -hide_banner -v info -i "$root/programme.mp4" -map 0:a -af ebur128=peak=true -f null - 2> "$root/ebur128.log"
+          ffprobe -v error -show_streams -show_format -of json "$root/programme.mp4" > "$root/probe.json"
+          ffmpeg -v error -i original.mp4 -map 0:v -c copy -f hash -hash sha256 old-v.sha
+          ffmpeg -v error -i "$root/programme.mp4" -map 0:v -c copy -f hash -hash sha256 new-v.sha
+          cmp old-v.sha new-v.sha
+          python3 - "$root" <<'PY'
+          import hashlib, pathlib,json,sys,re
+          q=pathlib.Path(sys.argv[1]);p=q/'programme.mp4';d=json.loads((q/'probe.json').read_text());v,a=d['streams'];dur=float(d['format']['duration'])
+          assert int(v['nb_frames'])==26354 and v['codec_name']=='h264' and v['avg_frame_rate']=='30/1' and v['width']==1280 and v['height']==720
+          assert a['codec_name']=='aac' and a['sample_rate']=='48000' and a['channels']==2 and abs(dur-878.466667)<.001
+          s=(q/'ebur128.log').read_text().split('Summary:')[-1]; lu=float(re.search(r'I:\s+(-?[\d.]+) LUFS',s).group(1));peak=float(re.search(r'Peak:\s+(-?[\d.]+) dBFS',s).group(1)); assert -19<=lu<=-15 and peak<=-2
+          h=hashlib.sha256(p.read_bytes()).hexdigest(); m=dict(id='ana-sport-safe-20261231',title='19.00 Ana Haber | Spor, Münevver Şimşek',sourceCommit='04074976e1206bb93531b675027ca4e48bf397ab',actualDuration=dur,frames=int(v['nb_frames']),bytes=p.stat().st_size,sha256=h,integratedLUFS=lu,truePeakDBTP=peak,fullDecodePassed=True,videoPacketSHAUnchanged=True,format='1280x720 H264 30fps AAC 48k stereo 128k',researchCutoff='2026-12-31 17.32 TSİ')
+          (q/'qa.json').write_text(json.dumps(m,ensure_ascii=False,indent=2));(q/'manifest.sha256').write_text(h+'  programme.mp4\n');print('SAFE_QA_PASS',m)
+          PY
+          curl -fsSL --max-time 30 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/04074976e1206bb93531b675027ca4e48bf397ab/staging/ana-sport-20261231/rights.json' -o "$root/rights.json"
+          curl -fsSL --max-time 30 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/04074976e1206bb93531b675027ca4e48bf397ab/staging/ana-sport-20261231/media-rights.json' -o "$root/media-rights.json"
+          curl -fsSL --max-time 30 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/04074976e1206bb93531b675027ca4e48bf397ab/staging/ana-sport-20261231/script-tr.md' -o "$root/script-tr.md"
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add staging/ana-sport-safe-20261231
+          git commit -m 'Verify safe true-peak 19.00 sports without changing video or duration'
+          git push origin HEAD:refs/heads/staging/ana-sport-safe-20261231

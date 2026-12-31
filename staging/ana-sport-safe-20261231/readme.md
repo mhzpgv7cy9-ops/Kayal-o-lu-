@@ -1,0 +1,1 @@
+Original confirmed news V4 sports. Audio-only attenuation, no image or editorial changes; exact duration and full video packet hash required.
