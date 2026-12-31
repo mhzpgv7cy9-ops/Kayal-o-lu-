@@ -1,0 +1,43 @@
+{
+  "visuals": {
+    "filmo": {
+      "file": "filmo.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Filmo75Camera.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Filmo75Camera.jpg",
+      "label": "FILMO 75 • 1928'DE ÜRETİME GİREN 16 MM KAMERA",
+      "credit": "John Kratz • Fotoğraf 2008 • CC BY-SA 2.0",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "note": "Dönemin kamera teknolojisi örneği; Mary Dugan filminin çekim kamerası değildir."
+    },
+    "pathe": {
+      "file": "pathe.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/9/98/Pathe_Projector_Ouarzazate.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pathe_Projector_Ouarzazate.jpg",
+      "label": "PATHÉ BABY • 1920'LERİN SESSİZ FİLM PROJEKTÖRÜ",
+      "credit": "Bjørn Christian Tørrissen • Fotoğraf 2011 • CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "note": "Ouarzazate Sinema Müzesi; döneme ait cihaz, filmden kare değildir."
+    },
+    "reel": {
+      "file": "film-reel.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Movie-918655_1920.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Movie-918655_1920.jpg",
+      "label": "SİNEMA FİLMİ VE MAKARALAR • 2015",
+      "credit": "Free-Photos / 9089 images • CC0",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Sinema teknolojisi görseli; özgün film kopyası değildir."
+    },
+    "projector": {
+      "file": "projector.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Proiettore_cinematografico_elettrico%2C_per_pellicole_35mm_-_Museo_scienza_tecnologia_Milano_14619.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Proiettore_cinematografico_elettrico,_per_pellicole_35mm_-_Museo_scienza_tecnologia_Milano_14619.jpg",
+      "label": "35 MM ELEKTRİKLİ SİNEMA PROJEKTÖRÜ • 1920",
+      "credit": "Museoscienza.org • Milano Bilim ve Teknoloji Müzesi • CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Koleksiyon fotoğrafı; Mary Dugan filminin gösterim cihazı değildir."
+    }
+  },
+  "presenter": "V4 same approved synthetic presenter and EMA voice; original graphics",
+  "noFilm": "No movie clips, stills, dialogue, soundtrack or derivative audio",
+  "music": "None"
+}

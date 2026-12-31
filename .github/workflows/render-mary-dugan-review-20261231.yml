@@ -1,0 +1,125 @@
+name: Assemble Mary Dugan original cinema review (isolated staging)
+on:
+  push:
+    branches: ['staging/mary-dugan-review-20261231']
+    paths: ['staging/mary-dugan-review-20261231/feed.json', '.github/workflows/render-mary-dugan-review-20261231.yml']
+permissions:
+  contents: write
+concurrency:
+  group: mary-dugan-review-20261231
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.ref == 'refs/heads/staging/mary-dugan-review-20261231'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/mary-dugan-review-20261231
+          fetch-depth: 1
+          sparse-checkout: staging/mary-dugan-review-20261231
+      - name: Rebuild approved V4 same-voice anchor with new dated 23.53 editorial material
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$GITHUB_WORKSPACE/staging/mary-dugan-review-20261231"
+          work="$RUNNER_TEMP/ara-local"
+          mkdir -p "$work"
+          cd "$work"
+          curl -fsSL --retry 3 --max-time 180 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/6eef66f778c033926a914943b46b27f567c0edcf/staging/noon-local-20261231/source.zip' -o approval.zip
+          echo 'cc748ec9616c07a1dca25555fd2d33a4d5b1b8ffd21e97a2ac78ae62f23b896c  approval.zip' | sha256sum -c -
+          unzip -q approval.zip
+          rm -f night-news/media/* night-news/wav/*.wav
+          cp "$root/feed.json" night-news/feed.json
+          cp "$root/render_ara.py" night-news/render_ara.py
+          echo '98ca0c6617b6d58c82449055001a24535bc96e05adc0f7f5e4936fe252636f87  night-presenter/closed.png' | sha256sum -c -
+          echo '1a3cf62853ac3287910298c449cda089800723f907a0a09272393e16703fcdc3  night-presenter/open.png' | sha256sum -c -
+          echo '2ac4deb66abd5fc2648aa6b73096ef6a4327bcadd2c5eadbcaede18eb5984a58  night-presenter/round.png' | sha256sum -c -
+          echo 'e46724ea6de1d62cdaf8bb7d78e7fec706abdab498b2878a8259432d9c90749c  night-presenter/blink.png' | sha256sum -c -
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg
+          fi
+          python3 - <<'PY'
+          from pathlib import Path
+          import json,subprocess,re
+          p=Path('night-news'); data=json.loads((p/'feed.json').read_text())
+          assert data['date']=='2026-12-31' and data['slot']=='23:53' and data['state']=='FINAL_RESEARCH_VERIFIED'
+          used={k for s in data['headlines'] for k in s.get('photos',[])}
+          assert used==set(data['photos'])
+          for key,a in data['photos'].items():
+           assert re.fullmatch(r'[a-z0-9-]+\.(jpg|png)',a['file'])
+           url=a['download']; assert url.startswith('https://upload.wikimedia.org/wikipedia/commons/')
+           subprocess.run(['curl','-A','KayalioglusporTV research (CC attribution; https://kayaliogluspor.vercel.app)','-fsSL','--retry','3','--max-time','90',url,'-o',str(p/'media'/a['file'])],check=True)
+          PY
+          mkdir -p night-presenter/rhubarb
+          (
+            cd night-presenter/rhubarb
+            curl -fsSL --retry 3 --max-time 180 'https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip' -o rhubarb.zip
+            echo 'a9a9074862cff47b2d59b8bf399a678a3b0b74f9452ad6ad94cb292913dd8667  rhubarb.zip' | sha256sum -c -
+            unzip -q rhubarb.zip
+            echo 'd9aefa0627f843cd306333cc761368c4750ceddfa43236f0e607fa074249390c  Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb' | sha256sum -c -
+            chmod +x Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb
+          ) & rhpid=$!
+          (
+            python3 -m venv renderenv
+            renderenv/bin/python -m pip install --disable-pip-version-check 'numpy==2.3.5' 'Pillow==12.0.0' 'scipy==1.16.3' 'opencv-python-headless==4.10.0.84'
+          ) & renpid=$!
+          bash ema/restore.sh
+          EMA_THREADS=2 ema/venv/bin/python ema/render.py --feed night-news/feed.json --out night-news/wav --seed 18 --speed .96 > voice.log
+          wait "$rhpid"
+          wait "$renpid"
+          source renderenv/bin/activate
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from PIL import Image
+          p=Path('night-news')
+          for a in json.loads((p/'feed.json').read_text())['photos'].values():
+           with Image.open(p/'media'/a['file']) as im:
+            assert min(im.size)>=240
+            im.verify()
+          PY
+          OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python night-news/render_ara.py
+          final=night-news/mary-dugan-review-376s.mp4
+          source=night-news/mary-dugan-review-original.mp4
+          python3 - "$source" "$final" <<'PY'
+          import subprocess, json,sys
+          a,b=sys.argv[1:]
+          p=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_format','-of','json',a]))
+          duration=float(p['format']['duration']); target=376.0; ratio=duration/target
+          assert .82 < ratio < 1.18, (duration,ratio)
+          subprocess.run(['ffmpeg','-v','error','-nostdin','-y','-threads','2','-i',a,'-vf',f'setpts=PTS/{ratio},fps=30,tpad=stop_mode=clone:stop_duration=1','-af',f'atempo={ratio},apad=pad_dur=1','-map','0:v','-map','0:a','-c:v','libx264','-preset','fast','-crf','24','-pix_fmt','yuv420p','-g','60','-c:a','aac','-ar','48000','-ac','2','-b:a','128k','-t','376','-movflags','+faststart',b],check=True)
+          print('Original spoken seconds:',duration,'retiming ratio',ratio)
+          PY
+          ffmpeg -nostdin -v error -xerror -threads 2 -i "$final" -map 0:v -map 0:a -f null -
+          ffprobe -v error -show_streams -show_format -of json "$final" > "$root/probe.json"
+          ffmpeg -nostdin -v info -i "$final" -map 0:a -af volumedetect -f null - 2> "$root/audio-levels.log"
+          python3 - "$final" "$root" <<'PY'
+          import pathlib, hashlib, sys, json, re, math
+          p=pathlib.Path(sys.argv[1]); q=pathlib.Path(sys.argv[2]); d=json.loads((q/'probe.json').read_text())
+          v,a=d['streams']
+          assert v['codec_name']=='h264' and v['width']==1280 and v['height']==720 and v['avg_frame_rate']=='30/1'
+          assert a['codec_name']=='aac' and a['sample_rate']=='48000' and a['channels']==2
+          dur=float(d['format']['duration']); assert 375.95<dur<376.1; assert p.stat().st_size<95000000
+          h=hashlib.sha256(p.read_bytes()).hexdigest(); assert abs(float(v['duration'])-float(a['duration']))<0.1
+          voices=[json.loads(x) for x in pathlib.Path('voice.log').read_text().splitlines()]
+          fd=json.loads(pathlib.Path('night-news/feed.json').read_text()); assert len(voices)==len(fd['headlines'])
+          assert int(v['nb_frames'])==11280
+          levels=(q/'audio-levels.log').read_text(); summary={k:float(re.search(k+r': (-?[0-9.]+) dB',levels).group(1)) for k in ['mean_volume','max_volume']}
+          assert summary['mean_volume']>-35 and summary['max_volume']<=0
+          count=len(json.loads(pathlib.Path('night-news/media-rights.json').read_text())); assert count==len(fd['photos']) and count>=4
+          meta={'id':'mary-dugan-review-20261231','title':'Sinema Kulübü | Mary Dugan Davası değerlendirmesi ve yıl sonu kapanışı','researchCutoff':fd['researchCutoff'],'actualDuration':dur,'durationSeconds':round(dur,3),'frames':int(v['nb_frames']),'bytes':p.stat().st_size,'sha256':h,'fullDecodePassed':True,'format':'1280x720 H264 30fps AAC 48k stereo 128k','levels':summary,'voiceParagraphs':len(voices),'photoCount':count}
+          (q/'qa.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2)); (q/'manifest.sha256').write_text(h+'  programme.mp4\n')
+          print('CINEMA_REVIEW_QA_PASS', json.dumps(meta,ensure_ascii=False))
+          PY
+          cp "$final" "$root/programme.mp4"
+          cp night-news/media-rights.json "$root/"
+          (cd "$root"; sha256sum -c manifest.sha256)
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add staging/mary-dugan-review-20261231/
+          git commit -m 'Verified Mary Dugan original commentary and year-end ending 376 seconds'
+          git push origin HEAD:refs/heads/staging/mary-dugan-review-20261231

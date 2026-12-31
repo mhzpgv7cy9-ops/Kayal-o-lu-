@@ -1,0 +1,223 @@
+{
+  "state": "FINAL_RESEARCH_VERIFIED",
+  "date": "2026-12-31",
+  "slot": "23:53",
+  "researchCutoff": "2026-12-31T15:52:00+03:00",
+  "headlines": [
+    {
+      "name": "01-open",
+      "display_title": "BİR FİLMİN ARDINDAN",
+      "subtitle": "Mary Dugan Davası • Sinema Kulübü",
+      "category": "SİNEMA KULÜBÜ",
+      "rows": [
+        "1929 • Mahkeme draması",
+        "Yönetmen: Bayard Veiller",
+        "Başrolde Norma Shearer",
+        "Yılın son sinema değerlendirmesi"
+      ],
+      "stat": [
+        "1929",
+        "SİNEMA",
+        "Bir filmin ardından"
+      ],
+      "photos": [
+        "reel"
+      ],
+      "source": "Kayalıoğluspor TV • Özgün sinema değerlendirmesi",
+      "narration": "Sevgili izleyiciler, Kayalıoğluspor Televizyonu'nda yılın son film gösterimini tamamladık. Bir mahkeme salonunda geçen Mary Dugan Davası, yaklaşık bir asır önce çekilmiş olmasına rağmen bizi bugün de tanıdık bir soruyla baş başa bırakıyor. Bir insan hakkında hüküm vermeden önce, onun anlattıklarını gerçekten dinliyor muyuz? Sinema kulübümüzün bu kısa bölümünde filmin yapısını, sesli sinemaya geçişteki yerini, oyuncularının kurduğu gerilimi ve seyircisine bıraktığı düşünceleri konuşacağız. Bu bölümde filmden sahneleri yeniden göstermeyeceğiz. Dönemin sinema araçlarından izinli müze ve arşiv fotoğrafları eşliğinde, az önce izlediğimiz yapımı kendi bakışımızla değerlendireceğiz."
+    },
+    {
+      "name": "02-history",
+      "display_title": "SESSİZDEN SESLİYE GEÇİŞ",
+      "subtitle": "1927 tiyatro oyunu • 1929 film uyarlaması",
+      "category": "SİNEMA KULÜBÜ",
+      "rows": [
+        "Broadway oyunu: 19 Eylül 1927",
+        "Film: Metro-Goldwyn-Mayer, 1929",
+        "Yönetmen ve oyun yazarı: Bayard Veiller",
+        "Oyuncular: Norma Shearer ve Lewis Stone"
+      ],
+      "stat": [
+        "1927",
+        "TİYATRO",
+        "1929 • Sinema"
+      ],
+      "photos": [
+        "filmo",
+        "pathe"
+      ],
+      "source": "Kayalıoğluspor TV • Özgün sinema değerlendirmesi",
+      "narration": "Mary Dugan Davası, Bayard Veiller'in bin dokuz yüz yirmi yedide Broadway'de sahnelenen tiyatro oyununa dayanıyor. İki yıl sonra aynı yazarın yönetmenliğinde sinemaya uyarlandı. Norma Shearer başrolde, Lewis Stone da oyuncu kadrosunda yer alıyor. Amerikan Film Enstitüsü'nün sinema kataloğuna göre yapım, Metro Goldwyn Mayer stüdyosunun tamamen konuşmalı ilk dramatik filmi olması bakımından önemli bir yerde duruyor. Sinema için ses, henüz alışılmış bir araç değilken bu türden bir hikâyenin seçilmesi ilginç. Çünkü mahkeme anlatısında olayların önemli bir kısmı sözcükler yoluyla açığa çıkar. Tanıklık, itiraz ve savunma gibi unsurlar, artık seyircinin doğrudan duyabileceği dramatik araçlar hâline gelmişti. Ekranımızdaki eski kamera ve projeksiyon örnekleri de sinemanın o yıllarda nasıl değişen bir teknoloji dünyasının içinde geliştiğini gösteriyor."
+    },
+    {
+      "name": "03-court",
+      "display_title": "MAHKEME SALONU BİR SAHNEYE DÖNÜŞÜYOR",
+      "subtitle": "Mekân, söz ve gerilim",
+      "category": "SİNEMA KULÜBÜ",
+      "rows": [
+        "Bir dava çevresinde kurulan anlatı",
+        "Tanık kürsüsü, avukat ve hâkim",
+        "Diyalog ritmi ve bekleyiş",
+        "Seyircinin belleğinde biriken ipuçları"
+      ],
+      "stat": [
+        "SÖZ",
+        "GERİLİM",
+        "Dinlemek ve düşünmek"
+      ],
+      "photos": [
+        "projector"
+      ],
+      "source": "Kayalıoğluspor TV • Özgün sinema değerlendirmesi",
+      "narration": "Filmin en dikkat çekici anlatım tercihlerinden biri, hareketin büyük ölçüde aynı mekânın etrafında kurulması. Mahkeme salonunda bazen bir tanığın yüzü, bazen bir avukatın sorusu, bazen de bir sözün ardından gelen bekleyiş, dış mekânlarda geçen hızlı bir sahneden daha belirleyici olabiliyor. Bu yüzden izlerken yalnızca kimin ne söylediğine değil, hangi sırada konuştuğuna da dikkat etmek gerekiyor. Bir cümle öncekini tamamlayabilir veya onu yeniden düşünmemize neden olabilir. Tiyatrodan gelen yapı içinde oyuncuların bedenlerini nasıl tuttukları ve bakışlarını nereye yönelttikleri de anlam kazanıyor. Kamera bu sahne düzenini yalnızca kaydetmekle kalmıyor; bakışımızı farklı kişilere taşıyarak bizi olayın içine çekiyor. Günümüz filmlerinde hız, kurgu ve müzik çoğu zaman gerilimi besler. Bu filmde ise bir sorunun cevabını beklemek bile yeterli. Hikâyeyi ayakta tutan şey büyük bir hareket gösterisi değil, anlatılanların birbirleriyle ilişkisi."
+    },
+    {
+      "name": "04-character",
+      "display_title": "MARY'YE NASIL BAKIYORUZ?",
+      "subtitle": "Karakter, ön yargı ve savunma",
+      "category": "SİNEMA KULÜBÜ",
+      "rows": [
+        "Mary Dugan: filmin merkezindeki kişi",
+        "Savunma hakkı ve kişisel geçmiş",
+        "Norma Shearer'ın oyunculuğu",
+        "Seyircinin değişen bakışı"
+      ],
+      "stat": [
+        "BİR",
+        "İNSAN",
+        "Bir dosyadan daha fazlası"
+      ],
+      "photos": [
+        "reel"
+      ],
+      "source": "Kayalıoğluspor TV • Özgün sinema değerlendirmesi",
+      "narration": "Norma Shearer'ın canlandırdığı Mary, hikâyenin merkezi olsa da salonun içindeki herkesin ona bakışı aynı değil. Mahkemede yalnızca bir suçlama değil, bir insanın geçmişi de ortaya dökülüyor. Bu durum, filmi izleyen bizler açısından ayrı bir sınav yaratıyor. Gerçekten bir delile mi bakıyoruz, yoksa bir kişinin toplumsal konumuyla ilgili kendi düşüncelerimizi mi onun üzerine yansıtıyoruz? Mary'nin kardeşinin savunmaya katılması bu duygusal katmanı güçlendiriyor. Kardeşlik bağının davaya taşıdığı kişisel anlam, hukukî sorularla yan yana geliyor. Film bir belgesel ya da günümüz hukuk düzeni için kaynak değil; dramatik bir kurgu. Ancak adil bir yargı fikriyle ilgili taşıdığı soru değerli. Bir kişiyi dinlerken acele hüküm vermemek, iddiayı kanıtla karıştırmamak, birini sadece geçmişi üzerinden değerlendirmemek, sinemanın bu eski örneğinden bugüne taşıyabileceğimiz düşünceler arasında."
+    },
+    {
+      "name": "04a-dialogue",
+      "display_title": "SESİN OYUNCULUĞA KATTIĞI YENİ BOYUT",
+      "subtitle": "Söz kadar duraksama da önemlidir",
+      "category": "SİNEMA KULÜBÜ",
+      "rows": [
+        "Sesli sinemanın ilk dönemleri",
+        "Tonlama ve soru-cevap düzeni",
+        "Kamera, bakış ve yüz ifadesi",
+        "Tiyatrodan perdeye anlatım"
+      ],
+      "stat": [
+        "SES",
+        "ANLAM",
+        "Bir cümlenin ötesi"
+      ],
+      "photos": [
+        "pathe",
+        "reel"
+      ],
+      "source": "Kayalıoğluspor TV • Özgün sinema değerlendirmesi",
+      "narration": "Sesli sinemaya geçiş, yalnızca oyuncuların izleyiciye duyulmasını sağlamakla kalmadı, onların çalışma yöntemlerini de değiştirdi. Sessiz sinema geleneğinde bir duyguyu bakışla, yüz ifadesiyle ve bedenin hareketiyle anlatma becerisi çok önemliydi. Yeni anlatım biçiminde sesin tonu, konuşmanın hızı ve küçük duraksamalar da bu araçların yanına eklendi. Duruşma sahnelerinde bir sorunun nasıl sorulduğu, kimi zaman cevabın nasıl verildiği kadar etkili. Kendimize şu soruyu sorabiliriz: aynı cümle farklı bir tonla söylenseydi, o kişiye yine aynı gözle bakar mıydık? Film oyuncuların seslerini ve tepkilerini birbiriyle ilişkilendirerek bizi bu farkı düşünmeye davet ediyor. Bu, sonradan çok daha gelişmiş örneklerine rastlayacağımız mahkeme filmlerinin temel dramatik olanaklarından biri. Tek bir konuşma bile seyircinin bütün hikâyeye yaklaşımını değiştirebiliyor."
+    },
+    {
+      "name": "04b-spectator",
+      "display_title": "SEYİRCİNİN YERİ: DİNLEMEK, KARŞILAŞTIRMAK",
+      "subtitle": "Bir dava hikâyesinde izleyici ne yapar?",
+      "category": "SİNEMA KULÜBÜ",
+      "rows": [
+        "Tanıklıklar anlatının yönünü değiştirir",
+        "Bir iddia tek başına hüküm değildir",
+        "Seyirci ayrıntıları ilişkilendirir",
+        "Arşiv sinemasını yeni gözle izlemek"
+      ],
+      "stat": [
+        "İZLE",
+        "DÜŞÜN",
+        "Sonra değerlendir"
+      ],
+      "photos": [
+        "projector"
+      ],
+      "source": "Kayalıoğluspor TV • Özgün sinema değerlendirmesi",
+      "narration": "Mahkeme filmlerinde seyircinin ilginç bir konumu vardır. Ekrandaki karakterlerden biri gibi doğrudan dava salonuna katılmayız. Buna rağmen anlatı ilerledikçe kendi içimizde ihtimalleri tartar, yeni bilgilerle önceki düşüncelerimizi karşılaştırırız. Mary Dugan Davası da bu katılım biçiminden güç alıyor. Özellikle bir olayın anlatımının değişmesi, o ana kadarki kanaatimizi sorgulatabiliyor. Bu bakımdan eski sinemanın seyirciyle kurduğu ilişki günümüzde de canlı. Bir sonraki kez bir mahkeme draması izlediğimizde yalnızca sonucun ne olacağını düşünmeyelim. Hikâyenin bizi hangi kişiyle yakınlaştırdığını, hangi cümleye daha fazla önem vermemizi sağladığını, hangi bilgiyi ne zaman öğrendiğimizi de takip edelim. Bu gözle bakmak, daha önce izlediğimiz bir filmi bile farklı biçimde anlamamıza yardımcı olabilir."
+    },
+    {
+      "name": "05-cinema",
+      "display_title": "BİR ASIRLIK FİLM BİZE NE ÖĞRETİYOR?",
+      "subtitle": "Sinemanın değişen dili",
+      "category": "SİNEMA KULÜBÜ",
+      "rows": [
+        "Sözlü anlatımın sinemadaki gücü",
+        "Dönem oyunculuğunun kendine özgü yapısı",
+        "Yeni teknolojilerle değişen seyir deneyimi",
+        "Özgün eser ve sinema tarihi"
+      ],
+      "stat": [
+        "1929",
+        "BUGÜNE",
+        "Yaklaşık bir asır"
+      ],
+      "photos": [
+        "filmo",
+        "projector"
+      ],
+      "source": "Kayalıoğluspor TV • Özgün sinema değerlendirmesi",
+      "narration": "Bugün sinema izleme alışkanlıklarımız çok farklı. Bir filmin temposunu, görüntülerin ne kadar hızlı değiştiği üzerinden bile değerlendirebiliyoruz. Yirmili yılların sonunda çekilen konuşmalı filmlere böyle ölçülerle bakınca bazı bölümler ağır gelebilir. Oysa dönemin koşullarını hatırladığımızda, sahneye ve diyaloğa verilen önemin başka bir anlamı var. Sinema, tiyatrodan öğrendiği anlatım gücünü yeni ses teknolojisiyle bir araya getirmeye çalışıyordu. Bu yüzden eski filmleri izlerken en yararlı yaklaşım, onları yalnızca bugünkü tekniklerle kıyaslamak değil, kendilerinden önceki ve sonraki sinema diliyle birlikte düşünmek. Mary Dugan Davası'nın tarihsel değeri de burada yatıyor. Bir dönemin oyunculuk anlayışını, öykü kurma biçimini ve izleyiciyle ilişkisini görmemize imkân veriyor. Film bitse bile düşündürdükleri devam edebiliyor. Bazen izlediğimiz yapımın güzelliği kusursuz teknik gösteride değil, önümüze koyduğu sorularda saklı."
+    },
+    {
+      "name": "99-close",
+      "display_title": "YILIN SON SİNEMA KULÜBÜ",
+      "subtitle": "31 Aralık 2026 • Yeni yıla doğru",
+      "category": "SİNEMA KULÜBÜ",
+      "rows": [
+        "Kayalıoğluspor TV",
+        "Spor, kültür, sanat ve mahalle yaşamı",
+        "Sağlık, huzur ve dayanışma",
+        "2027'ye merhaba"
+      ],
+      "stat": [
+        "2027",
+        "YENİ YIL",
+        "Birlikte, omuz omuza"
+      ],
+      "photos": [],
+      "source": "Kayalıoğluspor TV • Özgün sinema değerlendirmesi",
+      "narration": "Yılın son saatlerinde sizlerle birlikte eski sinemanın kapısını araladık. Bugün aynı zamanda sporun, emeğin ve mahalle dayanışmasının önemini tekrar hatırladığımız bir gündü. Hayatını kaybeden iki genç futbolcumuzun ailelerine bir kez daha sabır diliyoruz. Yeni yıla girerken dileğimiz, hepimizin sağlıkla ve huzurla yaşayabilmesi, sevdiklerimizle daha çok zaman geçirebilmesi ve sporun bizi bir araya getirmeye devam etmesi. Kayalıoğluspor Televizyonu'nda kültürü, sanatı ve sporun farklı renklerini buluşturma çabası yeni yılda da sürecek. Ben Münevver Şimşek. Yılın son filmine eşlik ettiğiniz için teşekkür ederim. Yeni yılınız kutlu olsun."
+    }
+  ],
+  "photos": {
+    "filmo": {
+      "file": "filmo.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Filmo75Camera.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Filmo75Camera.jpg",
+      "label": "FILMO 75 • 1928'DE ÜRETİME GİREN 16 MM KAMERA",
+      "credit": "John Kratz • Fotoğraf 2008 • CC BY-SA 2.0",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "note": "Dönemin kamera teknolojisi örneği; Mary Dugan filminin çekim kamerası değildir."
+    },
+    "pathe": {
+      "file": "pathe.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/9/98/Pathe_Projector_Ouarzazate.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pathe_Projector_Ouarzazate.jpg",
+      "label": "PATHÉ BABY • 1920'LERİN SESSİZ FİLM PROJEKTÖRÜ",
+      "credit": "Bjørn Christian Tørrissen • Fotoğraf 2011 • CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "note": "Ouarzazate Sinema Müzesi; döneme ait cihaz, filmden kare değildir."
+    },
+    "reel": {
+      "file": "film-reel.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Movie-918655_1920.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Movie-918655_1920.jpg",
+      "label": "SİNEMA FİLMİ VE MAKARALAR • 2015",
+      "credit": "Free-Photos / 9089 images • CC0",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Sinema teknolojisi görseli; özgün film kopyası değildir."
+    },
+    "projector": {
+      "file": "projector.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Proiettore_cinematografico_elettrico%2C_per_pellicole_35mm_-_Museo_scienza_tecnologia_Milano_14619.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Proiettore_cinematografico_elettrico,_per_pellicole_35mm_-_Museo_scienza_tecnologia_Milano_14619.jpg",
+      "label": "35 MM ELEKTRİKLİ SİNEMA PROJEKTÖRÜ • 1920",
+      "credit": "Museoscienza.org • Milano Bilim ve Teknoloji Müzesi • CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Koleksiyon fotoğrafı; Mary Dugan filminin gösterim cihazı değildir."
+    }
+  }
+}
