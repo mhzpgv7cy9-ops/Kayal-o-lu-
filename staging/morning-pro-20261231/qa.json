@@ -1,0 +1,15 @@
+{
+  "id": "morning-pro-20261231",
+  "title": "Günaydın Özmacırlar | Profesyonel futbol: yıl sonu tablosu ve ocak takvimi",
+  "actualDuration": 605.821029,
+  "durationSeconds": 605.821,
+  "frames": 18174,
+  "bytes": 31746204,
+  "sha256": "31607b46dacc992b526541caa87abf6994430181d8804c062e31ee807645f55d",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "levels": {
+    "mean_volume": -21.9,
+    "max_volume": -4.6
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "programme": "Günaydın Özmacırlar | Profesyonel futbol: yıl sonu tablosu ve ocak takvimi",
+  "date": "2026-12-31",
+  "intendedSlot": "08.00–10.00 TSİ",
+  "asOf": "2026-12-31 04.37 TSİ",
+  "kind": "Özgün Türkçe iki sunucu sohbeti, tarihli futbol dosyası",
+  "originalScript": "24 özgün karşılıklı konuşma; güncel resmî puan tabloları, Ocak fikstür ve profesyonel transfer dönemi. Kesinleşmiş geçmiş sonuç ile planlanan maçlar ayrıdır. İddia, kulis haberi, transfer söylentisi, Manisa amatör veya İngiltere/İskoçya/Portekiz gece maç tekrarı yoktur. Maçların sonucunu önceden söylemez. Takım ve oyun profili değerlendirmeleri yalnızca puan ve gol toplamlarıyla sınırlıdır.",
+  "visuals": "Daha önce onaylanan özgün kurgusal Selin Kaya ve Ozan Ege sunucu yüzleri ve stüdyosu, ait oldukları Kayalıoğluspor TV stüdyo logosu, 7 özgün bilgi grafiği. TFF verileri bilgi kaynağı; kurum sayfa tasarımı, fotoğrafı, video yayını veya üçüncü taraf logosu çoğaltılmadı. Veri kartları yeniden çizilmiştir.",
+  "audio": "EMA Lightning Apache-2.0 yerel model ve önceki onaylı iki ayrı tını. Yapay zekâ sunucuları ibaresi ekranda. Gerçek insan kimliği veya sesi taklit edilmez; aynı sentez motorunun iki kurgusal ses rengi kullanılır. Rhubarb v1.14.0 phonetic viseme animation, MIT. Müzik yok; yalnızca özgün sözlü anlatım.",
+  "sources": [
+    {
+      "url": "https://www.tff.org/?pageID=198",
+      "use": "Süper Lig 2026–27 16 maçlık puan tablosu, 17. hafta 15–18 Ocak 2027 programı; turn 1–10."
+    },
+    {
+      "url": "https://www.tff.org/Default.aspx?pageId=142",
+      "use": "Trendyol 1. Lig 19 maçlık tablo; 20. hafta 8–11 Ocak karşılaşmaları; tur 11–16."
+    },
+    {
+      "url": "https://www.tff.org/Resources/TFF/Documents/STATULER/2026-2027/2026-2027-sezonu-tff-1-lig-musabakalari-statusu.pdf",
+      "use": "1. Lig ilk iki doğrudan yükselir, 3–7 play-off; 3. doğrudan final, 4–7 ve 5–6 ilk tur; tur 13–14."
+    },
+    {
+      "url": "https://www.tff.org/default.aspx?ftxtID=50517&pageID=687",
+      "use": "Profesyonel lig sezon planlaması, ikinci bölüm başlangıcı, normal sezon bitiş tarihleri; tur 10, 15, 23."
+    },
+    {
+      "url": "https://www.tff.org/default.aspx?ftxtID=51082&pageID=267",
+      "date": "2026-08-05",
+      "use": "2026–27 Türkiye Kupası yarı final dışındaki turlar tek maç eleme, tur 17."
+    },
+    {
+      "url": "https://www.tff.org/default.aspx?ftxtID=52252&pageID=267",
+      "date": "2026-12-25",
+      "use": "Türkiye Kupası Son 16 kura tarihi; tur 17."
+    },
+    {
+      "url": "https://www.tff.org/default.aspx?ftxtID=52272&pageID=267",
+      "date": "2026-12-28",
+      "use": "Son 16 programı 12, 13, 14 Ocak ilanı; tur 17–20."
+    },
+    {
+      "url": "https://www.tff.org/default.aspx?pageID=598",
+      "use": "Sekiz eşleşme, kesin program saatleri; tur 18–20."
+    },
+    {
+      "url": "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
+      "date": "2026-05-21",
+      "use": "Profesyonel ikinci transfer ve tescil dönemi 1 Ocak 2027–5 Şubat 2027; tur 21–23."
+    }
+  ],
+  "renderAssets": {
+    "hostRigSha256": "2a0534a7b1627d399fa09f6fd94740770dc97c4924b00f7b89e7efae0241a6d9",
+    "userApprovedHostPackage": "libfile_52b96c1a25c88191b95bc207c183261c",
+    "clubMarkSha256": "707ac8b5148bf006a84ef2f35215036cf790194154a39c841e466c9e5edbd0d8",
+    "modelRepository": "https://huggingface.co/canberkkkkkk/ema-lightning",
+    "rhubarb": "https://github.com/DanielSWolf/rhubarb-lip-sync/releases/tag/v1.14.0"
+  },
+  "media": {
+    "super-top": {
+      "path": "media/super-top.jpg",
+      "label": "31 Aralık 2026 | Resmî veri",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Puan cetveli; sıralama sezon sonu sonucu değildir.",
+      "source": "https://www.tff.org/?pageID=198",
+      "sha256": "999354b11be4a270d536e43baeeab56bdc29620631e60402687c35de508a8ecc"
+    },
+    "super-bottom": {
+      "path": "media/super-bottom.jpg",
+      "label": "31 Aralık 2026 | Resmî veri",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Mevcut tablo; düşme veya kalma kesinleşmiş değildir.",
+      "source": "https://www.tff.org/?pageID=198",
+      "sha256": "d3ca0b72860b4fe1b1baf09f0f2736f2baa876a55280b210d39bb8b7a2adf7b0"
+    },
+    "super-fixtures": {
+      "path": "media/super-fixtures.jpg",
+      "label": "31 Aralık 2026 | Resmî veri",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Program ilan edilmiştir; maçlar henüz oynanmadı.",
+      "source": "https://www.tff.org/?pageID=198",
+      "sha256": "656b548b370d6bd2ff817e5ba1773f57657d4ab792927fc42d51dcd2fd5bdf7a"
+    },
+    "first-top": {
+      "path": "media/first-top.jpg",
+      "label": "31 Aralık 2026 | Resmî veri",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "İlk 2 doğrudan yükselir; 3–7. sıralar play-off kapsamındadır.",
+      "source": "https://www.tff.org/Default.aspx?pageId=142",
+      "sha256": "f0365f8ffd8f2cb1d565966e93e7f490b1937878747450fdd9563d367e43e10c"
+    },
+    "first-fixtures": {
+      "path": "media/first-fixtures.jpg",
+      "label": "31 Aralık 2026 | Resmî veri",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Resmî fikstür; karşılaşmalar henüz oynanmadı.",
+      "source": "https://www.tff.org/Default.aspx?pageId=142",
+      "sha256": "f3a94ba1e35b3e949a57d132e0507d9d07e032d7d5fdeb8d4ef879adc87ceb0e"
+    },
+    "cup-fixtures": {
+      "path": "media/cup-fixtures.jpg",
+      "label": "31 Aralık 2026 | Resmî veri",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "TFF programı 28 Aralık 2026 tarihinde açıklandı.",
+      "source": "https://www.tff.org/default.aspx?pageID=598",
+      "sha256": "5a90a98747575bda2fe9d9bf0991da6313e7216596cf77a72168e6c9cf2db599"
+    },
+    "transfer": {
+      "path": "media/transfer.jpg",
+      "label": "31 Aralık 2026 | Resmî veri",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Son resmî takvim; değişiklikler federasyon duyurularından izlenmeli.",
+      "source": "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
+      "sha256": "dde3474329cce3f4f5eae364968fa5f051c519c02e0fb30c2859403d23b6838b"
+    }
+  }
+}

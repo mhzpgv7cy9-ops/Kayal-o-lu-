@@ -1,0 +1,65 @@
+{
+  "super-top": {
+    "path": "media/super-top.jpg",
+    "label": "31 Aralık 2026 | Resmî veri",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün bilgi grafiği",
+    "note": "Puan cetveli; sıralama sezon sonu sonucu değildir.",
+    "source": "https://www.tff.org/?pageID=198",
+    "sha256": "999354b11be4a270d536e43baeeab56bdc29620631e60402687c35de508a8ecc"
+  },
+  "super-bottom": {
+    "path": "media/super-bottom.jpg",
+    "label": "31 Aralık 2026 | Resmî veri",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün bilgi grafiği",
+    "note": "Mevcut tablo; düşme veya kalma kesinleşmiş değildir.",
+    "source": "https://www.tff.org/?pageID=198",
+    "sha256": "d3ca0b72860b4fe1b1baf09f0f2736f2baa876a55280b210d39bb8b7a2adf7b0"
+  },
+  "super-fixtures": {
+    "path": "media/super-fixtures.jpg",
+    "label": "31 Aralık 2026 | Resmî veri",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün bilgi grafiği",
+    "note": "Program ilan edilmiştir; maçlar henüz oynanmadı.",
+    "source": "https://www.tff.org/?pageID=198",
+    "sha256": "656b548b370d6bd2ff817e5ba1773f57657d4ab792927fc42d51dcd2fd5bdf7a"
+  },
+  "first-top": {
+    "path": "media/first-top.jpg",
+    "label": "31 Aralık 2026 | Resmî veri",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün bilgi grafiği",
+    "note": "İlk 2 doğrudan yükselir; 3–7. sıralar play-off kapsamındadır.",
+    "source": "https://www.tff.org/Default.aspx?pageId=142",
+    "sha256": "f0365f8ffd8f2cb1d565966e93e7f490b1937878747450fdd9563d367e43e10c"
+  },
+  "first-fixtures": {
+    "path": "media/first-fixtures.jpg",
+    "label": "31 Aralık 2026 | Resmî veri",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün bilgi grafiği",
+    "note": "Resmî fikstür; karşılaşmalar henüz oynanmadı.",
+    "source": "https://www.tff.org/Default.aspx?pageId=142",
+    "sha256": "f3a94ba1e35b3e949a57d132e0507d9d07e032d7d5fdeb8d4ef879adc87ceb0e"
+  },
+  "cup-fixtures": {
+    "path": "media/cup-fixtures.jpg",
+    "label": "31 Aralık 2026 | Resmî veri",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün bilgi grafiği",
+    "note": "TFF programı 28 Aralık 2026 tarihinde açıklandı.",
+    "source": "https://www.tff.org/default.aspx?pageID=598",
+    "sha256": "5a90a98747575bda2fe9d9bf0991da6313e7216596cf77a72168e6c9cf2db599"
+  },
+  "transfer": {
+    "path": "media/transfer.jpg",
+    "label": "31 Aralık 2026 | Resmî veri",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün bilgi grafiği",
+    "note": "Son resmî takvim; değişiklikler federasyon duyurularından izlenmeli.",
+    "source": "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
+    "sha256": "dde3474329cce3f4f5eae364968fa5f051c519c02e0fb30c2859403d23b6838b"
+  }
+}
