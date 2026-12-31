@@ -19,7 +19,7 @@ jobs:
           ref: staging/europe-leagues-20261231
           fetch-depth: 1
           sparse-checkout: staging/europe-leagues-20261231
-      - name: Render and individually verify four original episodes
+      - name: Render remaining original episodes; Part 1 already verified
         shell: bash
         run: |
           set -euo pipefail
@@ -54,7 +54,7 @@ jobs:
           cd "$GITHUB_WORKSPACE"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          for i in 1 2 3 4 5; do
+          for i in 2 3 4 5; do
             cd "$work"
             rm -rf local/voices local/adjusted local/cues local/clips part-photos
             rm -f local/europe.mp4
