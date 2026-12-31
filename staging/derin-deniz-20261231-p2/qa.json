@@ -1,0 +1,19 @@
+{
+  "title": "Derin Deniz | Tepeler ve üç bin metrenin altı",
+  "part": 2,
+  "file": "derin-deniz-p2.mp4",
+  "durationSeconds": 480.0,
+  "sizeBytes": 35633969,
+  "sha256": "0f34fee1c9cb8caa01d49d899fdad6206decba5dce9a8c553b6bdcc325de7f47",
+  "format": "H264 1280x720 30fps AAC 48k stereo",
+  "fullDecodePassed": true,
+  "frames": 14400,
+  "loudness": {
+    "integratedLUFS": -16.4,
+    "truePeakDBTP": -1.5
+  },
+  "sourceAudioUsed": false,
+  "voiceSeconds": 406.72,
+  "visualSourceSeconds": 480,
+  "sourceCount": 2
+}
