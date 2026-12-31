@@ -29,31 +29,32 @@ def observation(d):
  if not o['fresh']:return 'Güncel ölçüm yok.'
  t=datetime.datetime.fromisoformat(o['timeTSI']);s='Son ölçüm '+timed(t)+', '+number(o['temperature'])+' derece'
  if t.date()!=today:s='Son ölçüm '+dated(t)+', '+timed(t)+', '+number(o['temperature'])+' derece'
+ if o.get('humidityPct') is not None:s+=', nem yüzde '+number(o['humidityPct'])
  return s+'.'
 def forecast_line(label,x):return label+' için günlük tahmin '+climatic(x)+'.'
 def district_name(d):return d['district']
 edition='On altı bültenimizin' if slot=='16:00' else 'On dokuz ana haberimizin' if slot=='19:00' else 'Ön izleme'
-intro=edition+' sonunda Manisa ve ilçelerinin hava durumuna bakalım. Meteoroloji Genel Müdürlüğü verilerini '+dated(r)+', '+timed(r)+' itibarıyla kontrol ettik. Üç günlük tahmin ve istasyonun son ölçümü ekranda ayrı. Sıcaklık aralıkları günlük en düşük ve en yüksek değerlerdir.'
+intro=edition+' sonunda Manisa ve ilçelerinin hava durumuna bakalım. Meteoroloji Genel Müdürlüğü verilerini '+dated(r)+', '+timed(r)+' itibarıyla kontrol ettik. Bir, iki ve üç Ocak için üç günlük tahmin ve istasyonun son ölçümü ekranda ayrı. Sıcaklık aralıkları günlük en düşük ve en yüksek değerlerdir.'
 feed=[{'name':'00-opening','type':'open','narration':intro}]
 for i,d in enumerate(f['districts'],1):
  a,b,c=d['forecast'];prefix=district_name(d)+'. '
  if slot=='19:00':
-  n=prefix+'Yarın '+climatic(b)+'. '+week[datetime.date.fromisoformat(c['date']).weekday()]+' günü '+climatic(c)+'. '+observation(d)
+  n=prefix+'Yarın '+climatic(a)+'. Cumartesi '+climatic(b)+'. Pazar '+climatic(c)+'. '+observation(d)
  else:
   n=prefix+'Bugün '+climatic(a)+'. Yarın '+climatic(b)+'. '+observation(d)
  if d['district']=='Şehzadeler' and f['centralShared']:n+=' Şehzadeler ile Yunusemre ortak Manisa merkez istasyonunu kullanıyor.'
  if d['district']=='Yunusemre' and f['centralShared']: n+=' Manisa merkez verileri Şehzadeler ile ortak.'
  feed.append({'name':f'{i:02}-district','type':'district','district':d['district'],'districtIndex':i,'narration':n})
-valid=[(d['district'],d['forecast'][1]) for d in f['districts'] if d['forecast'][1]['low'] is not None and d['forecast'][1]['high'] is not None]
+valid=[(d['district'],d['forecast'][0 if slot=='19:00' else 1]) for d in f['districts'] if d['forecast'][0 if slot=='19:00' else 1]['low'] is not None and d['forecast'][0 if slot=='19:00' else 1]['high'] is not None]
 summary={'validTomorrow':len(valid),'districtCount':17}
 end='Manisa genelinde tahminler ilçelere göre değişiklik gösterebilir. '
 if valid:
  low=min(x['low'] for _,x in valid);high=max(x['high'] for _,x in valid);ld=[n for n,x in valid if x['low']==low];hd=[n for n,x in valid if x['high']==high]
  summary.update({'minTomorrow':low,'maxTomorrow':high,'lowDistricts':ld,'highDistricts':hd})
- end+=dated(datetime.date.fromisoformat(f['districts'][0]['forecast'][1]['date']))+' için veri bulunan ilçeler arasında en düşük sıcaklık '+number(low)+', tahmin edilen en yüksek sıcaklık '+number(high)+' derece. '
+ end+=dated(datetime.date.fromisoformat(f['districts'][0]['forecast'][0 if slot=='19:00' else 1]['date']))+' için veri bulunan ilçeler arasında en düşük sıcaklık '+number(low)+', tahmin edilen en yüksek sıcaklık '+number(high)+' derece. '
 raincodes={'Y','HY','SY','GSY','KGSY','KSY','MSY','KKY'}
-rain=[d['district'] for d in f['districts'] if d['forecast'][1]['code'] in raincodes];summary['rainTomorrowCount']=len(rain);summary['rainTomorrowDistricts']=rain
-cond_count=sum(bool(d['forecast'][1]['condition']) for d in f['districts']);summary['conditionCount']=cond_count
+rain=[d['district'] for d in f['districts'] if d['forecast'][0 if slot=='19:00' else 1]['code'] in raincodes];summary['rainTomorrowCount']=len(rain);summary['rainTomorrowDistricts']=rain
+cond_count=sum(bool(d['forecast'][0 if slot=='19:00' else 1]['condition']) for d in f['districts']);summary['conditionCount']=cond_count
 if cond_count:
  end+='Yarın hava olayı tahmini bulunan '+words_int(cond_count)+' ilçenin '+words_int(len(rain))+' tanesinde yağışlı hava öngörülüyor. '
 end+='Bunlar istasyon gözlemlerinden farklı olan günlük tahminlerdir. Gün içinde değişebilecek hava koşulları ve resmi meteorolojik uyarılar için Meteoroloji Genel Müdürlüğünün duyurularını takip edebilirsiniz.'

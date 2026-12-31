@@ -121,8 +121,8 @@ def district_card(item):
  for j,x in enumerate(item['forecast']):
   x0=385+j*282;x1=x0+268;cx=(x0+x1)//2
   rd=roundrect(d,(x0,220,x1,618),CARD,20,outline=(55,87,110),width=2)
-  title=('BUGÜN','YARIN','ERTESİ GÜN')[j]
-  t(d,(cx,245),title,19,True,GOLD if j==1 else MUTED,'mm')
+  title=(('YARIN','CUMARTESİ','PAZAR') if slot=='19:00' else ('BUGÜN','YARIN','ERTESİ GÜN'))[j]
+  t(d,(cx,245),title,19,True,GOLD if j==(0 if slot=='19:00' else 1) else MUTED,'mm')
   t(d,(cx,278),datefmt(x['date']),25,True,TEXT,'mm')
   coords.append((cx,354,x['code']))
   for k,line in enumerate(split_label(x['condition'])):fit(d,(cx,425+25*k),line,250,22,16,True,TEXT)
@@ -140,12 +140,12 @@ def opening():
   row=i//6;col=i%6;x0=50+col*198;y0=262+row*108
   roundrect(d,(x0,y0,x0+187,y0+86),CARD,15)
   fit(d,(x0+93,y0+25),x['district'],170,20,13,True)
-  v=x['forecast'][1];fit(d,(x0+93,y0+61),temperature(v['low'])+' / '+temperature(v['high']),170,23,17,True,GOLD)
+  v=x['forecast'][0 if slot=='19:00' else 1];fit(d,(x0+93,y0+61),temperature(v['low'])+' / '+temperature(v['high']),170,23,17,True,GOLD)
  t(d,(50,605),'Kutulardaki değerler yarının günlük tahmini (en düşük / en yüksek).',18,False,MUTED)
  footer(im,'Veri kontrolü: '+retr.strftime('%d.%m.%Y %H:%M TSİ'));return im,[]
 def closing():
  im=background();header(im,'MANİSA • GENEL GÖRÜNÜM');d=ImageDraw.Draw(im)
- t(d,(50,154),'YARIN  •  '+datefmt(forecast['districts'][0]['forecast'][1]['date']),40,True,TEXT)
+ t(d,(50,154),'YARIN  •  '+datefmt(forecast['districts'][0]['forecast'][0 if slot=='19:00' else 1]['date']),40,True,TEXT)
  boxes=[(50,225,425,554),(451,225,826,554),(852,225,1230,554)]
  for x in boxes:roundrect(d,x,CARD2,22,outline=(55,87,110),width=2)
  title=['EN DÜŞÜK','EN YÜKSEK','YAĞIŞ TAHMİNİ']

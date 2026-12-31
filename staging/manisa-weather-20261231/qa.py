@@ -9,7 +9,7 @@ assert date.isoformat()=='2026-12-31'
 missing=[];fresh=0;valid=0;forecast_count=0
 for d in rows:
  for i,x in enumerate(d['forecast']):
-  assert x['date']==(date+datetime.timedelta(days=i)).isoformat()
+  assert x['date']==(date+datetime.timedelta(days=i+(1 if forecast['edition']['slot']=='19:00' else 0))).isoformat()
   if x['low'] is not None and x['high'] is not None:
    assert x['station'] and x['low']<=x['high']
    j=json.loads((P/f"raw/forecast-{x['station']}.json").read_text());raw=next(y for y in j if str(y['istNo'])==str(x['station']))
