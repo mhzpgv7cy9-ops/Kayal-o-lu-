@@ -1,0 +1,236 @@
+[
+  {
+    "id": "06-01",
+    "scene": 0,
+    "frames": 446,
+    "kind": "photo"
+  },
+  {
+    "id": "06-02",
+    "scene": 0,
+    "frames": 445,
+    "kind": "photo"
+  },
+  {
+    "id": "06-03",
+    "scene": 0,
+    "frames": 445,
+    "kind": "photo"
+  },
+  {
+    "id": "06-04",
+    "scene": 1,
+    "frames": 471,
+    "kind": "photo"
+  },
+  {
+    "id": "06-05",
+    "scene": 1,
+    "frames": 470,
+    "kind": "photo"
+  },
+  {
+    "id": "06-06",
+    "scene": 1,
+    "frames": 470,
+    "kind": "photo"
+  },
+  {
+    "id": "06-10",
+    "scene": 2,
+    "frames": 438,
+    "kind": "photo"
+  },
+  {
+    "id": "06-11",
+    "scene": 2,
+    "frames": 438,
+    "kind": "photo"
+  },
+  {
+    "id": "06-12",
+    "scene": 2,
+    "frames": 438,
+    "kind": "photo"
+  },
+  {
+    "id": "06-07",
+    "scene": 3,
+    "frames": 298,
+    "kind": "video"
+  },
+  {
+    "id": "06-13",
+    "scene": 3,
+    "frames": 510,
+    "kind": "photo"
+  },
+  {
+    "id": "06-14",
+    "scene": 3,
+    "frames": 509,
+    "kind": "photo"
+  },
+  {
+    "id": "06-08",
+    "scene": 4,
+    "frames": 245,
+    "kind": "video"
+  },
+  {
+    "id": "06-01",
+    "scene": 4,
+    "frames": 538,
+    "kind": "photo"
+  },
+  {
+    "id": "06-02",
+    "scene": 4,
+    "frames": 538,
+    "kind": "photo"
+  },
+  {
+    "id": "06-03",
+    "scene": 5,
+    "frames": 470,
+    "kind": "photo"
+  },
+  {
+    "id": "06-04",
+    "scene": 5,
+    "frames": 470,
+    "kind": "photo"
+  },
+  {
+    "id": "06-05",
+    "scene": 5,
+    "frames": 470,
+    "kind": "photo"
+  },
+  {
+    "id": "06-06",
+    "scene": 6,
+    "frames": 448,
+    "kind": "photo"
+  },
+  {
+    "id": "06-10",
+    "scene": 6,
+    "frames": 448,
+    "kind": "photo"
+  },
+  {
+    "id": "06-11",
+    "scene": 6,
+    "frames": 448,
+    "kind": "photo"
+  },
+  {
+    "id": "06-12",
+    "scene": 7,
+    "frames": 492,
+    "kind": "photo"
+  },
+  {
+    "id": "06-13",
+    "scene": 7,
+    "frames": 491,
+    "kind": "photo"
+  },
+  {
+    "id": "06-14",
+    "scene": 7,
+    "frames": 491,
+    "kind": "photo"
+  },
+  {
+    "id": "06-01",
+    "scene": 8,
+    "frames": 479,
+    "kind": "photo"
+  },
+  {
+    "id": "06-02",
+    "scene": 8,
+    "frames": 479,
+    "kind": "photo"
+  },
+  {
+    "id": "06-03",
+    "scene": 8,
+    "frames": 478,
+    "kind": "photo"
+  },
+  {
+    "id": "06-04",
+    "scene": 9,
+    "frames": 424,
+    "kind": "photo"
+  },
+  {
+    "id": "06-05",
+    "scene": 9,
+    "frames": 424,
+    "kind": "photo"
+  },
+  {
+    "id": "06-06",
+    "scene": 9,
+    "frames": 424,
+    "kind": "photo"
+  },
+  {
+    "id": "06-09",
+    "scene": 10,
+    "frames": 540,
+    "kind": "video"
+  },
+  {
+    "id": "06-10",
+    "scene": 10,
+    "frames": 453,
+    "kind": "photo"
+  },
+  {
+    "id": "06-11",
+    "scene": 10,
+    "frames": 453,
+    "kind": "photo"
+  },
+  {
+    "id": "06-12",
+    "scene": 11,
+    "frames": 480,
+    "kind": "photo"
+  },
+  {
+    "id": "06-13",
+    "scene": 11,
+    "frames": 480,
+    "kind": "photo"
+  },
+  {
+    "id": "06-14",
+    "scene": 11,
+    "frames": 480,
+    "kind": "photo"
+  },
+  {
+    "id": "06-01",
+    "scene": 12,
+    "frames": 468,
+    "kind": "photo"
+  },
+  {
+    "id": "06-02",
+    "scene": 12,
+    "frames": 468,
+    "kind": "photo"
+  },
+  {
+    "id": "06-03",
+    "scene": 12,
+    "frames": 468,
+    "kind": "photo"
+  }
+]

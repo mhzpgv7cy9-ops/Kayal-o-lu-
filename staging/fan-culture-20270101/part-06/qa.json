@@ -1,0 +1,22 @@
+{
+  "title": "Mahalle Sahasının Emekçileri",
+  "chapter": 6,
+  "durationSeconds": 597.5,
+  "targetSeconds": 597.5,
+  "frames": 17925,
+  "bytes": 67857550,
+  "sha256": "afc4dc76b45df7181cb752a3bbfe60521853732edee80fcaf056029675915661",
+  "format": "1280x720 H264 30fps AAC48k stereo",
+  "integratedLufs": -15.6,
+  "truePeakDbfs": -2.0,
+  "fullDecodePassed": true,
+  "distinctLicensedAssets": 14,
+  "distinctPhotos": 11,
+  "videoSeconds": 36.1,
+  "noMusic": true,
+  "sourceAudioUsed": false,
+  "speechPitchPreservingTempo": 0.963972596235374,
+  "words": 1206,
+  "scenes": 13,
+  "noFiller": true
+}
