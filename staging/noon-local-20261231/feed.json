@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-31",
+  "slot": "12:00",
+  "preparedAt": "2026-12-31T11:10:00+03:00",
+  "headlines": [
+    {
+      "name": "01-open",
+      "display_title": "MANİSA • AKHİSAR ÖĞLE GÜNDEMİ",
+      "subtitle": "31 Aralık 2026 Perşembe | 12.00 bülteni",
+      "rows": [
+        "08:20:15 • Akhisar'da ML 3,6 büyüklüğünde deprem",
+        "31 Aralık • Üreticiler için ÇKS son başvuru günü",
+        "Bugün • Yerel kültür ve hizmet programı",
+        "2–3 Ocak • Amatör futbolda hafta sonu takvimi"
+      ],
+      "source": "AFAD • Tarım ve Orman Bakanlığı • Manisa ASKF",
+      "narration": "İyi günler sevgili izleyiciler. Kayalıoğluspor Televizyonu öğle haberlerine hoş geldiniz. Ben Münevver Şimşek. İki bin yirmi altı yılının son günündeyiz. Akhisar'da sabah saatlerinde meydana gelen depremle başlıyoruz. Ardından son başvuru günü bugün olan Çiftçi Kayıt Sistemi işlemlerini, yıl sonundaki hizmet düzenlemelerini ve Manisa futbolunun önümüzdeki hafta sonuna ilişkin takvimini aktaracağız. Önce sabahın en önemli gelişmesi."
+    },
+    {
+      "name": "02-quake",
+      "display_title": "AKHİSAR'DA SABAH DEPREMİ",
+      "subtitle": "AFAD kaydı • 31 Aralık 2026",
+      "rows": [
+        "08:20:15 TSİ",
+        "Büyüklük ML 3,6",
+        "Derinlik 7,0 km",
+        "38,89633° K • 27,82167° D"
+      ],
+      "source": "AFAD • Olay 604602",
+      "narration": "Manisa'nın Akhisar ilçesinde bu sabah deprem meydana geldi. Afet ve Acil Durum Yönetimi Başkanlığının kayıtlarına göre sarsıntı, Türkiye saatiyle sekizi yirmi dakika on beş saniye geçe kaydedildi. Büyüklük üç tam onda altı, yerin derinliği ise yedi kilometre olarak belirlendi. Merkez üssü Akhisar. Kayıttaki ölçümler, yerel büyüklük ölçeğini ifade ediyor. Yeryüzündeki hissedilme şiddeti ise binanın yapısı, bulunduğu zeminin özellikleri ve depreme uzaklık gibi etkenlere göre farklılık gösterebilir. Bölgede yaşayan hemşehrilerimize geçmiş olsun dileklerimizi iletiyoruz. Depremle ilgili herhangi bir yeni değerlendirme yapıldığında resmi açıklamalar esas alınmalı. Depremin kayda geçen büyüklüğü tek başına bir binanın güvenliği hakkında hüküm vermeye yeterli değildir. Şimdi sarsıntı sonrasında herkesin yararlanabileceği resmi güvenlik bilgilerine geçelim."
+    },
+    {
+      "name": "03-safety",
+      "display_title": "DEPREM SIRASINDA GÜVENLİ DAVRANIŞ",
+      "subtitle": "AFAD'ın genel afet güvenliği rehberi",
+      "rows": [
+        "ÇÖK • KAPAN • TUTUN",
+        "Pencerelerden ve devrilebilecek eşyalardan uzak durun",
+        "Sarsıntı bitmeden merdivene veya asansöre yönelmeyin",
+        "Acil durumda 112"
+      ],
+      "source": "AFAD • Deprem öncesi, anı ve sonrası",
+      "narration": "Afet ve Acil Durum Yönetimi Başkanlığı, kapalı mekânda sarsıntı başladığında öncelikle telaşla koşmak yerine başı ve boynu koruyacak şekilde güvenli bir konum alınmasını öneriyor. Mümkün olduğunda sağlam bir eşyanın yanında veya altında çökün, üzerinize düşebilecek eşyalara karşı kapanın ve sarsıntı sona erene kadar tutunun. Pencerelerden, camlı dolaplardan ve devrilebilecek ağır eşyalardan uzak durmak önemli. Sarsıntı sırasında merdivene yönelmek, balkona çıkmak ya da asansörü kullanmak tehlikeli olabilir. Bina dışında bulunanların ise dış cephelerden, direklerden, elektrik hatlarından ve düşebilecek cisimlerden uzak açık bir alana yönelmesi gerekiyor. Sarsıntı bittikten sonra çevrede görünür bir tehlike varsa yetkililerin yönlendirmeleri izlenmeli. Hasar gördüğünden şüphe edilen yapılara tekrar girilmemeli. Bu hatırlatmalar bugün Akhisar'da kaydedilen depreme özel bir tahmin değil, her zaman geçerli afet güvenliği bilgileri. Bir acil yardım ihtiyacı varsa yüz on iki Acil Çağrı Merkezi aranmalı."
+    },
+    {
+      "name": "04-prepared",
+      "display_title": "AİLECE AFETE HAZIRLIK",
+      "subtitle": "AFAD • e-Devlet hizmetleri",
+      "rows": [
+        "Acil toplanma alanınızı öğrenin",
+        "Aile bireyleriyle buluşma noktasını belirleyin",
+        "Gerekli kişisel malzemeleri erişilebilir tutun",
+        "turkiye.gov.tr → Afet ve Acil Durum Toplanma Alanı"
+      ],
+      "source": "AFAD • e-Devlet Kapısı",
+      "narration": "Gündelik hayatta alınabilecek önlemler de en az deprem anındaki doğru davranışlar kadar önemli. Örneğin, ailenizle birlikte evinizin bulunduğu çevredeki toplanma alanını önceden belirleyebilirsiniz. E devlet Kapısı'ndaki Afet ve Acil Durum Toplanma Alanı Sorgulama hizmetinden adresinize yakın alanlara ulaşabilirsiniz. Aile üyelerinin farklı yerlerde olduğu bir anda nerede buluşacakları ve kimle iletişime geçecekleri önceden konuşulmalı. Yaşlılar, çocuklar ve engelli bireylerin gereksinimleri de aile planına dahil edilebilir. Özellikle sürekli kullandığınız kişisel sağlık gereçlerinin ve temel ihtiyaçların ulaşılabilir bir yerde bulunması hazırlığı kolaylaştırır. Bu küçük adımların en iyi zamanı, elbette sarsıntıdan önceki sakin günler. Akhisar'da bu sabah yaşanan gelişmeyle birlikte afet hazırlığının önemini bir kez daha hatırlatıyoruz."
+    },
+    {
+      "name": "05-farm",
+      "display_title": "ÜRETİCİLERE YILIN SON BAŞVURU GÜNÜ",
+      "subtitle": "2027 üretim yılı • Çiftçi Kayıt Sistemi",
+      "rows": [
+        "Son tarih: 31 Aralık 2026",
+        "Uygun kayıt yenilemeleri: e-Devlet",
+        "Manisa: Bağlı olunan ziraat odası / ilgili ilçe müdürlüğü",
+        "Kayıt durumunuzu kontrol ederek işlemi tamamlayın"
+      ],
+      "source": "Tarım ve Orman Bakanlığı • e-Devlet",
+      "narration": "Şimdi ekonominin yerel üretime bakan yönüne geçiyoruz. Akhisar ve Manisa'nın tarımla uğraşan mahallelerinde, üreticiler için bugün önemli bir takvim günü. İki bin yirmi yedi üretim yılına ilişkin Çiftçi Kayıt Sistemi başvuruları için ilan edilmiş son tarih otuz bir Aralık, yani bugün. Daha önce kaydı bulunan ve başvuru koşullarına uyan çiftçiler, e devlet Kapısı üzerinden kayıtlarını yenileyebiliyor. İlk kez kayıt olacak ya da kayıt bilgilerinde değişiklik bulunan üreticilerin ilgili başvuru birimlerine başvurması gerekiyor. Manisa'da ziraat odaları da başvuru işlemlerinde görev alıyor. Tarımsal desteklerden yararlanmak isteyen üreticilerin kayıtlarının güncel olması önem taşıyor. Özellikle son güne kalan başvurularda sisteme girilmiş fakat tamamlanmamış bir işlemin olup olmadığı kontrol edilmeli. Kendi arazisinin ve üretim bilgilerinin kayıt sistemindeki karşılığını kontrol etmek, gerektiğinde ilgili ilçe tarım ve orman müdürlüğü ya da ziraat odasından yardım almak yararlı olacaktır. Üreticilerimizin yeni üretim yılının bereketli geçmesini diliyoruz."
+    },
+    {
+      "name": "06-power",
+      "display_title": "ENERJİDE BUGÜNÜN PLANLI ÇALIŞMALARI",
+      "subtitle": "31 Aralık • Akhisar | Önceden ilan edilen çalışma çizelgesi",
+      "rows": [
+        "09:00–13:00 • Aşağıdolma, Medar, Selçikli ve çevresi",
+        "10:00–14:00 • Kayalıoğlu, Ballıca, Doğuca ve çevresi",
+        "11:00–17:00 • İsaca, Kocakağan, Muştullar ve çevresi",
+        "Planlanan saatler • Anlık adres durumu için 186"
+      ],
+      "source": "GDZ Elektrik duyuru verilerinin açık derlemeleri",
+      "narration": "Akhisar'da bugün için önceden yayımlanmış şebeke bakım programını da hatırlatalım. Üç ayrı zaman aralığı mahallelerde farklı çalışmaları içeriyor. İlk grup için saat dokuz ile on üç arasında bir çalışma planı var. Aşağıdolma, Çanakçı, Medar ve Selçikli bu listede yer alıyor. İkinci grup ise Kayalıoğlu'nu da yakından ilgilendiriyor. Kayalıoğlu, Ballıca, Doğuca, Eroğlu ve Süleymanlı dahil olmak üzere belirlenen bölgelerde çalışma aralığı saat on ile on dört. Üçüncü grupta İsaca, Kocakağan, Muştullar, Sağrakçı ve Sarılar çevresinde saat on bir ile on yedi arasında şebeke çalışması öngörülmüş. Bunlar mahallelerin tamamında şu anda elektrik kesintisi olduğu anlamına gelmiyor. Çalışma, belirli hatları ve adresleri kapsayabiliyor. İşlerin gerçekleşme ve bitiş zamanları da sahadaki koşullara bağlı olarak değişebilir. Elektriği kesilen vatandaşların adres bazındaki kesin durumu dağıtım şirketinin resmi sorgulama kanallarından veya yüz seksen altı hattından öğrenmesi mümkün. Bu haber bir arıza tespiti değil, bugünün planlı hizmet hatırlatması."
+    },
+    {
+      "name": "07-culture",
+      "display_title": "AKHİSAR'DA YILIN SON GÜNÜ KÜLTÜR DURAKLARI",
+      "subtitle": "31 Aralık • Önceden duyurulan ziyaret programı",
+      "rows": [
+        "El Emeği Yeni Yıl Pazarı",
+        "Belediye hizmet binası önü • 12:00–23:00",
+        "Keçe ve İğne Oyası Sergisi",
+        "Uğur Mumcu Kültür ve Sanat Merkezi • 10:00–18:00"
+      ],
+      "source": "Akhisar Belediyesi duyuruları • Yerel basında yayımlanan takvim",
+      "narration": "Yılın son gününde ilçemizde kültür ve sanat için de iki ziyaret seçeneği bulunuyor. Akhisar Belediyesinin daha önce açıkladığı takvime göre El Emeği Yeni Yıl Pazarı, belediye hizmet binası önünde bugün de açık olacak. Yılın son gününe kadar süren etkinliğin normal ziyaret saatleri öğlen on iki ile gece yirmi üç arasında. Kadın üreticilerin el işi ürünlerini ve kendi hazırladıkları ürünleri vatandaşlarla buluşturmayı amaçlayan pazar, yeni yıl alışverişini yerel üretimle bir araya getiriyor. Bugün pazarın ziyaret günü; önceki günlerin sahne ve atölye programlarını bugüne ait etkinlikler gibi aktarmıyoruz. Geleneksel el sanatlarına ilgi duyan izleyicilerimiz için ikinci seçenek Uğur Mumcu Kültür ve Sanat Merkezi. Keçe ve iğne oyası sergisinin duyurulan takvimindeki son gün yine otuz bir Aralık. Ziyaret saatleri on ile on sekiz arasında. Sergi girişleri belediyenin açıklanan programına göre ücretsiz. El sanatlarının genç kuşaklara aktarılması, mahallelerimizin üretim kültürü açısından önemli. Bugün imkânı olan vatandaşlarımız yerel üreticilerle buluşabilir, yılın son gününü şehirde kültürle değerlendirebilir."
+    },
+    {
+      "name": "08-holiday",
+      "display_title": "YENİ YIL TATİLİ VE HİZMET TAKVİMİ",
+      "subtitle": "31 Aralık 2026 • 1 Ocak 2027",
+      "rows": [
+        "31 Aralık Perşembe • Genel tatil değil",
+        "1 Ocak Cuma • Yılbaşı genel tatili",
+        "Kurumların özel çalışma planlarını kontrol edin",
+        "Acil hizmetler • Kendi görev düzenlerinde"
+      ],
+      "source": "2429 sayılı Ulusal Bayram ve Genel Tatiller Hakkında Kanun",
+      "narration": "Yılın değişmesiyle birlikte hizmet takviminde de önemli bir ayrıntı var. Otuz bir Aralık Perşembe, genel tatil günleri arasında sayılmıyor. Bir Ocak Cuma ise kanunda yılbaşı tatili olarak düzenlenmiş durumda. Bu nedenle bugün yapılması gereken resmi işlemleri yarına ertelememek önemli. Bununla birlikte bazı kütüphanelerin, kültür merkezlerinin, özel işletmelerin veya kurumların kendi çalışma saatlerine ilişkin özel duyuruları olabilir. Bir yere gitmeden önce özellikle kapanış saatini kontrol etmek zaman kazandıracaktır. Acil hizmetlerin görev düzenleri ise ayrı kurallara göre sürüyor. Dileğimiz yeni yılın Akhisar'da, Kayalıoğlu'nda ve bütün Manisa'da herkes için sağlık, huzur ve dayanışma içinde başlaması."
+    },
+    {
+      "name": "09-sport",
+      "display_title": "MANİSA FUTBOLU • 2027'NİN İLK HAFTA SONU",
+      "subtitle": "30 Aralık tarihli resmi 19. hafta bülteni",
+      "rows": [
+        "2 Ocak 11:00 • Akhisar Bld. – Uşakspor / U16 / Kovalık",
+        "2 Ocak 13:00 • Akhisar Bld. – Uşakspor / U17 / Kovalık",
+        "3 Ocak 14:30 • Soma Zaferspor – Telsizspor / Kadınlar 1. Lig",
+        "3 Ocak 15:00 • Karabulut – Somaspor / U17 / Kovalık"
+      ],
+      "source": "Manisa Amatör Spor Kulüpleri Federasyonu",
+      "narration": "Yerel spor takvimine geçiyoruz. Manisa Amatör Spor Kulüpleri Federasyonunun otuz Aralık'ta yayımladığı on dokuzuncu hafta bülteninde yeni yılın ilk hafta sonu için belirlenen karşılaşmalar yer alıyor. Akhisar'da iki Ocak Cumartesi Kovalık sahası iki gelişim ligi karşılaşmasına ev sahipliği yapacak. Akhisar Belediyespor'un on altı yaş altı takımı, Uşakspor ile saat on birde karşılaşacak. On yedi yaş altı takımının yine Uşakspor ile karşılaşması ise saat on üçte. Üç Ocak Pazar günü aynı sahada Karabulut ile Somaspor'un on yedi yaş altı ekipleri saat on beşte karşı karşıya gelecek. Kadınlar Birinci Ligi'nde de Soma Zaferspor, Telsizspor'u Pazar günü saat on dört otuzda Atatürk sahasında ağırlayacak. Bunlar önceki gün yayımlanan resmi programdaki karşılaşma saatleri. Yeni bir sonuç değil, önümüzdeki hafta sonunun maç takvimi. Tribüne gitmeden önce federasyonun güncel bültenini kontrol etmeyi hatırlatalım. Tüm takımlarımıza başarılı ve sakatlıksız bir hafta sonu diliyoruz."
+    },
+    {
+      "name": "10-close",
+      "display_title": "ÖĞLE HABERLERİ • YEREL GÜNDEM",
+      "subtitle": "31 Aralık 2026",
+      "rows": [
+        "Akhisar'da yaşanan depremin ardından geçmiş olsun",
+        "Yeni üretim yılı ÇKS işlemleri bugün sona eriyor",
+        "Yeni yılınız kutlu olsun"
+      ],
+      "source": "Kayalıoğluspor TV • Yerel haber servisi",
+      "narration": "Yerel gündemin bugün için aktaracağımız başlıkları böyle. Akhisar'da sabah meydana gelen deprem vesilesiyle tüm hemşehrilerimize bir kez daha geçmiş olsun diyoruz. Çiftçi Kayıt Sistemi başvurularını tamamlamayan üreticilerimize bugünün son gün olduğunu hatırlatalım. Manisa futbolunda yeni yılda sahaya çıkacak tüm takımları ve genç sporcularımızı da şimdiden selamlıyoruz. Ben Münevver Şimşek. Kayalıoğluspor Televizyonu öğle haberleri devam ediyor. Güzel bir gün geçirmeniz dileğiyle."
+    }
+  ]
+}

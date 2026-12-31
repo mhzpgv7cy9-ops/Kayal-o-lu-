@@ -1,0 +1,24 @@
+{
+  "publicationClearance": "Original recorded local bulletin, no third-party copyrighted news recording, no music, no paid credits. Only licensed pictures are included with visible attribution and date; the asset does not publish itself.",
+  "script": "Original Kayalıoğluspor TV Turkish newsroom text created 31 December 2026; factual information paraphrased from the listed sources.",
+  "anchor": {
+    "identity": "Münevver Şimşek — fictional, synthetic Kayalıoğluspor TV news presenter",
+    "source": "User-approved V4 fictional presenter preview recovered from authorized Library source package libfile_901ba73b39008191ac6488fe1f9d2cb0",
+    "sourceSHA256": "2afcad6d855b45410740a2c17b34a320d4af95cc425ef3021271316ab7a4cf9b",
+    "method": "same V4 image identity, 3-expression phonetic mouth morph, blink and restrained head movement; original generated station branding; synthetic label retained",
+    "condition": "No real person's voice or identity is imitated."
+  },
+  "voice": {
+    "model": "ema-lightning 1.3.0, Apache 2.0",
+    "source": "https://huggingface.co/canberkkkkkk/ema-lightning",
+    "copyright": "Synthetic model voice; one consistent female speech engine used throughout",
+    "weights": {"ema.pt":"95aec03dafbe0e1d69bca774ab597c779464729a14bc99bfcb52480090c7dfe6","decoder.pt":"9595819b173f411340f63d11332695121a97f8bf1f6d8b6fef0b21cf99c7ad67"},
+    "method": "Offline render, seed progression 18 onward, speed .96, no music or exterior sound",
+    "voiceLevel": "Per paragraph loudness normalized to -16 LUFS, highpass 70 Hz; final stereo AAC 128 kbps."
+  },
+  "graphics": "Original PIL graphics, original typography and factual numerals. For license-specific photos see media-rights.json; resize is only to fit, all original licenses retained and no photo implies event recording.",
+  "photoLicenses": "CC BY 3.0 (district map); CC BY-SA 4.0 (Akhisar city and felt workshop archive photographs, respective images separately retain their CC licenses); CC BY 2.0 (2015 needle lace). No crop or substantive adaptation. Credit and license URL appear on screen.",
+  "sources": "See sources.json. All original editorial prose; no reproduced news articles or audio.",
+  "music": "None.",
+  "publishingScope": "Immutable staging branch only. Do not edit catalog, schedule, main branch or broadcast state."
+}

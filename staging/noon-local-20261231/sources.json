@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-31",
+  "researchCutoff": "2026-12-31T11:10:00+03:00",
+  "editorialPolicy": "New 31 December morning facts presented as new; prior official announced events and deadlines presented explicitly as today-valid service information, not fresh events. No claim of injury/damage status or forecast. No live outage claim. No music or third-party copyrighted recording.",
+  "stories": {
+    "02-quake": {
+      "status": "new event 08:20:15 TSİ on 31 December",
+      "primary": [
+        "https://deprem.afad.gov.tr/event-detail/604602"
+      ],
+      "corroboration": [
+        "https://www.akhisarpress.com/akhisar-31-aralik-sabahina-depremle-uyandi",
+        "https://www.yeniasir.com.tr/ege/manisa/2026/12/31/son-dakika-manisada-deprem-afad-duyurdu"
+      ],
+      "facts": "ML 3.6; depth 7.0 km; latitude 38.89633, longitude 27.82167; no official building condition claimed. Official closest-settlements table: Hürriyet 0.15 km, Atatürk 2.03 km, Hacı İshak 2.33 km, İnönü 2.59 km, Ragıp Bey 2.78 km."
+    },
+    "03-safety": {
+      "status": "standing primary public safety guidance, not incident-specific advice or prediction",
+      "primary": [
+        "https://afad.gov.tr/deprem-oncesi-ani-ve-sonrasi-alabileceginiz-onlemleri-biliyor-musunuz",
+        "https://afad.gov.tr/deprem-sonrasi-ilk-6-saate-dikkat---basin-bulteni",
+        "https://deprem.afad.gov.tr/assets/pdf/10yil_UDSEP_KITAP_13062022.pdf#page=91"
+      ],
+      "facts": "Drop-cover-hold; inside/outside precautions; emergency line 112."
+    },
+    "04-prepared": {
+      "status": "standing public preparedness guidance",
+      "primary": [
+        "https://www.turkiye.gov.tr/afet-ve-acil-durum-yonetimi-acil-toplanma-alani-sorgulama",
+        "https://afad.gov.tr/deprem-oncesi-ani-ve-sonrasi-alabileceginiz-onlemleri-biliyor-musunuz"
+      ],
+      "facts": "Official assembly-point lookup and reasonable preparation advice."
+    },
+    "05-farm": {
+      "status": "previously announced deadline is today 31 December 2026",
+      "primary": [
+        "https://bitlis.tarimorman.gov.tr/Duyuru/468/2027-Yili-Cks-Basvurulari-Icin-Son-Gun-31-Aralik-2026",
+        "https://mugla.tarimorman.gov.tr/Haber/1306/2027-Yili-Cks-Kayit-Yenileme-Basvurulari-Basladi",
+        "https://www.turkiye.gov.tr/tarim-ve-orman-bakanligi",
+        "https://kirikkale.tarimorman.gov.tr/Duyuru/679/2027-Yili-E-Devlet-Basvurusu-Tamamlanmayan-Ureticiler-Raporu-Hakkinda-Duyuru"
+      ],
+      "localCorroboration": [
+        "https://www.manisahaberleri.com/manisada-ciftcilere-cks-uyarisi",
+        "https://yerel-haberler.haberturk.com/manisa-haberleri/ureticilere-cks-basvurusunda-son-gun-uyarisi-119563574"
+      ],
+      "facts": "Ordinary filing deadline today; e-government renewal if eligible; farmer updates at related local institution; Manisa earlier warning explicitly confirms same date."
+    },
+    "06-power": {
+      "status": "previously announced plan for today; official direct GDZ page inaccessible, so not described as confirmed current interruption",
+      "primary": [
+        "https://www.aydemenerji.com.tr/upload/bulletin/adm-gdz-whatsapp.pdf#page=1"
+      ],
+      "publishedPublicDataMirrors": [
+        "https://enerjiveri.com/elektrik/kesinti/",
+        "https://planlikesinti.com/elektrik-kesintisi/manisa/akhisar",
+        "https://kesintisorgula.com/elektrik/manisa/akhisar/?zaman=bugun"
+      ],
+      "facts": "GDZ published schedule mirrors agree on 09–13, 10–14 (Kayalıoğlu), 11–17 (İsaca etc); timings not guaranteed actual status; EPIAŞ mirror timestamp 31 December 00:16. Public information line 186."
+    },
+    "07-culture": {
+      "status": "last day of earlier published municipal cultural calendar; not claimed as a new opening today",
+      "primary": [
+        "https://x.com/akhisarbelediye/status/2133184878925820017"
+      ],
+      "archivedPrimaryPost": [
+        "https://www.xitter.gq/akhisarbelediye/status/2133184878925820017"
+      ],
+      "reproducedMunicipalCalendar": [
+        "https://www.akhisarhaber.net/akhisarda-aralik-ayi-kultur-ve-sanatla-dolu-gececek/20157",
+        "https://www.akhisarpress.com/akhisarda-aralik-ayi-kultur-ve-sanatla-dolu-gececek",
+        "https://cumha.com.tr/akhisar-belediyesi-el-emegi-yeni-yil-pazarini-yaklasik-90-ureticinin-katilimiyla-acti",
+        "https://www.manisameydangazetesi.com.tr/akhisarda-yeni-yil-heyecani-basliyor-el-emegi-yeni-yil-pazari-icin-geri-sayim/111286"
+      ],
+      "facts": "Pazar until 31 Dec, 12:00–23:00. No final-day stage activities asserted. Culture center 29–31 Dec, 10:00–18:00, free Keçe ve İğne Oyası exhibition."
+    },
+    "08-holiday": {
+      "status": "effective public calendar under current official law",
+      "primary": [
+        "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2429.pdf#page=1"
+      ],
+      "facts": "1 Jan is general holiday; 31 Dec not designated general holiday as an ordinary annual rule. Special institution hours may differ."
+    },
+    "09-sport": {
+      "status": "upcoming fixture from 30 December published official bulletin ",
+      "primary": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten"
+      ],
+      "facts": "2 Jan 11:00 U16 Akhisar Belediyespor–Uşakspor, 13:00 U17 same, Kovalık; 3 Jan 15:00 U17 Karabulut–Somaspor Kovalık; 3 Jan 14:30 Kadınlar 1. Lig Soma Zaferspor–Telsizspor Atatürk."
+    }
+  }
+}
