@@ -1,0 +1,15 @@
+{
+  "id": "noon-sport-20261231",
+  "title": "Öğle Haberleri | Spor Masası, 31 Aralık 2026",
+  "actualDuration": 629.254362,
+  "durationSeconds": 629.254,
+  "frames": 18877,
+  "bytes": 27316062,
+  "sha256": "743eeb6700b5e39ccb750e90aeb9bba844141288d2db6e0c57ac6cd419346f8d",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "levels": {
+    "mean_volume": -20.3,
+    "max_volume": -4.1
+  }
+}

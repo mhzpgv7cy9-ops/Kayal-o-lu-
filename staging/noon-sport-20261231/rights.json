@@ -1,0 +1,359 @@
+{
+  "programme": "Öğle Haberleri | Spor Masası — 31 Aralık 2026",
+  "date": "2026-12-31",
+  "intendedSlot": "12.00 TSİ",
+  "asOf": "2026-12-31 11.08 TSİ",
+  "kind": "Özgün iki yapay zekâ sunuculu Türkçe öğle spor bülteni: Derya Akın / Kerem Yalçın",
+  "originalScript": "21 özgün konuşma, 1436 kelime. Bugünkü açık kaynaklı doğrulanmış olaylar, saat farkıyla sabah kesinleşen maçların skorları ve resmi takvimler. Olimpiyat hedefleri sonuç olarak sunulmaz.",
+  "visuals": "Önceki onaylı kurgusal stüdyo sunucuları, Kayalıoğluspor TV logosu ve 21 özgün veri kartı. Korunan maç görüntüsü, haber görseli, logo dışı kurum tasarımı, gazete sayfası veya müzik kullanılmadı.",
+  "audio": "EMA Lightning Apache-2.0 yerel, önceki kurgusal sunucu tınıları; Rhubarb v1.14.0 MIT phonetic viseme; özgün senaryo; müzik yok.",
+  "sources": [
+    {
+      "url": "https://fikstur.tvf.org.tr/Takvim",
+      "access": "2026-12-31 11.07 TSİ",
+      "use": "Sadece olgusal bilgiler / özgün Türkçe metin ve grafikler"
+    },
+    {
+      "url": "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53",
+      "access": "2026-12-31 11.07 TSİ",
+      "use": "Sadece olgusal bilgiler / özgün Türkçe metin ve grafikler"
+    },
+    {
+      "url": "https://www.aa.com.tr/tr/spor/nbade-alperen-sengunun-double-doublei-galibiyete-yetmedi/4176533",
+      "access": "2026-12-31 11.07 TSİ",
+      "use": "Sadece olgusal bilgiler / özgün Türkçe metin ve grafikler"
+    },
+    {
+      "url": "https://www.aa.com.tr/tr/spor/turkiye-triatlonda-olimpiyat-madalyasina-odaklandi/4176519",
+      "access": "2026-12-31 11.07 TSİ",
+      "use": "Sadece olgusal bilgiler / özgün Türkçe metin ve grafikler"
+    },
+    {
+      "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/",
+      "access": "2026-12-31 11.07 TSİ",
+      "use": "Sadece olgusal bilgiler / özgün Türkçe metin ve grafikler"
+    },
+    {
+      "url": "https://www.nba.com/game/0022600474/box-score",
+      "access": "2026-12-31 11.07 TSİ",
+      "use": "Sadece olgusal bilgiler / özgün Türkçe metin ve grafikler"
+    },
+    {
+      "url": "https://www.nba.com/game/0022600476-rockets-vs-warriors-san-francisco-ca-12-30-2026?watch=",
+      "access": "2026-12-31 11.07 TSİ",
+      "use": "Sadece olgusal bilgiler / özgün Türkçe metin ve grafikler"
+    },
+    {
+      "url": "https://www.nba.com/schedule?cal=all&season=Regular+Season",
+      "access": "2026-12-31 11.07 TSİ",
+      "use": "Sadece olgusal bilgiler / özgün Türkçe metin ve grafikler"
+    },
+    {
+      "url": "https://www.nba.com/warriors/game/0022600476-rockets-vs-warriors-san-francisco-ca-12-30-2026/event-details",
+      "access": "2026-12-31 11.07 TSİ",
+      "use": "Sadece olgusal bilgiler / özgün Türkçe metin ve grafikler"
+    },
+    {
+      "url": "https://www.tff.org/Default.aspx?ftxtId=50517&pageId=200",
+      "access": "2026-12-31 11.07 TSİ",
+      "use": "Sadece olgusal bilgiler / özgün Türkçe metin ve grafikler"
+    },
+    {
+      "url": "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
+      "access": "2026-12-31 11.07 TSİ",
+      "use": "Sadece olgusal bilgiler / özgün Türkçe metin ve grafikler"
+    },
+    {
+      "url": "https://www.tff.org/default.aspx?ftxtID=51043&pageID=687",
+      "access": "2026-12-31 11.07 TSİ",
+      "use": "Sadece olgusal bilgiler / özgün Türkçe metin ve grafikler"
+    },
+    {
+      "url": "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinin-odul-toreni-yapildi/4176300",
+      "access": "2026-12-31",
+      "use": "Ödül töreni 31 Aralık haberi, Ediz Gürel gümüş madalya."
+    },
+    {
+      "url": "https://www.aa.com.tr/tr/spor/futbolda-ara-transfer-donemi-yarin-baslayacak/4176515",
+      "access": "2026-12-31",
+      "use": "Transfer dönemi 31 Aralık haberinin TFF resmi kararına çapraz kontrolü."
+    },
+    {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261230",
+      "access": "2026-12-31 11.06 TSİ",
+      "use": "NBA sabah sonuçları, periyotlar, sezon kayıtları."
+    },
+    {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
+      "access": "2026-12-31 11.06 TSİ",
+      "use": "Gece maç saatleri, TSİ dönüşümü."
+    }
+  ],
+  "rightsPolicy": "Özgün bilgi kartları; üçüncü taraf yayın materyali veya müzik yok. Kurgusal AI sunucular etiketi ekranda; gerçek kişi taklidi yok. Kaynaklarda olgusal veriler kullanıldı, telifli metin alıntılanmadı.",
+  "assets": {
+    "opening": {
+      "path": "media/opening.jpg",
+      "label": "31 Aralık 2026",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Veriler bağımsız düzenlenmiştir; maç görüntüsü değildir.",
+      "source": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/",
+      "sources": [
+        "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/",
+        "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
+        "https://www.nba.com/game/0022600476-rockets-vs-warriors-san-francisco-ca-12-30-2026?watch=",
+        "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53"
+      ],
+      "sha256": "8b8b99465d4142e1109ece594ef1706b5cc3fbec73916a4e9ea214e40993ba0b"
+    },
+    "chess": {
+      "path": "media/chess.jpg",
+      "label": "31 Aralık 2026",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Veriler bağımsız düzenlenmiştir; maç görüntüsü değildir.",
+      "source": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/",
+      "sources": [
+        "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
+      ],
+      "sha256": "757c7b6bc7f59f140c4dfc30e07e9e8b467a101f9b39b11479865a6dbeffa104"
+    },
+    "chesstree": {
+      "path": "media/chesstree.jpg",
+      "label": "31 Aralık 2026",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Veriler bağımsız düzenlenmiştir; maç görüntüsü değildir.",
+      "source": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/",
+      "sources": [
+        "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
+      ],
+      "sha256": "d5cdf857bbc6067672e484f7afa4015ab738bf16f59e83c2fb54bae45eebdabe"
+    },
+    "chesswomen": {
+      "path": "media/chesswomen.jpg",
+      "label": "31 Aralık 2026",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Veriler bağımsız düzenlenmiştir; maç görüntüsü değildir.",
+      "source": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/",
+      "sources": [
+        "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
+      ],
+      "sha256": "8adfe6d2d1b7b85484ccb6f6bc2c66de27d24e928868e25d566fec814512c57c"
+    },
+    "chessrapid": {
+      "path": "media/chessrapid.jpg",
+      "label": "31 Aralık 2026",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Veriler bağımsız düzenlenmiştir; maç görüntüsü değildir.",
+      "source": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/",
+      "sources": [
+        "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
+      ],
+      "sha256": "2e735a6a79697634ada102f33e284f00a2fcf7ac360e5ff8a54d45bec0080b37"
+    },
+    "transfer": {
+      "path": "media/transfer.jpg",
+      "label": "31 Aralık 2026",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Veriler bağımsız düzenlenmiştir; maç görüntüsü değildir.",
+      "source": "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
+      "sources": [
+        "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687"
+      ],
+      "sha256": "d199db51a81c5a91a7ae18ba2bc37c57501c32f62da81c1c2d019358d3d7407c"
+    },
+    "amateur": {
+      "path": "media/amateur.jpg",
+      "label": "31 Aralık 2026",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Veriler bağımsız düzenlenmiştir; maç görüntüsü değildir.",
+      "source": "https://www.tff.org/default.aspx?ftxtID=51043&pageID=687",
+      "sources": [
+        "https://www.tff.org/default.aspx?ftxtID=51043&pageID=687",
+        "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687"
+      ],
+      "sha256": "6618f738e5b33bd539a56b91ae81c011ecd08a1963435a8293d42ab9bdb7f96b"
+    },
+    "superlig": {
+      "path": "media/superlig.jpg",
+      "label": "31 Aralık 2026",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Veriler bağımsız düzenlenmiştir; maç görüntüsü değildir.",
+      "source": "https://www.tff.org/Default.aspx?ftxtId=50517&pageId=200",
+      "sources": [
+        "https://www.tff.org/Default.aspx?ftxtId=50517&pageId=200"
+      ],
+      "sha256": "25ecb248d8944ee073e81c11f0bdc24d05620d1cc7500450f682041889e8f792"
+    },
+    "hou": {
+      "path": "media/hou.jpg",
+      "label": "31 Aralık 2026",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Veriler bağımsız düzenlenmiştir; maç görüntüsü değildir.",
+      "source": "https://www.nba.com/game/0022600476-rockets-vs-warriors-san-francisco-ca-12-30-2026?watch=",
+      "sources": [
+        "https://www.nba.com/game/0022600476-rockets-vs-warriors-san-francisco-ca-12-30-2026?watch=",
+        "https://www.nba.com/warriors/game/0022600476-rockets-vs-warriors-san-francisco-ca-12-30-2026/event-details"
+      ],
+      "sha256": "a304b0f94b7e3f8fd6f1f917768ce24620c72be1a5404265a9576d77d75870a7"
+    },
+    "alperen": {
+      "path": "media/alperen.jpg",
+      "label": "31 Aralık 2026",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Veriler bağımsız düzenlenmiştir; maç görüntüsü değildir.",
+      "source": "https://www.nba.com/warriors/game/0022600476-rockets-vs-warriors-san-francisco-ca-12-30-2026/event-details",
+      "sources": [
+        "https://www.nba.com/warriors/game/0022600476-rockets-vs-warriors-san-francisco-ca-12-30-2026/event-details",
+        "https://www.aa.com.tr/tr/spor/nbade-alperen-sengunun-double-doublei-galibiyete-yetmedi/4176533"
+      ],
+      "sha256": "19549b42a1efaca74137b0bb9d8023f3603f53008a39eb02bd05076b4f6040f3"
+    },
+    "houstat": {
+      "path": "media/houstat.jpg",
+      "label": "31 Aralık 2026",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Veriler bağımsız düzenlenmiştir; maç görüntüsü değildir.",
+      "source": "https://www.nba.com/warriors/game/0022600476-rockets-vs-warriors-san-francisco-ca-12-30-2026/event-details",
+      "sources": [
+        "https://www.nba.com/warriors/game/0022600476-rockets-vs-warriors-san-francisco-ca-12-30-2026/event-details"
+      ],
+      "sha256": "e9cf3910c21bcb8ac5fefd40390a1ea09851bd22a6005d404efb55d8aa8b1380"
+    },
+    "phx": {
+      "path": "media/phx.jpg",
+      "label": "31 Aralık 2026",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Veriler bağımsız düzenlenmiştir; maç görüntüsü değildir.",
+      "source": "https://www.nba.com/game/0022600474/box-score",
+      "sources": [
+        "https://www.nba.com/game/0022600474/box-score",
+        "https://www.aa.com.tr/tr/spor/nbade-alperen-sengunun-double-doublei-galibiyete-yetmedi/4176533"
+      ],
+      "sha256": "1fa5006f876fb0ef1315f75282a49905966031c8eeca0b7fd1d59b7ace6aeff1"
+    },
+    "bona": {
+      "path": "media/bona.jpg",
+      "label": "31 Aralık 2026",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Veriler bağımsız düzenlenmiştir; maç görüntüsü değildir.",
+      "source": "https://www.nba.com/game/0022600474/box-score",
+      "sources": [
+        "https://www.nba.com/game/0022600474/box-score",
+        "https://www.aa.com.tr/tr/spor/nbade-alperen-sengunun-double-doublei-galibiyete-yetmedi/4176533"
+      ],
+      "sha256": "df8ba35c93e6a9168f6194705208991146667451bcb61fdc9bd13880ed1cc369"
+    },
+    "boston": {
+      "path": "media/boston.jpg",
+      "label": "31 Aralık 2026",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Veriler bağımsız düzenlenmiştir; maç görüntüsü değildir.",
+      "source": "https://www.nba.com/schedule?cal=all&season=Regular+Season",
+      "sources": [
+        "https://www.nba.com/schedule?cal=all&season=Regular+Season",
+        "https://www.aa.com.tr/tr/spor/nbade-alperen-sengunun-double-doublei-galibiyete-yetmedi/4176533"
+      ],
+      "sha256": "31f77b93384e6947c469b0c9f3a0bc7afd1470b82907d5fca0868ca85a6c02d8"
+    },
+    "nbascores": {
+      "path": "media/nbascores.jpg",
+      "label": "31 Aralık 2026",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Veriler bağımsız düzenlenmiştir; maç görüntüsü değildir.",
+      "source": "https://www.nba.com/schedule?cal=all&season=Regular+Season",
+      "sources": [
+        "https://www.nba.com/schedule?cal=all&season=Regular+Season"
+      ],
+      "sha256": "c3f307d9984de2290b1e5c54e218f814a672cd510f2469b6a73667f90eada5aa"
+    },
+    "nbafix": {
+      "path": "media/nbafix.jpg",
+      "label": "31 Aralık 2026",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Veriler bağımsız düzenlenmiştir; maç görüntüsü değildir.",
+      "source": "https://www.nba.com/schedule?cal=all&season=Regular+Season",
+      "sources": [
+        "https://www.nba.com/schedule?cal=all&season=Regular+Season"
+      ],
+      "sha256": "f927e1fd6642b5c69aa203f17cef3a7937f712839c2bff4926db35ae3d28f893"
+    },
+    "volley": {
+      "path": "media/volley.jpg",
+      "label": "31 Aralık 2026",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Veriler bağımsız düzenlenmiştir; maç görüntüsü değildir.",
+      "source": "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53",
+      "sources": [
+        "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53",
+        "https://fikstur.tvf.org.tr/Takvim"
+      ],
+      "sha256": "a42a291cbf57b27c742aa2f6a0d22c454fe247a7fb51840b7361a0e46a8b3b75"
+    },
+    "volleyfix": {
+      "path": "media/volleyfix.jpg",
+      "label": "31 Aralık 2026",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Veriler bağımsız düzenlenmiştir; maç görüntüsü değildir.",
+      "source": "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53",
+      "sources": [
+        "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53"
+      ],
+      "sha256": "1b5381f57e105456c8e9059dba1206f09570a9137d177092f4dfdfc80557da0f"
+    },
+    "triathlon": {
+      "path": "media/triathlon.jpg",
+      "label": "31 Aralık 2026",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Veriler bağımsız düzenlenmiştir; maç görüntüsü değildir.",
+      "source": "https://www.aa.com.tr/tr/spor/turkiye-triatlonda-olimpiyat-madalyasina-odaklandi/4176519",
+      "sources": [
+        "https://www.aa.com.tr/tr/spor/turkiye-triatlonda-olimpiyat-madalyasina-odaklandi/4176519"
+      ],
+      "sha256": "a59ab2f662ffbfc968f99f8b91a5e0d4b780b460efe5469afbdf8971e0c73c63"
+    },
+    "triathlon2": {
+      "path": "media/triathlon2.jpg",
+      "label": "31 Aralık 2026",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Veriler bağımsız düzenlenmiştir; maç görüntüsü değildir.",
+      "source": "https://www.aa.com.tr/tr/spor/turkiye-triatlonda-olimpiyat-madalyasina-odaklandi/4176519",
+      "sources": [
+        "https://www.aa.com.tr/tr/spor/turkiye-triatlonda-olimpiyat-madalyasina-odaklandi/4176519"
+      ],
+      "sha256": "31a14edf04cc82fc45010d994d9e2e5e5de92a1e0e4ed01d0eb4dbd385c98230"
+    },
+    "closing": {
+      "path": "media/closing.jpg",
+      "label": "31 Aralık 2026",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Veriler bağımsız düzenlenmiştir; maç görüntüsü değildir.",
+      "source": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/",
+      "sources": [
+        "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/",
+        "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
+        "https://www.tff.org/default.aspx?ftxtID=51043&pageID=687"
+      ],
+      "sha256": "4f482a341d144fb85136ad60f9bdf2579c26197cadc37ce0d04fa1d508066366"
+    }
+  }
+}
