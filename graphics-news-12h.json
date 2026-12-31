@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T16:01:30Z",
+  "checkedAt": "2026-12-31T17:06:00.000Z",
   "headlines": [
     {
       "source": "Karabulutspor / Akhisar Haber / beIN SPORTS",
@@ -11,20 +11,28 @@
       "body": "Denizli Acıpayam’daki trafik kazasında Muhammet Enes Akgün ve Ramazan Akadar hayatlarını kaybetti. Akgün geçen sezon Kayalıoğluspor formasını giymişti. Ailelerine ve spor camiamıza başsağlığı diliyoruz."
     },
     {
+      "source": "ESPN • 20.06 TSİ",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231",
+      "publishedAt": "2026-12-31T20:06:00+03:00",
+      "category": "SUUDİ • CANLI SKOR",
+      "title": "Al Kholood 1-3 Al Hazem (90+4′)",
+      "body": "Al Hazem: Acolatse 33′, Pululu 60′, Sayoud 88′. Al Kholood: Coba da Costa 70′. 20.06 TSİ kontrolünde maç ikinci yarı uzatmalarında."
+    },
+    {
+      "source": "ESPN • 20.06 TSİ",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231",
+      "publishedAt": "2026-12-31T20:06:00+03:00",
+      "category": "SUUDİ • CANLI SKOR",
+      "title": "Al Ittihad 0-0 Al Taawoun (5′)",
+      "body": "20.06 TSİ kontrolünde Suudi Pro Ligi karşılaşması ilk yarının 5. dakikasında golsüz devam ediyor."
+    },
+    {
       "source": "Skispringen / Eurosport • kesin sonuç",
       "url": "https://www.skispringen.com/event/vierschanzentournee-garmisch-partenkirchen-2026-2027-frauen/ergebnis/wettkampf-donnerstag/",
       "publishedAt": "2026-12-31T18:19:00+03:00",
       "category": "KAYAKLA ATLAMA",
       "title": "Garmisch'te Anna Odine Ström birinci",
       "body": "Kadınlar Dört Tepe Turnuvası 2. ayağını Ström 268,7 puanla kazandı. Nika Prevc 265,2 ile 2., Anna-Fay Scharfenberg 262,7 ile 3.; Nika Vodan 142 m atlayışla 13. oldu."
-    },
-    {
-      "source": "ESPN • 19.05 kontrolü",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231",
-      "publishedAt": "2026-12-31T19:05:00+03:00",
-      "category": "SUUDİ • CANLI SKOR",
-      "title": "Al Kholood 0-1 Al Hazem (45+3′)",
-      "body": "19.05 TSİ kontrolünde ilk yarı uzatma dakikalarında Al Hazem önde. Elton Acolatse 33. dakikada gol attı. Bu skor maç sonucu değildir."
     },
     {
       "source": "ESPN • kesin maç sonucu",
@@ -169,22 +177,6 @@
       "category": "MANİSA • AKHİSAR",
       "title": "Akhisar’da 3,6 büyüklüğünde deprem",
       "body": "AFAD, 31 Aralık saat 08.20’de Akhisar merkezli 3,6 (ML) büyüklüğünde, 7 km derinlikte sarsıntı kaydetti."
-    },
-    {
-      "source": "Manisa ASKF • 19. hafta bülteni",
-      "url": "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2",
-      "publishedAt": "2026-12-31T07:43:00+03:00",
-      "category": "MANİSA • 1. AMATÖR",
-      "title": "3 Ocak Turgutlu grubunda 3 maç",
-      "body": "13.00 Çatalköprü–Ege Spor (Atatepe); 14.00 Ahmetli Bld.–Turgutlu Futbol SK (Ahmetli); 15.30 Turgutlu Avşar–Kasaba Spor (Atatepe)."
-    },
-    {
-      "source": "Manisa ASKF • 19. hafta bülteni",
-      "url": "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2",
-      "publishedAt": "2026-12-31T07:43:00+03:00",
-      "category": "MANİSA • ALTYAPI",
-      "title": "2 Ocak Kovalık'ta U16 ve U17 Gelişim Ligleri",
-      "body": "Akhisar Belediyespor–Uşakspor AŞ, U16'da 11.00, U17'de 13.00. 3 Ocak saat 14.30 Soma Zafer Spor–Telsiz Spor, Kadınlar 1. Lig maçı Soma Atatürk'te."
     }
   ]
 }
