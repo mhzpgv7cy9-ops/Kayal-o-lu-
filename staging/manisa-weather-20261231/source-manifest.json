@@ -1,0 +1,502 @@
+[
+  {
+    "key": "center-01",
+    "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Akhisar",
+    "sha256": "15232e466899be4fbf129f965784b17995e8d82a03ed2a48cb4dc9f955f1b71e",
+    "bytes": 541,
+    "responseDate": "Thu, 31 Dec 2026 09:17:43 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:43.454041+00:00",
+    "file": "raw/center-01.json"
+  },
+  {
+    "key": "center-02",
+    "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Ahmetli",
+    "sha256": "97587d99df56929aad65f0593263029164becf3ddd5e332f59181f7eea4cbbd5",
+    "bytes": 265,
+    "responseDate": "Thu, 31 Dec 2026 09:17:43 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:43.454765+00:00",
+    "file": "raw/center-02.json"
+  },
+  {
+    "key": "center-03",
+    "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Ala%C5%9Fehir",
+    "sha256": "a17b1c9cb0ea8fe4909a0ea319a3003110630c11e3e75f798f3007c95ddf5f75",
+    "bytes": 267,
+    "responseDate": "Thu, 31 Dec 2026 09:17:43 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:43.454486+00:00",
+    "file": "raw/center-03.json"
+  },
+  {
+    "key": "center-04",
+    "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Demirci",
+    "sha256": "5aba154f71cb621ddba478c50af35f636afe2e87e9c152951f53dbcfc277a722",
+    "bytes": 267,
+    "responseDate": "Thu, 31 Dec 2026 09:17:43 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:43.452512+00:00",
+    "file": "raw/center-04.json"
+  },
+  {
+    "key": "center-05",
+    "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=G%C3%B6lmarmara",
+    "sha256": "f948134f993d23ff9c3067cc87350f65a61cd5f44f8d9d70281542074acf4fac",
+    "bytes": 269,
+    "responseDate": "Thu, 31 Dec 2026 09:17:43 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:43.412674+00:00",
+    "file": "raw/center-05.json"
+  },
+  {
+    "key": "center-06",
+    "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=G%C3%B6rdes",
+    "sha256": "58cc89b3dfaf048c63cd632ade7a6a4dae42a4675e99be2c4e93f47c7b7b7657",
+    "bytes": 267,
+    "responseDate": "Thu, 31 Dec 2026 09:17:43 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:43.848997+00:00",
+    "file": "raw/center-06.json"
+  },
+  {
+    "key": "center-07",
+    "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=K%C4%B1rka%C4%9Fa%C3%A7",
+    "sha256": "f32647a1b582b54d7e3e8b8511f447e6b2bd20ce01fbf4d38e2fceb210c62c68",
+    "bytes": 271,
+    "responseDate": "Thu, 31 Dec 2026 09:17:43 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:43.919359+00:00",
+    "file": "raw/center-07.json"
+  },
+  {
+    "key": "center-08",
+    "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=K%C3%B6pr%C3%BCba%C5%9F%C4%B1",
+    "sha256": "da092f684e778b232fd3a46b329762b3431268ff17fa55e4c463aeff59bbe756",
+    "bytes": 272,
+    "responseDate": "Thu, 31 Dec 2026 09:17:43 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:43.878425+00:00",
+    "file": "raw/center-08.json"
+  },
+  {
+    "key": "center-09",
+    "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Kula",
+    "sha256": "b01a3dd6191ef743760d26371bb5f8702bfd8f796c7134b42fac78c65b17e9d3",
+    "bytes": 263,
+    "responseDate": "Thu, 31 Dec 2026 09:17:43 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:43.914423+00:00",
+    "file": "raw/center-09.json"
+  },
+  {
+    "key": "center-10",
+    "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Salihli",
+    "sha256": "163b09b0c243a4dd96b86768fb6b3186001bb767bbca71d037b6a49ac827a0f2",
+    "bytes": 266,
+    "responseDate": "Thu, 31 Dec 2026 09:17:43 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:43.886232+00:00",
+    "file": "raw/center-10.json"
+  },
+  {
+    "key": "center-11",
+    "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Sar%C4%B1g%C3%B6l",
+    "sha256": "7c5a444471d113d6fd0dbfe07f35a98c27afd8303bbae50f042f2ff3db4934b4",
+    "bytes": 268,
+    "responseDate": "Thu, 31 Dec 2026 09:17:44 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:44.314868+00:00",
+    "file": "raw/center-11.json"
+  },
+  {
+    "key": "center-12",
+    "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Saruhanl%C4%B1",
+    "sha256": "a81f4048e500c4a4735658b228cd4b7fe04abb8bad261da683e156cc616f4d34",
+    "bytes": 267,
+    "responseDate": "Thu, 31 Dec 2026 09:17:44 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:44.310662+00:00",
+    "file": "raw/center-12.json"
+  },
+  {
+    "key": "center-13",
+    "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Selendi",
+    "sha256": "1d320257a68a003984a52c1ab5d4947d0947772de91ac1c01ee94efbb1ded3da",
+    "bytes": 266,
+    "responseDate": "Thu, 31 Dec 2026 09:17:44 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:44.316419+00:00",
+    "file": "raw/center-13.json"
+  },
+  {
+    "key": "center-14",
+    "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Soma",
+    "sha256": "d167eb5ce34b5cdb5701022293774dda00ff8286804557fc18f2b7439623efb8",
+    "bytes": 264,
+    "responseDate": "Thu, 31 Dec 2026 09:17:44 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:44.332815+00:00",
+    "file": "raw/center-14.json"
+  },
+  {
+    "key": "center-15",
+    "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=%C5%9Eehzadeler",
+    "sha256": "f3a46808ed3d1a8ec240b41c33dd5b729f724d2c8d3c40aab4c8b0d7fdd1002e",
+    "bytes": 270,
+    "responseDate": "Thu, 31 Dec 2026 09:17:44 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:44.350216+00:00",
+    "file": "raw/center-15.json"
+  },
+  {
+    "key": "center-16",
+    "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Turgutlu",
+    "sha256": "a19b4d8173240b82abdcf4e02b2104a3a0c936ef95c4c31fdb0f52109242c66d",
+    "bytes": 266,
+    "responseDate": "Thu, 31 Dec 2026 09:17:44 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:44.771458+00:00",
+    "file": "raw/center-16.json"
+  },
+  {
+    "key": "center-17",
+    "url": "https://servis.mgm.gov.tr/web/merkezler?il=Manisa&ilce=Yunusemre",
+    "sha256": "23994e4d2c0d0ef24ef9df1fbdf6d9fc3d0ce39213b101f11eacb03949cd7247",
+    "bytes": 268,
+    "responseDate": "Thu, 31 Dec 2026 09:17:44 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:44.781435+00:00",
+    "file": "raw/center-17.json"
+  },
+  {
+    "key": "forecast-94501",
+    "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94501",
+    "sha256": "bc64377f5dab40a656c6fa72f0fad986f840565732bba8e97eeedcbfd4c64f03",
+    "bytes": 1110,
+    "responseDate": "Thu, 31 Dec 2026 09:17:45 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:45.203109+00:00",
+    "file": "raw/forecast-94501.json"
+  },
+  {
+    "key": "forecast-94502",
+    "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94502",
+    "sha256": "1925e0bfafc0b34873ff2a84fee2d098b4810e8355a351a070a31249d2736887",
+    "bytes": 1109,
+    "responseDate": "Thu, 31 Dec 2026 09:17:45 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:45.246252+00:00",
+    "file": "raw/forecast-94502.json"
+  },
+  {
+    "key": "forecast-94503",
+    "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94503",
+    "sha256": "989ee929ac63b1ab762af2df1134ed66f6fa3b0a94c243d843b712963b351711",
+    "bytes": 1109,
+    "responseDate": "Thu, 31 Dec 2026 09:17:45 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:45.266908+00:00",
+    "file": "raw/forecast-94503.json"
+  },
+  {
+    "key": "forecast-94504",
+    "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94504",
+    "sha256": "4f550ab63286f3f310add152c10266189c3768c5471981e679e72bfbe998cd61",
+    "bytes": 1110,
+    "responseDate": "Thu, 31 Dec 2026 09:17:45 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:45.213710+00:00",
+    "file": "raw/forecast-94504.json"
+  },
+  {
+    "key": "forecast-94505",
+    "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94505",
+    "sha256": "55adbc9c8ea1ed0ee10cec772ddfc76c2ccdb38bd6947bcf56b968cd73c96d1b",
+    "bytes": 1109,
+    "responseDate": "Thu, 31 Dec 2026 09:17:45 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:45.206023+00:00",
+    "file": "raw/forecast-94505.json"
+  },
+  {
+    "key": "forecast-94506",
+    "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94506",
+    "sha256": "61387e11e67f49e2fa8763decb538ce0afa553bde24a67aa9b1f9a3b0e6fe18a",
+    "bytes": 1110,
+    "responseDate": "Thu, 31 Dec 2026 09:17:45 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:45.661072+00:00",
+    "file": "raw/forecast-94506.json"
+  },
+  {
+    "key": "forecast-94509",
+    "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94509",
+    "sha256": "a78354f5b2b03dc83aa3af89412a1820f55b1f750cc99197dbcf0988be10133c",
+    "bytes": 1110,
+    "responseDate": "Thu, 31 Dec 2026 09:17:45 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:45.673702+00:00",
+    "file": "raw/forecast-94509.json"
+  },
+  {
+    "key": "forecast-94510",
+    "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94510",
+    "sha256": "84672afa224f8ece26236cef8734c29ac21dbfbd7c8a2280f86653fa735f5fe1",
+    "bytes": 1109,
+    "responseDate": "Thu, 31 Dec 2026 09:17:45 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:45.673520+00:00",
+    "file": "raw/forecast-94510.json"
+  },
+  {
+    "key": "forecast-94511",
+    "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94511",
+    "sha256": "d1081163c296c5c74813490c711b7ac7d1f991cf9277b3169ae828f9b2ad0041",
+    "bytes": 1109,
+    "responseDate": "Thu, 31 Dec 2026 09:17:45 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:45.713354+00:00",
+    "file": "raw/forecast-94511.json"
+  },
+  {
+    "key": "forecast-94512",
+    "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94512",
+    "sha256": "bbd9d87b5f7b31a113d75ef02bf692cc9f38016c5652e51606c4200097282ff5",
+    "bytes": 1109,
+    "responseDate": "Thu, 31 Dec 2026 09:17:45 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:45.721689+00:00",
+    "file": "raw/forecast-94512.json"
+  },
+  {
+    "key": "forecast-94513",
+    "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94513",
+    "sha256": "7c2dce46e7c1edfe67b1cab9b0288da5f47b4d6132f70af7826f6ec82897ad63",
+    "bytes": 1109,
+    "responseDate": "Thu, 31 Dec 2026 09:17:46 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:46.124229+00:00",
+    "file": "raw/forecast-94513.json"
+  },
+  {
+    "key": "forecast-94514",
+    "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94514",
+    "sha256": "ac22e8618f81e91058de34fe27c7376b916e956844726ac98423ed06e33c292a",
+    "bytes": 1109,
+    "responseDate": "Thu, 31 Dec 2026 09:17:46 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:46.098264+00:00",
+    "file": "raw/forecast-94514.json"
+  },
+  {
+    "key": "forecast-94515",
+    "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94515",
+    "sha256": "6e975d688c21bc53cb12130c8c3cb2643ddd9ac7db051c1810211532be103998",
+    "bytes": 1109,
+    "responseDate": "Thu, 31 Dec 2026 09:17:45 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:46.097576+00:00",
+    "file": "raw/forecast-94515.json"
+  },
+  {
+    "key": "forecast-94516",
+    "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94516",
+    "sha256": "7fc65170ca7e83601c4494dc9d2d79f3af22a87de01e04608923f901e5921f9e",
+    "bytes": 1109,
+    "responseDate": "Thu, 31 Dec 2026 09:17:48 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:47.983396+00:00",
+    "file": "raw/forecast-94516.json"
+  },
+  {
+    "key": "forecast-94517",
+    "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94517",
+    "sha256": "d3c4d8616877813153729f11b0f1a2b3e2dfcbda97097abbd128509ec09c0442",
+    "bytes": 1110,
+    "responseDate": "Thu, 31 Dec 2026 09:17:47 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:47.977388+00:00",
+    "file": "raw/forecast-94517.json"
+  },
+  {
+    "key": "forecast-94518",
+    "url": "https://servis.mgm.gov.tr/web/tahminler/gunluk?istno=94518",
+    "sha256": "39c243817d155feb5fdbc3270aa0ef4d573bf7fc8304d956dfba728c232bc6ae",
+    "bytes": 1109,
+    "responseDate": "Thu, 31 Dec 2026 09:17:48 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:48.641202+00:00",
+    "file": "raw/forecast-94518.json"
+  },
+  {
+    "key": "observation-17184",
+    "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=17184",
+    "sha256": "11549fca736d5ef48cb511a6bb6e47714edd3fb840e164e3c3a6deba263b1a03",
+    "bytes": 495,
+    "responseDate": "Thu, 31 Dec 2026 09:17:48 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:48.638277+00:00",
+    "file": "raw/observation-17184.json"
+  },
+  {
+    "key": "observation-17186",
+    "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=17186",
+    "sha256": "38d2e55a0d0c0a0fb5d2a34b7ec758897bf75532dec4d18cac1781f8e118c96a",
+    "bytes": 496,
+    "responseDate": "Thu, 31 Dec 2026 09:17:48 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:48.599288+00:00",
+    "file": "raw/observation-17186.json"
+  },
+  {
+    "key": "observation-17746",
+    "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=17746",
+    "sha256": "1d40527f0f9520ab8a219d900d794844c3ece30e1b12d8d0710197308c9c4bf3",
+    "bytes": 486,
+    "responseDate": "Thu, 31 Dec 2026 09:18:20 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:18:20.610957+00:00",
+    "file": "raw/observation-17746.json"
+  },
+  {
+    "key": "observation-17792",
+    "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=17792",
+    "sha256": "d2505863d585e9b711a137519362f91224d3d23ccb8ac700bdada10501c6d1bd",
+    "bytes": 486,
+    "responseDate": "Thu, 31 Dec 2026 09:18:20 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:18:20.602126+00:00",
+    "file": "raw/observation-17792.json"
+  },
+  {
+    "key": "observation-17795",
+    "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=17795",
+    "sha256": "7d1c900c4ab026c2cbc79e4c81572d983b3261c53dabc144e935e7ab1a3b2a92",
+    "bytes": 508,
+    "responseDate": "Thu, 31 Dec 2026 09:17:48 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:49.054670+00:00",
+    "file": "raw/observation-17795.json"
+  },
+  {
+    "key": "observation-17797",
+    "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=17797",
+    "sha256": "545975162ebe64842b0225cedfb8a9e431293756f80c0e20a3d39d6e8ace9bd1",
+    "bytes": 487,
+    "responseDate": "Thu, 31 Dec 2026 09:17:48 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:49.098575+00:00",
+    "file": "raw/observation-17797.json"
+  },
+  {
+    "key": "observation-18040",
+    "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=18040",
+    "sha256": "8b98cc606a8a6f74b115373857dcaa7a01ff5e708e414a9e5f50a23118ab9e70",
+    "bytes": 502,
+    "responseDate": "Thu, 31 Dec 2026 09:17:48 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:49.059959+00:00",
+    "file": "raw/observation-18040.json"
+  },
+  {
+    "key": "observation-18041",
+    "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=18041",
+    "sha256": "57cffe577bd74fb9a35b0acfc877d885d4451f60f3cc86f2abc55d060a4c7900",
+    "bytes": 485,
+    "responseDate": "Thu, 31 Dec 2026 09:17:49 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:49.487507+00:00",
+    "file": "raw/observation-18041.json"
+  },
+  {
+    "key": "observation-18042",
+    "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=18042",
+    "sha256": "8152f2a04c82293a57425492139f1b3e3b6a97388c202ebc44becde39c88e454",
+    "bytes": 499,
+    "responseDate": "Thu, 31 Dec 2026 09:17:49 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:49.489796+00:00",
+    "file": "raw/observation-18042.json"
+  },
+  {
+    "key": "observation-18043",
+    "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=18043",
+    "sha256": "fec689266a63f5c109e2f8b90f07bf1693519d5c6e561e0019bba6f65e05d891",
+    "bytes": 499,
+    "responseDate": "Thu, 31 Dec 2026 09:17:49 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:49.550760+00:00",
+    "file": "raw/observation-18043.json"
+  },
+  {
+    "key": "observation-18051",
+    "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=18051",
+    "sha256": "3a619bd70d344c580dcc2ba9d9525ec30ab1304e9d206824a26b94ca3025ba2b",
+    "bytes": 483,
+    "responseDate": "Thu, 31 Dec 2026 09:17:49 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:49.925963+00:00",
+    "file": "raw/observation-18051.json"
+  },
+  {
+    "key": "observation-18052",
+    "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=18052",
+    "sha256": "988936559eafa6a54fe39c688575e50629a32296ba463b5e72bcefc0456bf6f6",
+    "bytes": 488,
+    "responseDate": "Thu, 31 Dec 2026 09:17:49 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:49.921002+00:00",
+    "file": "raw/observation-18052.json"
+  },
+  {
+    "key": "observation-18451",
+    "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=18451",
+    "sha256": "17656262632148d90f942780d329c6b6bdd174469c9f282866391bc59139fd27",
+    "bytes": 496,
+    "responseDate": "Thu, 31 Dec 2026 09:17:50 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:50.013400+00:00",
+    "file": "raw/observation-18451.json"
+  },
+  {
+    "key": "observation-18452",
+    "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=18452",
+    "sha256": "13ea20b22344d59526a922166d60e319964ff5d6b9afe77db4a0906760468407",
+    "bytes": 486,
+    "responseDate": "Thu, 31 Dec 2026 09:17:50 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:50.373122+00:00",
+    "file": "raw/observation-18452.json"
+  },
+  {
+    "key": "observation-18453",
+    "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=18453",
+    "sha256": "e15947065c7936a3e10f3aca3f04c9cb89ab52a86363c330a9c0b07e83c9b372",
+    "bytes": 497,
+    "responseDate": "Thu, 31 Dec 2026 09:17:50 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:50.350510+00:00",
+    "file": "raw/observation-18453.json"
+  },
+  {
+    "key": "observation-19137",
+    "url": "https://servis.mgm.gov.tr/web/sondurumlar?istno=19137",
+    "sha256": "d378c4d64f6897bf034c826956a76eb440e9fe0cbc79d9a74ce219acde5fd3d7",
+    "bytes": 481,
+    "responseDate": "Thu, 31 Dec 2026 09:17:50 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:17:50.433362+00:00",
+    "file": "raw/observation-19137.json"
+  },
+  {
+    "key": "regional-mgm-manisa",
+    "url": "https://izmir.mgm.gov.tr/tahmin-tum-merkezler.aspx?i=MANISA",
+    "sha256": "d659aecb686f7327bbc60f852c579b09fde38d8e24c6aff6dcf38d694c47a523",
+    "bytes": 44439,
+    "responseDate": "Thu, 31 Dec 2026 09:18:20 GMT",
+    "lastModified": null,
+    "retrievedUTC": "2026-12-31T09:18:21.799925+00:00",
+    "file": "raw/regional-mgm-manisa.html"
+  }
+]

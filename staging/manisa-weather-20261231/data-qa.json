@@ -1,0 +1,9 @@
+{
+  "districts": 17,
+  "districtsWithForecast": 17,
+  "forecastCellsVerified": 51,
+  "missing": [],
+  "freshStationObservations": 17,
+  "centralSharedStation": true,
+  "retrievalFinishedTSI": "2026-12-31T12:18:21.801810+03:00"
+}
