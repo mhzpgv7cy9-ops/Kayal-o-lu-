@@ -1,0 +1,103 @@
+{
+  "turns": [
+    {
+      "speaker": "f",
+      "start": 0.0,
+      "end": 3.94446,
+      "voice": "female-02",
+      "source_text": "Kerem, bir maçın hikâyesini yalnızca skordan okuyabilir miyiz?",
+      "source_LUFS": -20.3,
+      "source_TP": -3.8,
+      "gain_dB": 1.0
+    },
+    {
+      "speaker": "m",
+      "start": 4.16446,
+      "end": 9.16092,
+      "voice": "male-03",
+      "source_text": "Bence hayır. Bazen skoru değiştiren şey, topsuz oyunda yapılan küçük bir koşu.",
+      "source_LUFS": -21.5,
+      "source_TP": -3.4,
+      "gain_dB": 0.6
+    },
+    {
+      "speaker": "f",
+      "start": 9.40092,
+      "end": 13.43733,
+      "voice": "female-02",
+      "source_text": "Barselona'yı konuşurken önce oyuna bakalım. Gerisini sonra konuşuruz.",
+      "source_LUFS": -21.0,
+      "source_TP": -5.9,
+      "gain_dB": 1.9
+    },
+    {
+      "speaker": "m",
+      "start": 13.68733,
+      "end": 17.39746,
+      "voice": "male-03",
+      "source_text": "Anlaştık. Gazeteyi açıyorum, çayımız soğumadan başlıyoruz.",
+      "source_LUFS": -21.1,
+      "source_TP": -2.6,
+      "gain_dB": -0.2
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "end": 1.65,
+      "camera": "wide"
+    },
+    {
+      "start": 1.65,
+      "end": 4.16446,
+      "camera": "left"
+    },
+    {
+      "start": 4.16446,
+      "end": 9.40092,
+      "camera": "right"
+    },
+    {
+      "start": 9.40092,
+      "end": 13.68733,
+      "camera": "split"
+    },
+    {
+      "start": 13.68733,
+      "end": 15.48733,
+      "camera": "right"
+    },
+    {
+      "start": 15.48733,
+      "end": 17.57746,
+      "camera": "wide"
+    }
+  ],
+  "reactions": [
+    {
+      "speaker": "m",
+      "at": 3.14446,
+      "duration": 0.68
+    },
+    {
+      "speaker": "f",
+      "at": 8.36092,
+      "duration": 0.68
+    },
+    {
+      "speaker": "m",
+      "at": 12.63733,
+      "duration": 0.68
+    },
+    {
+      "speaker": "f",
+      "at": 16.59746,
+      "duration": 0.68
+    }
+  ],
+  "duration": 17.577458333333333,
+  "master": [
+    -16.3,
+    -2.0
+  ]
+}

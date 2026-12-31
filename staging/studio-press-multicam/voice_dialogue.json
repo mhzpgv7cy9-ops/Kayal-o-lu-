@@ -1,0 +1,22 @@
+[
+  {
+    "speaker": "f",
+    "voice": "female-02",
+    "text": "Kerem, bir maçın hikâyesini yalnızca skordan okuyabilir miyiz?"
+  },
+  {
+    "speaker": "m",
+    "voice": "male-03",
+    "text": "Bence hayır. Bazen skoru değiştiren şey, topsuz oyunda yapılan küçük bir koşu."
+  },
+  {
+    "speaker": "f",
+    "voice": "female-02",
+    "text": "Barselona'yı konuşurken önce oyuna bakalım. Gerisini sonra konuşuruz."
+  },
+  {
+    "speaker": "m",
+    "voice": "male-03",
+    "text": "Anlaştık. Gazeteyi açıyorum, çayımız soğumadan başlıyoruz."
+  }
+]
