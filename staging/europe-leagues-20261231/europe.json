@@ -1,0 +1,374 @@
+{
+  "title": "AVRUPA LİG MASASI",
+  "date": "2026-12-31",
+  "parts": [
+    {
+      "slug": "premier-league",
+      "title": "İngiltere | Premier League",
+      "target": 315,
+      "sources": [
+        "https://www.premierleague.com/en/news/4811134/key-talking-points-from-wednesdays-matches/",
+        "https://www.premierleague.com/en/matches/premier-league/",
+        "https://www.premierleague.com/en/clubs/3/arsenal/overview?tab=stats",
+        "https://www.premierleague.com/en/news/4713230"
+      ],
+      "rows": [
+        {
+          "title": "Yılın son tablosu",
+          "narration": "Avrupa Lig Masası'na hoş geldiniz. Önce İngiltere'ye gidiyoruz. Yılın son lig maçlarının tamamlanmasıyla Arsenal, Manchester City ile arasındaki puan farkını altıya çıkardı. Premier League'in resmî değerlendirmesi, geçen akşam Fulham deplasmanından iki bir galip dönen Arsenal'in geriden geldiğini belirtiyor. Liderin galibiyeti tek başına önemli, ama aynı hafta rakiplerinin kaybettiği puanlar farkın büyümesini sağladı. Bu akşam skorların yanı sıra, tablonun bize ne anlattığını konuşacağız.",
+          "card": "31 ARALIK 2026|Arsenal 6 puan önde|18. hafta tamamlandı",
+          "style": "headline"
+        },
+        {
+          "title": "Puan dengesi",
+          "narration": "Arsenal'in otuz sekiz puanla girdiği karşılaşmadan üç puanla ayrılması, onu kırk bir puana taşıdı. Manchester City, Everton ile golsüz berabere kalınca otuz beşte kaldı. Brighton, Tottenham karşısındaki bir bir beraberlikle otuz dört puanda. Liverpool da Aston Villa'yı mağlup ederek otuz üç puana ulaştı. Üst sırada farkı okumak önemli, çünkü puanlar yaklaşıldığında tek bir maç üç takımı birden farklı konuma taşıyabiliyor.",
+          "card": "Arsenal 41|Manchester City 35|Brighton 34|Liverpool 33",
+          "style": "bars"
+        },
+        {
+          "title": "Gol yağmuru",
+          "narration": "Aston Villa ile Liverpool'un karşılaşması yılın son akşamının öne çıkan sonuçlarından biriydi. Ev sahibi Villa iki sıfır öne geçti, Liverpool ise beş golle karşılık verdi. Sonuç, iki beş. Premier League'in resmî maç değerlendirmesinde Florian Wirtz'in performansı öne çıkarılıyor. Böyle bir skoru okurken yalnızca gol sayısına bakmamak gerekir. İlk gol sonrası oyunun değişmesi, savunmanın çizgisini koruyup koruyamadığı ve takımın topu kazandığında verdiği kararlar da maçın öyküsünü anlatır.",
+          "card": "Aston Villa 2 – 5 Liverpool|Liverpool 2 farktan döndü|30.12.2026 • kesin sonuç",
+          "style": "score"
+        },
+        {
+          "title": "Manchester United",
+          "narration": "Manchester United, Sunderland'ı iki sıfır yendi. Marcus Rashford açılış golünü tamamladı; Premier League'in değerlendirmesine göre Bruno Fernandes'in ikinci golünde de ona yardımcı oldu. United açısından temiz skor kadar hücumun farklı aşamalarından gelen katkı değerli. Bir takım birkaç iyi sonucun ardından tüm sorunlarını çözdü demek için acele etmemeli. Daha sağlam ölçü, tekrar eden iyi pozisyonlar ve rakibe verilen fırsatların azalmasıdır. Sunderland maçının ardından yeni yıldaki ilk sınav Brighton deplasmanı olacak.",
+          "card": "Manchester United 2 – 0 Sunderland|Rashford • gol ve asist|Sonraki: Brighton deplasmanı",
+          "style": "score"
+        },
+        {
+          "title": "Diğer sonuçlar",
+          "narration": "Diğer maçlarda Chelsea, Ipswich deplasmanından dört sıfırla döndü. Newcastle United ile Nottingham Forest arasında iki iki beraberlik çıktı. Coventry City evinde Brentford'a üç bir kaybetti, Crystal Palace ise Bournemouth karşısında iki sıfır yenildi. Salı günü Leeds United, Hull City'yi deplasmanda beş sıfır mağlup etmişti. Bu sonuçların her birinin farklı bir tablo etkisi var. Alt sıra, orta bölge ve zirve yarışını aynı başlık altında değerlendirmek yerine ayrı okumak daha doğru.",
+          "card": "Ipswich 0–4 Chelsea|Newcastle 2–2 Nottingham|Coventry 1–3 Brentford|Hull 0–5 Leeds",
+          "style": "results"
+        },
+        {
+          "title": "Yoğun fikstür",
+          "narration": "İngiltere'de yeni yılın ilk gününde lig heyecanı devam ediyor. Premier League, bayram döneminde takımların iki maç arasında en az altmış saat dinlenmesi için takvim düzenlemesi yaptığını açıkladı. Altmış saat kulağa uzun gelse de profesyonel bir futbolcu için doksan dakikalık maç, seyahat, uyku ve bir sonraki hazırlık birlikte düşünüldüğünde kısa bir süre. Teknik ekiplerin oyuncu değişiklikleri ve antrenman yükü, böyle haftalarda daha fazla önem taşıyor.",
+          "card": "En az 60 saat maç arası|26 Aralık – 7 Ocak dönemi|Dinlenme • Seyahat • Rotasyon",
+          "style": "analysis"
+        },
+        {
+          "title": "Yeni yılın ilk maçları",
+          "narration": "Resmî fikstüre göre bir Ocak Cuma günü Leeds United, Everton'ı ağırlayacak. İki Ocak Cumartesi günü Brighton ile Manchester United karşılaşırken Arsenal'in rakibi Ipswich Town. Liverpool, Coventry City'yi konuk edecek. Pazar günü Chelsea ile Newcastle ve Manchester City ile Tottenham eşleşmeleri var. Bu takvim ilan edilmiş programı gösteriyor, sonuç tahmini değil. Farklı ülkelerdeki saatleri yanlış çevirmemek için ekranımızda burada sadece Türkiye'den takip edilecek tarihleri veriyoruz.",
+          "card": "01 OCAK • Leeds – Everton|02 OCAK • Brighton – Man Utd|02 OCAK • Arsenal – Ipswich|03 OCAK • Man City – Tottenham",
+          "style": "fixtures"
+        },
+        {
+          "title": "Bir maçı nasıl okuyalım",
+          "narration": "Örneğin bir takım gol yedikten sonra hemen ileri çıkıyorsa, ilk bakışta saldırgan görünür. Ama geride kalan oyuncular birbirinden koparsa, rakibin hızlı atağına açık hâle gelebilir. Bu, herhangi bir takımın bu haftaki maçında kesin olarak yaşadığını söylediğimiz bir olay değil. Futbolu izlerken kullanabileceğimiz genel bir gözlem. Topun olduğu yer kadar topun olmadığı bölgeyi takip ettiğimizde, basit bir sonuç ekranı bile daha anlamlı bir hikâyeye dönüşür.",
+          "card": "TOPLU OYUNCU DEĞİL, BOŞ ALAN|Top kaybında mesafeler|Hızlı hücum • Savunma dengesi",
+          "style": "pitch"
+        },
+        {
+          "title": "Farklı takvim koşulları",
+          "narration": "Haftalık puan değişimini incelerken bir başka ayrıntı, iç saha ve deplasman dağılımı. Fulham ile Arsenal karşılaşmasında lider takım deplasmandaydı. Liverpool da Villa'nın sahasında oynadı. Ev sahibi olmanın taraftar desteği ve saha alışkanlığı açısından sağlayabileceği avantajı biliyoruz; fakat her sezon deplasmanda başarılı takımlar da bulunur. Bu nedenle bir ekibin lig sıralamasına baktıktan sonra fikstürünün nerede oynandığını kontrol etmek faydalı. Galibiyet veya beraberlik sayıları aynı olsa bile karşılaşılan rakiplerin seviyesi de farklı olabilir. Bunları ayrı bir gözlem defterine yazmak, sadece skora bakmaktan daha anlamlı bir maç takibi sunar.",
+          "card": "İç saha ve deplasman|Aynı puan, farklı rakipler|Sonuçları bağlamıyla izle",
+          "style": "analysis"
+        },
+        {
+          "title": "İngiltere kapanış",
+          "narration": "İngiltere'den çıkaracağımız son not şu: Arsenal yeni yıla avantajla giriyor, ama sezonun henüz yarısı bile kesin sonuçlanmış değil. Brighton'ın güçlü konumu, Liverpool'un son galibiyeti ve City'nin takipte kalması üst sıralardaki rekabeti canlı tutuyor. Puan tablosu bugünkü durumu anlatır; geleceğin garantisi değildir. İki ve üç Ocak tarihindeki karşılaşmalar bize yeni bir fotoğraf verecek. Şimdi yıl sonu bilançosunu İspanya'ya taşıyoruz. Orada liderin gol üretimi ve takipçiler arasındaki fark öne çıkıyor.",
+          "card": "BUGÜNKÜ DURUM ≠ SEZON SONU|Puan farkı: 6|Sırada İspanya",
+          "style": "headline"
+        }
+      ]
+    },
+    {
+      "slug": "laliga",
+      "title": "İspanya | La Liga",
+      "target": 315,
+      "sources": [
+        "https://www.laliga.com/en-GB/laliga-easports/standing",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-18",
+        "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+      ],
+      "rows": [
+        {
+          "title": "İspanya tablosu",
+          "narration": "İspanya La Liga'da yılın son puan tablosu Barcelona'nın üstünlüğünü gösteriyor. Ligin resmî sıralamasında Barcelona on sekiz maçta elli bir puan, Real Madrid aynı sayıda maçta kırk üç puan, Atletico Madrid ise otuz sekiz puanla yer alıyor. İlk üç takımın maç sayıları eşit olduğu için bu farkı doğrudan okuyabiliyoruz. Barcelona'nın Real Madrid önündeki avantajı sekiz puan. Bu, üç galibiyet değerine yaklaşan bir fark, fakat uzun sezonun sonucunu henüz belirlemiyor.",
+          "card": "Barcelona 51 • 18 maç|Real Madrid 43 • 18 maç|Atlético Madrid 38 • 18 maç",
+          "style": "bars"
+        },
+        {
+          "title": "Gol üretimi",
+          "narration": "Barcelona'nın istatistiğinde asıl dikkat çeken sayı, attığı yetmiş bir gol. Aynı dönemde on sekiz gol yemiş, averajı artı elli üç. Real Madrid kırk yedi gol atarken on dört gol yemiş; Atletico ise otuz dokuz gol atıp yirmi iki gol yemiş. Bu üç takımın skor üretim biçimlerini yalnızca bu verilerle kesinleştiremeyiz. Ancak averaj farkı, hem hücum başarısının hem de savunma sürekliliğinin lig tablosundaki birleşik etkisini göstermesi açısından önemli bir ölçü.",
+          "card": "Barcelona 71–18 • +53|Real Madrid 47–14 • +33|Atlético Madrid 39–22 • +17",
+          "style": "numbers"
+        },
+        {
+          "title": "On yedinci hafta",
+          "narration": "İspanya'da yılın son lig haftasında Barcelona, Real Sociedad'ı üç sıfır mağlup etti. Real Madrid, Deportivo deplasmanında aynı skorla kazandı. Atletico Madrid ise Celta'yı iki sıfır yendi. Üç zirve takımı da o hafta kalesini gole kapatırken, yarışın üstünde ciddi bir değişiklik yaşanmadı. Burada dikkat edilecek nokta, liderle takipçilerin aynı hafta galip geldiğinde tablodaki puan mesafesinin değişmemesi. Bu yüzden geriden gelen takım, kendi galibiyetlerinin yanında rakibinin puan kaybına da ihtiyaç duyuyor.",
+          "card": "Barcelona 3–0 Real Sociedad|Deportivo 0–3 Real Madrid|Celta 0–2 Atlético Madrid|19–20.12.2026",
+          "style": "results"
+        },
+        {
+          "title": "Avrupa bileti yarışı",
+          "narration": "İlk üç sıranın arkasında Real Betis otuz bir puanla dördüncü, Sevilla yirmi dokuz puanla beşinci, Athletic Club yirmi yedi puanla altıncı. Villarreal de yirmi yedi puanda. Bu takımlar on yedi karşılaşma oynadı. Maç sayıları farklı olan takımları değerlendirirken yalnızca toplam puanı yan yana koymak yeterli olmayabilir. Eksik maçın hangi takıma karşı oynanacağı ve iç saha avantajı gibi unsurlar önemlidir. Eksik maçı kazanılmış kabul etmek de doğru olmaz.",
+          "card": "Betis 31 • 17 maç|Sevilla 29 • 17 maç|Athletic Club 27 • Villarreal 27",
+          "style": "bars"
+        },
+        {
+          "title": "Haftanın diğer maçları",
+          "narration": "Sevilla, Racing Club karşısında dört sıfır kazandı. Valencia, Espanyol'a evinde iki sıfır kaybetti. Villarreal deplasmanda Osasuna'yı üç bir yenerken Athletic Club haftanın kapanışında Real Betis'i iki bir mağlup etti. Bu karşılaşmaların özellikle Avrupa kupalarına katılım hedefi olan ekipler için ayrı ağırlığı var. İki takımın doğrudan karşılaşması, puan tablosunda bazen iki farklı maç etkisi yaratır. Kazanan üç puan alırken rakibi aynı haftada puan ekleyememiş olur.",
+          "card": "Sevilla 4–0 Racing|Valencia 0–2 Espanyol|Osasuna 1–3 Villarreal|Athletic 2–1 Betis",
+          "style": "results"
+        },
+        {
+          "title": "Alt sıra",
+          "narration": "Resmî lig tablosunda Levante on üç, Elche on iki, Malaga beş puanda. Üç takımın da oynadığı maç sayısı on yedi. Alt sırada puan toplamak, yalnızca lider takımlardan sürpriz sonuç almakla sınırlı değildir. Benzer puanlardaki rakiplerle karşılaşmalarda alınan galibiyet doğrudan sıralamayı etkileyebilir. Bunun için takımların bir aylık programına bakmak daha anlamlıdır. Bu gece hiçbir takımın ligden düşeceğini ilan etmiyoruz; yalnızca mevcut puan konumunu anlatıyoruz.",
+          "card": "18 • Levante 13|19 • Elche 12|20 • Málaga 5|31.12.2026 tablosu",
+          "style": "bars"
+        },
+        {
+          "title": "Yeni yıl fikstürü",
+          "narration": "La Liga, iki ile dört Ocak arasında on sekizinci hafta karşılaşmalarını planladı. Cumartesi günü Rayo Vallecano ile Atletico Madrid karşılaşacak. Aynı akşam Barcelona, Espanyol deplasmanına gidecek. Pazar günü Real Madrid, Getafe'yi ağırlayacak. Yerel rakiplerle oynanan maçlar taraftarların gözünde farklı bir anlam taşır, ancak bu akşamki değerlendirmemizde derbiler için özel bir skor beklentisi oluşturmayacağız. Sonuçlar belli olduğunda resmî verilerle yeni tabloyu değerlendirmek en güvenilir yol.",
+          "card": "02 OCAK • Rayo – Atlético|02 OCAK • Espanyol – Barcelona|03 OCAK • Real Madrid – Getafe",
+          "style": "fixtures"
+        },
+        {
+          "title": "Kanat ve merkez",
+          "narration": "İspanya maçlarını izlerken dikkat edebileceğimiz genel bir oyun prensibi, kanattan gelişen hücumun merkezdeki oyuncularla bağlantısı. Hücum eden oyuncu çizgide kaldığında rakip savunma genişleyebilir. İç koridordan koşu yapan oyuncu ise açılan alanı değerlendirebilir. Çizgide top sürmek tek başına tehlike yaratmak zorunda değildir; pasın zamanlaması ve ceza sahasına giriş yapan oyuncular belirleyicidir. Ekrandaki saha şeması bu prensibi anlatan kurgusal bir eğitim örneğidir, gerçek bir maç pozisyonu değildir.",
+          "card": "KURGUSAL TAKTİK ÇİZİMİ|Genişlik → İç koridor|Pas zamanı • Alan paylaşımı",
+          "style": "pitch"
+        },
+        {
+          "title": "Sayıların oranı",
+          "narration": "Barcelona'nın yetmiş bir golünü oynadığı on sekiz maça böldüğümüzde maç başına yaklaşık dört gol görüyoruz. Real Madrid'in kırk yedi golü ise maç başına yaklaşık iki buçuk gole karşılık geliyor. Bu basit hesap sezonda ortaya çıkan gol üretimini karşılaştırmaya yardım ediyor. Ancak ortalama bir takımın her maçta aynı sayıda gol attığını göstermez. Örneğin çok farklı kazanılan tek bir maç, ortalamayı yükseltebilir. Bu yüzden maç başına verileri düzenli aralıklarla ve birden fazla ölçüyle birlikte okumak gerekir. Ekrandaki oranlar bugünkü resmî tablodan hesaplanan yuvarlatılmış değerlerdir.",
+          "card": "Barcelona • 71 / 18 = 3,94|Real Madrid • 47 / 18 = 2,61|Maç başına gol • hesaplanan",
+          "style": "compare"
+        },
+        {
+          "title": "İspanya kapanış",
+          "narration": "İspanya'dan cebimize koyacağımız bilgi, Barcelona'nın puan farkıyla birlikte çok yüksek gol üretimi. Real Madrid ve Atletico Madrid takipte, Betis ile Sevilla'nın arkasında Athletic ve Villarreal yakın puanlarda. Önemli olan bu sayılara bakarken tarihini unutmamak. Ekrandaki tablo, yıl sonuna ait resmî bir kayıt. Yeni yılın ilk maçlarıyla değişebilir. Bir sonraki durağımız Almanya. Orada liderlik farkı çok daha küçük ve ligin ilk dört takımı birkaç puan içine sığmış durumda.",
+          "card": "8 PUAN • Barcelona avantajı|71 gol / 18 maç|Sırada Almanya",
+          "style": "headline"
+        }
+      ]
+    },
+    {
+      "slug": "bundesliga",
+      "title": "Almanya | Bundesliga",
+      "target": 314,
+      "sources": [
+        "https://www.bundesliga.com/en/bundesliga/table",
+        "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14",
+        "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15",
+        "https://www.bundesliga.com/de/bundesliga/news/winterpause-2027-titelrennen-bayern-muenchen-leverkusen-dortmund-freiburg-40571",
+        "https://www.bundesliga.com/en/bundesliga/news/calendar-for-2026-27-season-world-cup-34676"
+      ],
+      "rows": [
+        {
+          "title": "Dört takım, iki puan",
+          "narration": "Almanya Bundesliga'da on dördüncü hafta sonrasında son derece sıkışık bir zirve tablosu var. Bayer Leverkusen otuz bir puanla lider, Freiburg otuz puanla ikinci, Borussia Dortmund aynı puanla üçüncü. Bayern Münih ise yirmi dokuz puanla dördüncü sırada. Yani ilk dört takım arasında toplam iki puan var. Bundesliga'nın resmî tablosu bu yakınlığı açıkça gösteriyor. Almanya'da yılın son lig maçları oynandı ve futbolcular Ocak ayındaki dönüşe hazırlanıyor.",
+          "card": "Leverkusen 31|Freiburg 30|Dortmund 30|Bayern Münih 29",
+          "style": "bars"
+        },
+        {
+          "title": "Leverkusen'in zirvesi",
+          "narration": "Leverkusen, yılın son lig haftasında Eintracht Frankfurt'u dört bir yenerek liderlik koltuğuna oturdu. Resmî sıralamada on dört maçta on galibiyet, bir beraberlik ve üç yenilgisi bulunuyor. Otuz altı gol atıp yirmi gol yemiş durumda. Bu tablo bize hücumda yüksek üretimin yanı sıra kaybedilen üç maçın da var olduğunu gösteriyor. Şampiyonluk yarışının böylesine yakın olduğu bir sezonda, tek bir kötü haftadan sonra büyük değişiklikler yaşanabileceğini unutmamak gerekir.",
+          "card": "Leverkusen 4–1 Frankfurt|10 G • 1 B • 3 M|36–20 gol",
+          "style": "score"
+        },
+        {
+          "title": "Takipçilerin haftası",
+          "narration": "Dortmund, Leipzig deplasmanında iki sıfır kaybetti. Freiburg ise Stuttgart'ı iki bir mağlup etti ve Dortmund ile eşit puana ulaştı. Bayern Münih, Werder Bremen karşısında iki sıfır kazandı. Bu üç sonuç liderin gerisindeki sıralamayı iyice sıkıştırdı. Freiburg ile Dortmund'un puanları eşit; resmî sıralamada Freiburg ikinci. İki takım arasında gol averajının farklı olması burada önemli. Freiburg'un averajı artı on beş, Dortmund'un artı on. Sayısal eşitlik, bütün istatistikler eşittir demek değildir.",
+          "card": "Leipzig 2–0 Dortmund|Freiburg 2–1 Stuttgart|Bayern 2–0 Bremen",
+          "style": "results"
+        },
+        {
+          "title": "Hücum ve savunma",
+          "narration": "Bayern Münih, zirvedeki dört takım içinde artı yirmi bir averajla dikkat çekiyor. Otuz dört gol atıp on üç gol yemiş. Dortmund da on üç gol yemiş, ancak attığı gol sayısı yirmi üç. Bu tür veriler bir takımın genel sezon performansını karşılaştırmakta işe yarıyor. Bir maçtaki oyun planı hakkında kesin bilgi vermiyor. Bir takım gol sayısını yükseltirken savunmadaki dengeyi de koruyabiliyorsa, kazançlı bir oyun anlayışı geliştirebilme ihtimali artar.",
+          "card": "Bayern 34–13 • +21|Dortmund 23–13 • +10|Freiburg 30–15 • +15",
+          "style": "numbers"
+        },
+        {
+          "title": "Orta sıradan notlar",
+          "narration": "Augsburg, Paderborn'u üç iki mağlup etti. Hoffenheim, Union Berlin deplasmanında beş bir kazandı. Schalke de Mönchengladbach karşısında iki bir galip geldi. Mainz ile Köln iki iki, Elversberg ile Hamburg bir bir berabere kaldı. Bütün bu sonuçlar on dördüncü haftanın resmî skorları. Orta sıralarda bazen üç puan birkaç basamaklık sıçrama anlamına gelebiliyor. Buna karşılık yakın puanlı rakiplerin aynı hafta kazandığı durumlarda sıralamada yükselmek zorlaşabiliyor.",
+          "card": "Augsburg 3–2 Paderborn|Union Berlin 1–5 Hoffenheim|Schalke 2–1 M'gladbach|Mainz 2–2 Köln",
+          "style": "results"
+        },
+        {
+          "title": "Kış arası takvimi",
+          "narration": "Almanya'da ilk lig karşılaşmaları sekiz Ocak Cuma günü yeniden başlayacak. Bundesliga'nın açıkladığı programa göre on gün içerisinde yirmi yedi maç planlanıyor. Dortmund'un Mainz ile karşılaşması dönüşün açılışını oluşturuyor. Takımların kış arasından birden yoğun fikstüre geçmesi, antrenman planını önemli hâle getiriyor. Hazırlık döneminde yapılan ağır çalışmalar ile maç öncesinde tazelenmek arasında denge kurulur. Bu açıklama genel spor planlamasıyla ilgilidir; herhangi bir futbolcunun sakatlık durumuna ilişkin tahmin yürütmüyoruz.",
+          "card": "08 OCAK • Dortmund – Mainz|10 günde 27 maç|Kış dönemi dönüşü",
+          "style": "fixtures"
+        },
+        {
+          "title": "On beşinci hafta",
+          "narration": "Dokuz Ocak Cumartesi günü Freiburg Köln deplasmanına gidecek. Bayern Münih, Mönchengladbach ile karşılaşacak. Ertesi gün lider Bayer Leverkusen'in rakibi Hamburg. Aynı hafta Hoffenheim, Elversberg'i ağırlayacak; Frankfurt ile Schalke'nin maçı da programda. Bu eşleşmelerin sonucu belirsiz. Yalnızca şu anki tabloya göre liderliğin ne kadar yakın olduğunu biliyoruz. Takımlardan birinin beraberliği veya yenilgisi, diğerlerinin sonucuna bağlı olarak sıralamanın değişmesine zemin hazırlayabilir.",
+          "card": "09 OCAK • Köln – Freiburg|09 OCAK • Gladbach – Bayern|10 OCAK • Hamburg – Leverkusen",
+          "style": "fixtures"
+        },
+        {
+          "title": "Top kaybı sonrası",
+          "narration": "Almanya'da izleyiciler için genel bir taktik gözlem önerelim. Hücum yapan takım ceza sahasına çok sayıda oyuncuyla girdiğinde, top kaybı sonrası geride kalanların sayısı kritik hâle gelir. Rakip topu kazandığı anda ilk pasın hangi yöne atıldığına dikkat edin. Topa yakın iki oyuncunun baskı yapması, diğerlerinin ise geri pas yollarını ve merkezi kapatması farklı görevlerdir. Gösterdiğimiz soyut saha şeması, gerçek bir Bundesliga karşılaşmasının kaydı değildir; futbol öğrenme amaçlıdır.",
+          "card": "KURGUSAL TAKTİK ÇİZİMİ|Top kaybı → İlk tepki|Yakın baskı • Merkez dengesi",
+          "style": "pitch"
+        },
+        {
+          "title": "Puanı doğru yorumlamak",
+          "narration": "Almanya'da ilk dört takımın tamamı on dört maç oynadı. Bu da puan farklarını doğrudan karşılaştırmayı mümkün kılıyor. Leverkusen otuz bir puan topladı; Freiburg ve Dortmund otuzar, Bayern yirmi dokuz puanda. Bayern'in puanı daha düşük olsa da averajı diğer üç takımınkinden yüksek. Futbolsever açısından bu iki veri birbiriyle çelişmez. Puan, karşılaşmadan alınan sonucu ölçer. Averaj ise bütün maçlardaki gol farkını bir araya getirir. Bir maçta dört farkla kazanmak veya tek farkla kazanmak aynı üç puanı getirir. Bir sezonun istatistiklerinden tek bir göstergenin tüm gerçeği anlatmasını beklememeliyiz.",
+          "card": "Puan • Galibiyet ve beraberlik|Averaj • Gol farkı|Aynı 3 puan, farklı skor",
+          "style": "compare"
+        },
+        {
+          "title": "Almanya kapanış",
+          "narration": "Bundesliga'nın kış arasına girerken yaşadığı tablo futbolun uzun yolculuğunu bize hatırlatıyor. Leverkusen birinci, Freiburg ile Dortmund hemen arkasında, Bayern ise yalnızca iki puan geride. On dördüncü haftadaki sonuçlar zirveyi değiştirdi ama yarış bitmedi. Sekiz Ocak'tan sonra yoğun takvimde aynı tabloyu yeniden okumak gerekecek. Sonraki durağımız İtalya. Serie A'da lider Lazio namağlup durumda; İnter'in gol üretimi ve üçüncülük çevresindeki yakın puanlar ayrı bir tablo ortaya koyuyor.",
+          "card": "ZİRVEDE 2 PUAN FARK|Leverkusen • Freiburg • Dortmund • Bayern|Sırada İtalya",
+          "style": "headline"
+        }
+      ]
+    },
+    {
+      "slug": "seriea",
+      "title": "İtalya | Serie A",
+      "target": 314,
+      "sources": [
+        "https://en.legaseriea.it/team/lazio",
+        "https://en.legaseriea.it/team/inter",
+        "https://en.legaseriea.it/serie-a/news/serie-a-s-top-ten-strengths-and-ambitions",
+        "https://en.legaseriea.it/serie-a/news/serie-a-enilive-returns-with-matchday-17",
+        "https://en.legaseriea.it/serie-a/fixtures-results"
+      ],
+      "rows": [
+        {
+          "title": "Serie A tablosu",
+          "narration": "İtalya Serie A'da on altı lig karşılaşması sonrasında Lazio kırk iki puanla birinci sırada. İnter otuz yedi, Milan otuz beş, Roma ve Como otuz üç puanda. Juventus yirmi yedi puanla altıncı sırada. Lega Serie A'nın resmî verilerine göre ilk altı takımın tamamı on altı maç oynadı. Bu nedenle zirvedeki beş puanlık fark açıkça görülebiliyor. Lazio'nun teknik direktörü Gennaro Gattuso yönetimindeki performansı, ligin ilk bölümünün önemli gelişmelerinden biri.",
+          "card": "Lazio 42|Inter 37|Milan 35|Roma 33 • Como 33",
+          "style": "bars"
+        },
+        {
+          "title": "Namağlup lider",
+          "narration": "Lazio'nun ilk on altı maçta on üç galibiyet ve üç beraberliği var. Henüz lig yenilgisi almadı. Kırk gol atıp on beş gol yemiş, artı yirmi beş averaja sahip. Bir takımın namağlup olması, her maçta rakibine aynı üstünlüğü kurduğu anlamına gelmez. Bazı galibiyetler açık farkla, bazıları tek gollük farkla alınır. Ama uzun bir süre kaybetmemek, en azından elde edilen sonuçlar açısından istikrarlı bir başlangıcı gösteriyor.",
+          "card": "Lazio • 16 maç|13 G • 3 B • 0 M|40–15 gol • +25",
+          "style": "numbers"
+        },
+        {
+          "title": "Lazio'nun son maçı",
+          "narration": "Lazio, on altıncı haftada Frosinone deplasmanında altı iki kazanarak takvim yılını güçlü bir lig sonucu ile kapattı. Aynı hafta İnter, Lecce'yi deplasmanda beş bir mağlup etti. İki zirve takımının da galip gelmesi, aradaki beş puanlık farkın korunmasına neden oldu. Bu skorlar toplam gol üretiminde dikkat çekici. Fakat sezonun tamamını tek bir haftanın sonuçları üzerinden değerlendirmek yerine, farklı rakiplere karşı alınan sonuçları birlikte okumak daha sağlıklı olur.",
+          "card": "Frosinone 2–6 Lazio|Lecce 1–5 Inter|18.12.2026 • kesin sonuç",
+          "style": "results"
+        },
+        {
+          "title": "İnter'in hücum rakamı",
+          "narration": "İnter, on altı maçta kırk sekiz gol atarak ligin en çok gol atan ekibi konumunda. Yirmi beş gol yemiş, artı yirmi üç averajla Lazio'nun çok yakınında. İki takım arasında gol üretiminden daha fazla şey var. İnter'in attığı gol sayısı daha yüksek olmasına rağmen toplam puanı beş daha düşük. Bu durum futbolun temel hesabını yeniden hatırlatıyor: Bir lig sezonunda her maçın galibiyet değeri üç puan. Tek maçta çok gol atmak, sonraki maçın puanını garanti etmiyor.",
+          "card": "Inter • 48 gol|25 gol yedi • +23|Lazio'nun 5 puan gerisinde",
+          "style": "numbers"
+        },
+        {
+          "title": "Milan, Roma ve Como",
+          "narration": "Milan otuz beş puanla üçüncü sırada. Roma ve Como otuz üçer puanda. Roma kırk bir gol atarken Como yirmi altı gol üretmiş. Como'nun yediği gol sayısı on dört, Roma'nın on yedi. Puanları aynı olan iki ekibin gol dengesi birbirinden farklı. Buradan her iki takımdan birinin kesin olarak daha iyi futbol oynadığını çıkaramayız. Puan tablosu birçok farklı oyun biçiminin benzer sonucu üretebildiğini gösteriyor. İzleyici açısından değerli olan da bu farkları doğru anlamaktır.",
+          "card": "Milan 35 • 32–16|Roma 33 • 41–17|Como 33 • 26–14",
+          "style": "numbers"
+        },
+        {
+          "title": "Yeni yılın açılışı",
+          "narration": "Serie A'da yeni yılın ilk haftası iki Ocak Cumartesi günü Cagliari ile Genoa karşılaşmasıyla başlayacak. Aynı gün lider Lazio, Fiorentina deplasmanına gidecek; Torino ise Venezia'yı ağırlayacak. Pazar günü İnter'in rakibi Sassuolo. Bologna ile Juventus karşılaşması da o günün programında. Bu karşılaşmaların sonucu henüz belli değil. Ligin resmî fikstüründeki günleri esas alıyoruz. Özellikle zirvedeki iki takımın farklı rakiplere karşı göstereceği performans, bir sonraki puan tablosunu şekillendirecek.",
+          "card": "02 OCAK • Cagliari – Genoa|02 OCAK • Fiorentina – Lazio|03 OCAK • Inter – Sassuolo|03 OCAK • Bologna – Juventus",
+          "style": "fixtures"
+        },
+        {
+          "title": "Doğrudan karşılaşma",
+          "narration": "Lazio ve İnter, altı Ocak Çarşamba günü on sekizinci hafta kapsamında karşı karşıya gelecek. Lega Serie A, bu eşleşmeyi yeni yılın öne çıkan futbol randevularından biri olarak duyurdu. İki takımın bugün aralarında beş puan bulunduğunu biliyoruz; iki Ocak ve üç Ocak maçları oynandıktan sonra fark değişebilir. Karşılaşmadan önce sonuç ilan etmek yerine yeni puan durumunu beklemek gerekir. Birbirine rakip iki ekip arasında oynanan maç, her ikisinin de sıralamasını aynı anda etkileyebilir.",
+          "card": "06 OCAK • Lazio – Inter|18. hafta • ilan edilen fikstür|Mevcut fark 5, değişebilir",
+          "style": "fixtures"
+        },
+        {
+          "title": "Ceza sahası çevresi",
+          "narration": "İtalya futbolunu izleyenler için genel bir taktik örneği. Savunma yapan takım ceza sahasının çevresinde çok sayıda oyuncu topladığında, hücum oyuncusu şut açısını kaybedebilir. Böyle bir durumda geriye çıkarılan pas, yeni bir atak açısı yaratabilir. İçeri koşan oyuncu ile ceza sahası dışındaki takım arkadaşı birbirini tamamlar. Ekrandaki şema gerçek bir Serie A maçının görüntüsü değildir. Bir karşılaşmada şut ve pas kararlarını takip etmeyi kolaylaştıran özgün, kurgusal bir çizimdir.",
+          "card": "KURGUSAL TAKTİK ÇİZİMİ|Kalabalık ceza sahası|Geri pas • Yeni şut açısı",
+          "style": "pitch"
+        },
+        {
+          "title": "Sezonun iki ölçüsü",
+          "narration": "İtalya lig tablosunda Lazio ile İnter toplam puan bakımından birbirinden ayrışırken, iki takımın gol farkı yakın. Lazio artı yirmi beş, İnter artı yirmi üç averaja sahip. Ekrandaki bu karşılaştırma, hücum ve savunma rakamlarına aynı anda bakmanın önemini gösteriyor. Bir ekip çok gol atarken çok gol yerse bazı karşılaşmalarda galibiyeti korumakta zorlanabilir; bu genel bir futbol ihtimalidir, iki takımın belirli maçlarına dair kesin tespit değildir. Yenen gol, atılan gol, galibiyet sayısı ve maç sayısını birlikte değerlendirmek, teknik yorumun daha dengeli kalmasını sağlar.",
+          "card": "Lazio +25 • 42 puan|Inter +23 • 37 puan|Averaj ve puan farklı ölçüler",
+          "style": "compare"
+        },
+        {
+          "title": "İtalya kapanış",
+          "narration": "Serie A'dan son notumuz, Lazio'nun namağlup sezon başlangıcı, İnter'in gol üretimi ve Milan, Roma ile Como'nun yakın konumları. Yeni yılın ilk haftasında tabloya yeni puanlar eklenecek. Özellikle altı Ocak'taki Lazio ve İnter karşılaşmasından önce iki takımın ilk hafta sonuçlarını takip etmek gerekiyor. Bu akşam İtalya'yı noktalarken, sıradaki durağımız Fransa. Ligue bir'de Paris Saint Germain önde; takipçiler arasındaki puanlar ise çok daha yakın. Orada da şut sayıları, sonuç ve puan tablosunun farkını konuşacağız.",
+          "card": "Lazio 42 • namağlup|Inter 37 • 48 gol|Sırada Fransa",
+          "style": "headline"
+        }
+      ]
+    },
+    {
+      "slug": "ligue1",
+      "title": "Fransa | Ligue 1",
+      "target": 314,
+      "sources": [
+        "https://ligue1.com/en/calendar/ligue1",
+        "https://ligue1.com/fr/articles/l1_article_6193-",
+        "https://ligue1.com/fr/articles/l1_article_6196-",
+        "https://ligue1.com/fr/articles/l1_article_6192-",
+        "https://ligue1.com/en/articles/l1_article_5292-the-2026-27-ligue-1-mcdonald-s-calendar-is-released"
+      ],
+      "rows": [
+        {
+          "title": "Fransa'nın üst sırası",
+          "narration": "Fransa Ligue bir'de on dördüncü maç haftasının ardından Paris Saint Germain otuz beş puanla birinci sırada. Resmî tablonun ikinci sırasında Marsilya yirmi altı, üçüncü sırasında Paris FC yirmi dört puanda. Lyon, Monaco ve Rennes yirmi üçer puanla birbirlerine çok yakın. Lille ve Lorient yirmi ikişer puanla bu grubun hemen arkasında. Birincinin avantajı dokuz puan, ancak ikinci ile sekizinci arasında yalnızca dört puan bulunuyor. Avrupa kupaları hedefleyen ekipler için rekabet oldukça yoğun.",
+          "card": "PSG 35|Marsilya 26|Paris FC 24|Lyon • Monaco • Rennes 23",
+          "style": "bars"
+        },
+        {
+          "title": "Paris'in son maçı",
+          "narration": "Paris Saint Germain, yılın son lig haftasında Paris FC'yi iki sıfır mağlup etti. Ligue bir'in resmî istatistik değerlendirmesine göre bu, lider takımın ligde üst üste on birinci galibiyetiydi. Paris FC aynı şehirde mücadele ediyor ve bugün üçüncü sırada. Şehir içi rekabetin futbol kültürüne ayrı bir renk kattığını söyleyebiliriz. Ancak iki takımın sezon sonunu nasıl tamamlayacağını bugünden belirlemek mümkün değil. Mevcut galibiyet serisini Ocak programıyla birlikte değerlendirmek gerekecek.",
+          "card": "PSG 2–0 Paris FC|11 galibiyet art arda|14. hafta • arşiv sonuç",
+          "style": "score"
+        },
+        {
+          "title": "Marsilya'nın deplasmanı",
+          "narration": "On üç Aralık'ta oynanan Lyon ve Marsilya karşılaşmasında Marsilya iki bir kazandı. Ligue bir'in maç sonrası resmî yazısında Amine Gouiri'nin iki golle sonucu belirlediği aktarılıyor. Böyle bir deplasman galibiyeti, Marsilya'nın ikinci sıradaki konumuna doğrudan katkı yaptı. Lyon ise ilk sıraları takip etmeye devam ediyor. Bir takımın aynı hafta rakibinden daha fazla pozisyon üretmesi her zaman daha çok puan alacağı anlamına gelmez. Fransa'daki bu karşılaşmada bunu veriler üzerinden görebiliyoruz.",
+          "card": "Lyon 1–2 Marsilya|Gouiri • 2 gol|13.12.2026 • kesin sonuç",
+          "style": "score"
+        },
+        {
+          "title": "Şut sayısı ve sonuç",
+          "narration": "Ligue bir'in resmî maç değerlendirmesi, Marsilya'nın Lyon karşısında altı şut çektiğini, Lyon'un ise yirmi yedi şut denediğini belirtiyor. Buna rağmen skor Marsilya lehine iki bir sonuçlandı. Tek başına şut adedi, hücum kalitesinin veya bir maçın galibinin kesin ölçüsü değildir. Şutun nereden çekildiği, kalecinin konumu, savunmanın baskısı ve pozisyonun bitirilişi gibi ayrıntılar önemlidir. Resmî sonuç ile resmî şut sayısını ayrı ayrı gösteriyoruz; görmediğimiz pozisyonlar hakkında kesin hüküm vermiyoruz.",
+          "card": "Lyon 27 şut|Marsilya 6 şut|Sonuç 1–2 • Şut ≠ gol",
+          "style": "compare"
+        },
+        {
+          "title": "Diğer son hafta notları",
+          "narration": "Rennes, Monaco'yu dört iki mağlup etti. Resmî istatistik yazısında Mahamadou Nagida'nın bu maçta üç gol pası verdiği belirtiliyor. Lorient, Lille karşısında iki sıfır galip geldi ve bu sezon sekizinci kez lig maçında kalesini gole kapattı. Lens ise Nice'i deplasmanda iki bir yendi. Bu sonuçlar takipçi grubundaki rekabetin hareketli olduğunu gösteriyor. Farklı istatistiklere dikkat etmek, futbolu sadece en çok gol atan takım üzerinden okumaktan daha geniş bir bakış sağlıyor.",
+          "card": "Rennes 4–2 Monaco|Lorient 2–0 Lille|Nice 1–2 Lens|Nagida • 3 asist",
+          "style": "results"
+        },
+        {
+          "title": "Fikstürün dönüşü",
+          "narration": "Fransa'da lig karşılaşmalarının dönüşü iki ve üç Ocak hafta sonu olarak planlandı. Cumartesi günü Brest, Marsilya'yı ağırlayacak. Lorient ile Auxerre ve Monaco ile Nice karşılaşacak. Pazar günü Le Mans, Lyon'u konuk edecek; Lille ile Strasbourg da o gün karşı karşıya gelecek. Bu maçların tarihlerini Ligue bir'in resmî takviminden aldık. Ekranda yer alan eşleşmeleri sonuç olarak değil, yeni yılın ilk lig programı olarak değerlendirin. Takvimde değişiklik olursa resmî duyurular önceliklidir.",
+          "card": "02 OCAK • Brest – Marsilya|02 OCAK • Monaco – Nice|03 OCAK • Le Mans – Lyon",
+          "style": "fixtures"
+        },
+        {
+          "title": "Paris FC ve PSG",
+          "narration": "Pazar günü Paris FC'nin rakibi Le Havre. Lider Paris Saint Germain ise Lens deplasmanına gidecek. Lens, resmî tabloda onuncu sırada ve yirmi puanda. Paris FC bugün üçüncü konumda bulunmasına rağmen ikinci ve dördüncü sıralarla arasındaki mesafeler çok küçük. Bu nedenle kendi maçından alacağı puanın sıralamaya etkisi, aynı haftada diğer ekiplerin sonuçlarına da bağlı olacak. Bu hafta sonunu Fransa'da puan tablosunun takipçi grubu açısından izlemek ilginç olabilir.",
+          "card": "03 OCAK • Paris FC – Le Havre|03 OCAK • Lens – PSG|Paris FC 24 • Lens 20",
+          "style": "fixtures"
+        },
+        {
+          "title": "Maç verisini okuma",
+          "narration": "Beş Avrupa ligini karşılaştırdığımızda, aynı tarihli tablolarda oynanan maç sayılarının farklı olduğunu gördük. İngiltere'de on sekiz hafta oynanırken Almanya ve Fransa'da on dört maçlık tablolar var. Bu nedenle farklı liglerin liderlerini doğrudan toplam puan üzerinden yarıştırmak sağlıklı değildir. Daha açıklayıcı bir karşılaştırma için takım başına maç sayısı, maç başına puan veya gol ortalaması gibi oranlar kullanılabilir. Yine de liglerin farklı takımları ve fikstür koşulları bulunduğunu göz önünde tutmak gerekir.",
+          "card": "İngiltere 18 • İspanya 17/18|Almanya 14 • İtalya 16 • Fransa 14|Toplam puan tek başına değil",
+          "style": "compare"
+        },
+        {
+          "title": "Rennes ve Lorient",
+          "narration": "Fransa'nın resmî hafta değerlendirmesinde Rennes için ilginç bir sayı var. On dört maç sonunda otuz iki gol atıp otuz gol yemiş durumda. Lorient ise Lille galibiyetinin ardından sezonun sekizinci golsüz kapanışını, yani kalesini gole kapattığı sekizinci maçını yaşamıştı. Bu iki örnek farklı istatistiklerin farklı hikâyeler anlatabileceğini gösteriyor. Bir takımın hücum verimi, diğerinin savunma sürekliliği ile aynı kavram değildir. Takımları aynı ölçünün içine sıkıştırmadan, maç başına ve sezon toplamı olarak ayrı ayrı değerlendirmek futbol analizini daha dürüst ve anlaşılır kılar.",
+          "card": "Rennes • 32 attı / 30 yedi|Lorient • 8 gole kapalı maç|İki farklı istatistik",
+          "style": "compare"
+        },
+        {
+          "title": "Avrupa masası kapanış",
+          "narration": "Avrupa Lig Masası'nın sonuna geldik. İngiltere'de Arsenal altı puan önde. İspanya'da Barcelona ile Real Madrid arasındaki fark sekiz. Almanya'da ilk dört takım iki puan içinde. İtalya'da Lazio namağlup liderliğini koruyor. Fransa'da Paris Saint Germain zirvede, takip eden ekipler çok yakın. Ekranlarımızdaki bütün puanlar ve sonuçlar otuz bir Aralık itibarıyla resmî lig kayıtlarından derlendi. Ocak karşılaşmaları oynandıkça yeni bilgiler ortaya çıkacak. Kayalıoğluspor TV'de bizi izlediğiniz için teşekkür ederiz.",
+          "card": "31 ARALIK • YIL SONU DURUMU|5 lig • 5 farklı tablo|Kayalıoğluspor TV",
+          "style": "headline"
+        }
+      ]
+    }
+  ]
+}
