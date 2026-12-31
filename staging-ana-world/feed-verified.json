@@ -1,0 +1,181 @@
+{
+  "preparedAt": "2026-12-31T12:24:00+03:00",
+  "opening": "Bu bir teknik denemedir. Yayın amaçlı değildir. Ses ve görüntü akışını kontrol ediyoruz.",
+  "closing": "Teknik görüntü ve ses denemesi burada sona eriyor.",
+  "stories": [
+    {
+      "id": "01-ulasim",
+      "category": "TÜRKİYE",
+      "display_title": "YILBAŞI GECESİ ULAŞIM DÜZENİ",
+      "subtitle": "31 Aralık'ı 1 Ocak'a bağlayan gece • Ankara ve İzmir",
+      "rows": [
+        "Ankara • 58 metro ring güzergâhı, 122 ek otobüs seferi",
+        "Ankara • 00:00–05:00 arasında toplam 222 gece servisi",
+        "İzmir • Metro seferleri 05:00'a kadar",
+        "1 Ocak • Kamuya ait belirli raylı sistem hatları ücretsiz"
+      ],
+      "assets": [
+        "ankara-metro",
+        "izmir-metro",
+        "facts"
+      ],
+      "source": "EGO • İzmir Büyükşehir Belediyesi • 30 Aralık 12173 sayılı karar",
+      "sourceUrls": [
+        "https://www.ego.gov.tr/tr/haber/6580/yilbasi-gecesi-toplu-ulasimda-ilave-sefer-duzenlemesi",
+        "https://izmir.bel.tr/tr/Haberler/izmir-de-yilbasi-gecesi-toplu-ulasima-ek-sefer-duzenlemesi/60131/156",
+        "https://www.resmigazete.gov.tr/30.12.2026"
+      ],
+      "intro": "İlk teknik örnekte Ankara ve İzmir'in ulaşım görüntülerini kontrol ediyoruz.",
+      "body": "Bu kayıt bir teknik önizlemedir. Burada gerçek arşiv fotoğrafları yer alıyor. Görsel yerleşim, yazıların okunabilirliği ve ses düzeyi kontrol ediliyor. Yayında kullanılacak metin daha sonra doğrulanmış bilgilerle hazırlanacak."
+    },
+    {
+      "id": "02-video",
+      "category": "TEKNİK TEST",
+      "display_title": "ARŞİVDE HAREKETLİ GÖRÜNTÜ TESTİ",
+      "subtitle": "Yalnız test | Son haber görüntüsü değildir",
+      "source": "Arşiv medya ve teknik doğrulama",
+      "sourceUrls": [
+        "https://commons.wikimedia.org/"
+      ],
+      "rows": [
+        "2012 arşiv görüntüsü",
+        "Geçişlerde aynı ses",
+        "30 kare/saniye"
+      ],
+      "assets": [
+        "sydney-clip",
+        "sydney-harbour",
+        "facts"
+      ],
+      "intro": "Şimdi hareketli arşiv görüntüsüne geçiyoruz. Bu eski görüntü güncel kutlama görüntüsü olarak sunulmuyor.",
+      "body": "Arşiv görüntüsünün üzerinde kaynak tarihi ve lisans bilgileri gösteriliyor. Orijinal kayıttan ses kullanılmıyor. Önceki sunucunun aynı sesi kesintisiz devam ediyor. Görüntü oynatımı sona erdikten sonra ekranda fotoğraf ve bilgi kartı beliriyor. Son olarak yine stüdyoya döneceğiz."
+    }
+  ],
+  "photos": {
+    "ankara-metro": {
+      "id": "ankara-metro",
+      "name": "Ankara Metrosunun hareket edişi.webm",
+      "label": "Ankara Metrosu • 2023",
+      "allowed": [
+        "CC BY 4.0"
+      ],
+      "note": "Önceki bir metro seferi; klip kısaltılmış, özgün ses kaldırılmıştır.",
+      "ImageDescription": "Ankara Metrosunun hareket edişi",
+      "DateTimeOriginal": "2023-12-31",
+      "Artist": "Kayra",
+      "Credit": "Own work",
+      "LicenseShortName": "CC BY 4.0",
+      "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "UsageTerms": "Creative Commons Attribution 4.0",
+      "Restrictions": "",
+      "Copyrighted": "True",
+      "AttributionRequired": "true",
+      "file": "ankara-metro.webm",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/5/59/Ankara_Metrosunun_hareket_edi%C5%9Fi.webm",
+      "url": "https://commons.wikimedia.org/wiki/File:Ankara_Metrosunun_hareket_edi%C5%9Fi.webm",
+      "license": "CC BY 4.0",
+      "credit": "Kayra",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sha256": "2ade0f3b601cbba7d9396893afba4c73056979e512be17fbc3a59aa20ac19c26",
+      "originalBytes": 9117777,
+      "sourceType": "video",
+      "duration": 28.985,
+      "sourceAudioUsed": false,
+      "sourceAlterations": "Proportional display, unchanged photograph; videos shortened with archive audio removed; source/date label outside image."
+    },
+    "izmir-metro": {
+      "id": "izmir-metro",
+      "name": "Izmir metrosu - bolge duragi.jpg",
+      "label": "İzmir Metrosu, Bölge istasyonu • 2006",
+      "allowed": [
+        "CC BY-SA 3.0"
+      ],
+      "note": "Önceki tarihli istasyon fotoğrafı.",
+      "ImageDescription": "İzmir Metrosu Bölge Durağı.",
+      "DateTimeOriginal": "16 September 2006 (original upload date)",
+      "Artist": "Fcn at Turkish Wikipedia",
+      "Credit": "Transferred from tr.wikipedia to Commons.",
+      "LicenseShortName": "CC BY-SA 3.0",
+      "LicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+      "Restrictions": "",
+      "Copyrighted": "True",
+      "AttributionRequired": "true",
+      "file": "izmir-metro.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/8/82/Izmir_metrosu_-_bolge_duragi.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Izmir_metrosu_-_bolge_duragi.jpg",
+      "license": "CC BY-SA 3.0",
+      "credit": "Fcn at Turkish Wikipedia",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sha256": "86b5d1def9201e665be24cff82ef5af36a53c271edc6fdcfe41856f26b2f17e7",
+      "originalBytes": 85089,
+      "sourceType": "photo",
+      "duration": null,
+      "sourceAudioUsed": false,
+      "sourceAlterations": "Proportional display, unchanged photograph; videos shortened with archive audio removed; source/date label outside image."
+    },
+    "sydney-harbour": {
+      "id": "sydney-harbour",
+      "name": "Harbour bridge from Opera house.JPG",
+      "label": "Sydney Harbour Bridge • 1 Nisan 2013",
+      "allowed": [
+        "CC0"
+      ],
+      "note": "Kent simgesinin tarihli fotoğrafı.",
+      "ImageDescription": "A look at Sydney Harbour Bridge from outside the Opera House.",
+      "DateTimeOriginal": "2013-04-01 04:48:19",
+      "Artist": "Ypsilon from Finland",
+      "Credit": "Own work",
+      "LicenseShortName": "CC0",
+      "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+      "Restrictions": "",
+      "Copyrighted": "True",
+      "AttributionRequired": "false",
+      "file": "sydney-harbour.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Harbour_bridge_from_Opera_house.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Harbour_bridge_from_Opera_house.JPG",
+      "license": "CC0",
+      "credit": "Ypsilon from Finland",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sha256": "da9c533e24644f5094e63320390a307defaaa8b2d4e428a642cdbdee682fb1a1",
+      "originalBytes": 2502537,
+      "sourceType": "photo",
+      "duration": null,
+      "sourceAudioUsed": false,
+      "sourceAlterations": "Proportional display, unchanged photograph; videos shortened with archive audio removed; source/date label outside image."
+    },
+    "sydney-clip": {
+      "id": "sydney-clip",
+      "name": "2012-2013 9PM New Year Fireworks time lapse in Sydney Australia from Shark Island.webm",
+      "label": "Sydney yılbaşı gösterisi • 31 Aralık 2012",
+      "allowed": [
+        "CC BY 3.0",
+        "CC BY 4.0"
+      ],
+      "note": "2012 kaydından kısaltılmış, ses kaldırılmıştır; 2027 kutlaması değil.",
+      "ImageDescription": "2012-2013 9PM New Year Fireworks time lapse in Sydney Australia from Shark Island",
+      "DateTimeOriginal": "2013-01-01",
+      "Artist": "Justin Hulford",
+      "Credit": "YouTube: Sydney 2012 New Years Eve 9PM Fireworks Time Lapse – View/save archived versions on archive.org",
+      "LicenseShortName": "CC BY 3.0",
+      "LicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "UsageTerms": "Creative Commons Attribution 3.0",
+      "Restrictions": "",
+      "Copyrighted": "True",
+      "AttributionRequired": "true",
+      "file": "sydney-clip.webm",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/5/54/2012-2013_9PM_New_Year_Fireworks_time_lapse_in_Sydney_Australia_from_Shark_Island.webm",
+      "url": "https://commons.wikimedia.org/wiki/File:2012-2013_9PM_New_Year_Fireworks_time_lapse_in_Sydney_Australia_from_Shark_Island.webm",
+      "license": "CC BY 3.0",
+      "credit": "Justin Hulford",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sha256": "a74c6d6b992694bf476b1e5ef70d21f84bb5c9eccbc8d04453adc4ca98546a14",
+      "originalBytes": 508187,
+      "sourceType": "video",
+      "duration": 46.0,
+      "sourceAudioUsed": false,
+      "sourceAlterations": "Proportional display, unchanged photograph; videos shortened with archive audio removed; source/date label outside image."
+    }
+  }
+}
