@@ -1,0 +1,19 @@
+{
+  "duration": 22.254362,
+  "frames": 667,
+  "bytes": 1970050,
+  "sha256": "8b0083357f37cd81c842d95bff995bc86f8377a09c4c776d0951b56086522658",
+  "shots": [
+    "wide",
+    "front",
+    "side",
+    "front"
+  ],
+  "numPhoneticCues": 153,
+  "numBlinks": 7,
+  "lufs": -19.2,
+  "truePeakDBTP": -4.0,
+  "fullDecodePassed": true,
+  "fictionalSynthetic": true,
+  "limits": "Three independently generated/approved still viewpoints, procedural viseme morph and local facial movement; not live capture or full neural 3D performance."
+}
