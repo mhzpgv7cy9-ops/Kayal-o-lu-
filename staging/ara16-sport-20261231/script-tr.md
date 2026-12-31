@@ -1,6 +1,6 @@
 # 16.00 Ara Haber — Spor Masası | 31 Aralık 2026
 
-Doğrulama 14:05–14:15 TSİ. İki kurgusal yapay zekâ sunucusu, Derya Akın ve Kerem Yalçın. Yerel taziye haberinden bağımsız spor bölümü.
+Doğrulama 14:05–14:15 TSİ. İki kurgusal yapay zekâ sunucusu, Derya Akın ve Kerem Yalçın.
 
 ## 1. 16.00 ARA HABER • SPOR MASASI — Derya Akın
 
@@ -56,7 +56,7 @@ Gollerin akışına bakalım. Hulio Kaskante on dördüncü dakikada Melbırn Si
 
 ## 9. MELBOURNE CITY • DEPLASMANDA 3 PUAN — Derya Akın
 
-İlk yarının sonuna yaklaşırken ikinci golü bulan Melbırn, soyunma odasına rahat bir skorla girmişti. İkinci yarının başındaki üçüncü gol de ev sahibinin geri dönüşünü güçleştirdi. Maçın gol dağılımında göze çarpan başka bir nokta var. Melbırn adına beş farklı oyuncu fileleri havalandırdı. Sentral Kost içinse maçın ikinci yarısında gelen iki gol, puan almaya yetmedi. Bugünün sonucu konuk takımın hanesine üç puan olarak yazıldı.
+İlk yarının sonuna yaklaşırken ikinci golü bulan Melbırn, soyunma odasına rahat bir skorla girmişti. İkinci yarının başındaki üçüncü gol de ev sahibinin geri dönüşünü güçleştirdi. Maçın gol dağılımında göze çarpan başka bir ayrıntı var. Melbırn adına beş farklı oyuncu fileleri havalandırdı. Sentral Kost içinse maçın ikinci yarısında gelen iki gol, puan almaya yetmedi. Bugünün sonucu konuk takımın hanesine üç puan olarak yazıldı.
 
 - https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard?dates=20261231
 
@@ -123,7 +123,7 @@ Kış sporlarına geçiyoruz. Kayakla atlamada Dört Tepe Turnuvası'nın gelene
 
 ## 19. KVANDAL • OBERSTDORF GALİBİ — Derya Akın
 
-Norveçli Eyrin Mariya Kvandal açılış yarışını kazandı. İlk atlayışında yüz otuz dört metre, ikinci atlayışında yüz otuz bir buçuk metre kat etti. Toplam iki yüz doksan dört virgül sekiz puanla zirvede yer aldı. Kayakla atlamada mesafe tek başına sonucu belirlemiyor. Jürinin stil notu, rüzgar telafisi ve kalkış kapısına bağlı puanlar da hesaplamaya giriyor. Dolayısıyla aynı uzunlukta iki atlayış her zaman aynı puanı getirmeyebiliyor. Kvandal yeni etap öncesinde genel sıralamada lider.
+Norveçli Eyrin Mariya Kvandal açılış yarışını kazandı. İlk atlayışında yüz otuz dört metre, ikinci atlayışında yüz otuz bir buçuk metre kat etti. Toplam iki yüz doksan dört tam onda sekiz puanla zirvede yer aldı. Kayakla atlamada mesafe tek başına sonucu belirlemiyor. Jürinin stil notu, rüzgar telafisi ve kalkış kapısına bağlı puanlar da hesaplamaya giriyor. Dolayısıyla aynı uzunlukta iki atlayış her zaman aynı puanı getirmeyebiliyor. Kvandal yeni etap öncesinde genel sıralamada lider.
 
 - https://www.fis-ski.com/ski-jumping/news/2026-27/perfect-start-for-kvandal-with-oberstdorf-victory-in-historic-women-s-four-hills-tournament
 
