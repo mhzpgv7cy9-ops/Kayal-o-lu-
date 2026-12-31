@@ -1,0 +1,50 @@
+name: Derin Deniz 2021 archive documentary part 3 (isolated staging)
+on:
+  push:
+    branches: ['staging/derin-deniz-20261231-p3']
+    paths: ['.github/workflows/render-derin-deniz-20261231-p3.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    if: github.ref == 'refs/heads/staging/derin-deniz-20261231-p3'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/derin-deniz-20261231-p3
+          fetch-depth: 1
+          sparse-checkout: |
+            staging/apollo11-20261231
+            staging/derin-deniz-20261231-p3
+      - name: Verified NOAA raw visuals with original Turkish narration
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$GITHUB_WORKSPACE/staging/derin-deniz-20261231-p3"
+          work="$RUNNER_TEMP/ocean-p3"
+          mkdir -p "$work"
+          cp "$root/render.py" "$root/part.json" "$work/"
+          cd "$work"
+          echo '13e35fcb71e002185b7bdb599bba146d2d64878b74300af99b8932705e76f748  render.py' | sha256sum -c -
+          echo '4d380371479cd66c8867216eff29ce1dfd1ab4f946047f3ac740b0a6e4ff39a0  part.json' | sha256sum -c -
+          base64 -d "$GITHUB_WORKSPACE/staging/apollo11-20261231/input.b64" > voice-pack.zip
+          echo 'e4c8d49a3644b322cd0c5905d18af1d75f16369e20b32e760164106853f81e1b  voice-pack.zip' | sha256sum -c -
+          unzip -q voice-pack.zip 'ema/*'
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then sudo apt-get update -qq; sudo apt-get install -y ffmpeg fonts-dejavu-core; fi
+          python3 render.py --prepare &
+          download_pid=$!
+          bash ema/restore.sh
+          wait "$download_pid"
+          EMA_THREADS=3 ema/venv/bin/python ema/render.py --feed script.json --out voices --speed .94 --seed 78 > narration-qa.jsonl
+          python3 render.py
+          (cd out; sha256sum -c manifest.sha256)
+          cp out/* narration-qa.jsonl "$root/"
+          (cd "$root";sha256sum -c manifest.sha256)
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add 'staging/derin-deniz-20261231-p3'
+          git commit -m "Verified public-domain NOAA documentary part 3, original Turkish voice"
+          git push origin HEAD:refs/heads/staging/derin-deniz-20261231-p3
