@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T05:04:50+03:00",
+  "updatedAt": "2026-12-31T02:06:37Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -1594,6 +1594,21 @@
       "license": "Public Domain",
       "notes": "ABD kamu malı olarak kayıtlı özgün İngilizce ses, görüntüye gömülmüş otomatik Türkçe altyazı; çeviri hatası olabilir.",
       "publishedAt": "2026-12-31T05:04:50+03:00"
+    },
+    {
+      "id": "0fe4e35cefefb5d434b2785b167f677216d9932787dc0afec0ac2a03877fe073",
+      "sha256": "0fe4e35cefefb5d434b2785b167f677216d9932787dc0afec0ac2a03877fe073",
+      "title": "08.00 • Günaydın Özmacırlar | Bir şehrin hafızası: Akhisar",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 689,
+      "bytes": 39683273,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/3548ce8958daa4fe0b07ea416ff72645d576b5a9/staging/morning-culture-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/3548ce8958daa4fe0b07ea416ff72645d576b5a9/staging/morning-culture-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV • Selin Kaya / Ozan Ege (yapay zekâ)",
+      "notes": "31 Aralık tarihli özgün Akhisar kültür ve spor mirası dosyası, 28 konuşma, 10 gerçek arşiv fotoğrafı ve lisans kaydı. İlgili tarihsel bağlam. Tam ses/görüntü çözümleme ve uzak SHA doğrulandı.",
+      "publishedAt": "2026-12-31T02:06:37Z"
     }
   ],
   "retiredIds": [

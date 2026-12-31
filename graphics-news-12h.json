@@ -1,5 +1,23 @@
 {
+  "schema": 1,
+  "checkedAt": "2026-12-31T02:05:22Z",
   "headlines": [
+    {
+      "source": "PDC / Sky Sports",
+      "url": "https://www.skysports.com/darts/news/13628630/world-darts-championship-luke-humphries-cruises-through-to-quarter-finals-as-ryan-joyce-holds-off-epic-dave-chisnall-comeback",
+      "publishedAt": "2026-12-31T03:09:00+03:00",
+      "category": "DÜNYA DART",
+      "title": "Ross Smith ve Luke Humphries çeyrek finalde",
+      "body": "Ross Smith, Stephen Bunting'i 4-2; Luke Humphries, Jermaine Wattimena'yı 4-1 yendi. Smith ilk dünya çeyrek finaline yükseldi; rakibi Gary Anderson, Humphries'in rakibi Andrew Gilding."
+    },
+    {
+      "source": "PDC / Sky Sports",
+      "url": "https://www.skysports.com/darts/news/13628630/world-darts-championship-luke-humphries-cruises-through-to-quarter-finals-as-ryan-joyce-holds-off-epic-dave-chisnall-comeback",
+      "publishedAt": "2026-12-31T03:09:00+03:00",
+      "category": "DÜNYA DART",
+      "title": "Ryan Joyce, Dave Chisnall'ı 4-3 yenerek son sekizde",
+      "body": "Joyce 3-0 öne geçti; Chisnall eşitledi. Son sette kazanan Joyce, 1 Ocak'ta Alan Soutar ile karşılaşacak. Diğer eşleşme Luke Littler–Rob Cross. 31 Aralık'ta maç oynanmayacak."
+    },
     {
       "source": "Sportradar canlı maç verileri",
       "category": "İNGİLTERE • MAÇ SONU",
@@ -65,52 +83,12 @@
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
     },
     {
-      "body": "Karşılaşma tamamlandı.",
+      "body": "Aberdeen 1-1 Motherwell; Dundee United 1-2 Celtic; Hibernian 1-0 St Mirren; Kilmarnock 2-1 Falkirk; Rangers 3-0 Dundee; St Johnstone 0-0 Hearts.",
       "publishedAt": "2026-12-31T00:40:00+03:00",
       "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230",
       "source": "ESPN canlı maç merkezi",
-      "title": "Aberdeen 1-1 Motherwell",
+      "title": "İskoçya Premiership: gecenin 6 maç sonucu",
       "category": "İSKOÇYA • MAÇ SONU"
-    },
-    {
-      "body": "Karşılaşma tamamlandı.",
-      "publishedAt": "2026-12-31T00:40:00+03:00",
-      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230",
-      "source": "ESPN canlı maç merkezi",
-      "category": "İSKOÇYA • MAÇ SONU",
-      "title": "Dundee United 1-2 Celtic"
-    },
-    {
-      "source": "ESPN canlı maç merkezi",
-      "category": "İSKOÇYA • MAÇ SONU",
-      "title": "Hibernian 1-0 St Mirren",
-      "body": "Karşılaşma tamamlandı.",
-      "publishedAt": "2026-12-31T00:40:00+03:00",
-      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230"
-    },
-    {
-      "source": "ESPN canlı maç merkezi",
-      "category": "İSKOÇYA • MAÇ SONU",
-      "title": "Kilmarnock 2-1 Falkirk",
-      "body": "Karşılaşma tamamlandı.",
-      "publishedAt": "2026-12-31T00:40:00+03:00",
-      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230"
-    },
-    {
-      "source": "ESPN canlı maç merkezi",
-      "title": "Rangers 3-0 Dundee",
-      "category": "İSKOÇYA • MAÇ SONU",
-      "body": "Karşılaşma tamamlandı.",
-      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230",
-      "publishedAt": "2026-12-31T00:40:00+03:00"
-    },
-    {
-      "source": "ESPN canlı maç merkezi",
-      "title": "St Johnstone 0-0 Heart of Midlothian",
-      "category": "İSKOÇYA • MAÇ SONU",
-      "body": "Karşılaşma tamamlandı.",
-      "publishedAt": "2026-12-31T00:40:00+03:00",
-      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230"
     },
     {
       "title": "Bayern Münih 72-74 Beşiktaş Fuzul",
@@ -192,7 +170,5 @@
       "source": "Anadolu Ajansı / Ensonhaber",
       "body": "Melikgazi Basketbol, Kadınlar Basketbol Süper Ligi’nin 13. haftasında Turgutlu’yu 73-69 yendi. Turgutlu son çeyreğe 54-53 önde girdi. Nihan Dabakoğlu 19, Ronahi Kıran 17 sayı üretti."
     }
-  ],
-  "schema": 1,
-  "checkedAt": "2026-12-31T01:39:02Z"
+  ]
 }
