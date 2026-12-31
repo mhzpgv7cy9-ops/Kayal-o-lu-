@@ -3,8 +3,8 @@
   "part": 6,
   "file": "dogada-spor-p6.mp4",
   "durationSeconds": 600.0,
-  "sizeBytes": 54851922,
-  "sha256": "d791e4564c616cf620ca992407ba65de26503fb53c1bb464cf97465be7003d90",
+  "sizeBytes": 54875476,
+  "sha256": "242597413ae0d12fe5849a6e408bc989ccbf381650246ef8b3870032f5061513",
   "format": "H264 1280x720 30fps AAC48k stereo",
   "fullDecodePassed": true,
   "frames": 18000,
@@ -17,5 +17,8 @@
   "voiceSeconds": 405.43,
   "visualSourceSeconds": 594,
   "creditSeconds": 6,
-  "sourceCount": 15
+  "sourceCount": 15,
+  "creditCorrected": true,
+  "originalAudioBitstreamUnchanged": true,
+  "first594SecondsVideoBitstreamUnchanged": true
 }
