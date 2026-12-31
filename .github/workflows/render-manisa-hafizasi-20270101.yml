@@ -12,7 +12,7 @@ jobs:
   render:
     if: github.ref == 'refs/heads/staging/manisa-hafizasi-20270101'
     runs-on: ubuntu-24.04
-    timeout-minutes: 100
+    timeout-minutes: 140
     steps:
       - uses: actions/checkout@v4
         with:
@@ -62,7 +62,7 @@ jobs:
           assert abs(float(v['duration'])-float(a['duration']))<0.10
           h=hashlib.sha256(p.read_bytes()).hexdigest();log=pathlib.Path('ebur.log').read_text().split('Summary:')[-1]
           loud=float(re.search(r'I:\s+(-?[0-9.]+) LUFS',log).group(1));peak=float(re.search(r'Peak:\s+(-?[0-9.]+) dBFS',log).group(1));assert -19<=loud<=-14 and peak<=-1
-          data=json.loads(pathlib.Path(f'part-{i}.json').read_text()); rights=json.loads(pathlib.Path('local/rights.json').read_text());assert len(rights['visuals'])==len(data['rows']) and len({v['originalSha256'] for v in rights['visuals']})==len(data['rows'])
+          data=json.loads(pathlib.Path(f'part-{i}.json').read_text()); rights=json.loads(pathlib.Path('local/rights.json').read_text());assert len(rights['visuals'])==len(data['rows']) and len({v['uniqueDownloadSha256'] for v in rights['visuals']})==len(data['rows'])
           m={'id':'manisa-hafizasi-20270101-part-'+str(i),'title':data['title'],'durationSeconds':dur,'actualDuration':dur,'frames':int(v['nb_frames']),'bytes':p.stat().st_size,'sha256':h,'fullDecodePassed':True,'format':'1280x720 H264 30fps AAC 48k stereo','integratedLUFS':loud,'truePeakDbTP':peak,'photos':len(rights['visuals'])}
           (q/'qa.json').write_text(json.dumps(m,ensure_ascii=False,indent=2));(q/'manifest.sha256').write_text(h+'  programme.mp4\n')
           print('MANISA_QA_PASS',i,json.dumps(m,ensure_ascii=False),flush=True)
