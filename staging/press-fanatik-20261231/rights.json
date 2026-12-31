@@ -1,0 +1,70 @@
+{
+  "checkedAt": "2026-12-31T04:46:00+03:00",
+  "issue": {
+    "name": "Fanatik",
+    "date": "2026-12-31",
+    "number": 11366,
+    "page": "https://gazetemanset.gzt.com/fanatik-gazetesi/31-12-2026",
+    "image": "https://img.piri.net/piri/common/img/2026/12/31/0c683de3-f66ca7b0b03a4ef183e02fd17ae39ff7.jpg",
+    "use": "Issue visually validated; cover image NOT reproduced, betting advertisement excluded, only summary of two verified news items and contextual discussion. Transfer speculation not presented."
+  },
+  "sources": [
+    {
+      "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/",
+      "facts": "Gürel medal, 19 rounds, 3+2, Carlsen 10th, women's finalists."
+    },
+    {
+      "url": "https://s3.chess-results.com/tnr1576578.aspx?SNode=S0&art=29&flag=30&lan=1&rd=2&turdet=YES",
+      "facts": "Final official results 2.5–0.5 (Carlsen scores 1,1,0.5)."
+    },
+    {
+      "url": "https://tsf.org.tr/haber/gm-ediz-guerel-duenya-ikincisi",
+      "facts": "Federation confirms silver."
+    },
+    {
+      "url": "https://anadoluefessk.org/en/match/t2cAqwG-qE3ORuEoAJG9gw%3D%3D",
+      "facts": "30 Dec 20.30, Anadolu Efes 101–75 Barcelona, quarter scores and individual stats."
+    },
+    {
+      "url": "https://www.euroleaguebasketball.com/en/news/efes-routs-barcelona-strazel-cordinier-return",
+      "facts": "25 assists, 8 turnovers, one win previous six games, Cordinier return."
+    },
+    {
+      "url": "https://www.fcbarcelona.es/es/baloncesto/primer-equipo/noticias/4629502/anadolu-efes-barca-derrota-para-cerrar-el-ano-101-75",
+      "facts": "Player and quarter points independently confirmed."
+    },
+    {
+      "url": "https://www.tff.org/default.aspx?ftxtID=52176&pageID=267",
+      "facts": "Super Cup semifinals 4/5 Jan and final 9 Jan, locations."
+    },
+    {
+      "url": "https://www.tff.org/default.aspx?ftxtID=52254&pageID=267",
+      "facts": "Trabzonspor – Fenerbahçe 5 Jan 20.30 announced."
+    },
+    {
+      "url": "https://www.tff.org/Default.aspx?ftxtId=51493&pageId=200",
+      "facts": "Four teams, last edition using four-team format."
+    }
+  ],
+  "images": {
+    "ediz": {
+      "url": "https://commons.wikimedia.org/wiki/File:FIDE_Grand_Swiss_2025_Samarkand_Ediz_Gurel.jpg",
+      "author": "TheBoburshokh",
+      "license": "CC0 1.0",
+      "date": "2025-09-05",
+      "sha256": "526c049d1bba3f418d2df0a0ca5d8c76fb645f7ffc1b84f946afd43fe697bf29",
+      "use": "Original archived photograph, true date labelled and source ledger. Resized proportionally for video."
+    },
+    "efes": {
+      "url": "https://commons.wikimedia.org/wiki/File:Anadolu_Efes_vs_FC_Barcelona_(basketball)_Euroleague_20251120_(2).jpg",
+      "author": "Zafer",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "date": "2025-11-20",
+      "sha256": "b9c8a7c5dbf48425aa3d318a627a506bd7ba9ca80a2beb3de1ce77879f6cf814",
+      "use": "Original earlier match, clearly date labelled; proportional resize only; on-screen author, license and URL."
+    }
+  },
+  "sound": "Original synthesized fictional presenters, no music or third-party match audio.",
+  "other": "Original data graphics and original authorized station logo; no newspaper image, no copied article wording, no paid service."
+}
