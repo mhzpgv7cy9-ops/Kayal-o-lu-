@@ -1,4 +1,4 @@
-name: Dogada spor NPS raw footage part 6 (isolated)
+name: Doğada Spor end-credit correction p6
 on:
   push:
     branches: ['staging/outdoor-sports-20270101-p6']
@@ -6,45 +6,58 @@ on:
 permissions:
   contents: write
 jobs:
-  render:
+  fix:
     if: github.ref == 'refs/heads/staging/outdoor-sports-20270101-p6'
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
           ref: staging/outdoor-sports-20270101-p6
           fetch-depth: 1
           sparse-checkout: |
-            staging/apollo11-20261231
             staging/outdoor-sports-20270101-p6
-      - name: Verified public-domain NPS video-only archival footage with Turkish narrative
+      - name: Fix only six-second archival credit
         shell: bash
         run: |
           set -euo pipefail
-          root="$GITHUB_WORKSPACE/staging/outdoor-sports-20270101-p6"
-          work="$RUNNER_TEMP/outdoor-p6"
-          mkdir -p "$work"
-          cp "$root/render.py" "$root/part.json" "$work/"
-          cd "$work"
-          echo '68b5c25061757d8222dd249bcdf76a1aed5acd9a7c98ce2135ee101267d0c3c7  render.py' | sha256sum -c -
-          echo 'bb40ed42e8e8d25e6c1af3f8c769b9d1fab0ab655e9619936887355bf6388920  part.json' | sha256sum -c -
-          base64 -d "$GITHUB_WORKSPACE/staging/apollo11-20261231/input.b64" > voice-pack.zip
-          echo 'e4c8d49a3644b322cd0c5905d18af1d75f16369e20b32e760164106853f81e1b  voice-pack.zip' | sha256sum -c -
-          unzip -q voice-pack.zip 'ema/*'
-          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then sudo apt-get update -qq; sudo apt-get install -y ffmpeg fonts-dejavu-core; fi
-          python3 render.py --prepare &
-          download_pid=$!
-          bash ema/restore.sh
-          wait "$download_pid"
-          EMA_THREADS=3 ema/venv/bin/python ema/render.py --feed script.json --out voices --speed .94 --seed 146 > narration-qa.jsonl
-          python3 render.py
-          (cd out; sha256sum -c manifest.sha256)
-          cp out/* narration-qa.jsonl "$root/"
-          (cd "$root";sha256sum -c manifest.sha256)
+          R="$GITHUB_WORKSPACE/staging/outdoor-sports-20270101-p6"
+          W="$RUNNER_TEMP/creditfix"
+          mkdir "$W"
+          cd "$W"
+          cp "$R/dogada-spor-p6.mp4" input.mp4
+          echo 'd791e4564c616cf620ca992407ba65de26503fb53c1bb464cf97465be7003d90  input.mp4' | sha256sum -c -
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          data=json.loads(Path(__import__('os').environ['GITHUB_WORKSPACE'], 'staging/outdoor-sports-20270101-p6/part.json').read_text())
+          Path('credit.txt').write_text(data['creditText'].replace(r'\n','\n'))
+          PY
+          ffmpeg -nostdin -v error -y -i input.mp4 -map 0:v:0 -an -t 594 -c:v copy picture.mp4
+          ffmpeg -nostdin -v error -y -f lavfi -i color=c=0x101820:s=1280x720:r=30 -t 6 -vf 'drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf:textfile=credit.txt:fontcolor=white:fontsize=25:line_spacing=17:x=(w-text_w)/2:y=(h-text_h)/2,format=yuv420p,setsar=1' -an -c:v libx264 -preset veryfast -crf 25 -maxrate 650k -bufsize 1300k -g 60 -keyint_min 30 -sc_threshold 0 -profile:v main -level 3.1 -threads 3 -pix_fmt yuv420p -movflags +faststart credit.mp4
+          printf "file 'picture.mp4'\nfile 'credit.mp4'\n" > concat.txt
+          ffmpeg -nostdin -v error -y -f concat -safe 0 -i concat.txt -i input.mp4 -map 0:v:0 -map 1:a:0 -c copy -t 600 -movflags +faststart output.mp4
+          ffmpeg -nostdin -v error -xerror -i output.mp4 -map 0:v:0 -map 0:a:0 -f null -
+          for f in input output; do
+            ffmpeg -nostdin -v error -i "$f.mp4" -map 0:a:0 -c copy -f streamhash -hash sha256 "$f.audio.sha"
+            ffmpeg -nostdin -v error -i "$f.mp4" -t 594 -map 0:v:0 -c copy -f streamhash -hash sha256 "$f.video.sha"
+          done
+          cmp input.audio.sha output.audio.sha
+          cmp input.video.sha output.video.sha
+          ffmpeg -nostdin -v error -ss 597 -i output.mp4 -frames:v 1 -y "$R/credit-preview.jpg"
+          export R
+          python3 - <<'PY'
+          import os,json,hashlib,subprocess
+          from pathlib import Path
+          r=Path(os.environ['R']);p=Path('output.mp4');v,a=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-of','json',str(p)]))['streams']
+          assert v['nb_frames']=='18000' and v['duration']=='600.000000' and a['duration']=='600.000000'
+          qa=json.loads((r/'qa.json').read_text())
+          qaq=qa.copy();qa.update(sizeBytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest(),creditCorrected=True,originalAudioBitstreamUnchanged=True,first594SecondsVideoBitstreamUnchanged=True)
+          (r/'qa.json').write_text(json.dumps(qa,ensure_ascii=False,indent=2)+'\n');(r/'manifest.sha256').write_text(qa['sha256']+'  '+qa['file']+'\n');(r/qa['file']).write_bytes(p.read_bytes());print(qa)
+          PY
           cd "$GITHUB_WORKSPACE"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add 'staging/outdoor-sports-20270101-p6'
-          git commit -m "Verified NPS outdoor sports documentary part 6"
+          git commit -m "Correct archival credit layout without changing documentary picture or narration"
           git push origin HEAD:refs/heads/staging/outdoor-sports-20270101-p6
