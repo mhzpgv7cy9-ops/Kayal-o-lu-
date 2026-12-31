@@ -1,0 +1,31 @@
+{
+  "state": "DEMO_ONLY_NOT_FOR_LIVE",
+  "date": "2026-12-31",
+  "slot": "DEMO",
+  "headlines": [
+    {
+      "name": "01-wide",
+      "shot": "c",
+      "lowerThird": "STÜDYO DENEMESİ",
+      "narration": "İyi akşamlar sayın izleyiciler. Kayalıoğluspor Televizyonu'nun yeni stüdyosundan herkese merhaba."
+    },
+    {
+      "name": "02-front",
+      "shot": "a",
+      "lowerThird": "ANA HABER",
+      "narration": "Günün önemli gelişmelerini, Manisa ve Akhisar'dan haberleri, spor dünyasındaki son durumu birlikte değerlendireceğiz."
+    },
+    {
+      "name": "03-side",
+      "shot": "b",
+      "lowerThird": "GÜNDEM VE SPOR",
+      "narration": "Her haberin ardından stüdyomuza dönecek, bir sonraki gelişmenin ayrıntılarını ekranlarımıza taşıyacağız. Önce başlıklarımız."
+    },
+    {
+      "name": "04-front",
+      "shot": "a",
+      "lowerThird": "MÜNEVVER ŞİMŞEK'LE ANA HABER",
+      "narration": "Münevver Şimşek'le Ana Haber. Şimdi haberlerimize geçiyoruz."
+    }
+  ]
+}

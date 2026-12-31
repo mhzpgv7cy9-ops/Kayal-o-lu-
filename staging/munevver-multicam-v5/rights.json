@@ -1,0 +1,11 @@
+{
+  "status": "DEMO_ONLY",
+  "identity": "Fictional approved Münevver Şimşek V3/V4, no real person identity",
+  "cameraA": "Original approved V4 portrait from source.zip",
+  "cameraB": "First-party prompt-based derivative alternate perspective generated from approved V3 seated anchor",
+  "cameraC": "First-party prompt-based derivative physically wider composition from approved V3 seated anchor",
+  "brand": "Original monitor artwork reprojected as existing user-owned TV crest; synthetic stadium set not documentary footage.",
+  "speech": "Same offline EMA TTS pipeline and deterministic seed, no music or third-party footage.",
+  "license": "Own/generated visual and audio; reuse within user's newsroom",
+  "limitation": "No real optical footage, not neural 3D; locally morphed stills and timed visemes"
+}

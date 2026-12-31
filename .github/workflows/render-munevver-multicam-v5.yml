@@ -1,0 +1,99 @@
+name: Render isolated three-camera synthetic anchor V5
+on:
+  push:
+    branches: ['staging/munevver-multicam-v5']
+    paths: ['staging/munevver-multicam-v5/feed.json', '.github/workflows/render-munevver-multicam-v5.yml']
+permissions:
+  contents: write
+jobs:
+  demo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/munevver-multicam-v5
+          fetch-depth: 1
+          sparse-checkout: staging/munevver-multicam-v5
+      - name: Same approved V4 voice, three separate synthetic camera views with audio-driven facial animation
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$GITHUB_WORKSPACE/staging/munevver-multicam-v5"
+          work="$RUNNER_TEMP/studio"
+          mkdir -p "$work"
+          cd "$work"
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/6eef66f778c033926a914943b46b27f567c0edcf/staging/noon-local-20261231/source.zip' -o approval.zip
+          echo 'cc748ec9616c07a1dca25555fd2d33a4d5b1b8ffd21e97a2ac78ae62f23b896c  approval.zip' | sha256sum -c -
+          unzip -q approval.zip
+          rm -f night-news/wav/*.wav
+          echo '98ca0c6617b6d58c82449055001a24535bc96e05adc0f7f5e4936fe252636f87  night-presenter/closed.png' | sha256sum -c -
+          echo '1a3cf62853ac3287910298c449cda089800723f907a0a09272393e16703fcdc3  night-presenter/open.png' | sha256sum -c -
+          echo '2ac4deb66abd5fc2648aa6b73096ef6a4327bcadd2c5eadbcaede18eb5984a58  night-presenter/round.png' | sha256sum -c -
+          echo 'e46724ea6de1d62cdaf8bb7d78e7fec706abdab498b2878a8259432d9c90749c  night-presenter/blink.png' | sha256sum -c -
+          mkdir -p studio/wav studio/cues studio/output
+          cp "$root"/camera-*.png "$root"/render_solo.py "$root"/feed.json studio/
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
+          mkdir -p rhubarb
+          (
+            cd rhubarb
+            curl -fsSL --retry 3 'https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip' -o rhubarb.zip
+            echo 'a9a9074862cff47b2d59b8bf399a678a3b0b74f9452ad6ad94cb292913dd8667  rhubarb.zip' | sha256sum -c -
+            unzip -q rhubarb.zip
+            chmod +x Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb
+          ) & rhpid=$!
+          (
+            python3 -m venv renderenv
+            renderenv/bin/python -m pip install --disable-pip-version-check 'numpy==2.3.5' 'Pillow==12.0.0' 'scipy==1.16.3' 'opencv-python-headless==4.10.0.84'
+          ) & renpid=$!
+          bash ema/restore.sh
+          EMA_THREADS=2 ema/venv/bin/python ema/render.py --feed studio/feed.json --out night-news/wav --seed 18 --speed .96 > voice.log
+          wait "$rhpid"; wait "$renpid"
+          source renderenv/bin/activate
+          python - <<'PY'
+          import json, pathlib, subprocess, math, wave
+          rows=json.loads(pathlib.Path('studio/feed.json').read_text())['headlines']
+          with wave.open('studio/master.wav','wb') as master:
+           master.setnchannels(1);master.setsampwidth(2);master.setframerate(48000)
+           for r in rows:
+            n=r['name'];raw=pathlib.Path('night-news/wav')/(n+'.wav');out=pathlib.Path('studio/wav')/(n+'.wav');tmp=out.with_suffix('.tmp.wav')
+            subprocess.run(['ffmpeg','-v','error','-y','-i',str(raw),'-af','highpass=f=70,loudnorm=I=-17.2:TP=-4:LRA=5','-ar','48000','-ac','1','-c:a','pcm_s16le',str(tmp)],check=True)
+            with wave.open(str(tmp)) as src:
+             samples=src.getnframes();data=src.readframes(samples);count=math.ceil(samples/1600)*1600;data+=b'\0\0'*(count-samples)
+            with wave.open(str(out),'wb') as dst:dst.setnchannels(1);dst.setsampwidth(2);dst.setframerate(48000);dst.writeframes(data)
+            master.writeframesraw(data)
+            low=pathlib.Path('studio/cues')/(n+'.wav')
+            subprocess.run(['ffmpeg','-v','error','-y','-i',str(out),'-ar','16000','-ac','1',str(low)],check=True)
+            subprocess.run(['rhubarb/Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb','--threads','1','-r','phonetic','-f','json','-o',str(low.with_suffix('.json')),str(low)],check=True)
+          PY
+          OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python studio/render_solo.py
+          python - <<'PY'
+          import json,pathlib
+          rows=json.loads(pathlib.Path('studio/feed.json').read_text())['headlines'];audit=json.loads(pathlib.Path('studio/output/motion-audit.json').read_text())
+          pathlib.Path('studio/concat.txt').write_text(''.join("file 'output/"+r['name']+".mp4'\nduration "+str(a['seconds'])+"\n" for r,a in zip(rows,audit)))
+          assert set(x['shot'] for x in audit)=={'a','b','c'} and all(x['visemes']>0 and len(x['blinks'])>0 for x in audit)
+          PY
+          ffmpeg -nostdin -v error -y -f concat -safe 0 -i studio/concat.txt -i studio/master.wav -map 0:v -map 1:a -c:v copy -af 'volume=-0.7dB' -c:a aac -b:a 128k -ar 48000 -ac 2 -movflags +faststart "$root/preview.mp4"
+          ffmpeg -nostdin -v info -xerror -i "$root/preview.mp4" -map 0:v -map 0:a -af ebur128=peak=true -f null - 2> "$root/audio-qa.log"
+          ffprobe -v error -show_streams -show_format -of json "$root/preview.mp4" > "$root/probe.json"
+          cp studio/output/motion-audit.json "$root/"
+          for s in 1 9 16 23; do ffmpeg -v error -y -ss "$s" -i "$root/preview.mp4" -frames:v 1 "$root/frame-$s.jpg"; done
+          python - "$root" <<'PY'
+          import pathlib,sys,json,hashlib,re
+          r=pathlib.Path(sys.argv[1]);p=r/'preview.mp4'; d=json.loads((r/'probe.json').read_text()); v,a=d['streams'];audit=json.loads((r/'motion-audit.json').read_text())
+          assert v['codec_name']=='h264' and v['width']==1280 and v['height']==720 and v['avg_frame_rate']=='30/1' and a['codec_name']=='aac' and a['sample_rate']=='48000' and a['channels']==2
+          assert int(v['nb_frames'])==sum(i['frames'] for i in audit)
+          assert abs(float(v['duration'])-float(a['duration']))<.1
+          s=(r/'audio-qa.log').read_text().rsplit('Summary:',1)[-1];l=float(re.search(r'I:\s+(-?[\d.]+) LUFS',s).group(1));t=float(re.search(r'Peak:\s+(-?[\d.]+) dBFS',s).group(1));assert -22<l<-15 and t<=-1
+          files=['camera-b-side.png','camera-c-wide.png','render_solo.py','feed.json','preview.mp4']
+          manifest={x:hashlib.sha256((r/x).read_bytes()).hexdigest() for x in files}
+          q={'duration':float(d['format']['duration']),'frames':int(v['nb_frames']),'bytes':p.stat().st_size,'sha256':manifest['preview.mp4'],'shots':['wide','front','side','front'],'numPhoneticCues':sum(x['visemes'] for x in audit),'numBlinks':sum(len(x['blinks']) for x in audit),'lufs':l,'truePeakDBTP':t,'fullDecodePassed':True,'fictionalSynthetic':True,'limits':'Three independently generated/approved still viewpoints, procedural viseme morph and local facial movement; not live capture or full neural 3D performance.'}
+          (r/'qa.json').write_text(json.dumps(q,indent=2));(r/'manifest.json').write_text(json.dumps(manifest,indent=2));print(q)
+          (r/'audio-qa.log').unlink()
+          PY
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add 'staging/munevver-multicam-v5/'
+          git commit -m 'Validated reusable three-shot synthetic Munevver anchor V5'
+          git push origin HEAD:refs/heads/staging/munevver-multicam-v5
