@@ -1,0 +1,117 @@
+{
+  "part": 2,
+  "title": "Derin Deniz | Tepeler ve üç bin metrenin altı",
+  "output": "derin-deniz-p2.mp4",
+  "assets": [
+    {
+      "file": "03.mp4",
+      "dive": "05",
+      "dateTR": "2 Kasım 2021",
+      "sourceFilename": "EX2107_VID_20211102T200000Z_ROVHD_Low.mp4",
+      "url": "https://data.nodc.noaa.gov/oer/video/EX2107/Video/EX2107_DIVE05_20211102/Compressed/EX2107_VID_20211102T200000Z_ROVHD_Low.mp4",
+      "sizeBytes": 68822204,
+      "sha256": "3d7de4289146dcefae2a0eac17249e06b681076a3f58501665d9e5355d3e4c6b",
+      "durationSeconds": 299.989333,
+      "startSeconds": 20,
+      "endSeconds": 260,
+      "creator": "NOAA Ocean Exploration, Windows to the Deep 2021",
+      "license": "Public domain, expedition-specific official permission"
+    },
+    {
+      "file": "04.mp4",
+      "dive": "06",
+      "dateTR": "3 Kasım 2021",
+      "sourceFilename": "EX2107_VID_20211103T163000Z_ROVHD_Low.mp4",
+      "url": "https://data.nodc.noaa.gov/oer/video/EX2107/Video/EX2107_DIVE06_20211103/Compressed/EX2107_VID_20211103T163000Z_ROVHD_Low.mp4",
+      "sizeBytes": 68826840,
+      "sha256": "a3a45eb0cc55c0a8531b0edefd5dc2c15868c104d8ef61ec41ade4f784d7b382",
+      "durationSeconds": 299.989333,
+      "startSeconds": 20,
+      "endSeconds": 260,
+      "creator": "NOAA Ocean Exploration, Windows to the Deep 2021",
+      "license": "Public domain, expedition-specific official permission"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "s03a",
+      "title": "Deniz altındaki tepeler",
+      "narration": "Derin deniz belgeselimizin ikinci bölümüne hoş geldiniz. Şimdi iki Kasım iki bin yirmi bir tarihinde, araştırma seferinin beşinci dalışından kaydedilen görüntüleri izliyoruz. Araştırma sahası, Blake platosundaki derin tepelerden biriydi. Deniz tabanındaki çeşitli tepeler, eğimler ve kayalık yüzeyler canlıların tutunarak yaşayabileceği alanlar oluşturur. Kamera kimi zaman geniş bir manzarayı, kimi zaman küçük bir ayrıntıyı gösteriyor. Bu yaklaşım, çevrenin genel yapısıyla tek tek canlıların özelliklerini aynı çalışma içinde inceleme olanağı verir. Derin denizlerde keşif yapan araştırmacılar, bilinmeyen alanlarda karşılaştıkları organizmaları kayda alır ve bilimsel tanımlamalar için uygun veriler toplamaya çalışırlar. Bu nedenle gördüğünüz kayıtlar bir doğa belgeselinin yanı sıra, araştırmanın farklı aşamalarına tanıklık eden gerçek bilim belgeleridir.",
+      "slot": 0,
+      "sourceFile": "03.mp4",
+      "sourceTimeStart": 20,
+      "sourceTimeEnd": 80
+    },
+    {
+      "name": "s03b",
+      "title": "Bambu mercanının dalları",
+      "narration": "Beşinci dalış sırasındaki önemli gözlemlerden biri, bambu mercanlarının ilgi çekici biçimleriydi. Bilim ekibi yaklaşık bin dört yüz on metre derinlikte, iki metreye ulaşan, yukarı doğru dallanan büyük bir mercanı görüntülemişti. Dallarının düzeni bir şamdanı andırıyordu. Araştırmacılar bunun bilim dünyası için henüz tanımlanmamış bir mercan grubuna ait olabileceğini değerlendirmişti. Böyle bir gözlemin kesinlik kazanması, organizmanın ayrıntılı biçimde incelenmesini gerektirir. Gözlemin yapıldığı bölge, uygun yüzeylerin ve akıntıyla taşınan besinlerin derin deniz canlıları açısından önemini de gösteriyor. Derin su mercanlarının tropikal mercanlardan farklı görünümleri olabilir; ancak ikisi de başka canlıların yararlanabileceği fiziksel habitatlar oluşturabilir. Büyümeleri için gerekli süre ve çevreyle ilişkileri hakkında bilgi edinmek, bu alanları korumak için gereklidir.",
+      "slot": 1,
+      "sourceFile": "03.mp4",
+      "sourceTimeStart": 80,
+      "sourceTimeEnd": 140
+    },
+    {
+      "name": "s03c",
+      "title": "Birlikte yaşayan canlılar",
+      "narration": "Bu dalışta yapılan kayıtlar, bir canlının başka bir canlı üzerinde yaşayabilmesine dair örnekler de içeriyordu. Örneğin araştırmacılar, bir deniz zambağının sapına tırmanan küçük bir keşiş yengecini ve bir mercanla yakından ilişkili başka omurgasızları kaydetmişlerdi. Derin deniz tabanındaki bu karşılaşmalar, yaşam alanlarının birbirine bağlı ilişkilerden oluştuğunu gösteriyor. Kayalıklara tutunan bir hayvan, onun üzerinde hareket eden başka organizmalara barınak sağlayabilir. Akıntıyla taşınan besinler de canlıların yaşadığı çevreyi şekillendirir. İnsan gözünün yalnızca kameranın aydınlattığı alanı görebildiği bu ortamda, bilimsel inceleme sabır gerektirir. Görüntülerin tekrar incelenmesi, ilk bakışta gözden kaçan ayrıntıların keşfedilmesini sağlayabilir. Böylece bir araştırma sırasında kaydedilmiş kısa bir an bile, başka bir bilimsel sorunun ortaya çıkmasına yardımcı olabilir.",
+      "slot": 2,
+      "sourceFile": "03.mp4",
+      "sourceTimeStart": 140,
+      "sourceTimeEnd": 200
+    },
+    {
+      "name": "s03d",
+      "title": "Kamera ile bilimsel gözlem",
+      "narration": "Bilimsel araştırmalarda bir organizmanın görüntüsünü kaydetmek, onun tüm özelliklerinin öğrenildiği anlamına gelmez. Görünüşü ve davranışı, uzmanlara ilk bilgileri verir. Bazı durumlarda bilimsel örneklerin laboratuvar ortamında incelenmesi gerekir. Bu sefer sırasında ekip, gözlemlenen canlıların bazılarını daha sonra araştırabilmek için örnekler de toplamıştı. Robotun araçları, bu tür işlemleri kontrollü biçimde gerçekleştirebilecek şekilde tasarlanır. Araştırmacılar, kameranın gördüğü alanı ve yapılan ölçümleri birlikte kaydeder. Böylece görüntünüze yalnızca bir hayvanın fotoğrafı olarak bakmak yerine, belirli bir zaman ve yerde gözlemlenen bilimsel verinin parçası olarak bakabilirsiniz. İki Kasım'daki dalış, daha derin çevrelerin keşfine giden yolculuğun önemli bir bölümünü oluşturdu. Bir sonraki görüntüler bizi Blake platosunun oldukça dik ve çok daha derin bir alanına götürecek.",
+      "slot": 3,
+      "sourceFile": "03.mp4",
+      "sourceTimeStart": 200,
+      "sourceTimeEnd": 260
+    },
+    {
+      "name": "s04a",
+      "title": "Dik kaya duvarları",
+      "narration": "Üç Kasım iki bin yirmi birde yapılan altıncı dalış, Blake platosunun doğu kenarındaki dik duvarlardan birinde gerçekleşti. Dalış sırasında araştırmacılar üç bin altı yüz metreyi aşan derinliklerde yaşam belirtilerini kaydetti. Bu derinlikte deniz tabanının şekli, suyun taşıdığı tortular ve kayalık yüzeylerin yapısı, çevrenin önemli bileşenlerinden biridir. Kamerayla ışık tutulduğu zaman kaya yüzeylerinde çeşitli ayrıntılar ortaya çıkar. Bazı yüzeyler pürüzsüz, bazıları katmanlı, bazıları ise küçük çıkıntı ve boşluklarla kaplı olabilir. Deniz tabanının geçmişi hakkında ipucu veren bu özellikler, aynı zamanda canlıların yerleşebileceği alanların dağılımını da etkiler. Derin deniz keşfi, bu nedenle jeoloji ve biyoloji gibi farklı bilim alanlarının birlikte çalışmasını gerektiren bir araştırma biçimidir.",
+      "slot": 4,
+      "sourceFile": "04.mp4",
+      "sourceTimeStart": 20,
+      "sourceTimeEnd": 80
+    },
+    {
+      "name": "s04b",
+      "title": "Üç bin metrenin altında yaşam",
+      "narration": "Deniz çok derin olduğu zaman, yüzeyden gelen besin kaynaklarına ulaşmak zorlaşabilir. Bu yüzden bilim ekibi, altıncı dalışta üç bin altı yüz metreden daha derin bir bölgede karşılaştığı canlı çeşitliliğini dikkat çekici bulmuştu. Araştırmacılar bu kayalık duvarlarda birçok sünger ve mercan gözlemi yaptı. Bazı denizyıldızları ve başka omurgasızlar da kayalar üzerinde kaydedildi. Yaşamın böylesine derin bir çevrede bulunması, organizmaların farklı koşullara uyum sağlama biçimlerini anlamak açısından önemli. Kameranın aydınlattığı yüzeylerde hareket etmeyen canlıları fark etmek bazen güç olabilir. Zaman içinde kaydedilen görüntülere baktığımızda, yaşam alanının yalnızca çıplak kayalardan oluşmadığını anlarız. Derin denizlerin bütünüyle cansız olduğu düşüncesi, uzun zamandır yapılan bilimsel araştırmaların ortaya koyduğu gerçeklerle uyuşmuyor.",
+      "slot": 5,
+      "sourceFile": "04.mp4",
+      "sourceTimeStart": 80,
+      "sourceTimeEnd": 140
+    },
+    {
+      "name": "s04c",
+      "title": "Deniz tabanının jeolojik geçmişi",
+      "narration": "Bu dalışın başka gözlemleri jeolojiyle ilgiliydi. Araştırmacılar duvar boyunca sekiz metreden daha büyük olduğu değerlendirilen, katmanlı bir kaya parçasıyla karşılaşmışlardı. Bu parçanın üst yamaçtan koparak aşağıya doğru hareket etmiş olabileceği görüşünü ortaya koydular. Ancak böyle bir olayın geçmişte nasıl gerçekleştiğini anlamak, farklı gözlemler ve bilimsel çalışmalar gerektirir. Deniz tabanındaki geniş yapılar yıllar boyunca değişen akıntılar, çökelme ve aşınma gibi süreçlerden etkilenebilir. Örneğin bir kayanın üzerindeki katmanlar, geçmişteki birikim ve değişimler hakkında bilgi taşıyabilir. Bu nedenle jeolojik özelliklerin detaylı olarak haritalanması, hem çevrenin geçmişini hem de bugünkü yapısını araştıran bilim insanları için önemlidir. Görüntülerin gerçek zamanlı olması, bu uzak ve karanlık yerlerin haritalar dışında da görülebilmesini sağlıyor.",
+      "slot": 6,
+      "sourceFile": "04.mp4",
+      "sourceTimeStart": 140,
+      "sourceTimeEnd": 200
+    },
+    {
+      "name": "s04d",
+      "title": "Derinlik, basınç ve dayanıklılık",
+      "narration": "Okyanusta aşağıya indikçe üzerimizde bulunan su miktarı artar ve bu nedenle basınç da yükselir. Derin denizlerde çalışmak için kullanılan araçlar, bu ortamın koşullarına göre tasarlanır. Kamera ve ışık sistemleri uzun süre su altında çalışacak biçimde korunur. Canlılar da kendi yaşam alanlarının sıcaklık, basınç ve besin koşullarına farklı şekillerde uyum sağlar. Araştırmacıların deniz tabanında kaydedilmiş görüntüleri incelemesi, daha önce hakkında çok az bilgi bulunan birçok bölgeyi tanımalarına yardımcı olur. Bilimin temelinde, gözlem ve ölçümlerin açıkça kaydedilmesi bulunur. Bu belgeselde izlediğiniz kamera kayıtları, iki bin yirmi birdeki araştırma seferinin gerçek gözlemlerinden seçilmiş bölümlerdir. İkinci bölüm burada sona eriyor. Yolculuğumuz okyanus keşif robotunun çalışmalarını ve deniz tabanında keşfedilen sıra dışı bir çukuru ele alarak devam edecek.",
+      "slot": 7,
+      "sourceFile": "04.mp4",
+      "sourceTimeStart": 200,
+      "sourceTimeEnd": 260
+    }
+  ],
+  "factSources": [
+    "https://oceanexplorer.noaa.gov/expedition/ex2107/",
+    "https://oceanexplorer.noaa.gov/expedition-feature/okeanos-ex2107-features-summary/",
+    "https://oceanexplorer.noaa.gov/technology/subs-deep-discoverer/",
+    "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2107-gallery-media-dive05-candelabra/",
+    "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2107-gallery-media-dive06-below-two-miles/",
+    "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2107-gallery-media-dive06-boulder/"
+  ]
+}
