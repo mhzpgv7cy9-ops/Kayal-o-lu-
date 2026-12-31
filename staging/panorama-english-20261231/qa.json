@@ -1,0 +1,15 @@
+{
+  "id": "panorama-english-20261231",
+  "title": "Spor Panorama | İngiltere futbolu | 31 Aralık 2026",
+  "actualDuration": 739.654362,
+  "durationSeconds": 739.654,
+  "frames": 22189,
+  "bytes": 33861622,
+  "sha256": "8c17ac0ed857b6f1a579629f828a67ef861ae75ca0344087ccbe7a8d0d1166b4",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "levels": {
+    "mean_volume": -20.3,
+    "max_volume": -4.0
+  }
+}

@@ -15,5 +15,135 @@
     "https://www.premierleague.com/en/news/4814326/aston-villa-2-5-liverpool",
     "https://www.premierleague.com/en/news/4796753"
   ],
-  "notes": "Cumhuriyet haberlerinin hepsi 31 Aralık tarihli; maçlar 30 Aralık. Resmî Premier League 30 Aralık değerlendirmeleri ayrı. 10.00 yayınının gerçekleştiği ileri sürülmez. Gülengül Altınsay'ın görüş yazısı tematik ele alınır, isnat aktarılmaz."
+  "notes": "Cumhuriyet haberlerinin hepsi 31 Aralık tarihli; maçlar 30 Aralık. Resmî Premier League 30 Aralık değerlendirmeleri ayrı. 10.00 yayınının gerçekleştiği ileri sürülmez. Gülengül Altınsay'ın görüş yazısı tematik ele alınır, isnat aktarılmaz.",
+  "media": {
+    "front": {
+      "path": "media/front.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "ea58a17d114c9d8c4546f06491c26f5addc9f66f1c1d150236fc2cec82a17b91"
+    },
+    "arsenal": {
+      "path": "media/arsenal.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "b9c436eb977538c712676fba3acc6d6f8e4a58690be15a0b1bb0fd8ea4d8cb12"
+    },
+    "standings": {
+      "path": "media/standings.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "ba4ad38d5977d4f79d3cc46587e0fc69e1e8c7ff7d8904516603be3a4ec86de0"
+    },
+    "transition": {
+      "path": "media/transition.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "71123899f921fa7371e1eb3e7d61ad393460a05c42519e519d85c14792f8a4ac"
+    },
+    "arsenal-form": {
+      "path": "media/arsenal-form.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "09a0b1aa71edd94bdac76e317fb715a1f165718382451e7e8c52fba1eaa50650"
+    },
+    "fixtures": {
+      "path": "media/fixtures.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "c8db733d83e37ec4ecf6bc864b5e96025aca686101400595236e26b473791a77"
+    },
+    "united": {
+      "path": "media/united.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "0e8ba7d1a4ace55b28c71cc6d8b50e61fc62444caaeef68a8c7252ec818db2aa"
+    },
+    "rashford": {
+      "path": "media/rashford.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "de31993b879957e089b75be018bdeac223eb8632bda72b5c3a86873b8322bebe"
+    },
+    "united-form": {
+      "path": "media/united-form.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "02120361eae64930a531aabf8da255bdbad04710afc78906ac161b78b2e770c0"
+    },
+    "chelsea": {
+      "path": "media/chelsea.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "6911119265f89719ec0a0b5569c9802cebe00c3807287b1df53426ea0edd5ef8"
+    },
+    "chelsea-stats": {
+      "path": "media/chelsea-stats.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "1534cf53ad5fea1a656abc0f3928e4f1d093c5386e0561f1648bc3f13ea59f2e"
+    },
+    "chelsea-form": {
+      "path": "media/chelsea-form.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "3fcd95394098dbcbfca6317fb36c5c77e5f3ca0003d45ad1cdb12f92e9a78853"
+    },
+    "villa": {
+      "path": "media/villa.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "6268df0d624ceef611f4428fbbececa738d8556d68060663f08e8d07179d4022"
+    },
+    "villa-flow": {
+      "path": "media/villa-flow.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "574ccc8e3ed023bb21f31140995e0dd45d5da37d777e6f091b7084e15af009ec"
+    },
+    "wirtz": {
+      "path": "media/wirtz.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "1b4f09c333469d578a7edf0c298375ee5b8ad4a7f08e879589f6a835c780d8e9"
+    },
+    "opinion": {
+      "path": "media/opinion.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "3417f001034e3a34e38ba0fb15fd01370aeba14001eaf92ed6fbc70ef2b68235"
+    }
+  }
 }
