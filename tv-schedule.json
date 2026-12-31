@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2026-12-31T02:57:16Z",
+  "updatedAt": "2026-12-31T03:02:34Z",
   "days": [
     {
       "date": "2026-12-30",
@@ -72,7 +72,11 @@
         },
         "culture": {
           "programId": "2026-12-31-culture",
-          "items": []
+          "items": [
+            "d02a5b6aa10d3d30c315939cf76813db8022eccd30af9114c0f9f6b4b4a0716a",
+            "172e5a94332087999e73fa44b17f3753fa589059e5a99e42dee383a24173d081",
+            "73a22304ed1a24e05adde5a8daa54f0f91b13638270db507a404e29c91910d67"
+          ]
         },
         "brief": {
           "programId": "2026-12-31-brief",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T02:57:16Z",
+  "updatedAt": "2026-12-31T03:02:34Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -1796,6 +1796,51 @@
       "creator": "Kayalıoğluspor TV • Selin Kaya / Ozan Ege (yapay zekâ)",
       "notes": "31 Aralık tarihli özgün Formula 1, MotoGP, tenis, bisiklet ve ragbi yıl sonu analizi ve doğrulanmış 2027 takvimi. 40 özgün sunucu dönüşü, 22 özgün sonuç kartı. 2 saatlik slota uygun, doğal konuşma temposu ve son hava bölümü korunuyor. Tam A/V ve uzak SHA kontrol edildi.",
       "publishedAt": "2026-12-31T02:57:16Z"
+    },
+    {
+      "id": "d02a5b6aa10d3d30c315939cf76813db8022eccd30af9114c0f9f6b4b4a0716a",
+      "sha256": "d02a5b6aa10d3d30c315939cf76813db8022eccd30af9114c0f9f6b4b4a0716a",
+      "title": "15.00 • Çizginin Canlanışı | 1/3: Kamera Bir Sahneye Dönüşüyor",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 674,
+      "bytes": 61911719,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/fdf8a3da624552b65ee3d3e29dc990debb47a20f/staging/culture-20261231/part-01/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/fdf8a3da624552b65ee3d3e29dc990debb47a20f/staging/culture-20261231/part-01/rights.json",
+      "license": "Public Domain",
+      "creator": "Kayalıoğluspor TV • Georges Méliès — Aya Yolculuk (1902)",
+      "notes": "Kamu malı özgün tarihî film ve özgün Türkçe anlatım. Dekoratif yazılar ve özgün ara yazılar kaldırıldı, hak ve gerekli kapanış atıfları korunur. Bağımsız tam ses/görüntü, SHA ve kare denetimi geçti.",
+      "publishedAt": "2026-12-31T03:02:34Z"
+    },
+    {
+      "id": "172e5a94332087999e73fa44b17f3753fa589059e5a99e42dee383a24173d081",
+      "sha256": "172e5a94332087999e73fa44b17f3753fa589059e5a99e42dee383a24173d081",
+      "title": "15.00 • Çizginin Canlanışı | 2/3: Çizgi Hareket Kazanıyor",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 183,
+      "bytes": 16826203,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/fdf8a3da624552b65ee3d3e29dc990debb47a20f/staging/culture-20261231/part-02/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/fdf8a3da624552b65ee3d3e29dc990debb47a20f/staging/culture-20261231/part-02/rights.json",
+      "license": "Public Domain",
+      "creator": "Kayalıoğluspor TV • J. Stuart Blackton — Gülünç Yüzler (1906)",
+      "notes": "Kamu malı özgün tarihî film ve özgün Türkçe anlatım. Dekoratif yazılar ve özgün ara yazılar kaldırıldı, hak ve gerekli kapanış atıfları korunur. Bağımsız tam ses/görüntü, SHA ve kare denetimi geçti.",
+      "publishedAt": "2026-12-31T03:02:34Z"
+    },
+    {
+      "id": "73a22304ed1a24e05adde5a8daa54f0f91b13638270db507a404e29c91910d67",
+      "sha256": "73a22304ed1a24e05adde5a8daa54f0f91b13638270db507a404e29c91910d67",
+      "title": "15.00 • Çizginin Canlanışı | 3/3: Bir Dinozorun Kişiliği",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 831,
+      "bytes": 72006166,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/fdf8a3da624552b65ee3d3e29dc990debb47a20f/staging/culture-20261231/part-03/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/fdf8a3da624552b65ee3d3e29dc990debb47a20f/staging/culture-20261231/part-03/rights.json",
+      "license": "Public Domain",
+      "creator": "Kayalıoğluspor TV • Winsor McCay — Dinozor Gerti (1914)",
+      "notes": "Kamu malı özgün tarihî film ve özgün Türkçe anlatım. Dekoratif yazılar ve özgün ara yazılar kaldırıldı, hak ve gerekli kapanış atıfları korunur. Bağımsız tam ses/görüntü, SHA ve kare denetimi geçti.",
+      "publishedAt": "2026-12-31T03:02:34Z"
     }
   ],
   "retiredIds": [

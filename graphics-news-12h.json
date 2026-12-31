@@ -1,7 +1,23 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T02:05:22Z",
+  "checkedAt": "2026-12-31T03:01:55Z",
   "headlines": [
+    {
+      "source": "ESPN / Reuters",
+      "url": "https://www.reuters.com/sports/basketball/jalen-duren-pistons-hand-pelicans-9th-straight-loss--flm-2026-12-31/",
+      "publishedAt": "2026-12-31T02:54:10Z",
+      "category": "NBA • MAÇ SONU",
+      "title": "Detroit Pistons 115-97 New Orleans Pelicans",
+      "body": "Detroit üçüncü galibiyetini üst üste aldı. Isaiah Joe 20 sayı, Jalen Duren 12 sayı ve 11 ribaund üretti. New Orleans üst üste 9. yenilgisini aldı."
+    },
+    {
+      "source": "Associated Press / NBA",
+      "url": "https://apnews.com/article/6fed55c3b6d68a7814954e55d24c2fbf",
+      "publishedAt": "2026-12-31T02:02:46Z",
+      "category": "NBA • YAYIN",
+      "title": "Spurs-Knicks Noel karşılaşmasına 7 milyon izleyici",
+      "body": "NBA'in Noel günü San Antonio Spurs–New York Knicks maçını ortalama 7 milyon kişi izledi; öğle saatindeki NBA yayını rekor kırdı. Beş Noel maçı ortalama 5,2 milyon izleyiciye ulaştı."
+    },
     {
       "source": "PDC / Sky Sports",
       "url": "https://www.skysports.com/darts/news/13628630/world-darts-championship-luke-humphries-cruises-through-to-quarter-finals-as-ryan-joyce-holds-off-epic-dave-chisnall-comeback",
@@ -161,14 +177,6 @@
       "body": "Londra'da İngiliz dartçı Andrew Gilding, Alman Martin Schindler'i 4-3 mağlup etti. Kariyerinde ilk kez Dünya Şampiyonası çeyrek finaline yükselen Gilding, son seti üç oyunda kazandı.",
       "url": "https://www.welt.de/article6b352e6a05caf6f0d9126340",
       "publishedAt": "2026-12-30T19:16:42+03:00"
-    },
-    {
-      "url": "https://www.ensonhaber.com/melikgazi-basketbol-turgutlu-belediyesporu-yendi-h1595673",
-      "publishedAt": "2026-12-30T17:55:00+03:00",
-      "title": "Turgutlu Belediyespor evinde 69-73 mağlup oldu",
-      "category": "MANİSA BASKETBOL",
-      "source": "Anadolu Ajansı / Ensonhaber",
-      "body": "Melikgazi Basketbol, Kadınlar Basketbol Süper Ligi’nin 13. haftasında Turgutlu’yu 73-69 yendi. Turgutlu son çeyreğe 54-53 önde girdi. Nihan Dabakoğlu 19, Ronahi Kıran 17 sayı üretti."
     }
   ]
 }
