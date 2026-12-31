@@ -53,7 +53,11 @@ def acquire(pair):
  if not authors:authors=text_nodes(t,'//td[@id="fileinfotpl_src"]/following-sibling::td[1]')
  author=normalized(authors[0]) if authors else ''
  if not author or author.lower() in ('own work','self-photographed','unknown'):raise ValueError('Missing creator '+title)
- if len(author)>200:raise ValueError('Ambiguous attribution '+title+' '+author)
+ if len(author)>200:
+  verified={'Asie Mineure. Sardes. Tombeau d\'Allyattea ? - (Ka.IV.20).jpg':['Sandor Alexander Swoboda'],'Sardis - Walsh Robert & Allom Thomas - 1836.jpg':['Robert Walsh','Thomas Allom']}
+  names=verified.get(title)
+  if names and all(n in author for n in names):author='; '.join(names)
+  else:raise ValueError('Ambiguous attribution '+title+' '+author[-700:])
  desc=normalized(' '.join(text_nodes(t,'//td[@id="fileinfotpl_desc"]/following-sibling::td[1]')))[:500]
  href=text_nodes(t,'//div[contains(concat(" ",normalize-space(@class)," ")," fullImageLink ")]/a/@href')
  assert len(href)==1 and 'upload.wikimedia.org' in href[0],(title,href)
