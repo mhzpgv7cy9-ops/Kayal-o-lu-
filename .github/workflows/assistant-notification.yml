@@ -12,13 +12,13 @@ jobs:
   send:
     if: github.actor_id == '372828444' && github.event.issue.user.id == 372828444 && github.event.issue.title == 'Kayalıoğluspor bildirim isteği' && github.run_attempt == '1'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 7
     steps:
       - name: Send approved public notification
         shell: bash
         run: |
           python3 - <<'PY'
-          import json, os, urllib.parse, urllib.request, urllib.error
+          import datetime, json, os, re, time, urllib.parse, urllib.request, urllib.error
           class NoRedirect(urllib.request.HTTPRedirectHandler):
               def redirect_request(self, req, fp, code, msg, headers, newurl):
                   raise urllib.error.HTTPError(req.full_url, code, 'Redirect refused', headers, fp)
@@ -29,6 +29,30 @@ jobs:
           payload = json.loads(issue['body'])
           if not isinstance(payload, dict):
               raise SystemExit('Invalid notification request')
+          # A staged, approved request can carry a near-future UTC deadline.
+          # Do not send a countdown early or retry a stale countdown.
+          scheduled = payload.get('sendAt')
+          target = None
+          if scheduled is not None:
+              if not isinstance(scheduled, str) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z', scheduled):
+                  raise SystemExit('Invalid UTC sendAt')
+              target = datetime.datetime.fromisoformat(scheduled.replace('Z', '+00:00')).timestamp()
+              remaining = target - time.time()
+              if remaining < 0 or remaining > 300:
+                  raise SystemExit('sendAt is outside the allowed five-minute window')
+          body = payload.get('body')
+          if isinstance(body, str):
+              attachment = re.search(r'(?:^|\n)(https://kayaliogluspor\.vercel\.app/media/notification-[a-z0-9-]{1,80}\.mp4)\s*$', body)
+              if attachment:
+                  check = urllib.request.Request(attachment.group(1), method='HEAD')
+                  with opener.open(check, timeout=15) as response:
+                      if response.headers.get_content_type() != 'video/mp4' or int(response.headers.get('Content-Length', '0')) <= 0:
+                          raise SystemExit('Notification video is not available')
+                      print('Notification video verified, bytes=' + response.headers['Content-Length'])
+          if target is not None:
+              remaining = target - time.time()
+              if remaining > 12:
+                  time.sleep(remaining - 12)
           audience = 'https://kayaliogluspor.vercel.app/api/push#assistant'
           url = os.environ['ACTIONS_ID_TOKEN_REQUEST_URL']
           url += ('&' if '?' in url else '?') + urllib.parse.urlencode({'audience': audience})
@@ -41,6 +65,13 @@ jobs:
           request = urllib.request.Request('https://kayaliogluspor.vercel.app/api/push',
               data=json.dumps(data, ensure_ascii=False).encode(), method='POST',
               headers={'Authorization':'Bearer ' + token, 'Content-Type':'application/json'})
+          if target is not None:
+              remaining = target - time.time()
+              if remaining > 0:
+                  time.sleep(remaining)
+              if time.time() > target + 1:
+                  raise SystemExit('Scheduled dispatch missed by more than one second; no broadcast attempted')
+              print('Dispatch request started at ' + datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='milliseconds'))
           try:
               with opener.open(request, timeout=120) as response:
                   result=json.load(response)
