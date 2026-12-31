@@ -1,0 +1,73 @@
+name: Today's programme schedule card (isolated staging)
+on:
+  push:
+    branches: ['staging/schedule-card-20261231']
+    paths: ['.github/workflows/render-schedule-card-20261231.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    if: github.ref == 'refs/heads/staging/schedule-card-20261231'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/schedule-card-20261231
+          fetch-depth: 1
+          sparse-checkout: staging/schedule-card-20261231
+      - name: Render original 120-second animated schedule graphic; no music
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$GITHUB_WORKSPACE/staging/schedule-card-20261231"
+          work="$RUNNER_TEMP/schedule-card"
+          mkdir -p "$root" "$work"
+          cd "$work"
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then sudo apt-get update -qq; sudo apt-get install -y ffmpeg fonts-dejavu-core; fi
+          python3 - "$root" <<'PY'
+          import pathlib,json,subprocess,sys,hashlib
+          root=pathlib.Path(sys.argv[1]);B='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf';F='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'
+          items=[('14.00','Spor Panorama',''),('15.00','Kültür Sanat',''),('16.00','Ara Haber',''),('17.00','Taktik Tahtası',''),('18.00','Tribünlerin Hikâyesi',''),('19.00','Münevver Şimşek’le','Ana Haber'),('20.00','Lig Masası',''),('21.00','Apollo 11','Ay’a Yolculuk'),('22.00','Gece Sineması','Mary Dugan Davası')]
+          filters=['drawbox=x=0:y=0:w=1280:h=104:color=0x9f1827:t=fill','drawbox=x=0:y=104:w=1280:h=5:color=0xe9b93c:t=fill','drawbox=x=0:y=658:w=1280:h=62:color=0x7c1522:t=fill','drawbox=x=0:y=658:w=1280:h=3:color=0xe9b93c:t=fill']
+          def text(id,text,size,x,y,color='white',bold=False):
+            p=pathlib.Path(id+'.txt');p.write_text(text)
+            filters.append(f'drawtext=fontfile={B if bold else F}:textfile={p}:fontsize={size}:fontcolor={color}:x={x}:y={y}')
+          text('channel','KAYALIOĞLUSPOR TV',19,40,12,'0xffd65a',True)
+          text('header','BUGÜNÜN YAYIN AKIŞI',43,40,42,'white',True)
+          text('date','31 ARALIK 2026',30,'w-tw-40',20,'white',True)
+          text('tz','PERŞEMBE  |  TÜRKİYE SAATİ',19,'w-tw-40',64,'0xffd65a',True)
+          for n,(hour,a,b) in enumerate(items):
+            col=0 if n<5 else 1;row=n if n<5 else n-5;x=40+col*610;y=130+row*102
+            filters.extend([f'drawbox=x={x}:y={y}:w=590:h=88:color=0x222733:t=fill',f'drawbox=x={x}:y={y}:w=6:h=88:color=0xc51e35:t=fill',f'drawbox=x={x+142}:y={y+13}:w=2:h=62:color=0x484e5c:t=fill',f"drawbox=x={x}:y={y}:w=590:h=88:color=0xf1c43c:t=3:enable='between(mod(t,108),{12*n},{12*n+11.99})'"])
+            text('hour'+str(n),hour,35,x+18,y+26,'0xffd65a',True)
+            text('item'+str(n),a,28,x+161,y+(17 if b else 30),'white',True)
+            if b:text('sub'+str(n),b,23,x+161,y+51,'0xd5d8df',False)
+          text('note','Yayın saatleri TSİ’dir.',26,666,560,'0xffd65a',True)
+          text('note2','Program akışı değişebilir.',22,666,598,'0xd5d8df',False)
+          text('footer','YAYIN REHBERİ',21,40,675,'0xffd65a',True)
+          text('ticker','Spor  •  Kültür sanat  •  Haber  •  Belgesel  •  Sinema  |  Kayalıoğluspor TV  •  Bugünün yayınları yukarıda listelenmiştir.',25,'max(230,w-mod(t*85,w+tw))',674,'white',False)
+          # Clip the scrolling line at left with a separate solid tag, after the scrolling text.
+          filters.extend(['drawbox=x=0:y=661:w=220:h=59:color=0x7c1522:t=fill','drawbox=x=220:y=675:w=2:h=28:color=0xe9b93c:t=fill'])
+          text('tag','YAYIN REHBERİ',21,32,675,'0xffd65a',True)
+          out=root/'yayin-akisi-20261231.mp4'
+          subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-f','lavfi','-i','color=c=0x141820:s=1280x720:r=30','-f','lavfi','-i','anullsrc=r=48000:cl=stereo','-t','120','-map','0:v','-map','1:a','-vf',','.join(filters)+',format=yuv420p','-c:v','libx264','-preset','veryfast','-crf','24','-g','60','-c:a','aac','-b:a','96k','-ar','48000','-ac','2','-threads','3','-movflags','+faststart',str(out)],check=True)
+          subprocess.run(['ffmpeg','-nostdin','-v','error','-xerror','-threads','2','-i',str(out),'-map','0:v','-map','0:a','-f','null','-'],check=True)
+          d=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_format','-show_streams','-of','json',str(out)]));v,a=d['streams'];assert v['width']==1280 and v['height']==720 and v['codec_name']=='h264' and v['avg_frame_rate']=='30/1'
+          assert a['codec_name']=='aac' and a['sample_rate']=='48000' and a['channels']==2
+          assert float(d['format']['duration'])==120 and out.stat().st_size<6240000
+          h=hashlib.sha256(out.read_bytes()).hexdigest()
+          meta={'title':'31 Aralık 2026 | Bugünün yayın akışı','file':out.name,'durationSeconds':120,'sizeBytes':out.stat().st_size,'sha256':h,'fullDecodePassed':True,'format':'1280x720 H264 30fps AAC 48k stereo','audio':'silent AAC; no music or narration','frames':int(v['nb_frames']),'programs':items,'timezone':'Europe/Istanbul / UTC+03:00','role':'Reusable schedule filler for 31 Dec only, not a live/on-air status claim'}
+          (root/'qa.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2)+'\n')
+          (root/'rights.json').write_text(json.dumps({'visuals':'Original typography and geometric graphics; no third-party images, logos or copyrighted music.','schedule':'User-approved Kayalıoğluspor TV schedule supplied for 31 December 2026.','audio':'Silent stereo AAC.'},ensure_ascii=False,indent=2)+'\n')
+          (root/'manifest.sha256').write_text(h+'  '+out.name+'\n')
+          print('SCHEDULE QA PASS',json.dumps(meta,ensure_ascii=False))
+          PY
+          cd "$root"
+          sha256sum -c manifest.sha256
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add staging/schedule-card-20261231
+          git commit -m "Verified today's animated programme schedule filler"
+          git push origin HEAD:refs/heads/staging/schedule-card-20261231
