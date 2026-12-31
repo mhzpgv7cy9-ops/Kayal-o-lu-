@@ -17,8 +17,14 @@ def fetch(url,attempts=4):
    print('retry',str(e)[:140],wait,flush=True);time.sleep(wait)
 def strip(s):return html.unescape(re.sub('<[^>]+>','',s or '')).strip()
 def getmeta(rows):
- u='https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode({'action':'query','format':'json','titles':'|'.join('File:'+r['name'] for r in rows),'prop':'imageinfo','iiprop':'url|extmetadata|size|mime|sha1'})
- data=json.loads(fetch(u));return {p['title']:p for p in data['query']['pages'].values()}
+ result={}
+ for i in range(0,len(rows),20):
+  u='https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode({'action':'query','format':'json','titles':'|'.join('File:'+r['name'] for r in rows[i:i+20]),'prop':'imageinfo','iiprop':'url|extmetadata|size|mime|sha1'})
+  data=json.loads(fetch(u))
+  if 'query' not in data:raise RuntimeError(data)
+  result.update({p['title']:p for p in data['query']['pages'].values()})
+  time.sleep(.7)
+ return result
 def media(row,meta):
  info=meta['File:'+row['name']]['imageinfo'][0];m=info['extmetadata']
  keys=['ImageDescription','DateTimeOriginal','Artist','Credit','LicenseShortName','LicenseUrl','UsageTerms','Restrictions','Copyrighted','AttributionRequired']
