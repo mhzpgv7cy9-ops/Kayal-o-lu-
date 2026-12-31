@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T10:51:07Z",
+  "updatedAt": "2026-12-31T11:00:40Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2036,6 +2036,21 @@
       "creator": "Kayalıoğluspor TV; NASA arşivi (kamu malı)",
       "notes": "Gerçek 1969 NASA arşiv görüntüleri, özgün Türkçe anlatım. NASA destek/ortaklık ima edilmez. Kaynak ses ve müzik kullanılmadı. Ses -16 LUFS.",
       "publishedAt": "2026-12-31T10:51:07Z"
+    },
+    {
+      "id": "d5b1e43e13a30f3db5c7cfb49ee8c0a4327ce6f58dcef3dccd20120c0e52b256",
+      "sha256": "d5b1e43e13a30f3db5c7cfb49ee8c0a4327ce6f58dcef3dccd20120c0e52b256",
+      "title": "SON DAKİKA • Akhisar futbol camiası yasta",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 48,
+      "bytes": 1504837,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/b6d474b6eeb3bda203aed3a3f5dde9bc126a3411/staging/sondakika-karabulut-20261231/sondakika-karabulut.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/b6d474b6eeb3bda203aed3a3f5dde9bc126a3411/staging/sondakika-karabulut-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Karabulutspor'un iki futbolcusu; özgün Türkçe kadın sesi, siyah başsağlığı grafiği; müzik ve harici görsel yok.",
+      "publishedAt": "2026-12-31T11:00:40Z"
     }
   ],
   "retiredIds": [

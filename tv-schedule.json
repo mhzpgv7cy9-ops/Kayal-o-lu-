@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2026-12-31T10:51:07Z",
+  "updatedAt": "2026-12-31T11:00:40Z",
   "days": [
     {
       "date": "2026-12-30",
@@ -71,6 +71,7 @@
         "panorama": {
           "programId": "2026-12-31-panorama",
           "items": [
+            "d5b1e43e13a30f3db5c7cfb49ee8c0a4327ce6f58dcef3dccd20120c0e52b256",
             "8c17ac0ed857b6f1a579629f828a67ef861ae75ca0344087ccbe7a8d0d1166b4",
             "68e5f672f7b03a00a62ac09882a876bef23641c66975071e66cec471b5512f2f"
           ]
