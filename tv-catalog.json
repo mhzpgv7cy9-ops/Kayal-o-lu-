@@ -2336,6 +2336,21 @@
       "creator": "The Metropolitan Museum of Art / Kayalıoğluspor TV",
       "notes": "27 özgün Met CC0 halı fotoğrafı; Gördes ve Kula dahil; özgün Türkçe anlatım, 720p30; bağımsız SHA ve tam A/V decode doğrulandı.",
       "publishedAt": "2026-12-31T13:15:42Z"
+    },
+    {
+      "id": "10bc800f5ba131367863946443811bed5c2e7cfe10896d7a8908340d41e378f8",
+      "sha256": "10bc800f5ba131367863946443811bed5c2e7cfe10896d7a8908340d41e378f8",
+      "title": "Derin Deniz | Okyanus keşfinin son durağı • 4/4",
+      "type": "documentary",
+      "date": "2026-12-31",
+      "durationSeconds": 385,
+      "bytes": 28958874,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ac444d500887eb5543ab4b3549b42fffc9139629/staging/derin-deniz-20261231-p4/short/derin-deniz-p4-385s.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ac444d500887eb5543ab4b3549b42fffc9139629/staging/derin-deniz-20261231-p4/short/rights.json",
+      "license": "Public Domain",
+      "creator": "NOAA Ocean Exploration / Kayalıoğluspor TV",
+      "notes": "385s yayın sürümü. 7 tam anlatım alt bölümü, gerçek NOAA ROV görüntüleri, özgün Türkçe seslendirme, −17.8 LUFS. Bağımsız SHA ve tam A/V decode doğrulandı.",
+      "publishedAt": "2026-12-31T13:16:45Z"
     }
   ],
   "retiredIds": [
