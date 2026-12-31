@@ -1,0 +1,235 @@
+{
+  "state": "FINAL_RESEARCH_VERIFIED",
+  "date": "2027-01-01",
+  "slot": "00:00",
+  "researchCutoff": "2026-12-31T16:15:00+03:00",
+  "headlines": [
+    {
+      "name": "01-open",
+      "display_title": "SİNEMADA NE VAR?",
+      "subtitle": "1 Ocak 2027 • Yeni yıl vizyon rehberi",
+      "category": "SİNEMADA NE VAR?",
+      "rows": [
+        "31 Aralık Akhisar listesinde 4 film",
+        "1 Ocak'ta yeni vizyon başlıkları",
+        "Aile, komedi, bilim kurgu ve biyografi",
+        "Seanslar 31 Aralık kontrolüne göre"
+      ],
+      "stat": [
+        "01",
+        "OCAK",
+        "2027 • Vizyon rehberi"
+      ],
+      "photos": [],
+      "source": "Box Office Türkiye • Radar Türkiye • Sinema dağıtımcıları",
+      "narration": "Yeni yılın ilk sinema rehberine hoş geldiniz. Kayalıoğluspor Televizyonu'nda Sinemada Ne Var programındasınız. Bir Ocak iki bin yirmi yedi için, Akhisar ve Türkiye sinema takvimine birlikte bakıyoruz. Otuz bir Aralık'ta kontrol ettiğimiz salon listesinde dört farklı yapım vardı. Yeni yılın ilk gününde ise bazı yeni filmler gösterim programına katılıyor. Bu bölümde bir yandan vizyonda kalmaya devam eden filmleri, diğer yandan yeni gösterime giren yapımları türlerine göre ele alacağız. Programımız sinema rehberi niteliğinde. Filmlerin sonunu anlatmayacağız. Seans bilgileri bir gün önce alınan takvime ait olduğu için bilet almadan önce salonun güncel programını kontrol etmenizi öneriyoruz."
+    },
+    {
+      "name": "02-gordion",
+      "display_title": "RAFADAN TAYFA: GORDİON",
+      "subtitle": "25 Aralık 2026 • Aile ve animasyon",
+      "category": "SİNEMADA NE VAR?",
+      "rows": [
+        "Yönetmen: İsmail Fidan",
+        "Senaryo: Ozan Çivit",
+        "Ankara ve Gordion efsanesi",
+        "1 Ocak örnek Akhisar seansları: 11.00, 12.00, 13.00"
+      ],
+      "stat": [
+        "25",
+        "ARALIK",
+        "Vizyon başlangıcı"
+      ],
+      "photos": [
+        "gordion"
+      ],
+      "source": "TRT Çocuk • Anadolu Ajansı • UNESCO • Radar Türkiye",
+      "narration": "Ailelerle başlayalım. Rafadan Tayfa Gordion, yirmi beş Aralık'ta vizyona girdi. İsmail Fidan'ın yönettiği, Ozan Çivit'in yazdığı animasyonun bu bölümünde tayfanın yolu Ankara'ya düşüyor. Bir eserin kaybolması, kahramanlarımızı eski bir efsaneyle bağlantılı gizemli bir araştırmaya sürüklüyor. Hikâyenin merkezinde Gordion düğümü ve Midas anlatısı var. Gerçek Gordion Antik Kenti'nin geçmişi ise ayrı bir ilgi konusu. Frig uygarlığının önemli merkezlerinden biri olan Gordion, iki bin yirmi üç yılında UNESCO Dünya Mirası Listesi'ne alındı. Ekrandaki arkeolojik alan fotoğrafı da gerçek Gordion'a ait. Animasyonun hayal dünyasıyla tarihi bir yerin adını birleştirmesi, özellikle çocukların sinemadan sonra gerçek tarih hakkında merak duyması için güzel bir fırsat olabilir. Otuz bir Aralık'ta yayımlanan Akhisar takviminde bir Ocak için sabah on bir, öğlen on iki ve bir gibi seanslar yer alıyordu."
+    },
+    {
+      "name": "03-aile",
+      "display_title": "2 AİLE ARASINDA",
+      "subtitle": "4 Aralık 2026 • Yerli komedi",
+      "category": "SİNEMADA NE VAR?",
+      "rows": [
+        "Yönetmen: Ozan Açıktan",
+        "Senaryo: Gülse Birsel",
+        "Engin Günaydın ve Demet Evgar",
+        "1 Ocak örnek Akhisar seansları: 12.30, 13.15, 15.15"
+      ],
+      "stat": [
+        "2",
+        "AİLE ARASINDA",
+        "2017 yapımının devamı"
+      ],
+      "photos": [
+        "aile",
+        "demet"
+      ],
+      "source": "BKM / CJ ENM tanıtımı • Anadolu Ajansı • Radar Türkiye",
+      "narration": "Yerli komedi arayanlar için iki Aile Arasında gösterimdeki seçeneklerden biri. İki bin on yedi yılında izleyiciyle buluşan ilk Aile Arasında filminin devamı niteliğindeki yapımın senaryosu Gülse Birsel'e, yönetmenliği Ozan Açıktan'a ait. Engin Günaydın ve Demet Evgar'ın yanı sıra ilk yapımdan tanıdığımız birçok oyuncu yeniden bir araya geldi. Devam filmi, yıllar önce hayatları kesişen insanların aile ilişkileri içinde yaşadıkları yeni karışıklıklara yöneliyor. İlk filmdeki oyuncuların İzmir'de gerçekleşen iki bin on yedi tarihli gala fotoğrafını görüyoruz. Bir komedi devam filminin ilginç yanlarından biri, seyircinin karakterleri tanımış olarak salona girmesidir. Yeni hikâyenin bu tanışıklık üzerine neler kurduğu, izleyicinin beklentisini belirleyebilir. Bir Ocak Akhisar takviminde on iki buçuk, on üç on beş ve on beş on beş gibi seanslar listelenmişti."
+    },
+    {
+      "name": "04-avengers",
+      "display_title": "AVENGERS: DOOMSDAY",
+      "subtitle": "Aralık 2026 • Bilim kurgu ve aksiyon",
+      "category": "SİNEMADA NE VAR?",
+      "rows": [
+        "Anthony Russo ve Joe Russo",
+        "Robert Downey Jr. ve geniş oyuncu kadrosu",
+        "Marvel kahramanlarının ortak bir tehdidi",
+        "1 Ocak örnek Akhisar seansları: 11.00, 11.45, 14.00"
+      ],
+      "stat": [
+        "11.00",
+        "AKHİSAR",
+        "1 Ocak örnek seans"
+      ],
+      "photos": [
+        "simu"
+      ],
+      "source": "Disney / Marvel resmi film ve basın sayfaları • Radar Türkiye",
+      "narration": "Yabancı tür sinemasına geçtiğimizde Marvel stüdyosunun Avengers Doomsday filmi, yılın son döneminden yeni yıla taşınan yapımlardan biri. Anthony ve Joe Russo'nun yönettiği film, farklı kahraman gruplarını tek bir büyük tehditle karşılaşacakları hikâyede bir araya getiriyor. Robert Downey Junior, kadroda yer alan tanıdık isimlerden biri. Chris Hemsworth, Chris Evans, Pedro Pascal ve Simu Liu da geniş oyuncu kadrosunda bulunuyor. Ekrandaki Simu Liu fotoğrafı, on altı Aralık iki bin yirmi altıda Toronto'da düzenlenen film galasında çekilmiş gerçek bir fotoğraf. Uzun soluklu bir sinema evrenini takip eden izleyiciler için bu tür buluşma filmlerinin önemli bir tarafı, daha önce farklı öykülerde tanıdığımız karakterlerin aynı anlatı içinde karşılaşması. Yeni yıl takviminde Akhisar sineması için sabah on bir, on bir kırk beş ve öğleden sonra iki gibi seanslar görünüyordu."
+    },
+    {
+      "name": "05-dune",
+      "display_title": "DUNE: ÇÖL GEZEGENİ BÖLÜM ÜÇ",
+      "subtitle": "Aralık 2026 • Bilim kurgu",
+      "category": "SİNEMADA NE VAR?",
+      "rows": [
+        "Yönetmen: Denis Villeneuve",
+        "Kaynak: Frank Herbert'ın romanları",
+        "Timothée Chalamet, Zendaya ve diğer oyuncular",
+        "31 Aralık Akhisar listesinde gösterimde"
+      ],
+      "stat": [
+        "3",
+        "DUNE",
+        "Üçüncü film"
+      ],
+      "photos": [
+        "denis"
+      ],
+      "source": "Warner Bros. resmi film sayfası • Box Office Türkiye",
+      "narration": "Bilim kurgu gündeminin diğer büyük yapımı, Dune Çöl Gezegeni Bölüm Üç. Denis Villeneuve'ün Frank Herbert'ın romanlarına dayanan anlatısında üçüncü film, önceki öykünün yaklaşık yirmi yıl sonrasında Paul Atreides'in iktidarı ve bunun sonuçları üzerine kurulu. Timothée Chalamet ve Zendaya yeniden ana oyuncu kadrosunda. Yönetmeni bu kez gerçek film galasındaki sunumuyla görüyoruz. Dune'un hikâye dünyasında geniş coğrafyalar, siyasal mücadele ve kişisel seçimler birbirini besliyor. Diğer filmleri izlemiş olanlar, üçüncü filmde kahramanın önceki kararlarının nereye varacağını merak edebilir. Eğer seriye yeni başlayanlardansanız, ilk iki filmi bilmek karakterler arasındaki ilişkileri anlamayı kolaylaştırabilir. Dune Bölüm Üç, otuz bir Aralık'taki Akhisar gösterim listesinde bulunuyordu. Bir Ocak için gitmeden önce programı kontrol etmekte yarar var."
+    },
+    {
+      "name": "06-kazim",
+      "display_title": "KAZIM: YARIM KALAN",
+      "subtitle": "1 Ocak 2027 • Yeni vizyon • Biyografi",
+      "category": "SİNEMADA NE VAR?",
+      "rows": [
+        "Yönetmen: Özcan Alper",
+        "Kazım Koyuncu rolünde Cem Yiğit Üzümoğlu",
+        "Karadeniz'den müziğe uzanan yaşam öyküsü",
+        "1 Ocak Akhisar planında: 14.30"
+      ],
+      "stat": [
+        "1",
+        "OCAK",
+        "Yeni vizyon"
+      ],
+      "photos": [
+        "hopa"
+      ],
+      "source": "Film resmi sitesi • Mars Media • Radar Türkiye",
+      "narration": "Yeni yılın ilk gününde dikkat çeken yerli yapımlardan biri, Kazım Yarım Kalan. Özcan Alper'in yönettiği biyografi filminde müzisyen Kazım Koyuncu'yu Cem Yiğit Üzümoğlu canlandırıyor. Filmin tanıtımında Koyuncu'nun Karadeniz'de geçen çocukluğundan gençliğine, müzikle kurduğu bağdan sanat hayatına uzanan bir yolculuk anlatılıyor. Karadeniz'in dili ve kültürüyle rock müziği buluşturan bir sanatçı hakkında film yapmak, yalnızca bir müzik kariyerini değil, bir dönemin yaşamını da ele alma imkânı veriyor. Ekranda Rize ile Hopa arasındaki Karadeniz kıyılarının gerçek arşiv görüntüsü var. Filmin vizyon tarihi bir Ocak olarak açıklandı. Bir gün önce kontrol ettiğimiz Akhisar takviminde öğleden sonra iki buçukta bir Kazım Yarım Kalan seansı bulunuyordu."
+    },
+    {
+      "name": "07-cerrah",
+      "display_title": "CERRAHPAŞALILAR",
+      "subtitle": "1 Ocak 2027 • Yeni vizyon • Aksiyon",
+      "category": "SİNEMADA NE VAR?",
+      "rows": [
+        "Yönetmen: Burak Can Çelik",
+        "Özcan Varaylı, Atilla Olgaç, Ümit Acar",
+        "Dağıtımcı: Mars Media",
+        "1 Ocak örnek Akhisar seansları: 12.15, 17.00"
+      ],
+      "stat": [
+        "1",
+        "OCAK",
+        "Yeni vizyon"
+      ],
+      "photos": [],
+      "source": "Mars Media resmi film sayfası • Radar Türkiye",
+      "narration": "Bir Ocak vizyonundaki yerli aksiyon seçeneklerinden Cerrahpaşalılar ise İstanbul'daki güç mücadelelerinin ortasında kalan bir karakteri konu ediniyor. Dağıtımcı Mars Media, filmi Burak Can Çelik'in yönettiğini; Özcan Varaylı, Atilla Olgaç ve Ümit Acar'ın oyuncu kadrosunda bulunduğunu açıkladı. Yapım, karakterlerin çatışma ve sadakat ilişkileri üzerinden ilerleyen bir hikâye sunuyor. Akhisar'da bir Ocak için listelenen örnek seanslar on iki on beş ve akşamüstü beş olarak görünüyordu."
+    },
+    {
+      "name": "99-close",
+      "display_title": "SİNEMADA NE VAR?",
+      "subtitle": "1 Ocak 2027 • Vizyon rehberi",
+      "category": "SİNEMADA NE VAR?",
+      "rows": [
+        "31 Aralık kontrolüyle hazırlanmıştır",
+        "Resmi takvim ve bilet platformlarından seans doğrulayın",
+        "Aklınızdaki filme karar verin",
+        "Yeni yılın ilk kültür programı"
+      ],
+      "stat": [
+        "2027",
+        "SİNEMA",
+        "İyi seyirler"
+      ],
+      "photos": [],
+      "source": "Kayalıoğluspor TV • Kültür sanat",
+      "narration": "Yeni yıl için sinemada ailelere, komedi sevenlere, bilim kurgu meraklılarına ve biyografi izlemek isteyenlere farklı seçenekler var. Programımızı otuz bir Aralık'ta yayımlanan takvim üzerinden hazırladık. Özellikle yeni gösterime giren filmlerde seans değişikliği olabileceği için, gitmeden önce güncel salon bilgilerini kontrol edin. Sinemada Ne Var programından şimdilik bu kadar. Hepinize iyi seyirler ve mutlu bir yeni yıl diliyorum."
+    }
+  ],
+  "photos": {
+    "gordion": {
+      "file": "gordion.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/d/df/Gordion_Antik_Kenti_%2819.05.2023%29_70.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Gordion_Antik_Kenti_(19.05.2023)_70.jpg",
+      "label": "GORDİON ANTİK KENTİ • 19 MAYIS 2023",
+      "credit": "Gargarapalvin (Görkem Yavuz) • CC BY 4.0",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "Gerçek ören yeri fotoğrafı; animasyon filminden kare değildir."
+    },
+    "simu": {
+      "file": "simu-liu.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/0/0d/2026_Avengers_Doomsday_Canadian_Premiere_-_Toronto_-_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2026_Avengers_Doomsday_Canadian_Premiere_-_Toronto_-_01.jpg",
+      "label": "SİMU LİU • AVENGERS: DOOMSDAY TORONTO GALASI • 16 ARALIK 2026",
+      "credit": "Pris T Toronto • CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Kanada galasından bağımsız fotoğraf; film sahnesi değildir."
+    },
+    "denis": {
+      "file": "denis-dune.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/8/81/Denis_Villeneuve_Dune_Premiere_Presentation.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_Dune_Premiere_Presentation.jpg",
+      "label": "DENIS VILLENEUVE • DUNE: PART THREE GALASI • 2 ARALIK 2026",
+      "credit": "SkywalkerEccleston • CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Yönetmenin gala fotoğrafı; filmden sahne değildir."
+    },
+    "aile": {
+      "file": "aile-gala.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Aile_Aras%C4%B1nda_%C4%B0zmir_galas%C4%B1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Aile_Aras%C4%B1nda_İzmir_galası.jpg",
+      "label": "AİLE ARASINDA (İLK FİLM) • İZMİR GALASI • 2 ARALIK 2017",
+      "credit": "BSRF • CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "2017 tarihli ilk filmin gala arşivi; devam filmi çekimi değildir."
+    },
+    "demet": {
+      "file": "demet.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/9/9e/DemetEvgar2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:DemetEvgar2.jpg",
+      "label": "DEMET EVGAR • 2010",
+      "credit": "Selin Demircioğlu • CC BY 3.0",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "note": "Oyuncunun 2010 arşiv portresi."
+    },
+    "hopa": {
+      "file": "hopa.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Mer_Noire_entre_Rize_et_Hopa.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mer_Noire_entre_Rize_et_Hopa.jpg",
+      "label": "RİZE İLE HOPA ARASINDA KARADENİZ • 3 EYLÜL 2006",
+      "credit": "Jean & Nathalie • CC BY 2.0",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "Karadeniz coğrafyasının gerçek arşiv fotoğrafı; film sahnesi veya çekim mekânı iddiası değildir."
+    }
+  }
+}

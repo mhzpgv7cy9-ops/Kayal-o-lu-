@@ -1,0 +1,42 @@
+{
+  "state": "FINAL_RESEARCH_VERIFIED",
+  "researchCutoff": "2026-12-31T16:15:00+03:00",
+  "showtimes": [
+    "https://boxofficeturkiye.com/sinema/akhisar-novada-cinegreen--555",
+    "https://www.radarturkiye.com/etkinlik-mekani/cinegreen-akhisar-mb2DQm",
+    "https://boxofficeturkiye.com/takvim/2027/ocak"
+  ],
+  "films": {
+    "gordion": [
+      "https://www.aa.com.tr/tr/kultur/rafadan-tayfanin-yeni-filmi-gordion-25-aralikta-vizyona-girecek/4125325",
+      "https://whc.unesco.org/en/list/1669"
+    ],
+    "aile": [
+      "https://www.aa.com.tr/tr/kultur/2-aile-arasinda-filminin-cekimleri-tamamlandi/4024172",
+      "https://boxofficeturkiye.com/haber/2-aile-arasinda-dan-ilk-teaser-yayinlandi--8122"
+    ],
+    "avengers": [
+      "https://movies.disney.com/avengers-doomsday",
+      "https://press.disney.co.uk/news/final-trailer-and-poster-for-avengers-doomsday-are-here"
+    ],
+    "dune": [
+      "https://www.dunemovie.com/trailer/?stream=top"
+    ],
+    "kazim": [
+      "https://kazimkoyuncufilm.com/",
+      "https://www.marsmedia.com.tr/filmler/kazim-yarim-kalan"
+    ],
+    "cerrah": [
+      "https://www.marsmedia.com.tr/filmler/cerrahpasalilar"
+    ]
+  },
+  "officialTrailerLinksOnly": {
+    "gordion": "https://www.youtube.com/watch?v=p5_uO3iTKOM",
+    "aile": "https://www.youtube.com/watch?v=CppRzSccwCY",
+    "avengers": "https://www.youtube.com/watch?v=hGaXQ8L_Z28",
+    "dune": "https://www.dunemovie.com/trailer/?stream=top",
+    "kazim": "https://www.youtube.com/watch?v=SPo5tViMB-Q",
+    "cerrah": "https://www.marsmedia.com.tr/filmler/cerrahpasalilar"
+  },
+  "editorial": "No trailers downloaded/rebroadcast. Studio trailer music and TV reuse rights unclear. Trailer links for user only. Real archive/licensed photo and original fact card coverage only. Future dates and example sessions explicitly as checked 31 Dec, not claims of attendance."
+}
