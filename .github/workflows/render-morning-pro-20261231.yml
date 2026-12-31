@@ -1,0 +1,77 @@
+name: Render professional football morning conversation (isolated staging)
+on:
+  push:
+    branches: ['staging/morning-pro-20261231']
+    paths: ['staging/morning-pro-20261231/input.zip', '.github/workflows/render-morning-pro-20261231.yml']
+permissions:
+  contents: write
+concurrency:
+  group: morning-pro-20261231
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.ref == 'refs/heads/staging/morning-pro-20261231'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/morning-pro-20261231
+          fetch-depth: 1
+          sparse-checkout: staging/morning-pro-20261231
+      - name: Restore verified tools and render original professional football conversation
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$GITHUB_WORKSPACE/staging/morning-pro-20261231"
+          work="$RUNNER_TEMP/morning-pro"
+          mkdir -p "$work"
+          cd "$root"
+          echo '40667bbceabc7f0f37302020884e4013230b84d8062eee6071a26b515520713f  input.zip' | sha256sum -c -
+          unzip -q input.zip -d "$work"
+          cd "$work"
+          echo '2a0534a7b1627d399fa09f6fd94740770dc97c4924b00f7b89e7efae0241a6d9  local/host-rig.png' | sha256sum -c -
+          echo '707ac8b5148bf006a84ef2f35215036cf790194154a39c841e466c9e5edbd0d8  local/ks-tv-playout-logo.png' | sha256sum -c -
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg
+          fi
+          ffmpeg -hide_banner -filters | grep rubberband 
+          curl -fsSL --retry 3 --max-time 180 'https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip' -o rhubarb.zip
+          echo 'a9a9074862cff47b2d59b8bf399a678a3b0b74f9452ad6ad94cb292913dd8667  rhubarb.zip' | sha256sum -c -
+          unzip -q rhubarb.zip
+          echo 'd9aefa0627f843cd306333cc761368c4750ceddfa43236f0e607fa074249390c  Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb' | sha256sum -c -
+          chmod +x Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb
+          mkdir -p local/voices local/adjusted local/cues local/clips opencv-fast
+          bash ema/restore.sh
+          python3 -m venv renderenv
+          renderenv/bin/python -m pip install --disable-pip-version-check 'numpy==2.3.5' 'Pillow==12.0.0' 'scipy==1.16.3' 'opencv-python-headless==4.10.0.84'
+          EMA_THREADS=3 ema/venv/bin/python ema/render.py --feed local/dialogue.json --out local/voices --speed .94 --seed 73 --skip-existing > tts.log
+          tail -n 1 tts.log
+          source renderenv/bin/activate
+          OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python3 local/render_all.py
+          final=local/gunaydin-ozmacirlar-profesyonel-20261231.mp4
+          ffmpeg -nostdin -v error -xerror -threads 2 -i "$final" -map 0:v -map 0:a -f null -
+          ffprobe -v error -show_streams -show_format -of json "$final" > "$root/probe.json"
+          ffmpeg -nostdin -v info -i "$final" -map 0:a -af volumedetect -f null - 2> "$root/audio-levels.log"
+          python3 - "$final" "$root" <<'PY'
+          import pathlib, hashlib, sys, json, re
+          p=pathlib.Path(sys.argv[1]); q=pathlib.Path(sys.argv[2]); d=json.loads((q/'probe.json').read_text())
+          v,a=d['streams']; assert v['codec_name']=='h264' and v['width']==1280 and v['height']==720 and v['avg_frame_rate']=='30/1'; assert a['codec_name']=='aac' and a['sample_rate']=='48000' and a['channels']==2
+          dur=float(d['format']['duration']); assert 480<dur<720; assert p.stat().st_size<90000000
+          h=hashlib.sha256(p.read_bytes()).hexdigest(); assert abs(float(v['duration'])-float(a['duration']))<0.1
+          levels=(q/'audio-levels.log').read_text(); summary={k:float(re.search(k+r': (-?[0-9.]+) dB',levels).group(1)) for k in ['mean_volume','max_volume']}
+          assert summary['mean_volume']>-35 and summary['max_volume']<=0
+          meta={'id':'morning-pro-20261231','title':'Günaydın Özmacırlar | Profesyonel futbol: yıl sonu tablosu ve ocak takvimi','actualDuration':dur,'durationSeconds':round(dur,3),'frames':int(v['nb_frames']),'bytes':p.stat().st_size,'sha256':h,'fullDecodePassed':True,'format':'1280x720 H264 30fps AAC 48k stereo','levels':summary}
+          (q/'qa.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2)); (q/'manifest.sha256').write_text(h+'  programme.mp4\n')
+          print('MORNING_PRO_QA_PASS', json.dumps(meta,ensure_ascii=False))
+          PY
+          cp "$final" "$root/programme.mp4"
+          cp local/rights.json local/dialogue.json local/programme.json local/media-rights.json "$root/"
+          (cd "$root"; sha256sum -c manifest.sha256)
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "staging/morning-pro-20261231"
+          git commit -m "Verified professional football morning conversation, original Turkish two-host voice and numerical cards"
+          git push origin HEAD:refs/heads/staging/morning-pro-20261231
