@@ -1,0 +1,25 @@
+{
+  "title": "Yerkürenin Ateşi | Kīlauea: değişen krater",
+  "part": 2,
+  "file": "yer-kurenin-atesi-p2-clean.mp4",
+  "durationSeconds": 540,
+  "sizeBytes": 45534218,
+  "sha256": "58744a3a2e21344f7c29348dce5d9817d8695692dc81692447cfc9805d84474f",
+  "format": "H264 1280x720 30fps AAC48k stereo",
+  "fullDecodePassed": true,
+  "frames": 16200,
+  "loudness": {
+    "integratedLUFS": -17.8,
+    "truePeakDBTP": -2.8
+  },
+  "sourceAudioUsed": false,
+  "sourceAudioStreams": 0,
+  "voiceSeconds": 342.57,
+  "visualSourceSeconds": 540,
+  "sourceCount": 11,
+  "originalAudioPacketHash": "SHA256=a7ff9db217b462190c9ff4ce9504ce526ecd1dfa4c0aa8cbf7b0ca7b158b05b8",
+  "audioUnchanged": true,
+  "originalEditSha256": "c7e4bdd9936b3ff2dee027ea11eae6fd78b0598ace53fd4186f7f860b630208b",
+  "removedSourceCardsSeconds": 81,
+  "stillCount": 8
+}

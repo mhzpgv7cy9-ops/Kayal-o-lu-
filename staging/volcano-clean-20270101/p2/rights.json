@@ -1,0 +1,871 @@
+{
+  "license": "USGS public domain, verified primary individual USGS media page for every archival source; no endorsement implied.",
+  "rightsURL": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+  "credit": "USGS Hawaiian Volcano Observatory",
+  "creditOnScreen": true,
+  "assets": [
+    {
+      "id": "v37",
+      "file": "multimediaFile-254.mp4",
+      "url": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/video/multimediaFile-254.mp4",
+      "date": "2004-03-02",
+      "declaredSeconds": 59,
+      "label": "Doğu yarık bölgesinde lav akışı",
+      "page": "https://www.usgs.gov/media/videos/puu-oo-crater-lava-flow",
+      "license": "Public Domain",
+      "credit": "USGS HVO",
+      "probe": {
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+            "profile": "High",
+            "codec_type": "video",
+            "codec_tag_string": "avc1",
+            "codec_tag": "0x31637661",
+            "width": 1018,
+            "height": 384,
+            "coded_width": 1018,
+            "coded_height": 384,
+            "closed_captions": 0,
+            "film_grain": 0,
+            "has_b_frames": 2,
+            "sample_aspect_ratio": "1:1",
+            "display_aspect_ratio": "509:192",
+            "pix_fmt": "yuvj420p",
+            "level": 30,
+            "color_range": "pc",
+            "chroma_location": "left",
+            "field_order": "progressive",
+            "refs": 1,
+            "is_avc": "true",
+            "nal_length_size": "4",
+            "id": "0x1",
+            "r_frame_rate": "15/1",
+            "avg_frame_rate": "15/1",
+            "time_base": "1/15360",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 907264,
+            "duration": "59.066667",
+            "bit_rate": "4875803",
+            "bits_per_raw_sample": "8",
+            "nb_frames": "886",
+            "extradata_size": 44,
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0,
+              "non_diegetic": 0,
+              "captions": 0,
+              "descriptions": 0,
+              "metadata": 0,
+              "dependent": 0,
+              "still_image": 0,
+              "multilayer": 0
+            },
+            "tags": {
+              "language": "eng",
+              "handler_name": "VideoHandler",
+              "vendor_id": "[0][0][0][0]"
+            }
+          }
+        ],
+        "format": {
+          "filename": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/video/multimediaFile-254.mp4",
+          "nb_streams": 1,
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "format_long_name": "QuickTime / MOV",
+          "start_time": "0.000000",
+          "duration": "59.066667",
+          "size": "36006637",
+          "bit_rate": "4876745",
+          "probe_score": 100,
+          "tags": {
+            "major_brand": "isom",
+            "minor_version": "512",
+            "compatible_brands": "isomiso2avc1mp41",
+            "date": "2010:10:27 10:45:04",
+            "encoder": "Lavf55.38.100"
+          }
+        }
+      },
+      "videoOnly": true,
+      "start": 1,
+      "seconds": 57,
+      "sizeBytes": 36006637,
+      "sourceDuration": 59.066667,
+      "speedLabel": "HIZLANDIRILMIŞ ARŞİV",
+      "sha256": "1dda2ac11a7bc6af85e4171ead99f252816f0f7287d11cdc7244617ad74f4b98"
+    },
+    {
+      "id": "v07",
+      "file": "v07.mp4",
+      "url": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/GH020267.mp4",
+      "date": "2023-09-11",
+      "declaredSeconds": 66,
+      "label": "Yeni zirve püskürmesinin havadan görünümü",
+      "page": "https://www.usgs.gov/media/videos/kilauea-summit-eruption-overflight-video-september-11-2023",
+      "license": "Public Domain (USGS source page)",
+      "credit": "USGS Hawaiian Volcano Observatory",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "avg_frame_rate": "30000/1001",
+            "duration": "65.865800",
+            "nb_frames": "1974"
+          }
+        ],
+        "format": {
+          "duration": "65.865800",
+          "size": "62088972"
+        }
+      },
+      "videoOnly": true,
+      "start": 1,
+      "seconds": 60,
+      "sizeBytes": 62088972,
+      "sourceDuration": 65.8658,
+      "speedLabel": "GERÇEK ARŞİV KAYDI",
+      "sha256": "2888ef1f9af26f9d666d81016ded40af74a09acc264fbdcc0df739fd129238d8"
+    },
+    {
+      "id": "v08",
+      "file": "v08.mp4",
+      "url": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/GH010271.mp4",
+      "date": "2023-09-15",
+      "declaredSeconds": 79,
+      "label": "Azalan etkinlikle lav alanının küçülmesi",
+      "page": "https://www.usgs.gov/media/videos/overflight-kilaueas-waning-eruption-september-15-2023",
+      "license": "Public Domain (USGS source page)",
+      "credit": "USGS Hawaiian Volcano Observatory",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "avg_frame_rate": "30000/1001",
+            "duration": "79.312567",
+            "nb_frames": "2377"
+          }
+        ],
+        "format": {
+          "duration": "79.312567",
+          "size": "78421274"
+        }
+      },
+      "videoOnly": true,
+      "start": 1,
+      "seconds": 75,
+      "sizeBytes": 78421274,
+      "sourceDuration": 79.312567,
+      "speedLabel": "GERÇEK ARŞİV KAYDI",
+      "sha256": "5a239bbbce00cf2db33308f7f96902320b28f8cdaceb8c05f0da5105fc0d4a7f"
+    },
+    {
+      "id": "v33",
+      "file": "multimediaFile-4266.mp4",
+      "url": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/multimediaFile-4266.mp4",
+      "date": "2025-02-04",
+      "declaredSeconds": 50,
+      "label": "Kratere çıkan lav fıskiyesi",
+      "page": "https://www.usgs.gov/media/videos/february-4-2025-video-fountaining-kilauea-summit",
+      "license": "Public Domain",
+      "credit": "M. Patrick",
+      "probe": {
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+            "profile": "High",
+            "codec_type": "video",
+            "codec_tag_string": "avc1",
+            "codec_tag": "0x31637661",
+            "width": 1920,
+            "height": 1080,
+            "coded_width": 1920,
+            "coded_height": 1080,
+            "closed_captions": 0,
+            "film_grain": 0,
+            "has_b_frames": 1,
+            "pix_fmt": "yuv420p",
+            "level": 42,
+            "color_range": "tv",
+            "color_space": "bt709",
+            "color_transfer": "bt709",
+            "color_primaries": "bt709",
+            "chroma_location": "left",
+            "field_order": "progressive",
+            "refs": 1,
+            "is_avc": "true",
+            "nal_length_size": "4",
+            "id": "0x1",
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "time_base": "1/30000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 1507000,
+            "duration": "50.233333",
+            "bit_rate": "11263922",
+            "bits_per_raw_sample": "8",
+            "nb_frames": "1507",
+            "extradata_size": 46,
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0,
+              "non_diegetic": 0,
+              "captions": 0,
+              "descriptions": 0,
+              "metadata": 0,
+              "dependent": 0,
+              "still_image": 0,
+              "multilayer": 0
+            },
+            "tags": {
+              "creation_time": "2025-02-05T03:29:25.000000Z",
+              "language": "eng",
+              "handler_name": "\u001fMainconcept Video Media Handler",
+              "vendor_id": "[0][0][0][0]",
+              "encoder": "AVC Coding"
+            }
+          }
+        ],
+        "format": {
+          "filename": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/multimediaFile-4266.mp4",
+          "nb_streams": 1,
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "format_long_name": "QuickTime / MOV",
+          "start_time": "0.000000",
+          "duration": "50.233333",
+          "size": "70770197",
+          "bit_rate": "11270635",
+          "probe_score": 100,
+          "tags": {
+            "major_brand": "mp42",
+            "minor_version": "0",
+            "compatible_brands": "mp42mp41",
+            "creation_time": "2025-02-05T03:29:25.000000Z"
+          }
+        }
+      },
+      "videoOnly": true,
+      "start": 1,
+      "seconds": 48,
+      "sizeBytes": 70770197,
+      "sourceDuration": 50.233333,
+      "speedLabel": "GERÇEK ARŞİV KAYDI",
+      "sha256": "f56c818bf5d27876500fc8abfb96bf1a4d89f1394ff30ddb95c9335d14c5b0de"
+    },
+    {
+      "id": "v23",
+      "file": "v23.mp4",
+      "url": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/multimediaFile-4349.mp4",
+      "date": "2025-03-29",
+      "declaredSeconds": 79,
+      "label": "15. evre; hızlandırılmış lav fışkırması",
+      "page": "https://www.usgs.gov/media/videos/march-29-2025-timelapse-video-episode-15-lava-fountaining-kilauea",
+      "license": "Public Domain (USGS source page)",
+      "credit": "USGS Hawaiian Volcano Observatory",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 2048,
+            "height": 1440,
+            "avg_frame_rate": "30/1",
+            "duration": "79.933333",
+            "nb_frames": "2398"
+          }
+        ],
+        "format": {
+          "duration": "79.933333",
+          "size": "119954601"
+        }
+      },
+      "videoOnly": true,
+      "start": 1,
+      "seconds": 75,
+      "sizeBytes": 119954601,
+      "sourceDuration": 79.933333,
+      "speedLabel": "HIZLANDIRILMIŞ ARŞİV",
+      "sha256": "8b738256d763bfa0bfbe06357395d8f8219b160a9212950f8416246423108bf7"
+    },
+    {
+      "id": "v24",
+      "file": "v24.mp4",
+      "url": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/multimediaFile-4356.mp4",
+      "date": "2025-04-01",
+      "declaredSeconds": 67,
+      "label": "16. evre; hızlandırılmış lav kaynağı",
+      "page": "https://www.usgs.gov/media/videos/timelapse-video-episode-16-lava-fountaining",
+      "license": "Public Domain (USGS source page)",
+      "credit": "USGS Hawaiian Volcano Observatory",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 2048,
+            "height": 1440,
+            "avg_frame_rate": "30/1",
+            "duration": "67.133333",
+            "nb_frames": "2014"
+          }
+        ],
+        "format": {
+          "duration": "67.133333",
+          "size": "104556496"
+        }
+      },
+      "videoOnly": true,
+      "start": 1,
+      "seconds": 65,
+      "sizeBytes": 104556496,
+      "sourceDuration": 67.133333,
+      "speedLabel": "HIZLANDIRILMIŞ ARŞİV",
+      "sha256": "13ae2c2f4ba8d63e0929f4d30e78c23a46b68381bba90d1f370bb7134ee78e31"
+    },
+    {
+      "id": "v22",
+      "file": "v22.mp4",
+      "url": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/multimediaFile-4418.mp4",
+      "date": "2025-06-05",
+      "declaredSeconds": 44,
+      "label": "24. evre; hızlandırılmış lav fışkırması",
+      "page": "https://www.usgs.gov/media/videos/june-5-2025-timelapse-episode-24-lava-fountaining-kilauea-summit",
+      "license": "Public Domain (USGS source page)",
+      "credit": "USGS Hawaiian Volcano Observatory",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 2048,
+            "height": 1440,
+            "avg_frame_rate": "30/1",
+            "duration": "44.933333",
+            "nb_frames": "1348"
+          }
+        ],
+        "format": {
+          "duration": "44.933333",
+          "size": "63195425"
+        }
+      },
+      "videoOnly": true,
+      "start": 1,
+      "seconds": 42,
+      "sizeBytes": 63195425,
+      "sourceDuration": 44.933333,
+      "speedLabel": "HIZLANDIRILMIŞ ARŞİV",
+      "sha256": "c859dcf132b15006fa71bed41b90a46c572b10786184747e9cb05a6f64e39bc1"
+    },
+    {
+      "id": "v41",
+      "file": "Kwcam_episode42.mp4",
+      "url": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/Kwcam_episode42.mp4",
+      "date": "2026-02-15",
+      "declaredSeconds": null,
+      "label": "Lav kanalının yön değiştirmesi",
+      "page": "https://www.usgs.gov/observatories/hvo/news/photo-video-chronology-february-16-2026-kilauea-episode-42-fountains-and",
+      "license": "Public Domain",
+      "credit": "USGS HVO",
+      "probe": {
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+            "profile": "High",
+            "codec_type": "video",
+            "codec_tag_string": "avc1",
+            "codec_tag": "0x31637661",
+            "width": 1920,
+            "height": 1080,
+            "coded_width": 1920,
+            "coded_height": 1080,
+            "closed_captions": 0,
+            "film_grain": 0,
+            "has_b_frames": 2,
+            "sample_aspect_ratio": "1:1",
+            "display_aspect_ratio": "16:9",
+            "pix_fmt": "yuvj420p",
+            "level": 40,
+            "color_range": "pc",
+            "color_space": "bt470bg",
+            "chroma_location": "left",
+            "field_order": "progressive",
+            "refs": 1,
+            "is_avc": "true",
+            "nal_length_size": "4",
+            "id": "0x1",
+            "r_frame_rate": "10/1",
+            "avg_frame_rate": "652/65",
+            "time_base": "1/90000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 2925000,
+            "duration": "32.500000",
+            "bit_rate": "16099295",
+            "bits_per_raw_sample": "8",
+            "nb_frames": "326",
+            "extradata_size": 52,
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0,
+              "non_diegetic": 0,
+              "captions": 0,
+              "descriptions": 0,
+              "metadata": 0,
+              "dependent": 0,
+              "still_image": 0,
+              "multilayer": 0
+            },
+            "tags": {
+              "creation_time": "2026-02-18T02:21:11.000000Z",
+              "language": "eng",
+              "handler_name": "VideoHandler",
+              "vendor_id": "[0][0][0][0]"
+            }
+          }
+        ],
+        "format": {
+          "filename": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/Kwcam_episode42.mp4",
+          "nb_streams": 1,
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "format_long_name": "QuickTime / MOV",
+          "start_time": "0.000000",
+          "duration": "32.500000",
+          "size": "65407392",
+          "bit_rate": "16100281",
+          "probe_score": 100,
+          "tags": {
+            "major_brand": "isom",
+            "minor_version": "0",
+            "compatible_brands": "mp41avc1",
+            "creation_time": "2026-02-18T02:21:11.000000Z",
+            "encoder": "vlc 3.0.23 stream output",
+            "encoder-eng": "vlc 3.0.23 stream output"
+          }
+        }
+      },
+      "videoOnly": true,
+      "start": 1,
+      "seconds": 30,
+      "sizeBytes": 65407392,
+      "sourceDuration": 32.5,
+      "speedLabel": "HIZLANDIRILMIŞ ARŞİV",
+      "sha256": "abbc46bc001df03ecd166aff1e811fd915619ac5d0918622d528f29786863027"
+    },
+    {
+      "id": "v29",
+      "file": "v29.mp4",
+      "url": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/vlc-record-2026-04-27-17h15m38s-multimediaFile-4630.mp4-.mp4",
+      "date": "2026-04-23",
+      "declaredSeconds": 25,
+      "label": "45. evre; ardışık fotoğraflar, hızlandırılmış",
+      "page": "https://www.usgs.gov/media/videos/april-24-2026-kilauea-episode-45-timelapse-video",
+      "license": "Public Domain (USGS source page)",
+      "credit": "USGS Hawaiian Volcano Observatory",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 2048,
+            "height": 1440,
+            "avg_frame_rate": "30/1",
+            "duration": "25.100000",
+            "nb_frames": "753"
+          }
+        ],
+        "format": {
+          "duration": "25.100000",
+          "size": "40197733"
+        }
+      },
+      "videoOnly": true,
+      "start": 1,
+      "seconds": 24,
+      "sizeBytes": 40197733,
+      "sourceDuration": 25.1,
+      "speedLabel": "HIZLANDIRILMIŞ ARŞİV",
+      "sha256": "5cc4bd58e40f17840e48d07df1c14d92270ed3dcb27e9a93e1e6769f0c57cc30"
+    },
+    {
+      "id": "v28",
+      "file": "v28.mp4",
+      "url": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/vlc-record-2026-06-29-16h39m55s-K2cam20260627M.avi--converted.mp4",
+      "date": "2026-06-27",
+      "declaredSeconds": 35,
+      "label": "50. evre; K2 kamerası hızlandırılmış kayıt",
+      "page": "https://www.usgs.gov/media/videos/june-27-2026-timelapse-video-kilauea-episode-50-lava-fountaining-k2cam",
+      "license": "Public Domain (USGS source page)",
+      "credit": "USGS Hawaiian Volcano Observatory",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "hevc",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "avg_frame_rate": "10/1",
+            "duration": "35.700000",
+            "nb_frames": "357"
+          }
+        ],
+        "format": {
+          "duration": "35.700000",
+          "size": "10999088"
+        }
+      },
+      "videoOnly": true,
+      "start": 1,
+      "seconds": 32,
+      "sizeBytes": 10999088,
+      "sourceDuration": 35.7,
+      "speedLabel": "HIZLANDIRILMIŞ ARŞİV",
+      "sha256": "3386d070d84532ae02e4b34975f8caf111e47f8fd537bfb40d8dc00e382f3fda"
+    },
+    {
+      "id": "v25",
+      "file": "v25.mp4",
+      "url": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/vlc-record-2026-10-19-14h19m08s-B1cam20261017M.avi-.mp4",
+      "date": "2026-10-17",
+      "declaredSeconds": 39,
+      "label": "55. evre; B1 kamerası hızlandırılmış kayıt",
+      "page": "https://www.usgs.gov/media/videos/october-17-2026-video-kilauea-summit-episode-55-lava-fountain-b1cam",
+      "license": "Public Domain (USGS source page)",
+      "credit": "USGS Hawaiian Volcano Observatory",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "hevc",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "avg_frame_rate": "10/1",
+            "duration": "38.500000",
+            "nb_frames": "385"
+          }
+        ],
+        "format": {
+          "duration": "38.500000",
+          "size": "15691581"
+        }
+      },
+      "videoOnly": true,
+      "start": 1,
+      "seconds": 32,
+      "sizeBytes": 15691581,
+      "sourceDuration": 38.5,
+      "speedLabel": "HIZLANDIRILMIŞ ARŞİV",
+      "sha256": "c8cec2091dec1d933820869fbfaefc0f2a0b834fa07aab7007568cd1671d8054"
+    }
+  ],
+  "factSources": [
+    "https://www.usgs.gov/volcanoes/kilauea",
+    "https://www.usgs.gov/volcanoes/kilauea/science/geology-and-history-kilauea",
+    "https://www.usgs.gov/geology-and-ecology-of-national-parks/geology-hawaii-volcanoes-national-park",
+    "https://www.usgs.gov/observatories/hvo/science/monitoring",
+    "https://www.nps.gov/havo/learn/nature/kilauea.htm",
+    "https://www.nps.gov/locations/hawaii/pronunciation-of-place-names.htm"
+  ],
+  "audio": "Entirely original Turkish educational narrative; offline EMA single female synthetic voice; no music; all verified source files have no audio streams. USGS did not author or endorse this narration.",
+  "sequence": [
+    {
+      "name": "p2s1",
+      "narration": "Yanardağların geçmişini anlamak için eski kamera kayıtlarına dönelim. Buradaki görüntüler iki bin dört yılının mart ayında, Kilauea'nın doğu yarık bölgesindeki eski püskürme merkezinden çekildi. Saatler boyunca aralıklarla alınan kareler, kısa bir filmde bir araya getirilmiş. Lav, kraterin içinden geçerek birikiyor ve yer yer kenardaki açıklıktan yamaçlara yayılıyor. Koyu yüzeyin altında hâlâ sıvı ve çok sıcak malzeme bulunuyor. Bir lav akışının ilerleyişi her zaman çıplak gözle fark edilecek kadar hızlı olmayabilir. Bu nedenle uzun süre aynı araziye bakan kameralar, jeologlara değişimin yönünü izleme fırsatı sunar."
+    },
+    {
+      "name": "p2s2",
+      "narration": "İki bin yirmi üç yılının eylül ayında, zirvede yeniden başlayan püskürme daha farklı bir manzara oluşturdu. Havadan çekilen görüntüler, kraterin tabanındaki etkinliği ve çevresindeki geniş alanı gösteriyor. Kırmızı ve turuncu bölgeler, sıvı lavın yüzeye ulaştığı yerler. Soğuyan yüzey ise kısa sürede koyu bir kabuk kazanıyor. Kabuk çatladığında, altından parlayan yeni malzeme beliriyor. Lava doğru bakarken yalnızca rengi değil, hareketin yönünü ve yüzeydeki değişiklikleri de göz önünde bulundurmak gerekir. Lavın sıcaklığı tek başına renk üzerinden kesin olarak ölçülemez. Bunun için bilim insanları özel termal kameralar kullanır."
+    },
+    {
+      "name": "p2s3",
+      "narration": "Bir püskürmenin başlangıcındaki görüntüleri izlediğimizde hareketli geniş yüzeyler görebiliriz. Birkaç gün sonrasındaki kayıtlar ise etkinliğin nasıl küçüldüğünü gösteriyor. Eylül ortasına ait bu arşivde, parlak lav alanının kapladığı bölüm azalıyor. Yine de bu, her şeyin güvenli durumda olduğu anlamına gelmez. Yüzeyde katılaşmış gibi görünen kabuk, hemen altında çok sıcak lav taşıyabilir. Gaz çıkışı da püskürme azaldıktan sonra sürebilir. Kilauea'nın değişen manzarası, katı ve sıvı malzemenin bir arada bulunduğu bir ortamın güzel örneğidir. Bilimsel gözlem bu ayrımı zaman içinde anlamamızı sağlar."
+    },
+    {
+      "name": "p2s4",
+      "narration": "İki bin yirmi beş yılının şubat ayında zirvede yeniden güçlü lav fıskiyeleri kaydedildi. Bu görüntülerde lav, oluşan doğal birikimin dar açıklığından yükseliyor. Yer altındaki eriyik içerisinde çözünen gaz, basınç değiştikçe ayrışabilir. Gaz kabarcıkları büyürken sıvı malzemeyi yukarı taşıyabilir. Havaya fırlayan sıcak parçalar yere düştüğünde bazıları hızla soğur, bazıları ise tekrar sıvı akışa katılır. Zaman içinde yeni birikimler oluşur. Bu yüzden yanardağdaki arazi sabit bir heykel gibi değildir. Püskürme sırasında kendi biçimini sürekli yeniden kurar. Gördüğümüz doğal şekiller, yüzeyin uzun süre boyunca nasıl yenilendiğine dair ipuçları taşır."
+    },
+    {
+      "name": "p2s5",
+      "narration": "Bir başka arşivde, mart ayının sonundaki püskürme evresini hızlandırılmış olarak izliyoruz. Sabit bir kameranın daha uzun bir zaman boyunca topladığı kareler, değişimi gözümüzün önünde sıkıştırılmış bir süreye dönüştürüyor. Burada lavın genişlik ve yön bakımından değişen dağılımına dikkat etmek mümkün. Bu filmde izlediğimiz hareketin hızı gerçekteki akış hızıyla aynı değil. Zaman aralığı belirli olduğu için uzmanlar ölçüm sırasında asıl kayıt zamanlarını kullanır. Kamera görüntüsü, sismik verilerle ve yer yüzeyindeki hareketi ölçen cihazlarla birlikte değerlendirilir. Böylece tek bir görüntüden çıkaramayacağımız bilgiler, birbirini tamamlayan ölçümlerle daha iyi anlaşılır."
+    },
+    {
+      "name": "p2s6",
+      "narration": "Nisan ayının başındaki bir sonraki evre, aynı krater içerisinde etkinliğin ne kadar farklı biçimler alabileceğini gösteriyor. Bir lava yol açan açıklık çevresinde biriken malzeme, zamanla yükselip doğal bir duvar haline gelebilir. Lavın yolu bu duvarların şekline bağlı olarak değişir. Jeologlar bu nedenle yalnızca bir püskürmenin büyüklüğüyle değil, arazinin nasıl biçimlendiğiyle de ilgilenir. Soğuma hızı, akışın yapısı ve yüzeyin eğimi gözlenen şekiller üzerinde etkilidir. Bazalt lavları kimi zaman daha pürüzsüz, dalgalı yüzeyler; kimi zaman da keskin ve parçalı yüzeyler bırakır. Bunların ikisi de Hawaii'nin tanıdık jeolojik manzaralarıdır."
+    },
+    {
+      "name": "p2s7",
+      "narration": "Haziran ayındaki kamera kaydı da zirve kraterinin dönem dönem yeniden değişimini gösteriyor. Günümüzde uzmanlar bu süreçleri uzaktan izleyebiliyor. Jeoloji ekiplerinin sağladığı bilimsel bilgiler, milli parkın yönetimi için de önem taşır. Gaz ve ince volkanik parçacıklar rüzgârla taşınabilir. Bu nedenle açık alanlara ilişkin güvenlik kararları yalnızca görünür lavın bulunduğu noktaya göre verilmez. Ziyaretçilerin belirlenmiş seyir alanlarından ayrılmaması, güncel uyarıları izlemesi ve araziyi koruması gerekir. Doğanın olağanüstü manzarasını görmek, ona mümkün olduğunca yaklaşmayı gerektirmez. Uzak kameralar, tehlikeye girmeden meydana gelen değişiklikleri ayrıntılı biçimde incelememize imkân sağlar."
+    },
+    {
+      "name": "p2s8",
+      "narration": "İki bin yirmi altı yılının şubat ayında kaydedilen görüntülerde bir lav kanalının yön değiştirmesi gözleniyor. Doğal kanalın çevresinde biriken malzemenin şekli değiştiğinde, akış başka bir doğrultuya ilerleyebiliyor. Nisan ayındaki ve yazın çekilen sonraki kamera dizileri ise farklı püskürme evrelerine ait. Bu olayların süre ve şiddet bakımından birbirinin aynısı olması gerekmiyor. Yanardağ etkinliğinin düzenini anlamak, uzun bir gözlem geçmişi gerektirir. İnce lav parçalarının rüzgârla taşınması ve gazların yayılması da gözlem çalışmalarının bir parçasıdır. Bu nedenle bir yanardağı değerlendiren ekipler, hem yer altı hareketini hem yüzey koşullarını izler."
+    },
+    {
+      "name": "p2s9",
+      "narration": "Haziran ve ekim aylarına ait son görüntülerle Kilauea'nın yıllar boyunca kaydedilen değişimine bakarak bu yolculuğun sonuna geliyoruz. Yüzeydeki kızıl parıltı, yerkürenin derinliklerinde süren büyük jeolojik süreçlerin görülebilen izlerinden biridir. Lav zaman içinde soğur; yeni kaya katmanları oluşur. Dış etkenler kayaları aşındırır, su ve rüzgâr zamanla araziyi dönüştürür. Böyle süreçler boyunca adalar da değişir. Bir volkanın arşiv görüntüleri yalnızca güçlü doğa olaylarını değil, yeryüzünün yavaş yavaş biçimlenmesini de anlatır. İzlediğiniz bütün sahneler gerçek bilimsel arşiv kayıtlarından seçildi. Bir başka doğa yolculuğunda buluşmak üzere."
+    }
+  ],
+  "voiceStats": [
+    {
+      "name": "p2s1",
+      "seconds": 37.13,
+      "tempo": 1,
+      "originalVoiceSha256": "36dcd0c9cebc6a2faba5b462eb1dad0e0e5c1bf76e1954c8a3400af10b8cfb27"
+    },
+    {
+      "name": "p2s2",
+      "seconds": 37.16,
+      "tempo": 1,
+      "originalVoiceSha256": "257e8782ef283a07246823cb968e3490e3662653e325693940ca9940c3c12315"
+    },
+    {
+      "name": "p2s3",
+      "seconds": 35.32,
+      "tempo": 1,
+      "originalVoiceSha256": "c3da77bf06d67877a36978a11a1147d220309b7d485822325ed6472779e42acd"
+    },
+    {
+      "name": "p2s4",
+      "seconds": 38.68,
+      "tempo": 1,
+      "originalVoiceSha256": "5cb63e03ba8a08fbdcdccc5570baea07f0f59c79f8ed00e2de3148c530870994"
+    },
+    {
+      "name": "p2s5",
+      "seconds": 38.77,
+      "tempo": 1,
+      "originalVoiceSha256": "9c446be5ce474bd0eeb482fdae10d3af8bb50e4a648ca669d82f27147af38e54"
+    },
+    {
+      "name": "p2s6",
+      "seconds": 37.53,
+      "tempo": 1,
+      "originalVoiceSha256": "9c7db5d0628250ac9e4695a5066a7b655e5ff49fe65e2cc82dd2aa0ba762a6fc"
+    },
+    {
+      "name": "p2s7",
+      "seconds": 41.25,
+      "tempo": 1,
+      "originalVoiceSha256": "e8704c1f0894c87e9bc7d277636eaebf4f35ccd30f055311c4af0ba025f68da9"
+    },
+    {
+      "name": "p2s8",
+      "seconds": 38.69,
+      "tempo": 1,
+      "originalVoiceSha256": "228537809ee4df9560888dfb38d8a90a7ec9c161d5172bdd7d650eef36f21d71"
+    },
+    {
+      "name": "p2s9",
+      "seconds": 38.04,
+      "tempo": 1,
+      "originalVoiceSha256": "9b9a93f834f4091ca76159537cd23dfe31e613ae8bbbc7560a1ec01f84b708d4"
+    }
+  ],
+  "visualTreatment": "Original real archival video retained except original title/intro/outro black cards replaced by independently verified public-domain event-related USGS photographs. Archive image fitted proportionately, same-image blurred side fill, date/creator/source strip. No artificially generated imagery or added music. Original Turkish narration unchanged.",
+  "originalEdit": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/8fee5b2725c76c6df9e49fcb122ebd3c66fa24ba/staging/volcano-20270101-p2",
+  "originalEditSha256": "c7e4bdd9936b3ff2dee027ea11eae6fd78b0598ace53fd4186f7f860b630208b",
+  "replacementStills": [
+    {
+      "id": "p2a",
+      "date": "2023-09-11",
+      "credit": "M. Patrick",
+      "page": "https://www.usgs.gov/media/images/kilauea-summit-eruption-overflight-september-11-2023",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/MicrosoftTeams-image%20%2887%29.png",
+      "license": "Public Domain",
+      "bytes": 2184480,
+      "sha256": "78b8f8ec373b2c8ffd4203e514497d883a4535063ca275639879864c103ea470",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "format": "JPEG",
+      "startSeconds": 56,
+      "endSeconds": 65
+    },
+    {
+      "id": "p2a2",
+      "date": "2023-09-11",
+      "credit": "J. Schmith",
+      "page": "https://www.usgs.gov/media/images/kilauea-summit-eruption-september-11-2023-0",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/kilauea17_0.png",
+      "license": "Public Domain",
+      "bytes": 428442,
+      "sha256": "584c9f21b6b7dbaa0c6ce933b228825c966bac372626679bdafc6d1123b7bbc3",
+      "dimensions": [
+        2200,
+        1650
+      ],
+      "format": "JPEG",
+      "startSeconds": 65,
+      "endSeconds": 75
+    },
+    {
+      "id": "p2b",
+      "date": "2023-09-15",
+      "credit": "M. Patrick",
+      "page": "https://www.usgs.gov/media/images/september-15-2023-kilauea-summit-eruption-slowing",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/MicrosoftTeams-image%20%28119%29.png",
+      "license": "Public Domain",
+      "bytes": 1281775,
+      "sha256": "e3bae75129e562aab9771550292fba67845eb647ab7067c57314fdab837ae042",
+      "dimensions": [
+        2776,
+        2082
+      ],
+      "format": "JPEG",
+      "startSeconds": 115,
+      "endSeconds": 133
+    },
+    {
+      "id": "p2c",
+      "date": "2025-02-04",
+      "credit": "M. Patrick",
+      "page": "https://www.usgs.gov/media/images/february-4-2025-overview-kilauea-summit-eruption-episode-8-0",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/multimediaFile-4261.jpg",
+      "license": "Public Domain",
+      "bytes": 1810534,
+      "sha256": "8d4e061c7cfdeb5f30af96f08d3da362bd8daff26963ba277ecada15f7f81656",
+      "dimensions": [
+        2776,
+        2082
+      ],
+      "format": "JPEG",
+      "startSeconds": 189,
+      "endSeconds": 198
+    },
+    {
+      "id": "p2d",
+      "date": "2025-03-26",
+      "credit": "H. Winslow",
+      "page": "https://www.usgs.gov/media/images/march-26-2025-kilauea-episode-15-lava-fountains",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/multimediaFile-4346.jpg",
+      "license": "Public Domain",
+      "bytes": 425409,
+      "sha256": "e5e95369dcb6cf5f90c8db342135787e79fb7f6f03fda5c4a07321df26ce5fe7",
+      "dimensions": [
+        2592,
+        1728
+      ],
+      "format": "JPEG",
+      "startSeconds": 235,
+      "endSeconds": 245
+    },
+    {
+      "id": "p2e",
+      "date": "2025-04-01",
+      "credit": "D. Downs",
+      "page": "https://www.usgs.gov/media/images/april-1-2025-episode-16-lava-fountain-halemaumau-kilauea",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/multimediaFile-4350.jpg",
+      "license": "Public Domain",
+      "bytes": 11544146,
+      "sha256": "b254703a75c901c44a3619ac02d48f67d27804a85c92e4356265c755e470cc0e",
+      "dimensions": [
+        6000,
+        4000
+      ],
+      "format": "MPO",
+      "startSeconds": 312,
+      "endSeconds": 321
+    },
+    {
+      "id": "p2f",
+      "date": "2025-06-04/05",
+      "credit": "USGS HVO",
+      "page": "https://www.usgs.gov/media/images/june-5-2025-episode-24-lava-fountaining-kilauea-summit",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/previewImage-4418.png",
+      "license": "Public Domain",
+      "bytes": 1912738,
+      "sha256": "a75ff42cf5817aecd90843a61f9b89d2575d7b75547202945af9e1628dafc65f",
+      "dimensions": [
+        2048,
+        1440
+      ],
+      "format": "PNG",
+      "startSeconds": 375,
+      "endSeconds": 385
+    },
+    {
+      "id": "p2g",
+      "date": "2026-02-15",
+      "credit": "M. Patrick",
+      "page": "https://www.usgs.gov/media/images/february-15-2026-kilauea-lava-flows-fed-fountains-during-episode-42",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/multimediaFile-4580.jpg",
+      "license": "Public Domain",
+      "bytes": 5721968,
+      "sha256": "3e625d5cd000848d2424a75c8633e1fe9e68594eb70b74035fbe21a825101227",
+      "dimensions": [
+        4240,
+        2832
+      ],
+      "format": "MPO",
+      "startSeconds": 417,
+      "endSeconds": 423
+    }
+  ]
+}

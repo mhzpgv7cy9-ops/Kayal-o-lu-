@@ -1,0 +1,25 @@
+{
+  "title": "Yerkürenin Ateşi | Kīlauea: oluşum ve gözlem",
+  "part": 1,
+  "file": "yer-kurenin-atesi-p1-clean.mp4",
+  "durationSeconds": 360,
+  "sizeBytes": 31532961,
+  "sha256": "c9cb5cea5bd274685e1e0ffd5b9e4a6fe6f05746b46296a7cccf8eb4e0ad0c02",
+  "format": "H264 1280x720 30fps AAC48k stereo",
+  "fullDecodePassed": true,
+  "frames": 10800,
+  "loudness": {
+    "integratedLUFS": -17.8,
+    "truePeakDBTP": -6.0
+  },
+  "sourceAudioUsed": false,
+  "sourceAudioStreams": 0,
+  "voiceSeconds": 256.45,
+  "visualSourceSeconds": 360,
+  "sourceCount": 5,
+  "originalAudioPacketHash": "SHA256=07fd9847256c7d45ca93a0152a86f64dd910e95f036030ce400b2179ba2a3242",
+  "audioUnchanged": true,
+  "originalEditSha256": "b751713723a97946938b8eec9cc4aeed304ec24744b83537235c1dbc010b29f4",
+  "removedSourceCardsSeconds": 84,
+  "stillCount": 8
+}
