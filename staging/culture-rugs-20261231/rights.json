@@ -18,7 +18,6 @@
     "https://www.metmuseum.org/art/collection/search/452553",
     "https://www.metmuseum.org/art/collection/search/448133",
     "https://www.metmuseum.org/art/collection/search/445297",
-    "https://www.metmuseum.org/art/collection/search/452316",
     "https://www.metmuseum.org/art/collection/search/447571",
     "https://www.metmuseum.org/art/collection/search/447570",
     "https://www.metmuseum.org/art/collection/search/451471",
@@ -32,13 +31,10 @@
     "https://www.metmuseum.org/art/collection/search/447548",
     "https://www.metmuseum.org/art/collection/search/447509",
     "https://www.metmuseum.org/art/collection/search/452570",
-    "https://www.metmuseum.org/art/collection/search/447488",
-    "https://www.metmuseum.org/art/collection/search/447490",
     "https://www.metmuseum.org/art/collection/search/447520",
     "https://www.metmuseum.org/art/collection/search/451690",
     "https://www.metmuseum.org/art/collection/search/447541",
-    "https://www.metmuseum.org/art/collection/search/447573",
-    "https://www.metmuseum.org/art/collection/search/452585"
+    "https://www.metmuseum.org/art/collection/search/447573"
   ],
   "visualRights": "media-rights.json gives all accession numbers, authentic primary-image source URLs, public domain flags and both original/prepared image checksums. Only proportional scaling, original image details, slow pan/zoom and image-derived side fill; no simulated or invented visual art.",
   "speech": "Original Turkish script, EMA Lightning offline single female synthetic voice via Apache-2.0 verified model. Natural pacing fitted using modest pitch-preserving atempo. Mathematically bounded PCM gain envelope and true-peak QA.",
