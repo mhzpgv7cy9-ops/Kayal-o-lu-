@@ -74,7 +74,7 @@ def enc_card(im,frames,out):
  run(['ffmpeg','-v','error','-y','-loop','1','-framerate','30','-i',str(im),'-frames:v',str(frames),'-an','-c:v','libx264','-preset','veryfast','-crf','26','-bf','0','-pix_fmt','yuv420p','-r','30','-g','300','-keyint_min','30','-sc_threshold','0','-threads','1','-movflags','+faststart',str(out)])
 def prepare(row):
  n=row['name'];raw=P/'wav'/f'{n}.wav';tmp=P/'adjusted'/f'{n}-raw.wav';pad=P/'adjusted'/f'{n}.wav'
- run(['ffmpeg','-v','error','-y','-i',str(raw),'-af','highpass=f=70,loudnorm=I=-16:TP=-1.5:LRA=7','-ar','48000','-ac','1','-c:a','pcm_s16le',str(tmp)])
+ run(['ffmpeg','-v','error','-y','-i',str(raw),'-af','highpass=f=70,loudnorm=I=-16.5:TP=-2.2:LRA=7','-ar','48000','-ac','1','-c:a','pcm_s16le',str(tmp)])
  with wave.open(str(tmp)) as w:samples=w.getnframes();buf=w.readframes(samples)
  N=math.ceil(samples/1600)
  with wave.open(str(pad),'wb') as w:w.setnchannels(1);w.setsampwidth(2);w.setframerate(48000);w.writeframes(buf+b'\0\0'*(N*1600-samples))
