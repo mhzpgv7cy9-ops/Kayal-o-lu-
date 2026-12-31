@@ -1,0 +1,18 @@
+{
+  "id": "ana-sport-update-20261231",
+  "title": "19.00 Ana Haber | Spor Gündemi – Son Durum, Münevver Şimşek",
+  "researchCutoff": "2026-12-31 18.03 TSİ",
+  "actualDuration": 38.0,
+  "durationSeconds": 38.0,
+  "frames": 1140,
+  "bytes": 1324115,
+  "sha256": "de0e2cf84bdfe1bcecbb849bbbadb0095cc476f3e2db0a3ab89aa186ed20fa8d",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo 128k",
+  "levels": {
+    "mean_volume": -20.4,
+    "max_volume": -5.4
+  },
+  "voiceParagraphs": 1,
+  "photoCount": 1
+}
