@@ -27,7 +27,7 @@ jobs:
           work="$RUNNER_TEMP/morning-pro"
           mkdir -p "$work"
           cd "$root"
-          echo '40667bbceabc7f0f37302020884e4013230b84d8062eee6071a26b515520713f  input.zip' | sha256sum -c -
+          echo '1c55a54974d1b4e491a0033a47d9f5dc123471be17491cc47081797108cd27a2  input.zip' | sha256sum -c -
           unzip -q input.zip -d "$work"
           cd "$work"
           echo '2a0534a7b1627d399fa09f6fd94740770dc97c4924b00f7b89e7efae0241a6d9  local/host-rig.png' | sha256sum -c -
