@@ -33,3 +33,5 @@ jobs:
           git add staging-ana-world/asset-lock.json staging-ana-world/asset-contact-*.jpg staging-ana-world/preflight.log
           git commit -m 'Verify footage and photograph source licenses for the evening news'
           git push origin HEAD:refs/heads/staging/ana-haber-world-20261231
+
+# Afternoon editorial additions: 31 December 2026, verify entire expanded rights pool.
