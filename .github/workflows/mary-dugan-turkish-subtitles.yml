@@ -1,0 +1,153 @@
+name: Prepare Mary Dugan Turkish subtitles
+on:
+  push:
+    branches: [tv-hourly]
+    paths:
+      - .github/workflows/mary-dugan-turkish-subtitles.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mary-dugan-tr
+  cancel-in-progress: false
+jobs:
+  subtitle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: tv-hourly
+          fetch-depth: 1
+      - name: Install free local speech recognition and translation
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core; fi
+          python -m venv "$RUNNER_TEMP/subtitle-venv"
+          source "$RUNNER_TEMP/subtitle-venv/bin/activate"
+          pip install --no-cache-dir 'torch>=2.6,<3' --index-url https://download.pytorch.org/whl/cpu
+          pip install --no-cache-dir 'faster-whisper>=1.1,<2' 'transformers>=4.48,<5' sentencepiece sacremoses
+      - name: Transcribe, translate and burn Turkish subtitles into all eight verified parts
+        shell: bash
+        run: |
+          set -euo pipefail
+          source "$RUNNER_TEMP/subtitle-venv/bin/activate"
+          export OMP_NUM_THREADS=4
+          export TOKENIZERS_PARALLELISM=false
+          export HF_HOME="$RUNNER_TEMP/hf"
+          export OUTDIR="$RUNNER_TEMP/mary-dugan-tr"
+          mkdir -p "$OUTDIR"
+          python - <<'PY'
+          import json, hashlib, subprocess, pathlib, os, re, textwrap, math
+          from faster_whisper import WhisperModel
+          from transformers import AutoTokenizer, AutoModelForSeq2SeqLM
+          import torch
+          torch.set_num_threads(4)
+          src=pathlib.Path('public/media/features/mary-dugan-1929')
+          out=pathlib.Path(os.environ['OUTDIR'])
+          items=json.loads((src/'manifest.json').read_text())
+          assert len(items)==8 and sum(x['durationSeconds'] for x in items)==6820
+          whisper=WhisperModel('small.en',device='cpu',compute_type='int8',cpu_threads=4,num_workers=1)
+          model_name='Helsinki-NLP/opus-tatoeba-en-tr'
+          tokenizer=AutoTokenizer.from_pretrained(model_name)
+          translate=AutoModelForSeq2SeqLM.from_pretrained(model_name).eval()
+          def stamp(s):
+              ms=max(0,round(s*1000));h,ms=divmod(ms,3600000);m,ms=divmod(ms,60000);sec,ms=divmod(ms,1000)
+              return f'{h:02}:{m:02}:{sec:02},{ms:03}'
+          def srt(rows,key):
+              return '\n\n'.join(f"{n+1}\n{stamp(x['start'])} --> {stamp(x['end'])}\n{x[key]}" for n,x in enumerate(rows))+'\n'
+          def batches(rows):
+              for a in range(0,len(rows),16): yield rows[a:a+16]
+          results=[]
+          for item in items:
+              p=src/item['file']; assert hashlib.sha256(p.read_bytes()).hexdigest()==item['sha256']
+              print('Recognizing',p,flush=True)
+              segments,info=whisper.transcribe(str(p),language='en',beam_size=5,vad_filter=True,vad_parameters={'min_silence_duration_ms':400},condition_on_previous_text=False,temperature=0.0)
+              cues=[]
+              for z in segments:
+                  text=' '.join(z.text.strip().split())
+                  if not text or z.no_speech_prob>.8 or z.avg_logprob < -1.3 or z.end-z.start<.35: continue
+                  if z.end-z.start>24 or len(text)>300: continue
+                  end=min(z.end,float(item['durationSeconds']))
+                  if end<=z.start: continue
+                  cues.append(dict(start=z.start,end=end,en=text))
+              assert len(cues)>=20, f'Insufficient recognized dialogue in {p}'
+              for batch in batches(cues):
+                  inputs=tokenizer([x['en'] for x in batch],return_tensors='pt',padding=True,truncation=True,max_length=256)
+                  with torch.inference_mode(): pred=translate.generate(**inputs,max_new_tokens=180,num_beams=4)
+                  texts=tokenizer.batch_decode(pred,skip_special_tokens=True)
+                  for z,tr in zip(batch,texts):
+                      tr=' '.join(tr.split()).strip()
+                      if not tr: raise ValueError('Empty translation')
+                      z['tr']='\n'.join(textwrap.wrap(tr,width=64,break_long_words=False,break_on_hyphens=False))
+              stem=p.stem
+              (out/(stem+'.en.srt')).write_text(srt(cues,'en'),encoding='utf-8')
+              trpath=out/(stem+'.tr.srt')
+              trpath.write_text(srt(cues,'tr'),encoding='utf-8')
+              dst=out/(stem+'.mp4')
+              # Keep captions inside the film's safe area, above existing channel ticker.
+              vf=f"subtitles={trpath}:force_style='FontName=DejaVu Sans,FontSize=24,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BorderStyle=3,Outline=2,Shadow=0,Alignment=2,MarginV=40,MarginL=30,MarginR=30'"
+              subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-i',str(p),'-map','0:v:0','-map','0:a:0','-vf',vf,'-c:v','libx264','-preset','fast','-crf','25','-maxrate','600k','-bufsize','1200k','-pix_fmt','yuv420p','-c:a','copy','-movflags','+faststart',str(dst)],check=True)
+              info=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-show_format','-of','json',str(dst)]))
+              duration=round(float(info['format']['duration']))
+              v=next(s for s in info['streams'] if s['codec_type']=='video')
+              a=next(s for s in info['streams'] if s['codec_type']=='audio')
+              assert abs(duration-item['durationSeconds'])<=1 and v['width']==1280 and v['height']==720 and v['r_frame_rate']=='30/1' and a['codec_name']=='aac'
+              assert dst.stat().st_size<90000000
+              subprocess.run(['ffmpeg','-v','error','-xerror','-i',str(dst),'-f','null','-'],check=True)
+              results.append(dict(file=dst.name,durationSeconds=duration,bytes=dst.stat().st_size,sha256=hashlib.sha256(dst.read_bytes()).hexdigest(),originalId=item['sha256'],cues=len(cues)))
+              print(stem,'cues',len(cues),flush=True)
+          assert len(results)==8 and sum(x['cues'] for x in results)>=500
+          (out/'manifest.json').write_text(json.dumps(results,indent=2))
+          (out/'sources.txt').write_text((src/'sources.txt').read_text()+'\nTürkçe altyazı: orijinal İngilizce konuşma, faster-whisper small.en ve Helsinki-NLP opus-tatoeba-en-tr ile yerel otomatik transkripsiyon/çeviri. Tarihî ses kalitesi nedeniyle çeviri hataları ve tanınamayan sözler olabilir. Altyazılar görüntüye gömülmüştür; harici müzik eklenmedi.\n')
+          PY
+      - name: Publish full subtitle edition and replace future scheduled showing only
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "KayaliCast subtitle assembler"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin tv-hourly
+            git reset --hard origin/tv-hourly
+            dst=public/media/features/mary-dugan-1929-tr
+            mkdir -p "$dst"
+            cp "$RUNNER_TEMP/mary-dugan-tr/"* "$dst/"
+            git add "$dst"
+            git diff --cached --quiet || git commit -m 'Add complete Turkish caption edition and timed subtitle tracks'
+            export MEDIA_COMMIT="$(git rev-parse HEAD)"
+            python - <<'PY'
+          import json, pathlib, os, datetime
+          from zoneinfo import ZoneInfo
+          catp=pathlib.Path('tv-catalog.json');schp=pathlib.Path('tv-schedule.json')
+          cat=json.loads(catp.read_text());sch=json.loads(schp.read_text())
+          parts=json.loads(pathlib.Path('public/media/features/mary-dugan-1929-tr/manifest.json').read_text())
+          now=datetime.datetime.now(ZoneInfo('Europe/Istanbul'))
+          stamp=now.isoformat(timespec='seconds')
+          base='https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/'+os.environ['MEDIA_COMMIT']+'/public/media/features/mary-dugan-1929-tr/'
+          old={v['originalId'] for v in parts};ids=[v['sha256'] for v in parts]
+          for n,v in enumerate(parts,1):
+              ident=v['sha256']
+              if not any(x['id']==ident for x in cat['items']):
+                  cat['items'].append(dict(id=ident,sha256=ident,title=f'Gece Sineması • Mary Dugan Davası (1929) • Türkçe altyazı • {n}/8',type='feature',date='2026-12-31',durationSeconds=v['durationSeconds'],bytes=v['bytes'],url=base+v['file'],source=base+'sources.txt',license='Public Domain',notes='ABD kamu malı olarak kayıtlı özgün İngilizce ses, görüntüye gömülmüş otomatik Türkçe altyazı; çeviri hatası olabilir.',publishedAt=stamp))
+          # Do not change an active slot. Replace the future, already planned film only.
+          for day in sch['days']:
+              night=day['slots'].get('night')
+              if not night: continue
+              start=datetime.datetime.fromisoformat(day['date']+'T22:00:00+03:00')
+              if start<=now: continue
+              existing=night['items']
+              if all(x in existing for x in old):
+                  i=min(existing.index(x) for x in old)
+                  kept=[x for x in existing if x not in old and x not in ids]
+                  night['items']=kept[:i]+ids+kept[i:]
+          cat['updatedAt']=sch['updatedAt']=stamp
+          catp.write_text(json.dumps(cat,ensure_ascii=False,indent=2)+'\n')
+          schp.write_text(json.dumps(sch,ensure_ascii=False,indent=2)+'\n')
+          PY
+            git add tv-catalog.json tv-schedule.json
+            git diff --cached --quiet || git commit -m 'Schedule Turkish-subtitled edition at the next planned screening'
+            if git push origin HEAD:tv-hourly; then exit 0; fi
+          done
+          exit 1
