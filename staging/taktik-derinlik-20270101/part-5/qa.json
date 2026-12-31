@@ -1,0 +1,36 @@
+{
+  "part": 5,
+  "title": "Ceza alanında topsuz koşular",
+  "seconds": 597.5,
+  "frames": 17925,
+  "sourceSpeechSeconds": 519.85,
+  "atempo": 0.8773839662447258,
+  "sceneSeconds": [
+    49.6,
+    46.7,
+    47.8,
+    48.9,
+    50.1,
+    50.6,
+    53.3,
+    50.9,
+    55.9,
+    45.3,
+    47.5,
+    50.9
+  ],
+  "bytes": 20780119,
+  "sha256": "7160b65edec3b081240b0187245f891273f3b28a5e3bce8ae95f54ea8b92e739",
+  "fullDecode": "PASS",
+  "voice": "EMA Turkish synthetic female, same voice throughout, offline",
+  "video": "720p30 H264 baseline AAC48k stereo",
+  "sources": [
+    "https://www.fifatrainingcentre.com/en/practice/elite-sessions/in-possession/gygax-attacking-in-wide-areas.php",
+    "https://www.fifatrainingcentre.com/en/game/tournaments/fu17wwcfu17wwc-24/2024/high-value-chance-creation-from-low-cut-back-push-and-driven-crosses-passes.php",
+    "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/14-2-finishing-3-player-combination-play.php"
+  ],
+  "integratedLUFS": -16.7,
+  "truePeakDbTP": -3.2,
+  "actualDuration": 597.5,
+  "fullDecodePassed": true
+}
