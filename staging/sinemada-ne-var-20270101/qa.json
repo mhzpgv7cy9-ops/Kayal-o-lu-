@@ -1,0 +1,18 @@
+{
+  "id": "sinemada-ne-var-20270101",
+  "title": "Sinemada Ne Var | 1 Ocak 2027 vizyon rehberi, Münevver Şimşek",
+  "researchCutoff": "2026-12-31T16:15:00+03:00",
+  "actualDuration": 336.7,
+  "durationSeconds": 336.7,
+  "frames": 10101,
+  "bytes": 8373786,
+  "sha256": "180d39b525a1f729c4ecfdf688c1e2db547d9f4af2cb7dc87c51f7e9f783e364",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo 128k",
+  "levels": {
+    "mean_volume": -20.2,
+    "max_volume": -1.9
+  },
+  "voiceParagraphs": 8,
+  "photoCount": 6
+}
