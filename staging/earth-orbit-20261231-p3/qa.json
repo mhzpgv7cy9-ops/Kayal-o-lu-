@@ -1,0 +1,20 @@
+{
+  "title": "Yeryüzü Yörüngeden | Karalar ve sular",
+  "part": 3,
+  "file": "yeryuzu-yorungeden-p3.mp4",
+  "durationSeconds": 540.0,
+  "sizeBytes": 47970799,
+  "sha256": "201643a198b1d0c5807dbe055fd6efed58641d69d956be8df99b36614c32948e",
+  "format": "H264 1280x720 30fps AAC48k stereo",
+  "fullDecodePassed": true,
+  "frames": 16200,
+  "loudness": {
+    "integratedLUFS": -17.8,
+    "truePeakDBTP": -1.9
+  },
+  "sourceAudioUsed": false,
+  "sourceAudioStreams": 0,
+  "voiceSeconds": 389.77,
+  "visualSourceSeconds": 540,
+  "sourceCount": 4
+}
