@@ -1,0 +1,31 @@
+{
+  "id": "club-school-20261231-part-4-fit",
+  "title": "Amatör Kulübün Okulu | 4. Bölüm: Mahalleden sürdürülebilir kulübe",
+  "actualDuration": 545.8,
+  "durationSeconds": 545.8,
+  "frames": 16374,
+  "bytes": 15228795,
+  "sha256": "88ca165920fed4ef97907e83c5f1d35f5b52830b7e3ac51319a89f9293811050",
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "fullDecodePassed": true,
+  "integratedLUFS": -16.8,
+  "truePeakDbTP": -3.3,
+  "tempoAdjustment": {
+    "sourceVideoDuration": 601.266667,
+    "sourceAudioDuration": 601.266,
+    "videoTempo": 1.1017597744684673,
+    "audioTempo": 1.1017585522590718,
+    "targetSeconds": 545.8,
+    "wholeProgrammePreserved": true,
+    "pitchPreserved": true
+  },
+  "source": {
+    "rawUrl": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4d96dd325df9ecb099d54ddcc81bce3ccaae04d5/staging/club-school-20261231/part-4/programme.mp4",
+    "sha256": "b698e3084490ca2919928e07a8d4b552cb79f54cecaa3f952642b5b783e8acb2",
+    "bytes": 27004355,
+    "durationSeconds": 601.287696,
+    "rights": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4d96dd325df9ecb099d54ddcc81bce3ccaae04d5/staging/club-school-20261231/part-4/rights.json",
+    "mediaRights": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4d96dd325df9ecb099d54ddcc81bce3ccaae04d5/staging/club-school-20261231/part-4/media-rights.json",
+    "sourceScript": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4d96dd325df9ecb099d54ddcc81bce3ccaae04d5/staging/club-school-20261231/script-tr.md"
+  }
+}
