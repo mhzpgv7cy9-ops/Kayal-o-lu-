@@ -1,0 +1,36 @@
+{
+  "part": 3,
+  "title": "Kaleci ve savunma hattı iletişimi",
+  "seconds": 597.5,
+  "frames": 17925,
+  "sourceSpeechSeconds": 507.38,
+  "atempo": 0.856337552742616,
+  "sceneSeconds": [
+    53.5,
+    52.3,
+    46.9,
+    48.3,
+    51.0,
+    48.3,
+    53.4,
+    48.8,
+    53.8,
+    45.9,
+    46.4,
+    48.9
+  ],
+  "bytes": 19488302,
+  "sha256": "9d572a1cf45c0e9789b85cfc8a01ac43ee834ba91a50da77db1a0b04ada77c48",
+  "fullDecode": "PASS",
+  "voice": "EMA Turkish synthetic female, same voice throughout, offline",
+  "video": "720p30 H264 baseline AAC48k stereo",
+  "sources": [
+    "https://www.fifatrainingcentre.com/en/practice/elite-sessions/goalkeeper/in_and_out_of_possession.php",
+    "https://www.fifatrainingcentre.com/en/game/individual-qualities/goalkeeping/goalkeeper-positioning-in-transition-from-attack-to-defence.php",
+    "https://www.fifatrainingcentre.com/en/game/tournaments/fu20wwc/2026/goalkeeper-1v1s-the-read-close-set-wait-attack-framework.php"
+  ],
+  "integratedLUFS": -16.7,
+  "truePeakDbTP": -3.5,
+  "actualDuration": 597.5,
+  "fullDecodePassed": true
+}

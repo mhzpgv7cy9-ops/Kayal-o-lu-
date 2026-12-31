@@ -1,0 +1,25 @@
+{
+  "programme": "Kaleci ve savunma hattı iletişimi",
+  "date": "2027-01-01",
+  "editorialSources": [
+    "https://www.fifatrainingcentre.com/en/practice/elite-sessions/goalkeeper/in_and_out_of_possession.php",
+    "https://www.fifatrainingcentre.com/en/game/individual-qualities/goalkeeping/goalkeeper-positioning-in-transition-from-attack-to-defence.php",
+    "https://www.fifatrainingcentre.com/en/game/tournaments/fu20wwc/2026/goalkeeper-1v1s-the-read-close-set-wait-attack-framework.php"
+  ],
+  "photo": {
+    "key": "keeper",
+    "file": "Fulham Goalkeepers training Steven Benda.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fulham_Goalkeepers_training_Steven_Benda.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/db/Fulham_Goalkeepers_training_Steven_Benda.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "author": "Timmy96",
+    "description": "English: Steven Benda and Bernd Leno training ahead of the match between Brighton & Hove Albion and Fulham on 2 March 2024.",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceSha256": "6a102557f74dc99184e4bd8cadcbc9cbcbf5a783a7820bb3e00bde061e07e375",
+    "jpgSha256": "942316d94e81a76eccafa1e85f0d3bacb15e03cd69332e4efe62a27f59af25b3",
+    "note": "Gerçek arşiv fotoğrafı; taktik animasyonları temsilidir. Fotoğrafın kendisi kırpılmadan ölçeklendi."
+  },
+  "visuals": "Original tactical animation; schematic position examples, not actual matches.",
+  "audio": "Original Turkish text, EMA offline synthetic speech; no music or third-party recordings.",
+  "license": "Club-owned programme; one CC0 archive image."
+}
