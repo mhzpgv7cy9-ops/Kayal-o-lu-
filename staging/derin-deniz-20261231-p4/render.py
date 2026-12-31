@@ -70,12 +70,18 @@ def main():
  files=[video(x,i) for i,x in enumerate(D['assets'])]
  (P/'concat.txt').write_text("file 'v0.mp4'\nduration 240\nfile 'v1.mp4'\nduration 240\n")
  out=P/'out';out.mkdir(exist_ok=True)
- voice,voiceStats=audio();target=out/D['output'];lim=.68
- for lim in [.68,.62,.55]:
-  af=f'Highpass=f=55,lowpass=f=13000,aformat=channel_layouts=stereo,loudnorm=I=-16:TP=-3:LRA=8,aresample=192000,alimiter=limit={lim}:attack=5:release=80:level=false:latency=true,aresample=48000,apad=whole_dur=480,atrim=duration=480'.lower().replace('i=-16:tp=-3:lra=8','I=-16:TP=-3:LRA=8')
-  run(['ffmpeg','-nostdin','-v','error','-y','-f','concat','-safe','0','-i','concat.txt','-i',voice,'-map','0:v:0','-map','1:a:0','-t','480','-c:v','copy','-af',af,'-c:a','aac','-b:a','128k','-ar','48000','-ac','2','-movflags','+faststart',target])
+ voice,voiceStats=audio();target=out/D['output']
+ # Fixed two-pass gain, no dynamic loudnorm. First compress and measure an actual stereo PCM signal.
+ base=P/'master.wav'
+ pre='highpass=f=55,lowpass=f=13000,acompressor=threshold=0.09:ratio=2.6:attack=8:release=110:makeup=1,aformat=channel_layouts=stereo'
+ run(['ffmpeg','-nostdin','-v','error','-y','-i',voice,'-af',pre,'-c:a','pcm_s24le','-ar','48000','-ac','2',base])
+ g=10**((-16.5-levels(base)['integratedLUFS'])/20)
+ for lim in [.5,.4,.32]:
+  af=f'volume={g:.6f},aresample=192000,alimiter=limit={lim}:attack=5:release=80:level=false:latency=true,aresample=48000,apad=whole_dur=480,atrim=duration=480'
+  run(['ffmpeg','-nostdin','-v','error','-y','-f','concat','-safe','0','-i','concat.txt','-i',base,'-map','0:v:0','-map','1:a:0','-t','480','-c:v','copy','-af',af,'-c:a','aac','-b:a','128k','-ar','48000','-ac','2','-movflags','+faststart',target])
   l=levels(target);print('FINAL LEVELS',l,flush=True)
   if -17.5<=l['integratedLUFS']<=-14.5 and l['truePeakDBTP']<=-1:break
+  if l['integratedLUFS']< -17.5:g*=10**((-16.5-l['integratedLUFS'])/20)
  else:raise ValueError(f'loudness out of range {l}')
  run(['ffmpeg','-nostdin','-v','error','-xerror','-threads','2','-i',target,'-map','0:v:0','-map','0:a:0','-f','null','-'])
  p=probe(target);v,a=p['streams']
@@ -86,5 +92,42 @@ def main():
  meta={'title':D['title'],'part':D['part'],'file':target.name,'durationSeconds':float(p['format']['duration']),'sizeBytes':target.stat().st_size,'sha256':sha(target),'format':'H264 1280x720 30fps AAC 48k stereo','fullDecodePassed':True,'frames':int(v['nb_frames']),'loudness':l,'sourceAudioUsed':False,'voiceSeconds':round(sum(x['seconds'] for x in voiceStats),2),'visualSourceSeconds':480,'sourceCount':2}
  rights={'license':'Public domain; NOAA Ocean Exploration, Windows to the Deep 2021. NOAA official permission for all expedition video with credit.','rightsURL':'https://oceanexplorer.noaa.gov/expedition-ex2107-media-resources/','sourceCitation':'NOAA Ocean Exploration, Windows to the Deep 2021 (EX2107).','creditOnScreen':True,'assets':D['assets'],'factSources':D['factSources'],'audio':'Original Turkish narrative and offline EMA single female synthetic voice only, no source audio or music. Narrative pauses preserve time to observe the genuine raw underwater footage.','sequence':D['blocks'],'voiceStats':voiceStats,'visualTreatment':'Original unedited-recording camera footage; 20–260 s selected from each unique source. Proportional scale, documentary captions; no identification of specific organisms in individual frames unless verified.'}
  (out/'qa.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2)+'\n');(out/'rights.json').write_text(json.dumps(rights,ensure_ascii=False,indent=2)+'\n');(out/'manifest.sha256').write_text(meta['sha256']+'  '+target.name+'\n')
+
+ # Separate condensed 385-second slot edition; omit a coherent optional chapter,
+ # retain complete speech, and trim only remaining quiet footage tails.
+ slots=[0,1,3,4,5,6,7]; n=11550
+ mins={i:math.ceil((voiceStats[i]['seconds']+.9)*30) for i in slots}
+ assert sum(mins.values())<=n<=len(slots)*1800,mins
+ lengths=mins.copy()
+ while sum(lengths.values())<n:
+  for i in slots:
+   if lengths[i]<1800 and sum(lengths.values())<n:lengths[i]+=1
+ filters=['[0:v]split=7'+''.join(f'[v{i}]' for i in slots),'[1:a]asplit=7'+''.join(f'[a{i}]' for i in slots)]
+ for i in slots:
+  f=i*1800; e=f+lengths[i]
+  filters.extend([f'[v{i}]trim=start_frame={f}:end_frame={e},setpts=PTS-STARTPTS[vx{i}]',f'[a{i}]atrim=start_sample={f*1600}:end_sample={e*1600},asetpts=PTS-STARTPTS[ax{i}]'])
+ filters.append(''.join(f'[vx{i}][ax{i}]' for i in slots)+'concat=n=7:v=1:a=1[v][rawaud]')
+ filters.append('[rawaud]aresample=48000,apad=whole_dur=385,atrim=duration=385[ac]')
+ fp=P/'short-filter.txt';fp.write_text(';'.join(filters))
+ shortv=P/'shortv.mp4';shortpcm=P/'shortpcm.wav'
+ run(['ffmpeg','-nostdin','-v','error','-y','-i',target,'-i',base,'-filter_complex_script',fp,'-map','[v]','-t','385','-frames:v','11550','-c:v','libx264','-preset','veryfast','-crf','25','-maxrate','480k','-bufsize','1100k','-g','60','-keyint_min','30','-sc_threshold','0','-profile:v','main','-level','3.1','-pix_fmt','yuv420p','-threads','3',shortv,'-map','[ac]','-t','385','-c:a','pcm_s24le','-ar','48000','-ac','2',shortpcm])
+ shorts=out/'short';shorts.mkdir(exist_ok=True);st=shorts/'derin-deniz-p4-385s.mp4'
+ g=10**((-16.5-levels(shortpcm)['integratedLUFS'])/20)
+ for lim in [.5,.4,.32]:
+  af=f'volume={g:.6f},aresample=192000,alimiter=limit={lim}:attack=5:release=80:level=false:latency=true,aresample=48000,apad=whole_dur=385,atrim=duration=385'
+  run(['ffmpeg','-nostdin','-v','error','-y','-i',shortv,'-i',shortpcm,'-map','0:v','-map','1:a','-t','385','-c:v','copy','-af',af,'-c:a','aac','-b:a','128k','-ar','48000','-ac','2','-movflags','+faststart',st])
+  sl=levels(st);print('SHORT LEVELS',sl,flush=True)
+  if -17.5<=sl['integratedLUFS']<=-14.5 and sl['truePeakDBTP']<=-1:break
+  if sl['integratedLUFS']< -17.5:g*=10**((-16.5-sl['integratedLUFS'])/20)
+ else:raise ValueError(f'short loudness out of range {sl}')
+ run(['ffmpeg','-nostdin','-v','error','-xerror','-threads','2','-i',st,'-map','0:v','-map','0:a','-f','null','-'])
+ ps=probe(st);vs,as_=ps['streams']
+ assert int(vs['nb_frames'])==11550 and vs['avg_frame_rate']=='30/1' and vs['width']==1280 and vs['height']==720,vs
+ assert abs(float(vs['duration'])-385)<.05 and abs(float(as_['duration'])-385)<.05
+ assert as_['codec_name']=='aac' and as_['sample_rate']=='48000' and as_['channels']==2
+ q=dict(meta,file=st.name,sizeBytes=st.stat().st_size,sha256=sha(st),durationSeconds=float(ps['format']['duration']),frames=11550,loudness=sl,voiceSeconds=round(sum(voiceStats[i]['seconds'] for i in slots),2),visualSourceSeconds=385,edition='385 second condensed',retainedSlots=slots,retainedFrames=lengths)
+ rr=dict(rights,edition='385 second condensed; one optional standalone subchapter omitted and quiet footage tails trimmed, no speech shortened',sequence=[D['blocks'][i] for i in slots],voiceStats=[voiceStats[i] for i in slots],retainedFrames=lengths)
+ (shorts/'qa.json').write_text(json.dumps(q,ensure_ascii=False,indent=2)+'\\n');(shorts/'rights.json').write_text(json.dumps(rr,ensure_ascii=False,indent=2)+'\\n');(shorts/'manifest.sha256').write_text(q['sha256']+'  '+st.name+'\\n')
+ print('SHORT QA PASS',json.dumps(q,ensure_ascii=False),flush=True)
  print('OCEAN QA PASS',json.dumps(meta,ensure_ascii=False),flush=True)
 if __name__=='__main__':main()
