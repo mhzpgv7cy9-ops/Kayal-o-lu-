@@ -1,0 +1,48 @@
+name: Create Kayaliogluspor final panorama
+on:
+  push:
+    branches: [staging/panorama-20261231-final]
+    paths: [staging/panorama-20261231-final/render.sh]
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/panorama-20261231-final
+          fetch-depth: 1
+          sparse-checkout: staging/panorama-20261231-final
+      - name: Verify source archives
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL --max-time 120 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f1bdf0e8a478608f7e17e946c4a4df6fcbc597ef/tv-highlight.mp4' -o 'staging/panorama-20261231-final/p0.mp4'
+          echo '423f6d4397b2c58ced597aa1ef258121a4af261e79118b2dc78ab6ec12f8c05e  staging/panorama-20261231-final/p0.mp4' | sha256sum -c -
+          curl -fsSL --max-time 120 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/92081ea030d835ec840bc1e5f72ebff1f0a13b1c/staging/kayaliogluspor-ozel-20261230.mp4' -o 'staging/panorama-20261231-final/p1.mp4'
+          echo 'eddd78659f613e78fa2d89f49cc4c96eb932c17216d2c3cb065188a807c12def  staging/panorama-20261231-final/p1.mp4' | sha256sum -c -
+          curl -fsSL --max-time 120 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/5993e364f346c2df9b8c92ab1e8cbf3ad24191c4/staging/morning-local-20261231/programme.mp4' -o 'staging/panorama-20261231-final/p2.mp4'
+          echo '2212d5ae75ecc7a8791e5e1010ecc70a3eb74888af9f502df1162f16469a784a  staging/panorama-20261231-final/p2.mp4' | sha256sum -c -
+          curl -fsSL --max-time 120 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/64515b31ffd2a880958a28272cc76bd1a347e86e/staging/lig-masasi-amator-20261231/programme.mp4' -o 'staging/panorama-20261231-final/p3.mp4'
+          echo '5452c98047b0957c7ed1024d75cba1471e5350ae30b5938e7a8a0dc24ed0fd97  staging/panorama-20261231-final/p3.mp4' | sha256sum -c -
+      - name: Render, decode and verify
+        shell: bash
+        run: |
+          set -euo pipefail
+          bash staging/panorama-20261231-final/render.sh
+          cd staging/panorama-20261231-final
+          mv Kayaliogluspor-Panorama-2026.mp4 programme.mp4
+          ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate,nb_frames,sample_rate -of json programme.mp4 > probe.json
+          sha256sum programme.mp4 > manifest.sha256
+          test "$(stat -c%s programme.mp4)" -lt 99000000
+      - name: Commit verified panorama
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "KayaliCast panorama assembler"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add staging/panorama-20261231-final/programme.mp4 staging/panorama-20261231-final/probe.json staging/panorama-20261231-final/manifest.sha256
+          git commit -m "Verified Kayaliogluspor 2026 panorama"
+          git push origin HEAD:staging/panorama-20261231-final

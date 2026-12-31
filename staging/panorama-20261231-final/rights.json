@@ -1,0 +1,44 @@
+{
+  "title": "Kayalıoğluspor Panorama 2026",
+  "date": "2026-12-31",
+  "license": "CC-BY-SA-4.0",
+  "notes": "New selection of club-authorized match footage and already licensed original archival shows with timestamped replay labels; source credits retained in clips. Original cards use user-owned TV crest. No new music. Lig Masası excerpt from its original archived broadcast; source credits retained.",
+  "sources": [
+    {
+      "title": "Kayalıoğluspor 4–0 Gölmarmaraspor • Maç özeti",
+      "sha256": "423f6d4397b2c58ced597aa1ef258121a4af261e79118b2dc78ab6ec12f8c05e",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f1bdf0e8a478608f7e17e946c4a4df6fcbc597ef/tv-highlight.mp4",
+      "rights": "https://www.youtube.com/watch?v=fyFSvqkbQ6o",
+      "license": "Club-owned"
+    },
+    {
+      "title": "Kayalıoğluspor Özel | Dört gollü galibiyetten yeni yıla",
+      "sha256": "eddd78659f613e78fa2d89f49cc4c96eb932c17216d2c3cb065188a807c12def",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/92081ea030d835ec840bc1e5f72ebff1f0a13b1c/staging/kayaliogluspor-ozel-20261230.mp4",
+      "rights": "https://www.youtube.com/watch?v=fyFSvqkbQ6o; https://www.akhisardahaber.com/spor/kayaliogluspor-golmarmaraspora-fark-yapti/760; https://www.akhisardahaber.com/spor/kayalioglu-lideri-deplasmanda-yendi-akhisari-zirveye-tasidi/571; https://www.amatorfutbol7.com/lig/11648/manisa-1a-akhisar?hafta=7; https://somadaspor.com/turgutalp-genclikspor-kayaliogluspora-1-0-maglup-oldu-158204.html; https://manisaaskf.com.tr/puan-durumlari?group=28&league=4&season=1; https://amatorskor.com.tr/takim/manisa-kayalioglu",
+      "license": "Club-owned"
+    },
+    {
+      "title": "08.00 • Günaydın Özmacırlar | Kayalıoğluspor yıl sonu dosyası",
+      "sha256": "2212d5ae75ecc7a8791e5e1010ecc70a3eb74888af9f502df1162f16469a784a",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/5993e364f346c2df9b8c92ab1e8cbf3ad24191c4/staging/morning-local-20261231/programme.mp4",
+      "rights": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/5993e364f346c2df9b8c92ab1e8cbf3ad24191c4/staging/morning-local-20261231/rights.json",
+      "license": "Club-owned"
+    },
+    {
+      "title": "Lig Masası | Manisa 1. Amatör | 31 Aralık 2026",
+      "sha256": "5452c98047b0957c7ed1024d75cba1471e5350ae30b5938e7a8a0dc24ed0fd97",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/64515b31ffd2a880958a28272cc76bd1a347e86e/staging/lig-masasi-amator-20261231/programme.mp4",
+      "rights": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/64515b31ffd2a880958a28272cc76bd1a347e86e/staging/lig-masasi-amator-20261231/rights.json",
+      "license": "CC-BY-SA-4.0"
+    }
+  ],
+  "sequence": [
+    "New title",
+    "31 Dec morning review clearly identified as archival replay",
+    "19 Dec 4-0 archive highlights",
+    "Club year-end report and commentary",
+    "Manisa league desk excerpt",
+    "Original New Year card"
+  ]
+}
