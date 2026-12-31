@@ -292,5 +292,23 @@
       "CC0"
     ],
     "note": "Konunun genel bağlamı; haberdeki kişiler değil."
+  },
+  {
+    "id": "fuel-station",
+    "name": "Petrol Ofisi İzmir - 2024.jpg",
+    "label": "İzmir'de akaryakıt istasyonu • 2024",
+    "allowed": [
+      "CC BY-SA 4.0"
+    ],
+    "note": "Sektörel arşiv; güncel pompa fiyatı değildir."
+  },
+  {
+    "id": "fuel-pump",
+    "name": "Petrol ofisi pompa.JPG",
+    "label": "Akaryakıt pompası • 2014",
+    "allowed": [
+      "CC BY-SA 4.0"
+    ],
+    "note": "Sektörel arşiv; güncel fiyat göstergesi değildir."
   }
 ]
