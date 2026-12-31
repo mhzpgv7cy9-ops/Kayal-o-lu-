@@ -1,0 +1,22 @@
+{
+  "version1.mp4": {
+    "text": "Merhaba ben Münevver Şimşek. Kayalı Olu Spor televizyonunun yeni stüdyosuna hoş geldiniz. Akisar ve Manisa'dan gelişmeleri, kültür sanat dünyasını ve spor gündemini birlikte takip edeceğiz. Futbol da Tefefe'nin, basketbol da NBA'nin açıklamalarını aktaracağız. Takımların haberlerini de ayrıntılarıyla değerlendireceğiz. Her haberden sonra yeniden stüdyomuza döneceğiz. Hazırsanız başlayalım.",
+    "seconds": 9.86
+  },
+  "version2.mp4": {
+    "text": "Merhaba, ben Münevver Şimşek, Kayalıoğlu Spor Televizyonuna hoş geldiniz. Manisa ile Akisar'daki gelişmeleri, kültür ve sanat dünyasını spor gündemini birlikte takip edeceğiz. Futbolda Tefefe'nin, basketbolda NBA'nin açıklamalarını aktaracağız. Takımların haberlerini ayrıntılarıyla değerlendireceğiz. Her haberden sonra yeniden stüdyomuza döneceğiz. Hazırsanız başlayalım.",
+    "seconds": 9.12
+  },
+  "variants/alt0.wav": {
+    "text": "Merhaba ben Münevver Şimşek, Kayalı Oğlu Sport televizyonuna hoş geldiniz.",
+    "seconds": 3.6
+  },
+  "variants/alt1.wav": {
+    "text": "Merhaba ben Münevver Şimşek, Kayalıoğlu Sport TV ekranlarına hoş geldiniz.",
+    "seconds": 3.65
+  },
+  "variants/alt2.wav": {
+    "text": "Merhaba ben Münevver Şimşek, Kayalıoğlu Spor Televizyonu ekranlarına hoş geldiniz.",
+    "seconds": 3.88
+  }
+}
