@@ -1,0 +1,50 @@
+name: Independent stronger Turkish pronunciation comparison
+on:
+  push:
+    branches: ['staging/munevver-speech-verification-v7']
+    paths: ['.github/workflows/check-munevver-speech-v7.yml']
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/munevver-speech-verification-v7
+          fetch-depth: 1
+          sparse-checkout: staging/munevver-speech-verification-v7
+      - name: Offline compare real decoded V7 recordings and alternative pronunciation
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$GITHUB_WORKSPACE/staging/munevver-speech-verification-v7"
+          mkdir -p "$root"
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 2 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/6eef66f778c033926a914943b46b27f567c0edcf/staging/noon-local-20261231/source.zip' -o approval.zip
+          echo 'cc748ec9616c07a1dca25555fd2d33a4d5b1b8ffd21e97a2ac78ae62f23b896c  approval.zip' | sha256sum -c -
+          unzip -q approval.zip
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
+          bash ema/restore.sh
+          ema/venv/bin/python -m pip install --disable-pip-version-check 'openai-whisper==20250625'
+          curl -fsSL --retry 2 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/0c8d24ebece79a1fbb05e6a81c02846ff08f03fe/staging/munevver-proportion-voice-v7/preview.mp4' -o version1.mp4
+          curl -fsSL --retry 2 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d4e0c1fcfa2aca18c0c15e081fddd3658d40b890/staging/munevver-proportion-voice-v7/preview.mp4' -o version2.mp4
+          echo '701f091f3026f6a1d846d8350d98744d930e99c742791cfdbb80a190b8d06eba  version1.mp4' | sha256sum -c -
+          echo 'ceb8e49c713db9f1c9fa9f8b638ccc47f8fcb323c5a5d39b697d7fc26d1cf6db  version2.mp4' | sha256sum -c -
+          printf '%s' '{"headlines":[{"name":"alt0","narration":"Merhaba, ben Münevver Şimşek. Kayalı oğlu spor televizyonuna hoş geldiniz."},{"name":"alt1","narration":"Merhaba, ben Münevver Şimşek. Kayalıoğlu Spor teve ekranlarına hoş geldiniz."},{"name":"alt2","narration":"Merhaba, ben Münevver Şimşek. Kayalıoğlu Spor Televizyonu ekranlarına hoş geldiniz."}]}' > variants.json
+          EMA_THREADS=2 ema/venv/bin/python ema/render.py --feed variants.json --out variants --seed 18 --speed .90 > "$root/synthesis.jsonl"
+          ema/venv/bin/python - "$root" <<'PY'
+          import whisper,torch,pathlib,json,sys,time
+          torch.set_num_threads(2);m=whisper.load_model('small',device='cpu');r=pathlib.Path(sys.argv[1]);out={}
+          for f in ['version1.mp4','version2.mp4','variants/alt0.wav','variants/alt1.wav','variants/alt2.wav']:
+           st=time.monotonic();d=m.transcribe(f,language='tr',fp16=False,temperature=0,condition_on_previous_text=False,verbose=False)
+           out[f]={'text':d['text'].strip(),'seconds':round(time.monotonic()-st,2)}
+          (r/'asr-small.json').write_text(json.dumps(out,indent=2,ensure_ascii=False));print(out)
+          PY
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add 'staging/munevver-speech-verification-v7/'
+          git commit -m 'Independent Whisper small comparison of Turkish pronunciations'
+          git push origin HEAD:refs/heads/staging/munevver-speech-verification-v7
