@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-31",
+  "edition": "22:00 TSİ",
+  "sourceStudio": "0c8d24ebece79a1fbb05e6a81c02846ff08f03fe/staging/munevver-proportion-voice-v7",
+  "voice": "Existing original offline EMA female voice; no music",
+  "photos": {
+    "richarlison": {
+      "file": "richarlison.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/0/05/Brazil_vs_Serbia_WC2022_Richarlison%2C_Vanja_Milinkovic-Savic%2C_Lukic_and_Veljkovic.jpg",
+      "label": "Richarlison, Brezilya–Sırbistan Dünya Kupası • 2022",
+      "credit": "Hossein Zohrevand / Tasnim News Agency",
+      "license": "CC BY 4.0",
+      "note": "Fotoğraf | creativecommons.org/licenses/by/4.0/ | Orantılı görüntü.",
+      "source": "https://commons.wikimedia.org/wiki/File:Brazil_vs_Serbia_WC2022_Richarlison%2C_Vanja_Milinkovic-Savic%2C_Lukic_and_Veljkovic.jpg"
+    },
+    "wembanyama": {
+      "file": "wembanyama.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/6/65/Victor_Wembanyama_San_Antonio_Spurs_2024.jpg",
+      "label": "Victor Wembanyama, Portland–San Antonio • 13.12.2024",
+      "credit": "Frenchieinportland",
+      "license": "CC BY 4.0",
+      "note": "Fotoğraf | creativecommons.org/licenses/by/4.0/ | Orantılı görüntü.",
+      "source": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg"
+    },
+    "riyadstadium": {
+      "file": "riyadstadium.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/4/45/Alawwal_stadium.jpg",
+      "label": "Al-Awwal Park, Riyad • 24.04.2023",
+      "credit": "Alawaalpark stadium / Adel Alsharaee (EXIF)",
+      "license": "CC BY-SA 4.0",
+      "note": "Fotoğraf | creativecommons.org/licenses/by-sa/4.0/ | Orantılı görüntü.",
+      "source": "https://commons.wikimedia.org/wiki/File:Alawwal_stadium.jpg"
+    },
+    "port": {
+      "file": "port.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/9/97/Mersin_Liman%C4%B1_04.12.2026.jpg",
+      "label": "Mersin Limanı • 04.12.2026 (ticaret arşivi)",
+      "credit": "Seyfettin33",
+      "license": "CC BY-SA 4.0",
+      "note": "creativecommons.org/licenses/by-sa/4.0/ | Arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:Mersin_Liman%C4%B1_04.12.2026.jpg"
+    },
+    "manisacity": {
+      "file": "manisacity.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Kuva-yi_Milliye_Monument_01.jpg",
+      "label": "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024",
+      "credit": "BSRF",
+      "license": "CC BY-SA 4.0",
+      "note": "creativecommons.org/licenses/by-sa/4.0/ | Arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuva-yi_Milliye_Monument_01.jpg"
+    },
+    "ennesyri": {
+      "file": "ennesyri.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/2/26/Ennesyri.jpg",
+      "label": "Youssef En-Nesyri, Fas–Burkina Faso • 12.09.2023",
+      "credit": "Nawfel Ajari",
+      "license": "CC BY-SA 4.0",
+      "note": "creativecommons.org/licenses/by-sa/4.0/ | Arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:Ennesyri.jpg"
+    },
+    "memorial": {
+      "file": "memorial.jpg",
+      "label": "Karabulutspor'un 31 Aralık 2026 taziye görseli",
+      "credit": "Karabulutspor / Kullanıcı tarafından sağlanan taziye görseli",
+      "license": "Kullanıcı tarafından sağlandı",
+      "note": "Orijinal görüntüden yalnız paylaşım arayüzü çıkarıldı; yüzler değiştirilmedi.",
+      "source": "Kullanıcı tarafından sağlanan kulüp paylaşımı"
+    }
+  },
+  "stories": [
+    {
+      "story": "01-opening",
+      "sources": [],
+      "visual": "Original factual graphic, no event footage or image represented as real event"
+    },
+    {
+      "story": "02-erzurum",
+      "sources": [
+        "https://mobile.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-26-kisi-yaralandi/4176367",
+        "https://www.trthaber.com/haber/gundem/bakan-ciftci-su-an-itibariyla-7-vatandasimiz-entube-edilmis-durumda-968641.html",
+        "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-erzurumdaki-trafik-kazasinda-hayatini-kaybedenler-icin-taziye-mesaji/4176551"
+      ],
+      "visual": "Original factual graphic, no event footage or image represented as real event"
+    },
+    {
+      "story": "03-akhisar",
+      "sources": [
+        "https://www.akhisarhaber.net/denizlide-feci-kaza-iki-akhisarli-genci-hayattan-kopardi/20584",
+        "https://www.habername.com/haber-denizlide-2-genc-futbolcu-trafik-kazasinda-hayatini-kaybetti-307652.htm",
+        "User-provided club history: Akgün former Kayalıoğluspor player"
+      ],
+      "visual": [
+        "memorial"
+      ]
+    },
+    {
+      "story": "04-manisa",
+      "sources": [
+        "https://www.manisameydangazetesi.com.tr/vali-ozkandan-gorev-basindaki-personele-ve-suruculere-yeni-yil-tebrigi/112195",
+        "https://www.pembepusula.org/vali-ozkandan-gorev-basindaki-personele-ve-suruculere-yeni-yil-tebrigi/671897",
+        "https://www.manisahaberleri.com/manisada-2027-icin-genis-guvenlik-onlemi"
+      ],
+      "visual": [
+        "manisacity"
+      ]
+    },
+    {
+      "story": "05-tunnel",
+      "sources": [
+        "https://u.aa.com.tr/tr/gundem/alacabel-tuneli-ve-baglanti-yollari-trafige-acildi/4176970",
+        "https://www.aa.com.tr/tr/gundem/konya-antalya-guzergahini-kisaltacak-alacabel-tuneli-bugun-trafige-aciliyor/4176531"
+      ],
+      "visual": "Original factual graphic, no event footage or image represented as real event"
+    },
+    {
+      "story": "06-economy",
+      "sources": [
+        "https://www.tuik.gov.tr/Home",
+        "https://u.aa.com.tr/tr/ekonomi/turkiyenin-ihracati-kasimda-yuzde-9-1-ithalati-yuzde-14-6-artti/4176499"
+      ],
+      "visual": [
+        "port"
+      ]
+    },
+    {
+      "story": "07-world",
+      "sources": [
+        "https://www.mfa.gov.tr/no_-264_-israil-in-suriye-nin-guneyindeki-saldirilari-hk.tr.mfa"
+      ],
+      "visual": "Original factual graphic, no event footage or image represented as real event"
+    },
+    {
+      "story": "08-transfer",
+      "sources": [
+        "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
+        "https://www.tff.org/default.aspx?ftxtID=51043&pageID=687",
+        "https://www.tottenhamhotspur.com/news/1272184"
+      ],
+      "visual": [
+        "richarlison"
+      ]
+    },
+    {
+      "story": "09-saudi",
+      "sources": [
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231",
+        "https://images.spl.com.sa/image/private/fl_attachment/prd/azyhwhq5kay9wqq335vy.pdf"
+      ],
+      "visual": [
+        "ennesyri",
+        "riyadstadium"
+      ]
+    },
+    {
+      "story": "10-nba",
+      "sources": [
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231"
+      ],
+      "visual": [
+        "wembanyama"
+      ]
+    },
+    {
+      "story": "99-close",
+      "sources": [],
+      "visual": "Original factual graphic, no event footage or image represented as real event"
+    }
+  ]
+}
