@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2026-12-31T02:09:38Z",
+  "updatedAt": "2026-12-31T05:14:36+03:00",
   "days": [
     {
       "date": "2026-12-30",
@@ -112,14 +112,14 @@
         "night": {
           "programId": "2026-12-31-night",
           "items": [
-            "f2e5190eea1080bc233c15f6cea1a1be9c2a284311b47cc39e8cfe23ce2de154",
-            "b090f424f45a1a0f311a2b2a7714631a5aba977ef77efd155858d1f0f15f6bd6",
-            "bbf530d17f51e3bfc3a7e9b2a5e8636de1f32f5741ef8caa61127dd215d8fdd4",
-            "2d83a7d036cb08bf9a349de256dee4315b03f66d593ad7c4006b977d4b8e1847",
-            "a4ac7e7fdee77c07f370ab04adf2e127d48c4530a60696830d6ba9cd8c3d60bf",
-            "4c213194bdc43f557fc6ce032308a58771aced3f76293a3dff486995c80e89b0",
-            "e121ad80d6a00beb0fe21e4ea6f58feecb8613552b453070e4b0734ec89f6e0d",
-            "8571244695f25c75662bb9b26ac7e32ea8ea1d82a294668a6bdfcdb83b00057a"
+            "ff9ebe88129b6b388d6c1d9f1e9ca311f30c27e68c231fc7de5a906effcc0226",
+            "f5aa51845c4986cbf247a257149ff911235243ad6d2ad4351afe629fce29f9b3",
+            "677ec644a5cc7ebb5cd4b0dd4b0506d18e736844ce94dd864164ece41966d949",
+            "994c0fdd054b13385002875ccb7fe834abfd8aae87889b886da5eb71290ee946",
+            "626ef6d3c4b296efa89b9c5de5d91b5391e0f6901b7367d72a3fdce735db996d",
+            "9bfcd7ab013812825e0cfe0d44dbeee69796f1f31df73de728e9edb7ab59775e",
+            "8a087b0f93bdd119e3a6941739314dc63112ee1fbfeab8695a581fce334a92d1",
+            "f13ea1ae5bc7950873811c3343cb991326b9693041f6dee9829f6728c4fcd792"
           ]
         }
       }
