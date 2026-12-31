@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-31",
+  "researchCutoff": "2026-12-31 18.17 TSİ",
+  "voice": "Approved synthetic Münevver Şimşek V4 offline one female voice; pitch-preserving natural duration fit; original script",
+  "music": "None",
+  "video": "Original news cards + authentic unchanged licensed archive photo Nika Vodan dated 22 November 2026, not the current jump. No protected live footage.",
+  "factualSources": [
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231",
+    "https://www.skispringen.com/live-vierschanzentournee-in-garmisch-partenkirchen-langer-skisprung-tag-mit-maenner-und-frauen/",
+    "https://assets.fis-ski.com/DB/v2/download/competition-attachment/12055681-fcc7-45a7-8af5-debaac4dca30.pdf",
+    "https://www.fis-ski.com/DB/general/event-details.html?eventid=63031&seasoncode=2027&sectorcode=JP"
+  ],
+  "photos": {
+    "vodan": {
+      "file": "vodan.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Nika_Vodan_W_1st_run_Lillehammer_22-11-26_(3).jpg",
+      "label": "Nika Vodan, Lillehammer • 22.11.2026",
+      "credit": "Tournasol7 / Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "note": "Fotoğraf | creativecommons.org/licenses/by-sa/4.0/ | Orantılı görüntü.",
+      "source": "https://commons.wikimedia.org/wiki/File:Nika_Vodan_W_1st_run_Lillehammer_22-11-26_(3).jpg"
+    }
+  },
+  "notes": "ESPN 18.17:37 TSİ STATUS_FULL_TIME, completed=true, 2–1. FIS official page 18.17 lists first-round result and final start list, no final. Ski jump reported by specialist live coverage at 17.35 TSİ, first-round leader stated explicitly as historical intermediate, no final claim."
+}

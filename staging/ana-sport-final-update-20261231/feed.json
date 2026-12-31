@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-31",
+  "slot": "19:00",
+  "state": "FINAL_RESEARCH_VERIFIED",
+  "researchCutoff": "2026-12-31 18.17 TSİ",
+  "headlines": [
+    {
+      "name": "01-final-update",
+      "category": "SPOR | SON DURUM",
+      "display_title": "Suudi Ligi maç sonucu: 2–1",
+      "subtitle": "31 Aralık • 18.17 TSİ | Kesin maç sonucu",
+      "source": "KAYALIOĞLUSPOR TV | ANA HABER • SON DURUM",
+      "narration": "Spor gündeminde kesinleşen bir sonuç var. Suudi Arabistan Ligi'nin on yedinci haftasında El İttifak, El Feyha'yı iki, bir mağlup etti. Ev sahibinin gollerini üçüncü dakikada Jordan Larsson ve elli altıncı dakikada Musa Dembele attı. Konuk takımın tek golü uzatmanın birinci dakikasında Feşın Sakala'dan geldi. Almanya'da kadınlar Dört Tepe Turnuvası'nda ise Sloven Nika Vodan'ın yüz kırk iki metrelik atlayışı tepe rekoru olarak bildirildi. İlk turun resmî lideri Nika Prevc, yüz kırk tam onda beş puan toplamıştı.",
+      "rows": [
+        "MAÇ SONU | Al Ettifaq 2–1 Al Fayha",
+        "Jordan Larsson 3′ | Moussa Dembélé 56′",
+        "Fashion Sakala 90+1′",
+        "Garmisch | Nika Vodan 142 m (17.35 TSİ)",
+        "İlk tur FIS | Nika Prevc 140,5 puan (17.04 TSİ)"
+      ],
+      "stat": [
+        "2–1",
+        "MAÇ SONU",
+        "Al Ettifaq–Al Fayha"
+      ],
+      "photos": [
+        "vodan"
+      ],
+      "sources": [
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231",
+        "https://www.skispringen.com/live-vierschanzentournee-in-garmisch-partenkirchen-langer-skisprung-tag-mit-maenner-und-frauen/",
+        "https://assets.fis-ski.com/DB/v2/download/competition-attachment/12055681-fcc7-45a7-8af5-debaac4dca30.pdf",
+        "https://www.fis-ski.com/DB/general/event-details.html?eventid=63031&seasoncode=2027&sectorcode=JP"
+      ]
+    }
+  ],
+  "photos": {
+    "vodan": {
+      "file": "vodan.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Nika_Vodan_W_1st_run_Lillehammer_22-11-26_(3).jpg",
+      "label": "Nika Vodan, Lillehammer • 22.11.2026",
+      "credit": "Tournasol7 / Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "note": "Fotoğraf | creativecommons.org/licenses/by-sa/4.0/ | Orantılı görüntü.",
+      "source": "https://commons.wikimedia.org/wiki/File:Nika_Vodan_W_1st_run_Lillehammer_22-11-26_(3).jpg"
+    }
+  }
+}
