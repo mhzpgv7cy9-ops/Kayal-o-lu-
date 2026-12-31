@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T13:01:58Z",
+  "updatedAt": "2026-12-31T13:04:02Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2156,6 +2156,36 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "Münevver Şimşek V4, 851 özgün kelime, gerçek CC/CC0 dönem sineması fotoğrafları, film ses ve stilleri kullanılmadı, -18.3 LUFS.",
       "publishedAt": "2026-12-31T13:01:58Z"
+    },
+    {
+      "id": "321cfce88bff858e933e72ab579bc5cd89db64ce8c2e39c4e3aad74bfe1aba2a",
+      "sha256": "321cfce88bff858e933e72ab579bc5cd89db64ce8c2e39c4e3aad74bfe1aba2a",
+      "title": "Kültür Sanat Ajandası | 31 Aralık – 3 Ocak",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 128,
+      "bytes": 4797904,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/618652871eb10663ae5802d557f1ecb328d266f8/staging/kultur-ajandasi-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/618652871eb10663ae5802d557f1ecb328d266f8/staging/kultur-ajandasi-20261231/rights.json",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "8 özgün seslendirilmiş ajanda kartı; gerçek etkinlikler, yer/tarih/saat, giriş bilgileri; 3 hakları teyitli mekân/şehir arşiv fotoğrafı.",
+      "publishedAt": "2026-12-31T13:04:02Z"
+    },
+    {
+      "id": "237da832e73dd0c60d35df0cf5e451c845554ff67b9fd1f160c1b31b1350cd3e",
+      "sha256": "237da832e73dd0c60d35df0cf5e451c845554ff67b9fd1f160c1b31b1350cd3e",
+      "title": "Amatör Kulübün Okulu | 2. Bölüm: Maç günü organizasyonu",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 583,
+      "bytes": 28763632,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/8007c90bf68add40956d7b6810f305fa0cd9cb67/staging/club-school-20261231/part-2/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/8007c90bf68add40956d7b6810f305fa0cd9cb67/staging/club-school-20261231/part-2/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Özgün amatör futbol eğitimi, gerçek lisanslı arşiv fotoğrafları, -16.8 LUFS.",
+      "publishedAt": "2026-12-31T13:04:02Z"
     }
   ],
   "retiredIds": [
