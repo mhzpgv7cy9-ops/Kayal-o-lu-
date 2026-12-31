@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T17:27:04.481Z",
+  "updatedAt": "2026-12-31T17:30:09.279Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2846,6 +2846,36 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "597.500 s; original Turkish narrated tactical diagrams and CC0 real training archive photo. Full independent raw decode and SHA. No music.",
       "publishedAt": "2026-12-31T17:27:04.481Z"
+    },
+    {
+      "id": "9d572a1cf45c0e9789b85cfc8a01ac43ee834ba91a50da77db1a0b04ada77c48",
+      "sha256": "9d572a1cf45c0e9789b85cfc8a01ac43ee834ba91a50da77db1a0b04ada77c48",
+      "title": "Taktik Tahtası 3/6 · Kaleci ve savunma hattı iletişimi",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 598,
+      "bytes": 19488302,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/92bcd2b4066c96c81a844c2bd5fecdee8f5cb41f/staging/taktik-derinlik-20270101/part-3/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/92bcd2b4066c96c81a844c2bd5fecdee8f5cb41f/staging/taktik-derinlik-20270101/part-3/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "597.500s; original narrated tactical animation with real CC0 football training archive photo, independent remote SHA/full decode verified. No music.",
+      "publishedAt": "2026-12-31T17:30:09.279Z"
+    },
+    {
+      "id": "2155c5cff0f6d6081e4cbe45311aeb9aa9214153982aa4fe422899267111862a",
+      "sha256": "2155c5cff0f6d6081e4cbe45311aeb9aa9214153982aa4fe422899267111862a",
+      "title": "Taktik Tahtası 4/6 · Bire bir savunmada denge ve yön",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 598,
+      "bytes": 19608095,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/3d7044ec0fae4ee944cbe8ab0a1c857b4cd15384/staging/taktik-derinlik-20270101/part-4/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/3d7044ec0fae4ee944cbe8ab0a1c857b4cd15384/staging/taktik-derinlik-20270101/part-4/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "597.500s; original narrated tactical animation with real CC0 football training archive photo, independent remote SHA/full decode verified. No music.",
+      "publishedAt": "2026-12-31T17:30:09.279Z"
     }
   ],
   "retiredIds": [
