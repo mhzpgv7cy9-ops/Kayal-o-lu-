@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T02:24:01Z",
+  "updatedAt": "2026-12-31T02:24:44Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -1766,6 +1766,21 @@
       "creator": "Kayalıoğluspor TV • Selin Kaya / Ozan Ege (yapay zekâ)",
       "notes": "31 Aralık 05.15 TSİ, futbol dışı yerel spor başarıları ve doğrulanmış Ocak 2027 takvimi. 35 özgün sunucu dönüşü, 11 özgün veri grafiği; tam A/V ve uzak SHA doğrulandı.",
       "publishedAt": "2026-12-31T02:24:01Z"
+    },
+    {
+      "id": "98d6d99ac006dd31904e81d2b74bc5579801a2ae9ec289055a5696de49f0990a",
+      "sha256": "98d6d99ac006dd31904e81d2b74bc5579801a2ae9ec289055a5696de49f0990a",
+      "title": "08.00 • Günaydın Özmacırlar | 2027 kültür, sanat ve yaşam rehberi",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 830,
+      "bytes": 46227341,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4dd7df8a6a8f3f2f9abd7f2d827e247288429a3d/staging/morning-guide-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4dd7df8a6a8f3f2f9abd7f2d827e247288429a3d/staging/morning-guide-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV • Selin Kaya / Ozan Ege (yapay zekâ)",
+      "notes": "31 Aralık tarihli özgün yılbaşı kültür ve yaşam rehberi: resmî açıklanmış 2027 takvimi, 32 karşılıklı sunucu dönüşü, 7 hakları doğrulanmış gerçek arşiv görseli ve 8 özgün tarih kartı. Ses/görüntü ve SHA doğrulandı.",
+      "publishedAt": "2026-12-31T02:24:44Z"
     }
   ],
   "retiredIds": [
