@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T03:04:31.164022+03:00",
+  "updatedAt": "2026-12-31T00:11:26Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -1317,6 +1317,36 @@
       "license": "Public Domain",
       "notes": "Orijinal İngilizce diyaloglu uzun metrajın sıralı bölümü; 720p sıkıştırılmış. ABD kamu malı kaydı, ülkesel kapsam ve kaynak inceleme notu kaynak dosyasında.",
       "publishedAt": "2026-12-31T03:04:31.164022+03:00"
+    },
+    {
+      "id": "901245f7d69ce3f673be4228aeefc8966a6695b3b184bce4f3cd0ee4e27a5344",
+      "sha256": "901245f7d69ce3f673be4228aeefc8966a6695b3b184bce4f3cd0ee4e27a5344",
+      "title": "11.00 • Büyük Beyaz Sessizlik | Antarktika’da Bir Üs",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 1170,
+      "bytes": 85561583,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/31c05777f9824639200f747d885c85a89fc3b61d/staging/antarctic-clean-20261231/part-02/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/31c05777f9824639200f747d885c85a89fc3b61d/staging/antarctic-clean-20261231/part-02/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV; Herbert Ponting kamu malı arşivi",
+      "notes": "Özgün Türkçe anlatım ve kamu malı Herbert Ponting arşivi; temiz merkez görüntü, 52 tarihî ara yazı kaldırıldı. Ses aynen korundu; tam A/V decode ve SHA doğrulandı.",
+      "publishedAt": "2026-12-31T00:11:26Z"
+    },
+    {
+      "id": "a685caca4d65f85fb1010b547ba3b872ab681f9b4ddc64be62de84dbd45805e2",
+      "sha256": "a685caca4d65f85fb1010b547ba3b872ab681f9b4ddc64be62de84dbd45805e2",
+      "title": "11.00 • Büyük Beyaz Sessizlik | Kuşların Dünyası",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 1195,
+      "bytes": 89509545,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/31c05777f9824639200f747d885c85a89fc3b61d/staging/antarctic-clean-20261231/part-03/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/31c05777f9824639200f747d885c85a89fc3b61d/staging/antarctic-clean-20261231/part-03/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV; Herbert Ponting kamu malı arşivi",
+      "notes": "Özgün Türkçe anlatım ve kamu malı Herbert Ponting arşivi; temiz merkez görüntü, 65 tarihî ara yazı kaldırıldı. Ses aynen korundu; tam A/V decode ve SHA doğrulandı.",
+      "publishedAt": "2026-12-31T00:11:26Z"
     }
   ],
   "retiredIds": [
@@ -1347,7 +1377,9 @@
     "934ae7abdcbc4c20ccc873aaac1a5558ef5c5ab2d21a156d37b3054c08130704",
     "5121bd1efb3395fdc5556dd3e690c84ed04ceaf47c5c3c249099c6ed0236d4aa",
     "620f5845d4de68554649525ae709960d38394061cc8321d8a3ac2912c5e1813d",
-    "c3394f129125fde8630312c5ccd94d94d080d332da20bf025c706dcbed6a483a"
+    "c3394f129125fde8630312c5ccd94d94d080d332da20bf025c706dcbed6a483a",
+    "0ae8f40e31b156b2bfdedf3f4d31f00d531aa6778d8fead73b126b49e38b6738",
+    "59b854a6d73e307e195bbb36b64c858c97e4cec545b09c30504eecd2db74b91f"
   ],
   "hiddenArchiveIds": [
     "608429586d95a4244f9d0eb2b10a9b1ebffbfdf460ea5083af411155f46e3635",

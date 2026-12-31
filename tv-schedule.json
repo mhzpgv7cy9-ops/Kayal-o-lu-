@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2026-12-31T03:04:31.164022+03:00",
+  "updatedAt": "2026-12-31T00:11:26Z",
   "days": [
     {
       "date": "2026-12-30",
@@ -29,8 +29,8 @@
           "programId": "2026-12-31-documentary",
           "items": [
             "676a7a2fce4625481713157cd681a2d146c49a05e67393d39513b59aa7587796",
-            "0ae8f40e31b156b2bfdedf3f4d31f00d531aa6778d8fead73b126b49e38b6738",
-            "59b854a6d73e307e195bbb36b64c858c97e4cec545b09c30504eecd2db74b91f"
+            "901245f7d69ce3f673be4228aeefc8966a6695b3b184bce4f3cd0ee4e27a5344",
+            "a685caca4d65f85fb1010b547ba3b872ab681f9b4ddc64be62de84dbd45805e2"
           ]
         },
         "noon": {
