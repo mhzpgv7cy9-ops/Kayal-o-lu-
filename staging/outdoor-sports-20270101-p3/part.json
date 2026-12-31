@@ -1,0 +1,443 @@
+{
+  "part": 3,
+  "title": "Doğada Spor | Nehirde Yolculuk ve Ekip Ritmi",
+  "duration": 600,
+  "creditSeconds": 6,
+  "output": "dogada-spor-p3.mp4",
+  "assets": [
+    {
+      "group": "raft",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd21.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=C5ECEC3C-155D-451F-674218D9A4B69BB7",
+      "title": "Raft on the edge of shadow",
+      "description": "B-roll Video. An oar powered boat goes downstream on the calm, reflective waters of the Colorado River in Grand Canyon. (24fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/dd86f471-593c-4092-95ba-9a5f774c2e84720p.mp4",
+      "vtt": null,
+      "id": "s011",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24/1",
+            "duration": "45.416667",
+            "nb_frames": "1090",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "45.364000",
+            "nb_frames": "2128",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "45.416667",
+          "size": "23367501"
+        }
+      },
+      "file": "s011.mp4",
+      "seconds": 43,
+      "start": 0.4,
+      "sourceDuration": 45.416667,
+      "sourceContainerSize": 23367501,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive"
+    },
+    {
+      "group": "raft",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd21.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=C68C0525-155D-451F-671A4179764186BD",
+      "title": "Blue Raft on Calm Water",
+      "description": "B-roll Video. A blue, oar powered raft heads downstream. (24fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/6ec335f2-ef33-4569-bb8a-6bf8991f5d61720p.mp4",
+      "vtt": null,
+      "id": "s012",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24/1",
+            "duration": "75.708333",
+            "nb_frames": "1817",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "75.678667",
+            "nb_frames": "3549",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "75.708333",
+          "size": "21997939"
+        }
+      },
+      "file": "s012.mp4",
+      "seconds": 73,
+      "start": 0.4,
+      "sourceDuration": 75.708333,
+      "sourceContainerSize": 21997939,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive"
+    },
+    {
+      "group": "raft",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd21.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=C7A73F1B-155D-451F-67B72C7772869BC8",
+      "title": "An orange raft, from behind",
+      "description": "B-roll Video. Great point of view, of a woman at the oars of her raft. (24fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/11c57720-7ad0-4602-9af6-a3a26c056faf720p.mp4",
+      "vtt": null,
+      "id": "s013",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "98.098000",
+            "nb_frames": "2352",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "98.078667",
+            "nb_frames": "4599",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "98.098000",
+          "size": "44847370"
+        }
+      },
+      "file": "s013.mp4",
+      "seconds": 96,
+      "start": 0.4,
+      "sourceDuration": 98.098,
+      "sourceContainerSize": 44847370,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive"
+    },
+    {
+      "group": "raft",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd22.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=CC07A7BF-155D-451F-6769C02266545302",
+      "title": "Flatwater Ride",
+      "description": "B-roll Video. A nice scenic shot from within the river channel as the boat moves downstream. (24fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/61007bae-49a4-4245-9f01-5a8f9faf446d720p.mp4",
+      "vtt": null,
+      "id": "s020",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24/1",
+            "duration": "84.458333",
+            "nb_frames": "2027",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "84.446667",
+            "nb_frames": "3960",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "84.458333",
+          "size": "36424634"
+        }
+      },
+      "file": "s020.mp4",
+      "seconds": 82,
+      "start": 0.4,
+      "sourceDuration": 84.458333,
+      "sourceContainerSize": 36424634,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive"
+    },
+    {
+      "group": "raft",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd22.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=CD3067C3-155D-451F-678C05749283A1CB",
+      "title": "The Pull into Redwall Cavern",
+      "description": "B-roll Video. A point of view shot as the boat pulls into Redwall Cavern, a popular stop on Colorado River trips. (24fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/6da56162-1457-42bd-8cfe-c6e2327b0718720p.mp4",
+      "vtt": null,
+      "id": "s021",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "94.844750",
+            "nb_frames": "2274",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "94.814667",
+            "nb_frames": "4446",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "94.844750",
+          "size": "13598756"
+        }
+      },
+      "file": "s021.mp4",
+      "seconds": 92,
+      "start": 0.4,
+      "sourceDuration": 94.84475,
+      "sourceContainerSize": 13598756,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive"
+    },
+    {
+      "group": "raft",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd19.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=FEB8EBB3-155D-451F-673A30951264A980",
+      "title": "Duckies Spinning - B-roll Video",
+      "description": "Close up of two Inflatable Kayaks (duckies) spinning around a big raft on the Colorado River. Clip finishes following a group of yellow rafts downstream. (1080p, 24fps)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/7ad46143-7f7e-4569-9bb7-acaeb315820a720p.mp4",
+      "vtt": null,
+      "id": "s036",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "104.270833",
+            "nb_frames": "2500",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "104.286667",
+            "nb_frames": "4890",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "104.286667",
+          "size": "43873832"
+        }
+      },
+      "file": "s036.mp4",
+      "seconds": 102,
+      "start": 0.4,
+      "sourceDuration": 104.286667,
+      "sourceContainerSize": 43873832,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive"
+    },
+    {
+      "group": "raft",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd19.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=05093918-155D-451F-67F3BD30EF722CDF",
+      "title": "Gray Color Raft, Dwarfed by the Landscape - B-roll Video",
+      "description": "This fantastic clip starts close in on a gray raft, then zooms out to show massive cliffs surrounding the river, then zooms back in again at the end. (1080p, 24fps)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/614b9c5f-34ef-4833-b479-306dda2a16eb720p.mp4",
+      "vtt": null,
+      "id": "s040",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "82.665917",
+            "nb_frames": "1982",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "82.697333",
+            "nb_frames": "3878",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "82.697333",
+          "size": "35761584"
+        }
+      },
+      "file": "s040.mp4",
+      "seconds": 80,
+      "start": 0.4,
+      "sourceDuration": 82.697333,
+      "sourceContainerSize": 35761584,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive"
+    },
+    {
+      "group": "river",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd08.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=8D5BAF53-155D-451F-67955B2BADCCC185",
+      "title": "Horizon to River and Raft",
+      "description": "B-roll Video. This clip's view starts at horizon level (above), then tilts downward to the Colorado River. Then, from above zooms in to a single raft, rowing. (24 fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/c9b8a356-c1b8-4df7-a004-b9c0dcf249d1720p.mp4",
+      "vtt": null,
+      "id": "s066",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "54.179125",
+            "nb_frames": "1299",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "54.153333",
+            "nb_frames": "2540",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "54.179125",
+          "size": "12957166"
+        }
+      },
+      "file": "s066.mp4",
+      "seconds": 26,
+      "start": 0.4,
+      "sourceDuration": 54.179125,
+      "sourceContainerSize": 12957166,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "p3s1",
+      "narration": "Bir nehirde ilerlemek, kara üzerindeki bir sporla aynı hareket düzenine sahip değildir. Suyun hareketi, teknenin biçimi, rüzgâr ve kişinin uyguladığı kuvvet birbirini etkiler. Bu bölümde Büyük Kanyon'dan alınmış gerçek arşiv görüntüleriyle kürek ve akarsu sporlarının temel kültürüne bakacağız. Sakin bir bölümde ilerleyen şişme tekne, suyun üzerinde hafifçe hareket ediyor. Kürekçinin görevi yalnızca tekneyi ileriye götürmek değildir. Gerekli olduğunda yönünü değiştirmek ve teknenin hareketini çevresindeki koşullara göre düzenlemek de önemlidir. Bu görüntüler bir yarış kaydı değil; nehir yolculuğundan alınmış gözlem sahneleridir. Ancak kürekle yapılan sporların temelinde gördüğümüz pek çok hareket burada da karşımıza çıkar."
+    },
+    {
+      "name": "p3s2",
+      "narration": "Bir kürek hareketi suya kuvvet uygulandığında teknenin suya göre hareket kazanmasına yardımcı olur. Kürekle suyu itmek, teknenin ilerlemesini veya dönmesini sağlayabilir. Küreğin suya giriş biçimi, teknenin yapısı ve akıntının yönü, bu etkileşimin nasıl gerçekleştiğini değiştirir. Bir kayıkta tek bir sporcunun kendi hareketlerini düzenlemesi gerekebilirken, birden fazla kişinin bulunduğu teknelerde hareketlerin uyumu öne çıkar. Birlikte ilerleyen sporcular, aynı anda veya belirlenen düzende hareket ederek ortak bir ritim oluştururlar. Burada gördüğümüz kürekli şişme tekne, suyun daha sakin bölümünden geçiyor. Önden veya arkadan alınan bu arşiv görüntüleri, kürekçinin beden hareketini ve teknenin yönünü gözlemlememize olanak tanıyor."
+    },
+    {
+      "name": "p3s3",
+      "narration": "Kürek sporlarında yalnızca kol kasları çalışmaz. Kullanılan tekne ve hareket biçimine bağlı olarak gövde, omuz çevresi ve bacaklar da dengeye ve kuvvet aktarımına katkıda bulunabilir. Farklı kürek sporlarında hareket tekniği aynı değildir. Bir yarış küreği ile akarsu kayağı veya şişme sal arasında önemli farklar bulunur. Burada gözlemlediğimiz hareketlerden yola çıkarak herhangi bir spor dalının tekniğini tamamen öğrenmek mümkün olmaz. Antrenman, uygun eğitim ve deneyim gerektirir. Ancak her kürek hareketinde gördüğümüz ortak bir özellik vardır. Suyun karşısında yapılan hareketin sonucu teknenin dengesine yansır. Kuvvet kadar hareketin kontrolü ve sürdürülebilirliği de değerlidir."
+    },
+    {
+      "name": "p3s4",
+      "narration": "Nehir üzerinde yol almak, çevreyi farklı bir göz hizasından görmeyi sağlar. Teknenin içinden çekilen görüntülerde kıyıdaki kayalar ve kanyonun biçimi, karadan bakıldığından daha başka bir görünüm kazanıyor. Suyun yüzeyindeki değişiklikler gözle görülür hale gelebilir. Bazı bölümlerde akıntı daha sakin görünür, bazı bölümlerde ise küçük dalgalar ve dönüşler meydana gelir. Bir nehrin sakin görünmesi her zaman tehlikesiz olduğu anlamına gelmez. Suyun koşulları değişebilir ve kıyıdan her ayrıntı görülmeyebilir. Nehir sporlarında bölgeye ilişkin güncel bilgi, yerel kurallar, uygun eğitim ve güvenlik ekipmanı önemlidir. Bu nedenle görüntüleri yalnızca bir gezi veya spor belgeseli olarak değerlendirmek gerekir."
+    },
+    {
+      "name": "p3s5",
+      "narration": "Büyük Kanyon'da suyla yapılan yolculukların önemli bir yönü de mola alanlarıdır. Tekneyle kıyıya yaklaşılması, insanların nehre başka bir açıdan bakmalarına imkân verebilir. Ekranda büyük bir kaya boşluğuna doğru ilerleyen teknenin görüntüsü var. Böyle yerler, suyun uzun yıllar boyunca kayanın biçimini değiştirmesiyle oluşan doğal çevrenin parçalarıdır. Nehir yolculuklarında mola vermek, hem sporcunun dinlenmesi hem de sonraki bölümün planlanması açısından değerlidir. Ancak her kıyıya çıkılabilmesi ya da her doğal boşluğa girilebilmesi mümkün değildir. Bulunulan alanın kuralları ve koşulları, yapılabilecek etkinlikleri belirler. Doğayı sporun bir parçası olarak görmek, aynı zamanda onu korumayı gerektirir."
+    },
+    {
+      "name": "p3s6",
+      "narration": "Bir nehir gezisi sırasında farklı tipte teknelerle karşılaşılabilir. Şişme sallarda birden çok kişi yer alabilir; bazı tekneler küreklerle yönlendirilirken bazıları motorla ilerler. Daha küçük ve çevik tekneler ise su sporcularına ayrı bir hareket deneyimi sağlar. Bu farklı araçların hiçbiri, her nehir koşulunda aynı biçimde davranmaz. Teknenin ağırlığı, biçimi ve içindeki kişilerin hareketleri su üzerindeki dengesini etkiler. Bir sporcunun kullandığı malzemenin özelliklerini bilmesi, antrenmanın önemli bir parçasıdır. Tekne tasarımı ve spor dalına özgü ekipmanlar, farklı amaçları karşılamak üzere gelişmiştir. Suyun üzerinde daha hızlı görünmek, her zaman daha iyi kontrol anlamına gelmez."
+    },
+    {
+      "name": "p3s7",
+      "narration": "Ekranda şişme küçük kayıkların büyük bir salın çevresinde hareket ettiğini görüyoruz. Farklı araçların yan yana bulunduğu bu görüntüler, nehirde hareketin ne kadar çeşitli olabileceğini gösteriyor. Bir araç tek bir sporcunun ritmiyle ilerlerken, başka bir araç üzerinde bir grup birlikte çalışabilir. Takım sporlarında olduğu gibi, ortak hareket için iletişimin anlaşılır olması gerekir. İnsanların içinde bulundukları teknenin dengesini bozabilecek ani hareketlere karşı dikkatli olması önem taşır. Bu belgeselde belirli bir manevra öğretmiyoruz. Kürekle yapılan farklı sporların hepsinde ortak olan bir düşünceyi vurguluyoruz. İnsan, kullandığı araç ve çevresindeki su arasında sürekli bir etkileşim vardır."
+    },
+    {
+      "name": "p3s8",
+      "narration": "Takımın birlikte hareket etmesi, yalnızca yarışta kazanmayı sağlayan bir özellik değildir. Uzun süren bir nehir yolculuğunda insanların birbirlerinin ihtiyaçlarını fark etmesi de önemlidir. Bir sporcunun dinlenmeye ihtiyacı olabilir, başka biri çevredeki koşulları daha iyi görebilir. Grup içerisinde bilgi paylaşımı ve karşılıklı saygı, spor deneyiminin önemli bir parçasıdır. Takım çalışması çoğu zaman gözle görülür bir hareketten çok, kişilerin birbirlerini doğru anlamasıyla başlar. Bu nedenle bir teknenin üzerinde çalışan insanların ritmi bize sadece fiziksel çabayı değil, ortak sorumluluğu da hatırlatır. Doğa sporlarında insanın hedefi, çevresindeki diğer insanlarla birlikte etkinliği güvenli biçimde sürdürebilmesidir."
+    },
+    {
+      "name": "p3s9",
+      "narration": "Nehir manzarasının geniş açıdan çekilen görüntüleri, küçük bir tekneyi doğanın büyük yapısı içerisinde görmemizi sağlıyor. Büyük Kanyon'un derinliklerinde suyun çizdiği yol, insanın kendi hareketini değerlendirebileceği bir ölçek sunar. Bir teknenin üzerindeki insan, ne kadar deneyimli olursa olsun suyun tüm hareketini kontrol edemez. Bu düşünce, doğa sporlarının en önemli derslerinden birini barındırır. Kişisel beceri ile çevreye saygı birlikte gelişmelidir. Sporun keyfi, yalnızca hareketin hızında değil, çevrenin anlaşılmasında da bulunabilir. Kanyon görüntülerinin tarihi arşivlerden geldiğini ve günümüze ait canlı bir su koşulu bildirimi içermediğini hatırlatalım."
+    },
+    {
+      "name": "p3s10",
+      "narration": "Bu bölümde kürekle ilerlemenin, tekneyle hareketin ve nehir yolculuğundaki grup uyumunun farklı yönlerine baktık. Düz su üzerinde yapılan sporlarla akarsu sporları arasında ciddi farklar bulunabilir. Her spor dalında doğru eğitim, uygun ekipman ve koşulları değerlendirme becerisi önemlidir. Suyun bedene hissettirdiği hareket, birçok sporcu için kendine özgü bir deneyim oluşturur. Fakat doğal ortamın koşulları değişken olduğu için güvenli bir spor deneyimi, dikkatli hazırlıkla başlar. İzlediğimiz bütün görüntüler Büyük Kanyon Milli Parkı'nın kamu malı arşiv kayıtlarından seçildi. Bir sonraki bölümde nehrin daha hareketli kısımlarına geçerek rafting sporunda akıntı ve tekne arasındaki etkileşimi inceleyeceğiz."
+    }
+  ],
+  "facts": [
+    "https://home.nps.gov/grca/planyourvisit/overview-lees-ferry-diamond-ck.htm",
+    "https://www.nps.gov/grca/planyourvisit/whitewater-rafting.htm?=___psv__p_41442058__t_w_",
+    "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd19.htm",
+    "https://www.nps.gov/articles/leave-no-trace-seven-principles.htm"
+  ],
+  "rightsURL": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd_index.htm",
+  "creditText": "Arşiv görüntüleri: U.S. National Park Service\nGrand Canyon National Park B-Roll • Kamu malı\nKaynak: nps.gov/grca • Özgün Türkçe anlatım\nMilli Parklar Kurumunun onayı veya sponsorluğu ima edilmez."
+}
