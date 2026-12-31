@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T02:08:17Z",
+  "updatedAt": "2026-12-31T02:09:38Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -1624,6 +1624,21 @@
       "creator": "Kayalıoğluspor TV; Norveç Millî Kütüphanesi tarihî film arşivi",
       "notes": "Temiz tam ekran sürümü; özgün anlatım ve ses paketleri korunmuştur. Dekoratif yazılar ve ara başlıklar kaldırılmış; gerekli lisans atıfları ayrı kapanışta korunmuştur. Tam çözümleme, uzak SHA ve boyut doğrulandı.",
       "publishedAt": "2026-12-31T02:08:17Z"
+    },
+    {
+      "id": "f58483959a31475b75730f2cfaf6fc56e90389dea2ff7b2e914ca4c7daeeb947",
+      "sha256": "f58483959a31475b75730f2cfaf6fc56e90389dea2ff7b2e914ca4c7daeeb947",
+      "title": "08.00 • Günaydın Özmacırlar | Olimpik ve paralimpik spor dosyası",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 720,
+      "bytes": 34163882,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/25a147f12265fac159b0129128add10ff5ea4bb5/staging/morning-olympic-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/25a147f12265fac159b0129128add10ff5ea4bb5/staging/morning-olympic-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV • Selin Kaya / Ozan Ege (yapay zekâ)",
+      "notes": "2026 yıl sonu seçili olimpik ve paralimpik spor sonuçları, 32 özgün karşılıklı konuşma ve 25 doğrulanmış veri grafiği; güncel canlı olay değil, yıllık değerlendirme. Tam A/V ve SHA doğrulandı.",
+      "publishedAt": "2026-12-31T02:09:38Z"
     }
   ],
   "retiredIds": [
