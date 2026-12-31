@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T15:08:14Z",
+  "updatedAt": "2026-12-31T15:20:58Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2726,6 +2726,36 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "38.000s, özgün aynı Münevver anlatımı, 18.03 TSİ Saudi skor & kayak gelişmesi ara sonuç olarak etiketli; hakları doğrulanmış gerçek görsel, müzik yok. Bağımsız tam A/V decode SHA, −17.0 LUFS/−5.2dBTP.",
       "publishedAt": "2026-12-31T15:08:14Z"
+    },
+    {
+      "id": "c9cb5cea5bd274685e1e0ffd5b9e4a6fe6f05746b46296a7cccf8eb4e0ad0c02",
+      "sha256": "c9cb5cea5bd274685e1e0ffd5b9e4a6fe6f05746b46296a7cccf8eb4e0ad0c02",
+      "title": "Yerkürenin Ateşi | Kīlauea: Oluşum ve Gözlem",
+      "type": "documentary",
+      "date": "2027-01-01",
+      "durationSeconds": 360,
+      "bytes": 31532961,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9b07dcc69993b14b529cebbb26cab8cfafb6d22b/staging/volcano-clean-20270101/p1/yer-kurenin-atesi-p1-clean.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9b07dcc69993b14b529cebbb26cab8cfafb6d22b/staging/volcano-clean-20270101/p1/rights.json",
+      "license": "Public Domain",
+      "creator": "USGS Hawaiian Volcano Observatory / Kayalıoğluspor TV",
+      "notes": "Genuine USGS public-domain video-only original clips and same-event PD stills (source title cards removed), original Turkish narration, no music, independent SHA/full A/V decode and visual QA.",
+      "publishedAt": "2026-12-31T15:20:58Z"
+    },
+    {
+      "id": "58744a3a2e21344f7c29348dce5d9817d8695692dc81692447cfc9805d84474f",
+      "sha256": "58744a3a2e21344f7c29348dce5d9817d8695692dc81692447cfc9805d84474f",
+      "title": "Yerkürenin Ateşi | Kīlauea: Değişen Krater",
+      "type": "documentary",
+      "date": "2027-01-01",
+      "durationSeconds": 540,
+      "bytes": 45534218,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9b07dcc69993b14b529cebbb26cab8cfafb6d22b/staging/volcano-clean-20270101/p2/yer-kurenin-atesi-p2-clean.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9b07dcc69993b14b529cebbb26cab8cfafb6d22b/staging/volcano-clean-20270101/p2/rights.json",
+      "license": "Public Domain",
+      "creator": "USGS Hawaiian Volcano Observatory / Kayalıoğluspor TV",
+      "notes": "Genuine USGS public-domain video-only original clips and same-event PD stills (source title cards removed), original Turkish narration, no music, independent SHA/full A/V decode and visual QA.",
+      "publishedAt": "2026-12-31T15:20:58Z"
     }
   ],
   "retiredIds": [
