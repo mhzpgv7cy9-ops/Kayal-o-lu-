@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T01:02:45Z",
+  "updatedAt": "2026-12-31T01:35:35Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -1392,6 +1392,21 @@
       "creator": "Kayalıoğluspor TV; Norveç Millî Kütüphanesi tarihî film arşivi",
       "notes": "Temiz tam ekran sürümü; özgün anlatım ve ses paketleri korunmuştur. Görüntüde dekoratif yazılar ve ara başlıklar kaldırılmıştır; gerekli lisans atıfları korunur. Bağımsız tam çözümleme, uzak SHA ve boyut doğrulaması yapılmıştır.",
       "publishedAt": "2026-12-31T01:02:45Z"
+    },
+    {
+      "id": "2212d5ae75ecc7a8791e5e1010ecc70a3eb74888af9f502df1162f16469a784a",
+      "sha256": "2212d5ae75ecc7a8791e5e1010ecc70a3eb74888af9f502df1162f16469a784a",
+      "title": "08.00 • Günaydın Özmacırlar | Kayalıoğluspor yıl sonu dosyası",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 405,
+      "bytes": 24563397,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/5993e364f346c2df9b8c92ab1e8cbf3ad24191c4/staging/morning-local-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/5993e364f346c2df9b8c92ab1e8cbf3ad24191c4/staging/morning-local-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV • Selin Kaya / Ozan Ege (yapay zekâ)",
+      "notes": "31 Aralık sabahı için tarihli ve doğrulanmış yerel sezon değerlendirmesi. 16 özgün karşılıklı konuşma, kulüp arşiv fotoğrafı ve özgün grafikler. Tam A/V çözümleme, uzak SHA ve ses seviyesi kontrolü doğrulandı.",
+      "publishedAt": "2026-12-31T01:35:35Z"
     }
   ],
   "retiredIds": [
