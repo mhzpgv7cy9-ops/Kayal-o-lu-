@@ -1,0 +1,22 @@
+{
+  "title": "Stadyum: Bir Mekânın Öyküsü",
+  "chapter": 3,
+  "durationSeconds": 597.5,
+  "targetSeconds": 597.5,
+  "frames": 17925,
+  "bytes": 52409846,
+  "sha256": "be06e10384db46d2c77749fbd4941ec059b495ad3a2a86c550b595b4f80b76ee",
+  "format": "1280x720 H264 30fps AAC48k stereo",
+  "integratedLufs": -15.6,
+  "truePeakDbfs": -2.2,
+  "fullDecodePassed": true,
+  "distinctLicensedAssets": 12,
+  "distinctPhotos": 12,
+  "videoSeconds": 0.0,
+  "noMusic": true,
+  "sourceAudioUsed": false,
+  "speechPitchPreservingTempo": 0.9077131083601832,
+  "words": 1149,
+  "scenes": 13,
+  "noFiller": true
+}
