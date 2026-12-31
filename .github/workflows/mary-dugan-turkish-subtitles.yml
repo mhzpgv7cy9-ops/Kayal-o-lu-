@@ -63,7 +63,10 @@ jobs:
           for item in items:
               p=src/item['file']; assert hashlib.sha256(p.read_bytes()).hexdigest()==item['sha256']
               print('Recognizing',p,flush=True)
-              segments,info=whisper.transcribe(str(p),language='en',beam_size=5,vad_filter=True,vad_parameters={'min_silence_duration_ms':400},condition_on_previous_text=False,temperature=0.0)
+              pcm=subprocess.check_output(['ffmpeg','-v','error','-i',str(p),'-map','0:a:0','-ac','1','-ar','16000','-f','f32le','pipe:1'])
+              audio=__import__('numpy').frombuffer(pcm,dtype='<f4').copy()
+              assert len(audio)>16000
+              segments,info=whisper.transcribe(audio,language='en',beam_size=5,vad_filter=True,vad_parameters={'min_silence_duration_ms':400},condition_on_previous_text=False,temperature=0.0)
               cues=[]
               for z in segments:
                   text=' '.join(z.text.strip().split())
