@@ -1,0 +1,168 @@
+{
+  "programme": "İspanya | La Liga",
+  "date": "2026-12-31",
+  "targetSeconds": 315,
+  "originalScriptWords": 678,
+  "sources": [
+    {
+      "url": "https://www.laliga.com/en-GB/laliga-easports/standing",
+      "use": "Factual official football results, standings, fixtures, independent Turkish explanation."
+    },
+    {
+      "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17",
+      "use": "Factual official football results, standings, fixtures, independent Turkish explanation."
+    },
+    {
+      "url": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-18",
+      "use": "Factual official football results, standings, fixtures, independent Turkish explanation."
+    },
+    {
+      "url": "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27",
+      "use": "Factual official football results, standings, fixtures, independent Turkish explanation."
+    }
+  ],
+  "audio": "EMA Lightning Apache-2.0, Rhubarb MIT. No external music. AI voices, fictional presenter identities.",
+  "visuals": "Original fictional presenter rig reused from the user’s approved sports desk; original data cards and schematic pitch graphics. No third-party photos, video, logos or match footage. Club TV logo is user-authorized.",
+  "assets": {
+    "europe-2-1": {
+      "path": "media/europe-2-1.jpg",
+      "label": "Özgün veri grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün üretim",
+      "note": "Resmî lig verileri • 31 Aralık 2026 kontrolü | Şemalar kurgusal eğitim örneği.",
+      "sha256": "175b680c67dbe137bfc4e08948f6c7ae9eaa7b0c13bca8c47121d7c20a022090",
+      "sources": [
+        "https://www.laliga.com/en-GB/laliga-easports/standing",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-18",
+        "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+      ]
+    },
+    "europe-2-2": {
+      "path": "media/europe-2-2.jpg",
+      "label": "Özgün veri grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün üretim",
+      "note": "Resmî lig verileri • 31 Aralık 2026 kontrolü | Şemalar kurgusal eğitim örneği.",
+      "sha256": "1088d44285ceda69a8a820dcb0426fd7efbd90b4db33f9570180f1b5a83e72ae",
+      "sources": [
+        "https://www.laliga.com/en-GB/laliga-easports/standing",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-18",
+        "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+      ]
+    },
+    "europe-2-3": {
+      "path": "media/europe-2-3.jpg",
+      "label": "Özgün veri grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün üretim",
+      "note": "Resmî lig verileri • 31 Aralık 2026 kontrolü | Şemalar kurgusal eğitim örneği.",
+      "sha256": "57305c8f105a6ca458bd7683015cd44fc7e4332bc96bf1b442617c22ecc4010c",
+      "sources": [
+        "https://www.laliga.com/en-GB/laliga-easports/standing",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-18",
+        "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+      ]
+    },
+    "europe-2-4": {
+      "path": "media/europe-2-4.jpg",
+      "label": "Özgün veri grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün üretim",
+      "note": "Resmî lig verileri • 31 Aralık 2026 kontrolü | Şemalar kurgusal eğitim örneği.",
+      "sha256": "1db871a975dc581429df83f917af757f3e3d05db41755c562fa2752b22220909",
+      "sources": [
+        "https://www.laliga.com/en-GB/laliga-easports/standing",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-18",
+        "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+      ]
+    },
+    "europe-2-5": {
+      "path": "media/europe-2-5.jpg",
+      "label": "Özgün veri grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün üretim",
+      "note": "Resmî lig verileri • 31 Aralık 2026 kontrolü | Şemalar kurgusal eğitim örneği.",
+      "sha256": "7e91dbe80cb24f8aef388abefd2cfad5a12ad1ba7478542f09def6bc0f597aac",
+      "sources": [
+        "https://www.laliga.com/en-GB/laliga-easports/standing",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-18",
+        "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+      ]
+    },
+    "europe-2-6": {
+      "path": "media/europe-2-6.jpg",
+      "label": "Özgün veri grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün üretim",
+      "note": "Resmî lig verileri • 31 Aralık 2026 kontrolü | Şemalar kurgusal eğitim örneği.",
+      "sha256": "4e5521c2237990efa279c776b1030c5dc51ab6191e182fb3f12ad8a4338f1141",
+      "sources": [
+        "https://www.laliga.com/en-GB/laliga-easports/standing",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-18",
+        "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+      ]
+    },
+    "europe-2-7": {
+      "path": "media/europe-2-7.jpg",
+      "label": "Özgün veri grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün üretim",
+      "note": "Resmî lig verileri • 31 Aralık 2026 kontrolü | Şemalar kurgusal eğitim örneği.",
+      "sha256": "a13cc1bb7b1a3b603dc97d04329e0615d505bccad6d68fcac2b64c10c7e1a0e1",
+      "sources": [
+        "https://www.laliga.com/en-GB/laliga-easports/standing",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-18",
+        "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+      ]
+    },
+    "europe-2-8": {
+      "path": "media/europe-2-8.jpg",
+      "label": "Özgün veri grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün üretim",
+      "note": "Resmî lig verileri • 31 Aralık 2026 kontrolü | Şemalar kurgusal eğitim örneği.",
+      "sha256": "46b8842ad4a45174a40b26610a21b7d74db304da69f019d42c687890ffdef8e5",
+      "sources": [
+        "https://www.laliga.com/en-GB/laliga-easports/standing",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-18",
+        "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+      ]
+    },
+    "europe-2-9": {
+      "path": "media/europe-2-9.jpg",
+      "label": "Özgün veri grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün üretim",
+      "note": "Resmî lig verileri • 31 Aralık 2026 kontrolü | Şemalar kurgusal eğitim örneği.",
+      "sha256": "d732155142c6f3a35ff897c181a52fc7457d116bbdaf8d94e9fd8596a8394b91",
+      "sources": [
+        "https://www.laliga.com/en-GB/laliga-easports/standing",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-18",
+        "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+      ]
+    },
+    "europe-2-10": {
+      "path": "media/europe-2-10.jpg",
+      "label": "Özgün veri grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün üretim",
+      "note": "Resmî lig verileri • 31 Aralık 2026 kontrolü | Şemalar kurgusal eğitim örneği.",
+      "sha256": "947a1782830e18f906c5e19e562aca14206be72020fae9bde3d38d9d0e47a2fd",
+      "sources": [
+        "https://www.laliga.com/en-GB/laliga-easports/standing",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-18",
+        "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+      ]
+    }
+  }
+}

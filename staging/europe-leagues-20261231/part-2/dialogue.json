@@ -1,0 +1,64 @@
+{
+  "headlines": [
+    {
+      "name": "01-f",
+      "display": "İSPANYA TABLOSU",
+      "narration": "İspanya La Liga'da yılın son puan tablosu Barcelona'nın üstünlüğünü gösteriyor. Ligin resmî sıralamasında Barcelona on sekiz maçta elli bir puan, Real Madrid aynı sayıda maçta kırk üç puan, Atletico Madrid ise otuz sekiz puanla yer alıyor. İlk üç takımın maç sayıları eşit olduğu için bu farkı doğrudan okuyabiliyoruz. Barcelona'nın Real Madrid önündeki avantajı sekiz puan. Bu, üç galibiyet değerine yaklaşan bir fark, fakat uzun sezonun sonucunu henüz belirlemiyor.",
+      "media": "europe-2-1"
+    },
+    {
+      "name": "02-m",
+      "display": "GOL ÜRETIMI",
+      "narration": "Barcelona'nın istatistiğinde asıl dikkat çeken sayı, attığı yetmiş bir gol. Aynı dönemde on sekiz gol yemiş, averajı artı elli üç. Real Madrid kırk yedi gol atarken on dört gol yemiş; Atletico ise otuz dokuz gol atıp yirmi iki gol yemiş. Bu üç takımın skor üretim biçimlerini yalnızca bu verilerle kesinleştiremeyiz. Ancak averaj farkı, hem hücum başarısının hem de savunma sürekliliğinin lig tablosundaki birleşik etkisini göstermesi açısından önemli bir ölçü.",
+      "media": "europe-2-2"
+    },
+    {
+      "name": "03-f",
+      "display": "ON YEDINCI HAFTA",
+      "narration": "İspanya'da yılın son lig haftasında Barcelona, Real Sociedad'ı üç sıfır mağlup etti. Real Madrid, Deportivo deplasmanında aynı skorla kazandı. Atletico Madrid ise Celta'yı iki sıfır yendi. Üç zirve takımı da o hafta kalesini gole kapatırken, yarışın üstünde ciddi bir değişiklik yaşanmadı. Burada dikkat edilecek ayrıntı, liderle takipçilerin aynı hafta galip geldiğinde tablodaki puan mesafesinin değişmemesi. Bu yüzden geriden gelen takım, kendi galibiyetlerinin yanında rakibinin puan kaybına da ihtiyaç duyuyor.",
+      "media": "europe-2-3"
+    },
+    {
+      "name": "04-m",
+      "display": "AVRUPA BILETI YARIŞI",
+      "narration": "İlk üç sıranın arkasında Real Betis otuz bir puanla dördüncü, Sevilla yirmi dokuz puanla beşinci, Athletic Club yirmi yedi puanla altıncı. Villarreal de yirmi yedi puanda. Bu takımlar on yedi karşılaşma oynadı. Maç sayıları farklı olan takımları değerlendirirken yalnızca toplam puanı yan yana koymak yeterli olmayabilir. Eksik maçın hangi takıma karşı oynanacağı ve iç saha avantajı gibi unsurlar önemlidir. Eksik maçı kazanılmış kabul etmek de doğru olmaz.",
+      "media": "europe-2-4"
+    },
+    {
+      "name": "05-f",
+      "display": "HAFTANIN DIĞER MAÇLARI",
+      "narration": "Sevilla, Racing Club karşısında dört sıfır kazandı. Valencia, Espanyol'a evinde iki sıfır kaybetti. Villarreal deplasmanda Osasuna'yı üç bir yenerken Athletic Club haftanın kapanışında Real Betis'i iki bir mağlup etti. Bu karşılaşmaların özellikle Avrupa kupalarına katılım hedefi olan ekipler için ayrı ağırlığı var. İki takımın doğrudan karşılaşması, puan tablosunda bazen iki farklı maç etkisi yaratır. Kazanan üç puan alırken rakibi aynı haftada puan ekleyememiş olur.",
+      "media": "europe-2-5"
+    },
+    {
+      "name": "06-m",
+      "display": "ALT SIRA",
+      "narration": "Resmî lig tablosunda Levante on üç, Elche on iki, Malaga beş puanda. Üç takımın da oynadığı maç sayısı on yedi. Alt sırada puan toplamak, yalnızca lider takımlardan sürpriz sonuç almakla sınırlı değildir. Benzer puanlardaki rakiplerle karşılaşmalarda alınan galibiyet doğrudan sıralamayı etkileyebilir. Bunun için takımların bir aylık programına bakmak daha anlamlıdır. Bu gece hiçbir takımın ligden düşeceğini ilan etmiyoruz; yalnızca mevcut puan konumunu anlatıyoruz.",
+      "media": "europe-2-6"
+    },
+    {
+      "name": "07-f",
+      "display": "YENI YIL FIKSTÜRÜ",
+      "narration": "La Liga, iki ile dört Ocak arasında on sekizinci hafta karşılaşmalarını planladı. Cumartesi günü Rayo Vallecano ile Atletico Madrid karşılaşacak. Aynı akşam Barcelona, Espanyol deplasmanına gidecek. Pazar günü Real Madrid, Getafe'yi ağırlayacak. Yerel rakiplerle oynanan maçlar taraftarların gözünde farklı bir anlam taşır, ancak bu akşamki değerlendirmemizde derbiler için özel bir skor beklentisi oluşturmayacağız. Sonuçlar belli olduğunda resmî verilerle yeni tabloyu değerlendirmek en güvenilir yol.",
+      "media": "europe-2-7"
+    },
+    {
+      "name": "08-m",
+      "display": "KANAT VE MERKEZ",
+      "narration": "İspanya maçlarını izlerken dikkat edebileceğimiz genel bir oyun prensibi, kanattan gelişen hücumun merkezdeki oyuncularla bağlantısı. Hücum eden oyuncu çizgide kaldığında rakip savunma genişleyebilir. İç koridordan koşu yapan oyuncu ise açılan alanı değerlendirebilir. Çizgide top sürmek tek başına tehlike yaratmak zorunda değildir; pasın zamanlaması ve ceza sahasına giriş yapan oyuncular belirleyicidir. Ekrandaki saha şeması bu prensibi anlatan kurgusal bir eğitim örneğidir, gerçek bir maç pozisyonu değildir.",
+      "media": "europe-2-8"
+    },
+    {
+      "name": "09-f",
+      "display": "SAYILARIN ORANI",
+      "narration": "Barcelona'nın yetmiş bir golünü oynadığı on sekiz maça böldüğümüzde maç başına yaklaşık dört gol görüyoruz. Real Madrid'in kırk yedi golü ise maç başına yaklaşık iki buçuk gole karşılık geliyor. Bu basit hesap sezonda ortaya çıkan gol üretimini karşılaştırmaya yardım ediyor. Ancak ortalama bir takımın her maçta aynı sayıda gol attığını göstermez. Örneğin çok farklı kazanılan tek bir maç, ortalamayı yükseltebilir. Bu yüzden maç başına verileri düzenli aralıklarla ve birden fazla ölçüyle birlikte okumak gerekir. Ekrandaki oranlar bugünkü resmî tablodan hesaplanan yuvarlatılmış değerlerdir.",
+      "media": "europe-2-9"
+    },
+    {
+      "name": "10-m",
+      "display": "İSPANYA KAPANIŞ",
+      "narration": "İspanya'dan cebimize koyacağımız bilgi, Barcelona'nın puan farkıyla birlikte çok yüksek gol üretimi. Real Madrid ve Atletico Madrid takipte, Betis ile Sevilla'nın arkasında Athletic ve Villarreal yakın puanlarda. Önemli olan bu sayılara bakarken tarihini unutmamak. Ekrandaki tablo, yıl sonuna ait resmî bir kayıt. Yeni yılın ilk maçlarıyla değişebilir. Bir sonraki durağımız Almanya. Orada liderlik farkı çok daha küçük ve ligin ilk dört takımı birkaç puan içine sığmış durumda.",
+      "media": "europe-2-10"
+    }
+  ]
+}
