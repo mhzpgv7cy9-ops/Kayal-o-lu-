@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T14:33:29Z",
+  "checkedAt": "2026-12-31T15:06:43Z",
   "headlines": [
     {
       "source": "Karabulutspor / Akhisar Haber / beIN SPORTS",
@@ -13,18 +13,26 @@
     {
       "source": "ESPN • maç içi skor",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231",
-      "publishedAt": "2026-12-31T17:32:00+03:00",
+      "publishedAt": "2026-12-31T18:05:00+03:00",
       "category": "SUUDİ • MAÇ İÇİ",
-      "title": "Al Ettifaq 2-0 Al Fayha (63. dakika)",
-      "body": "17.32 TSİ'de Suudi Ligi maçı devam ediyordu. Jordan Larsson 3., Moussa Dembélé 56. dakikada gol attı. Maç sonucu değil."
+      "title": "Al Ettifaq 2-1 Al Fayha (90+6. dakika)",
+      "body": "18.05 TSİ kontrolünde maç devam ediyordu. Jordan Larsson 3., Moussa Dembélé 56.; Al Fayha'dan Fashion Sakala 90+1. dakikada gol attı."
     },
     {
-      "source": "FIS • 1. tur raporu",
-      "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/12055681-fcc7-45a7-8af5-debaac4dca30.pdf",
-      "publishedAt": "2026-12-31T17:04:00+03:00",
+      "source": "Skispringen • yarış canlı anlatımı",
+      "url": "https://www.skispringen.com/live-vierschanzentournee-in-garmisch-partenkirchen-langer-skisprung-tag-mit-maenner-und-frauen/",
+      "publishedAt": "2026-12-31T17:35:00+03:00",
       "category": "KAYAKLA ATLAMA",
-      "title": "Garmisch: Nika Prevc ilk turu lider bitirdi",
-      "body": "Kadınlar büyük tepe ana yarışının ilk turunda Prevc 140,5; Anna Odine Strøm 136,2; Joséphine Pagnier 136,0 puan aldı. Final ayrı tur."
+      "title": "Garmisch'te Nika Vodan 142 metreye ulaştı",
+      "body": "17.35 TSİ'de kadınlar final turunda Sloven sporcu 142 metreye ulaştı; o anda yeni tepe rekoru olarak kaydedildi. Kesin yarış sonucu henüz doğrulanmadı."
+    },
+    {
+      "source": "TVF • güncel puan tablosu",
+      "url": "https://tvf.org.tr/lig/sultanlar-ligi?sekme=puan-durumu",
+      "publishedAt": "2026-12-31T16:00:00+03:00",
+      "category": "MANİSA • VOLEYBOL",
+      "title": "Sultanlar Ligi'nde yeni yılın ilk haftası",
+      "body": "TVF tablosunda Manisa BBSK 12 maçta 5 puanla 14.; Fenerbahçe 38 puanla lider. Manisa, 2 Ocak 13.00'te Aksaray'da Kuzeyboru ile karşılaşacak."
     },
     {
       "source": "AA / İstanbul Başakşehir",
@@ -177,14 +185,6 @@
       "category": "MANİSA • ALTYAPI",
       "title": "2 Ocak Kovalık'ta U16 ve U17 Gelişim Ligleri",
       "body": "Akhisar Belediyespor–Uşakspor AŞ, U16'da 11.00, U17'de 13.00. 3 Ocak saat 14.30 Soma Zafer Spor–Telsiz Spor, Kadınlar 1. Lig maçı Soma Atatürk'te."
-    },
-    {
-      "source": "ESPN / Reuters",
-      "url": "https://www.reuters.com/sports/basketball/jalen-duren-pistons-hand-pelicans-9th-straight-loss--flm-2026-12-31/",
-      "publishedAt": "2026-12-31T02:54:10Z",
-      "category": "NBA • MAÇ SONU",
-      "title": "Detroit Pistons 115-97 New Orleans Pelicans",
-      "body": "Detroit üçüncü galibiyetini üst üste aldı. Isaiah Joe 20 sayı, Jalen Duren 12 sayı ve 11 ribaund üretti. New Orleans üst üste 9. yenilgisini aldı."
     }
   ]
 }
