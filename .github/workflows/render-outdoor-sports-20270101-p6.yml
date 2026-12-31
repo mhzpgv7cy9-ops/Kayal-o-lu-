@@ -1,0 +1,50 @@
+name: Dogada spor NPS raw footage part 6 (isolated)
+on:
+  push:
+    branches: ['staging/outdoor-sports-20270101-p6']
+    paths: ['.github/workflows/render-outdoor-sports-20270101-p6.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    if: github.ref == 'refs/heads/staging/outdoor-sports-20270101-p6'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/outdoor-sports-20270101-p6
+          fetch-depth: 1
+          sparse-checkout: |
+            staging/apollo11-20261231
+            staging/outdoor-sports-20270101-p6
+      - name: Verified public-domain NPS video-only archival footage with Turkish narrative
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$GITHUB_WORKSPACE/staging/outdoor-sports-20270101-p6"
+          work="$RUNNER_TEMP/outdoor-p6"
+          mkdir -p "$work"
+          cp "$root/render.py" "$root/part.json" "$work/"
+          cd "$work"
+          echo '68b5c25061757d8222dd249bcdf76a1aed5acd9a7c98ce2135ee101267d0c3c7  render.py' | sha256sum -c -
+          echo 'bb40ed42e8e8d25e6c1af3f8c769b9d1fab0ab655e9619936887355bf6388920  part.json' | sha256sum -c -
+          base64 -d "$GITHUB_WORKSPACE/staging/apollo11-20261231/input.b64" > voice-pack.zip
+          echo 'e4c8d49a3644b322cd0c5905d18af1d75f16369e20b32e760164106853f81e1b  voice-pack.zip' | sha256sum -c -
+          unzip -q voice-pack.zip 'ema/*'
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then sudo apt-get update -qq; sudo apt-get install -y ffmpeg fonts-dejavu-core; fi
+          python3 render.py --prepare &
+          download_pid=$!
+          bash ema/restore.sh
+          wait "$download_pid"
+          EMA_THREADS=3 ema/venv/bin/python ema/render.py --feed script.json --out voices --speed .94 --seed 146 > narration-qa.jsonl
+          python3 render.py
+          (cd out; sha256sum -c manifest.sha256)
+          cp out/* narration-qa.jsonl "$root/"
+          (cd "$root";sha256sum -c manifest.sha256)
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add 'staging/outdoor-sports-20270101-p6'
+          git commit -m "Verified NPS outdoor sports documentary part 6"
+          git push origin HEAD:refs/heads/staging/outdoor-sports-20270101-p6
