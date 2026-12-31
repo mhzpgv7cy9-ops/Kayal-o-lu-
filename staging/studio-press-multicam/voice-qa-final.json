@@ -1,0 +1,59 @@
+{
+  "sha256": "57250365e6f0ba87a7c2aa3391ac7b4806e7dde87d38fa6250c8a7f8aa6aaa47",
+  "bytes": 2928720,
+  "duration": 17.6,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "30/1",
+      "nb_frames": "528",
+      "channels": null,
+      "sample_rate": null
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "width": null,
+      "height": null,
+      "r_frame_rate": "0/0",
+      "nb_frames": "825",
+      "channels": 2,
+      "sample_rate": "48000"
+    }
+  ],
+  "full_av_decode": "pass",
+  "visual_QA": "18 representative frames; correct active speaker, wide / individual / angled split; identities preserved; approximate amplitude lip motion",
+  "speech_check": [
+    {
+      "file": "turn-00.wav",
+      "transcript": "Kerem, bir maçın hikayesini yalnızca skordan okuyabilir miyiz?"
+    },
+    {
+      "file": "turn-01.wav",
+      "transcript": "Bence hayır, bazen skoru değiştiren şey, topsuz oyunda yapılan küçük bir koşu."
+    },
+    {
+      "file": "turn-02.wav",
+      "transcript": "Barcelona'yı konuşurken önce oyuna bakalım, gerisini sonra konuşuruz."
+    },
+    {
+      "file": "turn-03.wav",
+      "transcript": "Anlaştık gazeteyi açıyorum, çayımız soğumadan başlıyoruz."
+    }
+  ],
+  "speech_QA": "Four turns confirmed by offline Whisper multilingual base. Orthographic spellings hikaye vs hikâye and Barcelona vs Barselona and punctuation immaterial; no omitted or altered words. Subjective human listening not available to renderer.",
+  "loudness_LUFS": -16.3,
+  "true_peak_dBTP": -2.0,
+  "source_audio_packet_sha256": "303af1536333726179a41d09cf3267e44aa91562de390f9c5078671f3db74866",
+  "output_audio_packet_sha256": "303af1536333726179a41d09cf3267e44aa91562de390f9c5078671f3db74866",
+  "voices": {
+    "Derya": "female-02",
+    "Kerem": "male-03"
+  },
+  "engine": "Yazgi-TTS-1, Apache-2.0, pinned 744c2a5101cc53c482fcc9a6202287b359d55017",
+  "music": "none",
+  "purpose": "studio demo only"
+}
