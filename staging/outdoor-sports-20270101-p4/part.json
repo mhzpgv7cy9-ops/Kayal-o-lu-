@@ -1,0 +1,587 @@
+{
+  "part": 4,
+  "title": "Doğada Spor | Akıntının Ritmi: Rafting",
+  "duration": 600,
+  "creditSeconds": 6,
+  "output": "dogada-spor-p4.mp4",
+  "assets": [
+    {
+      "group": "raft",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd05.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=58F06021-155D-451F-67FE51C28B5004AA",
+      "title": "Blue Raft in Rapid",
+      "description": "B-roll Video. A closer view of a blue inflatable raft as it enters a rapid in Grand Canyon. Video pans to follow the wild ride. (1080p, 24fps)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/84bfd917-8161-4f5b-adb9-5a4ad2927157720p.mp4",
+      "vtt": null,
+      "id": "s006",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "21.980292",
+            "nb_frames": "527",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "21.961333",
+            "nb_frames": "1031",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "21.980292",
+          "size": "11915133"
+        }
+      },
+      "file": "s006.mp4",
+      "seconds": 20,
+      "start": 0.4,
+      "sourceDuration": 21.980292,
+      "sourceContainerSize": 11915133,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive"
+    },
+    {
+      "group": "raft",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd05.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=59E0FFFA-155D-451F-67B7C132CDBD7DEC",
+      "title": "Closer View of Blue Raft",
+      "description": "B-roll Video. A closer view of an oarsman in a blue raft rowing steadily into the approaching rapid. Slight pan, and the boat exits frame on left. (1080p, 24fps)  ",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/94d1d3b6-50fb-4aec-a464-9164d322984e720p.mp4",
+      "vtt": null,
+      "id": "s007",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "19.102417",
+            "nb_frames": "458",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "19.081333",
+            "nb_frames": "896",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "19.102417",
+          "size": "10211613"
+        }
+      },
+      "file": "s007.mp4",
+      "seconds": 17,
+      "start": 0.4,
+      "sourceDuration": 19.102417,
+      "sourceContainerSize": 10211613,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive"
+    },
+    {
+      "group": "raft",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd05.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=5A9F1B07-155D-451F-673B996C4F4164BA",
+      "title": "Paddle Assisted Raft in Rapid",
+      "description": "B-roll Video. A blue raft with two paddlers assisting enters the rapid.  After the boat leaves the frame, video stays on whitewater rushing by. (1080p, 24fps)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/3c35b687-6f29-4e28-b783-9886c5a4cc33720p.mp4",
+      "vtt": null,
+      "id": "s008",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "17.434083",
+            "nb_frames": "418",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "17.417333",
+            "nb_frames": "818",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "17.434083",
+          "size": "9355847"
+        }
+      },
+      "file": "s008.mp4",
+      "seconds": 15,
+      "start": 0.4,
+      "sourceDuration": 17.434083,
+      "sourceContainerSize": 9355847,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive"
+    },
+    {
+      "group": "raft",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd05.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=5AED5D1E-155D-451F-676D06545E493336",
+      "title": "Yellow Raft has a smooth ride",
+      "description": "B-roll Video. A yellow raft has a smooth easy run in this big rapid! Left to right flow with slight pan and zoom action. (1080p, 24fps)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/b5ced3c7-5d56-479b-a65a-68288d92e1ce720p.mp4",
+      "vtt": null,
+      "id": "s009",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "23.898875",
+            "nb_frames": "573",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "23.881333",
+            "nb_frames": "1121",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "23.898875",
+          "size": "12707363"
+        }
+      },
+      "file": "s009.mp4",
+      "seconds": 21,
+      "start": 0.4,
+      "sourceDuration": 23.898875,
+      "sourceContainerSize": 12707363,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive"
+    },
+    {
+      "group": "raft",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd05.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=C24867C4-155D-451F-67A1C0EFDF4DA8CB",
+      "title": "Motor Rig in Lava Falls",
+      "description": "B-roll Video. A 37-foot motor raft is dwarfed in the large, rough waves of the infamous Lava Falls Rapid in Grand Canyon. (1080p, 24 fps) ",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/bd3ae251-4f03-42b7-bae5-ccd3337bf030720p.mp4",
+      "vtt": null,
+      "id": "s010",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24/1",
+            "duration": "135.458333",
+            "nb_frames": "3251",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "135.412000",
+            "nb_frames": "6349",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "135.458333",
+          "size": "69855241"
+        }
+      },
+      "file": "s010.mp4",
+      "seconds": 133,
+      "start": 0.4,
+      "sourceDuration": 135.458333,
+      "sourceContainerSize": 69855241,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive"
+    },
+    {
+      "group": "raft",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd22.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=C9F75746-155D-451F-6723237E402FFD47",
+      "title": "Entering a Rapid",
+      "description": "B-roll Video. The raft is not visible; however, the shot presents a great viewpoint right above water level as the boat enters a rapid. (24fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/9ff3869c-0b0a-4840-a8c2-8cdb5d11afb3720p.mp4",
+      "vtt": null,
+      "id": "s015",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24/1",
+            "duration": "103.750000",
+            "nb_frames": "2490",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "103.710667",
+            "nb_frames": "4863",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "103.750000",
+          "size": "51669099"
+        }
+      },
+      "file": "s015.mp4",
+      "seconds": 101,
+      "start": 0.4,
+      "sourceDuration": 103.75,
+      "sourceContainerSize": 51669099,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive"
+    },
+    {
+      "group": "raft",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd22.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=C9C8D113-155D-451F-67B3E27E2D3FF7DC",
+      "title": "On the Nose of a Raft",
+      "description": "B-roll Video. It's a thrill of a ride! Point of view from the very front of a raft going through a rapid in Grand Canyon. (24fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/9b59d7fb-dc28-4d0c-8bfc-bd12c4f45b5e720p.mp4",
+      "vtt": null,
+      "id": "s016",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24/1",
+            "duration": "32.416667",
+            "nb_frames": "778",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "32.393333",
+            "nb_frames": "1520",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "32.416667",
+          "size": "16357145"
+        }
+      },
+      "file": "s016.mp4",
+      "seconds": 30,
+      "start": 0.4,
+      "sourceDuration": 32.416667,
+      "sourceContainerSize": 16357145,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive"
+    },
+    {
+      "group": "raft",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd22.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=CB0DD577-155D-451F-673CB43F7F0D79D3",
+      "title": "Into a Rapid",
+      "description": "B-roll Video. Another Point of View shot as a raft enters a splashy rapid. (24fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/0ca344e7-169a-4f69-b45a-cb191fe61210720p.mp4",
+      "vtt": null,
+      "id": "s017",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24/1",
+            "duration": "80.791667",
+            "nb_frames": "1939",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "80.756000",
+            "nb_frames": "3787",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "80.791667",
+          "size": "40365346"
+        }
+      },
+      "file": "s017.mp4",
+      "seconds": 78,
+      "start": 0.4,
+      "sourceDuration": 80.791667,
+      "sourceContainerSize": 40365346,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive"
+    },
+    {
+      "group": "raft",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd22.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=CB5D97B4-155D-451F-6703D1441C224437",
+      "title": "Raft riders on the Wild Colorado",
+      "description": "B-roll Video. A group of passengers hang on as they go through a rapid on the Colorado River. (24fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/fb36bedc-d2a0-4e14-89d3-e1eb0d58a0b4720p.mp4",
+      "vtt": null,
+      "id": "s018",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24/1",
+            "duration": "95.875000",
+            "nb_frames": "2301",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "95.817333",
+            "nb_frames": "4493",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "95.875000",
+          "size": "45659366"
+        }
+      },
+      "file": "s018.mp4",
+      "seconds": 93,
+      "start": 0.4,
+      "sourceDuration": 95.875,
+      "sourceContainerSize": 45659366,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive"
+    },
+    {
+      "group": "raft",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd22.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=CBDFBB95-155D-451F-67F1118B91272358",
+      "title": "Off the Side",
+      "description": "B-roll Video. This view of raft riders is more off the left side of the boat, instead of down the center. Showing a smaller group. (24fps, 1080p)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/16300f99-b3d0-4e72-8a42-341e7240bc8e720p.mp4",
+      "vtt": null,
+      "id": "s019",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "20.145125",
+            "nb_frames": "483",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "20.126667",
+            "nb_frames": "945",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "20.145125",
+          "size": "10926401"
+        }
+      },
+      "file": "s019.mp4",
+      "seconds": 18,
+      "start": 0.4,
+      "sourceDuration": 20.145125,
+      "sourceContainerSize": 10926401,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive"
+    },
+    {
+      "group": "raft",
+      "rightsPage": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd19.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=00BA5078-155D-451F-67916E30EA215AFF",
+      "title": "Close up in Rapids - B-roll Video",
+      "description": "This features two clips, each starting close up on either a big, motorized raft or a oar raft entering a rapid, then zooming out to show a long string of waves in the rapid. (1080p, 24fps)",
+      "date": "2020-10-14",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/bb3aa945-7230-475d-b5c3-642b43dac05c720p.mp4",
+      "vtt": null,
+      "id": "s037",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "24000/1001",
+            "duration": "70.236833",
+            "nb_frames": "1684",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "70.238667",
+            "nb_frames": "3294",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "70.238667",
+          "size": "20461187"
+        }
+      },
+      "file": "s037.mp4",
+      "seconds": 68,
+      "start": 0.4,
+      "sourceDuration": 70.238667,
+      "sourceContainerSize": 20461187,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "National Park Service Grand Canyon video archive"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "p4s1",
+      "narration": "Rafting, hareketli akarsu üzerinde yapılan ve birden çok kişinin aynı araçta bulunabildiği doğa sporlarından biridir. Suyun sakin göründüğü bölümlerle dalgaların yükseldiği bölümler arasındaki fark, bu sporu son derece çeşitli kılar. Büyük Kanyon arşivlerinden seçtiğimiz kayıtlar, salın bir akıntıdan geçerken nasıl hareket ettiğini yakından gösteriyor. Kürekli şişme bir tekne, suyun yükselip alçalan yüzeyine uyum sağlayarak ilerliyor. Dalgaların biçimi ve teknenin konumu sürekli değişiyor. Bir rafting yolculuğu, önceden öğrenilmiş becerilerin ve grup uyumunun gerekli olduğu bir etkinliktir. Bu görüntüler herhangi bir akıntıda nasıl hareket edileceğini öğreten bir uygulama değildir. İzlediğimiz kayıtları sporun fiziksel yapısını anlamak için kullanıyoruz."
+    },
+    {
+      "name": "p4s2",
+      "narration": "Bir akarsuda suyun yüzeyi sabit değildir. Nehrin eğimi, suyun debisi, yatağın biçimi ve suyun karşılaştığı engeller, dalgaların ve akıntı düzeninin değişmesine yol açabilir. Birbirine yakın iki nehir bölümünde bile farklı koşullar ortaya çıkabilir. Bu nedenle rafting için bir bölgenin güncel koşullarını öğrenmek önemlidir. Yüksek bir dalganın görünüşünden tek başına güvenli geçiş kararı verilemez. Özellikle teknik nehirlerde deneyim gereklidir ve yerel parklar buna ilişkin kurallar uygulayabilir. Ekranda gördüğümüz büyük sal, doğanın ölçeği karşısında oldukça küçük görünüyor. Su kütlesinin hareketi, salın üzerindeki insanların fiziksel çabasının ötesinde büyük bir etki yaratıyor."
+    },
+    {
+      "name": "p4s3",
+      "narration": "Tekne tasarımı, su sporlarının farklı ihtiyaçlarına cevap vermek üzere değişmiştir. Şişme salın geniş yüzeyi ve içindeki birden çok kişinin taşıdığı yük, küçük bir kayığa göre farklı davranışa yol açabilir. Belgesel kayıtlarında motorlu büyük bir tekne de görülüyor. Bu tür bir nehir aracı, kürekle ilerleyen bir spor salıyla aynı özelliklere sahip değildir. Farklı araçların aynı akıntıda nasıl tepki verdiğini izlemek ilginçtir. Ama bir aracın başka bir araçtan daha büyük olması, her koşulda daha kolay kontrol edileceği anlamına gelmez. Nehirdeki bir etkinliğin türü, aracın yapısı, insanların deneyimi ve yerel koşullar birlikte değerlendirilmelidir."
+    },
+    {
+      "name": "p4s4",
+      "narration": "Bir akıntı içerisinde ilerleyen tekne, suyun oluşturduğu dalgalara göre yükselip alçalabilir. Görüntülerde dalgaların teknenin çevresinde büyüyüp küçüldüğünü takip edebiliyoruz. Suyla temasın değişmesi, aracın hareketine yansır. Akarsu sporcuları, bu değişken ortamda çevreye dikkat etmeyi uzun süren eğitim ve deneyimle öğrenirler. Doğal bir nehir, salon sporlarında kullanılan standart bir zemin değildir. Aynı nokta farklı günlerde bile farklı koşullara sahip olabilir. Büyük Kanyon'daki bazı nehir bölümleri, uzmanlık gerektiren teknik rotalar arasında değerlendirilir. Bu nedenle buradaki tarihi kayıtların günümüzde bir sportif geçiş planı oluşturmak için kullanılmaması gerektiğini özellikle belirtmek isteriz."
+    },
+    {
+      "name": "p4s5",
+      "narration": "Şimdi kameranın suya yakın konumda bulunduğu görüntülere geçiyoruz. Buradan bakıldığında dalgaların hareketi, uzaktan çekilen sahnelerde göründüğünden daha etkileyici olabilir. Bir sporcu açısından görüş açısı, çevredeki koşulları algılama biçimini de etkiler. Ekip içerisindeki farklı kişiler nehrin bazı bölümlerini farklı açılardan görebilir. Bu nedenle tecrübeye dayalı ortak kararlar ve anlaşılır iletişim önemlidir. Bir kişinin gördüğünü diğerlerine aktarabilmesi, grup içindeki farkındalığa katkıda bulunur. Kamera ise nehirdeki bütün koşulları tek başına gösteremez. Su üzerindeki etkinliklerin görkemli tarafını izlerken, onların eğitim ve hazırlık gerektiren bir spor olduğunu da hatırlamak gerekir."
+    },
+    {
+      "name": "p4s6",
+      "narration": "Ön taraftan alınan görüntüler salın hareketini daha yakından hissettiriyor. Suyun üzerinde karşılaşılan dalgalar ve sıçrayan damlalar, hareketin o anki değişimini gösteriyor. Doğa sporlarında insanın birden fazla duyu organıyla çevreyi algılaması gerekir. Görüş, denge duyusu ve bedene yansıyan hareket birbirini tamamlar. Bir teknenin içinde yaşanan hızlı değişimler, bedensel farkındalığı ve dikkati önemli hale getirir. Kişinin yapacağı hareketlerin kullandığı araçla uyumlu olması gerekir. Bu uyum, kısa sürede edinilen bir bilgi değil, eğitimli gözetim altında zamanla geliştirilen bir beceridir. Doğru hazırlığın amacı yalnızca performansı artırmak değil, gereksiz riskleri azaltmaktır."
+    },
+    {
+      "name": "p4s7",
+      "narration": "Bir takımın üyeleri aynı araç üzerinde bulunuyorsa her bireyin hareketi ortak dengeyi etkileyebilir. Sıradan bir takım oyununda oyuncuların birbirlerini gözlemlemesi gerektiği gibi raftingde de ekip içindeki uyum önemli yer tutar. Kişilerin deneyim düzeyi, rolü ve fiziksel güçleri farklı olabilir. Ortak başarı, bu farkların dikkate alınmasıyla daha anlamlı hale gelir. Takım içerisindeki iletişim yalnızca yüksek sesle konuşmak demek değildir. Birbirini dinlemek, verilen bilgiyi anlamak ve o anda dikkatini korumak da önemlidir. Ekrandaki yolculuk sahnelerinde salın üzerindeki kişilerin birlikte hareket etmesini izliyoruz. Bu tür görüntüler, sporun ortak bir deneyim ve sorumluluk oluşturduğunu hatırlatır."
+    },
+    {
+      "name": "p4s8",
+      "narration": "Sporcuların üzerinde bulunduğu aracın hareketi bazen kısa süre içerisinde değişebilir. Dalgalar teknenin bir ucunu kaldırırken diğer ucu farklı biçimde suyla temas edebilir. Doğal akarsu sporlarında bedensel güç kadar denge ve çevresel farkındalık önemlidir. Ancak güvenli beceri geliştirmek için uygun eğitimin yerine hiçbir görüntü kaydı geçemez. Bir sporcu, kullandığı malzemeye yabancıysa ya da nehrin koşullarını bilmiyorsa daha önce izlediği bir belgeselden yola çıkarak etkinliğe başlamamalıdır. Her bölgenin kendine özgü kuralları ve zorlukları bulunur. Burada amacımız nehir sporunun heyecan verici görüntülerini, fiziksel hareketi ve ortak takım kültürünü anlamak için bir araya getirmektir."
+    },
+    {
+      "name": "p4s9",
+      "narration": "Tekne su üzerinde hareket ederken karşılaşılan şartlar yalnızca sporcuları değil, bütün planı etkileyebilir. Uzak bir nehir yolculuğunda dinlenme, iletişim ve çevre koşullarının önceden değerlendirilmesi önem kazanır. Doğa sporlarında plan yapmak, her şeyin planlandığı gibi gideceği anlamına gelmez. Koşulların değişmesine karşı kararlarını yeniden değerlendiren ekipler, yalnızca hedefe ulaşmaya odaklanmayan bir spor anlayışı geliştirir. Yerel izin ve güvenlik kuralları da bu anlayışın bir parçasıdır. Tıpkı doğa yürüyüşünde olduğu gibi, bir nehir etkinliğinde de güvenlik sorumluluğu ortak bir konudur. İnsanların çevresindeki doğal yaşamı koruması ve diğer ziyaretçilere saygı göstermesi spor kültürünü destekler."
+    },
+    {
+      "name": "p4s10",
+      "narration": "Bu bölümde rafting ve büyük nehir araçlarının hareketli akarsu üzerindeki görüntülerini inceledik. Bir akıntının biçimi, aracın türü, ekip üyelerinin deneyimi ve hareketin ritmi birbirini etkileyen unsurlardır. Suyun sürekli değişen yüzeyi bize doğa sporlarının standart bir spor salonundan neden farklı olduğunu gösterir. Sporun bu biçiminde beceri geliştirmek, aynı zamanda çevrenin koşullarına saygı duymayı öğrenmek anlamına gelir. İzlediğiniz görüntüler gerçek Büyük Kanyon arşiv kayıtlarından seçildi. Bu kayıtları günümüzdeki nehir koşullarını gösteren canlı görüntüler olarak değerlendirmemeliyiz. Bir sonraki bölümde daha küçük kayıkların akıntı üzerindeki hareketine ve akarsu sporlarında suyun davranışına yakından bakacağız."
+    }
+  ],
+  "facts": [
+    "https://home.nps.gov/grca/planyourvisit/overview-lees-ferry-diamond-ck.htm",
+    "https://www.nps.gov/grca/planyourvisit/whitewater-rafting.htm?=___psv__p_41442058__t_w_",
+    "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd19.htm",
+    "https://www.nps.gov/articles/leave-no-trace-seven-principles.htm"
+  ],
+  "rightsURL": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd_index.htm",
+  "creditText": "Arşiv görüntüleri: U.S. National Park Service\nGrand Canyon National Park B-Roll • Kamu malı\nKaynak: nps.gov/grca • Özgün Türkçe anlatım\nMilli Parklar Kurumunun onayı veya sponsorluğu ima edilmez."
+}
