@@ -1,0 +1,108 @@
+{
+  "source": {
+    "i": 3,
+    "sha": "15252ea4ca1bccb93e56fe6ec57063af782e7046",
+    "qa": {
+      "title": "Yeryüzü Yörüngeden | Karalar ve sular",
+      "part": 3,
+      "file": "yeryuzu-yorungeden-p3.mp4",
+      "durationSeconds": 540,
+      "sizeBytes": 47970799,
+      "sha256": "201643a198b1d0c5807dbe055fd6efed58641d69d956be8df99b36614c32948e",
+      "format": "H264 1280x720 30fps AAC48k stereo",
+      "fullDecodePassed": true,
+      "frames": 16200,
+      "loudness": {
+        "integratedLUFS": -17.8,
+        "truePeakDBTP": -1.9
+      },
+      "sourceAudioUsed": false,
+      "sourceAudioStreams": 0,
+      "voiceSeconds": 389.77,
+      "visualSourceSeconds": 540,
+      "sourceCount": 4
+    }
+  },
+  "photos": [
+    {
+      "id": "river",
+      "mission": "ISS062",
+      "frame": "121160",
+      "capture": "2020-04-02",
+      "label": "Mississippi Nehri · ABD",
+      "start": 76,
+      "seconds": 24,
+      "sourcePage": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS062&roll=E&frame=121160",
+      "factPage": "https://science.nasa.gov/earth/earth-observatory/meandering-mississippi-river-147001/",
+      "url": "https://eol.jsc.nasa.gov/DatabaseImages/ESC/large/ISS062/ISS062-E-121160.JPG",
+      "width": 5568,
+      "height": 3712,
+      "sha256": "8e3e6fe61b6dc6446683db15d40cc8c5b30f1070f5317968e33dfb9df725b048",
+      "sizeBytes": 3844117
+    },
+    {
+      "id": "delta",
+      "mission": "ISS072",
+      "frame": "575684",
+      "capture": "2025-01-24",
+      "label": "Mississippi Deltası · ABD",
+      "start": 138,
+      "seconds": 24,
+      "sourcePage": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS072&roll=E&frame=575684",
+      "factPage": "https://science.nasa.gov/earth/earth-observatory/winter-transforms-the-mississippi-river-delta-154838/",
+      "url": "https://eol.jsc.nasa.gov/DatabaseImages/ESC/large/ISS072/ISS072-E-575684.JPG",
+      "width": 8256,
+      "height": 5504,
+      "sha256": "70785af575e0030cef0dc67cf9bc82ea8a2adf00956d98c715b597565453465a",
+      "sizeBytes": 10533079
+    },
+    {
+      "id": "mountains",
+      "mission": "ISS070",
+      "frame": "80527",
+      "capture": "2024-01-25",
+      "label": "Gobi Altay Dağları · Moğolistan",
+      "start": 196,
+      "seconds": 24,
+      "sourcePage": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS070&roll=E&frame=80527",
+      "factPage": "https://science.nasa.gov/earth/earth-observatory/long-shadows-of-mongolian-mountains-152861/",
+      "url": "https://eol.jsc.nasa.gov/DatabaseImages/ESC/large/ISS070/ISS070-E-80527.JPG",
+      "width": 5568,
+      "height": 3712,
+      "sha256": "9c829e58916f9fa896379243e6accfda514b763744c9bf01977b7fb8ff7246d9",
+      "sizeBytes": 2867922
+    },
+    {
+      "id": "farms",
+      "mission": "ISS030",
+      "frame": "90918",
+      "capture": "2012-02-21",
+      "label": "Vadi Es-Sirhan tarım alanları · Suudi Arabistan",
+      "start": 254,
+      "seconds": 24,
+      "sourcePage": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS030&roll=E&frame=90918",
+      "factPage": "https://science.nasa.gov/earth/earth-observatory/agricultural-fields-wadi-as-sirhan-basin-saudi-arabia-77300/",
+      "url": "https://eol.jsc.nasa.gov/DatabaseImages/ESC/large/ISS030/ISS030-E-90918.JPG",
+      "width": 4288,
+      "height": 2848,
+      "sha256": "298bceb1b4cd1ea0c69c5d10f4ccd4b71559832082e4fcbfe974dfee425fb10a",
+      "sizeBytes": 1101657
+    },
+    {
+      "id": "izmir",
+      "mission": "ISS027",
+      "frame": "33889",
+      "capture": "2011-05-16",
+      "label": "İzmir Körfezi ve kent dokusu · Türkiye",
+      "start": 436,
+      "seconds": 24,
+      "sourcePage": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS027&roll=E&frame=33889",
+      "factPage": "https://science.nasa.gov/earth/earth-observatory/azmir-turkey-50832/",
+      "url": "https://eol.jsc.nasa.gov/DatabaseImages/ESC/large/ISS027/ISS027-E-33889.JPG",
+      "width": 4288,
+      "height": 2929,
+      "sha256": "06cbac337f6fd65efefe75cc4dfc14c495a26701f456b2f69d0852e235b5a545",
+      "sizeBytes": 1506642
+    }
+  ]
+}
