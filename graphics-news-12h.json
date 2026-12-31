@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T19:05:00.000Z",
+  "checkedAt": "2026-12-31T19:08:00.000Z",
   "headlines": [
     {
       "source": "Karabulutspor / Akhisar Haber / beIN SPORTS",
@@ -19,12 +19,12 @@
       "body": "Al Hazem, Acolatse (33′), Pululu (60′ penaltı) ve Sayoud (88′) golleriyle kazandı. Al Kholood’un golü Coba da Costa’dan 70′ penaltıyla geldi."
     },
     {
-      "source": "ESPN • 22.05 TSİ",
+      "source": "ESPN • kesin maç sonucu",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231",
-      "publishedAt": "2026-12-31T22:05:00+03:00",
-      "category": "SUUDİ • CANLI SKOR",
-      "title": "Al Ittihad 2-2 Al Taawoun (90+8′)",
-      "body": "Al Ittihad: En-Nesyri 29′, Sharahili 88′. Al Taawoun: Hamdallah 57′, Al Aqel 90+3′. 22.05 TSİ kontrolünde uzatmalar sürüyor."
+      "publishedAt": "2026-12-31T22:08:00+03:00",
+      "category": "SUUDİ • MAÇ SONU",
+      "title": "Al Ittihad 2-2 Al Taawoun (MAÇ SONU)",
+      "body": "Al Ittihad: En-Nesyri 29′, Sharahili 88′. Al Taawoun: Hamdallah 57′, Al Aqel 90+3′. Karşılaşma 2-2 beraberlikle tamamlandı."
     },
     {
       "source": "ESPN • 22.05 TSİ",
