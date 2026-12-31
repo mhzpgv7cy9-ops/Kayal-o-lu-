@@ -1,0 +1,43 @@
+name: Assemble isolated morning weather forecast
+on:
+  push:
+    branches:
+      - staging/morning-weather-20261231
+    paths:
+      - 'staging/morning-weather-20261231/upload-meta.json'
+permissions:
+  contents: write
+jobs:
+  assemble:
+    if: github.ref == 'refs/heads/staging/morning-weather-20261231'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and assemble exact approved weather video
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/staging/morning-weather-20261231
+          cd staging/morning-weather-20261231
+          sha256sum -c chunks.sha256
+          cat chunk-*.bin > programme.mp4
+          sha256sum -c manifest.sha256
+          python - <<'PY'
+          import json,hashlib,pathlib
+          m=json.load(open('upload-meta.json'))
+          p=pathlib.Path('programme.mp4')
+          assert p.stat().st_size==m['bytes']
+          assert hashlib.sha256(p.read_bytes()).hexdigest()==m['sha256']
+          print('PASS', m['bytes'], m['sha256'])
+          PY
+      - name: Commit immutable weather asset to isolated branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/staging/morning-weather-20261231
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f staging/morning-weather-20261231/programme.mp4
+          git commit -m "Assemble morning weather forecast immutable video"
+          git push origin HEAD:refs/heads/staging/morning-weather-20261231

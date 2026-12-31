@@ -1,0 +1,26 @@
+{
+  "title": "Günaydın Özmacırlar • Manisa hava tahmini",
+  "forecast": "2026-12-30T18:00:00",
+  "issuedTSI": "30.12.2026 21:00",
+  "retrievedUTC": "2026-12-31T01:40:46.747274+00:00",
+  "validTSI": [
+    "31.12.2026 08:00",
+    "31.12.2026 12:00",
+    "31.12.2026 15:00",
+    "31.12.2026 18:00",
+    "31.12.2026 21:00",
+    "01.01.2027 00:00"
+  ],
+  "source": "NOAA NCEP GFS",
+  "documentation": "https://www.ncei.noaa.gov/products/weather-climate-models/global-forecast",
+  "license": "NOAA/NODD public-domain federal forecast data; derived/adapted weather graphic, no NOAA affiliation or endorsement",
+  "licenseSource": "https://aws.amazon.com/marketplace/pp/prodview-hok7o2o24ktfi",
+  "publicDomainSource": "https://www.noaa.gov/office-education/outreach-communication/faq",
+  "forecast_sha256": "1e165b0b1834ad89e16664db623ca43c70d072adf76c3c00bcf474704ea29cfa",
+  "method": "Nearest gridpoint to each district centre; rate is instantaneous precipitation intensity converted kg m−2 s−1 to mm/h, not hourly accumulation or probability. Model forecast, not station observation.",
+  "graphics": "Original deterministic PIL graphic with weather icons and animated progress; exact approved fictional presenter rig shown as small still portraits in opening.",
+  "narration": "Original Turkish script from values, offline EMA synthetic voice; existing Selin pitch 1.06 and Ozan 0.69. No paid API. No music or outside audio.",
+  "rig": "libfile_52b96c1a25c88191b95bc207c183261c",
+  "emaCheckpoint": "libfile_f953df9adfec8191842b57e32be9f701",
+  "verification": "60 GRIB2 messages with byte range, SHA and forecast validity validated by ecCodes; 17 district centre locations, 6 forecast times."
+}

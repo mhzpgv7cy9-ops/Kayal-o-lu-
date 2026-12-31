@@ -1,0 +1,7532 @@
+{
+  "issuedUTC": "2026-12-30T18:00:00",
+  "issuedTSI": "30.12.2026 21:00",
+  "retrievedUTC": "2026-12-31T01:40:46.747274+00:00",
+  "dataSource": "NOAA NCEP Global Forecast System, 0.25° deterministic",
+  "documentation": "https://www.ncei.noaa.gov/products/weather-climate-models/global-forecast",
+  "method": "Nearest gridpoint to each district centre; rate is instantaneous precipitation intensity converted kg m−2 s−1 to mm/h, not hourly accumulation or probability. Model forecast, not station observation.",
+  "coordinates": {
+    "Ahmetli": [
+      38.519,
+      27.941
+    ],
+    "Akhisar": [
+      38.918,
+      27.84
+    ],
+    "Alaşehir": [
+      38.35,
+      28.518
+    ],
+    "Demirci": [
+      39.046,
+      28.659
+    ],
+    "Gölmarmara": [
+      38.714,
+      27.911
+    ],
+    "Gördes": [
+      38.932,
+      28.287
+    ],
+    "Kırkağaç": [
+      39.107,
+      27.669
+    ],
+    "Köprübaşı": [
+      38.751,
+      28.404
+    ],
+    "Kula": [
+      38.546,
+      28.65
+    ],
+    "Salihli": [
+      38.483,
+      28.137
+    ],
+    "Sarıgöl": [
+      38.239,
+      28.697
+    ],
+    "Saruhanlı": [
+      38.734,
+      27.571
+    ],
+    "Selendi": [
+      38.745,
+      28.867
+    ],
+    "Soma": [
+      39.185,
+      27.61
+    ],
+    "Şehzadeler": [
+      38.614,
+      27.429
+    ],
+    "Turgutlu": [
+      38.5,
+      27.705
+    ],
+    "Yunusemre": [
+      38.611,
+      27.345
+    ]
+  },
+  "periods": [
+    {
+      "validUTC": "2026-12-31T05:00:00",
+      "validTSI": "31.12.2026 08:00",
+      "forecastHour": 11,
+      "source": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f011",
+      "fields": {
+        "temp": {
+          "data": {
+            "Ahmetli": {
+              "value": 276.65365234375,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 275.27365234375003,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 274.45365234375,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 274.18365234375,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 276.81365234375,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 274.64365234375003,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 275.27365234375003,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 275.11365234375,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 274.86365234375,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 277.29365234375,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 275.54365234375,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 276.10365234375,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 274.79365234375,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 276.25365234375,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 275.17365234375,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 276.40365234375,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 276.43365234375,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            413088009,
+            413952113
+          ],
+          "sha256": "20356767e701dc81f9a76c1bbfe8e6d55b34a6efe26c1ccf109e3de08e682947",
+          "bytes": 864105,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f011"
+        },
+        "rh": {
+          "data": {
+            "Ahmetli": {
+              "value": 59.2,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 78.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 66.7,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 63.6,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 68.60000000000001,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 68.10000000000001,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 78.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 68.8,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 62.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 60.2,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 62.6,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 77.30000000000001,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 67.60000000000001,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 73.3,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 69.8,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 61.400000000000006,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 62.1,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            416040847,
+            416818824
+          ],
+          "sha256": "64099d11784b3eaa3a6f0b753224a969ac334f34728ab7943018882da2cb2a83",
+          "bytes": 777978,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f011"
+        },
+        "u": {
+          "data": {
+            "Ahmetli": {
+              "value": -1.268798828125,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": -0.178798828125,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": -0.8387988281250001,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": -1.618798828125,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": -1.808798828125,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": -1.6787988281250001,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": -0.178798828125,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": -2.088798828125,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": -1.738798828125,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": -2.258798828125,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": -1.998798828125,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": -0.648798828125,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": -2.288798828125,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": -1.1587988281250001,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": -1.318798828125,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": -1.048798828125,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": -2.2987988281250002,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            419072278,
+            420036421
+          ],
+          "sha256": "424b65ce54c31734e63378a7796abcbf56fd92eb6acc66f8159f298ba6cd6f5b",
+          "bytes": 964144,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f011"
+        },
+        "v": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.6441015625000001,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.2541015625,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 1.3441015625000001,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.3141015625,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": -0.2058984375,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.30410156250000003,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.2541015625,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.1841015625,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.3141015625,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 1.1741015625,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 1.2541015625,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": -0.0458984375,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": -0.0158984375,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": -0.0458984375,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.6541015625000001,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.4541015625,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.22410156250000002,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            420036422,
+            420975154
+          ],
+          "sha256": "12f180ce3ebc4725d7ed5d3d7c762a8893606d0124b7ff25956fe83bbb673e72",
+          "bytes": 938733,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f011"
+        },
+        "rate": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            422127351,
+            422793688
+          ],
+          "sha256": "33573fbfd0f185ec9e2f396cd0229a82212c11c1796a32a02a8e933af8502825",
+          "bytes": 666338,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f011"
+        },
+        "snow": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            425644965,
+            425681624
+          ],
+          "sha256": "0c76454bb43e82fd180717c1fb9e86b7f4e7402764e2da8ae5e45f1064181560",
+          "bytes": 36660,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f011"
+        },
+        "ice": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            425681625,
+            425681846
+          ],
+          "sha256": "fc7f6dd071d436090984b1cd7f818b92cc11d70a070842f01fecbe33e8ae486a",
+          "bytes": 222,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f011"
+        },
+        "freezing": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            425681847,
+            425682712
+          ],
+          "sha256": "012307b3be8d5ee073e4b6d424172b73cc0f44be1d6013b7eb32a4d0b320bed2",
+          "bytes": 866,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f011"
+        },
+        "rain": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            425682713,
+            425789819
+          ],
+          "sha256": "84687c51d651e29320d74132745ea0223a989c20a309e896d9e07e6a468ab7dd",
+          "bytes": 107107,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f011"
+        },
+        "cloud": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            442124845,
+            442956803
+          ],
+          "sha256": "92f967e341c32d46124abcdefacfd56f8c961ebc21689d4fa4d693db948e320f",
+          "bytes": 831959,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f011"
+        }
+      },
+      "districts": {
+        "Ahmetli": {
+          "temperature": 3.5,
+          "humidity": 59,
+          "cloud": 0,
+          "wind_kmh": 5,
+          "wind_deg": 117,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            28.0
+          ]
+        },
+        "Akhisar": {
+          "temperature": 2.1,
+          "humidity": 78,
+          "cloud": 0,
+          "wind_kmh": 1,
+          "wind_deg": 145,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            27.75
+          ]
+        },
+        "Alaşehir": {
+          "temperature": 1.3,
+          "humidity": 67,
+          "cloud": 0,
+          "wind_kmh": 6,
+          "wind_deg": 148,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.25,
+            28.5
+          ]
+        },
+        "Demirci": {
+          "temperature": 1.0,
+          "humidity": 64,
+          "cloud": 0,
+          "wind_kmh": 6,
+          "wind_deg": 101,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            28.75
+          ]
+        },
+        "Gölmarmara": {
+          "temperature": 3.7,
+          "humidity": 69,
+          "cloud": 0,
+          "wind_kmh": 7,
+          "wind_deg": 84,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            28.0
+          ]
+        },
+        "Gördes": {
+          "temperature": 1.5,
+          "humidity": 68,
+          "cloud": 0,
+          "wind_kmh": 6,
+          "wind_deg": 100,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            28.25
+          ]
+        },
+        "Kırkağaç": {
+          "temperature": 2.1,
+          "humidity": 78,
+          "cloud": 0,
+          "wind_kmh": 1,
+          "wind_deg": 145,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            27.75
+          ]
+        },
+        "Köprübaşı": {
+          "temperature": 2.0,
+          "humidity": 69,
+          "cloud": 0,
+          "wind_kmh": 8,
+          "wind_deg": 95,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            28.5
+          ]
+        },
+        "Kula": {
+          "temperature": 1.7,
+          "humidity": 62,
+          "cloud": 0,
+          "wind_kmh": 6,
+          "wind_deg": 100,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            28.75
+          ]
+        },
+        "Salihli": {
+          "temperature": 4.1,
+          "humidity": 60,
+          "cloud": 0,
+          "wind_kmh": 9,
+          "wind_deg": 117,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            28.25
+          ]
+        },
+        "Sarıgöl": {
+          "temperature": 2.4,
+          "humidity": 63,
+          "cloud": 0,
+          "wind_kmh": 8,
+          "wind_deg": 122,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.25,
+            28.75
+          ]
+        },
+        "Saruhanlı": {
+          "temperature": 3.0,
+          "humidity": 77,
+          "cloud": 0,
+          "wind_kmh": 2,
+          "wind_deg": 86,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            27.5
+          ]
+        },
+        "Selendi": {
+          "temperature": 1.6,
+          "humidity": 68,
+          "cloud": 0,
+          "wind_kmh": 8,
+          "wind_deg": 90,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            28.75
+          ]
+        },
+        "Soma": {
+          "temperature": 3.1,
+          "humidity": 73,
+          "cloud": 0,
+          "wind_kmh": 4,
+          "wind_deg": 88,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.25,
+            27.5
+          ]
+        },
+        "Şehzadeler": {
+          "temperature": 2.0,
+          "humidity": 70,
+          "cloud": 0,
+          "wind_kmh": 5,
+          "wind_deg": 116,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            27.5
+          ]
+        },
+        "Turgutlu": {
+          "temperature": 3.3,
+          "humidity": 61,
+          "cloud": 0,
+          "wind_kmh": 4,
+          "wind_deg": 113,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            27.75
+          ]
+        },
+        "Yunusemre": {
+          "temperature": 3.3,
+          "humidity": 62,
+          "cloud": 0,
+          "wind_kmh": 8,
+          "wind_deg": 96,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            27.25
+          ]
+        }
+      }
+    },
+    {
+      "validUTC": "2026-12-31T09:00:00",
+      "validTSI": "31.12.2026 12:00",
+      "forecastHour": 15,
+      "source": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f015",
+      "fields": {
+        "temp": {
+          "data": {
+            "Ahmetli": {
+              "value": 281.80615234375,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 281.41615234375,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 280.73615234375,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 280.20615234375003,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 282.52615234375,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 280.61615234375,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 281.41615234375,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 280.81615234375,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 280.83615234375003,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 283.51615234375,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 281.80615234375,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 281.57615234375,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 280.86615234375,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 282.28615234375,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 280.76615234375,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 281.90615234375,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 282.38615234375,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            414614314,
+            415480685
+          ],
+          "sha256": "21e5f6bada250dbf30a0e961481481079d42416e42c6ffdf26e337862507e9d9",
+          "bytes": 866372,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f015"
+        },
+        "rh": {
+          "data": {
+            "Ahmetli": {
+              "value": 49.2,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 56.400000000000006,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 44.800000000000004,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 43.7,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 46.800000000000004,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 46.2,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 56.400000000000006,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 47.1,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 40.800000000000004,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 43.400000000000006,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 41.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 57.1,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 45.6,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 53.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 53.2,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 50.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 43.300000000000004,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            417569790,
+            418344844
+          ],
+          "sha256": "580d1e84c008b190891fd19d8d6de191fb97ee09bf8b148bc9a7f467a426aaf7",
+          "bytes": 775055,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f015"
+        },
+        "u": {
+          "data": {
+            "Ahmetli": {
+              "value": -1.51293212890625,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.26706787109375,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": -1.54293212890625,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": -0.60293212890625,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": -1.17293212890625,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": -1.30293212890625,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.26706787109375,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": -1.89293212890625,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": -1.43293212890625,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": -2.43293212890625,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": -1.98293212890625,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": -1.3229321289062501,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": -1.8329321289062501,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": -0.6329321289062501,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": -1.43293212890625,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": -1.12293212890625,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": -0.98293212890625,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            420600869,
+            421561543
+          ],
+          "sha256": "b786f6bec16a9b3669ff3feaf34b2472abf863d77bc8deb8c26d727f0bb8a7e3",
+          "bytes": 960675,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f015"
+        },
+        "v": {
+          "data": {
+            "Ahmetli": {
+              "value": -1.32098388671875,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 1.36901611328125,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 1.0590161132812501,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 1.27901611328125,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.52901611328125,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 1.39901611328125,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 1.36901611328125,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.15901611328125,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.58901611328125,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": -0.49098388671875,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.44901611328125,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.16901611328125,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.41901611328125,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.92901611328125,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": -0.24098388671875,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": -1.28098388671875,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.49901611328125,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            421561544,
+            422499567
+          ],
+          "sha256": "56387e8fb9dbbd402a270132342ae1c618121e3665b7156a79dc6ff836284ec4",
+          "bytes": 938024,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f015"
+        },
+        "rate": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            423720955,
+            424301598
+          ],
+          "sha256": "a8072ea7b47ef53e79f0f084605100ee382f836deb2620933e2c0021ad8bd05f",
+          "bytes": 580644,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f015"
+        },
+        "snow": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            427150235,
+            427186171
+          ],
+          "sha256": "25cff1272ac96f88d2ddb8d011944dfb7ef73c090f18bd584546bfda2c7f757a",
+          "bytes": 35937,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f015"
+        },
+        "ice": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            427186172,
+            427186396
+          ],
+          "sha256": "d2b52939188715cb69df4b58140c133f66d380a62395f6b1aac5929ce6259d49",
+          "bytes": 225,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f015"
+        },
+        "freezing": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            427186397,
+            427187323
+          ],
+          "sha256": "fb274f25cd227e092f2c9a4d1639b4a497518d5468f25da2658df13226ed0aca",
+          "bytes": 927,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f015"
+        },
+        "rain": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            427187324,
+            427294860
+          ],
+          "sha256": "3b1845b7b4259ef3baaaf8228c161933df9c3c24ac8c568836326ee7cf91b783",
+          "bytes": 107537,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f015"
+        },
+        "cloud": {
+          "data": {
+            "Ahmetli": {
+              "value": 1.1,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 5.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.1,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 5.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 5.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 5.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 4.7,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 5.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 5.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 5.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 5.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 5.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 4.4,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            443031080,
+            443859995
+          ],
+          "sha256": "cfad103d0002ed0bc6fddac0b22dec34c48ba3bfc4314f141cf9f237d5005130",
+          "bytes": 828916,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f015"
+        }
+      },
+      "districts": {
+        "Ahmetli": {
+          "temperature": 8.7,
+          "humidity": 49,
+          "cloud": 1,
+          "wind_kmh": 7,
+          "wind_deg": 49,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            28.0
+          ]
+        },
+        "Akhisar": {
+          "temperature": 8.3,
+          "humidity": 56,
+          "cloud": 5,
+          "wind_kmh": 5,
+          "wind_deg": 191,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            27.75
+          ]
+        },
+        "Alaşehir": {
+          "temperature": 7.6,
+          "humidity": 45,
+          "cloud": 0,
+          "wind_kmh": 7,
+          "wind_deg": 124,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.25,
+            28.5
+          ]
+        },
+        "Demirci": {
+          "temperature": 7.1,
+          "humidity": 44,
+          "cloud": 0,
+          "wind_kmh": 5,
+          "wind_deg": 155,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            28.75
+          ]
+        },
+        "Gölmarmara": {
+          "temperature": 9.4,
+          "humidity": 47,
+          "cloud": 5,
+          "wind_kmh": 5,
+          "wind_deg": 114,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            28.0
+          ]
+        },
+        "Gördes": {
+          "temperature": 7.5,
+          "humidity": 46,
+          "cloud": 5,
+          "wind_kmh": 7,
+          "wind_deg": 137,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            28.25
+          ]
+        },
+        "Kırkağaç": {
+          "temperature": 8.3,
+          "humidity": 56,
+          "cloud": 5,
+          "wind_kmh": 5,
+          "wind_deg": 191,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            27.75
+          ]
+        },
+        "Köprübaşı": {
+          "temperature": 7.7,
+          "humidity": 47,
+          "cloud": 5,
+          "wind_kmh": 7,
+          "wind_deg": 95,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            28.5
+          ]
+        },
+        "Kula": {
+          "temperature": 7.7,
+          "humidity": 41,
+          "cloud": 0,
+          "wind_kmh": 6,
+          "wind_deg": 112,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            28.75
+          ]
+        },
+        "Salihli": {
+          "temperature": 10.4,
+          "humidity": 43,
+          "cloud": 5,
+          "wind_kmh": 9,
+          "wind_deg": 79,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            28.25
+          ]
+        },
+        "Sarıgöl": {
+          "temperature": 8.7,
+          "humidity": 41,
+          "cloud": 0,
+          "wind_kmh": 7,
+          "wind_deg": 103,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.25,
+            28.75
+          ]
+        },
+        "Saruhanlı": {
+          "temperature": 8.4,
+          "humidity": 57,
+          "cloud": 5,
+          "wind_kmh": 5,
+          "wind_deg": 97,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            27.5
+          ]
+        },
+        "Selendi": {
+          "temperature": 7.7,
+          "humidity": 46,
+          "cloud": 0,
+          "wind_kmh": 7,
+          "wind_deg": 103,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            28.75
+          ]
+        },
+        "Soma": {
+          "temperature": 9.1,
+          "humidity": 53,
+          "cloud": 5,
+          "wind_kmh": 4,
+          "wind_deg": 146,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.25,
+            27.5
+          ]
+        },
+        "Şehzadeler": {
+          "temperature": 7.6,
+          "humidity": 53,
+          "cloud": 5,
+          "wind_kmh": 5,
+          "wind_deg": 80,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            27.5
+          ]
+        },
+        "Turgutlu": {
+          "temperature": 8.8,
+          "humidity": 50,
+          "cloud": 5,
+          "wind_kmh": 6,
+          "wind_deg": 41,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            27.75
+          ]
+        },
+        "Yunusemre": {
+          "temperature": 9.2,
+          "humidity": 43,
+          "cloud": 4,
+          "wind_kmh": 4,
+          "wind_deg": 117,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            27.25
+          ]
+        }
+      }
+    },
+    {
+      "validUTC": "2026-12-31T12:00:00",
+      "validTSI": "31.12.2026 15:00",
+      "forecastHour": 18,
+      "source": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f018",
+      "fields": {
+        "temp": {
+          "data": {
+            "Ahmetli": {
+              "value": 284.630703125,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 283.860703125,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 283.950703125,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 281.740703125,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 284.930703125,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 282.170703125,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 283.860703125,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 283.410703125,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 282.920703125,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 286.25070312500003,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 284.50070312500003,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 284.62070312500003,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 283.280703125,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 284.800703125,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 284.610703125,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 284.540703125,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 284.850703125,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            414723345,
+            415594905
+          ],
+          "sha256": "d539e6a6e00316e5ee897c152fa7464d04d7f4c226bbbb5888cbf609a4231422",
+          "bytes": 871561,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f018"
+        },
+        "rh": {
+          "data": {
+            "Ahmetli": {
+              "value": 44.5,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 47.900000000000006,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 36.2,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 41.6,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 38.1,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 41.2,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 47.900000000000006,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 38.900000000000006,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 35.6,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 36.300000000000004,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 32.9,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 45.300000000000004,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 37.2,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 44.5,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 41.7,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 45.800000000000004,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 35.7,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            417681928,
+            418459294
+          ],
+          "sha256": "68c09ff0c349c1382a2e81de25ebc9ec80bfcbd48cff67aef99f48f48adcdadf",
+          "bytes": 777367,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f018"
+        },
+        "u": {
+          "data": {
+            "Ahmetli": {
+              "value": -0.26071044921875003,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.38928955078125,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.16928955078125,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.32928955078125,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": -0.67071044921875,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": -0.72071044921875,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.38928955078125,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": -0.91071044921875,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": -0.72071044921875,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": -1.33071044921875,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": -1.1807104492187501,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": -1.03071044921875,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": -0.62071044921875,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.58928955078125,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.21928955078125,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.29928955078125,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.63928955078125,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            420716391,
+            421679402
+          ],
+          "sha256": "8cb99425b07470f0e50b6b0816c2885124a4b96bb18806d8307cbd42ce362004",
+          "bytes": 963012,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f018"
+        },
+        "v": {
+          "data": {
+            "Ahmetli": {
+              "value": -1.7104150390625001,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 1.7995849609375,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.7195849609375,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 1.5995849609375001,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 1.1295849609375,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 1.7395849609375,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 1.7995849609375,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.2695849609375,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.9795849609375,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": -1.3104150390625,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.29958496093750003,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": -0.0004150390625,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.5695849609375,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 1.1295849609375,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.5695849609375,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": -1.4704150390625,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 1.4395849609375,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            421679403,
+            422617764
+          ],
+          "sha256": "163ede105bcc0e78faccd9214f403272af1c9b4843aa00b15decba6c0e575db3",
+          "bytes": 938362,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f018"
+        },
+        "rate": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            423777404,
+            424359387
+          ],
+          "sha256": "b21da9e7a400ca11562fce689a758f598cd3dbebf549e420863702e1a6f70406",
+          "bytes": 581984,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f018"
+        },
+        "snow": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            427513491,
+            427549024
+          ],
+          "sha256": "e510175ab9af683b5124fcfdf46f8b974bcc6271478870d027f197f28e02e6f1",
+          "bytes": 35534,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f018"
+        },
+        "ice": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            427549025,
+            427549271
+          ],
+          "sha256": "3f6c791df6fba954d5ebcd33cc2a52fc3d51d09ccb30f8cc18cf5ac275768203",
+          "bytes": 247,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f018"
+        },
+        "freezing": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            427549272,
+            427550142
+          ],
+          "sha256": "1f38a57f7a64b1fc24b9026b416074812337a38eef9d5e1914be094dfb8f1691",
+          "bytes": 871,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f018"
+        },
+        "rain": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            427550143,
+            427657409
+          ],
+          "sha256": "e74574003596775475958f5a1e18bb5335afbf72e78472942a796f32976e20f0",
+          "bytes": 107267,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f018"
+        },
+        "cloud": {
+          "data": {
+            "Ahmetli": {
+              "value": 45.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 6.800000000000001,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 18.3,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 79.10000000000001,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 26.6,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 50.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 6.800000000000001,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 52.400000000000006,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 65.7,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 8.200000000000001,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 21.900000000000002,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 9.600000000000001,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 62.300000000000004,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 7.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 19.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 37.9,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 76.7,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            444044657,
+            444874963
+          ],
+          "sha256": "3b73a28b5c6a46b307cf4868732c22bb3f940552b94f352dd1de63e2be3bd723",
+          "bytes": 830307,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f018"
+        }
+      },
+      "districts": {
+        "Ahmetli": {
+          "temperature": 11.5,
+          "humidity": 44,
+          "cloud": 45,
+          "wind_kmh": 6,
+          "wind_deg": 9,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            28.0
+          ]
+        },
+        "Akhisar": {
+          "temperature": 10.7,
+          "humidity": 48,
+          "cloud": 7,
+          "wind_kmh": 7,
+          "wind_deg": 192,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            27.75
+          ]
+        },
+        "Alaşehir": {
+          "temperature": 10.8,
+          "humidity": 36,
+          "cloud": 18,
+          "wind_kmh": 3,
+          "wind_deg": 193,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.25,
+            28.5
+          ]
+        },
+        "Demirci": {
+          "temperature": 8.6,
+          "humidity": 42,
+          "cloud": 79,
+          "wind_kmh": 6,
+          "wind_deg": 192,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            28.75
+          ]
+        },
+        "Gölmarmara": {
+          "temperature": 11.8,
+          "humidity": 38,
+          "cloud": 27,
+          "wind_kmh": 5,
+          "wind_deg": 149,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            28.0
+          ]
+        },
+        "Gördes": {
+          "temperature": 9.0,
+          "humidity": 41,
+          "cloud": 50,
+          "wind_kmh": 7,
+          "wind_deg": 157,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            28.25
+          ]
+        },
+        "Kırkağaç": {
+          "temperature": 10.7,
+          "humidity": 48,
+          "cloud": 7,
+          "wind_kmh": 7,
+          "wind_deg": 192,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            27.75
+          ]
+        },
+        "Köprübaşı": {
+          "temperature": 10.3,
+          "humidity": 39,
+          "cloud": 52,
+          "wind_kmh": 3,
+          "wind_deg": 106,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            28.5
+          ]
+        },
+        "Kula": {
+          "temperature": 9.8,
+          "humidity": 36,
+          "cloud": 66,
+          "wind_kmh": 4,
+          "wind_deg": 144,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            28.75
+          ]
+        },
+        "Salihli": {
+          "temperature": 13.1,
+          "humidity": 36,
+          "cloud": 8,
+          "wind_kmh": 7,
+          "wind_deg": 45,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            28.25
+          ]
+        },
+        "Sarıgöl": {
+          "temperature": 11.4,
+          "humidity": 33,
+          "cloud": 22,
+          "wind_kmh": 4,
+          "wind_deg": 104,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.25,
+            28.75
+          ]
+        },
+        "Saruhanlı": {
+          "temperature": 11.5,
+          "humidity": 45,
+          "cloud": 10,
+          "wind_kmh": 4,
+          "wind_deg": 90,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            27.5
+          ]
+        },
+        "Selendi": {
+          "temperature": 10.1,
+          "humidity": 37,
+          "cloud": 62,
+          "wind_kmh": 3,
+          "wind_deg": 133,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            28.75
+          ]
+        },
+        "Soma": {
+          "temperature": 11.7,
+          "humidity": 44,
+          "cloud": 7,
+          "wind_kmh": 5,
+          "wind_deg": 208,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.25,
+            27.5
+          ]
+        },
+        "Şehzadeler": {
+          "temperature": 11.5,
+          "humidity": 42,
+          "cloud": 19,
+          "wind_kmh": 2,
+          "wind_deg": 201,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            27.5
+          ]
+        },
+        "Turgutlu": {
+          "temperature": 11.4,
+          "humidity": 46,
+          "cloud": 38,
+          "wind_kmh": 5,
+          "wind_deg": 348,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            27.75
+          ]
+        },
+        "Yunusemre": {
+          "temperature": 11.7,
+          "humidity": 36,
+          "cloud": 77,
+          "wind_kmh": 6,
+          "wind_deg": 204,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            27.25
+          ]
+        }
+      }
+    },
+    {
+      "validUTC": "2026-12-31T15:00:00",
+      "validTSI": "31.12.2026 18:00",
+      "forecastHour": 21,
+      "source": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f021",
+      "fields": {
+        "temp": {
+          "data": {
+            "Ahmetli": {
+              "value": 281.4950390625,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 279.6250390625,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 279.8550390625,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 277.06503906250003,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 281.6550390625,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 278.19503906250003,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 279.6250390625,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 279.7350390625,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 278.7050390625,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 282.4250390625,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 280.9050390625,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 281.1650390625,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 279.1850390625,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 280.7650390625,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 280.4350390625,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 281.4550390625,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 281.1550390625,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            413787127,
+            414660747
+          ],
+          "sha256": "32c4e73bc3ee409dc642b040b91c0c1bec902ab2736c8e7af0c0db1bcdab568a",
+          "bytes": 873621,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f021"
+        },
+        "rh": {
+          "data": {
+            "Ahmetli": {
+              "value": 54.2,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 63.5,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 50.1,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 57.800000000000004,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 49.900000000000006,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 55.2,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 63.5,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 53.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 51.5,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 48.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 44.400000000000006,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 58.1,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 52.5,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 61.7,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 57.7,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 54.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 49.400000000000006,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            416760876,
+            417534701
+          ],
+          "sha256": "c6f16e5c5e5753901dc9dfd0e694635112d1748c952674e6fbcd215509ac348c",
+          "bytes": 773826,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f021"
+        },
+        "u": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.8930590820312501,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.29305908203125003,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.92305908203125,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": -0.29694091796875,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": -0.52694091796875,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": -1.22694091796875,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.29305908203125003,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": -1.04694091796875,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": -0.97694091796875,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.79305908203125,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": -1.37694091796875,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": -0.29694091796875,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": -0.46694091796875004,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.02305908203125,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": -0.21694091796875,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.11305908203125001,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": -0.73694091796875,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            419809096,
+            420778316
+          ],
+          "sha256": "f21d8d3f0a6e6fd827117ccad312b6ad99c96a77be48d5754c290c6ab27c175a",
+          "bytes": 969221,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f021"
+        },
+        "v": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.5322509765625,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.7422509765625,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.9122509765625,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 1.0822509765625001,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": -0.0177490234375,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 1.1822509765625,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.7422509765625,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": -0.47774902343750003,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.4322509765625,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": -0.1377490234375,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.3922509765625,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": -0.7377490234375,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": -0.1877490234375,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 1.0222509765625,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 1.4922509765625,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 1.5522509765625,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 1.3522509765625,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            420778317,
+            421723746
+          ],
+          "sha256": "7364c4a838ab3f32436d2960fb21b187e69864d024acccce1102e5f65d1c4ddc",
+          "bytes": 945430,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f021"
+        },
+        "rate": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            422962070,
+            423550474
+          ],
+          "sha256": "c0024a94674651b206bf10b564fa59abfa27573bccb483e1ba712cab92e5fad0",
+          "bytes": 588405,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f021"
+        },
+        "snow": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            426471036,
+            426507148
+          ],
+          "sha256": "a4dbb002bc4ecfb310a491cd97280fd6a0ab56b02b318f6597787b21243b30d1",
+          "bytes": 36113,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f021"
+        },
+        "ice": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            426507149,
+            426507377
+          ],
+          "sha256": "bfbb446c89caa498bc87303c659f48798abba082d940ecaf34d250cac4b3c403",
+          "bytes": 229,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f021"
+        },
+        "freezing": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            426507378,
+            426508180
+          ],
+          "sha256": "631729a3b2ff80b79b39eeb249dcf64850790287097c082fe244f643bd14e6e9",
+          "bytes": 803,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f021"
+        },
+        "rain": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            426508181,
+            426615774
+          ],
+          "sha256": "f79422fa1a5163ee97b3c2c4d4207612c28aecddc97c861593d4cf9c660ee5a7",
+          "bytes": 107594,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f021"
+        },
+        "cloud": {
+          "data": {
+            "Ahmetli": {
+              "value": 6.1000000000000005,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 5.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 28.8,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 38.400000000000006,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 5.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 43.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 5.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 40.7,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 14.200000000000001,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 6.6000000000000005,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 11.700000000000001,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 5.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 23.3,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 5.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 5.1000000000000005,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 5.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 16.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            442789473,
+            443615953
+          ],
+          "sha256": "a7375598569ebc55e3507ba93c687b4a51ff7dfa32ac8cc93d50ca262dd495ea",
+          "bytes": 826481,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f021"
+        }
+      },
+      "districts": {
+        "Ahmetli": {
+          "temperature": 8.3,
+          "humidity": 54,
+          "cloud": 6,
+          "wind_kmh": 4,
+          "wind_deg": 239,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            28.0
+          ]
+        },
+        "Akhisar": {
+          "temperature": 6.5,
+          "humidity": 64,
+          "cloud": 5,
+          "wind_kmh": 3,
+          "wind_deg": 202,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            27.75
+          ]
+        },
+        "Alaşehir": {
+          "temperature": 6.7,
+          "humidity": 50,
+          "cloud": 29,
+          "wind_kmh": 5,
+          "wind_deg": 225,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.25,
+            28.5
+          ]
+        },
+        "Demirci": {
+          "temperature": 3.9,
+          "humidity": 58,
+          "cloud": 38,
+          "wind_kmh": 4,
+          "wind_deg": 165,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            28.75
+          ]
+        },
+        "Gölmarmara": {
+          "temperature": 8.5,
+          "humidity": 50,
+          "cloud": 5,
+          "wind_kmh": 2,
+          "wind_deg": 88,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            28.0
+          ]
+        },
+        "Gördes": {
+          "temperature": 5.0,
+          "humidity": 55,
+          "cloud": 43,
+          "wind_kmh": 6,
+          "wind_deg": 134,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            28.25
+          ]
+        },
+        "Kırkağaç": {
+          "temperature": 6.5,
+          "humidity": 64,
+          "cloud": 5,
+          "wind_kmh": 3,
+          "wind_deg": 202,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            27.75
+          ]
+        },
+        "Köprübaşı": {
+          "temperature": 6.6,
+          "humidity": 53,
+          "cloud": 41,
+          "wind_kmh": 4,
+          "wind_deg": 65,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            28.5
+          ]
+        },
+        "Kula": {
+          "temperature": 5.6,
+          "humidity": 52,
+          "cloud": 14,
+          "wind_kmh": 4,
+          "wind_deg": 114,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            28.75
+          ]
+        },
+        "Salihli": {
+          "temperature": 9.3,
+          "humidity": 48,
+          "cloud": 7,
+          "wind_kmh": 3,
+          "wind_deg": 280,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            28.25
+          ]
+        },
+        "Sarıgöl": {
+          "temperature": 7.8,
+          "humidity": 44,
+          "cloud": 12,
+          "wind_kmh": 5,
+          "wind_deg": 106,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.25,
+            28.75
+          ]
+        },
+        "Saruhanlı": {
+          "temperature": 8.0,
+          "humidity": 58,
+          "cloud": 5,
+          "wind_kmh": 3,
+          "wind_deg": 22,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            27.5
+          ]
+        },
+        "Selendi": {
+          "temperature": 6.0,
+          "humidity": 52,
+          "cloud": 23,
+          "wind_kmh": 2,
+          "wind_deg": 68,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            28.75
+          ]
+        },
+        "Soma": {
+          "temperature": 7.6,
+          "humidity": 62,
+          "cloud": 5,
+          "wind_kmh": 4,
+          "wind_deg": 181,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.25,
+            27.5
+          ]
+        },
+        "Şehzadeler": {
+          "temperature": 7.3,
+          "humidity": 58,
+          "cloud": 5,
+          "wind_kmh": 5,
+          "wind_deg": 172,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            27.5
+          ]
+        },
+        "Turgutlu": {
+          "temperature": 8.3,
+          "humidity": 54,
+          "cloud": 5,
+          "wind_kmh": 6,
+          "wind_deg": 184,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            27.75
+          ]
+        },
+        "Yunusemre": {
+          "temperature": 8.0,
+          "humidity": 49,
+          "cloud": 16,
+          "wind_kmh": 6,
+          "wind_deg": 151,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            27.25
+          ]
+        }
+      }
+    },
+    {
+      "validUTC": "2026-12-31T18:00:00",
+      "validTSI": "31.12.2026 21:00",
+      "forecastHour": 24,
+      "source": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f024",
+      "fields": {
+        "temp": {
+          "data": {
+            "Ahmetli": {
+              "value": 280.9001953125,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 278.7401953125,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 278.0001953125,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 276.4701953125,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 280.35019531250003,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 277.3701953125,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 278.7401953125,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 278.9601953125,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 278.0501953125,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 281.2801953125,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 279.6201953125,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 279.8901953125,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 278.6301953125,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 278.8901953125,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 278.9401953125,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 279.98019531250003,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 280.0201953125,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            414932176,
+            415801921
+          ],
+          "sha256": "f2ab14a1efa46551640d9731794c7267d78b503c0a67e494a4123417419f01fb",
+          "bytes": 869746,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f024"
+        },
+        "rh": {
+          "data": {
+            "Ahmetli": {
+              "value": 39.900000000000006,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 61.7,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 56.6,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 51.6,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 51.400000000000006,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 51.1,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 61.7,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 51.900000000000006,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 49.7,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 40.7,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 47.5,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 60.6,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 50.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 65.9,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 54.1,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 49.7,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 48.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            417898845,
+            418678401
+          ],
+          "sha256": "88a8d548427c451277a520255a5f37140bb70ba0f1852bafb7f1f18a4b2deef8",
+          "bytes": 779557,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f024"
+        },
+        "u": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.27696533203125,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": -0.31303466796875,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 1.66696533203125,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": -0.90303466796875,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": -1.54303466796875,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": -1.5630346679687501,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": -0.31303466796875,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": -1.50303466796875,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": -1.64303466796875,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": -0.16303466796875,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": -1.18303466796875,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.08696533203125,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": -1.53303466796875,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": -0.53303466796875,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.65696533203125,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.18696533203125001,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": -0.70303466796875,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            420941248,
+            421907094
+          ],
+          "sha256": "86895149abb42fbc00f66463511b0df15f1ec2282b6495b1f5fec12982798c5e",
+          "bytes": 965847,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f024"
+        },
+        "v": {
+          "data": {
+            "Ahmetli": {
+              "value": 1.33628173828125,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.65628173828125,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 1.24628173828125,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 1.0162817382812501,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": -0.14371826171875,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.98628173828125,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.65628173828125,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.00628173828125,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 1.32628173828125,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.9562817382812501,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 1.47628173828125,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": -0.18371826171875,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.04628173828125,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.60628173828125,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 1.83628173828125,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 1.86628173828125,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 1.83628173828125,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            421907095,
+            422853359
+          ],
+          "sha256": "46ac1228173f768359c4bec8b9dc7563af7dc8ee0ca9a75e91169220116b84d2",
+          "bytes": 946265,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f024"
+        },
+        "rate": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            424084686,
+            424671936
+          ],
+          "sha256": "331b492eae90b32f68c10b578d8b03f94ab1cad478048d0f34e47f94acdf8a9c",
+          "bytes": 587251,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f024"
+        },
+        "snow": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            427814874,
+            427851196
+          ],
+          "sha256": "fe59b074a580468a78048ad4cbb2b320395479b42b6906b032de9e0b40a84185",
+          "bytes": 36323,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f024"
+        },
+        "ice": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            427851197,
+            427851467
+          ],
+          "sha256": "51d3740c623995c746bacc3714692fd05c56ed77849ccfe40f383384e669c841",
+          "bytes": 271,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f024"
+        },
+        "freezing": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            427851468,
+            427852164
+          ],
+          "sha256": "2013eb5aa8efd0393761f6505881648c046279f3e5f4b57931d831eb182d1b22",
+          "bytes": 697,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f024"
+        },
+        "rain": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            427852165,
+            427957282
+          ],
+          "sha256": "8769170b709ab2ec3401f094607dfe275fc4e25e84e756559525dc24c3b0dc91",
+          "bytes": 105118,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f024"
+        },
+        "cloud": {
+          "data": {
+            "Ahmetli": {
+              "value": 99.4,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 66.60000000000001,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 68.4,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 6.1000000000000005,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 100.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 32.9,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 66.60000000000001,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 30.5,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 24.200000000000003,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 99.9,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 7.2,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 70.8,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 5.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 65.2,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 95.5,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 76.60000000000001,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 99.5,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            444518929,
+            445350829
+          ],
+          "sha256": "d80013a704f9f68f6c9fb21021ff07b3b2e70056e6ec79c5540c065dcfe8c2a4",
+          "bytes": 831901,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f024"
+        }
+      },
+      "districts": {
+        "Ahmetli": {
+          "temperature": 7.8,
+          "humidity": 40,
+          "cloud": 99,
+          "wind_kmh": 5,
+          "wind_deg": 192,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            28.0
+          ]
+        },
+        "Akhisar": {
+          "temperature": 5.6,
+          "humidity": 62,
+          "cloud": 67,
+          "wind_kmh": 3,
+          "wind_deg": 154,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            27.75
+          ]
+        },
+        "Alaşehir": {
+          "temperature": 4.9,
+          "humidity": 57,
+          "cloud": 68,
+          "wind_kmh": 7,
+          "wind_deg": 233,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.25,
+            28.5
+          ]
+        },
+        "Demirci": {
+          "temperature": 3.3,
+          "humidity": 52,
+          "cloud": 6,
+          "wind_kmh": 5,
+          "wind_deg": 138,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            28.75
+          ]
+        },
+        "Gölmarmara": {
+          "temperature": 7.2,
+          "humidity": 51,
+          "cloud": 100,
+          "wind_kmh": 6,
+          "wind_deg": 85,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            28.0
+          ]
+        },
+        "Gördes": {
+          "temperature": 4.2,
+          "humidity": 51,
+          "cloud": 33,
+          "wind_kmh": 7,
+          "wind_deg": 122,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            28.25
+          ]
+        },
+        "Kırkağaç": {
+          "temperature": 5.6,
+          "humidity": 62,
+          "cloud": 67,
+          "wind_kmh": 3,
+          "wind_deg": 154,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            27.75
+          ]
+        },
+        "Köprübaşı": {
+          "temperature": 5.8,
+          "humidity": 52,
+          "cloud": 30,
+          "wind_kmh": 5,
+          "wind_deg": 90,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            28.5
+          ]
+        },
+        "Kula": {
+          "temperature": 4.9,
+          "humidity": 50,
+          "cloud": 24,
+          "wind_kmh": 8,
+          "wind_deg": 129,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            28.75
+          ]
+        },
+        "Salihli": {
+          "temperature": 8.1,
+          "humidity": 41,
+          "cloud": 100,
+          "wind_kmh": 3,
+          "wind_deg": 170,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            28.25
+          ]
+        },
+        "Sarıgöl": {
+          "temperature": 6.5,
+          "humidity": 48,
+          "cloud": 7,
+          "wind_kmh": 7,
+          "wind_deg": 141,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.25,
+            28.75
+          ]
+        },
+        "Saruhanlı": {
+          "temperature": 6.7,
+          "humidity": 61,
+          "cloud": 71,
+          "wind_kmh": 1,
+          "wind_deg": 335,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            27.5
+          ]
+        },
+        "Selendi": {
+          "temperature": 5.5,
+          "humidity": 50,
+          "cloud": 5,
+          "wind_kmh": 6,
+          "wind_deg": 92,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            28.75
+          ]
+        },
+        "Soma": {
+          "temperature": 5.7,
+          "humidity": 66,
+          "cloud": 65,
+          "wind_kmh": 3,
+          "wind_deg": 139,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.25,
+            27.5
+          ]
+        },
+        "Şehzadeler": {
+          "temperature": 5.8,
+          "humidity": 54,
+          "cloud": 96,
+          "wind_kmh": 7,
+          "wind_deg": 200,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            27.5
+          ]
+        },
+        "Turgutlu": {
+          "temperature": 6.8,
+          "humidity": 50,
+          "cloud": 77,
+          "wind_kmh": 7,
+          "wind_deg": 186,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            27.75
+          ]
+        },
+        "Yunusemre": {
+          "temperature": 6.9,
+          "humidity": 48,
+          "cloud": 100,
+          "wind_kmh": 7,
+          "wind_deg": 159,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            27.25
+          ]
+        }
+      }
+    },
+    {
+      "validUTC": "2026-12-31T21:00:00",
+      "validTSI": "01.01.2027 00:00",
+      "forecastHour": 27,
+      "source": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f027",
+      "fields": {
+        "temp": {
+          "data": {
+            "Ahmetli": {
+              "value": 280.02328125,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 277.75328125,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 277.37328125,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 276.03328125,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 279.57328125,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 276.94328125,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 277.75328125,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 278.16328125,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 277.36328125,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 280.42328125,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 278.74328125,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 278.78328125,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 277.96328125,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 278.05328125,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 278.48328125,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 279.45328125000003,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 279.77328125,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            414633737,
+            415505114
+          ],
+          "sha256": "7cdb90f78a9b31b2d6ac081bd0fc859560257880999383c01da8a713ad9329f3",
+          "bytes": 871378,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f027"
+        },
+        "rh": {
+          "data": {
+            "Ahmetli": {
+              "value": 47.900000000000006,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 68.10000000000001,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 50.400000000000006,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 48.7,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 52.900000000000006,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 51.800000000000004,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 68.10000000000001,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 51.6,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 49.7,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 47.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 41.5,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 62.7,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 50.400000000000006,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 65.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 56.6,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 55.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 52.7,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            417597045,
+            418377921
+          ],
+          "sha256": "5f4d3984f28183ccf54bbe5608855b7f67800388bb5802859ed5c5313828944f",
+          "bytes": 780877,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f027"
+        },
+        "u": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.253916015625,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.183916015625,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 2.223916015625,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": -1.086083984375,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": -1.176083984375,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": -1.546083984375,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.183916015625,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": -1.576083984375,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": -1.916083984375,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.013916015625,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": -1.066083984375,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": -0.126083984375,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": -2.156083984375,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": -0.366083984375,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.8339160156250001,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": -0.006083984375,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": -1.086083984375,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            420641670,
+            421604986
+          ],
+          "sha256": "6156b0fda34aadc2154edec3d725a91452e8dbee072fdacff18115befe698c6a",
+          "bytes": 963317,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f027"
+        },
+        "v": {
+          "data": {
+            "Ahmetli": {
+              "value": 1.84066162109375,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 1.11066162109375,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 1.46066162109375,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 1.02066162109375,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.42066162109375,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 1.11066162109375,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 1.11066162109375,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.25066162109375,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 1.27066162109375,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.80066162109375,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 1.73066162109375,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": -0.21933837890625,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.07066162109375,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.49066162109375,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 2.33066162109375,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 1.97066162109375,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 2.10066162109375,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            421604987,
+            422549121
+          ],
+          "sha256": "d8121337480d69782a42d379c7110bff4610a08cc3144cb77a51055b3a924998",
+          "bytes": 944135,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f027"
+        },
+        "rate": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            423767568,
+            424349659
+          ],
+          "sha256": "23eb07526190c475226b96cebc5968d48dfc4bbe7d42443034f1e2b9adc36a15",
+          "bytes": 582092,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f027"
+        },
+        "snow": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            427331955,
+            427368786
+          ],
+          "sha256": "bd4e0653eb7f4900cf2ff7f259bdeaad1d61f302cd9f8772f62ee8b83bf4c9a3",
+          "bytes": 36832,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f027"
+        },
+        "ice": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            427368787,
+            427369036
+          ],
+          "sha256": "6705fc4b3f68c6a3add9c99ef58475f16315baf028992b2081613733451be049",
+          "bytes": 250,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f027"
+        },
+        "freezing": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            427369037,
+            427369588
+          ],
+          "sha256": "041cd307cb21d1a5645451bd1621bdca0418d014904e3829146addce0a3c24e9",
+          "bytes": 552,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f027"
+        },
+        "rain": {
+          "data": {
+            "Ahmetli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 0.0,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 0.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 0.0,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 0.0,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 0.0,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            427369589,
+            427473033
+          ],
+          "sha256": "59208756f1cb21b5acd0f3b7d742375c9b83466166895cbaec1a8365cf86ee99",
+          "bytes": 103445,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f027"
+        },
+        "cloud": {
+          "data": {
+            "Ahmetli": {
+              "value": 65.8,
+              "lat": 38.5,
+              "lon": 28.0
+            },
+            "Akhisar": {
+              "value": 84.7,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Alaşehir": {
+              "value": 30.8,
+              "lat": 38.25,
+              "lon": 28.5
+            },
+            "Demirci": {
+              "value": 13.200000000000001,
+              "lat": 39.0,
+              "lon": 28.75
+            },
+            "Gölmarmara": {
+              "value": 69.2,
+              "lat": 38.75,
+              "lon": 28.0
+            },
+            "Gördes": {
+              "value": 5.5,
+              "lat": 39.0,
+              "lon": 28.25
+            },
+            "Kırkağaç": {
+              "value": 84.7,
+              "lat": 39.0,
+              "lon": 27.75
+            },
+            "Köprübaşı": {
+              "value": 5.0,
+              "lat": 38.75,
+              "lon": 28.5
+            },
+            "Kula": {
+              "value": 5.0,
+              "lat": 38.5,
+              "lon": 28.75
+            },
+            "Salihli": {
+              "value": 24.1,
+              "lat": 38.5,
+              "lon": 28.25
+            },
+            "Sarıgöl": {
+              "value": 5.0,
+              "lat": 38.25,
+              "lon": 28.75
+            },
+            "Saruhanlı": {
+              "value": 26.200000000000003,
+              "lat": 38.75,
+              "lon": 27.5
+            },
+            "Selendi": {
+              "value": 14.700000000000001,
+              "lat": 38.75,
+              "lon": 28.75
+            },
+            "Soma": {
+              "value": 53.900000000000006,
+              "lat": 39.25,
+              "lon": 27.5
+            },
+            "Şehzadeler": {
+              "value": 5.1000000000000005,
+              "lat": 38.5,
+              "lon": 27.5
+            },
+            "Turgutlu": {
+              "value": 15.600000000000001,
+              "lat": 38.5,
+              "lon": 27.75
+            },
+            "Yunusemre": {
+              "value": 6.1000000000000005,
+              "lat": 38.5,
+              "lon": 27.25
+            }
+          },
+          "range": [
+            443620682,
+            444455291
+          ],
+          "sha256": "22505ff41e098648f4f11a0a6039eacd452bfbdb7f3c26d13b0cfd65b720b005",
+          "bytes": 834610,
+          "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261230/18/atmos/gfs.t18z.pgrb2.0p25.f027"
+        }
+      },
+      "districts": {
+        "Ahmetli": {
+          "temperature": 6.9,
+          "humidity": 48,
+          "cloud": 66,
+          "wind_kmh": 7,
+          "wind_deg": 188,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            28.0
+          ]
+        },
+        "Akhisar": {
+          "temperature": 4.6,
+          "humidity": 68,
+          "cloud": 85,
+          "wind_kmh": 4,
+          "wind_deg": 189,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            27.75
+          ]
+        },
+        "Alaşehir": {
+          "temperature": 4.2,
+          "humidity": 50,
+          "cloud": 31,
+          "wind_kmh": 10,
+          "wind_deg": 237,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.25,
+            28.5
+          ]
+        },
+        "Demirci": {
+          "temperature": 2.9,
+          "humidity": 49,
+          "cloud": 13,
+          "wind_kmh": 5,
+          "wind_deg": 133,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            28.75
+          ]
+        },
+        "Gölmarmara": {
+          "temperature": 6.4,
+          "humidity": 53,
+          "cloud": 69,
+          "wind_kmh": 4,
+          "wind_deg": 110,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            28.0
+          ]
+        },
+        "Gördes": {
+          "temperature": 3.8,
+          "humidity": 52,
+          "cloud": 6,
+          "wind_kmh": 7,
+          "wind_deg": 126,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            28.25
+          ]
+        },
+        "Kırkağaç": {
+          "temperature": 4.6,
+          "humidity": 68,
+          "cloud": 85,
+          "wind_kmh": 4,
+          "wind_deg": 189,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.0,
+            27.75
+          ]
+        },
+        "Köprübaşı": {
+          "temperature": 5.0,
+          "humidity": 52,
+          "cloud": 5,
+          "wind_kmh": 6,
+          "wind_deg": 99,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            28.5
+          ]
+        },
+        "Kula": {
+          "temperature": 4.2,
+          "humidity": 50,
+          "cloud": 5,
+          "wind_kmh": 8,
+          "wind_deg": 124,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            28.75
+          ]
+        },
+        "Salihli": {
+          "temperature": 7.3,
+          "humidity": 47,
+          "cloud": 24,
+          "wind_kmh": 3,
+          "wind_deg": 181,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            28.25
+          ]
+        },
+        "Sarıgöl": {
+          "temperature": 5.6,
+          "humidity": 42,
+          "cloud": 5,
+          "wind_kmh": 7,
+          "wind_deg": 148,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.25,
+            28.75
+          ]
+        },
+        "Saruhanlı": {
+          "temperature": 5.6,
+          "humidity": 63,
+          "cloud": 26,
+          "wind_kmh": 1,
+          "wind_deg": 30,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            27.5
+          ]
+        },
+        "Selendi": {
+          "temperature": 4.8,
+          "humidity": 50,
+          "cloud": 15,
+          "wind_kmh": 8,
+          "wind_deg": 92,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.75,
+            28.75
+          ]
+        },
+        "Soma": {
+          "temperature": 4.9,
+          "humidity": 65,
+          "cloud": 54,
+          "wind_kmh": 2,
+          "wind_deg": 143,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            39.25,
+            27.5
+          ]
+        },
+        "Şehzadeler": {
+          "temperature": 5.3,
+          "humidity": 57,
+          "cloud": 5,
+          "wind_kmh": 9,
+          "wind_deg": 200,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            27.5
+          ]
+        },
+        "Turgutlu": {
+          "temperature": 6.3,
+          "humidity": 55,
+          "cloud": 16,
+          "wind_kmh": 7,
+          "wind_deg": 180,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            27.75
+          ]
+        },
+        "Yunusemre": {
+          "temperature": 6.6,
+          "humidity": 53,
+          "cloud": 6,
+          "wind_kmh": 9,
+          "wind_deg": 153,
+          "rate_mm_hour": 0,
+          "snow": false,
+          "rain": false,
+          "freezing": false,
+          "ice": false,
+          "grid": [
+            38.5,
+            27.25
+          ]
+        }
+      }
+    }
+  ]
+}
