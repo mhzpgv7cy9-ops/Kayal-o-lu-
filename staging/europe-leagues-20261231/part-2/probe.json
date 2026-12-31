@@ -30,7 +30,7 @@
             "start_time": "0.021029",
             "duration_ts": 4838400,
             "duration": "315.000000",
-            "bit_rate": "221728",
+            "bit_rate": "221836",
             "bits_per_raw_sample": "8",
             "nb_frames": "9450",
             "extradata_size": 37,
@@ -83,7 +83,7 @@
             "start_time": "0.000000",
             "duration_ts": 15120000,
             "duration": "315.000000",
-            "bit_rate": "126602",
+            "bit_rate": "126588",
             "nb_frames": "14767",
             "extradata_size": 5,
             "disposition": {
@@ -121,8 +121,8 @@
         "format_long_name": "QuickTime / MOV",
         "start_time": "0.000000",
         "duration": "315.021029",
-        "size": "13989579",
-        "bit_rate": "355267",
+        "size": "13993276",
+        "bit_rate": "355361",
         "probe_score": 100,
         "tags": {
             "major_brand": "isom",
