@@ -1,0 +1,34 @@
+[
+  {
+    "name": "01-wide",
+    "rawVoiceSeconds": 5.48,
+    "preservedSamples": 263040,
+    "prePauseMs": 40,
+    "postPauseMs": 350,
+    "totalSeconds": 5.9
+  },
+  {
+    "name": "02-front",
+    "rawVoiceSeconds": 6.08,
+    "preservedSamples": 291840,
+    "prePauseMs": 40,
+    "postPauseMs": 390,
+    "totalSeconds": 6.533333333333333
+  },
+  {
+    "name": "03-side",
+    "rawVoiceSeconds": 8.0,
+    "preservedSamples": 384000,
+    "prePauseMs": 40,
+    "postPauseMs": 370,
+    "totalSeconds": 8.433333333333334
+  },
+  {
+    "name": "04-front",
+    "rawVoiceSeconds": 4.28,
+    "preservedSamples": 205440,
+    "prePauseMs": 40,
+    "postPauseMs": 420,
+    "totalSeconds": 4.766666666666667
+  }
+]

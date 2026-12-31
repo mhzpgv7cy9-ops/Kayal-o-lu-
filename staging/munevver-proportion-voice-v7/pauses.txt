@@ -1,0 +1,14 @@
+frame=    0 fps=0.0 q=-0.0 size=N/A time=00:00:00.14 bitrate=N/A speed=23.4x    [silencedetect @ 0x563330796e80] silence_start: 1.8371
+[silencedetect @ 0x563330796e80] silence_end: 2.11406 | silence_duration: 0.276958
+[silencedetect @ 0x563330796e80] silence_start: 5.44746
+[silencedetect @ 0x563330796e80] silence_end: 5.96104 | silence_duration: 0.513583
+[silencedetect @ 0x563330796e80] silence_start: 11.9154
+[silencedetect @ 0x563330796e80] silence_end: 12.4735 | silence_duration: 0.558063
+[silencedetect @ 0x563330796e80] silence_start: 16.8992
+[silencedetect @ 0x563330796e80] silence_end: 17.2346 | silence_duration: 0.335333
+[silencedetect @ 0x563330796e80] silence_start: 20.3306
+[silencedetect @ 0x563330796e80] silence_end: 20.9223 | silence_duration: 0.591625
+[silencedetect @ 0x563330796e80] silence_start: 23.5026
+[silencedetect @ 0x563330796e80] silence_end: 23.735 | silence_duration: 0.232396
+[silencedetect @ 0x563330796e80] silence_start: 25.1497
+[silencedetect @ 0x563330796e80] silence_end: 25.6427 | silence_duration: 0.492937

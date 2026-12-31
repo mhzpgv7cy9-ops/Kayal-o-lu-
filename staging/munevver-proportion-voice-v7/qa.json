@@ -1,0 +1,11 @@
+{
+  "duration": 25.654362,
+  "frames": 769,
+  "bytes": 2360567,
+  "sha256": "701f091f3026f6a1d846d8350d98744d930e99c742791cfdbb80a190b8d06eba",
+  "lufs": -16.1,
+  "truePeakDBTP": -3.1,
+  "fullDecodePassed": true,
+  "changed": "Same EMA voice, speed .90, three regenerated proportionate high-desk camera plates, short Turkish phrasing, explicit pronunciation, retained full speech with sentence pauses, global two-pass loudnorm and recomputed lip sync",
+  "ASRstatus": "passed"
+}

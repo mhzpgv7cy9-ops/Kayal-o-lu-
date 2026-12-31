@@ -1,0 +1,109 @@
+{
+  "before": {
+    "text": "İyi akşamlar sayın izleyiciler. Kayalı oğlu sport televizyonunun yeni stüdyosundan herkese merhaba. Günün önemli gelişmelerini, Manissa ve Akisardan haberleri, sport dünyasındaki son durumu birlikte değerlendireceğiz. Her haberin ardından stüdyomuza dönecek, bir sonraki gelişmenin ayrıntılarını ekranlarımıza taşıyacağız. Önce başlıklarımız, münevver şimşekle ana haber. Şimdi haberlerimize geçiyoruz.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.76,
+        "text": " İyi akşamlar sayın izleyiciler."
+      },
+      {
+        "start": 1.76,
+        "end": 5.36,
+        "text": " Kayalı oğlu sport televizyonunun yeni stüdyosundan herkese merhaba."
+      },
+      {
+        "start": 5.36,
+        "end": 6.88,
+        "text": " Günün önemli gelişmelerini,"
+      },
+      {
+        "start": 6.88,
+        "end": 8.84,
+        "text": " Manissa ve Akisardan haberleri,"
+      },
+      {
+        "start": 8.84,
+        "end": 11.84,
+        "text": " sport dünyasındaki son durumu birlikte değerlendireceğiz."
+      },
+      {
+        "start": 11.84,
+        "end": 14.120000000000001,
+        "text": " Her haberin ardından stüdyomuza dönecek,"
+      },
+      {
+        "start": 14.120000000000001,
+        "end": 17.400000000000002,
+        "text": " bir sonraki gelişmenin ayrıntılarını ekranlarımıza taşıyacağız."
+      },
+      {
+        "start": 17.400000000000002,
+        "end": 18.64,
+        "text": " Önce başlıklarımız,"
+      },
+      {
+        "start": 18.64,
+        "end": 20.400000000000002,
+        "text": " münevver şimşekle ana haber."
+      },
+      {
+        "start": 20.400000000000002,
+        "end": 22.240000000000002,
+        "text": " Şimdi haberlerimize geçiyoruz."
+      }
+    ],
+    "seconds": 2.26
+  },
+  "after": {
+    "text": "Merhaba, ben Münevver Şimşek. Kayalı Olsport Televizyonunun yeni stüdyosuna hoş geldiniz. Akisar ve Manisadan gelişmeleri, Künçür Sanat Dünyasını ve Spor Gündemini birlikte takip edeceğiz. Football'da Teffefe'nin, Basketball'da NBA'nin açıklamalarını aktaracağız. Takımların haberlerini de ayrıntılarıyla değerlendireceğiz. Her haberden sonra yeniden stüdyomuza döneceğiz. Hazırsanız başlayalım.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.0,
+        "text": " Merhaba, ben Münevver Şimşek."
+      },
+      {
+        "start": 2.0,
+        "end": 5.7,
+        "text": " Kayalı Olsport Televizyonunun yeni stüdyosuna hoş geldiniz."
+      },
+      {
+        "start": 5.7,
+        "end": 8.120000000000001,
+        "text": " Akisar ve Manisadan gelişmeleri,"
+      },
+      {
+        "start": 8.120000000000001,
+        "end": 12.200000000000001,
+        "text": " Künçür Sanat Dünyasını ve Spor Gündemini birlikte takip edeceğiz."
+      },
+      {
+        "start": 12.200000000000001,
+        "end": 13.92,
+        "text": " Football'da Teffefe'nin,"
+      },
+      {
+        "start": 13.92,
+        "end": 17.1,
+        "text": " Basketball'da NBA'nin açıklamalarını aktaracağız."
+      },
+      {
+        "start": 17.1,
+        "end": 20.64,
+        "text": " Takımların haberlerini de ayrıntılarıyla değerlendireceğiz."
+      },
+      {
+        "start": 20.64,
+        "end": 23.6,
+        "text": " Her haberden sonra yeniden stüdyomuza döneceğiz."
+      },
+      {
+        "start": 23.6,
+        "end": 25.400000000000002,
+        "text": " Hazırsanız başlayalım."
+      }
+    ],
+    "seconds": 2.04
+  }
+}
