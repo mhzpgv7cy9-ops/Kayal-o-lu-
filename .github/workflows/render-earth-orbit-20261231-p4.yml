@@ -1,0 +1,50 @@
+name: Yeryuzu Yorungeden raw archive episode 4 (isolated)
+on:
+  push:
+    branches: ['staging/earth-orbit-20261231-p4']
+    paths: ['.github/workflows/render-earth-orbit-20261231-p4.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    if: github.ref == 'refs/heads/staging/earth-orbit-20261231-p4'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/earth-orbit-20261231-p4
+          fetch-depth: 1
+          sparse-checkout: |
+            staging/apollo11-20261231
+            staging/earth-orbit-20261231-p4
+      - name: Original NASA raw photo sequences with Turkish narrative
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$GITHUB_WORKSPACE/staging/earth-orbit-20261231-p4"
+          work="$RUNNER_TEMP/earth-p4"
+          mkdir -p "$work"
+          cp "$root/render.py" "$root/part.json" "$work/"
+          cd "$work"
+          echo 'a931758a807a7c060f6aaddb6a26114777eccb40177eb69ef4d8bef833572f20  render.py' | sha256sum -c -
+          echo 'c8e042ee8c6d033efc8253a33c20c71b6f7ae83e2551f048f1f65eb36ef653a0  part.json' | sha256sum -c -
+          base64 -d "$GITHUB_WORKSPACE/staging/apollo11-20261231/input.b64" > voice-pack.zip
+          echo 'e4c8d49a3644b322cd0c5905d18af1d75f16369e20b32e760164106853f81e1b  voice-pack.zip' | sha256sum -c -
+          unzip -q voice-pack.zip 'ema/*'
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then sudo apt-get update -qq; sudo apt-get install -y ffmpeg fonts-dejavu-core; fi
+          python3 render.py --prepare &
+          download_pid=$!
+          bash ema/restore.sh
+          wait "$download_pid"
+          EMA_THREADS=3 ema/venv/bin/python ema/render.py --feed script.json --out voices --speed .94 --seed 104 > narration-qa.jsonl
+          python3 render.py
+          (cd out; sha256sum -c manifest.sha256)
+          cp out/* narration-qa.jsonl "$root/"
+          (cd "$root";sha256sum -c manifest.sha256)
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add 'staging/earth-orbit-20261231-p4'
+          git commit -m "Verified original NASA video-only Earth documentary part 4"
+          git push origin HEAD:refs/heads/staging/earth-orbit-20261231-p4
