@@ -1,0 +1,41 @@
+{
+  "immutableCommit": "d4b9bae1b58c9705679187161630e0fd05e551ba",
+  "rawFetchVerified": true,
+  "rightsAssetCount": 33,
+  "fullDecodePassed": true,
+  "chapters": [
+    {
+      "file": "Tribunlerin-Hikayesi-Bolum-1.mp4",
+      "duration": 457.3,
+      "size": 49243752,
+      "frames": 13719,
+      "averageAudioDb": -20.3,
+      "peakAudioDb": -3.6,
+      "silencesOver1_7s": [],
+      "fullDecodePassed": true,
+      "sha256": "64bcc9cf76ae4fe99a06d8bcf3c8bbd2febbcc946ad5a390190c2ac0c0c70133"
+    },
+    {
+      "file": "Tribunlerin-Hikayesi-Bolum-2.mp4",
+      "duration": 477.733333,
+      "size": 47928809,
+      "frames": 14332,
+      "averageAudioDb": -20.2,
+      "peakAudioDb": -0.0,
+      "silencesOver1_7s": [],
+      "fullDecodePassed": true,
+      "sha256": "4dae0180d5f37c6ba60117133d59dd5765e68fc1873bde09952fe29c5140a8ad"
+    },
+    {
+      "file": "Tribunlerin-Hikayesi-Bolum-3.mp4",
+      "duration": 491.866667,
+      "size": 54960317,
+      "frames": 14756,
+      "averageAudioDb": -20.2,
+      "peakAudioDb": -2.1,
+      "silencesOver1_7s": [],
+      "fullDecodePassed": true,
+      "sha256": "752fa9c66da3ac25859f8fa40a91a00e6dffb2b44889f63f7469a416b57f2b59"
+    }
+  ]
+}
