@@ -463,5 +463,42 @@
       "CC BY 4.0"
     ],
     "note": "Önceki Türkiye–AB temasına ait arşiv fotoğrafı; onay imzası görüntüsü değildir."
+  },
+  {
+    "id": "bahceli",
+    "name": "Devlet Bahçeli Ankara 2015 (cropped).jpg",
+    "label": "Devlet Bahçeli, Ankara • 2015",
+    "allowed": [
+      "Public domain",
+      "PDM"
+    ],
+    "note": "Voice of America arşiv fotoğrafı."
+  },
+  {
+    "id": "karabuk",
+    "name": "Karabük-steel.jpg",
+    "label": "Karabük demir çelik tesisi • Eylül 2011",
+    "allowed": [
+      "CC BY-SA 3.0"
+    ],
+    "note": "Sektörün arşiv görüntüsü; bu yılın üretim verileri ayrı."
+  },
+  {
+    "id": "kardemir",
+    "name": "Kardemir 1250003.jpg",
+    "label": "Kardemir demir çelik tesisi • 2013",
+    "allowed": [
+      "CC BY-SA 3.0"
+    ],
+    "note": "Arşiv tesisi; kasım üretim rakamları sektör toplamıdır."
+  },
+  {
+    "id": "erdemir",
+    "name": "Erdemir Demir.jpg",
+    "label": "Ereğli demir çelik tesisi • 2008 arşivi",
+    "allowed": [
+      "CC BY-SA 3.0"
+    ],
+    "note": "Sektör arşivi; güncel tesis üretim rakamı değildir."
   }
 ]
