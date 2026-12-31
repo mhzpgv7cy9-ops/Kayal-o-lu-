@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T15:01:45Z",
+  "updatedAt": "2026-12-31T15:08:14Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2711,6 +2711,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "878.466667s, 17 spor başlığı, 12 açık lisanslı gerçek fotoğraf, 17:32 TSİ veri kesimi. Suudi ve FIS o anki ara sonuç olarak belirtilir. Bağımsız A/V tam decode/SHA, −18.8 LUFS/−3.9 dBTP, müzik yok.",
       "publishedAt": "2026-12-31T15:01:45Z"
+    },
+    {
+      "id": "de0e2cf84bdfe1bcecbb849bbbadb0095cc476f3e2db0a3ab89aa186ed20fa8d",
+      "sha256": "de0e2cf84bdfe1bcecbb849bbbadb0095cc476f3e2db0a3ab89aa186ed20fa8d",
+      "title": "Ana Haber | Spor son gelişmeler • 18.03 TSİ",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 38,
+      "bytes": 1324115,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d1cf871f30555eb32268d32e2dd438decf332fb7/staging/ana-sport-update-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d1cf871f30555eb32268d32e2dd438decf332fb7/staging/ana-sport-update-20261231/rights.json",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "38.000s, özgün aynı Münevver anlatımı, 18.03 TSİ Saudi skor & kayak gelişmesi ara sonuç olarak etiketli; hakları doğrulanmış gerçek görsel, müzik yok. Bağımsız tam A/V decode SHA, −17.0 LUFS/−5.2dBTP.",
+      "publishedAt": "2026-12-31T15:08:14Z"
     }
   ],
   "retiredIds": [
