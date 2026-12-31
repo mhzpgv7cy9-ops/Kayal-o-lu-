@@ -1,0 +1,168 @@
+{
+  "front": {
+    "title": "31 ARALIK • İNGİLTERE FUTBOLU",
+    "sub": "30 Aralık 2026 • 18. hafta sonuçları",
+    "lines": [
+      "Fulham 1–2 Arsenal",
+      "Manchester United 2–0 Sunderland",
+      "Ipswich Town 0–4 Chelsea",
+      "Aston Villa 2–5 Liverpool",
+      "4 maç • 16 gol"
+    ]
+  },
+  "arsenal": {
+    "title": "FULHAM 1–2 ARSENAL",
+    "sub": "30 Aralık • İngiltere Premier League",
+    "lines": [
+      "12′ Calvin Bassey • 1–0",
+      "20′ Piero Hincapié • 1–1",
+      "41′ Christos Tzolis • 1–2",
+      "Galibiyet atağı: David Raya’nın hızlı başlangıcı"
+    ]
+  },
+  "standings": {
+    "title": "31 ARALIK • PUAN TABLOSU",
+    "sub": "18. hafta sonrasındaki konum",
+    "lines": [
+      "Arsenal • 41 puan • lider",
+      "Liverpool • 33 • 4. sırada",
+      "Chelsea • 29 • 7. sırada",
+      "Aston Villa • 28 • 8. sırada",
+      "Manchester United / Sunderland • 17",
+      "Ipswich Town • 13 • son sıra"
+    ]
+  },
+  "transition": {
+    "title": "OYUN ANALİZİ",
+    "sub": "Spor Panorama • taktik değerlendirme",
+    "lines": [
+      "Top kazanma → oyun başlangıcı",
+      "Pas seçenekleri ve savunma arkası koşuları",
+      "Yerleşim • hücum geçişi • oyuncu rolleri",
+      "Kadronun farklı rollerdeki katkısı"
+    ]
+  },
+  "arsenal-form": {
+    "title": "ARSENAL • SAVUNMA",
+    "sub": "30 Aralık • güncel lig formu",
+    "lines": [
+      "41 puan • lider",
+      "Takipçilerine 6 puan fark",
+      "8 maçtır ligde gol yiyor",
+      "Son 7 lig maçında 5 beraberlik"
+    ]
+  },
+  "fixtures": {
+    "title": "YENİ YIL • SIRADAKİ EŞLEŞMELER",
+    "sub": "2–3 Ocak 2027 • Programlanan maçlar",
+    "lines": [
+      "2 Ocak • Arsenal – Ipswich",
+      "2 Ocak • Brighton – Manchester United",
+      "2 Ocak • Liverpool – Coventry",
+      "2 Ocak • Bournemouth – Aston Villa",
+      "3 Ocak • Chelsea – Newcastle"
+    ]
+  },
+  "united": {
+    "title": "MANCHESTER UNITED 2–0 SUNDERLAND",
+    "sub": "30 Aralık 2026",
+    "lines": [
+      "2′ Marcus Rashford • 1–0",
+      "25′ Robin Roefs penaltı kurtardı",
+      "67′ Bruno Fernandes • 2–0",
+      "2 maç üst üste galibiyet; 2 maç gol yemedi"
+    ]
+  },
+  "rashford": {
+    "title": "MARCUS RASHFORD",
+    "sub": "Son 4 lig maçı",
+    "lines": [
+      "2 GOL",
+      "3 ASİST",
+      "5 doğrudan gol katkısı",
+      "Santrfor rolü ve hücum bağlantısı"
+    ]
+  },
+  "united-form": {
+    "title": "MANCHESTER UNITED • FORM",
+    "sub": "Premier League • karşılaştırma",
+    "lines": [
+      "Aralık • 6 maç / 11 gol",
+      "Eylül–Kasım • 10 maç / 9 gol",
+      "Maç başına ortalama: 1,83 / 0,90",
+      "Sunderland: 0 isabetli şut"
+    ]
+  },
+  "chelsea": {
+    "title": "IPSWICH TOWN 0–4 CHELSEA",
+    "sub": "30 Aralık 2026",
+    "lines": [
+      "37′ Moisés Caicedo",
+      "50′ Moisés Caicedo",
+      "78′ Morgan Rogers",
+      "83′ João Pedro"
+    ]
+  },
+  "chelsea-stats": {
+    "title": "CHELSEA • ŞUT VERİLERİ",
+    "sub": "Ipswich karşılaşması",
+    "lines": [
+      "22 ŞUT",
+      "13 İSABET",
+      "4 GOL",
+      "Gol oranı: %18 / İsabetlilerde %31"
+    ]
+  },
+  "chelsea-form": {
+    "title": "CHELSEA • ARALIK",
+    "sub": "Premier League",
+    "lines": [
+      "6 maç • 15 gol",
+      "2,5 gol / maç",
+      "29 puan • 7. sıra",
+      "2 galibiyet üst üste"
+    ]
+  },
+  "villa": {
+    "title": "ASTON VILLA 2–5 LIVERPOOL",
+    "sub": "30 Aralık 2026",
+    "lines": [
+      "21′ Pau Torres • 1–0",
+      "26′ John McGinn • 2–0",
+      "40′ Tyrone Mings • kırmızı kart",
+      "45+8′ Trey Nyoni • 2–1",
+      "İkinci yarıda Liverpool 4 gol"
+    ]
+  },
+  "villa-flow": {
+    "title": "LIVERPOOL • GERİ DÖNÜŞ",
+    "sub": "İkinci yarı",
+    "lines": [
+      "62′ Alexis Mac Allister • 2–2",
+      "71′ Federico Chiesa • 2–3",
+      "87′ Lewis Koumas • 2–4",
+      "90′ Florian Wirtz • 2–5",
+      "Aston Villa 13 maçlık seri sona erdi"
+    ]
+  },
+  "wirtz": {
+    "title": "FLORIAN WIRTZ",
+    "sub": "Aston Villa deplasmanı",
+    "lines": [
+      "1 GOL",
+      "2 ASİST",
+      "8 lig asisti",
+      "Chiesa ve Koumas da oyuna sonradan girip gol attı"
+    ]
+  },
+  "opinion": {
+    "title": "2027 • SPOR YÖNETİMİ",
+    "sub": "31 Aralık 2026 • Gülengül Altınsay, Cumhuriyet",
+    "lines": [
+      "Köşe yazısı: 2027 hayali",
+      "Güven ve hesap verebilirlik",
+      "Kararların şeffaflığı",
+      "Saha içi spor ve kurum yönetimi"
+    ]
+  }
+}

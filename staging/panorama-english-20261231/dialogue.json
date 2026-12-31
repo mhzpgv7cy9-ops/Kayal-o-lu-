@@ -1,0 +1,213 @@
+{
+  "headlines": [
+    {
+      "name": "01-f",
+      "display": "Yılın son lig maçları",
+      "narration": "Kayalıoğluspor TV'de saat on dört, Spor Panorama'ya hoş geldiniz. Ben Derya Akın, Kerem Yalçın'la yılın son lig maçlarının oyun hikâyelerini değerlendireceğiz. Otuz Aralık akşamı oynanan dört İngiltere karşılaşmasının sonucu, bugün otuz bir Aralık spor basınında geniş yer aldı. Arsenal'in liderliğinden Liverpool'un dönüşüne, Manchester United'ın aralık formundan Chelsea'nin bitiriciliğine kadar öne çıkan ayrıntılara bakıyoruz.",
+      "media": "front"
+    },
+    {
+      "name": "02-m",
+      "display": "Dört maç, dört farklı hikâye",
+      "narration": "Merhaba Derya. Yılın son günü güzel bir futbol tablosuyla karşınızdayız. Bu karşılaşmaların her birinde farklı bir oyun unsuru öne çıktı. Birinde kalecinin hücumun başlangıcındaki rolü, diğerinde santrforun bağlantı oyunu, bir başkasında şut çeşitliliği ve sonuncusunda oyuncu değişikliklerinin etkisi. Dilersen liderden başlayalım.",
+      "media": "front"
+    },
+    {
+      "name": "03-f",
+      "display": "Fulham 1–2 Arsenal",
+      "narration": "Fulım kendi sahasında Arsenal'i ağırladı. Kalvin Bassey on ikinci dakikada ev sahibini öne geçirdi. Piero Hinkapiye yirminci dakikada skoru eşitledi. Kırk birinci dakikada Hristos Colis, konuk takımın ikinci golünü attı. Karşılaşmada ikinci yarıda gol çıkmadı ve Arsenal iki bir kazandı. İlk yarıda skorun iki kez yön değiştirmesi dikkat çekiyor.",
+      "media": "arsenal"
+    },
+    {
+      "name": "04-m",
+      "display": "Arsenal • Zirvede 6 puan fark",
+      "narration": "Lig liderinin bu sonucu puan tablosunda karşılık buldu. Arsenal kırk bir puana çıkarken en yakın takipçisi Mançestır Siti ile farkı altı puana yükseltti. Salı günü Siti ve Braytın berabere kalarak puan kaybetmişti. Geriden gelerek kazanabilmek, liderin bu fırsatı değerlendirmesi bakımından son derece önemliydi. Ocak ayına avantajlı giriyorlar.",
+      "media": "standings"
+    },
+    {
+      "name": "05-f",
+      "display": "Arsenal • Gollerin akışı",
+      "narration": "Eşitlik golü Fulım'ın golünden sekiz dakika sonra geldi. İlk yarı henüz bitmeden konuk takım öne geçti. Galibiyet golüyle sonuçlanan hücumu kaleci David Raya'nın topu hızlı şekilde oyuna sokması başlattı. Rakip savunmanın yerleşmesini beklemeden ve oyunun akışını doğru okuyarak yapılan bir hücum başlangıcı, bu örnekte takımın hanesine üç puan yazdırdı.",
+      "media": "arsenal"
+    },
+    {
+      "name": "06-m",
+      "display": "Kalecinin hücumdaki rolü",
+      "narration": "Bir kaleci topu kontrol ettiğinde iki yaygın seçenek vardır. Oyunu sakinleştirebilir veya uygun alan varsa hızlı başlatabilir. Rakibin savunma yerleşimi henüz tamamlanmadıysa hızlı çıkış fırsatı doğar. Kalecinin takım arkadaşlarının koşularını izlemesi, bu yüzden çok önemli. Her durumda aynı hızla başlamak yerine, hangi anda güvenli veya hızlı oynaması gerektiğini seçmesi gerekir.",
+      "media": "transition"
+    },
+    {
+      "name": "07-f",
+      "display": "Arsenal • Savunma sürekliliği",
+      "narration": "Galibiyetin yanında geliştirilmesi gereken alanları da görmek gerekir. Arsenal üst üste sekizinci lig maçında gol yedi. Takım güçlü bir puan avantajına sahip olsa da son yedi lig karşılaşmasının beşinde beraberlik yaşadı. Savunmadaki süreklilik, çok sayıda maçın oynanacağı yeni yıl döneminde özellikle önem taşıyacak.",
+      "media": "arsenal-form"
+    },
+    {
+      "name": "08-m",
+      "display": "Arsenal • 2 Ocak",
+      "narration": "Yeni yılın ilk haftasında Arsenal iki Ocak'ta İpsviç Taun takımını ağırlayacak. Fulım ise aynı tarihte Nottingham Forest deplasmanına gidecek. Arsenal'in liderlik avantajını sürdürmesi ve savunma istikrarını artırması, takımın yoğun fikstürü nasıl yönettiğiyle bağlantılı. Futbolcuların kısa aralıklarla sahaya çıktıkları dönemlerde topa sahipken dinlenme fırsatı da önem kazanır.",
+      "media": "fixtures"
+    },
+    {
+      "name": "09-f",
+      "display": "Manchester United 2–0 Sunderland",
+      "narration": "Şimdi Mançestır Yunayıtıd'a dönelim. Sandırlınd karşısında iki sıfır galip geldiler. İkinci dakikada Markıs Raşford skoru açtı. Yirmi beşinci dakikada ev sahibinin kullandığı penaltı kaleci Robin Rufs tarafından kurtarıldı. Bruno Fernandes altmış yedinci dakikada ikinci golü attı. Erken öne geçen United, ikinci gol için uzun süre bekledi.",
+      "media": "united"
+    },
+    {
+      "name": "10-m",
+      "display": "United • İlk peş peşe galibiyet",
+      "narration": "Bir önceki hafta Nottingham Forest karşısında da iki sıfır kazanmışlardı. Sandırlınd galibiyetiyle bu sezon ligde ilk kez üst üste iki maç kazandılar. Üstelik iki karşılaşmada da gol yemediler. Mançestır Yunayıtıd on yedi puana yükseldi, rakibi de on yedi puanda kaldı. Düşme hattıyla arasındaki fark dört puan oldu.",
+      "media": "standings"
+    },
+    {
+      "name": "11-f",
+      "display": "Marcus Rashford • 5 gol katkısı",
+      "narration": "Bu galibiyet serisinde Raşford'un katkısı dikkat çekiyor. Son dört lig maçında iki gol ve üç asisti var. Beş gole doğrudan katkı sağladı. Teknik direktör Mauricio Poçetino oyuncuyu santrfor olarak değerlendiriyor. Bir oyuncu arkadaşlarını kaleyle buluşturuyor ve kendisi de skor üretiyorsa, sadece attığı gollere bakarak performansını değerlendirmek eksik kalır.",
+      "media": "rashford"
+    },
+    {
+      "name": "12-m",
+      "display": "Santrfor ve bağlantı oyunu",
+      "narration": "Santrfor rolünde ceza alanına girmek kadar takım arkadaşlarıyla bağlantı kurmak da önemli olabilir. Bir futbolcu geriye gelerek pas seçeneği oluşturabilir. Savunmanın dikkatini üzerine çekebilir veya arkaya koşarak boşluk açabilir. Raşford'un asist ve gol sayılarının birlikte yükselmesi, golü atanın ve hazırlayanın farklı anlarda aynı oyuncu olabileceğini güzel biçimde gösteriyor.",
+      "media": "transition"
+    },
+    {
+      "name": "13-f",
+      "display": "United • Aralık ayında 11 gol",
+      "narration": "Sandırlınd karşılaşmasında rakibin kaleyi bulan şutu yoktu. Mançestır Yunayıtıd sezon boyunca ilk kez arka arkaya gol yemediği iki lig maçı oynadı. Aralık ayında altı lig maçında toplam on bir gol attı. Eylül, ekim ve kasım aylarında oynadığı toplam on lig maçında ise dokuz gol atmıştı. Bir önceki döneme göre skor üretiminde belirgin artış var.",
+      "media": "united-form"
+    },
+    {
+      "name": "14-m",
+      "display": "United • Formun iki yönü",
+      "narration": "Son altı maçta maç başına yaklaşık iki gol, önceki on maçta maç başına birden az gol var. Hücumda gelişirken savunmada da rakiplerine daha az fırsat vermek, yeni yıl için sağlam bir çalışma zemini oluşturuyor. Bence takımın yalnızca topa sahip olduğu anlara değil, topu kaybettikten hemen sonra oyuncuların yerleşimine de dikkat etmek gerekiyor.",
+      "media": "united-form"
+    },
+    {
+      "name": "15-f",
+      "display": "United • 2 Ocak",
+      "narration": "Mançestır Yunayıtıd'ın gelecek hafta Braytın deplasmanına çıkacağı, Sandırlınd'ın ise Hal Siti'yi konuk edeceği açıklandı. İngiltere liginde iki karşılaşma da iki Ocak'ta. United için deplasmandaki bu yeni karşılaşma, takımın son dönemde kazandığı olumlu ritmi farklı saha koşullarında sürdürebilmesi için önemli olacak. Karşılaşmanın sonucu, savunma ve hücum çizgilerinin dengesinden etkilenecek.",
+      "media": "fixtures"
+    },
+    {
+      "name": "16-m",
+      "display": "Ipswich Town 0–4 Chelsea",
+      "narration": "Üçüncü maçımız Çelsi'nin İpsviç Taun deplasmanı. Moises Kaysedo otuz yedinci ve ellinci dakikalarda iki gol attı. Morgan Rocırs yetmiş sekizde, Joao Pedro seksen üçte skoru yükseltti. Dört golün ikisi bir orta saha oyuncusundan geldi. Çelsi ikinci yarıda üç gol daha kaydederek ilk yarıdaki farkı açtı.",
+      "media": "chelsea"
+    },
+    {
+      "name": "17-f",
+      "display": "Chelsea • 22 şut, 13 isabet",
+      "narration": "Resmi lig değerlendirmesi bu maçta ayrıntılı sayılar veriyor. Çelsi rakip kaleye yirmi iki şut gönderdi, bunların on üçü kaleyi buldu. Bu sezonki en yüksek şut sayısına ulaştı. Bir takımın ne sıklıkta rakip kaleyi tehdit ettiğini gösteren bu veri, sadece maç sonucunu değil hücumdaki üretim yoğunluğunu anlamamızı sağlar.",
+      "media": "chelsea-stats"
+    },
+    {
+      "name": "18-m",
+      "display": "Şut verisini okumak",
+      "narration": "Yirmi iki şuttan dördünün gol olması yaklaşık yüzde on sekiz. İsabetli on üç şuttan dördü ise gol oldu, yaklaşık yüzde otuz bir. Yakın mesafede boş kaleye vurmakla uzaktan kalabalık savunmanın içinden kaleyi denemek farklı şeyler. Toplam şut sayısı fırsatların tamamının aynı zorlukta olduğunu göstermez. Hücum yerleşimi ve şut konumu bu yüzden önemlidir.",
+      "media": "chelsea-stats"
+    },
+    {
+      "name": "19-f",
+      "display": "Chelsea • Aralık formu",
+      "narration": "Aralık ayında altı lig maçında on beş gol attı Çelsi. Maç başına iki buçuk gol demek. Üst üste ikinci galibiyetini alıp yirmi dokuz puanla yedinci sıraya yükseldi. Bir önceki karşılaşmada Kovıntri karşısında üç gol kaydeden Joao Pedro, bu maçta da sonradan oyuna girerek gol attı. Yedek oyuncuların katkısı yılın son iki maçında önemliydi.",
+      "media": "chelsea-form"
+    },
+    {
+      "name": "20-m",
+      "display": "Ipswich • 13 puan",
+      "narration": "İpsviç Taun'un galibiyet hasreti on iki maça çıktı ve takım on üç puanla son sırada. Yeni yıla bu konumda girerken hem puan ihtiyacını hem de mevcut kadronun maç yükünü düşünmek gerekiyor. Rakibinin orta saha oyuncularının gol bölgelerine girebilmesi, ceza alanının önünde ve ikinci toplarda savunma düzenini korumanın ne kadar önemli olduğunu gösterdi.",
+      "media": "standings"
+    },
+    {
+      "name": "21-f",
+      "display": "Orta sahanın gol katkısı",
+      "narration": "Kaysedo'nun iki golü oyun açısından güzel bir örnek. Hücum oyuncuları savunmanın önünde veya arkasında yer değiştirirken orta sahadan gelen oyunculara boşluk oluşabilir. Bir takımın sadece santrforuyla skor üretmesi şart değil. Aynı maça farklı oyuncu rolleriyle gol katkısı sağlayabilmesi, hücum düzeninde rakibin karşılaması gereken seçenekleri artırır.",
+      "media": "chelsea"
+    },
+    {
+      "name": "22-m",
+      "display": "Chelsea • Yeni yıl fikstürü",
+      "narration": "Çelsi sıradaki karşılaşmada üç Ocak günü Nivkasıl Yunayıtıd'ı ağırlayacak. İpsviç ise iki Ocak'ta Arsenal deplasmanına çıkacak. Yeni yıl fikstürü takımların toparlanma süresini de gündeme getiriyor. Arka arkaya oynanan maçlarda teknik ekipler oyuncu sürelerini planlar. Farklı pozisyonlarda oynayabilen futbolcular kısa aralıklı lig maçlarında önemli bir kadro avantajı sağlayabilir.",
+      "media": "fixtures"
+    },
+    {
+      "name": "23-f",
+      "display": "Aston Villa 2–5 Liverpool",
+      "narration": "Dördüncü maçta skor hikâyesi farklı. Livırpul, Aston Villa'yı deplasmanda beş iki yendi. Pau Torres yirmi birinci, Con Makin yirmi altıncı dakikada ev sahibinin gollerini kaydetti. Ev sahibi takım iki sıfır öne geçti. Kırkıncı dakikada Tayron Mingz, video yardımcı hakem incelemesinden sonra doğrudan kırmızı kart gördü.",
+      "media": "villa"
+    },
+    {
+      "name": "24-m",
+      "display": "Liverpool • 5 gollük dönüş",
+      "narration": "İlk yarının son anlarında Trey Nyoni farkı bire indirdi. İlk yarı iki bir tamamlandı. Altmış ikinci dakikada Aleksis Makalister eşitliği sağladı. Yetmiş birinci dakikada Federiko Kieza konuk takımı öne geçirdi. Seksen yedinci dakikada Luis Kumas, doksanıncı dakikada Florian Virts gol attı. Böylece iki sıfır gerideki takım beş gol kaydederek galip geldi.",
+      "media": "villa-flow"
+    },
+    {
+      "name": "25-f",
+      "display": "Eksik kalınca alanı savunmak",
+      "narration": "Aston Villa, kırmızı kartın ardından beş gol yedi. Takım eksik kaldığında oyuncuların kapatması gereken alanlar genişleyebilir. Bir oyuncunun yokluğunu telafi etmek için diğerleri farklı konum almak zorunda kalabilir. Topu kazandığında hücumda daha az pas seçeneği bulabilir. Bu maçta rakibin oyuncu değişiklikleri de ikinci yarıda ev sahibinin savunma işini zorlaştırdı.",
+      "media": "villa-flow"
+    },
+    {
+      "name": "26-m",
+      "display": "Liverpool • Yedeklerin etkisi",
+      "narration": "Federiko Kieza, oyuna girdikten iki dakika sonra golü buldu. Diğer yedek Luis Kumas da gol attı. Florian Virts ise bir gol ve iki asist kaydetti. Üç ayrı doğrudan gol katkısıyla geri dönüşte önemli rol üstlendi. Oyuncu değişiklikleri, enerjisi azalan rakip karşısında hem tempoyu hem de ceza alanına yapılan koşuların şeklini değiştirebilir.",
+      "media": "wirtz"
+    },
+    {
+      "name": "27-f",
+      "display": "Florian Wirtz • 8 asist",
+      "narration": "Virts'in ligdeki asist toplamı sekize yükseldi. Bu sezon ligde hiçbir oyuncu bu sayıyı aşmış değil. Bir hücumun başlangıcındaki pas, asist olarak kayda geçmeyebilir. Hücumun bütün oyunculara yayılan emeğini sadece gol pası tablosuyla açıklamak yeterli olmaz. Yine de Virts'in bu maçtaki iki asisti ve golü, galibiyetteki katkısını açık şekilde gösteriyor.",
+      "media": "wirtz"
+    },
+    {
+      "name": "28-m",
+      "display": "Liverpool • İlk 4, Villa • 8. sıra",
+      "narration": "Livırpul otuz üç puanla dördüncü sıraya yerleşti. Aston Villa yirmi sekiz puanla sekizinci sırada kaldı. Ev sahibinin on üç maçlık yenilmezlik serisi bitti. Livırpul iki bin on altı yılının ocak ayından bu yana ilk kez bir lig karşılaşmasında iki gol farkla gerideyken kazanmış oldu. Yıl sonuna unutulmaz bir skorla giriyor.",
+      "media": "standings"
+    },
+    {
+      "name": "29-f",
+      "display": "Liverpool ve Villa • 2 Ocak",
+      "narration": "Yeni yılın ilk hafta sonunda Livırpul evinde Kovıntri Siti ile oynayacak. Aston Villa, Bornmıth deplasmanına gidecek. İki karşılaşma da iki Ocak'ta. Livırpul için yedeklerin aldığı süreler ve skora katkısı, yoğun fikstürde kadro derinliği açısından değerli. Aston Villa için ise on üç maçlık serinin ardından yeniden olumlu sonuçlar almak önemli.",
+      "media": "fixtures"
+    },
+    {
+      "name": "30-m",
+      "display": "4 maçta 16 gol",
+      "narration": "Dört karşılaşmanın ortak tablosuna bakalım. Arsenal iki bir, Mançestır Yunayıtıd iki sıfır, Çelsi dört sıfır, Livırpul beş iki kazandı. Toplamda on altı gol atıldı. İki takım geriden gelerek kazandı. İki takım gol yemeden sahadan ayrıldı. Her karşılaşmada ayrı bir oyuncu rolünün öne çıkması, yılın son haftasını ilginç kıldı.",
+      "media": "front"
+    },
+    {
+      "name": "31-f",
+      "display": "Dört maçtan çıkan ders",
+      "narration": "Ben en çok iki gol geriden gelen Livırpul'un yedek oyuncularından aldığı katkının dikkat çektiğini düşünüyorum. Arsenal için de kalecinin oyunu hızlandırdığı an önemli. Bir teknik ekip maçın yalnızca ilk on birini değil, son bölümünü de planlar. Bu planın hangi oyuncuyla ve hangi anda uygulandığı, maç skoru üzerinde belirleyici olabilir.",
+      "media": "transition"
+    },
+    {
+      "name": "32-m",
+      "display": "Futbolda güven ve yönetim",
+      "narration": "Cumhuriyet'te bugün yayımlanan Gülengül Altınsay'ın iki bin yirmi yedi hayali başlıklı köşe yazısı, Türk futbolunun yönetim, hesap verebilirlik ve güven meselelerine odaklanıyor. Futbolun yalnızca saha içindeki oyununu değil, kurumların kararları ve bu kararlara duyulan güveni de konuşalım. Taraftarın heyecanını sürdüren en önemli şartlardan biri oyunun kurallarının anlaşılır olmasıdır.",
+      "media": "opinion"
+    },
+    {
+      "name": "33-f",
+      "display": "Spor basınında şeffaflık",
+      "narration": "Bir izleyici olarak maçın kurallarının herkese aynı şekilde uygulanmasını beklemek son derece anlaşılır. Kurumların kararlarının gerekçesi duyurulduğunda taraftarın ne olduğunu anlaması kolaylaşır. Eleştiriyi somut bir karara, açıklamaya ya da doğrulanabilir olguya dayandırmak, spor tartışmalarını daha sağlıklı hale getirir. Farklı takımlarının taraftarları aynı karar hakkında başka düşüncelere sahip olabilir.",
+      "media": "opinion"
+    },
+    {
+      "name": "34-m",
+      "display": "Oyunun ortak zemini",
+      "narration": "Bir köşe yazısı mevcut yapıyı sorgulatabilir, haber ise doğrulanmış gelişmeleri aktarır. Spor hukuku ve disiplin kararlarında da bu ayrım önemlidir. Eleştiri ve taraftarlık futbol kültürünün parçalarıdır. Ama oyunun kurallarına duyulan ortak güven, rekabetin sağlıklı devam etmesi için önem taşır. Yeni yıl dileğimiz, daha keyifli ve daha anlaşılır bir futbol ortamı.",
+      "media": "opinion"
+    },
+    {
+      "name": "35-f",
+      "display": "Spor Panorama • Dünya sporları sırada",
+      "narration": "Kerem, dört maçın golleri, oyun geçişleri ve oyuncu değişiklikleri üzerine güzel bir tur yaptık. İngiltere'de yeni yıla altı puanlık liderlik farkıyla Arsenal girerken Livırpul dikkat çekici bir geri dönüşü geride bıraktı. Spor Panorama'nın futbol bölümü burada tamamlanıyor. Birazdan dünya sporları dosyamızda tenis, dart, kayakla atlama, buz hokeyi ve motor sporlarının yeni yıl gündemine geçeceğiz."
+    }
+  ]
+}
