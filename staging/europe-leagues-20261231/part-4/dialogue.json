@@ -1,0 +1,64 @@
+{
+  "headlines": [
+    {
+      "name": "01-f",
+      "display": "SERIE A TABLOSU",
+      "narration": "İtalya Serie A'da on altı lig karşılaşması sonrasında Lazio kırk iki puanla birinci sırada. İnter otuz yedi, Milan otuz beş, Roma ve Como otuz üç puanda. Juventus yirmi yedi puanla altıncı sırada. Lega Serie A'nın resmî verilerine göre ilk altı takımın tamamı on altı maç oynadı. Bu nedenle zirvedeki beş puanlık fark açıkça görülebiliyor. Lazio'nun teknik direktörü Gennaro Gattuso yönetimindeki performansı, ligin ilk bölümünün önemli gelişmelerinden biri.",
+      "media": "europe-4-1"
+    },
+    {
+      "name": "02-m",
+      "display": "NAMAĞLUP LIDER",
+      "narration": "Lazio'nun ilk on altı maçta on üç galibiyet ve üç beraberliği var. Henüz lig yenilgisi almadı. Kırk gol atıp on beş gol yemiş, artı yirmi beş averaja sahip. Bir takımın namağlup olması, her maçta rakibine aynı üstünlüğü kurduğu anlamına gelmez. Bazı galibiyetler açık farkla, bazıları tek gollük farkla alınır. Ama uzun bir süre kaybetmemek, en azından elde edilen sonuçlar açısından istikrarlı bir başlangıcı gösteriyor.",
+      "media": "europe-4-2"
+    },
+    {
+      "name": "03-f",
+      "display": "LAZIO'NUN SON MAÇI",
+      "narration": "Lazio, on altıncı haftada Frosinone deplasmanında altı iki kazanarak takvim yılını güçlü bir lig sonucu ile kapattı. Aynı hafta İnter, Lecce'yi deplasmanda beş bir mağlup etti. İki zirve takımının da galip gelmesi, aradaki beş puanlık farkın korunmasına neden oldu. Bu skorlar toplam gol üretiminde dikkat çekici. Fakat sezonun tamamını tek bir haftanın sonuçları üzerinden değerlendirmek yerine, farklı rakiplere karşı alınan sonuçları birlikte okumak daha sağlıklı olur.",
+      "media": "europe-4-3"
+    },
+    {
+      "name": "04-m",
+      "display": "İNTER'IN HÜCUM RAKAMI",
+      "narration": "İnter, on altı maçta kırk sekiz gol atarak ligin en çok gol atan ekibi konumunda. Yirmi beş gol yemiş, artı yirmi üç averajla Lazio'nun çok yakınında. İki takım arasında gol üretiminden daha fazla şey var. İnter'in attığı gol sayısı daha yüksek olmasına rağmen toplam puanı beş daha düşük. Bu durum futbolun temel hesabını yeniden hatırlatıyor: Bir lig sezonunda her maçın galibiyet değeri üç puan. Tek maçta çok gol atmak, sonraki maçın puanını garanti etmiyor.",
+      "media": "europe-4-4"
+    },
+    {
+      "name": "05-f",
+      "display": "MILAN, ROMA VE COMO",
+      "narration": "Milan otuz beş puanla üçüncü sırada. Roma ve Como otuz üçer puanda. Roma kırk bir gol atarken Como yirmi altı gol üretmiş. Como'nun yediği gol sayısı on dört, Roma'nın on yedi. Puanları aynı olan iki ekibin gol dengesi birbirinden farklı. Buradan her iki takımdan birinin kesin olarak daha iyi futbol oynadığını çıkaramayız. Puan tablosu birçok farklı oyun biçiminin benzer sonucu üretebildiğini gösteriyor. İzleyici açısından değerli olan da bu farkları doğru anlamaktır.",
+      "media": "europe-4-5"
+    },
+    {
+      "name": "06-m",
+      "display": "YENI YILIN AÇILIŞI",
+      "narration": "Serie A'da yeni yılın ilk haftası iki Ocak Cumartesi günü Cagliari ile Genoa karşılaşmasıyla başlayacak. Aynı gün lider Lazio, Fiorentina deplasmanına gidecek; Torino ise Venezia'yı ağırlayacak. Pazar günü İnter'in rakibi Sassuolo. Bologna ile Juventus karşılaşması da o günün programında. Bu karşılaşmaların sonucu henüz belli değil. Ligin resmî fikstüründeki günleri esas alıyoruz. Özellikle zirvedeki iki takımın farklı rakiplere karşı göstereceği performans, bir sonraki puan tablosunu şekillendirecek.",
+      "media": "europe-4-6"
+    },
+    {
+      "name": "07-f",
+      "display": "DOĞRUDAN KARŞILAŞMA",
+      "narration": "Lazio ve İnter, altı Ocak Çarşamba günü on sekizinci hafta kapsamında karşı karşıya gelecek. Lega Serie A, bu eşleşmeyi yeni yılın öne çıkan futbol randevularından biri olarak duyurdu. İki takımın bugün aralarında beş puan bulunduğunu biliyoruz; iki Ocak ve üç Ocak maçları oynandıktan sonra fark değişebilir. Karşılaşmadan önce sonuç ilan etmek yerine yeni puan durumunu beklemek gerekir. Birbirine rakip iki ekip arasında oynanan maç, her ikisinin de sıralamasını aynı anda etkileyebilir.",
+      "media": "europe-4-7"
+    },
+    {
+      "name": "08-m",
+      "display": "CEZA SAHASI ÇEVRESI",
+      "narration": "İtalya futbolunu izleyenler için genel bir taktik örneği. Savunma yapan takım ceza sahasının çevresinde çok sayıda oyuncu topladığında, hücum oyuncusu şut açısını kaybedebilir. Böyle bir durumda geriye çıkarılan pas, yeni bir atak açısı yaratabilir. İçeri koşan oyuncu ile ceza sahası dışındaki takım arkadaşı birbirini tamamlar. Ekrandaki şema gerçek bir Serie A maçının görüntüsü değildir. Bir karşılaşmada şut ve pas kararlarını takip etmeyi kolaylaştıran özgün, kurgusal bir çizimdir.",
+      "media": "europe-4-8"
+    },
+    {
+      "name": "09-f",
+      "display": "SEZONUN IKI ÖLÇÜSÜ",
+      "narration": "İtalya lig tablosunda Lazio ile İnter toplam puan bakımından birbirinden ayrışırken, iki takımın gol farkı yakın. Lazio artı yirmi beş, İnter artı yirmi üç averaja sahip. Ekrandaki bu karşılaştırma, hücum ve savunma rakamlarına aynı anda bakmanın önemini gösteriyor. Bir ekip çok gol atarken çok gol yerse bazı karşılaşmalarda galibiyeti korumakta zorlanabilir; bu genel bir futbol ihtimalidir, iki takımın belirli maçlarına dair kesin tespit değildir. Yenen gol, atılan gol, galibiyet sayısı ve maç sayısını birlikte değerlendirmek, teknik yorumun daha dengeli kalmasını sağlar.",
+      "media": "europe-4-9"
+    },
+    {
+      "name": "10-m",
+      "display": "İTALYA KAPANIŞ",
+      "narration": "Serie A'dan son notumuz, Lazio'nun namağlup sezon başlangıcı, İnter'in gol üretimi ve Milan, Roma ile Como'nun yakın konumları. Yeni yılın ilk haftasında tabloya yeni puanlar eklenecek. Özellikle altı Ocak'taki Lazio ve İnter karşılaşmasından önce iki takımın ilk hafta sonuçlarını takip etmek gerekiyor. Bu akşam İtalya'yı noktalarken, sıradaki durağımız Fransa. Ligue bir'de Paris Saint Germain önde; takipçiler arasındaki puanlar ise çok daha yakın. Orada da şut sayıları, sonuç ve puan tablosunun farkını konuşacağız.",
+      "media": "europe-4-10"
+    }
+  ]
+}
