@@ -60,9 +60,9 @@ def acquire(pair):
  url=href[0].split('?')[0]
  # Use standard thumbnails explicitly provided by Wikimedia (lower bandwidth); never generate arbitrary image sizes.
  thumb=[]
- for h in t.xpath('//a[contains(@href,"/thumb/")]/@href'):
+ for h in t.xpath('//a[contains(@href,"/thumb/") or contains(@href,"thumb.wikimedia.org")]/@href'):
   m=re.search(r'/(\d+)px-',h)
-  if m and 'upload.wikimedia.org' in h and int(m.group(1))<=1920:thumb.append((int(m.group(1)),h.split('?')[0]))
+  if m and ('upload.wikimedia.org' in h or 'thumb.wikimedia.org' in h) and int(m.group(1))<=1920:thumb.append((int(m.group(1)),h.split('?')[0]))
  thumb.sort(key=lambda pair:(pair[0]>=960,pair[0]<=1280,pair[0]),reverse=True)
  if thumb:download_url=thumb[0][1]
  else:
@@ -115,7 +115,7 @@ def card(im,rec,row,variant,k):
   bg=ImageOps.fit(im,(1280,650),method=Image.Resampling.LANCZOS,centering=(.5,.48))
  canvas=Image.new('RGB',(W,H),(15,19,18));canvas.paste(bg,(0,0));d=ImageDraw.Draw(canvas)
  d.rectangle((0,650,1280,720),fill=(18,24,24));d.rectangle((0,650,1280,653),fill=(184,151,91))
- subtitle=row['title']+'  •  Arşiv fotoğrafı'
+ subtitle=row['display']+'  •  Arşiv fotoğrafı'
  d.text((18,659),subtitle,font=fit(d,subtitle,1244,23,True),fill='#e9e0cf')
  line=rec['creator']+'  |  '+rec['licence']+'  |  '+rec['licenceUrl'].replace('https://','')+'  |  Wikimedia Commons'
  d.text((18,689),line,font=fit(d,line,1240,19),fill='#deded6')
