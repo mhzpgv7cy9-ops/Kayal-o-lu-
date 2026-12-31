@@ -1,0 +1,35 @@
+{
+  "state": "DEMO_ONLY_NOT_FOR_LIVE",
+  "date": "2026-12-31",
+  "slot": "DEMO",
+  "headlines": [
+    {
+      "name": "01-wide",
+      "shot": "c",
+      "lowerThird": "STÜDYO SES DENEMESİ",
+      "narration": "Merhaba, ben Münevver Şimşek. Kayalıoğluspor Televizyonu'nun yeni stüdyosuna hoş geldiniz.",
+      "pauseAfterMs": 350
+    },
+    {
+      "name": "02-front",
+      "shot": "a",
+      "lowerThird": "MANİSA VE AKHİSAR",
+      "narration": "Akhisar ve Manisa'dan gelişmeleri, kültür sanat dünyasını ve spor gündemini birlikte takip edeceğiz.",
+      "pauseAfterMs": 390
+    },
+    {
+      "name": "03-side",
+      "shot": "b",
+      "lowerThird": "FUTBOL • TFF  |  BASKETBOL • NBA",
+      "narration": "Futbolda te fe fe'nin, basketbolda en bi ey'nin açıklamalarını aktaracağız. Takımların haberlerini de ayrıntılarıyla değerlendireceğiz.",
+      "pauseAfterMs": 370
+    },
+    {
+      "name": "04-front",
+      "shot": "a",
+      "lowerThird": "MÜNEVVER ŞİMŞEK'LE ANA HABER",
+      "narration": "Her haberden sonra yeniden stüdyomuza döneceğiz. Hazırsanız, başlayalım.",
+      "pauseAfterMs": 420
+    }
+  ]
+}
