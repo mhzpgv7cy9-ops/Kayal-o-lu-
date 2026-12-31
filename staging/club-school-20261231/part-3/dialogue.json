@@ -1,0 +1,118 @@
+{
+  "headlines": [
+    {
+      "name": "01-f",
+      "display": "SKOR BIR HIKÂYENIN SONU",
+      "narration": "Bir maç iki sıfır bitebilir, fakat bu skor bize oyuncuların doksan dakika boyunca ne yaptığını tek başına anlatmaz. Teknik ekip açısından sonuç önemli bir veri, ama gelişim için oyunu oluşturan olaylara da bakmak gerekir. Bu bölümde herhangi bir profesyonel analiz yazılımı satın almadan, bir mahalle takımının kendi görüntü ve gözlem notlarından nasıl anlamlı çıkarımlar yapabileceğini konuşuyoruz. Örnek maçlar kurgusaldır; hiçbir gerçek karşılaşmaya ya da oyuncuya ait veri olarak sunulmuyor.",
+      "media": "playersref"
+    },
+    {
+      "name": "02-m",
+      "display": "ÖNCE ARAŞTIRMA SORUSU",
+      "narration": "Maç kaydını ilk kez açtığımızda her şeye aynı anda bakmak isteyebiliriz. Fakat işe tek bir soruyla başlamak daha verimli olur. Örneğin top kaybedildiğinde takım ilk anda nasıl tepki verdi? Bu sorunun cevabı gol ve kart listesinden farklı görüntüler gerektirir. İzleyici bütün pozisyonları işaretlemek zorunda değildir. Belirlenen olaya göre seçilmiş örnekleri not alabilir. Soruyu maçtan sonra sonuca uydurmak yerine önceden belirlemek karşılaştırmayı daha sağlıklı hale getirir.",
+      "media": "card-3-2"
+    },
+    {
+      "name": "03-f",
+      "display": "OLAY TANIMI",
+      "narration": "Aynı pozisyonu iki kişi izlediğinde bazen farklı isimlerle kaydeder. Bir oyuncunun rakip ceza alanına top göndermesi, her zaman şut olarak değerlendirilmez. Kendi analizimizde basit tanımlar oluşturmak gerekir. Şut, pas, top kaybı, top kazanma gibi olayların hangi durumda işaretleneceği ekipçe kararlaştırılır. Böylece ilk yarı ve ikinci yarı notları karşılaştırılabilir. Bu notların resmi istatistik olmadığı da açık olmalı. Başka sağlayıcılarla karşılaştırırken onların tanımlarının farklı olabileceğini unutmamalıyız.",
+      "media": "card-3-3"
+    },
+    {
+      "name": "04-m",
+      "display": "KAYIT KALITESI",
+      "narration": "Maç görüntüsü bütün sahayı aynı anda göstermeyebilir. Topun takibi sırasında görüntü dışında kalan oyuncular hakkında kesin yorum yapmamak gerekir. Kamera yüksekliği ve konumu, hangi olayların görülebileceğini etkiler. Eğer uygun ve izinli bir yer varsa daha geniş görüntü takımın yerleşimini değerlendirmede yardımcı olur. Bu mümkün değilse gözlem kapsamı kameranın gösterdiği olaylarla sınırlanır. Eksik görüntüyü kesin bilgiyle karıştırmamak, analizin en önemli kurallarından biridir. Bir maçta görünmeyen davranış, hiç gerçekleşmemiş sayılmaz.",
+      "media": "saudi"
+    },
+    {
+      "name": "05-f",
+      "display": "BIRDEN FAZLA ÖRNEK",
+      "narration": "Bir oyuncunun tek bir hatası bütün maçının özeti değildir. Aynı şekilde tek bir güzel pas da bütün performansını açıklamaz. Bir davranışı değerlendirmek için birkaç farklı zamanda benzer durumlar aranabilir. Örneğin bir pas tercihinin ilk yarıda, ikinci yarıda ve baskı altında nasıl değiştiği görülebilir. Değerlendirmede önce o anda oyuncunun gördüğü seçenekler düşünülür. Sonuca bakarak, geçmişteki her kararın açık biçimde yanlış ya da doğru olduğunu varsaymak adil olmaz. Analiz oyuncuya yeni seçenekler kazandırmalıdır.",
+      "media": "card-3-5"
+    },
+    {
+      "name": "06-m",
+      "display": "KURGUSAL VERI TABLOSU",
+      "narration": "Şimdi kurgusal bir maç çizelgesine bakalım. İlk yarıda toplam altı, ikinci yarıda toplam dört şut görülmüş olsun. İlk yarının iki şutu kaleyi buluyor, ikinci yarının üç şutu kaleyi buluyor. Şut sayısı azalmış olsa bile isabet oranı artmış. Bu veriler tek başına daha iyi oynandığını kanıtlamaz. Şutun nereden çekildiğine, savunmanın yerleşimine ve diğer fırsatlara da bakmak gerekir. Yine de iki yarı arasında araştırılabilecek bir farklılık var. Analizin görevi önce soru üretmektir.",
+      "media": "card-3-6"
+    },
+    {
+      "name": "07-f",
+      "display": "VIDEO SEÇKISI",
+      "narration": "Bir sonraki çalışma öncesinde takıma doksan dakikanın tamamını izletmek her zaman mümkün değil. Seçilen birkaç kısa görüntü belirli bir hedefe bağlanabilir. Görüntü, oyuncunun karar vermeden hemen önceki durumu gösterecek kadar erken başlatılır. Ardından olayın sonucu da izlenir. Bir pozisyonu yalnızca hatayı göstermek için kesersen önceki koşullar kaybolabilir. Oyuncuya görüntüden önce neyi arayacağını söylemek, birlikte izlemenin kalitesini artırır. Paylaşım ve görüntü haklarına uyularak kapalı takım değerlendirmesi yapılır.",
+      "media": "training"
+    },
+    {
+      "name": "08-m",
+      "display": "OYUNCUYA NE SORULUR",
+      "narration": "Video izlerken antrenörün sürekli konuşması gerekmez. Önce oyuncuya hangi seçenekleri gördüğünü sorabilir. Oyuncu kendi görüş alanını, duygusunu ve kararını açıklar. Sonra görüntüde bulunan diğer seçenekler birlikte değerlendirilir. Bu kısa konuşma gerçek oyuna dönük bir kazanımla bitmeli. Örneğin bir sonraki maçta top gelmeden önce çevreyi daha erken kontrol etmeyi deneyecek. Bir görüntünün sahibi oyuncuyu suçlamak için değil, kararın gelişebileceği noktayı görmek için çalışıyoruz.",
+      "media": "card-3-8"
+    },
+    {
+      "name": "09-f",
+      "display": "TAKIM VE BIREY AYRIMI",
+      "narration": "Bir takımın oyunu yalnızca topa sahip oyuncudan oluşmaz. Pas veren kişinin iyi bir seçenek bulabilmesi, yakın ve uzak takım arkadaşlarının hareketlerine de bağlıdır. Bir gol yenildiğinde son teması yapan savunmacı tek başına hatalıymış gibi görünür. Fakat pozisyonun birkaç saniye öncesi incelendiğinde takımın geri dönüşü ya da yerleşimi de etkili olabilir. Analiz bireysel sorumlulukla takım davranışını birbirinden ayırmaya çalışır. Oyuncu, kendi hareketini düzeltebilirken takım da ortak bir çözüm geliştirebilir.",
+      "media": "footballers"
+    },
+    {
+      "name": "10-m",
+      "display": "GELIŞIMI IZLEMEK",
+      "narration": "Haftalık analiz notları biriktikçe eğilimi görmek mümkün hale gelir. Bir oyuncunun belli davranışta sürekli geliştiğine dair örnekler bulunuyorsa bunun üzerine başka hedef eklenebilir. Takım için de benzer bir yöntem uygulanabilir. Fakat her hafta rakip, zemin, kadro ve hava koşulları değişebilir. Yalnızca bir sayıyı kıyaslayarak büyük sonuç çıkarmamalı. Ölçümün sınırlılıkları not edilirse bazı haftalarda veri olmaması sorun teşkil etmez. Basit çizelgeler zamanla kulübün çalışma hafızasına dönüşebilir.",
+      "media": "card-3-10"
+    },
+    {
+      "name": "11-f",
+      "display": "PAYLAŞIMDA ÖLÇÜ",
+      "narration": "Oyuncuların gelişimini anlatan görüntüler, başkalarını hedef gösteren sosyal medya içeriklerine dönüştürülmemeli. Özellikle çocukların görüntü ve kişisel bilgileri konusunda kulübün ilgili güvenlik ve izin prosedürleri esas alınır. Teknik değerlendirmeyi kapalı bir antrenör toplantısında yapmak ile herkese açık video yayımlamak farklı işlerdir. Yayınlanacaksa görüntünün kullanım hakkı, kişilerin hakları ve kulübün kuralları kontrol edilmelidir. Gelişimi destekleyen bir kültürde yanlış yapmak utandırıcı değil, değerlendirme ve öğrenme fırsatıdır.",
+      "media": "card-3-11"
+    },
+    {
+      "name": "12-m",
+      "display": "DAKIKA VE ZAMAN KODU",
+      "narration": "Bir video kaydındaki oynatma süresiyle maçın resmi dakikası her zaman aynı değildir. Yayın maçtan önce açılmışsa videonun ilk dakikaları ısınmaya ait olabilir. Devre arası ve duraklamalar da zaman kodunun farklılaşmasına neden olur. Analiz notunda iki ayrı alan kullanılabilir. Maçın yaklaşık dakikası ve görüntü dosyasındaki zaman kodu. Böylece bir başkası aynı olayı daha hızlı bulabilir. Maç saati kesin bilinmiyorsa yaklaşık olduğu belirtilir. Bu küçük ayrım bir sonraki çalışma toplantısında zaman kaybını azaltır.",
+      "media": "card-3-12"
+    },
+    {
+      "name": "13-f",
+      "display": "RAKIBIN KOŞULLARI",
+      "narration": "Maç analizinde rakip takımın düzeni de önemlidir. Örneğin bir hafta topa daha fazla sahip olan takım, diğer hafta farklı bir rakibin baskısıyla daha az topa sahip olabilir. Böyle bir değişikliği otomatik olarak kötü performans diye değerlendirmemeliyiz. Takımın maç planı, rakibin oyun davranışı ve oyuncu sayısı gibi koşullar göz önüne alınmalıdır. Gözlenen davranışlar daha sonra antrenmanda çalışılabilecek hedeflere dönüştürülebilir. Sonuç tablosu, bu daha geniş değerlendirmeyi yönlendiren göstergelerden yalnızca biridir.",
+      "media": "card-3-13"
+    },
+    {
+      "name": "14-m",
+      "display": "ÖRNEK KARŞILAŞTIRMANIN SINIRI",
+      "narration": "Diyelim ki kurgusal iki maçın birinde takım sekiz, diğerinde on iki şut kaydetti. Dört şutluk artışı hemen gelişim olarak yorumlayamayız. İlk maçın rakibi daha güçlü olabilir, ikinci maçta çok erken öne geçmiş olabiliriz ya da ilk kayıtta bazı şutlar kamera dışında kalmış olabilir. Önce olayların tanımı ve kayıt koşulu karşılaştırılır. Sonra teknik ekip pozisyonların kalitesini değerlendirir. Sayılar yararlıdır, fakat sayıların nereden geldiğini anlamadığımızda yanlış sorulara kesin cevap vermiş oluruz.",
+      "media": "card-3-14"
+    },
+    {
+      "name": "15-f",
+      "display": "DEFTERDE ÜÇ SÜTUN",
+      "narration": "Analiz için başlangıç seviyesinde üç sütunlu bir tablo iş görebilir. İlk sütunda olayın zamanı, ikincisinde gözlenen davranış, üçüncüsünde bir sonraki adım. Örneğin yirmi üçüncü dakika, topu alan oyuncu yakınındaki destek seçeneğini görmedi, gelecek antrenmanda karar öncesi çevre kontrolünü gözlemle. Bu tek örnek oyuncuya kesin bir etiket yapıştırmaz. Diğer pozisyonlar da incelenir. Bir sonraki maçta neyin değişebileceğine bakılır. Notlar hem gözlemi hem uygulamayı aynı yerde tutar.",
+      "media": "card-3-15"
+    },
+    {
+      "name": "16-m",
+      "display": "TOPLANTININ SONUNDA",
+      "narration": "Görüntü toplantısı bittiğinde oyuncuların hangi davranışa odaklanacağı açık olmalıdır. Bir video izlemek eğlenceli olabilir fakat izleme sonunda nereye varıldığını bilmek daha önemlidir. Takım antrenörünün belirlediği hedef, mümkünse bir sonraki antrenmanda oyuna dönük bir görevle desteklenir. Yardımcı antrenör tekrar gözlem yapar. Daha sonra maçta yeni davranışın kullanılıp kullanılmadığı incelenir. Bu süreç kusursuz bir veri sistemi gerektirmez. Birbirini takip eden küçük çalışmalardan oluşan tutarlı bir gelişim halkası yeterlidir.",
+      "media": "card-3-16"
+    },
+    {
+      "name": "17-f",
+      "display": "KAYIT KAYBOLURSA",
+      "narration": "Her maç kaydedilemeyebilir. İnternet kesilebilir veya görüntü dosyası eksik kalabilir. Bu durumda olmayan görüntüleri varmış gibi anlatmak yerine eldeki gözlem notu kullanılır. Görüntüyle doğrulanamayan ayrıntıların kesinlik düzeyi doğru belirtilir. Birkaç oyuncunun veya antrenörün hatırladığı olaylar farklı olabilir; bu da normaldir. Analizin sonraki aşamasında güvenilir kayıtlar oluşturmaya yönelik küçük bir iyileştirme seçilebilir. Eksik bir veriye sahip olmak, doğru bir sonraki veri toplamayı engellemez.",
+      "media": "card-3-17"
+    },
+    {
+      "name": "18-m",
+      "display": "SAYILARI DOĞRU DILE ÇEVIRMEK",
+      "narration": "Bir veri kartındaki örnek rakamları oyunculara anlaşılır biçimde anlatmak gerekir. Bir takımın isabetli pas sayısı fazla diye oyunun her anında üstün olduğunu varsayamayız. Kullanılan pasların nerede, hangi baskı altında ve hangi amaçla atıldığı önemli olabilir. Teknik ekip sayıyı önce bir gözlem sorusuna dönüştürür. Sonra örnek görüntüleri izler ve sahadaki davranışı açıklar. Böylece oyuncu soyut bir istatistiği değil, kendi karşılaştığı futbol durumunu öğrenir. İyi grafik, tek başına karmaşık bir oyuna hüküm vermez.",
+      "media": "card-3-18"
+    },
+    {
+      "name": "19-f",
+      "display": "ANALIZDEN SAHAYA",
+      "narration": "Maç kaydında on farklı eksik görsek bile bir sonraki antrenmana hepsini taşımak gerekmiyor. Takımı en çok etkileyen ve uygulanabilir bir hedef seçelim. Örneğin oyuncuların kendilerine pas gelmeden önce destek seçeneklerini fark etmesini çalışalım. Maçtan alınan iki örnek antrenörle birlikte tartışılır. Antrenman düzenine hedefle ilgili karar ortamı eklenir ve bir sonraki maçta aynı davranış gözlenir. Böylece video izlemek ayrı bir faaliyet olmaktan çıkıp saha çalışmasını besleyen bir araç haline gelir.",
+      "media": "card-3-19"
+    }
+  ]
+}
