@@ -332,7 +332,17 @@ function noticeRouteId(){const value=location.hash.split('/')[1]||'';return /^[a
 function openNotice(id){if(!/^[a-zA-Z0-9-]{1,128}$/.test(id||''))return go('notifications');history.pushState(null,'','#notifications/'+id);notificationRoute();window.scrollTo(0,0)}
 function noticeTime(n){return Number.isFinite(n.created)?new Date(n.created).toLocaleString('tr-TR',{timeZone:'Europe/Istanbul'}):''}
 function noticeTarget(n){if(n.page==='matches')return button(n.matchId?'İlgili maçı aç':'Maç merkezine git',()=>n.matchId?openMatch(n.matchId):go('matches'),'outline');if(n.page==='news')return button('Haberleri aç',()=>go('news'),'outline');if(n.page==='tv')return button('Kayalıoğluspor TV’yi aç',()=>go('tv'),'outline');if(n.page==='admin')return button('Yönetim panelini aç',()=>{if(/Mağaza1956/.test(n.title||'')){editGroup='store';editId=null}go('admin')},'outline');return null}
-function notificationCard(n,detail=false){return E('article',detail?'card notification-detail':'card',E(detail?'h2':'strong','',n.title),E('p','notification-body',n.body),E('p','meta',noticeTime(n)),detail?noticeTarget(n):button('Bildirimi oku',()=>openNotice(n.id),'outline'))}
+function noticeVideo(body,detail=false){
+ const text=typeof body==='string'?body:'';
+ const match=text.match(/(?:^|\n)(https:\/\/kayaliogluspor\.vercel\.app\/media\/notification-[a-z0-9-]{1,80}\.mp4)\s*$/);
+ if(!match)return {text,media:null};
+ const cleaned=text.slice(0,match.index).trimEnd();
+ if(!detail)return {text:cleaned,media:null};
+ const video=E('video','notification-video');
+ video.src=match[1];video.controls=true;video.playsInline=true;video.preload='metadata';video.style.width='100%';video.setAttribute('aria-label','Kulüp duyuru videosu');
+ return {text:cleaned,media:E('div','',video,link('Videoyu ayrı aç',match[1]))};
+}
+function notificationCard(n,detail=false){const content=noticeVideo(n.body,detail);return E('article',detail?'card notification-detail':'card',E(detail?'h2':'strong','',n.title),E('p','notification-body',content.text),content.media,E('p','meta',noticeTime(n)),detail?noticeTarget(n):button('Bildirimi oku',()=>openNotice(n.id),'outline'))}
 async function cachedNotices(){try{return await globalThis.KSNoticeBadge.snapshots()}catch{return []}}
 function notifications(){
  const id=noticeRouteId(),out=E('div','','Yükleniyor…');let generation=0;
