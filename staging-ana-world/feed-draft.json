@@ -1,0 +1,494 @@
+{
+  "preparedAt": "2026-12-31T16:32:00+03:00",
+  "status": "FINAL_RESEARCH_VERIFIED",
+  "stories": [
+    {
+      "id": "01-tortum",
+      "category": "TÜRKİYE",
+      "display_title": "ERZURUM'DAKİ OTOBÜS KAZASINDA SORUŞTURMA",
+      "subtitle": "31 Aralık • Tortum Cumhuriyet Başsavcılığı ve valilik açıklamaları",
+      "rows": [
+        "23 kişi yaşamını yitirdi",
+        "26 yaralı • 6 ağır (ilk açıklama)",
+        "İçişleri Bakanlığı: 5 müfettiş görevlendirildi",
+        "Adli ve idari soruşturma sürüyor"
+      ],
+      "assets": [
+        "tortum",
+        "serdarli",
+        "facts"
+      ],
+      "source": "Erzurum Cumhuriyet Başsavcılığı açıklaması • TRT Haber • AA",
+      "sourceUrls": [
+        "https://u.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-25-kisi-yaralandi/4176367",
+        "https://www.dha.com.tr/yerel-haberler/erzurum/erzurumda-tur-otobusu-ucuruma-devrildi-23-olu-26-yarali-3009918",
+        "https://yerel-haberler.haberturk.com/erzurum-haberleri/vali-aydin-barus-erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-yaralananlari-119567223",
+        "https://www.trthaber.com/haber/gundem/bakan-ciftci-tortumdaki-trafik-kazasiyla-ilgili-5-mufettis-gorevlendirildi-968594.html"
+      ],
+      "intro": "Türkiye'nin gündemine bugün Erzurum'dan gelen acı haber damga vurdu. Tortum'daki otobüs kazasında yirmi üç kişi yaşamını yitirdi. Gün içindeki son açıklamayla birlikte kazaya ilişkin adli soruşturmanın yanı sıra idari soruşturma da başlatıldı.",
+      "body": "Diyarbakır'dan Gürcistan'a giden özel bir tur otobüsü, Erzurum ile Tortum arasındaki kara yolunda yoldan çıkarak devrildi. Bölgeye sağlık, jandarma, polis, itfaiye ve afet müdahale ekipleri sevk edildi. Sabah saatlerindeki açıklamalarda yirmi üç kişinin yaşamını yitirdiği ve yirmi altı kişinin yaralandığı bildirildi. Cumhuriyet Başsavcılığının ilk açıklamasında altı yaralının durumunun ağır olduğu belirtildi. Hastalar Erzurum Şehir Hastanesine ve Atatürk Üniversitesi Araştırma Hastanesine kaldırıldı. Vali Aydın Baruş, bugün hastanelere giderek sağlık ekiplerinden bilgi aldı. Tortum Cumhuriyet Başsavcılığı adli soruşturma başlattı. Gün içindeki yeni açıklama ise İçişleri Bakanı Mustafa Çiftçi'den geldi. Bakan, idari soruşturma için bir mülkiye müfettişi, iki polis başmüfettişi ve iki jandarma başmüfettişinin görevlendirildiğini duyurdu. Böylece beş müfettiş, adli soruşturmanın yanı sıra idari boyutun tüm yönleriyle incelenmesinde görev alacak. Hastane yönetiminin açıklamasına göre Erzurum Şehir Hastanesine on altı yaralı getirildi; bunlardan yedisi yoğun bakımda takip altına alındı. Tedaviler farklı servislerde devam ediyor. Kayalıoğluspor Televizyonu olarak hayatını kaybeden vatandaşlarımıza Allah'tan rahmet, ailelerine ve yakınlarına sabır, yaralılara acil şifalar diliyoruz."
+    },
+    {
+      "id": "18-siyaset",
+      "category": "TÜRKİYE | SİYASET",
+      "display_title": "SİYASİ LİDERLERİN 2027 MESAJLARI",
+      "subtitle": "İktidar ve muhalefetten yeni yıl değerlendirmeleri",
+      "rows": [
+        "Erdoğan • Ekonomi, dış politika ve Meclis vurgusu",
+        "Bahçeli • Terörsüz Türkiye hedefi ve kalkınma",
+        "Özel • Geçim koşulları ve erken seçim talebi",
+        "Dervişoğlu • Eğitim, adalet ve çalışma hayatı"
+      ],
+      "assets": [
+        "erdogan",
+        "bahceli",
+        "ozel",
+        "dervisoglu",
+        "facts"
+      ],
+      "source": "Cumhurbaşkanlığı, liderlerin açıklamaları • 31.12.2026",
+      "sourceUrls": [
+        "https://www.tccb.gov.tr/basin-aciklamalari/365/168477/yeni-yil-mesaji",
+        "https://www.iletisim.gov.tr/turkce/haberler/detay/cumhurbaskani-erdogandan-yeni-yil-mesaji-31-12-26",
+        "https://www.ekonomim.com/gundem/ozgur-ozelden-yeni-yil-mesaji-2027de-ekonomik-kriz-derinlesecek-artik-secim-yili-olmali-haberi-940903",
+        "https://ankahaber.net/haber/musavat-dervisoglu-ndan-yeni-yil-mesaji-basimizi-kaldiracagiz-gunes-yuzumuze-vuracaktir-65075d79",
+        "https://www.aa.com.tr/tr/gundem/mhp-genel-baskani-bahceliden-yeni-yil-mesajinda-terorsuz-turkiye-vurgusu/4177028"
+      ],
+      "intro": "Yılın son gününde siyasetin gündeminde de yeni yıl mesajları var. Cumhurbaşkanı Recep Tayyip Erdoğan ile Devlet Bahçeli, Özgür Özel ve Müsavat Dervişoğlu, bugün yaptıkları ayrı açıklamalarda iki bin yirmi altıyı değerlendirdi.",
+      "body": "Cumhurbaşkanı Erdoğan, yayımladığı video mesajında ekonomik büyüme, ihracat ve dış politika çalışmalarına dikkat çekti. Ekonomide yakalanan ivmenin yeni yılda sürdürülmesini hedeflediklerini belirtti. Türkiye'nin ev sahipliği yaptığı uluslararası diplomasi toplantılarını anımsatan Erdoğan, Mecliste geniş oy desteğiyle kabul edilen çerçeve yasanın ardından siyasi işbirliği konusunda da mesaj verdi. Milliyetçi Hareket Partisi Genel Başkanı Devlet Bahçeli de öğleden sonra yayımlanan mesajında, terörün sona ermesine yönelik yürütülen sürecin yeni yılda ülkenin kalkınmasına ve refahına katkı sağlamasını hedeflediklerini açıkladı. Yeni Parti Genel Başkanı Özgür Özel ise kendi yıl sonu açıklamasında geçim sıkıntısı, bütçe tercihleri ve hukuk konularını öne çıkardı. Özel, yeni yılın erken seçim yılı olması gerektiği görüşünü dile getirdi. Siyasi rekabetin adil koşullarda yapılmasının önemini vurguladı. İyi Parti Genel Başkanı Müsavat Dervişoğlu da gün içinde yayımladığı mesajda ücretler, eğitim, çiftçilerin gelirleri ve çalışma hayatındaki güvenlik konularına değindi. Meclisin denetim işlevi ve yargı bağımsızlığı gibi başlıklarda partisinin görüşlerini aktardı. Açıklamalar ayrı siyasi değerlendirmeleri yansıtıyor. Liderlerin yeni yıl mesajlarının ortak başlıkları arasında Türkiye'nin geleceği, geçim koşulları ve toplumsal huzur yer aldı."
+    },
+    {
+      "id": "02-yargi",
+      "category": "TÜRKİYE",
+      "display_title": "1.000 HÂKİM VE SAVCI YARDIMCISI ALIMI",
+      "subtitle": "31 Aralık tarihli ilan • 20–21 Şubat 2027 yazılı sınavı",
+      "rows": [
+        "800 • Adli yargı hâkim ve savcı yardımcısı",
+        "100 • Avukatlıktan adli yargıya geçiş",
+        "100 • İdari yargı hâkim yardımcısı",
+        "Yazılı sınav: 20–21 Şubat 2027"
+      ],
+      "assets": [
+        "ankara-justice",
+        "justice-statue",
+        "facts"
+      ],
+      "source": "Adalet Bakanlığı duyurusu • 31 Aralık 2026 Resmî Gazete",
+      "sourceUrls": [
+        "https://www.resmigazete.gov.tr/31.12.2026",
+        "https://f.aa.com.tr/tr/gundem/adalet-bakani-akin-gurlek-1000-hakim-ve-savci-yardimcisini-yargi-teskilatimiza-kazandiracagiz/4176346",
+        "https://www.trthaber.com/haber/gundem/bakan-gurlek-acikladi-1000-hakim-ve-savci-yardimcisi-alinacak-968522.html"
+      ],
+      "intro": "Yargı teşkilatını ilgilendiren yeni bir alım ilanı da yılın son günü açıklandı. Adalet Bakanlığı, toplam bin hâkim ve savcı yardımcısı için yazılı yarışma sınavı düzenleneceğini duyurdu.",
+      "body": "Adalet Bakanı Akın Gürlek'in günün başında yaptığı duyuruya göre, kadroların sekiz yüzü adli yargı hâkim ve savcı yardımcılığı için ayrıldı. Yüz kadro, avukatlık mesleğinden adli yargı hâkim ve savcı yardımcılığına geçecek adaylara yönelik olacak. İdari yargı hâkim yardımcılığı içinse yüz kontenjan bulunuyor. Yazılı yarışma sınavı Ölçme, Seçme ve Yerleştirme Merkezi tarafından yirmi ve yirmi bir Şubat iki bin yirmi yedi tarihlerinde yapılacak. Yeni duyuruda kadro sayıları ile sınavın yapılacağı tarih yer alıyor. Bu duyuru, sınav başvurusunun kendiliğinden başlaması anlamına gelmiyor. Adayların kendi eğitim ve mesleki koşullarını ilgili ilandaki başlıklar üzerinden kontrol etmesi gerekiyor. Adli yargı ile idari yargı için aranan mezuniyet koşulları birbirinden farklı olabiliyor. Avukatlıktan geçişe ilişkin ayrı mesleki deneyim şartı bulunuyor. Yazılı sınav süreci ve sonrasındaki değerlendirme için resmi ilanları takip etmek önemli. Adalet Bakanlığı Personel Genel Müdürlüğü sayfası ile sınavı düzenleyen kurumun duyuruları adaylar için temel başvuru kanalları. Sınava hazırlanan tüm adaylara başarılar diliyoruz."
+    },
+    {
+      "id": "03-ulasim",
+      "category": "TÜRKİYE",
+      "display_title": "YILBAŞI GECESİ ULAŞIM DÜZENİ",
+      "subtitle": "31 Aralık'ı 1 Ocak'a bağlayan gece • Ankara ve İzmir",
+      "rows": [
+        "Ankara • 58 metro ring güzergâhı, 122 ek otobüs seferi",
+        "Ankara • 00:00–05:00 arasında toplam 222 gece servisi",
+        "İzmir • Metro seferleri 05:00'a kadar",
+        "1 Ocak • Kamuya ait belirli raylı sistem hatları ücretsiz"
+      ],
+      "assets": [
+        "ankara-metro-clip",
+        "ankara-metro",
+        "izmir-metro",
+        "marmaray",
+        "facts"
+      ],
+      "source": "EGO • İzmir Büyükşehir Belediyesi • 30 Aralık 12173 sayılı karar",
+      "sourceUrls": [
+        "https://www.ego.gov.tr/tr/haber/6580/yilbasi-gecesi-toplu-ulasimda-ilave-sefer-duzenlemesi",
+        "https://izmir.bel.tr/tr/Haberler/izmir-de-yilbasi-gecesi-toplu-ulasima-ek-sefer-duzenlemesi/60131/156",
+        "https://www.resmigazete.gov.tr/30.12.2026"
+      ],
+      "intro": "Bu akşam yeni yıl için şehir merkezlerine çıkacak vatandaşlar açısından toplu ulaşımda önemli düzenlemeler var. Ankara ve İzmir'de bazı otobüs ve raylı sistem hatlarının seferleri gece boyunca uzatılıyor.",
+      "body": "Ankara'da Ego Genel Müdürlüğü, metro ve Ankaray seferlerine uyumlu olarak elli sekiz metro ring güzergâhında yüz yirmi iki ilave otobüs seferi planlandığını duyurdu. Bu ring hatlarının çalışması saat üç kırk beşe kadar sürecek. Gece yarısından sabah beşe kadar ise yirmi dokuz güzergâhta merkez ve semtler arasında iki yüz yirmi iki gece servisi planlandı. İzmir'de yerel yönetim, altmış dört otobüs hattının son seferlerini uzattı. Konak Bahribaba'daki Baykuş otobüsleri gece yarısından sabah altıya kadar otuz dakikada bir hareket edecek. İzmir Metrosunda gece yarısından sonraki sefer düzeni kademeli olarak devam edecek, sabah üç ile beş arasında saatte bir metro planlanıyor. Bir ayrıntı daha var. Yeni yılın ilk gününe ilişkin Cumhurbaşkanı Kararı, belirli kamu raylı sistem hatlarındaki yolculukları kapsıyor. İstanbul'da Marmaray, Sirkeci ile Kazlıçeşme raylı sistemi ve Gayrettepe, İstanbul Havalimanı, Halkalı metro hattı; Ankara'da Başkentray ve İzmir'de İzban bir Ocak'ta kapsama alınmış durumda. Ücretsiz uygulama tüm belediye ulaşım hatlarının otomatik olarak ücretsiz olduğu anlamına gelmiyor. Yolculuk öncesinde ilgili işletmenin güncel duyurularına bakılması yararlı."
+    },
+    {
+      "id": "12-rezerv",
+      "category": "EKONOMİ",
+      "display_title": "MERKEZ BANKASI REZERVLERİ 146,4 MİLYAR DOLAR",
+      "subtitle": "25 Aralık haftasının verileri bugün 14.30'da yayımlandı",
+      "rows": [
+        "Toplam • 146,442 milyar $",
+        "Önceki hafta • 143,260 milyar $",
+        "Brüt döviz • 60,384 milyar $ (+3,306)",
+        "Altın • 86,058 milyar $ (−0,124)"
+      ],
+      "assets": [
+        "central-bank",
+        "ankara-central",
+        "facts"
+      ],
+      "source": "TCMB haftalık para ve banka istatistikleri • 25.12.2026",
+      "sourceUrls": [
+        "https://m.aa.com.tr/tr/ekonomi/merkez-bankasi-rezervleri-146-4-milyar-dolar-oldu/4176980",
+        "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Main%2BMenu/Istatistikler/Parasal%2Bve%2BFinansal%2BIstatistikler/Haftalik%2BPara%2Bve%2BBanka%2BIstatistikleri/"
+      ],
+      "intro": "Ekonomi haberlerimizde günün öğleden sonra açıklanan en önemli verilerinden biri Merkez Bankası rezervleri. Yirmi beş Aralık haftası itibarıyla toplam rezervler yüz kırk altı milyar dört yüz kırk iki milyon dolara ulaştı.",
+      "body": "Türkiye Cumhuriyet Merkez Bankasının bugün yayımladığı haftalık para ve banka istatistiklerine göre, toplam rezervler bir önceki haftaya kıyasla üç milyar yüz seksen iki milyon dolar arttı. Bir hafta önceki toplam yüz kırk üç milyar iki yüz altmış milyon dolardı. Alt kalemlerde ise farklı yönlerde hareket görüldü. Brüt döviz rezervleri altmış milyar üç yüz seksen dört milyon dolara yükseldi. Bu kalemde haftalık artış üç milyar üç yüz altı milyon dolar oldu. Altın rezervleri ise yüz yirmi dört milyon dolar azalarak seksen altı milyar elli sekiz milyon dolara indi. Böylece döviz rezervlerindeki artış, altın rezervlerindeki düşüşten daha yüksek gerçekleşti ve toplam rezerv yukarı çıktı. Resmi açıklamada yer alan rakamlar brüt rezervleri ifade ediyor. Bunlar Merkez Bankasının haftalık istatistiklerinde dolar cinsinden hesaplanıyor. Net uluslararası rezerv, brüt toplam ile aynı kavram değil; yükümlülükler ve farklı kalemler dikkate alındığında ayrı bir hesaplama yapılıyor. Bu nedenle iki kavram birbirinin yerine kullanılmamalı. Verilerin ait olduğu dönem yirmi beş Aralık ile biten hafta. Bugün açıklanmış olması, rakamların bu akşamın anlık piyasa değerini yansıttığı anlamına gelmiyor."
+    },
+    {
+      "id": "04-otv",
+      "category": "EKONOMİ",
+      "display_title": "AKARYAKITTA OTOMATİK ÖTV ARTIŞINA İLK 6 AY ARA",
+      "subtitle": "31 Aralık 2026 tarihli Resmî Gazete • 12186 ve 12187 sayılı kararlar",
+      "rows": [
+        "2027 Ocak–Haziran • Listede yer alan maktu ÖTV otomatik artışı uygulanmayacak",
+        "12186 • 4760 sayılı Kanun, 12. madde, 5. fıkra",
+        "2027 • Belirli devlet iç borçlanma senetlerinde %0 stopaj",
+        "Düzenlemeler fiyat garantisi veya yatırım tavsiyesi değildir"
+      ],
+      "assets": [
+        "fuel-station",
+        "fuel-pump",
+        "facts"
+      ],
+      "source": "Resmî Gazete • 31 Aralık 2026, 12186 ve 12187 sayılı karar",
+      "sourceUrls": [
+        "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-4.pdf",
+        "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-5.pdf"
+      ],
+      "intro": "Ekonomide yılın son günü yayımlanan iki vergi kararı dikkat çekiyor. Akaryakıtın da bulunduğu listedeki maktu Özel Tüketim Vergisi için ilk altı aylık otomatik artış uygulaması durduruldu.",
+      "body": "Resmî Gazete'de bugün yayımlanan on iki bin yüz seksen altı sayılı Cumhurbaşkanı Kararı, Özel Tüketim Vergisi Kanununun ilgili listesindeki maktu tutarları ilgilendiriyor. Kanunun on ikinci maddesinin beşinci fıkrasına göre hesaplanan artış, iki bin yirmi yedi yılının Ocak ile Haziran arasındaki dönemi için uygulanmayacak. Bu kararla belirli vergi tutarlarının otomatik güncellenmesi arasında bir ayrım yapmak gerekiyor. Akaryakıtın nihai satış fiyatı, ham petrolün uluslararası fiyatı, döviz kuru, ürün maliyeti ve diğer bedeller gibi farklı unsurlardan etkilenmeye devam eder. Dolayısıyla açıklanan karar, bütün pompa fiyatlarının altı ay boyunca sabit kalacağı anlamına gelmiyor. Aynı gazetede yer alan on iki bin yüz seksen yedi sayılı karar ise gelir vergisi kesintisine ilişkin. Bir Ocak iki bin yirmi yedi tarihinden itibaren iktisap edilen devlet tahvilleri, hazine bonoları ve kararda belirtilen kira sertifikalarından sağlanan gelirlerde sıfır oranlı tevkifat uygulaması iki bin yirmi yedi yılının sonuna kadar uzatıldı. Düzenlemelerin kapsamı ve yürürlük tarihleri karar metinlerinde ayrı ayrı belirlenmiş durumda. Bunlar yatırım önerisi değil, yılın son gününde yayımlanan mevzuat değişiklikleridir."
+    },
+    {
+      "id": "19-celik",
+      "category": "EKONOMİ | SANAYİ",
+      "display_title": "TÜRKİYE'NİN 11 AYLIK HAM ÇELİK ÜRETİMİ ARTTI",
+      "subtitle": "Türkiye Çelik Üreticileri Derneği'nin 31 Aralık verileri",
+      "rows": [
+        "Ocak–Kasım üretim • 36,3 milyon ton (+%4,8)",
+        "Kasım üretim • 3,1 milyon ton (−%7,4)",
+        "11 ay ihracat • 14,2 milyon ton / 9,7 milyar $",
+        "11 ay ithalat • 15,9 milyon ton / 11,3 milyar $",
+        "İhracatın ithalatı karşılama oranı • %86,2"
+      ],
+      "assets": [
+        "karabuk",
+        "kardemir",
+        "erdemir",
+        "facts"
+      ],
+      "source": "Türkiye Çelik Üreticileri Derneği, AA • 31.12.2026",
+      "sourceUrls": [
+        "https://www.aa.com.tr/tr/ekonomi/turkiyenin-ham-celik-uretimi-11-ayda-yuzde-4-8-yukselisle-36-3-milyon-tona-cikti/4177036"
+      ],
+      "intro": "Sanayi ekonomisine ilişkin öğleden sonra yayımlanan yeni verilerle devam edelim. Türkiye'nin ham çelik üretimi yılın ilk on bir ayında yüzde dört virgül sekiz artarak otuz altı milyon üç yüz bin tona ulaştı.",
+      "body": "Türkiye Çelik Üreticileri Derneğinin açıkladığı rakamlara göre, on bir aylık üretim geçen yılın aynı dönemine göre artış gösterdi. Ancak yalnızca Kasım ayına bakıldığında farklı bir tablo ortaya çıkıyor. Kasımda yıllık bazda yüzde yedi virgül dört düşüşle üç milyon yüz bin ton ham çelik üretildi. Çelik ürünleri ihracatı ise Kasım ayında hem miktar hem değer olarak yükseldi. İlk on bir aylık dönemde ihracat on dört milyon iki yüz bin ton ve dokuz milyar yedi yüz milyon dolar olarak kaydedildi. Çelik ürünlerinin ithalatı aynı dönemde on beş milyon dokuz yüz bin ton ve on bir milyar üç yüz milyon dolar oldu. Böylece sektörün ihracatının ithalatı karşılama oranı bir önceki yılın aynı dönemindeki yüzde yetmiş altı virgül sekizden yüzde seksen altı virgül ikiye yükseldi. Derneğin genel sekreteri Veysel Yayan, küresel çelik üretim kapasitesinin fazlalığı ve uluslararası ticaretteki korumacı uygulamaların sektör üzerindeki etkilerine dikkat çekti. On bir aylık rakamlar, üretim ve dış ticaretin farklı göstergeler olduğunu hatırlatıyor. Aralık ayına ait üretim istatistikleri ise bu veri setinde yer almıyor."
+    },
+    {
+      "id": "13-havalimani",
+      "category": "EKONOMİ | ULAŞIM",
+      "display_title": "İSTANBUL HAVALİMANLARINDA 2026 YOLCU BİLANÇOSU",
+      "subtitle": "İstanbul Havalimanı 86 milyon, Sabiha Gökçen 51,5 milyondan fazla",
+      "rows": [
+        "İstanbul Havalimanı • 86 milyon yolcu",
+        "Sabiha Gökçen • 51,5 milyonun üzerinde",
+        "İstanbul Havalimanı • 121 tarifeli hava yolu şirketi",
+        "Sabiha Gökçen • Terminal 3 için ihale süreci"
+      ],
+      "assets": [
+        "ist-airport",
+        "ist-airport2",
+        "sabiha",
+        "facts"
+      ],
+      "source": "DHMİ ve HEAŞ verileri, AA yıl sonu derlemesi • 31.12.2026",
+      "sourceUrls": [
+        "https://www.aa.com.tr/tr/ekonomi/istanbuldaki-havalimanlari-2026yi-rekorlarla-bitirdi/4176598",
+        "https://www.dhmi.gov.tr/"
+      ],
+      "intro": "Ulaşım ekonomisinde bugün İstanbul'un iki büyük havalimanına ilişkin yıl sonu verileri açıklandı. İstanbul Havalimanının yolcu sayısı seksen altı milyona ulaşırken, Sabiha Gökçen'de elli bir buçuk milyonun üzerinde yolcuya hizmet verildi.",
+      "body": "Devlet Hava Meydanları İşletmesinin verileriyle hazırlanan yıl sonu değerlendirmesinde İstanbul Havalimanı için seksen altı milyon yolcu rakamı yer aldı. Havalimanında bu yıl yeni hat açan on üç şirketin ardından tarifeli yolcu taşımacılığı yapan şirket sayısı yüz yirmi bire ulaştı. Yıl içindeki bir başka önemli veri, otuz Ağustos'ta kaydedilen bin yedi yüz seksen yedi uçuş oldu. Yılın kapanışında İstanbul'un Anadolu yakasındaki Sabiha Gökçen Havalimanı için de yolcu ve uçuş bilançosu paylaşıldı. Meydan otoritesinin aktardığı bilgilere göre Sabiha Gökçen yıl boyunca iki yüz doksan binden fazla uçuşa ev sahipliği yaptı. Havalimanının ek terminali hizmete alınırken, üçüncü terminal ve ilgili tesisler için ihale süreci de başlatıldı. Projenin planlanan bitiş yılı iki bin otuz bir. Yolcu rakamları, havaalanlarında hizmet verilen yolcu hareketlerini gösterir; tek tek insanların sayısıyla aynı değildir. Transit yolculuklar ve aynı kişinin farklı günlerdeki hareketleri de istatistiğe yansır. Her iki havalimanının yıl sonu bilançosu İstanbul'un uluslararası ve iç hatlar bağlantılarındaki büyük hareketliliği ortaya koyuyor."
+    },
+    {
+      "id": "14-turizm",
+      "category": "EKONOMİ | TURİZM",
+      "display_title": "YILBAŞI TATİLİNDE OTEL REZERVASYONLARI",
+      "subtitle": "TÜROFED başkanı yüzde 90'ın üzerinde doluluk beklediklerini açıkladı",
+      "rows": [
+        "TÜROFED Başkanı • Erkan Yağcı",
+        "Türkiye geneli • %90 üzeri doluluk beklentisi",
+        "İç turizm • Yeni yıl ve hafta sonu",
+        "Antalya • 10 Ocak'a kadar yabancı ziyaretçi hareketliliği"
+      ],
+      "assets": [
+        "belek",
+        "antalya",
+        "uludag",
+        "facts"
+      ],
+      "source": "Türkiye Otelciler Federasyonu başkanının AA açıklaması • 31.12.2026",
+      "sourceUrls": [
+        "https://u.aa.com.tr/tr/ekonomi/turkiyedeki-turizm-tesisleri-2027ye-yuzde-90in-uzerinde-dolulukla-girecek/4176645"
+      ],
+      "intro": "Yılbaşı tatili Türkiye'nin turizm sektöründe de hareketlilik yarattı. Türkiye Otelciler Federasyonu Başkanı Erkan Yağcı, ülke genelindeki turizm tesislerinin yeni yılı yüzde doksanın üzerinde dolulukla karşılamasını beklediklerini bildirdi.",
+      "body": "Yağcı'nın bugün yaptığı değerlendirmeye göre, yeni yıl tatilinin hemen ardından hafta sonunun gelmesi, iç turizmdeki rezervasyonlara canlılık kazandırıyor. Yalnızca Akdeniz ve Ege sahillerinde değil, Güneydoğu Anadolu, Karadeniz ve Doğu Anadolu'daki farklı destinasyonlarda da yılbaşı rezervasyonu alındı. Tatilin kış mevsimine denk gelmesi nedeniyle sahil turizminin yanında şehir, kültür ve kış turizmi gibi farklı seyahat amaçları öne çıkıyor. Federasyon başkanı, iç turizmin sektör açısından önemine özellikle dikkat çekti. Dış pazarda ise Antalya civarında Noel ile başlayan, Ortodoks Noel döneminin de dahil olduğu ziyaretçi hareketliliğinin on Ocak'a kadar sürmesinin beklendiğini ifade etti. Yüzde doksanın üzerindeki doluluk rakamı federasyon başkanının ülke çapında yaptığı yılbaşı beklentisini yansıtıyor. Bu oran her tesisin aynı doluluğa ulaşacağını göstermiyor. Otellerin kapasitesi, konumu ve tatil türü değiştikçe doluluk oranları da farklılaşabiliyor. Türkiye'nin farklı bölgelerinde yılın son günlerine uzanan rezervasyon hareketi, turizm sezonunun yalnızca yaz aylarından ibaret olmadığını bir kez daha gösteriyor."
+    },
+    {
+      "id": "05-eu",
+      "category": "EKONOMİ / DIŞ POLİTİKA",
+      "display_title": "TÜRKİYE–AB FİNANSMAN ANLAŞMALARI ONAYLANDI",
+      "subtitle": "31 Aralık 2026 • 12183 ve 12184 sayılı kararlar",
+      "rows": [
+        "2025–2027 • IPA III çok yıllı programı finansman anlaşması",
+        "14 Aralık 2026 • Ankara'da imzalanan anlaşma",
+        "2022 • Yıllık eylem programı anlaşmasına değişiklik protokolü",
+        "31 Aralık • Onay kararları Resmî Gazete'de"
+      ],
+      "assets": [
+        "berlaymont",
+        "eu-ankara",
+        "eu-hansen",
+        "facts"
+      ],
+      "source": "31 Aralık 2026 tarihli Resmî Gazete • 12183–12184 sayılı kararlar",
+      "sourceUrls": [
+        "https://www.resmigazete.gov.tr/31.12.2026"
+      ],
+      "intro": "Türkiye ile Avrupa Birliği arasındaki mali işbirliği konusunda da bugün Resmî Gazete'de iki onay kararı yayımlandı. Kararlar, çok yıllı finansman programı ve önceki bir eylem programına ilişkin değişiklik protokolünü kapsıyor.",
+      "body": "Birinci karar, Türkiye Cumhuriyeti Hükümeti ile Avrupa Komisyonu arasında Türkiye için iki bin yirmi beş ile iki bin yirmi yedi yılları arasındaki çok yıllı programa yönelik katılım öncesi yardım finansman anlaşmasının onaylanmasını içeriyor. Anlaşmanın on dört Aralık tarihinde Ankara'da imzalandığı belirtiliyor. İkinci karar ise iki bin yirmi iki yılı için Türkiye'ye yönelik yıllık eylem programına ait finansman anlaşmasında değişiklik yapan protokolle ilgili. Bu protokol Kasım ve Aralık aylarında karşılıklı yazışmalar yoluyla oluşturulmuştu. Bugünkü kararlarla iki ayrı belge onaylanmış oldu. Katılım öncesi yardımlar, Avrupa Birliğinin aday ve potansiyel aday ülkelerle kurduğu mali ve teknik işbirliği çerçevesinde yürütülen programları kapsıyor. Bir anlaşmanın onaylanması, her bir projenin aynı gün başlaması veya bütçenin tamamının aynı gün aktarılması anlamına gelmez. Uygulama, programın belirlediği ayrı projeler ve usuller üzerinden ilerler. Bugünkü gelişme, onay sürecine ilişkin resmi bir adım olarak kayda geçti."
+    },
+    {
+      "id": "07-ukrayna",
+      "category": "DÜNYA",
+      "display_title": "RUSYA VE UKRAYNA ARASINDA 700 KİŞİLİK ESİR TAKASI",
+      "subtitle": "Bugün tamamlanan yeni aşama | Aralık ayındaki 4. takas",
+      "rows": [
+        "31 Aralık • 350 + 350 kişi serbest bırakıldı",
+        "30 Aralık • 350 + 350 kişi",
+        "15 ve 16 Aralık • 500'er ve 502'şer kişi",
+        "4 aşamada toplam 3.404 kişi"
+      ],
+      "assets": [
+        "zelensky",
+        "kyiv",
+        "kyiv-2014",
+        "facts"
+      ],
+      "source": "Zelenskiy ve Rusya Savunma Bakanlığı açıklamaları • 31.12.2026",
+      "sourceUrls": [
+        "https://h.aa.com.tr/tr/dunya/ukrayna-devlet-baskani-zelenskiy-buyuk-esir-takasi-surecinin-4-asamasi-gerceklesti/4176928",
+        "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-basladi/4176307"
+      ],
+      "intro": "Dünya haberlerine geçiyoruz. Rusya ve Ukrayna arasında bugün yeni bir esir değişimi tamamlandı. Her iki taraftan üç yüz ellişer kişi serbest bırakıldı. Ukrayna Devlet Başkanı Volodimir Zelenskiy, bu gelişmenin Aralık ayındaki büyük değişim sürecinin dördüncü aşaması olduğunu açıkladı.",
+      "body": "Bugün gerçekleşen değişimde yedi yüz kişi özgürlüğüne kavuştu. Tarafların her ikisi de üç yüz ellişer askerin serbest bırakıldığını doğruladı. Bu, otuz Aralık'ta yapılan ve aynı sayıda kişiyi kapsayan takasın ardından gelen yeni aşama oldu. Aralık ayının ortasında ise önce beş yüzer, ardından beş yüz ikişer kişinin değişimi gerçekleşmişti. Bugünkü dördüncü işlemin tamamlanmasıyla bu ay toplam üç bin dört yüz dört kişi serbest bırakılmış oldu. İnsani sürecin yürütülmesinde Amerika Birleşik Devletleri ve Birleşik Arap Emirliklerinin arabuluculuk katkısı vurgulandı. Zelenskiy, başka esirlerin de ailelerine dönebilmesi için çalışmaların sürdürüleceğini kaydetti. Bu gelişme aynı zamanda tarafların yılbaşı dolayısıyla geçici ateşkes ilan ettiği döneme rastlıyor. Yılbaşı için öngörülen dönem iki Ocak'a uzanıyor. Geçici ateşkes, kalıcı barış anlaşmasından ayrı bir mesele. Bugünkü haberin somut sonucu, iki taraftan yedi yüz kişinin eve dönebilecek olması. Yıl değişiminin hemen öncesinde aileler için bu gelişmenin özellikle insani bir anlamı var."
+    },
+    {
+      "id": "15-sybiha",
+      "category": "DÜNYA | DİPLOMASİ",
+      "display_title": "UKRAYNA DIŞİŞLERİ BAKANINDAN TÜRKİYE AÇIKLAMASI",
+      "subtitle": "Ankara'nın diplomatik rolü ve yeniden inşa işbirliği gündemde",
+      "rows": [
+        "Andriy Sibiha • Ukrayna Dışişleri Bakanı",
+        "Barış çabalarında Türkiye'nin kolaylaştırıcı rolü",
+        "Karadeniz'de seyrüsefer ve işbirliği",
+        "Ocak sonu • Tallinn'de yeniden inşa konferansı",
+        "1 Ocak • AB Konseyi dönem başkanlığını Litvanya devralacak"
+      ],
+      "assets": [
+        "sybiha",
+        "sybiha-antalya",
+        "facts"
+      ],
+      "source": "Andriy Sibiha'nın AA röportajı • 31.12.2026",
+      "sourceUrls": [
+        "https://u.aa.com.tr/tr/dunya/ukrayna-disisleri-bakani-sybiha-turkiye-baris-cabalarimizda-temel-bir-rol-oynadi-oynuyor-ve-oynamaya-devam-edecek/4176587",
+        "https://www.aa.com.tr/tr/dunya/litvanya-ab-konseyi-donem-baskanliginda-ukraynayi-gundemin-merkezinde-tutmayi-hedefliyor/4177022"
+      ],
+      "intro": "Ukrayna'daki diplomatik gündemin Türkiye'yi ilgilendiren bir boyutu da var. Ukrayna Dışişleri Bakanı Andriy Sibiha bugün yayımlanan söyleşisinde, Ankara'nın barış arayışında önemli rol üstlenmeye devam ettiğini söyledi.",
+      "body": "Kiev'deki Dışişleri Bakanlığı binasında konuşan Sibiha, Türkiye'nin arabuluculuk çabalarını değerlendirirken geçmişte Antalya ve İstanbul'da yürütülen görüşmeleri hatırlattı. Bakan, Ankara'nın hem Rusya hem Amerika Birleşik Devletleri hem de Ukrayna ile iletişim kanallarına sahip olmasını, diplomatik sürecin önemli unsurlarından biri olarak değerlendirdi. Yeni bir üst düzey görüşmenin yeri konusunda karar alınmış olduğunu açıklamadı. Bununla birlikte İstanbul'un heyetler arası ve üst düzey görüşmeler açısından tercih ettikleri platformlar arasında bulunduğunu söyledi. Sibiha ayrıca Karadeniz'de seyrüsefer güvenliğinin yeniden sağlanmasına ilişkin diplomatik işbirliğinin önemini vurguladı. Türkiye ile Ukrayna arasındaki gündemin bir başka başlığı ise ekonomik işbirliği. Ukrayna Dışişleri Bakanı, Türk şirketlerinin gelecekteki yeniden inşa projelerine katılımını istediklerini belirtti. Ocak ayının sonunda Estonya'nın başkenti Talin'de planlanan Ukrayna'nın Yeniden İnşası Konferansına Türk iş dünyasını da davet etti. Böylece bugünkü açıklamada bir tarafta diplomatik müzakereler, diğer tarafta ülkenin yeniden imarına yönelik ekonomik ortaklık başlıkları birlikte ele alındı. Öğleden sonraki yeni bir diplomasi haberinde ise Litvanya Dışişleri Bakanlığından yapılan açıklama dikkat çekti. Litvanya'nın yarın İrlanda'dan devralacağı Avrupa Birliği Konseyi dönem başkanlığı öncesinde, Dışişleri Bakanı Kestutis Budris ile Ukraynalı mevkidaşı arasında bir telefon görüşmesi gerçekleştirildi. Litvanya tarafı, yeni görev döneminde Ukrayna'ya desteğin öncelikleri arasında olacağını bildirdi."
+    },
+    {
+      "id": "06-unifil",
+      "category": "DÜNYA",
+      "display_title": "LÜBNAN'DA BM BARIŞ GÜCÜNÜN GÖREV SÜRESİ DOLUYOR",
+      "subtitle": "31 Aralık 2026 • UNIFIL görevi | 2027 çekilme süreci",
+      "rows": [
+        "1978 • BM Lübnan Geçici Görev Gücü kuruldu",
+        "31 Aralık 2026 • Yetki süresinin son günü",
+        "2027 • Planlı ve kademeli çekilme",
+        "BM'nin diğer insani ve siyasi faaliyetleri sürecek"
+      ],
+      "assets": [
+        "unifil-2013",
+        "unifil-peace",
+        "facts"
+      ],
+      "source": "BM Güvenlik Konseyi 2790 (2025), 2844 (2026) • UNIFIL",
+      "sourceUrls": [
+        "https://unifil.unmissions.org/en/node/138081",
+        "https://unifil.unmissions.org/en/unifil-faqs",
+        "https://unifil.unmissions.org/en/news/unifil-remains-committed-to-peace-and-stability-in-southern-lebanon"
+      ],
+      "intro": "Dünya gündeminde Lübnan'da önemli bir takvim dönemi sona eriyor. Birleşmiş Milletler Lübnan Geçici Görev Gücünün yetki süresinin son günü bugün. Çekilme işlemleri ise yeni yılda aşamalı olarak yürütülecek.",
+      "body": "Birleşmiş Milletlerin Lübnan'daki geçici barış gücü bin dokuz yüz yetmiş sekiz yılında kuruldu. Güvenlik Konseyinin iki bin yirmi beş yılında kabul ettiği iki bin yedi yüz doksan sayılı karar, görevin otuz bir Aralık iki bin yirmi altı tarihine kadar son kez uzatılmasını öngörmüştü. Aralık ayında alınan yeni konsey kararı da bu takvimi teyit etti. Görev süresinin sona ermesi ile ülkedeki Birleşmiş Milletler personelinin bir anda tamamen ayrılması aynı şey değil. Planlanan çekilmenin iki bin yirmi yedi yılı içerisinde, Lübnan hükümetiyle koordinasyon halinde yürütülmesi bekleniyor. Güvenlik Konseyinin kararında mevcut personelin güvenliği ve çekilme sürecindeki sivil insani ihtiyaçlar için belirli görevlerin sürdürülmesi de öngörülüyor. Birleşmiş Milletler açıklamalarında siyasi diyalog, insani yardım ve yerel kurumlarla ilişkilerin önemini vurguladı. Lübnan'daki diğer Birleşmiş Milletler kuruluşlarının hizmetleri ise barış gücünün takviminden ayrı. Dolayısıyla yeni yıl bu ülkede yalnızca bir takvim değişikliği değil, yaklaşık yarım asırdır devam eden uluslararası bir görevin sona erdiği ve yeni düzenlemelerin önem kazandığı bir dönem olacak."
+    },
+    {
+      "id": "16-hurmuz",
+      "category": "DÜNYA | ENERJİ",
+      "display_title": "HÜRMÜZ BOĞAZI'NIN YIL SONU TİCARET BİLANÇOSU",
+      "subtitle": "Ticari gemi trafiğine ilişkin 2026 verileri yayımlandı",
+      "rows": [
+        "Gemi trafiği • Savaş öncesine göre %81 düşük",
+        "2025 • Günde ortalama 20 milyon varil petrol",
+        "2025 • Dünya sıvılaştırılmış doğal gaz ticaretinin yaklaşık 1/5'i",
+        "Deniz taşımacılığı ve enerji arzı etkileniyor"
+      ],
+      "assets": [
+        "hormuz",
+        "hormuz-night",
+        "oil-tanker",
+        "facts"
+      ],
+      "source": "AA, Kpler ve Uluslararası Enerji Ajansı • 31.12.2026",
+      "sourceUrls": [
+        "https://www.aa.com.tr/tr/dunya/hurmuz-bogazinda-2026-bilancosu-gemi-trafigi-savas-oncesi-seviyenin-yuzde-81-altinda-kaldi/4176562"
+      ],
+      "intro": "Dünya ekonomisinin en önemli enerji geçiş noktalarından Hürmüz Boğazı'nda yıl sonu ticaret bilançosu açıklandı. Bugün yayımlanan verilere göre, bölgedeki savaşın etkisiyle gemi trafiği savaş öncesi ortalamanın yüzde seksen bir altında kaldı.",
+      "body": "Uluslararası Enerji Ajansının verileri, Hürmüz Boğazı'nın küresel enerji ticareti açısından önemini gösteriyor. İki bin yirmi beş yılında buradan günlük ortalama yirmi milyon varil petrol taşındı. Bu miktar, deniz yoluyla yapılan dünya petrol ticaretinin yaklaşık dörtte birine karşılık geliyordu. Aynı yıl dünyadaki sıvılaştırılmış doğal gaz ticaretinin yaklaşık beşte biri de bu geçişle bağlantılıydı. Bugün yayımlanan yıl sonu değerlendirmesinde, gemi trafiğinin önceki düzeyine kıyasla önemli ölçüde azaldığı belirtildi. Taşımacılıkta yaşanan aksaklıklar üreticileri, ithalatçıları, taşıma şirketlerini ve enerji tüketen sektörleri farklı şekillerde etkiliyor. Bir yükün gecikmesi, taşıma ücretleri ve sigorta maliyetleri üzerinden ticarete yansıyabiliyor. Ancak bir nakliye göstergesi tek başına tüketiciye ulaşan yakıtın fiyatını belirlemiyor. Enerji piyasası aynı zamanda stoklar, farklı üretim bölgelerinden sağlanan arz ve talep değişiklikleri ile şekilleniyor. Hürmüz'e ilişkin yıl sonu verileri bu nedenle, dünyanın farklı bölgelerindeki enerji arzı tartışmalarının odak noktalarından biri. Bölgedeki diplomatik görüşmeler ve deniz taşımacılığına ilişkin resmi değerlendirmeler yeni yılda da önemini koruyacak."
+    },
+    {
+      "id": "08-bakir",
+      "category": "DÜNYA EKONOMİ",
+      "display_title": "ABD'NİN BAKIR İTHALATINDA YENİ TARİFE",
+      "subtitle": "30 Aralık'ta açıklanan karar • 1 Ocak 2027'de ilk aşama",
+      "rows": [
+        "1 Ocak 2027 • Rafine bakır ithalatında %15",
+        "1 Ocak 2028 • %30 oranı öngörülüyor",
+        "Bakır • Elektrik iletimi ve sanayi üretiminde önemli girdi",
+        "Karar, nihai tüketici fiyatına doğrudan aynı oranda zam demek değil"
+      ],
+      "assets": [
+        "cathode",
+        "copper",
+        "facts"
+      ],
+      "source": "Beyaz Saray • 30 Aralık 2026 tarihli bakır tarifesi açıklaması",
+      "sourceUrls": [
+        "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+        "https://www.whitehouse.gov/wp-content/uploads/2026/12/2026Copper232.prc_.ANNEX_.pdf",
+        "https://www.reuters.com/world/us/what-do-trumps-new-copper-tariffs-cover-who-supplies-us-2026-12-31/"
+      ],
+      "intro": "Küresel ticarette yeni yıla girerken Amerika Birleşik Devletlerinin rafine bakır ithalatına yönelik vergi düzenlemesi gündemde. İlk aşamanın bir Ocak'ta uygulanması planlandı.",
+      "body": "Dün Amerika saatiyle imzalanan başkanlık kararına göre, rafine bakır ve kararın kapsadığı ürünler için bir Ocak iki bin yirmi yedi tarihinden itibaren yüzde on beş oranında yeni ithalat tarifesi uygulanacak. Kararda bir yıl sonra oranın yüzde otuza çıkarılması öngörülüyor. Beyaz Saray, bu düzenlemenin rafine bakır üretimini ülke içinde güçlendirmeyi amaçladığını belirtti. Bakır, elektrik kabloları, enerji iletim sistemleri ve çeşitli sanayi ürünlerinde kullanılan önemli malzemelerden. Bugün uluslararası piyasalarda bu haberin ardından bakır fiyatlarında yükseliş görüldü. Amerika ile diğer piyasalardaki fiyat farkları, uluslararası bakır ticaretindeki yönelimleri de etkileyebiliyor. Bu nedenle bakır piyasasındaki politikalar yalnızca madencilik şirketlerini ilgilendirmiyor. Elektrik, inşaat ve farklı üretim sektörlerinin girdi maliyetleri de bakır fiyatlarının seyrine bağlı olabiliyor. Burada söz konusu kararın hangi ürün gruplarını kapsadığını ve yürürlük takvimini doğru okumak önemli. Gümrük tarifesinin yüzde on beş olması, bakır içeren her ürünün tüketici fiyatının aynı oranda artacağı anlamına gelmez. Üretim ve ithalat sözleşmeleri, piyasa fiyatları, mevcut stoklar ve alternatif tedarik yolları da maliyetleri etkileyebiliyor. Bu düzenleme, uluslararası ticaret gündeminde iki bin yirmi yedi yılının ilk başlıklarından biri olarak yerini aldı."
+    },
+    {
+      "id": "09-greece",
+      "category": "DÜNYA / TEKNOLOJİ",
+      "display_title": "YUNANİSTAN'DA SOSYAL MEDYAYA 15 YAŞ SINIRI",
+      "subtitle": "1 Ocak 2027 yürürlük tarihi • 5350/2026 sayılı yasa",
+      "rows": [
+        "1 Ocak 2027 • Kapsamdaki platformlarda 15 yaş sınırı",
+        "2012 ve öncesi doğumlular • Başlangıçta izinli",
+        "2013 doğumlular • 1 Ocak 2028'den itibaren",
+        "Yaş doğrulaması ve mevcut hesaplar • Platform sorumluluğu"
+      ],
+      "assets": [
+        "greece",
+        "greece-inside",
+        "mobile",
+        "facts"
+      ],
+      "source": "Yunanistan Eğitim Bakanlığı • Gen-Free resmî bilgilendirme portalı",
+      "sourceUrls": [
+        "https://genfree.gov.gr/",
+        "https://api.et.gr/apiFEK/1/2026/177/pdf",
+        "https://www.minedu.gov.gr/site/71378-29-12-26-gen-free-dinoume-piso-sta-paidia-chrono-pou-tous-anekei-apo-ten-1e-ianouariou-2027-e-ellada-prote-sten-europaike-enose-thetei-se-epharmoge-ethniko-orio-15-eton-gia-ten-prosbase-stis-yperesies-koinonikes-diktyoses-pou-kalyptei-o-nomos"
+      ],
+      "intro": "Komşu Yunanistan'da yeni yılın ilk günü dijital yaşam açısından önemli bir değişiklik başlayacak. Yürürlüğe girecek düzenlemeyle kapsama giren sosyal ağ hizmetlerinde on beş yaş sınırı uygulanacak.",
+      "body": "Yunanistan'da Ekim ayında kabul edilen yasaya göre, bir Ocak iki bin yirmi yedi tarihinden itibaren düzenlemenin kapsadığı sosyal medya hizmetlerine erişimde on beş yaş sınırı uygulanacak. Yunan hükümeti, düzenlemeyle ilgili bilgilendirme programını birkaç gün önce kamuoyuna tanıttı. Uygulama yalnızca yeni hesap açmak isteyen çocukları değil, mevcut hesapları da kapsayacak. Yasanın özel yaş hesaplama yöntemi, doğum yılının bir Ocak tarihini esas alıyor. Örneğin iki bin on iki ve daha önce doğanlar başlangıçta yaş şartını karşılamış sayılacak, iki bin on üç doğumlular içinse tarih bir Ocak iki bin yirmi sekiz olacak. Yaş kontrolü konusunda dijital platformlara sorumluluk yükleniyor. Hükümetin bilgilendirmesinde yaşın doğrulanabilmesi için kamuya ait dijital araçlardan veya gerekli güvenlik ve gizlilik koşullarını sağlayan başka yöntemlerden yararlanılabileceği belirtiliyor. Düzenlemenin konusu bütün internet hizmetlerinin çocuklara kapatılması değil. Eğitim, bilgiye erişim, yaratıcı çalışmalar ve çevrim içi iletişim için kullanılan hizmetlerin niteliği ayrı ayrı ele alınacak. Yunanistan Eğitim Bakanlığı, uygulamayı çocukların sosyal medya karşısında geçirdiği zamana ilişkin daha geniş bir kamu bilgilendirme çalışmasıyla birlikte yürütüyor. Bu karar Avrupa Birliği ülkelerinde dijital platformların çocuklara yönelik sorumluluğunun nasıl düzenlendiği tartışmasına yeni bir örnek ekliyor. Yeni yıl itibarıyla ülkenin kendi yaş sınırı uygulamasının nasıl devreye gireceği takip edilecek."
+    },
+    {
+      "id": "17-yeniyil",
+      "category": "DÜNYA | YENİ YIL",
+      "display_title": "DÜNYA 2027'Yİ KARŞILAMAYA BAŞLADI",
+      "subtitle": "Pasifik adaları, Auckland ve Sydney'de yeni yıl başladı",
+      "rows": [
+        "Kiribati • 13:00 TSİ | Yeni yıl başladı",
+        "Auckland • 14:00 TSİ | Yeni yıl başladı",
+        "Sydney • 16:00 TSİ | Yeni yıl başladı",
+        "Türkiye • 00:00 TSİ / New York • 08:00 TSİ"
+      ],
+      "assets": [
+        "auckland",
+        "auckland-fireworks",
+        "sydney-clip",
+        "sydney-fireworks",
+        "sydney-harbour",
+        "facts"
+      ],
+      "source": "AP, Auckland Belediyesi ve Sydney etkinlik takvimi • 31.12.2026",
+      "sourceUrls": [
+        "https://apnews.com/article/8c0870b9549ec039b8c807495641ce02",
+        "https://ourauckland.aucklandcouncil.govt.nz/media-centre/2026/december/nye-celebrations-in-tamaki-makaurau-auckland/?v=mc",
+        "https://www.sydneynewyearseve.com/fireworks",
+        "https://www.ensonhaber.com/yeni-zelanda-2027ye-girdi-h1595933",
+        "https://www.reuters.com/world/china/world-welcome-2027-with-fireworks-hopes-peace-2026-12-31/"
+      ],
+      "intro": "Türkiye yeni yıla hazırlanırken dünyanın diğer ucunda iki bin yirmi yedi takvimi işlemeye başladı. Pasifik adalarının ardından Yeni Zelanda'daki Oklınd ile Avustralya'nın Sidney kenti, yeni yılı havai fişek gösterileriyle karşıladı.",
+      "body": "Pasifik Okyanusu'nda Kiribati'ye bağlı Kiritimati Adası, takvim olarak yeni yıla en erken giren yerleşimlerden biri oldu. Türkiye saatiyle on üçte burada gece yarısı yaşandı. Bir saat sonra Yeni Zelanda'nın Oklınd kentinde iki bin yirmi yedi başladı. Kutlamaların odağında kentin simgelerinden Skay Tavır yer aldı. Belediye ve etkinlik düzenleyicileri ortak bir ışık ve havai fişek gösterisi hazırlamıştı. Kent merkezindeki programın yanı sıra gece boyunca toplu ulaşım bağlantıları da düzenlendi. Avustralya'nın Sidney kenti ise Türkiye saatiyle on altıda yeni yıla merhaba dedi. Gösteriye limanın farklı noktalarıyla birlikte kentin simgesi haline gelen Harbır Bric ve Opera Binası ev sahipliği yaptı. Düzenleyiciler, yeni yılı karşılayan gösteride dokuz tondan fazla havai fişek kullanıldığını bildirdi. Dünyanın farklı saat dilimleri nedeniyle bir ülke yeni yıl sabahına uyanırken başka bir ülkede hâlâ yılın son akşamı yaşanıyor. Türkiye'de yeni yıl gece yarısı başlayacak. Gece ilerledikçe farklı kentlerdeki kutlamalar birbirini takip edecek. Niyu York'ta yeni yılın başlangıcı, Türkiye saatiyle bir Ocak sabahı sekize denk geliyor."
+    },
+    {
+      "id": "10-izmir",
+      "category": "KÜLTÜR SANAT",
+      "display_title": "İZMİR KÜLTÜRPARK'TA 90 YILLIK HAFIZA VE YENİ YIL",
+      "subtitle": "31 Aralık • Kültürpark 90 Yaşında sergisinin ve festivalin son günü",
+      "rows": [
+        "1936–2026 • Kültürpark'ın 90. yılı",
+        "Sergi • Arşiv belgeleri, mimari planlar ve maketler",
+        "4–31 Aralık • Yeni Yıl Festivali",
+        "31 Aralık • Kültürpark'ta yıl sonu programı"
+      ],
+      "assets": [
+        "lozan",
+        "kulturpark",
+        "izmir-clock",
+        "facts"
+      ],
+      "source": "İzmir Büyükşehir Belediyesi • Kültürpark ve 31 Aralık festival programı",
+      "sourceUrls": [
+        "https://www.izmir.bel.tr/tr/Haberler/kulturpark-90-yasinda-sergisi-kapilarini-acti/59296/156",
+        "https://www.izmir.bel.tr/tr/Haberler/izmirliler-yeni-yila-festival-coskusuyla-girecek/60123/156"
+      ],
+      "intro": "Kültür sanat gündeminde Ege'nin önemli bir buluşma noktası olan İzmir Kültürpark bugün iki programın son gününü yaşıyor. Kültürpark'ın doksan yıllık tarihini anlatan sergi ve yeni yıl festivali otuz bir Aralık takviminde sona eriyor.",
+      "body": "İzmir Kültürpark, bin dokuz yüz otuz altı yılında inşa edilen park ve fuar alanıyla şehrin kültürel hafızasının önemli duraklarından biri. İzmir Büyükşehir Belediyesinin düzenlediği Kültürpark Doksan Yaşında sergisinde parkın geçmişi, mimari planları, arşiv belgeleri ve günümüze ulaşmayan yapıların yeniden modellenen maketleri üzerinden ele alındı. Eylül ayındaki İzmir Enternasyonal Fuarı döneminde kapılarını açan serginin duyurulan son günü otuz bir Aralık. Parkın başka bir bölümünde ise dört Aralık'tan bu yana yeni yıl festivali kapsamında atölyeler, hediyelik eşya alanları ve farklı yaş gruplarına yönelik etkinlikler düzenlendi. Bugünkü programa gün içindeki yarışmalar ve atölyeler, akşam saatlerindeki çeşitli sahne etkinlikleri dahil. Burada bir parkın aynı zamanda bir kültürel buluşma alanı olmasının önemi görülüyor. Yılın farklı zamanlarında sergiler, tiyatro gösterileri, açık hava etkinlikleri ve kent tarihi üzerine çalışmalar aynı alanı kullanan insanları bir araya getirebiliyor. Şehrin tarihini ziyaretçilerine anlatan serginin son gününde, Kültürpark'ın doksan yıllık geçmişinden yeni bir yıla geçiliyor."
+    },
+    {
+      "id": "11-viyana",
+      "category": "KÜLTÜR SANAT",
+      "display_title": "YENİ YILA KLASİK MÜZİKLE: İSTANBUL VE VİYANA",
+      "subtitle": "31 Aralık gecesi ve 1 Ocak • Konser takvimi",
+      "rows": [
+        "31 Aralık • Viyana yılbaşı arifesi konseri: 19:30 yerel / 21:30 TSİ",
+        "31 Aralık • CSO İstanbul konseri TRT 2'de 23:15",
+        "1 Ocak • Viyana Yeni Yıl Konseri: 11:15 yerel / 13:15 TSİ",
+        "Müzik etkinliği duyurusu • konser kaydı kullanılmıyor"
+      ],
+      "assets": [
+        "akm",
+        "musikverein",
+        "vienna-alt",
+        "facts"
+      ],
+      "source": "Viyana Filarmoni Orkestrası konser takvimi • TRT'nin 29 Aralık duyurusu",
+      "sourceUrls": [
+        "https://www.wienerphilharmoniker.at/en/konzerte/new-years-concert/10876/",
+        "https://www.wienerphilharmoniker.at/en/search/vienna%2Bphilharmonic%2Bnew%2Byear%27s%2Beve%2Bconcert%2B2026",
+        "https://h.aa.com.tr/tr/kultur/trt-2-yeni-yili-iki-ozel-konserle-karsiliyor/4174542"
+      ],
+      "intro": "Yeni yılı klasik müzikle karşılamayı tercih eden izleyiciler için de bu akşam ve yarın iki ayrı konser programı var. İstanbul ile Viyana'dan dünyaya uzanan yılbaşı konseri takvimi açıklandı.",
+      "body": "Viyana Filarmoni Orkestrasının resmi etkinlik takvimine göre, yılbaşı arifesi konseri Viyana'da Muzikferayn binasının Altın Salonunda bugün yerel saatle on dokuz otuzda başlayacak. Bu, Türkiye saatiyle yirmi bir otuza karşılık geliyor. Yeni yılın ilk günü olan bir Ocak'taki geleneksel Viyana Yeni Yıl Konseri ise yerel saatle on bir on beşte, Türkiye saatiyle on üç on beşte gerçekleştirilecek. Bu yıl konserin şefi Tugan Sohiyev. Program, farklı kuşaklardan klasik müzik eserlerini bir araya getiriyor. Türkiye'de ise Cumhurbaşkanlığı Senfoni Orkestrasının İstanbul'daki yeni yıl konserinin televizyon yayını bu gece saat yirmi üç on beşte TRT İki'de olacak. Orkestranın Atatürk Kültür Merkezindeki konseri şef Cemii Can Deliorman yönetiminde hazırlandı. Bu iki etkinlik, yeni yılın sanat gelenekleri içindeki farklı örneklerinden. Viyana'daki konser her yıl farklı bestecilerin çalışmalarıyla hazırlanan bir repertuvarı geniş bir dinleyici kitlesine ulaştırıyor. İstanbul'daki program ise Türkiye'nin köklü senfoni orkestrasının yıl sonu etkinlikleri arasında yerini alıyor. Her iki konseri de kendi yayıncıları ve resmi programları üzerinden takip etmek mümkün."
+    }
+  ],
+  "opening": "İyi akşamlar. Kayalıoğluspor Televizyonunda saat on dokuz ana haber bültenine hoş geldiniz. Ben Münevver Şimşek. Yılın son gününde Erzurum'daki kazaya ilişkin soruşturmada yeni görevlendirmeler var. Türkiye Cumhuriyet Merkez Bankası haftalık rezerv verilerini açıkladı. Rusya ve Ukrayna arasında bugün yedi yüz kişinin serbest bırakıldığı esir değişimi tamamlandı. Pasifik'te yeni yıl başladı. Türkiye'de bu akşamı ilgilendiren ulaşım ve kültür sanat programları da gündemimizde. Şimdi günün gelişmeleriyle başlıyoruz.",
+  "closing": "Türkiye, ekonomi, dünya ve kültür sanat gündeminden bu akşam için derlediğimiz başlıklar böyle. Şimdi Manisa ve spor gelişmeleriyle devam ediyoruz.",
+  "date": "2026-12-31",
+  "slot": "19:00"
+}
