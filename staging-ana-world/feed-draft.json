@@ -1,0 +1,54 @@
+{
+  "preparedAt": "2026-12-31T12:24:00+03:00",
+  "opening": "Bu bir teknik denemedir. Yayın amaçlı değildir. Ses ve görüntü akışını kontrol ediyoruz.",
+  "closing": "Teknik görüntü ve ses denemesi burada sona eriyor.",
+  "stories": [
+    {
+      "id": "01-ulasim",
+      "category": "TÜRKİYE",
+      "display_title": "YILBAŞI GECESİ ULAŞIM DÜZENİ",
+      "subtitle": "31 Aralık'ı 1 Ocak'a bağlayan gece • Ankara ve İzmir",
+      "rows": [
+        "Ankara • 58 metro ring güzergâhı, 122 ek otobüs seferi",
+        "Ankara • 00:00–05:00 arasında toplam 222 gece servisi",
+        "İzmir • Metro seferleri 05:00'a kadar",
+        "1 Ocak • Kamuya ait belirli raylı sistem hatları ücretsiz"
+      ],
+      "assets": [
+        "ankara-metro",
+        "izmir-metro",
+        "facts"
+      ],
+      "source": "EGO • İzmir Büyükşehir Belediyesi • 30 Aralık 12173 sayılı karar",
+      "sourceUrls": [
+        "https://www.ego.gov.tr/tr/haber/6580/yilbasi-gecesi-toplu-ulasimda-ilave-sefer-duzenlemesi",
+        "https://izmir.bel.tr/tr/Haberler/izmir-de-yilbasi-gecesi-toplu-ulasima-ek-sefer-duzenlemesi/60131/156",
+        "https://www.resmigazete.gov.tr/30.12.2026"
+      ],
+      "intro": "İlk teknik örnekte Ankara ve İzmir'in ulaşım görüntülerini kontrol ediyoruz.",
+      "body": "Bu kayıt bir teknik önizlemedir. Burada gerçek arşiv fotoğrafları yer alıyor. Görsel yerleşim, yazıların okunabilirliği ve ses düzeyi kontrol ediliyor. Yayında kullanılacak metin daha sonra doğrulanmış bilgilerle hazırlanacak."
+    },
+    {
+      "id": "02-video",
+      "category": "TEKNİK TEST",
+      "display_title": "ARŞİVDE HAREKETLİ GÖRÜNTÜ TESTİ",
+      "subtitle": "Yalnız test | Son haber görüntüsü değildir",
+      "source": "Arşiv medya ve teknik doğrulama",
+      "sourceUrls": [
+        "https://commons.wikimedia.org/"
+      ],
+      "rows": [
+        "2012 arşiv görüntüsü",
+        "Geçişlerde aynı ses",
+        "30 kare/saniye"
+      ],
+      "assets": [
+        "sydney-clip",
+        "sydney-harbour",
+        "facts"
+      ],
+      "intro": "Şimdi hareketli arşiv görüntüsüne geçiyoruz. Bu eski görüntü güncel kutlama görüntüsü olarak sunulmuyor.",
+      "body": "Arşiv görüntüsünün üzerinde kaynak tarihi ve lisans bilgileri gösteriliyor. Orijinal kayıttan ses kullanılmıyor. Önceki sunucunun aynı sesi kesintisiz devam ediyor. Görüntü oynatımı sona erdikten sonra ekranda fotoğraf ve bilgi kartı beliriyor. Son olarak yine stüdyoya döneceğiz."
+    }
+  ]
+}
