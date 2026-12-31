@@ -1,0 +1,15 @@
+{
+  "id": "lig-masasi-amator-20261231",
+  "title": "Lig Masası | Manisa 1. Amatör | 31 Aralık 2026",
+  "actualDuration": 770.887696,
+  "durationSeconds": 770.888,
+  "frames": 23126,
+  "bytes": 37474591,
+  "sha256": "5452c98047b0957c7ed1024d75cba1471e5350ae30b5938e7a8a0dc24ed0fd97",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "levels": {
+    "mean_volume": -20.2,
+    "max_volume": -4.1
+  }
+}
