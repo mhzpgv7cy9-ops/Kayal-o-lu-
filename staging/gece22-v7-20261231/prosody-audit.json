@@ -1,0 +1,57 @@
+[
+  {
+    "name": "01-opening",
+    "frames": 664,
+    "seconds": 22.133333333333333
+  },
+  {
+    "name": "02-erzurum",
+    "frames": 1656,
+    "seconds": 55.2
+  },
+  {
+    "name": "03-akhisar",
+    "frames": 1402,
+    "seconds": 46.733333333333334
+  },
+  {
+    "name": "04-manisa",
+    "frames": 1389,
+    "seconds": 46.3
+  },
+  {
+    "name": "05-tunnel",
+    "frames": 1293,
+    "seconds": 43.1
+  },
+  {
+    "name": "06-economy",
+    "frames": 1351,
+    "seconds": 45.03333333333333
+  },
+  {
+    "name": "07-world",
+    "frames": 1118,
+    "seconds": 37.266666666666666
+  },
+  {
+    "name": "08-transfer",
+    "frames": 1334,
+    "seconds": 44.46666666666667
+  },
+  {
+    "name": "09-saudi",
+    "frames": 1245,
+    "seconds": 41.5
+  },
+  {
+    "name": "10-nba",
+    "frames": 1028,
+    "seconds": 34.266666666666666
+  },
+  {
+    "name": "99-close",
+    "frames": 477,
+    "seconds": 15.9
+  }
+]
