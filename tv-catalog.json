@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T17:30:09.279Z",
+  "updatedAt": "2026-12-31T17:33:21.573Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2876,6 +2876,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "597.500s; original narrated tactical animation with real CC0 football training archive photo, independent remote SHA/full decode verified. No music.",
       "publishedAt": "2026-12-31T17:30:09.279Z"
+    },
+    {
+      "id": "0bb43fa81a921197c82864d25158a01f8872fce1fb4bbd0d803b5354c742c106",
+      "sha256": "0bb43fa81a921197c82864d25158a01f8872fce1fb4bbd0d803b5354c742c106",
+      "title": "Doğada Spor 1/6 · Patikada Birlikte",
+      "type": "documentary",
+      "date": "2027-01-01",
+      "durationSeconds": 600,
+      "bytes": 55843049,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7b9a8905396d7f5bca93e4e54554eea8a9d37bf6/staging/outdoor-sports-20270101-p1/dogada-spor-p1.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7b9a8905396d7f5bca93e4e54554eea8a9d37bf6/staging/outdoor-sports-20270101-p1/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "600s actual National Park Service public-domain B-roll; original Turkish narration, no source audio/music; separate credit end card, verified raw bytes SHA + full decode.",
+      "publishedAt": "2026-12-31T17:33:21.573Z"
     }
   ],
   "retiredIds": [
