@@ -1,0 +1,24 @@
+{
+  "thiatira": {
+    "path": "media/thiatira.jpg",
+    "label": "Thiatira sütunları • 22 Temmuz 2020",
+    "author": "Pragdon",
+    "license": "CC0 1.0",
+    "note": "Akhisar kent arşivi; güncel olay görüntüsü değil.",
+    "source": "https://commons.wikimedia.org/wiki/File:Columns_of_Thiatira.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Columns_of_Thiatira.jpg",
+    "sha256": "9a1337066db233751f350e7760b4d4e1143393c954140d4052500bda592e9bfb",
+    "bytes": 1896040
+  },
+  "hashoca": {
+    "path": "media/hashoca.jpg",
+    "label": "Haşhoca Camii • 15 Mart 2025",
+    "author": "Pragdon",
+    "license": "CC0 1.0",
+    "note": "Akhisar kent arşivi; güncel olay görüntüsü değil.",
+    "source": "https://commons.wikimedia.org/wiki/File:Hashoca_Mosque,_Akhisar,_Manisa,_Türkiye_(2025).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Hashoca_Mosque%2C_Akhisar%2C_Manisa%2C_T%C3%BCrkiye_%282025%29.jpg",
+    "sha256": "8dd709c00a512c3d3a84d32879f5e552a9adf9c7574d10557166f71b81587062",
+    "bytes": 2320208
+  }
+}

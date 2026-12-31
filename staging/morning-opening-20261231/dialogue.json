@@ -1,0 +1,56 @@
+{
+  "headlines": [
+    {
+      "name": "01-f",
+      "display": "31 Aralık Perşembe | Günaydın Özmacırlar",
+      "narration": "Günaydın Özmacırlar! Yılın son sabahından herkese merhaba. Bugün otuz bir aralık, perşembe. Ben Selin Kaya. İster evde kahvaltı hazırlıyor olun, ister işinize gitmek üzere yola çıkın, bu sabah size Akhisar'dan ve spor dünyasından haberlerle eşlik edeceğiz. Yeni yıla saatler kala sözü mahallemizden başlatalım mı, Ozan?"
+    },
+    {
+      "name": "02-m",
+      "display": "Akhisar | Yılın son sabahı",
+      "media": "thiatira",
+      "narration": "Günaydın Selin, günaydın Kayalıoğlu. Ben Ozan Ege. Bir yandan yılın son gününün telaşı, diğer yandan yarının hazırlıkları var. Bu sabah karşımıza çıkan en önemli yerel duyuru bir elektrik kesintisi. Kayalıoğlu'nda oturanların plan yaparken bu bilgiyi dikkate alması iyi olur. Saatleri hemen paylaşalım."
+    },
+    {
+      "name": "03-f",
+      "display": "Kayalıoğlu | 10.00–14.00 planlı kesinti",
+      "narration": "Gediz Elektrik'in duyurulan bakım programında Kayalıoğlu Mahallesi'nin tamamı yer alıyor. Bugün sabah saat onda başlaması, öğleden sonra saat ikide sona ermesi planlanan bir şebeke bakım çalışması var. Komşu mahallelerden Medar ve Doğuca da listede. Bunun planlı bir çalışma olduğunu hatırlatalım; başlangıç ve bitiş saatleri değişebilir."
+    },
+    {
+      "name": "04-m",
+      "display": "Planlı kesintiye hazırlık",
+      "narration": "Peki bu bilgiyle ne yapabiliriz? Çalışmalar başlamadan telefonları ve gerekiyorsa taşınabilir şarj cihazlarını doldurmak, elektrikle ilgili işleri mümkünse önceden tamamlamak işleri kolaylaştırabilir. Buzdolabının kapağını gereksiz yere açmayın. Kesintinin güncel durumu için Gediz Elektrik'in duyurularını ve yüz seksen altı hattını takip edebilirsiniz. Şimdi daha keyifli bir yerel haberimiz var."
+    },
+    {
+      "name": "05-f",
+      "display": "El Emeği Yeni Yıl Pazarı | Son gün",
+      "narration": "Evet Ozan, Akhisar Belediyesi hizmet binasının önündeki El Emeği Yeni Yıl Pazarı bugün son kez ziyaretçilerini ağırlayacak. Kadın üreticilerin kendi hazırladıkları ürünleri satışa sunduğu bu pazar, yeni yıl hediyesi arayanlar için güzel bir seçenek. Öğle saat on ikiden akşam saat altı civarına kadar açık olması bekleniyor."
+    },
+    {
+      "name": "06-m",
+      "display": "Yerel üreticilere destek",
+      "media": "hashoca",
+      "narration": "Bu kez pazarın sahne programı yok. Bugün alışveriş ve yerel üreticilerle buluşma günü. Hediye almak zorunda değilsiniz elbette. Biraz dolaşmak, emeğin nasıl ortaya çıktığına bakmak ve üreticilerle sohbet etmek de güzel. Ekranımızda Akhisar'ın arşivden bir kent görüntüsü var. Selin, geleneksel el sanatları konusunda başka bir etkinlik daha vardı değil mi?"
+    },
+    {
+      "name": "07-f",
+      "display": "Keçe ve İğne Oyası Sergisi | 10.00–18.00",
+      "narration": "Doğru. Uğur Mumcu Kültür ve Sanat Merkezi'nde Keçe ve İğne Oyası Sergisi'nin de son günü. Eğitmen Gülten Ünal'ın hazırladığı sergi, sabah saat on ile akşam altı arasında ziyaret edilebilecek. Yeni yıl hazırlıkları arasında kendinize bir kültür sanat molası vermek isterseniz, bu da ücretsiz bir seçenek."
+    },
+    {
+      "name": "08-m",
+      "display": "Günaydın Özmacırlar | Spor gündemi",
+      "narration": "Yerel takvimimizi not ettik. Şimdi futbolseverler için de sabah programının devamından söz edelim. Gece oynanan karşılaşmaların sonuçlarına, profesyonel futbolun öne çıkan gelişmelerine ve bugünün spor gündemine bakacağız. Ardından Kayalıoğluspor'un yıl sonu dosyasında, sekiz lig maçında ortaya çıkan tabloyu ve ocak ayındaki karşılaşma takvimini konuşacağız."
+    },
+    {
+      "name": "09-f",
+      "display": "Sabah bülteni | Haber başlıkları",
+      "narration": "Haber bültenimizde de on başlıkla günün gündemini ele alacağız. Bugün bir yandan geride bıraktığımız yıla bakarken, diğer taraftan yeni yılın ilk günleri için hazırlık yapıyoruz. Takımımızın yanı sıra Manisa futbolunu ve daha geniş spor dünyasını konuşmak, mahallemizden başlayan bu yayının önemli bir parçası."
+    },
+    {
+      "name": "10-m",
+      "display": "Günaydın Özmacırlar | İyi seyirler",
+      "narration": "O halde kahvaltı masasında, iş yerinde veya yolda bize katılan herkese teşekkür ederiz. Yılın son gününü sağlıkla, huzurla tamamlayalım. Kayalıoğlu'na, Akhisar'a ve bütün Özmacırlara günaydın. Şimdi sabahın spor dosyasıyla devam edelim. Kayalıoğluspor televizyonunda Günaydın Özmacırlar başlıyor. İyi seyirler!"
+    }
+  ]
+}
