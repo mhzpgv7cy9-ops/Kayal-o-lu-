@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T20:34:22Z",
+  "updatedAt": "2026-12-31T20:53:33Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -3161,6 +3161,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "Fresh edited compilation of verified club archive, match highlights, year-end commentary, 31 Dec league desk excerpt and new titles. Full remote A/V decode passed. Operator prioritised on explicit request tonight; do not re-air after tonight.",
       "publishedAt": "2026-12-31T20:34:22Z"
+    },
+    {
+      "id": "866f656e666143acd07b35229dbc0acd9ccf845de79dccb7e397bd33128a813f",
+      "sha256": "866f656e666143acd07b35229dbc0acd9ccf845de79dccb7e397bd33128a813f",
+      "title": "Yılbaşı Özel · Müzik Arası",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 46,
+      "bytes": 1655165,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d72e6516143577d37964288b4fe31359eef4a3ca/staging/yilbasi-muzik-2027/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d72e6516143577d37964288b4fe31359eef4a3ca/staging/yilbasi-muzik-2027/rights.json",
+      "license": "Original",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Original arrangement, no external recordings. 45.8s festive instrumental; 720p30 AVC AAC. Intended only as pre-midnight interlude.",
+      "publishedAt": "2026-12-31T20:53:33Z"
     }
   ],
   "retiredIds": [
