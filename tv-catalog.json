@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T14:47:29Z",
+  "updatedAt": "2026-12-31T14:59:11Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2621,6 +2621,81 @@
       "creator": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center / Kayalıoğluspor TV",
       "notes": "540s, 420s gerçek yörünge çekimi + 120s beş özgün NASA arşiv fotoğrafı (İzmir dahil); aynı özgün Türkçe anlatım, bağımsız SHA/tam decode, onaylı kaynak atıfları. Müzik yok.",
       "publishedAt": "2026-12-31T14:47:29Z"
+    },
+    {
+      "id": "4838cab1a4d025cccf1e469be1f4c6bf562fc60c7b56cd7179685928afde973f",
+      "sha256": "4838cab1a4d025cccf1e469be1f4c6bf562fc60c7b56cd7179685928afde973f",
+      "title": "Manisa'nın Hafızası | Akhisar • Thyateira • 1/5",
+      "type": "documentary",
+      "date": "2027-01-01",
+      "durationSeconds": 550,
+      "bytes": 66833773,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/feb746b0f189f4790c2ea758b6e59caf5b36202c/staging/manisa-hafizasi-20270101/part-1/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/feb746b0f189f4790c2ea758b6e59caf5b36202c/staging/manisa-hafizasi-20270101/part-1/rights.json",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Kayalıoğluspor TV / açık lisanslı fotoğraf sahipleri",
+      "notes": "Özgün doğal kadın Türkçe anlatım; 10 gerçek açık lisanslı/PD görsel, birincil kaynaklar ve ekran atıfları. Bağımsız ham SHA, tam A/V decode ve görsel QA; müzik yok.",
+      "publishedAt": "2026-12-31T14:59:11Z"
+    },
+    {
+      "id": "0bdaab8cd8a9e4e5d20e4c15c8cdc1212cadf5bc4b8f2a0a3c7e6d65cf7b8c3d",
+      "sha256": "0bdaab8cd8a9e4e5d20e4c15c8cdc1212cadf5bc4b8f2a0a3c7e6d65cf7b8c3d",
+      "title": "Manisa'nın Hafızası | Sardis ve Bin Tepe • 2/5",
+      "type": "documentary",
+      "date": "2027-01-01",
+      "durationSeconds": 550,
+      "bytes": 52204474,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7502051fb16574e5c0a1378acdd6e2a34b5dad42/staging/manisa-hafizasi-20270101/part-2/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7502051fb16574e5c0a1378acdd6e2a34b5dad42/staging/manisa-hafizasi-20270101/part-2/rights.json",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Kayalıoğluspor TV / açık lisanslı fotoğraf sahipleri",
+      "notes": "Özgün doğal kadın Türkçe anlatım; 10 gerçek açık lisanslı/PD görsel, birincil kaynaklar ve ekran atıfları. Bağımsız ham SHA, tam A/V decode ve görsel QA; müzik yok.",
+      "publishedAt": "2026-12-31T14:59:11Z"
+    },
+    {
+      "id": "62c3cd36755a1da2214e56f65f00993f145f1d904d0b9c86469bff77608dc91c",
+      "sha256": "62c3cd36755a1da2214e56f65f00993f145f1d904d0b9c86469bff77608dc91c",
+      "title": "Manisa'nın Hafızası | Aigai • 3/5",
+      "type": "documentary",
+      "date": "2027-01-01",
+      "durationSeconds": 550,
+      "bytes": 60824901,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/0f73852a93c74ae16a0c800e891a2682dd5a14e8/staging/manisa-hafizasi-20270101/part-3/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/0f73852a93c74ae16a0c800e891a2682dd5a14e8/staging/manisa-hafizasi-20270101/part-3/rights.json",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Kayalıoğluspor TV / açık lisanslı fotoğraf sahipleri",
+      "notes": "Özgün doğal kadın Türkçe anlatım; 10 gerçek açık lisanslı/PD görsel, birincil kaynaklar ve ekran atıfları. Bağımsız ham SHA, tam A/V decode ve görsel QA; müzik yok.",
+      "publishedAt": "2026-12-31T14:59:11Z"
+    },
+    {
+      "id": "f0988b4f92dd6632f915248e4672fe04de51c61489fa8c6504525406a0319c71",
+      "sha256": "f0988b4f92dd6632f915248e4672fe04de51c61489fa8c6504525406a0319c71",
+      "title": "Manisa'nın Hafızası | Kula–Salihli UNESCO Jeoparkı • 4/5",
+      "type": "documentary",
+      "date": "2027-01-01",
+      "durationSeconds": 550,
+      "bytes": 53537335,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c59d251e4b0eae092e2ad44fd889f6dc3550cb9f/staging/manisa-hafizasi-20270101/part-4/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c59d251e4b0eae092e2ad44fd889f6dc3550cb9f/staging/manisa-hafizasi-20270101/part-4/rights.json",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Kayalıoğluspor TV / açık lisanslı fotoğraf sahipleri",
+      "notes": "Özgün doğal kadın Türkçe anlatım; 10 gerçek açık lisanslı/PD görsel, birincil kaynaklar ve ekran atıfları. Bağımsız ham SHA, tam A/V decode ve görsel QA; müzik yok.",
+      "publishedAt": "2026-12-31T14:59:11Z"
+    },
+    {
+      "id": "ae0c2a28ba582622552d841501e49cdc39f860aa72aa29087a1f6784db284e0d",
+      "sha256": "ae0c2a28ba582622552d841501e49cdc39f860aa72aa29087a1f6784db284e0d",
+      "title": "Manisa'nın Hafızası | Spil ve Manisa • Doğa, tarih, Mesir • 5/5",
+      "type": "documentary",
+      "date": "2027-01-01",
+      "durationSeconds": 550,
+      "bytes": 43585048,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e6081dedfd3e2347aa24233a714b58622261084e/staging/manisa-hafizasi-20270101/part-5/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e6081dedfd3e2347aa24233a714b58622261084e/staging/manisa-hafizasi-20270101/part-5/rights.json",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Kayalıoğluspor TV / açık lisanslı fotoğraf sahipleri",
+      "notes": "Özgün doğal kadın Türkçe anlatım; 10 gerçek açık lisanslı/PD görsel, birincil kaynaklar ve ekran atıfları. Bağımsız ham SHA, tam A/V decode ve görsel QA; müzik yok.",
+      "publishedAt": "2026-12-31T14:59:11Z"
     }
   ],
   "retiredIds": [

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2026-12-31T14:47:29Z",
+  "updatedAt": "2026-12-31T14:59:11Z",
   "days": [
     {
       "date": "2026-12-30",
@@ -188,7 +188,12 @@
         "culture": {
           "programId": "2027-01-01-culture",
           "items": [
-            "17107c1b20aa76bb5ace91b75c79d844ed7cb062e6595784a99bef4b4617385e"
+            "17107c1b20aa76bb5ace91b75c79d844ed7cb062e6595784a99bef4b4617385e",
+            "4838cab1a4d025cccf1e469be1f4c6bf562fc60c7b56cd7179685928afde973f",
+            "0bdaab8cd8a9e4e5d20e4c15c8cdc1212cadf5bc4b8f2a0a3c7e6d65cf7b8c3d",
+            "62c3cd36755a1da2214e56f65f00993f145f1d904d0b9c86469bff77608dc91c",
+            "f0988b4f92dd6632f915248e4672fe04de51c61489fa8c6504525406a0319c71",
+            "ae0c2a28ba582622552d841501e49cdc39f860aa72aa29087a1f6784db284e0d"
           ]
         },
         "documentary": {
