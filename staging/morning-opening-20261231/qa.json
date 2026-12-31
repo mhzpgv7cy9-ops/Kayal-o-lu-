@@ -1,0 +1,20 @@
+{
+  "id": "morning-opening-20261231",
+  "title": "Günaydın Özmacırlar | 31 Aralık 2026 — Sabah açılışı",
+  "actualDuration": 200.554,
+  "durationSeconds": 200.554,
+  "frames": 6015,
+  "bytes": 11310631,
+  "sha256": "593126d817f59790a784b50929b63fe217d948312f74ab75d3ff0d360ded2046",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "levels": {
+    "mean_volume": -22.0,
+    "max_volume": -4.6
+  },
+  "introDuration": 5.0,
+  "bodyDuration": 195.554362,
+  "introCount": 1,
+  "dialogueTurns": 10,
+  "approvedArchiveCount": 2
+}
