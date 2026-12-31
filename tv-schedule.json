@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2026-12-31T01:42:59Z",
+  "updatedAt": "2026-12-31T02:00:56Z",
   "days": [
     {
       "date": "2026-12-30",
@@ -21,12 +21,16 @@
             "593126d817f59790a784b50929b63fe217d948312f74ab75d3ff0d360ded2046",
             "a1f7793fd46258f8f3a5c836aa1f12356917343b743cfc91754f7301430c84d5",
             "2212d5ae75ecc7a8791e5e1010ecc70a3eb74888af9f502df1162f16469a784a",
-            "c987f5060ff59aaf519ef5ebaa7c641411cec9e141bd28eee3388336fdc31bfc"
+            "c987f5060ff59aaf519ef5ebaa7c641411cec9e141bd28eee3388336fdc31bfc",
+            "2d40a40e4c4c60ff039ff594b0e4b2ac490cbc563df9f01dc41867aa3694da6f",
+            "1b99573a1f49476b9025cdb4c169d378b400fa5a6efcc2a4ba2d4cab28fe1c95"
           ]
         },
         "headlines": {
           "programId": "2026-12-31-headlines",
-          "items": []
+          "items": [
+            "7892442c252ed35c7b86e9336aeaf892b07243b0c64d5eb04dda93980ba6ff6e"
+          ]
         },
         "documentary": {
           "programId": "2026-12-31-documentary",

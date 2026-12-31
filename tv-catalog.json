@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T01:42:59Z",
+  "updatedAt": "2026-12-31T02:00:56Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -1437,6 +1437,51 @@
       "creator": "Kayalıoğluspor TV • Selin Kaya / Ozan Ege (yapay zekâ)",
       "notes": "31 Aralık tarihli spor ve kültür gündemi: FIDE finali, basketbol, ekonomi takvimi ve etkinlikler. 18 özgün iki sunucu dönüşü ve özgün grafikler. Tam A/V ve SHA doğrulandı.",
       "publishedAt": "2026-12-31T01:42:59Z"
+    },
+    {
+      "id": "2d40a40e4c4c60ff039ff594b0e4b2ac490cbc563df9f01dc41867aa3694da6f",
+      "sha256": "2d40a40e4c4c60ff039ff594b0e4b2ac490cbc563df9f01dc41867aa3694da6f",
+      "title": "08.00 • Günaydın Özmacırlar | Profesyonel futbol dosyası",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 606,
+      "bytes": 31793531,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c046c53df24e89a57a84b9840834dfb6ef0d8b06/staging/morning-pro-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c046c53df24e89a57a84b9840834dfb6ef0d8b06/staging/morning-pro-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV • Selin Kaya / Ozan Ege (yapay zekâ)",
+      "notes": "24 özgün karşılıklı konuşma, resmî TFF puan tabloları ve kupa fikstürü, doğru profesyonel başlığı ve tam A/V/SHA doğrulandı.",
+      "publishedAt": "2026-12-31T02:00:56Z"
+    },
+    {
+      "id": "1b99573a1f49476b9025cdb4c169d378b400fa5a6efcc2a4ba2d4cab28fe1c95",
+      "sha256": "1b99573a1f49476b9025cdb4c169d378b400fa5a6efcc2a4ba2d4cab28fe1c95",
+      "title": "08.00 • Günaydın Özmacırlar | Manisa 17 ilçe hava tahmini",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 399,
+      "bytes": 20263188,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9b7de641aba5f3cd8bf659c0ef0896cd41bdedaa/staging/morning-weather-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9b7de641aba5f3cd8bf659c0ef0896cd41bdedaa/staging/morning-weather-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV • Selin Kaya / Ozan Ege (yapay zekâ)",
+      "notes": "31 Aralık hava tahmini, NOAA 30 Aralık 21.00 TSİ model başlangıcı; 17 ilçe, 6 saat dilimi, özgün animasyon/narrasyon ve tam A/V/SHA doğrulaması. Tahmin olup gözlem değildir.",
+      "publishedAt": "2026-12-31T02:00:56Z"
+    },
+    {
+      "id": "7892442c252ed35c7b86e9336aeaf892b07243b0c64d5eb04dda93980ba6ff6e",
+      "sha256": "7892442c252ed35c7b86e9336aeaf892b07243b0c64d5eb04dda93980ba6ff6e",
+      "title": "10.00 • Sporun Manşetleri | 31 Aralık Fanatik yorumu",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 562,
+      "bytes": 27081717,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c54f0c3ced2d1ee85ea84bea81ca3b4741219d80/staging/press-fanatik-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c54f0c3ced2d1ee85ea84bea81ca3b4741219d80/staging/press-fanatik-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV • Derya Akın / Kerem Yalçın (yapay zekâ)",
+      "notes": "31 Aralık tarihli gerçek Fanatik baskısındaki doğrulanmış Ediz ve Efes haberleri üzerine özgün, 20 konuşmalı analiz; lisanslı tarihli arşiv fotoğrafı, korumalı gazete tam sayfa/ilan yok. Yerel özgün ses, NotebookLM değildir; tam A/V ve SHA doğrulandı.",
+      "publishedAt": "2026-12-31T02:00:56Z"
     }
   ],
   "retiredIds": [
