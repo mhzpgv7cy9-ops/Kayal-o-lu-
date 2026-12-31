@@ -60,7 +60,7 @@ def regional_warp(f,cfg,t,weights,seed):
  px=xx-x0-local*sway;py=yy-y0-local*nod
  f[y0:y1,x0:x1]=cv2.remap(f[y0:y1,x0:x1].copy(),px.astype(np.float32),py.astype(np.float32),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
 def viseme(f,cfg,weights,shot):
-  # Transfer continuous, actual V4 mouth textures at shot-specific anatomical scale.
+ # Transfer continuous, actual V4 mouth textures at shot-specific anatomical scale.
  # Color delta is derived from exact neutral V4 versus the target angle, never abrupt full-face switching.
  cx,cy=cfg['mouth'];s=cfg['factor'];zw=int(round(190*s));zh=int(round(130*s));left=int(round(cx-95*s));top=int(round(cy-62*s))
  box=f[top:top+zh,left:left+zw].copy().astype(np.float32)
@@ -81,7 +81,7 @@ def viseme(f,cfg,weights,shot):
 def blink(f,cfg,shot,t,events):
  amount=max([math.exp(-((t-x)/(w/2.6))**2) for x,w in events]+[0.])
  if amount<.02:return
-  s=cfg['factor']
+ s=cfg['factor']
  for j,(ecx,ecy) in enumerate(cfg['eyes']):
   rx=max(6,int(round(27*s)));ry=max(4,int(round(16*s)))
   x0=ecx-rx;y0=ecy-ry;target=f[y0:y0+2*ry+1,x0:x0+2*rx+1].copy().astype(np.float32)

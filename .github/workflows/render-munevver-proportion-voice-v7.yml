@@ -5,6 +5,9 @@ on:
     paths: ['staging/munevver-proportion-voice-v7/feed.json','.github/workflows/render-munevver-proportion-voice-v7.yml']
 permissions:
   contents: write
+concurrency:
+  group: munevver-proportion-v7
+  cancel-in-progress: true
 jobs:
   render:
     runs-on: ubuntu-24.04
