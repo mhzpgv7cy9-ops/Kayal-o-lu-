@@ -1,0 +1,120 @@
+{
+  "series": "Kayalıoğluspor TV | Uzay ve İnsan",
+  "title": "Apollo 11 — Ay'a Yolculuk",
+  "licence": "Public domain (NASA/U.S. government work and NASA's Apollo 11 Video Library explicitly identifies the selected archival video clips as public domain).",
+  "rightsPolicy": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "factSources": [
+    "https://www.nasa.gov/history/apollo-11-mission-overview/",
+    "https://www.nasa.gov/mission/apollo-11/",
+    "https://www.nasa.gov/wp-content/uploads/static/apollo50th/pdf/A11_MissionReport.pdf",
+    "https://astrobiology.nasa.gov/missions/apollo-11/",
+    "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/video11.html"
+  ],
+  "audio": "All input audio, including any original mission audio, is excluded from the output. Only newly written Turkish narrative and newly synthesized offline voice, EMA Lightning (Apache-2.0 model; pinned checkpoints). No music. No third-party protected soundtrack.",
+  "credits": "NASA credit as historical source, without endorsement. No NASA brand used as the channel's identity. Photographed incidental insignia within archive footage retained. Digital edit crops only the fixed empty pillarbox edge of B-roll and preserves image proportions.",
+  "parts": [
+    {
+      "part": 1,
+      "name": "apollo11-part1",
+      "title": "Apollo 11 | Ay'a Yolculuk — Hazırlık ve Kalkış"
+    },
+    {
+      "part": 2,
+      "name": "apollo11-part2",
+      "title": "Apollo 11 | Ay'a Yolculuk — Ay Yüzeyi"
+    },
+    {
+      "part": 3,
+      "name": "apollo11-part3",
+      "title": "Apollo 11 | Ay'a Yolculuk — Dünya'ya Dönüş"
+    }
+  ],
+  "assets": [
+    {
+      "file": "apollo-source.webm",
+      "description": "Apollo 11 25th Anniversary B Roll Footage; actual July 1969 historical scenes, NASA KSC catalogue; no added source sound retained",
+      "creator": "NASA Kennedy Space Center",
+      "date": "1969-07-16 and subsequent mission dates; compiled for 25th anniversary",
+      "license": "PD-USGov-NASA",
+      "primary": "https://images-api.nasa.gov/search?nasa_id=KSC-19690716-MH-NAS01-0001-Apollo_11_Historical_Footage_and_Broll-DVC_1560",
+      "record": "https://images.nasa.gov/details/KSC-19690716-MH-NAS01-0001-Apollo_11_Historical_Footage_and_Broll-DVC_1560",
+      "commons": "https://commons.wikimedia.org/wiki/File:Apollo_11_25th_Anniversary_%22B%22_Roll_Footage_(KSC-19690716-MH-NAS01-0001-Apollo_11_Historical_Footage_and_Broll-DVC_1560).webm",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/34/Apollo_11_25th_Anniversary_%22B%22_Roll_Footage_%28KSC-19690716-MH-NAS01-0001-Apollo_11_Historical_Footage_and_Broll-DVC_1560%29.webm/Apollo_11_25th_Anniversary_%22B%22_Roll_Footage_%28KSC-19690716-MH-NAS01-0001-Apollo_11_Historical_Footage_and_Broll-DVC_1560%29.webm.480p.vp9.webm",
+      "sha256": "8cbd3ad25eae4773318479f06c43d4f264388dddac43afeea7570be2becbc881",
+      "bytes": 247794702,
+      "duration": 2403.79,
+      "audioOriginal": true,
+      "screenCredit": "NASA Kennedy Space Center · 1969 tarihli arşiv"
+    },
+    {
+      "file": "a11f.1024502.mov",
+      "description": "16mm time-lapse final approach landing film, source explicitly described as faster than real time; format update by Eric Jones 2009",
+      "creator": "NASA; format update Eric Jones",
+      "date": "1969-07-20",
+      "license": "NASA Apollo 11 Video Library: clips public domain",
+      "primary": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/video11.html",
+      "download": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11f.1024502.mov",
+      "sha256": "6cac14902d90b2c0b6996a94bf05fb79e212bd727db4740343ea7430ec756e8d",
+      "bytes": 2339549,
+      "duration": 77.368889,
+      "audioOriginal": true,
+      "screenCredit": "NASA · 16 mm hızlandırılmış arşiv · Eric Jones (biçim güncellemesi)"
+    },
+    {
+      "file": "a11contingency16mm.mpg",
+      "description": "Neil Armstrong collecting surface samples, 16mm contingency sampling film",
+      "creator": "NASA; digitization Ken Glover",
+      "date": "1969-07-20",
+      "license": "NASA Apollo 11 Video Library: clips public domain",
+      "primary": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/video11.html",
+      "download": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11contingency16mm.mpg",
+      "sha256": "6bb5dbdb18c46297ec1138440bbc2eb1f345f2f432a524fbaa877849f7aa2ba8",
+      "bytes": 34219516,
+      "duration": 225.349023,
+      "audioOriginal": true,
+      "screenCredit": "NASA · 16 mm arşiv · Sayısallaştırma: Ken Glover"
+    },
+    {
+      "file": "a11tvdeploy16mm.mpg",
+      "description": "Neil Armstrong carries tripod-mounted television camera to the lunar surface, 16mm camera film",
+      "creator": "NASA; digitization Ken Glover",
+      "date": "1969-07-20",
+      "license": "NASA Apollo 11 Video Library: clips public domain",
+      "primary": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/video11.html",
+      "download": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11tvdeploy16mm.mpg",
+      "sha256": "1b0c5a0bf8cc427ebf82ec8a68f180c5a56fbb4aa145203e70cd049d12398b15",
+      "bytes": 26865440,
+      "duration": 177.801523,
+      "audioOriginal": true,
+      "screenCredit": "NASA · 16 mm arşiv · Sayısallaştırma: Ken Glover"
+    },
+    {
+      "file": "a11f.1101221.mpg",
+      "description": "Buzz Aldrin exploring lunar mobility on surface, 16 mm mission camera",
+      "creator": "NASA; digitization Ken Glover",
+      "date": "1969-07-20",
+      "license": "NASA Apollo 11 Video Library: clips public domain",
+      "primary": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/video11.html",
+      "download": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11f.1101221.mpg",
+      "sha256": "60325f7873157d7223c5290f366a681905cc9a58113acf3d42a292da02cc87ea",
+      "bytes": 17750028,
+      "duration": 201.090611,
+      "audioOriginal": true,
+      "screenCredit": "NASA · Ay hareket deneyi · Sayısallaştırma: Ken Glover"
+    },
+    {
+      "file": "a11.v1105816.mov",
+      "description": "Television clip of Buzz Aldrin carrying Early Apollo Scientific Experiments Package, including laser retroreflector and seismometer",
+      "creator": "NASA; digitization Gerald Megason",
+      "date": "1969-07-20",
+      "license": "NASA Apollo 11 Video Library: clips public domain",
+      "primary": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/video11.html",
+      "download": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.v1105816.mov",
+      "sha256": "d893614bab1b63082aa719998b581c169496731d8de6340a7921b913f77523f3",
+      "bytes": 3112955,
+      "duration": 50.466667,
+      "audioOriginal": true,
+      "screenCredit": "NASA · Bilimsel deney donanımı · Sayısallaştırma: Gerald Megason"
+    }
+  ]
+}

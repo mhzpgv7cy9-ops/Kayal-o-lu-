@@ -1,0 +1,62 @@
+{
+  "totalSeconds": 1708.5333329999999,
+  "parts": [
+    {
+      "part": 1,
+      "name": "apollo11-part1",
+      "title": "Apollo 11 | Ay'a Yolculuk — Hazırlık ve Kalkış",
+      "file": "apollo11-part1.mp4",
+      "durationSeconds": 657.533333,
+      "sizeBytes": 63355066,
+      "sha256": "423d57e91f4c471bc961a3b75fa1892afe583b0d53a26284c764dfc1d83bdbb7",
+      "format": "H264 1280x720 30fps AAC 48k stereo",
+      "fullDecodePassed": true,
+      "audioLevels": {
+        "mean_volume": -22.4,
+        "max_volume": -1.2
+      },
+      "frames": 19726,
+      "archivalClips": 13,
+      "originalNarrationSeconds": 634.01,
+      "sourceAudioUsed": false
+    },
+    {
+      "part": 2,
+      "name": "apollo11-part2",
+      "title": "Apollo 11 | Ay'a Yolculuk — Ay Yüzeyi",
+      "file": "apollo11-part2.mp4",
+      "durationSeconds": 644.5,
+      "sizeBytes": 45880331,
+      "sha256": "25810a0ccbfe5664e3f9bde3def2dc8bd3435ad18a9c99d8fdf39a10f5176a28",
+      "format": "H264 1280x720 30fps AAC 48k stereo",
+      "fullDecodePassed": true,
+      "audioLevels": {
+        "mean_volume": -22.4,
+        "max_volume": -2.0
+      },
+      "frames": 19335,
+      "archivalClips": 13,
+      "originalNarrationSeconds": 620.88,
+      "sourceAudioUsed": false
+    },
+    {
+      "part": 3,
+      "name": "apollo11-part3",
+      "title": "Apollo 11 | Ay'a Yolculuk — Dünya'ya Dönüş",
+      "file": "apollo11-part3.mp4",
+      "durationSeconds": 406.5,
+      "sizeBytes": 38538631,
+      "sha256": "1bec43e35c7568eb9ef2f850de7b826ff9497cddf84a31ff0ea8a94baa9b6087",
+      "format": "H264 1280x720 30fps AAC 48k stereo",
+      "fullDecodePassed": true,
+      "audioLevels": {
+        "mean_volume": -22.3,
+        "max_volume": -3.7
+      },
+      "frames": 12195,
+      "archivalClips": 9,
+      "originalNarrationSeconds": 390.2,
+      "sourceAudioUsed": false
+    }
+  ]
+}
