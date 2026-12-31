@@ -1,0 +1,15 @@
+{
+  "id": "lig-masasi-profesyonel-20261231",
+  "title": "Lig Masası | Türkiye profesyonel ligleri ve Süper Kupa | 31 Aralık 2026",
+  "actualDuration": 681.054362,
+  "durationSeconds": 681.054,
+  "frames": 20431,
+  "bytes": 32942995,
+  "sha256": "a9d46e86cd93c190f64373489540f778fea30fdd0a864f6e42ecf66379974c28",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "levels": {
+    "mean_volume": -20.2,
+    "max_volume": -4.1
+  }
+}

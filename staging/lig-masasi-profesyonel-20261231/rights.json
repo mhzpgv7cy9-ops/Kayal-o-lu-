@@ -17,5 +17,137 @@
     "https://www.tff.org/default.aspx?ftxtID=52252&pageID=267",
     "https://www.tff.org/default.aspx?ftxtID=52272&pageID=267",
     "https://www.tff.org/Default.aspx?ftxtId=50517&pageId=200"
-  ]
+  ],
+  "media": {
+    "super": {
+      "path": "media/super.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "e191ff52ccb0ec67a8ac75e57657b7c7fc8cd0db0a93742bbd983aada8b533e1"
+    },
+    "super2": {
+      "path": "media/super2.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "de6be0e45b3d64d0ffe4f3cef717c799a023df1931085e815d2bc31565769f8c"
+    },
+    "superlast": {
+      "path": "media/superlast.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "b0b405cd04e58a28fe42ef332aac956431a643f1fa74b2b7dc2cb22798b92c39"
+    },
+    "supernext": {
+      "path": "media/supernext.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "3b64e1a3a68e121b504db2fd30ce7b79b525c3a46deedbf242a758bf783a3d65"
+    },
+    "one": {
+      "path": "media/one.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "06c21bde203a830adaa9ec1de0ab4523dc9ab8ba728c2705c876d2e36315e11e"
+    },
+    "manisa": {
+      "path": "media/manisa.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "c3cd898234ae1380c97f7706cde13843abe14e6398633575542014aaecc765bf"
+    },
+    "onelast": {
+      "path": "media/onelast.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "ac25b5fd2258a577f438a7cf91f707c8b518751e79456442fa66a5228de38e8d"
+    },
+    "onenext": {
+      "path": "media/onenext.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "b2c98e392ab225ac0c59c2aadf64b68c4c3389c29bb25462795f0ae443fd8d12"
+    },
+    "two": {
+      "path": "media/two.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "facf809a6b6e1c837976ca753ee0da941072a5a7bdca78ccd31e0f89984d2c3e"
+    },
+    "twored": {
+      "path": "media/twored.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "463addbd11847a360c4f8b745fc3747c64b20a7418ed5ed0962ce84024bf7061"
+    },
+    "three": {
+      "path": "media/three.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "884defeb80656a0e87af3cdb53a4ed1410ab60571ff6afe4b3077d0786d7b0dd"
+    },
+    "cup": {
+      "path": "media/cup.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "c85c55a80e65ae2499432269921bb85783958543dd17ce628da9ffbf558a00e7"
+    },
+    "cupformat": {
+      "path": "media/cupformat.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "8f5a8b8d7dce20fdee8432d477c9102823e06c70ab6cf2b02a2e35547de38e77"
+    },
+    "adana": {
+      "path": "media/adana.jpg",
+      "label": "Yeni Adana Stadı • 16.10.2021 (arşiv)",
+      "author": "Seyhan668",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görseli • Yeniden boyutlandırıldı; güncel müsabaka görüntüsü değildir.",
+      "source": "https://commons.wikimedia.org/wiki/File:New_Adana_Stadium_I.png",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/New_Adana_Stadium_I.png",
+      "sourceSHA256": "08d0b8f74dfff1fd9c66cb6b744ff94140667bb90f31bd58dd11af69b8bb1638",
+      "modification": "Resized, framed, no invented action",
+      "sha256": "0388fdb2100478ca905444472e29d364291e15cdcbab23b3fd0e63552bb9d7fd"
+    },
+    "izmir": {
+      "path": "media/izmir.jpg",
+      "label": "Gürsel Aksel Stadı • 03.04.2020 (arşiv)",
+      "author": "Estin Giç Giç",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görseli • Yeniden boyutlandırıldı; güncel müsabaka görüntüsü değildir.",
+      "source": "https://commons.wikimedia.org/wiki/File:G%C3%B6ztepe_Stadyumu.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/G%C3%B6ztepe_Stadyumu.jpg",
+      "sourceSHA256": "6fe5b8850f7d9844e6d9a146279e6bb0f9d593509c482b4b09dbc6ee86e1213c",
+      "modification": "Resized, framed, no invented action",
+      "sha256": "a76a17655b24799a35b716f11af0a29186d635c46096e544e5c5be48e30ec5b6"
+    }
+  }
 }
