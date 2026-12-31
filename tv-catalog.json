@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T17:35:23.626Z",
+  "updatedAt": "2026-12-31T17:44:37.485Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2951,6 +2951,81 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "600s verified authentic NPS public-domain B-roll and original narration; old source audio removed, separate credits; full raw SHA and A/V decode.",
       "publishedAt": "2026-12-31T17:35:23.626Z"
+    },
+    {
+      "id": "0c0cdf9c3109526596270e966b8bc7c477932925284952d4b6bf2fc148d266d9",
+      "sha256": "0c0cdf9c3109526596270e966b8bc7c477932925284952d4b6bf2fc148d266d9",
+      "title": "Taktik Tahtası 2/6 · Taç atışında üç oyuncu bağlantısı",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 598,
+      "bytes": 25097010,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/34c0df8d77ff13c3ad4a99c754bbe1392ab92344/staging/taktik-derinlik-20270101/part-2/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/34c0df8d77ff13c3ad4a99c754bbe1392ab92344/staging/taktik-derinlik-20270101/part-2/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "597.5s final calibrated audio master −17LUFS/−3dBTP; CC0 real archive photo, original Turkish narration/tactical graphic; independent raw SHA and full decode.",
+      "publishedAt": "2026-12-31T17:44:37.485Z"
+    },
+    {
+      "id": "d816bfc1598eb67cfbf84524f3f770a1a77a395dce64b9bdf55ced009b9b3e70",
+      "sha256": "d816bfc1598eb67cfbf84524f3f770a1a77a395dce64b9bdf55ced009b9b3e70",
+      "title": "Doğada Spor 2/6 · Kayalık Arazide Hareket",
+      "type": "documentary",
+      "date": "2027-01-01",
+      "durationSeconds": 600,
+      "bytes": 55469240,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/22c9acc62fe37de8ddb86352e03699bf492bf149/staging/outdoor-sports-20270101-p2/dogada-spor-p2.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/22c9acc62fe37de8ddb86352e03699bf492bf149/staging/outdoor-sports-20270101-p2/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "600s original Turkish audio and genuine National Park Service public-domain B-roll, no source audio/music, separate corrected credit card where necessary. Independent raw SHA full decode.",
+      "publishedAt": "2026-12-31T17:44:37.485Z"
+    },
+    {
+      "id": "8a1cf20ef847a3171bbbc3c4cac15117980ed15f51892827cfba2d5bfe178a9b",
+      "sha256": "8a1cf20ef847a3171bbbc3c4cac15117980ed15f51892827cfba2d5bfe178a9b",
+      "title": "Doğada Spor 4/6 · Akıntının Ritmi: Rafting",
+      "type": "documentary",
+      "date": "2027-01-01",
+      "durationSeconds": 600,
+      "bytes": 55806884,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/be9029fb2f7fea0d57819228515930a9fe5586fe/staging/outdoor-sports-20270101-p4/dogada-spor-p4.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/be9029fb2f7fea0d57819228515930a9fe5586fe/staging/outdoor-sports-20270101-p4/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "600s original Turkish audio and genuine National Park Service public-domain B-roll, no source audio/music, separate corrected credit card where necessary. Independent raw SHA full decode.",
+      "publishedAt": "2026-12-31T17:44:37.485Z"
+    },
+    {
+      "id": "06cce51bbb28ad7499519c956dee51fbe899be7e7b9cf0148c76903f8dd8d0c2",
+      "sha256": "06cce51bbb28ad7499519c956dee51fbe899be7e7b9cf0148c76903f8dd8d0c2",
+      "title": "Doğada Spor 5/6 · Kano, Kayak ve Akarsuyu Anlamak",
+      "type": "documentary",
+      "date": "2027-01-01",
+      "durationSeconds": 600,
+      "bytes": 56139562,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/fa8360ce6ef3aae21c5b9ff861356258f7ab4c45/staging/outdoor-sports-20270101-p5/dogada-spor-p5.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/fa8360ce6ef3aae21c5b9ff861356258f7ab4c45/staging/outdoor-sports-20270101-p5/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "600s original Turkish audio and genuine National Park Service public-domain B-roll, no source audio/music, separate corrected credit card where necessary. Independent raw SHA full decode.",
+      "publishedAt": "2026-12-31T17:44:37.485Z"
+    },
+    {
+      "id": "242597413ae0d12fe5849a6e408bc989ccbf381650246ef8b3870032f5061513",
+      "sha256": "242597413ae0d12fe5849a6e408bc989ccbf381650246ef8b3870032f5061513",
+      "title": "Doğada Spor 6/6 · Mevsimler, Doğa ve Sorumluluk",
+      "type": "documentary",
+      "date": "2027-01-01",
+      "durationSeconds": 600,
+      "bytes": 54875476,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/6f04fc42bef4d1d7e58a882be1d5064f8db041a8/staging/outdoor-sports-20270101-p6/dogada-spor-p6.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/6f04fc42bef4d1d7e58a882be1d5064f8db041a8/staging/outdoor-sports-20270101-p6/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "600s original Turkish audio and genuine National Park Service public-domain B-roll, no source audio/music, separate corrected credit card where necessary. Independent raw SHA full decode.",
+      "publishedAt": "2026-12-31T17:44:37.485Z"
     }
   ],
   "retiredIds": [

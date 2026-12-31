@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2026-12-31T17:35:23.626Z",
+  "updatedAt": "2026-12-31T17:44:37.485Z",
   "days": [
     {
       "date": "2026-12-30",
@@ -222,6 +222,7 @@
           "programId": "2027-01-01-tactics",
           "items": [
             "3ea18aa3d0dc310be0f5c069d3e9266874daf5b73280126422fe0b3cd9f98da0",
+            "0c0cdf9c3109526596270e966b8bc7c477932925284952d4b6bf2fc148d266d9",
             "9d572a1cf45c0e9789b85cfc8a01ac43ee834ba91a50da77db1a0b04ada77c48",
             "2155c5cff0f6d6081e4cbe45311aeb9aa9214153982aa4fe422899267111862a",
             "7160b65edec3b081240b0187245f891273f3b28a5e3bce8ae95f54ea8b92e739",
@@ -232,7 +233,11 @@
           "programId": "2027-01-01-sportsdoc",
           "items": [
             "0bb43fa81a921197c82864d25158a01f8872fce1fb4bbd0d803b5354c742c106",
-            "08a5827b38f746f62508368a80f028b2de2fdab0074827365982138ba5a7f5e8"
+            "d816bfc1598eb67cfbf84524f3f770a1a77a395dce64b9bdf55ced009b9b3e70",
+            "08a5827b38f746f62508368a80f028b2de2fdab0074827365982138ba5a7f5e8",
+            "8a1cf20ef847a3171bbbc3c4cac15117980ed15f51892827cfba2d5bfe178a9b",
+            "06cce51bbb28ad7499519c956dee51fbe899be7e7b9cf0148c76903f8dd8d0c2",
+            "242597413ae0d12fe5849a6e408bc989ccbf381650246ef8b3870032f5061513"
           ]
         }
       }
