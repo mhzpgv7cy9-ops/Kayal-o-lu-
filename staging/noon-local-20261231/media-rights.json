@@ -1,0 +1,46 @@
+[
+  {
+    "file": "akhisar-city.jpg",
+    "sha256": "2aa1bc6dc3fb75475e7252ed155d52e743ac620bfe88589647fdac9412066aec",
+    "label": "AKHİSAR HÜRRİYET MAHALLESİ • 25 ŞUBAT 2022",
+    "credit": "Barisgezici • CC BY-SA 4.0",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Günümüzden_Akhisar_Genel_Görünüm.jpg",
+    "note": "Şehir arşivi; bugünkü depremin görüntüsü değildir.",
+    "changes": "Unmodified photographic content, fit within a frame, visibly attributed; resized only; no implied endorsement.",
+    "redistribution": "Original CC license retained for this component"
+  },
+  {
+    "file": "akhisar-map.png",
+    "sha256": "4d3e6e90c02891f2daa5fb44c5ab08100df95dd8dabcfe0df947a309f81a294c",
+    "label": "AKHİSAR İLÇESİNİN MANİSA İÇİNDEKİ KONUMU • 2010",
+    "credit": "The Emirr • CC BY 3.0",
+    "license": "https://creativecommons.org/licenses/by/3.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Manisa_location_Akhisar.svg",
+    "note": "İlçe konum haritası; depremin merkez üssü koordinatları AFAD kaydında.",
+    "changes": "Unmodified photographic content, fit within a frame, visibly attributed; resized only; no implied endorsement.",
+    "redistribution": "Original CC license retained for this component"
+  },
+  {
+    "file": "akhisar-kece.jpg",
+    "sha256": "003106a349b30d02aa3925ad50789271fb9d840101a20686b780aced7a398fd7",
+    "label": "AKHİSAR’DA KEÇECİLİK • 20 MART 2007",
+    "credit": "Dosseman • CC BY-SA 4.0",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Orhan_Patoğlu's_workshop_in_Akhisar.jpg",
+    "note": "Keçe ustası Orhan Patoğlu’nun atölyesi; sergide çekilmedi.",
+    "changes": "Unmodified photographic content, fit within a frame, visibly attributed; resized only; no implied endorsement.",
+    "redistribution": "Original CC license retained for this component"
+  },
+  {
+    "file": "igne-oyasi.jpg",
+    "sha256": "0dff0ac9cd03c47555c9df4578281d2b8014d22b86cd757811771d19d9b03687",
+    "label": "İĞNE OYASI • 5 HAZİRAN 2015",
+    "credit": "Plusea • CC BY 2.0",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Igne_Oyasi_coin-cell_holder_(18614268755).jpg",
+    "note": "El sanatı örneği; bugünkü sergide çekilmedi.",
+    "changes": "Unmodified photographic content, fit within a frame, visibly attributed; resized only; no implied endorsement.",
+    "redistribution": "Original CC license retained for this component"
+  }
+]

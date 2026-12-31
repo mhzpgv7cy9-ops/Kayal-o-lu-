@@ -1,0 +1,17 @@
+{
+  "id": "noon-local-20261231",
+  "title": "Münevver Şimşek ile Öğle Haberleri | Manisa, Akhisar ve Kayalıoğlu",
+  "actualDuration": 492.533333,
+  "durationSeconds": 492.533,
+  "frames": 14776,
+  "bytes": 11679721,
+  "sha256": "fe7e74e23649adaf24f6685f4c93da420caeb95d18a5484bfa5445d9ae3cb756",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo 128k",
+  "levels": {
+    "mean_volume": -20.3,
+    "max_volume": -3.7
+  },
+  "voiceParagraphs": 10,
+  "photoCount": 4
+}
