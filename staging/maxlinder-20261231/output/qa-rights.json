@@ -1,0 +1,90 @@
+{
+  "source": {
+    "entente": {
+      "file": "Entente_cordiale_(1912).webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Entente_cordiale_%281912%29.webm",
+      "title_page": "https://commons.wikimedia.org/wiki/File:Entente_cordiale_%281912%29.webm",
+      "sha256": "8b40a9bb81daae6b425e39f3a6102b55f378b439d7e88ee86d5551822165e274",
+      "bytes": 107023777,
+      "duration": "1034.700000",
+      "streams": [
+        "video"
+      ],
+      "license": "Public Domain"
+    },
+    "debuts": {
+      "file": "Les_Débuts_de_Max_au_cinéma_(1910).webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Les_D%C3%A9buts_de_Max_au_cin%C3%A9ma_%281910%29.webm",
+      "title_page": "https://commons.wikimedia.org/wiki/File:Les_D%C3%A9buts_de_Max_au_cin%C3%A9ma_%281910%29.webm",
+      "sha256": "33d86637655e6d1986aa3394fc820b60f48952dd89c3e4dda75f4a4ed76a43ae",
+      "bytes": 51602742,
+      "duration": "447.614000",
+      "streams": [
+        "video"
+      ],
+      "license": "Public Domain"
+    },
+    "nuit": {
+      "file": "Une_Nuit_Agitée_(1911).webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Une_Nuit_Agit%C3%A9e_%281911%29.webm",
+      "title_page": "https://commons.wikimedia.org/wiki/File:Une_Nuit_Agit%C3%A9e_%281911%29.webm",
+      "sha256": "14d56521d42f532e3b58f5f8687ff8a56c3fc78a269c696456ea5f16cd33f359",
+      "bytes": 11805921,
+      "duration": "405.917000",
+      "streams": [
+        "video"
+      ],
+      "license": "Public Domain"
+    }
+  },
+  "audio": "Original accompaniment composed procedurally for this production with local virtual instruments; no external track or borrowed music.",
+  "translations": "Only actual original French intertitle cards; short translated opening titles plus source credits.",
+  "sceneSplit": 515.849,
+  "files": [
+    {
+      "file": "dostca-anlasma-1912-1.mp4",
+      "seconds": 516,
+      "frames": 15480,
+      "duration": "516.000000",
+      "bytes": 69720345,
+      "sha256": "3863159033ee68b2a375a1f9f827e9813fefe46878426f95f99d69176679611e",
+      "fullDecode": "PASS",
+      "video": "Constrained Baseline",
+      "audio": "AAC 48000 stereo"
+    },
+    {
+      "file": "dostca-anlasma-1912-2.mp4",
+      "seconds": 519,
+      "frames": 15570,
+      "duration": "519.000000",
+      "bytes": 68986665,
+      "sha256": "fd1309bfbd0561eb106547c18c33a8d1dcc84973da8419d0aa746fd0791a47e1",
+      "fullDecode": "PASS",
+      "video": "Constrained Baseline",
+      "audio": "AAC 48000 stereo"
+    },
+    {
+      "file": "max-sinemada-ilk-adimlar-1910.mp4",
+      "seconds": 448,
+      "frames": 13440,
+      "duration": "448.000000",
+      "bytes": 60128135,
+      "sha256": "d7713a19bdfec381da01acdd412f578cdf1d76766d6df0d2c05716e89bf98c4b",
+      "fullDecode": "PASS",
+      "video": "Constrained Baseline",
+      "audio": "AAC 48000 stereo"
+    },
+    {
+      "file": "huzursuz-bir-gece-1911.mp4",
+      "seconds": 406,
+      "frames": 12180,
+      "duration": "406.000000",
+      "bytes": 52016547,
+      "sha256": "7b982aa8c958fcd076923f7ef8a71769636b66f2246823fe4c0c3aaed017491e",
+      "fullDecode": "PASS",
+      "video": "Constrained Baseline",
+      "audio": "AAC 48000 stereo"
+    }
+  ],
+  "sumSeconds": 1889
+}
