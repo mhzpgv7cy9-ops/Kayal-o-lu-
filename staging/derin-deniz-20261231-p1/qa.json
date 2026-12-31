@@ -1,0 +1,19 @@
+{
+  "title": "Derin Deniz | Mercanlar ve Florida yamacı",
+  "part": 1,
+  "file": "derin-deniz-p1.mp4",
+  "durationSeconds": 480.0,
+  "sizeBytes": 34615621,
+  "sha256": "50b5fac4663a29562ebad0691a8ac959494075b5fe1ba6a3c2e70d200f32e1e4",
+  "format": "H264 1280x720 30fps AAC 48k stereo",
+  "fullDecodePassed": true,
+  "frames": 14400,
+  "loudness": {
+    "integratedLUFS": -16.9,
+    "truePeakDBTP": -1.1
+  },
+  "sourceAudioUsed": false,
+  "voiceSeconds": 409.13,
+  "visualSourceSeconds": 480,
+  "sourceCount": 2
+}
