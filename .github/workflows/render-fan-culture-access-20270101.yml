@@ -1,0 +1,33 @@
+name: Jan1 football culture accessibility precise visual alignment
+on:
+  push:
+    branches: ['staging/fan-culture-access-20270101']
+    paths: ['staging/fan-culture-access-20270101/run.json']
+permissions:
+  contents: write
+jobs:
+  fix:
+    if: github.ref == 'refs/heads/staging/fan-culture-access-20270101'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          python -c 'import json;assert json.load(open("vercel.json"))["git"]["deploymentEnabled"]=={"*":False,"staging/**":False,"main":True}'
+          root="$GITHUB_WORKSPACE/staging/fan-culture-access-20270101"
+          work="$RUNNER_TEMP/fan-access"; mkdir -p "$work"
+          cp "$root/patch.py" "$work/"; cd "$work"
+          python -m pip install --disable-pip-version-check 'Pillow==12.0.0'
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
+          python patch.py '9269fac0f88c14f1b58cc0a2e82a05f65fbe1f40'
+          cp programme.mp4 qa.json rights.json shot-manifest.json script-tr.md probe.json contact.jpg "$root/"
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add staging/fan-culture-access-20270101
+          git commit -m 'Verified visual timing alignment for real Japan accessible spectator photograph, audio packets retained'
+          git push origin HEAD:"refs/heads/$GITHUB_REF_NAME"
