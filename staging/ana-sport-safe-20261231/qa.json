@@ -1,0 +1,15 @@
+{
+  "id": "ana-sport-safe-20261231",
+  "title": "19.00 Ana Haber | Spor, Münevver Şimşek",
+  "sourceCommit": "04074976e1206bb93531b675027ca4e48bf397ab",
+  "actualDuration": 878.466667,
+  "frames": 26354,
+  "bytes": 21465766,
+  "sha256": "78b9029294f7f236f0ff90b506a4a12c6d3392f9f6915993f41ddbbb9d62208c",
+  "integratedLUFS": -18.8,
+  "truePeakDBTP": -3.9,
+  "fullDecodePassed": true,
+  "videoPacketSHAUnchanged": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo 128k",
+  "researchCutoff": "2026-12-31 17.32 TSİ"
+}
