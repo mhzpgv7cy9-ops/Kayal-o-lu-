@@ -1,0 +1,200 @@
+{
+  "calligraphy": {
+    "path": "media/calligraphy.jpg",
+    "label": "Şeyh Hamdullah, yazı alıştırmaları • 2012",
+    "author": "Walters Art Museum / Şeyh Hamdullah",
+    "license": "Kamu malı",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "note": "Wikimedia Commons • Arşiv görseli; 2012",
+    "source": "https://commons.wikimedia.org/wiki/File:Seyh_Hamdullah_-_Page_of_Pen_Exercises_-_Walters_W6725B_-_Full_Page.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Seyh_Hamdullah_-_Page_of_Pen_Exercises_-_Walters_W6725B_-_Full_Page.jpg",
+    "date": "2012",
+    "original_dimensions": [
+      1792,
+      1356
+    ],
+    "source_sha256": "6613ac6af072e004b11bfddc98fb331174d0b49227f6bd9d5c2001873b49e19f",
+    "sha256": "5c8d87f450b39004d5c4c1773dbc29b49d87818d098a4d17c2ff293e4ee0be87",
+    "transformation": "EXIF correction, uniform resizing only; no crop"
+  },
+  "coffee": {
+    "path": "media/coffee.jpg",
+    "label": "İki fincan Türk kahvesi • 2020",
+    "author": "Satirdan kahraman",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons • Arşiv görseli; 2020-10-26",
+    "source": "https://commons.wikimedia.org/wiki/File:%C4%B0ki_fincan_T%C3%BCrk_kahvesi_01.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/%C4%B0ki_fincan_T%C3%BCrk_kahvesi_01.jpg",
+    "date": "2020-10-26",
+    "original_dimensions": [
+      4000,
+      3000
+    ],
+    "source_sha256": "2074a49cbd667f95bef94cd0515fb7066489c2f296da69d4855f8c816a16aa1f",
+    "sha256": "5e55275444ff60076bcf187d5bb46e7213a1ac98a4ea38404b497e0b072ba57a",
+    "transformation": "EXIF correction, uniform resizing only; no crop"
+  },
+  "karagoz": {
+    "path": "media/karagoz.jpg",
+    "label": "Karagöz ve Hacivat, British Museum • 2024",
+    "author": "Daderot",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons • Arşiv görseli; 2024-05-18",
+    "source": "https://commons.wikimedia.org/wiki/File:Karagoz_and_Hacivat%2C_Turkey_-_British_Museum_-_DSC00216.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Karagoz_and_Hacivat%2C_Turkey_-_British_Museum_-_DSC00216.jpg",
+    "date": "2024-05-18",
+    "original_dimensions": [
+      3135,
+      3705
+    ],
+    "source_sha256": "367981e9e750eef3bb4824bf7ab6cf97025fedf3e0e2d21282acbe90354cce21",
+    "sha256": "534b05d1c0ef83139709aeea87e508ca10594fde1f68da1621308352e6cb204c",
+    "transformation": "EXIF correction, uniform resizing only; no crop"
+  },
+  "museum": {
+    "path": "media/museum.jpg",
+    "label": "Anadolu Medeniyetleri Müzesi • 2026",
+    "author": "En Merker",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons • Arşiv görseli; 2026-03-12",
+    "source": "https://commons.wikimedia.org/wiki/File:The_museum%27s_large_hall_2.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/The_museum%27s_large_hall_2.jpg",
+    "date": "2026-03-12",
+    "original_dimensions": [
+      3024,
+      4032
+    ],
+    "source_sha256": "3080f6b2ba87174d67308fe8d2a84241fd4b7d41dd021f8c96704072c4911a05",
+    "sha256": "91e939d1224b491f919900f84bc5801190959fb2e26e7cda27074e2893658b2f",
+    "transformation": "EXIF correction, uniform resizing only; no crop"
+  },
+  "gobekli": {
+    "path": "media/gobekli.jpg",
+    "label": "Göbeklitepe kazı arşivi • 2015",
+    "author": "Hamdigumus",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons • Arşiv görseli; 2015-03-28",
+    "source": "https://commons.wikimedia.org/wiki/File:G%C3%B6beklitepe_2015-18.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/G%C3%B6beklitepe_2015-18.jpg",
+    "date": "2015-03-28",
+    "original_dimensions": [
+      5184,
+      3456
+    ],
+    "source_sha256": "3c242bac1ec58b310e072e2e9ede9963877f45f11075afd56117ef380c8e0ae1",
+    "sha256": "727ded623fbec4e147a51550d835cbde3adf4d17e4a95085c6a3f3b52c525ee5",
+    "transformation": "EXIF correction, uniform resizing only; no crop"
+  },
+  "efes": {
+    "path": "media/efes.jpg",
+    "label": "Efes, Celsus Kütüphanesi • 2013",
+    "author": "Hamdigumus",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons • Arşiv görseli; 2013-11-02",
+    "source": "https://commons.wikimedia.org/wiki/File:Efes_Celsus_K%C3%BCt%C3%BCphanesi.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Efes_Celsus_K%C3%BCt%C3%BCphanesi.jpg",
+    "date": "2013-11-02",
+    "original_dimensions": [
+      3456,
+      5184
+    ],
+    "source_sha256": "aaa33a6fe9e2d33f864312b898e09eae969375876e7f80d24de463d7ba5c735d",
+    "sha256": "398270bfb12296f5212d00c886fe1a9eab98ea3af7f471d653aeb2f19f5d4120",
+    "transformation": "EXIF correction, uniform resizing only; no crop"
+  },
+  "medellin": {
+    "path": "media/medellin.jpg",
+    "label": "Medellín, Kolombiya • 2022",
+    "author": "Mussi Katz",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons • Arşiv görseli; 2022-10-02",
+    "source": "https://commons.wikimedia.org/wiki/File:Colombia_Medellin.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Colombia_Medellin.jpg",
+    "date": "2022-10-02",
+    "original_dimensions": [
+      5640,
+      3760
+    ],
+    "source_sha256": "563c84bbeff26f4da3d1eebc59f2b16b443762679275ee5fb2d264eadb755456",
+    "sha256": "272e67a289e0461615dc2d27f727f4c623ec75e1f0d6dbebb9c18d76a0491633",
+    "transformation": "EXIF correction, uniform resizing only; no crop"
+  },
+  "calendar": {
+    "path": "media/calendar.jpg",
+    "label": "31 Aralık 2026 • Açıklanmış takvim",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün veri grafiği",
+    "note": "İlan edilmiş program; kurumun güncel duyurusuyla kontrol edilebilir.",
+    "source": "https://www.resmigazete.gov.tr/arsiv/17284.pdf#page=2",
+    "sha256": "6f47e590f5b36a36f9a62d1bc4b49d0188a3182740de5ac3f226d377d7306e87"
+  },
+  "school": {
+    "path": "media/school.jpg",
+    "label": "31 Aralık 2026 • Açıklanmış takvim",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün veri grafiği",
+    "note": "İlan edilmiş program; kurumun güncel duyurusuyla kontrol edilebilir.",
+    "source": "https://www.meb.gov.tr/2026-2027-egitim-ogretim-yili-takvimi-aciklandi//haber/41057/tr",
+    "sha256": "0ce5de441ec7bf89e05b4bbde2e2be7d9bcc9e3a6174cb4794a74f7cbfafe371"
+  },
+  "school2": {
+    "path": "media/school2.jpg",
+    "label": "31 Aralık 2026 • Açıklanmış takvim",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün veri grafiği",
+    "note": "İlan edilmiş program; kurumun güncel duyurusuyla kontrol edilebilir.",
+    "source": "https://www.meb.gov.tr/2026-2027-egitim-ogretim-yili-takvimi-aciklandi//haber/41057/tr",
+    "sha256": "37ab5886242de2dbd3ffe18cc5e0181e7368e1a457a296cc6e2348dea03bd116"
+  },
+  "izmir": {
+    "path": "media/izmir.jpg",
+    "label": "31 Aralık 2026 • Açıklanmış takvim",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün veri grafiği",
+    "note": "İlan edilmiş program; kurumun güncel duyurusuyla kontrol edilebilir.",
+    "source": "https://izdso.ktb.gov.tr/TR-474635/08-ocak-2027-konseri.html",
+    "sha256": "d13bb304cef97784418d1690c71001c8e43eb2e2e8d57f2782b5572cb11551b1"
+  },
+  "izmir2": {
+    "path": "media/izmir2.jpg",
+    "label": "31 Aralık 2026 • Açıklanmış takvim",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün veri grafiği",
+    "note": "İlan edilmiş program; kurumun güncel duyurusuyla kontrol edilebilir.",
+    "source": "https://izdso.ktb.gov.tr/TR-474638/29-ocak-2027-konseri.html",
+    "sha256": "9b5ecd13e413f84a834f4ac4cd0ef3756c153e91abe38588bbfcb8f1a9e675a3"
+  },
+  "ankara": {
+    "path": "media/ankara.jpg",
+    "label": "31 Aralık 2026 • Açıklanmış takvim",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün veri grafiği",
+    "note": "İlan edilmiş program; kurumun güncel duyurusuyla kontrol edilebilir.",
+    "source": "https://ankaradevletkorosu.ktb.gov.tr/TR-351107/konserler.html",
+    "sha256": "74abe1b8ab7aea6040c747a5cfac8610b9e2067150ee9e2e8ea5f18f42b76808"
+  },
+  "ankara2": {
+    "path": "media/ankara2.jpg",
+    "label": "31 Aralık 2026 • Açıklanmış takvim",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün veri grafiği",
+    "note": "İlan edilmiş program; kurumun güncel duyurusuyla kontrol edilebilir.",
+    "source": "https://ankaradevletkorosu.ktb.gov.tr/TR-351107/konserler.html",
+    "sha256": "e0fcb26a91b26c71c360de6dd3af4b9e84d3208c72262048ae55ff4668f38ba9"
+  },
+  "konya": {
+    "path": "media/konya.jpg",
+    "label": "31 Aralık 2026 • Açıklanmış takvim",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün veri grafiği",
+    "note": "İlan edilmiş program; kurumun güncel duyurusuyla kontrol edilebilir.",
+    "source": "https://konyattmtopluluk.ktb.gov.tr/TR-354990/konserler.html",
+    "sha256": "6111b58b2ce4d587a414930482091ec74053f31d5590c74c88ebfd0905cc2505"
+  }
+}

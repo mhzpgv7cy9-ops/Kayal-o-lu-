@@ -1,0 +1,179 @@
+{
+  "headlines": [
+    {
+      "name": "01-f",
+      "display": "Yeni yıl rehberi • 2027",
+      "narration": "Günaydın Özmacırlar. Yeni yıla hazırlanırken bu kez kültür ve sanat için bir ajanda açıyoruz. Ocak ayının ilan edilmiş konser programlarından başlayacak, okul tatili takvimine bakacak, kütüphaneleri ve evimizden gezebileceğimiz müzeleri hatırlatacağız. Yalnızca bir etkinlik listesi de olmayacak. Yeni yılda, günlük hayatımızın içine kültürü nasıl daha çok katabiliriz, bunu konuşacağız. Ozan, ilk sayfayı açalım mı?"
+    },
+    {
+      "name": "02-m",
+      "display": "1 Ocak Cuma • Yılbaşı tatili",
+      "narration": "Açalım Selin. Yarın bir Ocak iki bin yirmi yedi, cuma günü ve yılbaşı genel tatili. Yeni yılın ilk hafta sonuyla yan yana gelen bir tarih bu. Birçok kişi ailece vakit geçirmeyi düşünebilir. Bir müze ya da sanat merkezine gitmek isteyenler için küçük ama işe yarayan bir önerimiz var. Yola çıkmadan önce kurumun kendi takvimini ve özel günlerdeki çalışma düzenini kontrol etmek.",
+      "media": "calendar"
+    },
+    {
+      "name": "03-f",
+      "display": "Ocak takvimi • Planı esnek tutmak",
+      "narration": "Çünkü bir mekânın normal günlerde açık olması, özel bir günde de aynı saatlerde çalışacağı anlamına gelmeyebilir. Aynı şekilde şehir içi ulaşım araçlarının tatil düzeni de değişebilir. Her şehir için geçerli tek bir saat söylemek yerine, belediyenin veya ulaşım işletmesinin o güne özel duyurusuna bakmak daha iyi. Bir tarih seçip yakın çevredeki iki farklı etkinliği not edersek, plan değiştiğinde günü güzel değerlendirebiliriz."
+    },
+    {
+      "name": "04-m",
+      "display": "Okullar • 22 Ocak birinci dönem sonu",
+      "narration": "Ocak ayı ailelerin ajandasında bir başka önemli tarih daha barındırıyor. Millî Eğitim Bakanlığının iki bin yirmi altı, iki bin yirmi yedi eğitim öğretim yılı için açıkladığı takvimde birinci dönem yirmi iki Ocak cuma günü tamamlanacak. Yarıyıl tatili yirmi beş Ocak pazartesi başlayacak, beş Şubat cuma günü sona erecek. Okulların ikinci dönemi sekiz Şubat pazartesi başlıyor.",
+      "media": "school"
+    },
+    {
+      "name": "05-f",
+      "display": "Aile takvimi • Yarıyıl tatiline fikirler",
+      "narration": "Bu iki haftayı çocukların sürekli ders çalıştığı ya da sürekli ekran karşısında kaldığı bir dönem olarak düşünmek zorunda değiliz. Bir gün kütüphaneye gitmek, başka bir gün kısa bir doğa yürüyüşü yapmak, ailece bir resim veya el işi denemek de olabilir. Çocuğun ilgisini dinlemek güzel bir başlangıç. Hele ki gideceğimiz etkinliği birlikte seçersek, onu bir görev değil, kendi istediği bir deneyim olarak görebilir."
+    },
+    {
+      "name": "06-m",
+      "display": "Okul takvimi • Mart ve haziran",
+      "narration": "Takvime birkaç tarih daha ekleyelim. İkinci dönem ara tatili sekiz Mart pazartesi ile on iki Mart cuma arasında gerçekleşecek. Eğitim öğretim yılı yirmi beş Haziran cuma günü tamamlanacak. Şimdiden büyük hazırlıklar yapmak gerekmiyor. Bu tarihlerin aile ajandasında bulunması, kısa bir ziyaret, kültürel gezi veya yakınlarımızla bir buluşmayı daha rahat planlamamıza yardımcı olabilir.",
+      "media": "school2"
+    },
+    {
+      "name": "07-f",
+      "display": "İzmir • 8 Ocak Saygun anma konseri",
+      "narration": "Sanat takvimine Ege'den başlayalım. İzmir Devlet Senfoni Orkestrasının sekiz Ocak cuma, saat yirmide Ahmed Adnan Saygun Sanat Merkezinde düzenlemeyi ilan ettiği konser, Ahmed Adnan Saygun'u anmaya ayrılmış. Programda piyano solisti İlyun Bürkev yer alıyor. Bartok'un Rumen Dansları, Beethoven'ın üçüncü piyano konçertosu ve Saygun'un dördüncü senfonisi bir araya geliyor. Yaşadığımız bölgeye yakın, klasik müzik meraklılarının değerlendirebileceği bir akşam.",
+      "media": "izmir"
+    },
+    {
+      "name": "08-m",
+      "display": "İzmir • 29 Ocak nefesli sazlar",
+      "narration": "Aynı orkestranın yirmi dokuz Ocak cuma günü yine saat yirmide, aynı sanat merkezinde nefesli sazlar topluluğuyla bir konseri ilan edilmiş. Flüt solisti Bülent Evcil olarak duyuruldu. Programda flüt ve nefesli orkestrasına yazılmış bir konçertonun yanı sıra Mozart, Verdi ve farklı bestecilerin eserleri var. Bir orkestranın farklı çalgı gruplarına kulak vermek isteyenler için ocak ayından güzel bir seçenek.",
+      "media": "izmir2"
+    },
+    {
+      "name": "09-f",
+      "display": "Konser deneyimi • İlk kez gidiyorsak",
+      "narration": "Bir senfoni konserine ilk kez gidecek kişi, bütün bestecilerin hayatını öğrenmek zorunda değil. Programdaki eser isimlerine göz atabilir, orkestrada hangi çalgıların olduğunu araştırabilir ve konser bittikten sonra en çok neyden etkilendiğini düşünebilir. Konser sırasında duyduğu melodileri ya da ritimleri anlamlandırmaya çalışmak kadar, canlı bir topluluğun birlikte nasıl çalıştığını izlemek de başlı başına bir deneyim."
+    },
+    {
+      "name": "10-m",
+      "display": "Ankara • 4 ve 14 Ocak",
+      "narration": "Başkentte Ankara Devlet Klasik Türk Müziği Korosunun ocak programı da yayımlandı. Dört Ocak günü Aşktan Kalbe, Kalpten Besteye adlı etkinlik, Cumhurbaşkanlığı Senfoni Orkestrası Ada Ankara'nın Mavi Salonunda ilan edilmiş. On dört Ocakta ise Göksel Baktagir'in bestelerine ayrılan Gecenin Nuru özel konseri, aynı merkezin Tarihi Salonunda yer alıyor. Bu tarihler Türk müziğinin farklı yorumlarını bir arada dinlemek isteyenler için ajandaya eklenebilir.",
+      "media": "ankara"
+    },
+    {
+      "name": "11-f",
+      "display": "Ankara • 17, 20 ve 26 Ocak",
+      "narration": "Ankara'da on yedi Ocak günü Film Gibi Şarkılar başlıklı konser, yirmi Ocak günü Atatürk Sanat Merkezinde Birlikte Söylüyoruz etkinliği var. Yirmi altı Ocakta saat yirmide Ankara Devlet Resim ve Heykel Müzesi Türk Ocağı Salonunda Dört Sada Tek Mana konseri ilan edildi. Bir konser salonunu, bir sanat müzesini ya da kültür merkezini ziyaret etmek bazen aynı gün içinde iki farklı kültür deneyimini bir araya getirebilir.",
+      "media": "ankara2"
+    },
+    {
+      "name": "12-m",
+      "display": "İstanbul • Ocak sanat sezonu",
+      "narration": "İstanbul Devlet Senfoni Orkestrasının ocak sanat sezonunda Tutku ve Güç, Paris'ten New York'a ve Zamanlar Arasında başlıklı konserler yer alıyor. İlk program Atatürk Kültür Merkezi opera salonunda, diğer ikisi tiyatro salonunda ilan edilmiş. Bu üç farklı başlık, bir orkestranın repertuvarı içinde farklı dönem ve anlayışlara nasıl yer verebildiğini gösteriyor. O şehre gitmeyi planlayanların programın güncel ayrıntılarını kurumun kendi sayfasından kontrol etmeleri iyi olur."
+    },
+    {
+      "name": "13-f",
+      "display": "Konya • 2 ve 9 Ocak",
+      "narration": "Konya'da ise Türk tasavvuf müziği topluluğunun iki Ocak cumartesi günü Mevlana Kültür Merkezinde Hammamizade İsmail Dede'nin Hüzzam Mevlevi ayinini, dokuz Ocak cumartesi saat on dokuzda Zekai Dede'nin Isfahan Mevlevi ayinini programa aldığı görülüyor. Her iki etkinlik de Mevlevi müziğinin köklü icra geleneğine ilgi duyanlar için güzel bir vesile.",
+      "media": "konya"
+    },
+    {
+      "name": "14-m",
+      "display": "Kültür Yolu • 2027 için ilan edilen genişleme",
+      "narration": "Gelelim yılın tamamına ilişkin açıklanmış bir gelişmeye. Türkiye Kültür Yolu Festivali'nin iki bin yirmi yedi yılında otuz iki şehre genişletilmesi hedefi kamuoyuna duyuruldu. Balıkesir, Denizli, Hatay, Kocaeli, Muğla ve Tekirdağ'ın programa katılması planlanıyor. Bu duyuru, Ege'de ve çevre bölgelerde kültür sanat etkinliklerine erişim açısından da dikkat çekici. Şimdiden herhangi bir gün ayırmak yerine resmî festival takvimi netleştiğinde uygun tarihleri seçebiliriz."
+    },
+    {
+      "name": "15-f",
+      "display": "Etkinlik seçimi • Bir sanat dalını keşfetmek",
+      "narration": "Bir festivalde her etkinliğe yetişmek mümkün olmayabilir. Ben olsam ilk olarak gerçekten merak ettiğim üç şeyi seçerdim. Örneğin bir sergiyi uzun uzun gezmek, bir tiyatro oyununa gitmek ve geleneksel sanat atölyesine katılmak. Çok sayıda etkinlik arasında koşturmak yerine birkaç etkinliği gerçekten deneyimlemek daha kalıcı bir hatıra bırakabilir. Bir çocuğun, bir gencin ve bir yetişkinin ilgi alanları farklı olacak; buna da yer açmak lazım."
+    },
+    {
+      "name": "16-m",
+      "display": "Ücretsiz kültür • Halk kütüphaneleri",
+      "narration": "Peki şehir dışına çıkmadan, ek ücret ödemeden kültür ve sanatla buluşmak istersek ne yapabiliriz? Halk kütüphaneleri bunun en güzel örneklerinden biri. Kültür ve Turizm Bakanlığının halk kütüphaneleriyle ilgili açıklamasına göre ödünç kitap hizmeti, çalışma salonlarından yararlanma ve kütüphanelerin kendi etkinliklerine katılma ücretsiz olarak sunuluyor. Yeni yılda düzenli bir okuma alışkanlığı için yakınınızdaki halk kütüphanesini ziyaret etmeyi düşünebilirsiniz."
+    },
+    {
+      "name": "17-f",
+      "display": "Kütüphane • Üyelik ve okuma planı",
+      "narration": "Halk kütüphanesine kimlik veya kimlik numarasını içeren bir belgeyle başvurulabiliyor. On beş yaş üzerindekiler için e-Devlet üzerinden üyelik seçeneği de bulunuyor. Çocuklar için veli onayı gerekiyor. Ama üyelik tek başına alışkanlık demek değil. Kendimize kolay bir hedef koyabiliriz: Bir kitap seçmek, her gün az da olsa okumak ve bitirdiğimizde iki üç cümleyle o kitaptan ne anladığımızı not etmek."
+    },
+    {
+      "name": "18-m",
+      "display": "Kütüphane • Dijital araştırma",
+      "narration": "Millî Kütüphanenin dijitalleştirme çalışmaları da araştırma yapmak isteyenlere farklı imkânlar sağlıyor. Millî Dijital Kütüphane, bazı halk kütüphanelerindeki erişim istasyonları üzerinden kitaplara, süreli yayınlara ve yazma eserlere ulaşmaya olanak veriyor. Bu hizmeti kullanmak isteyenler Millî Kütüphane üyeliğini ve hangi şehirlerde erişim istasyonu bulunduğunu güncel olarak kontrol edebilir. Her eserin internet üzerinden serbestçe çoğaltılabildiği gibi bir varsayımda bulunmadan, kütüphanenin kullanım koşullarına bakmak gerekiyor."
+    },
+    {
+      "name": "19-f",
+      "display": "Dünya kitap başkenti • Medellín 2027",
+      "narration": "Kitaplardan konuşurken iki bin yirmi yedinin uluslararası bir kültür haberine de bakalım. UNESCO, Kolombiya'nın Medellin kentini iki bin yirmi yedi Dünya Kitap Başkenti olarak belirledi. Bu program, kitap ve okuma kültürünü yaygınlaştırmayı, yayıncılık dünyasını ve kütüphaneleri bir araya getirmeyi amaçlıyor. Kutlama yılı yirmi üç Nisan iki bin yirmi yedi Dünya Kitap ve Telif Hakkı Günü'nde başlayacak. Bu karar, bizlere de okumayı bir bireysel uğraşın yanında toplumsal bir paylaşım olarak düşünme fırsatı veriyor.",
+      "media": "medellin"
+    },
+    {
+      "name": "20-m",
+      "display": "Evden kültür • Ücretsiz sanal müzeler",
+      "narration": "Bir müzeyi ekrandan gezmek gerçek mekânda bulunmanın bütün duygusunu veremez ama güzel bir başlangıç olabilir. Kültür ve Turizm Bakanlığının sanal müze portalı, müze ve ören yerlerinin internet üzerinden üç boyutlu olarak ziyaret edilebilmesini sağlıyor. Anadolu Medeniyetleri Müzesi, Göbeklitepe ve Efes gibi farklı yerler bu kapsamda gezilebiliyor. Uzun bir yolculuğa çıkmadan önce neler görmek istediğimizi belirlemek için çok yararlı bir hazırlık imkânı."
+    },
+    {
+      "name": "21-f",
+      "display": "Ankara • Anadolu Medeniyetleri Müzesi",
+      "narration": "Birinci sanal durak Ankara'daki Anadolu Medeniyetleri Müzesi olabilir. Ekrandaki arşiv fotoğrafında müzenin eserlerinin sergilendiği salonlardan birini görüyoruz. Müze gezisinde yalnızca vitrine bakıp geçmek yerine bir nesne seçerek onun kullanımını, yapıldığı malzemeyi ve bulunduğu dönemi öğrenmeye çalışabiliriz. Bir nesneye daha uzun bakmak, yan yana dizilmiş onlarca nesneye birer saniye bakmaktan daha derin bir merak uyandırabilir.",
+      "media": "museum"
+    },
+    {
+      "name": "22-m",
+      "display": "Şanlıurfa • Göbeklitepe",
+      "narration": "İkinci durak Şanlıurfa yakınındaki Göbeklitepe. İki bin on sekiz yılında Dünya Mirası Listesi'ne alınan bu alan, tarih öncesi döneme ait büyük taş yapı ve sütunlarıyla tanınıyor. Buradaki buluntular, avcı toplayıcı yaşamla erken tarım toplumlarına geçişi anlamak açısından büyük önem taşıyor. Ekrandaki iki bin on beş tarihli arşiv görüntüsü, kazı alanının o dönemdeki halini gösteriyor. Bugün alandaki ziyaret düzeni farklı olabilir.",
+      "media": "gobekli"
+    },
+    {
+      "name": "23-f",
+      "display": "İzmir • Efes ve Celsus Kütüphanesi",
+      "narration": "Üçüncü durak ise İzmir'in Selçuk ilçesindeki Efes. Helenistik, Roma ve erken Hristiyan dönemlerinden izler taşıyan antik kent iki bin on beş yılında Dünya Mirası Listesi'ne alındı. Ekranda Celsus Kütüphanesinin gerçek arşiv fotoğrafına bakıyoruz. Antik bir kütüphanenin ön cephesi, başka çağlarda bilgiye ve kamusal mekânlara verilen değer üzerine düşünmeye davet ediyor. Efes'in sanal turuyla bu mirasa uzaktan da yaklaşabiliriz.",
+      "media": "efes"
+    },
+    {
+      "name": "24-m",
+      "display": "Sanal gezi • Merak defteri",
+      "narration": "Sanal geziyi de bir oyun haline getirebiliriz. Her kişi gördüğü bir nesnenin resmini çizsin veya onunla ilgili bir soru hazırlasın. Sorunun cevabını birlikte araştırıp küçük bir merak defterine yazalım. Çocuklar farklı bir çağın oyuncakları, giysileri ve evleriyle kendi hayatlarını karşılaştırabilir. Bir yetişkin de daha önce ziyaret ettiği bir müzeyi yeniden keşfedebilir. Böylece ekran karşısında geçirdiğimiz zamanı, sadece izlediğimiz değil, bir şey öğrendiğimiz bir zamana çevirebiliriz."
+    },
+    {
+      "name": "25-f",
+      "display": "Miras • Karagöz ve Hacivat",
+      "narration": "Kültürel mirasın yalnızca binalardan ve eski nesnelerden oluşmadığını da unutmayalım. Karagöz, iki bin dokuz yılında UNESCO'nun İnsanlığın Somut Olmayan Kültürel Mirası Temsili Listesi'ne alındı. Deriden yapılan tasvirlerin ışık karşısında perdeye gölgelerinin düşürülmesiyle canlanan bir gölge tiyatrosu. Ekrandaki Karagöz ve Hacivat tasvirleri bir müze koleksiyonunda bulunan eski eserlerden. Bu sanat anlatım, mizah ve hayal gücünü bir araya getiriyor.",
+      "media": "karagoz"
+    },
+    {
+      "name": "26-m",
+      "display": "Gölge tiyatrosu • Yeni bir izleyici",
+      "narration": "Bugün bir çocuğun bir gölge oyunu izlemekten keyif alması için bütün karakterlerin geçmişini ezberlemesi gerekmiyor. Önce perdedeki şekilleri fark edebilir, sonra karakterlerin konuşmalarındaki farklılıklara kulak verebilir, oyunun mizahını anlamaya çalışabilir. Bir gösterinin sonunda nasıl hazırlandığını merak ederse, bir kukla ya da gölge oyunu atölyesine katılmak isteyebilir. Geleneksel sanatın yaşaması, yeni izleyicilerle karşılaşmasıyla da ilişkilidir."
+    },
+    {
+      "name": "27-f",
+      "display": "Ebru • Kâğıt ve renklerin buluşması",
+      "narration": "Ebru da iki bin on dört yılında aynı temsili listeye alınan geleneksel sanatlarımızdan. Su yüzeyinde renklerle desenler oluşturulup bunlar kâğıda aktarılıyor. Özellikle geleneksel kitap ciltleme sanatında ebru kâğıtlarına rastlamak mümkün. Ekrandaki Walters Sanat Müzesine ait kamu malı görselde, Şeyh Hamdullah'ın yazı alıştırmalarından oluşan eski bir sayfa ve ebruya benzer bezemeli kenarlıkları görüyoruz. Bir kitabın yalnızca metni değil, görsel işçiliği de kültürel mirasını oluşturuyor.",
+      "media": "calligraphy"
+    },
+    {
+      "name": "28-m",
+      "display": "Yaşayan sanat • Ustalık ve merak",
+      "narration": "Geleneksel sanatlara başlamak isteyenler bir usta tarafından verilen kursları, belediye ve halk eğitim merkezi programlarını araştırabilir. Bir eser üretmekten önce kullanılan malzemeleri ve teknikleri tanımak, sabırlı olmak ve yapan kişiye saygı duymak önemli. Her resmin kusursuz çıkması gerekmiyor. Bir sanat uğraşının değerini yalnızca ortaya çıkan ürünle değil, öğrenirken geçirdiğimiz zaman ve öğrendiğimiz yeni bakış açısıyla da değerlendirebiliriz."
+    },
+    {
+      "name": "29-f",
+      "display": "Türk kahvesi • Birlikte vakit",
+      "narration": "Bir başka kültürel mirasımız günlük hayatımızın içinde çok sık karşımıza çıkıyor. Türk kahvesi kültürü ve geleneği iki bin on üç yılında Somut Olmayan Kültürel Miras Temsili Listesi'ne alındı. Hazırlama ve sunma biçimi kadar, insanların kahve etrafında bir araya gelmesi, sohbet etmesi ve misafir ağırlaması da bu geleneğin parçası. İki fincan kahveyi gösteren arşiv fotoğrafı, kültürün gündelik karşılaşmalarımızda da yaşadığını hatırlatıyor.",
+      "media": "coffee"
+    },
+    {
+      "name": "30-m",
+      "display": "Çay kültürü • Ortak miras",
+      "narration": "Çay kültürü de Türkiye ile Azerbaycan'ın ortak unsuru olarak iki bin yirmi iki yılında temsili listeye girdi. Misafirperverlik ve sosyal ilişkilerdeki rolüyle tanımlanan bu gelenek, farklı kuşakların bir araya gelmesini sağlayan günlük bir alışkanlık. Yeni yıl için kendimize küçük bir hedef belirleyebiliriz: Sevdiklerimizle konuşmaya, dinlemeye ve birlikte geçirilen zamana daha çok yer açmak. Bir fincan çay eşliğinde başlayan sohbet bile bazen bir günün en değerli anı olur."
+    },
+    {
+      "name": "31-f",
+      "display": "2027 ajandası • Bir kültür etkinliği",
+      "narration": "Bugünkü kültür ajandamızda ilan edilmiş konserler, okul takvimi, festivaller, ücretsiz kütüphaneler ve sanal müze ziyaretleri vardı. Belki hepsini aynı anda yapamayız ama bir tanesini seçmek bile yeterli olabilir. Haftada bir kitap okumak zorunda değiliz; okumaya her hafta küçük bir zaman ayırabiliriz. Uzak bir şehre hemen gitmek zorunda değiliz; önce yakın çevremizdeki bir kültür mekânını tanıyabiliriz. Yeni yılda sürdürülebilir bir merak alışkanlığı oluşturalım."
+    },
+    {
+      "name": "32-m",
+      "display": "Yeni yıl • Kültürü hayatımıza katmak",
+      "narration": "Bütün takipçilerimize yılın son gününde sevdikleriyle huzurlu bir zaman geçirmelerini diliyoruz. Yeni yılın ilk günlerinden başlayarak bir kitabın sayfalarını çevirmek, yeni bir sanatla tanışmak, başka bir dönemin eserine bakmak ve farklı kültürleri merak etmek güzel bir başlangıç olabilir. Günaydın Özmacırlar'ın yeni yıl rehberinde bizimle olduğunuz için teşekkürler. Kültür ve sanat dolu iki bin yirmi yedi dileğiyle, Kayalıoğluspor TV yayını devam ediyor."
+    }
+  ]
+}

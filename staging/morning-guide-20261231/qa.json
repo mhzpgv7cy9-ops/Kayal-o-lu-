@@ -1,0 +1,15 @@
+{
+  "id": "morning-guide-20261231",
+  "title": "Günaydın Özmacırlar | Yeni yıla girerken: 2027 kültür, sanat ve günlük yaşam rehberi",
+  "actualDuration": 829.721029,
+  "durationSeconds": 829.721,
+  "frames": 24891,
+  "bytes": 46227341,
+  "sha256": "98d6d99ac006dd31904e81d2b74bc5579801a2ae9ec289055a5696de49f0990a",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "levels": {
+    "mean_volume": -22.0,
+    "max_volume": -4.8
+  }
+}
