@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T09:07:18Z",
+  "updatedAt": "2026-12-31T10:51:07Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -1991,6 +1991,51 @@
       "creator": "Kayalıoğluspor TV • Metropolitan Museum of Art CC0 görseller",
       "notes": "66 özgün Türkçe anlatım pasajı, 26 gerçek kamu malı/CC0 eser fotoğrafı. Sadece ayrı kaynak kredisi, dekoratif yazı/müzik yok. 720p30, -15 LUFS ve -1.1 dBTP, tam A/V ve bağımsız uzak SHA doğrulandı.",
       "publishedAt": "2026-12-31T09:07:18Z"
+    },
+    {
+      "id": "5615541035bbad390b59ca6ad5ae048d71e28a8a1a699af5daf7c02d3ade4d1a",
+      "sha256": "5615541035bbad390b59ca6ad5ae048d71e28a8a1a699af5daf7c02d3ade4d1a",
+      "title": "21.00 • Belgesel | Apollo 11 | Ay'a Yolculuk — Hazırlık ve Kalkış",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 658,
+      "bytes": 63454022,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/95db2fe0456a1ebcf35dacc7f95568c5600679be/staging/apollo11-20261231/mastered/apollo11-part1.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/95db2fe0456a1ebcf35dacc7f95568c5600679be/staging/apollo11-20261231/mastered/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV; NASA arşivi (kamu malı)",
+      "notes": "Gerçek 1969 NASA arşiv görüntüleri, özgün Türkçe anlatım. NASA destek/ortaklık ima edilmez. Kaynak ses ve müzik kullanılmadı. Ses -16 LUFS.",
+      "publishedAt": "2026-12-31T10:51:07Z"
+    },
+    {
+      "id": "49b28242577943275f6fe9811a45c3614fef93339c6f60ee2012cd596cf69758",
+      "sha256": "49b28242577943275f6fe9811a45c3614fef93339c6f60ee2012cd596cf69758",
+      "title": "21.00 • Belgesel | Apollo 11 | Ay'a Yolculuk — Ay Yüzeyi",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 645,
+      "bytes": 45965782,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/95db2fe0456a1ebcf35dacc7f95568c5600679be/staging/apollo11-20261231/mastered/apollo11-part2.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/95db2fe0456a1ebcf35dacc7f95568c5600679be/staging/apollo11-20261231/mastered/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV; NASA arşivi (kamu malı)",
+      "notes": "Gerçek 1969 NASA arşiv görüntüleri, özgün Türkçe anlatım. NASA destek/ortaklık ima edilmez. Kaynak ses ve müzik kullanılmadı. Ses -16 LUFS.",
+      "publishedAt": "2026-12-31T10:51:07Z"
+    },
+    {
+      "id": "e5da38c64b96eba93fc01da90fc3f7c63f3957dfd339157e42009e6c9a2b86fd",
+      "sha256": "e5da38c64b96eba93fc01da90fc3f7c63f3957dfd339157e42009e6c9a2b86fd",
+      "title": "21.00 • Belgesel | Apollo 11 | Ay'a Yolculuk — Dünya'ya Dönüş",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 407,
+      "bytes": 38586229,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/95db2fe0456a1ebcf35dacc7f95568c5600679be/staging/apollo11-20261231/mastered/apollo11-part3.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/95db2fe0456a1ebcf35dacc7f95568c5600679be/staging/apollo11-20261231/mastered/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV; NASA arşivi (kamu malı)",
+      "notes": "Gerçek 1969 NASA arşiv görüntüleri, özgün Türkçe anlatım. NASA destek/ortaklık ima edilmez. Kaynak ses ve müzik kullanılmadı. Ses -16 LUFS.",
+      "publishedAt": "2026-12-31T10:51:07Z"
     }
   ],
   "retiredIds": [

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2026-12-31T09:07:18Z",
+  "updatedAt": "2026-12-31T10:51:07Z",
   "days": [
     {
       "date": "2026-12-30",
@@ -127,7 +127,11 @@
         },
         "breaking": {
           "programId": "2026-12-31-breaking",
-          "items": []
+          "items": [
+            "5615541035bbad390b59ca6ad5ae048d71e28a8a1a699af5daf7c02d3ade4d1a",
+            "49b28242577943275f6fe9811a45c3614fef93339c6f60ee2012cd596cf69758",
+            "e5da38c64b96eba93fc01da90fc3f7c63f3957dfd339157e42009e6c9a2b86fd"
+          ]
         },
         "night": {
           "programId": "2026-12-31-night",
