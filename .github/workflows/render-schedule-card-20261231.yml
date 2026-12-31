@@ -32,7 +32,7 @@ jobs:
           filters=['drawbox=x=0:y=0:w=1280:h=104:color=0x9f1827:t=fill','drawbox=x=0:y=104:w=1280:h=5:color=0xe9b93c:t=fill','drawbox=x=0:y=658:w=1280:h=62:color=0x7c1522:t=fill','drawbox=x=0:y=658:w=1280:h=3:color=0xe9b93c:t=fill']
           def text(id,text,size,x,y,color='white',bold=False):
             p=pathlib.Path(id+'.txt');p.write_text(text)
-            filters.append(f'drawtext=fontfile={B if bold else F}:textfile={p}:fontsize={size}:fontcolor={color}:x={x}:y={y}')
+            filters.append(f"drawtext=fontfile={B if bold else F}:textfile={p}:fontsize={size}:fontcolor={color}:x='{x}':y='{y}'")
           text('channel','KAYALIOĞLUSPOR TV',19,40,12,'0xffd65a',True)
           text('header','BUGÜNÜN YAYIN AKIŞI',43,40,42,'white',True)
           text('date','31 ARALIK 2026',30,'w-tw-40',20,'white',True)
@@ -46,7 +46,7 @@ jobs:
           text('note','Yayın saatleri TSİ’dir.',26,666,560,'0xffd65a',True)
           text('note2','Program akışı değişebilir.',22,666,598,'0xd5d8df',False)
           text('footer','YAYIN REHBERİ',21,40,675,'0xffd65a',True)
-          text('ticker','Spor  •  Kültür sanat  •  Haber  •  Belgesel  •  Sinema  |  Kayalıoğluspor TV  •  Bugünün yayınları yukarıda listelenmiştir.',25,'max(230,w-mod(t*85,w+tw))',674,'white',False)
+          text('ticker','Spor  •  Kültür sanat  •  Haber  •  Belgesel  •  Sinema  |  Kayalıoğluspor TV  •  Bugünün yayınları yukarıda listelenmiştir.',25,'w-mod(t*65,w+tw)',674,'white',False)
           # Clip the scrolling line at left with a separate solid tag, after the scrolling text.
           filters.extend(['drawbox=x=0:y=661:w=220:h=59:color=0x7c1522:t=fill','drawbox=x=220:y=675:w=2:h=28:color=0xe9b93c:t=fill'])
           text('tag','YAYIN REHBERİ',21,32,675,'0xffd65a',True)
