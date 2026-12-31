@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T14:59:11Z",
+  "updatedAt": "2026-12-31T15:01:45Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2696,6 +2696,21 @@
       "creator": "Kayalıoğluspor TV / açık lisanslı fotoğraf sahipleri",
       "notes": "Özgün doğal kadın Türkçe anlatım; 10 gerçek açık lisanslı/PD görsel, birincil kaynaklar ve ekran atıfları. Bağımsız ham SHA, tam A/V decode ve görsel QA; müzik yok.",
       "publishedAt": "2026-12-31T14:59:11Z"
+    },
+    {
+      "id": "78b9029294f7f236f0ff90b506a4a12c6d3392f9f6915993f41ddbbb9d62208c",
+      "sha256": "78b9029294f7f236f0ff90b506a4a12c6d3392f9f6915993f41ddbbb9d62208c",
+      "title": "Münevver Şimşek ile Ana Haber | Spor",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 878,
+      "bytes": 21465766,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/a800ec7f498701026959cbf734c49107649342fc/staging/ana-sport-safe-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/a800ec7f498701026959cbf734c49107649342fc/staging/ana-sport-safe-20261231/rights.json",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "878.466667s, 17 spor başlığı, 12 açık lisanslı gerçek fotoğraf, 17:32 TSİ veri kesimi. Suudi ve FIS o anki ara sonuç olarak belirtilir. Bağımsız A/V tam decode/SHA, −18.8 LUFS/−3.9 dBTP, müzik yok.",
+      "publishedAt": "2026-12-31T15:01:45Z"
     }
   ],
   "retiredIds": [
