@@ -1,0 +1,55 @@
+name: Verify and level cinema agenda, isolated
+on:
+  push:
+    branches: ['staging/sinemada-ne-var-levelled-20270101']
+    paths: ['.github/workflows/level-sinemada-ne-var.yml']
+permissions:
+  contents: write
+jobs:
+  remaster:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/sinemada-ne-var-levelled-20270101
+          fetch-depth: 1
+          sparse-checkout: staging/sinemada-ne-var-levelled-20270101/
+      - name: Lower decoded peak while preserving every video packet
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
+          mkdir -p "staging/sinemada-ne-var-levelled-20270101/"
+          cd "staging/sinemada-ne-var-levelled-20270101/"
+          url='https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7b05334b7da79868a540ac57002697bd64f41f6e/staging/sinemada-ne-var-20270101'
+          curl -fsSL --retry 2 "$url/programme.mp4" -o "$RUNNER_TEMP/orig.mp4"
+          echo '180d39b525a1f729c4ecfdf688c1e2db547d9f4af2cb7dc87c51f7e9f783e364  '"$RUNNER_TEMP/orig.mp4" | sha256sum -c -
+          for f in feed.json sources.json rights.json script.txt media-rights.json; do curl -fsSL --retry 2 "$url/$f" -o "$f"; done
+          ffmpeg -nostdin -v error -y -i "$RUNNER_TEMP/orig.mp4" -map 0:v -map 0:a -c:v copy -af 'volume=-0.8dB' -c:a aac -ar 48000 -ac 2 -b:a 128k -t 336.7 -movflags +faststart programme.mp4
+          ffmpeg -nostdin -v info -xerror -i programme.mp4 -map 0:v -map 0:a -af ebur128=peak=true -f null - 2> audio-qa.log
+          ffprobe -v error -show_streams -show_format -of json programme.mp4 > probe.json
+          python3 - <<'PY'
+          import json,subprocess,pathlib,hashlib,re,os
+          p=pathlib.Path('programme.mp4');d=json.loads(pathlib.Path('probe.json').read_text());v,a=d['streams'];dur=float(d['format']['duration'])
+          assert v['width']==1280 and v['height']==720 and v['codec_name']=='h264' and a['codec_name']=='aac' and a['sample_rate']=='48000' and a['channels']==2
+          assert v['avg_frame_rate']=='30/1' and int(v['nb_frames'])==10101 and abs(dur-336.7)<.05
+          def hashv(path):
+           return hashlib.sha256(subprocess.check_output(['ffmpeg','-v','error','-i',str(path),'-map','0:v','-c','copy','-f','h264','-'])).hexdigest()
+          vh=hashv(p);assert vh==hashv(pathlib.Path(os.environ['RUNNER_TEMP'])/'orig.mp4')
+          log=pathlib.Path('audio-qa.log').read_text().rsplit('Summary:',1)[-1]
+          lufs=float(re.search(r'I:\s+(-?[\d.]+) LUFS',log).group(1));peak=float(re.search(r'Peak:\s+(-?[\d.]+) dBFS',log).group(1))
+          assert -18.5<lufs<-15 and peak<=-1.0,(lufs,peak)
+          hash=hashlib.sha256(p.read_bytes()).hexdigest()
+          meta={'id':'sinemada-ne-var-levelled-20270101','durationSeconds':dur,'actualDuration':dur,'frames':10101,'bytes':p.stat().st_size,'sha256':hash,'fullDecodePassed':True,'integratedLUFS':lufs,'truePeakDBTP':peak,'videoBitstreamSHA256':vh,'videoUnchanged':True,'sourceSHA256':'180d39b525a1f729c4ecfdf688c1e2db547d9f4af2cb7dc87c51f7e9f783e364','format':'1280x720 H264 30fps AAC 48k stereo 128k'}
+          pathlib.Path('qa.json').write_text(json.dumps(meta,indent=2));pathlib.Path('manifest.sha256').write_text(hash+'  programme.mp4\n');print(meta)
+          PY
+          # Keep only the measured summary, not verbose per-frame logs.
+          tail -n 16 audio-qa.log > audio-summary.txt
+          rm audio-qa.log
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add staging/sinemada-ne-var-levelled-20270101/
+          git commit -m 'Level true peaks and preserve all video packets for 336.7-second review'
+          git push origin HEAD:refs/heads/staging/sinemada-ne-var-levelled-20270101
