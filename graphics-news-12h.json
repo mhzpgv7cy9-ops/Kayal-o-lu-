@@ -1,7 +1,31 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T09:07:02Z",
+  "checkedAt": "2026-12-31T10:02:09Z",
   "headlines": [
+    {
+      "source": "ESPN • A-League",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard?dates=20261231",
+      "publishedAt": "2026-12-31T10:02:09Z",
+      "category": "AVUSTRALYA • MAÇ SONU",
+      "title": "Central Coast Mariners 2-5 Melbourne City",
+      "body": "City’nin golleri Cascante 14, Rahmani 41, Ballah 54, Caputo 72 ve Mabil 77. dakikalarda; Mariners'ta Lavale 62, Ortiz 84. dakikalarda gol attı."
+    },
+    {
+      "source": "A-Leagues • resmî",
+      "url": "https://aleagues.com.au/news/super-sub-scores-nye-winner-as-city-title-defence-kicks-into-gear/",
+      "publishedAt": "2026-12-31T12:06:00+03:00",
+      "category": "AVUSTRALYA • KADIN FUTBOLU",
+      "title": "Central Coast Mariners 0-1 Melbourne City",
+      "body": "Kelli McGroarty 71. dakikada galibiyet golünü attı. City 3. sıraya yükseldi, Mariners 5. sıraya geriledi."
+    },
+    {
+      "source": "Habertürk",
+      "url": "https://www.haberturk.com/spor/2026-yili-fenerbahce-icin-boyle-gecti-aziz-yildirim-geri-dondu-18-yil-sonra-sampiyonlar-ligi-ne-katilim-saglandi-3939148",
+      "publishedAt": "2026-12-31T11:32:00+03:00",
+      "category": "TÜRKİYE • FUTBOL",
+      "title": "Fenerbahçe’nin 2026 bilançosu",
+      "body": "Sarı-lacivertliler 56 resmî maçta 31 galibiyet, 15 beraberlik ve 10 yenilgi aldı. Ocak ayında Galatasaray’ı yenerek Süper Kupa'yı kazandı."
+    },
     {
       "source": "NBA / ESPN",
       "url": "https://www.nba.com/game/hou-vs-gsw-0022600476?watch=",
@@ -121,62 +145,6 @@
       "source": "Sportradar canlı maç verileri",
       "title": "Estoril 1-1 Alverca",
       "category": "PORTEKİZ • MAÇ SONU"
-    },
-    {
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
-      "publishedAt": "2026-12-31T00:40:00+03:00",
-      "body": "Jaidon Anthony 5, Jack Rudoni 27, Igor Thiago 45 (penaltı), Fabio Carvalho 87’de gol attı. Frank Onyeka 66’da ikinci sarıdan atıldı.",
-      "category": "İNGİLTERE • MAÇ SONU",
-      "title": "Coventry City 1-3 Brentford",
-      "source": "Sportradar canlı maç verileri"
-    },
-    {
-      "category": "İNGİLTERE • MAÇ SONU",
-      "title": "Crystal Palace 0-2 AFC Bournemouth",
-      "source": "Sportradar canlı maç verileri",
-      "publishedAt": "2026-12-31T00:40:00+03:00",
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
-      "body": "David Brooks 72’de, Justin Kluivert 90+2’de penaltıdan gol attı. Bournemouth deplasmanda 2-0 kazandı."
-    },
-    {
-      "category": "İNGİLTERE • MAÇ SONU",
-      "title": "Fulham 1-2 Arsenal",
-      "source": "Sportradar canlı maç verileri",
-      "publishedAt": "2026-12-31T00:40:00+03:00",
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
-      "body": "Calvin Bassey 12’de ev sahibini öne geçirdi. Piero Hincapié 20, Christos Tzolis 41’de Arsenal’in gollerini attı. Arsenal 7 isabetli şut çekti."
-    },
-    {
-      "publishedAt": "2026-12-31T00:40:00+03:00",
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
-      "body": "Marcus Rashford 2. dakikada, Bruno Fernandes 67. dakikada gol attı. United 5 isabetli şuta karşı Sunderland 1; mücadele tamamlandı.",
-      "title": "Manchester United 2-0 Sunderland",
-      "category": "İNGİLTERE • MAÇ SONU",
-      "source": "Sportradar canlı maç verileri"
-    },
-    {
-      "source": "Sportradar canlı maç verileri",
-      "title": "Newcastle United 2-2 Nottingham Forest",
-      "category": "İNGİLTERE • MAÇ SONU",
-      "body": "Harvey Barnes 10 ve 20’de Newcastle’ı öne geçirdi. Liam Delap 49 ve Morgan Gibbs-White 62’de skoru eşitledi. Dan Burn 90+3’te kırmızı gördü.",
-      "publishedAt": "2026-12-31T00:40:00+03:00",
-      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1"
-    },
-    {
-      "body": "Aberdeen 1-1 Motherwell; Dundee United 1-2 Celtic; Hibernian 1-0 St Mirren; Kilmarnock 2-1 Falkirk; Rangers 3-0 Dundee; St Johnstone 0-0 Hearts.",
-      "publishedAt": "2026-12-31T00:40:00+03:00",
-      "url": "https://www.espn.com/soccer/scoreboard/_/league/sco.1/date/20261230",
-      "source": "ESPN canlı maç merkezi",
-      "title": "İskoçya Premiership: gecenin 6 maç sonucu",
-      "category": "İSKOÇYA • MAÇ SONU"
-    },
-    {
-      "title": "Bayern Münih 72-74 Beşiktaş Fuzul",
-      "body": "EuroLeague 20. haftasında Beşiktaş üçüncü çeyrek sonunda 10 sayı gerideydi. Anthony Brown'ın son saniye basketiyle 7. galibiyetini aldı.",
-      "category": "BASKETBOL • EUROLEAGUE",
-      "source": "A Spor / Anadolu Ajansı",
-      "url": "https://www.aspor.com.tr/basketbol/2026/12/30/besiktas-fuzulden-son-saniyede-muthis-geri-donus-bayern-munihi-deplasmanda-devirdi",
-      "publishedAt": "2026-12-31T00:19:00+03:00"
     }
   ]
 }
