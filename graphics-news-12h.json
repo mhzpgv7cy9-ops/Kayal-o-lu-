@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T20:03:15Z",
+  "checkedAt": "2026-12-31T21:05:31Z",
   "headlines": [
     {
       "source": "Erzurum Cumhuriyet Başsavcılığı / AA / DHA",
@@ -19,12 +19,20 @@
       "body": "Denizli Acıpayam’daki trafik kazasında Muhammet Enes Akgün ve Ramazan Akadar hayatlarını kaybetti. Akgün geçen sezon Kayalıoğluspor formasını giymişti. Ailelerine ve spor camiamıza başsağlığı diliyoruz."
     },
     {
-      "source": "NBA canlı maç verisi • 23.03 TSİ",
+      "source": "NBA maç sonucu",
+      "url": "https://www.nba.com/game/sas-vs-cha-0022600477",
+      "publishedAt": "2026-12-31T21:05:31Z",
+      "category": "NBA • MAÇ SONU",
+      "title": "San Antonio Spurs 115-93 Charlotte Hornets",
+      "body": "31 Aralık 2026 karşılaşmasında San Antonio Spurs, Charlotte deplasmanında 115–93 kazandı ve galibiyet serisini 7 maça çıkardı."
+    },
+    {
+      "source": "NBA canlı maç verisi",
       "url": "https://www.nba.com/games?date=2026-12-31",
-      "publishedAt": "2026-12-31T20:03:15Z",
+      "publishedAt": "2026-12-31T21:05:31Z",
       "category": "NBA • CANLI SKOR",
-      "title": "Charlotte Hornets 73-89 San Antonio Spurs",
-      "body": "23.03 TSİ anlık kontrol: 4. çeyrekte bitime 9 dakika 54 saniye var. San Antonio 16 sayı önde."
+      "title": "NBA'de gece maçları devam ediyor",
+      "body": "00.05 TSİ kontrolü: Orlando 61–46 Indiana, Atlanta 56–46 Milwaukee, Cleveland 65–63 LA Clippers. Bunlar anlık skorlar, maç sonucu değil."
     },
     {
       "source": "ESPN • kesin maç sonucu",
@@ -91,14 +99,6 @@
       "body": "PAOK, milli pivotla 2028–29 sezonu sonuna kadar sözleşme imzalandığını duyurdu. Cedi Osman ile yeniden aynı takımda buluştu."
     },
     {
-      "source": "AkhisarPress / Fatih Tunç",
-      "url": "https://www.akhisarpress.com/akhisar-seyh-isa-anadolu-lisesi-2026ya-kupayla-veda-etti",
-      "publishedAt": "2026-12-31T14:22:00+03:00",
-      "category": "AKHİSAR • MASA TENİSİ",
-      "title": "Şeyh İsa Anadolu Lisesi Manisa üçüncüsü",
-      "body": "Akhisar temsilcisi, 23 okulun katıldığı il turnuvasında Salihli Bilim Ovası’nı üçüncülük maçında 3–2 mağlup ederek kupa kazandı."
-    },
-    {
       "source": "ESPN • A-League",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard?dates=20261231",
       "publishedAt": "2026-12-31T10:02:09Z",
@@ -107,68 +107,12 @@
       "body": "City’nin golleri Cascante 14, Rahmani 41, Ballah 54, Caputo 72 ve Mabil 77. dakikalarda; Mariners'ta Lavale 62, Ortiz 84. dakikalarda gol attı."
     },
     {
-      "source": "AA / TBF",
-      "url": "https://m.aa.com.tr/tr/spor/basketbol-super-liginde-14-haftanin-perdesi-yarin-acilacak/4176678",
-      "publishedAt": "2026-12-31T11:46:43+03:00",
-      "category": "TÜRKİYE • BASKETBOL",
-      "title": "Basketbol Süper Ligi 14. hafta yarın başlıyor",
-      "body": "1 Ocak 19.00 Körfez Basket–Bordo Bandırma. 2 Ocak 15.30 Fenerbahçe–Galatasaray derbisi; 3 Ocak 15.30 Anadolu Efes–Karşıyaka."
-    },
-    {
-      "source": "AA / Kocaelispor",
-      "url": "https://m.aa.com.tr/tr/spor/kocaelispor-muharrem-cinan-ile-yollarini-ayirdi/4176665",
-      "publishedAt": "2026-12-31T11:39:52+03:00",
-      "category": "TÜRKİYE • FUTBOL",
-      "title": "Kocaelispor, Muharrem Cinan ile yollarını ayırdı",
-      "body": "Kulüp, 28 yaşındaki sol bekin sözleşmesinin karşılıklı anlaşmayla feshedildiğini duyurdu."
-    },
-    {
-      "source": "AA / TFF",
-      "url": "https://www.aa.com.tr/tr/spor/yeni-adana-stadyumunun-cimleri-turkcell-super-kupa-yari-final-maci-icin-hazirlaniyor/4176635",
-      "publishedAt": "2026-12-31T11:32:00+03:00",
-      "category": "TÜRKİYE • SÜPER KUPA",
-      "title": "Yeni Adana Stadyumu yarı finale hazırlanıyor",
-      "body": "Galatasaray–Konyaspor 4 Ocak saat 20.30’da Adana’da, Trabzonspor–Fenerbahçe 5 Ocak 20.30’da İzmir’de karşılaşacak. Adana stadının saha ve çevre düzenlemesi sürüyor."
-    },
-    {
-      "source": "Habertürk",
-      "url": "https://www.haberturk.com/spor/2026-yili-fenerbahce-icin-boyle-gecti-aziz-yildirim-geri-dondu-18-yil-sonra-sampiyonlar-ligi-ne-katilim-saglandi-3939148",
-      "publishedAt": "2026-12-31T11:32:00+03:00",
-      "category": "TÜRKİYE • FUTBOL",
-      "title": "Fenerbahçe’nin 2026 bilançosu",
-      "body": "Sarı-lacivertliler 56 resmî maçta 31 galibiyet, 15 beraberlik ve 10 yenilgi aldı. Ocak ayında Galatasaray’ı yenerek Süper Kupa'yı kazandı."
-    },
-    {
-      "source": "NBA / ESPN",
-      "url": "https://www.nba.com/game/hou-vs-gsw-0022600476?watch=",
-      "publishedAt": "2026-12-31T08:11:22Z",
-      "category": "NBA • MAÇ SONU",
-      "title": "Golden State 106-105 Houston",
-      "body": "Alperen Şengün 17 sayı, 10 ribaund ve 9 asistle triple-double’a yaklaştı. Warriors, Houston karşısında 1 sayı farkla kazandı."
-    },
-    {
-      "source": "ESPN sonuç ekranı",
-      "url": "https://www.espn.com/nba/scoreboard/_/date/20261230",
-      "publishedAt": "2026-12-31T08:11:22Z",
-      "category": "NBA • MAÇ SONU",
-      "title": "Boston ve Toronto galip",
-      "body": "Boston Celtics, Chicago Bulls’u 115-100; Toronto Raptors, Washington Wizards’ı 113-100 yendi. Toronto’da RJ Barrett 35 sayı kaydetti."
-    },
-    {
-      "source": "ESPN sonuç ekranı",
-      "url": "https://www.espn.com/nba/scoreboard/_/date/20261230",
-      "publishedAt": "2026-12-31T08:11:22Z",
-      "category": "NBA • MAÇ SONU",
-      "title": "Phoenix ve New York galip",
-      "body": "Phoenix Suns 123-117 Philadelphia 76ers; New York Knicks 115-111 Utah Jazz. 31 Aralık sabahı kesinleşen NBA maç sonuçları."
-    },
-    {
-      "source": "Anadolu Ajansı",
-      "url": "https://m.aa.com.tr/tr/spor/cristiano-ronaldo-yeni-yila-1000-gol-hedefinden-8-gol-uzakta-giriyor/4176560",
-      "publishedAt": "2026-12-31T11:04:24+03:00",
-      "category": "DÜNYA • FUTBOL",
-      "title": "Ronaldo 1.000 gol hedefine 8 gol uzaklıkta",
-      "body": "Cristiano Ronaldo’nun resmî maçlardaki kariyer toplamı 992: kulüplerinde 846, Portekiz Millî Takımı’nda 146 gol."
+      "source": "AkhisarPress / Fatih Tunç",
+      "url": "https://www.akhisarpress.com/akhisar-seyh-isa-anadolu-lisesi-2026ya-kupayla-veda-etti",
+      "publishedAt": "2026-12-31T14:22:00+03:00",
+      "category": "AKHİSAR • MASA TENİSİ",
+      "title": "Şeyh İsa Anadolu Lisesi Manisa üçüncüsü",
+      "body": "Akhisar temsilcisi, 23 okulun katıldığı il turnuvasında Salihli Bilim Ovası’nı üçüncülük maçında 3–2 mağlup ederek kupa kazandı."
     }
   ]
 }
