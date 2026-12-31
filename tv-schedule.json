@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2026-12-31T15:34:01Z",
+  "updatedAt": "2026-12-31T16:47:44Z",
   "days": [
     {
       "date": "2026-12-30",
@@ -142,7 +142,13 @@
             "78b9029294f7f236f0ff90b506a4a12c6d3392f9f6915993f41ddbbb9d62208c",
             "f56735a128fd33f9c15e674c4b02894f99bb4e3fdaba65931b8329b9bbe9363c",
             "784d4885b292c061509721f6c1db521fb86cfb7db65027d34364eb5240499eb7",
-            "98b97a247c5fe1d005974db4f5982df67c1af71b2d992782f95843a053bfe84c"
+            "98b97a247c5fe1d005974db4f5982df67c1af71b2d992782f95843a053bfe84c",
+            "eddd78659f613e78fa2d89f49cc4c96eb932c17216d2c3cb065188a807c12def",
+            "7a3444f489316872696bb2abec7c7918e52cbcba4eb131396130d44c064c3a30",
+            "db1ea431bcb08a72823756b2c7eb2e716e91a49a8b09d5091e7951be2a90c570",
+            "196cff6351b43aad65710a90e97173036bc62cb0b78f3be6cf646efde331e404",
+            "3bc8dbc455f46950bba95a11d88e548949e3547702c1a16b1366bc37fd45830a",
+            "b2fe0452959484e071c6ac04ab4154a66d2f147cd2b38c824c3ddf212680b6ee"
           ]
         },
         "league": {
