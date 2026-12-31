@@ -1,0 +1,20 @@
+{
+  "title": "Yeryüzü Yörüngeden | Yörüngeden bakış",
+  "part": 1,
+  "file": "yeryuzu-yorungeden-p1.mp4",
+  "durationSeconds": 540.0,
+  "sizeBytes": 43238356,
+  "sha256": "6816d2a655a39880141a785945984220be3a040fb1fdcfb295371f694df6cb32",
+  "format": "H264 1280x720 30fps AAC48k stereo",
+  "fullDecodePassed": true,
+  "frames": 16200,
+  "loudness": {
+    "integratedLUFS": -17.8,
+    "truePeakDBTP": -3.9
+  },
+  "sourceAudioUsed": false,
+  "sourceAudioStreams": 0,
+  "voiceSeconds": 372.68,
+  "visualSourceSeconds": 540,
+  "sourceCount": 2
+}

@@ -1,0 +1,172 @@
+{
+  "license": "NASA public-domain raw astronaut photo sequence footage; official NASA EOL conditions permit reproduction and distribution with source acknowledgment, no implied endorsement.",
+  "rightsURL": "https://eol.jsc.nasa.gov/FAQ/",
+  "nasaPolicyURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "credit": "Video courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
+  "sourceCatalog": "https://eol.jsc.nasa.gov/BeyondThePhotography/CrewEarthObservationsVideos/AutomaticallyGenerated/AutomaticallyGeneratedVideos.pl?year=latest",
+  "creditOnScreen": true,
+  "assets": [
+    {
+      "id": "s09",
+      "file": "ISS074-E-646929-656927-20260526-Both.mp4",
+      "category": "both",
+      "declaredFrames": 9999,
+      "url": "https://eol.jsc.nasa.gov/BeyondThePhotography/CrewEarthObservationsVideos/AutomaticallyGenerated/ISS074-E-646929-656927-20260526-Both.mp4",
+      "sha256": "3128271230ab60b40e1e9c866f0eb72b10244685a83c7bd2858e4c9a8b3ff876",
+      "sizeBytes": 150770874,
+      "durationSeconds": 399.96,
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 854,
+        "avg_frame_rate": "25/1",
+        "duration": "399.960000",
+        "nb_frames": "9999",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "audioStreams": 0,
+      "start": 20,
+      "seconds": 300
+    },
+    {
+      "id": "s10",
+      "file": "ISS074-E-656928-666827-20260530-Both.mp4",
+      "category": "both",
+      "declaredFrames": 9900,
+      "url": "https://eol.jsc.nasa.gov/BeyondThePhotography/CrewEarthObservationsVideos/AutomaticallyGenerated/ISS074-E-656928-666827-20260530-Both.mp4",
+      "sha256": "922e31ffa4c6df21f9f0dc327a3b36ea42873fa15ce78ea9837d784d2bed336b",
+      "sizeBytes": 117057523,
+      "durationSeconds": 396,
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 854,
+        "avg_frame_rate": "25/1",
+        "duration": "396.000000",
+        "nb_frames": "9900",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "audioStreams": 0,
+      "start": 40,
+      "seconds": 240
+    }
+  ],
+  "factSources": [
+    "https://eol.jsc.nasa.gov/Tools/orbitTutorial.htm",
+    "https://www.nasa.gov/reference/international-space-station/",
+    "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+    "https://eol.jsc.nasa.gov/FAQ/",
+    "https://science.nasa.gov/earth/earth-observatory/watching-the-world-go-by/"
+  ],
+  "audio": "Entirely original Turkish educational narrative; offline EMA single female synthetic voice, no music; all verified source files have no audio streams. NASA did not author or endorse the narration.",
+  "sequence": [
+    {
+      "name": "p1s01",
+      "title": "Yeryüzüne bakmanın bir başka yolu",
+      "narration": "Bazen yaşadığımız Dünya’yı yalnızca bulunduğumuz yerden tanırız. Oysa birkaç yüz kilometre yükseldiğimizde şehirler, dağlar, denizler ve atmosfer bambaşka bir ölçekte karşımıza çıkar. Yeryüzü Yörüngeden belgeselimizin ilk bölümünde, Uluslararası Uzay İstasyonu’nda çekilen gerçek fotoğrafların ardışık olarak birleştirildiği görüntüler eşliğinde bu bakış açısını keşfediyoruz. Ekrana gelen kayıtlar iki bin yirmi altı yılına ait. Kamera görüntüsünün akışı, fotoğrafların hızlandırılmış sunumundan oluşuyor; canlı yayın değil. Görüntülerin tarihini ve arşiv kaynağını ekranda göreceksiniz. Şimdi bir an için günlük hayatın hızından uzaklaşalım. Yeryüzünün renklerini ve dokularını, uzayın sessizliğinden izleyelim."
+    },
+    {
+      "name": "p1s02",
+      "title": "Yörüngede kalmak",
+      "narration": "Uluslararası Uzay İstasyonu, Dünya’nın çevresinde dönen bir araştırma laboratuvarı. Yaklaşık dört yüz kilometre yükseklikte bulunur; yörünge yüksekliği zaman zaman değişir. Yerçekimi burada ortadan kalkmış değildir. İstasyon, Dünya’nın çekimine doğru sürekli düşerken yatay hareketi sayesinde yüzeye ulaşmaz ve yörüngede kalır. Astronotlar da istasyonla birlikte serbest düşüş halindedir. Bu nedenle ağırlıksızmış gibi hareket ederler. Yeryüzüne bakan kameralar, bu sürekli hareket boyunca manzarayı peş peşe yakalayabilir. Bir coğrafi bölge birkaç dakika içinde görüş alanına girip çıkabilir. Görüntüleri izlerken gördüğümüz hareketin yalnızca Dünya’nın kendi eksenindeki dönüşü olmadığını, istasyonun çok daha hızlı ilerleyişini de yansıttığını hatırlayalım."
+    },
+    {
+      "name": "p1s03",
+      "title": "Bir günde on altı tur",
+      "narration": "İstasyon Dünya çevresindeki bir turunu yaklaşık doksan dakikada tamamlar. Bir Dünya gününde kabaca on altı kez yörüngesini dolaşır. Ancak her turda aynı yerin üzerine gelmez. Çünkü istasyon kendi yörüngesinde ilerlerken Dünya da kendi ekseni etrafında dönmeye devam eder. Bu iki hareket, yeryüzündeki izlerin birbirinden kaymasına neden olur. Farklı geçişlerde aynı coğrafyanın değişik aydınlatma koşulları altında görülmesi mümkündür. Bunun bilimsel açıdan değeri büyüktür. Araştırmacılar değişik gün ve saatlerde çekilen görüntüleri karşılaştırarak, tek bir görüntüde gözden kaçabilecek değişimleri inceleyebilirler. Bir yörünge kaydı bize hem hareketin güzelliğini hem de zamanın ölçülebilirliğini gösterir."
+    },
+    {
+      "name": "p1s04",
+      "title": "Yörüngenin eğimi",
+      "narration": "İstasyonun yörüngesi, Dünya’nın ekvator düzlemine yaklaşık elli iki derece eğimlidir. Bu, istasyonun doğrudan üzerinde geçtiği güzergâhın kuzey ve güney kutuplarına kadar uzanmadığı anlamına gelir. Bununla birlikte kameralar eğik açıyla bakabildiği için yeryüzünde daha geniş bir bölge görüş alanına girebilir. Fotoğraflarda görülen alanı hesaplamak için yalnızca istasyonun tam altındaki konumu bilmek yeterli değildir. Objektifin yönü, görüş açısı ve kayıt zamanı da önem taşır. Astronotların çektiği görüntüler bu nedenle ayrı ayrı tanımlanır ve arşivlenir. Bilimsel bir görüntünün öyküsü, yalnızca güzel bir kareyle değil, ona eşlik eden bilgilerle tamamlanır."
+    },
+    {
+      "name": "p1s05",
+      "title": "Pencereden bilim",
+      "narration": "Astronotların Dünya’yı fotoğraflaması yalnızca yolculuk anısı değildir. Uluslararası Uzay İstasyonu, yerdeki araştırmacıların izlemek istedikleri bazı doğal süreçleri gözlemlemek için farklı bir görüş noktası sağlar. Kameranın merceği ve bakış yönü değiştirilebilir. Bu esneklik, standart yörüngeye bağlı otomatik uydulardan farklı imkânlar sunar. Bir olayın gerçekleştiği sırada uygun bir geçiş yakalanırsa, geniş alanı ya da ayrıntılı bir bölgeyi kayıt altına almak mümkün olabilir. Elbette bulutluluk, ışık koşulları ve zamanlama her çekimi etkiler. Bu görüntülerin asıl değeri, diğer ölçümlerle birlikte kullanıldığında ortaya çıkar. Gözlem yapmak, ardından gözlemi sınamak bilimin temel adımlarındandır."
+    },
+    {
+      "name": "p1s06",
+      "title": "Fotoğraf ve zaman",
+      "narration": "İzlediğimiz görüntüler bir kamera tarafından art arda çekilen çok sayıda fotoğrafın video biçiminde bir araya getirilmesiyle oluşuyor. Bu teknik, uzun süren hareketi daha kısa bir süre içinde görmemizi sağlar. Örneğin yeryüzünün görüş alanından geçişi, gündüz ile gece arasındaki değişim ya da bulutların oluşturduğu geniş desenler daha anlaşılır hale gelir. Ancak hızlandırılmış görüntüdeki hareketi gerçek zamana çevirmek için fotoğrafların hangi aralıklarla çekildiğini bilmek gerekir. Ekrandaki hız üzerinden doğrudan bir rüzgâr veya aracın sürati hesaplanamaz. Bu ayrım bize bilimsel görselleştirmenin önemli bir kuralını hatırlatır: Görüntünün nasıl oluşturulduğunu bilmeden kesin bir ölçüm yapmış sayılmayız."
+    },
+    {
+      "name": "p1s07",
+      "title": "Işığın taşıdığı bilgi",
+      "narration": "Dünya’nın gündüz görüntülerinde gördüğümüz ışığın büyük bölümü Güneş’ten gelir. Işık yüzeye, suya, bitkilere ve bulutlara ulaştığında, bunların bir kısmı tarafından yansıtılır ve bir kısmı soğurulur. Kameraya gelen yansımalar renk ve parlaklık olarak kaydedilir. Deniz, bulut ve kara arasındaki farklar yalnızca maddenin türünden değil, kamera ile Güneş arasındaki geometriden de etkilenir. Bu nedenle bir görüntüyü yorumlarken ışığın geldiği yönü ve bakış açısını hesaba katmak gerekir. Bilimsel uydular farklı dalga boylarında ölçümler yaparak, insan gözünün sıradan bir fotoğrafta göremediği bazı özellikleri de araştırır. Güzel görüntünün arkasında fizik vardır."
+    },
+    {
+      "name": "p1s08",
+      "title": "Ölçek ve ayrıntı",
+      "narration": "Uzaktan bakmak her zaman daha az bilgi görmek anlamına gelmez. Bazen bir olgunun bütününü anlayabilmek için aradaki mesafeyi artırmak gerekir. Yerdeyken bir dağın yamacını, bir nehrin kıvrımını ya da bir bulut kümesini görürüz. Yörüngeden ise bu öğelerin çevrelerindeki diğer yapılarla ilişkisini anlamak kolaylaşabilir. Öte yandan her kameranın çözünürlük sınırı vardır. Yeryüzündeki çok küçük ayrıntılar bu geniş görüntülerde seçilemeyebilir. Araştırmacılar bu yüzden farklı çözünürlükteki verileri, yer ölçümleri ve haritalarla bir araya getirirler. Bir görüntünün ölçeğini bilmek, ondan hangi sonucu çıkarabileceğimizi doğru değerlendirmemizi sağlar. Dünya’yı bir bütünüyle görmek ile tek tek parçalarını incelemek birbirini tamamlar."
+    },
+    {
+      "name": "p1s09",
+      "title": "Bir sonraki bakış",
+      "narration": "Yeryüzünün uzaydan gözlemlenmesi, bilimin yanı sıra gündelik hayatla da yakından ilişkilidir. Hava tahmininden tarım alanlarına, su kaynaklarından yerleşimlerin gelişimine kadar pek çok konuda geniş ölçekli gözlemler kullanılır. Bunlar bir anda bütün sorulara cevap veren sihirli görüntüler değildir. Veriyi sınıflandırmak, farklı tarihlerle kıyaslamak ve yerde yapılan ölçümlerle doğrulamak gerekir. Ekrandaki gerçek arşiv kayıtları bize bu araştırma alanının başlangıç noktasını gösteriyor: yaşadığımız gezegene dikkatle bakmak. Belgeselimizin sonraki bölümünde atmosferi, bulutları ve suyun Dünya üzerindeki büyük yolculuğunu ele alacağız. Şimdi yeryüzünün sessiz akışına bir süre daha eşlik edelim."
+    }
+  ],
+  "voiceStats": [
+    {
+      "name": "p1s01",
+      "seconds": 41.57,
+      "tempo": 1,
+      "originalVoiceSha256": "e861f956e187ab36d07f227bdaad2c1059b5406e88ef64e1a5fe162f6dcf7f88"
+    },
+    {
+      "name": "p1s02",
+      "seconds": 44.01,
+      "tempo": 1,
+      "originalVoiceSha256": "7251352c3ab20faa955854c61164cc6dc5e627f210e54af4223d2f7a254f182e"
+    },
+    {
+      "name": "p1s03",
+      "seconds": 41.81,
+      "tempo": 1,
+      "originalVoiceSha256": "75d10a6fe9b923cf7c4408162689f678983ccaa039af85a6482063d303ab034f"
+    },
+    {
+      "name": "p1s04",
+      "seconds": 39.17,
+      "tempo": 1,
+      "originalVoiceSha256": "d9090017faf45c866b1620007ac8e4771efe564ceaa85913f411331cb375b798"
+    },
+    {
+      "name": "p1s05",
+      "seconds": 41.37,
+      "tempo": 1,
+      "originalVoiceSha256": "065b12a98f49032670e57d71f490b8e84e2ba74457594bea03b1ad9a186a241c"
+    },
+    {
+      "name": "p1s06",
+      "seconds": 41.25,
+      "tempo": 1,
+      "originalVoiceSha256": "d052e38a06671c84541e98417bdb806da3b37a38a7b98ec77e55dcc113d3f818"
+    },
+    {
+      "name": "p1s07",
+      "seconds": 39.18,
+      "tempo": 1,
+      "originalVoiceSha256": "ef143b1792093db44c4fb1ffa60603371091e2f27090d5257240a1b400229e05"
+    },
+    {
+      "name": "p1s08",
+      "seconds": 43.02,
+      "tempo": 1,
+      "originalVoiceSha256": "6c4816d6e5c9cc81d477c6c66af4fe27804ba4cb6338ad60da183c8d2599297c"
+    },
+    {
+      "name": "p1s09",
+      "seconds": 41.3,
+      "tempo": 1,
+      "originalVoiceSha256": "995f9ca3b7f123f7b7f12b5177ca93e1b4fd8bd1182ad437a3dd8598ac10ee8b"
+    }
+  ],
+  "visualTreatment": "Exact unaltered real photographic time-lapse intervals, original playback speed, proportional fit preserving entire original frame, same-source blurred side fill, source-only credit strip; no loops, no AI-generated visuals and no inferred exact location."
+}
