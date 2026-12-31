@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2026-12-31T16:47:44Z",
+  "updatedAt": "2026-12-31T17:27:04.481Z",
   "days": [
     {
       "date": "2026-12-30",
@@ -216,6 +216,12 @@
             "df8af56a4ae9b5d1a557cdf53312014206f078b6751fd0bd9cc9b9beb1a765f0",
             "c9cb5cea5bd274685e1e0ffd5b9e4a6fe6f05746b46296a7cccf8eb4e0ad0c02",
             "58744a3a2e21344f7c29348dce5d9817d8695692dc81692447cfc9805d84474f"
+          ]
+        },
+        "tactics": {
+          "programId": "2027-01-01-tactics",
+          "items": [
+            "3ea18aa3d0dc310be0f5c069d3e9266874daf5b73280126422fe0b3cd9f98da0"
           ]
         }
       }

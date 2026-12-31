@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T17:23:15.729Z",
+  "updatedAt": "2026-12-31T17:27:04.481Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2831,6 +2831,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "Yalnızca özel gece arası/otomatik kesin saat eklentisi için; normal yayın planına atanmadı, erken otomatik oynatma yok. 10→1 doğal Türkçe sayım ve 7sn kutlama, 17sn 720p30 AAC; bağımsız raw SHA ve tam decode geçti.",
       "publishedAt": "2026-12-31T17:23:15.729Z"
+    },
+    {
+      "id": "3ea18aa3d0dc310be0f5c069d3e9266874daf5b73280126422fe0b3cd9f98da0",
+      "sha256": "3ea18aa3d0dc310be0f5c069d3e9266874daf5b73280126422fe0b3cd9f98da0",
+      "title": "Taktik Tahtası 1/6 · Pas öncesi tarama ve ilk dokunuş",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 598,
+      "bytes": 19887018,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/aa657eec178922623f97b309bc3c622a80b0edb7/staging/taktik-derinlik-20270101/part-1/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/aa657eec178922623f97b309bc3c622a80b0edb7/staging/taktik-derinlik-20270101/part-1/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "597.500 s; original Turkish narrated tactical diagrams and CC0 real training archive photo. Full independent raw decode and SHA. No music.",
+      "publishedAt": "2026-12-31T17:27:04.481Z"
     }
   ],
   "retiredIds": [
