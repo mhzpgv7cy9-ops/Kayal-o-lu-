@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T12:24:40Z",
+  "updatedAt": "2026-12-31T13:01:58Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2126,6 +2126,36 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "16.00 Ara Haber için kullanıcı talebiyle özel açılış; gerçek taziye fotoğrafları ve Kayalıoğluspor–Sazobaspor maç görüntüleri.",
       "publishedAt": "2026-12-31T12:24:40Z"
+    },
+    {
+      "id": "9653582c7055c1eeeb5736a23cd6233433cce67cd15de7c6f55d6cfc1a8ec943",
+      "sha256": "9653582c7055c1eeeb5736a23cd6233433cce67cd15de7c6f55d6cfc1a8ec943",
+      "title": "Amatör Kulübün Okulu | 1. Bölüm: Antrenmanı öğrenmeye dönüştürmek",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 573,
+      "bytes": 26758757,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f9b78dcd481f8cc0c60df38880cac95dcb640eda/staging/club-school-20261231/part-1/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f9b78dcd481f8cc0c60df38880cac95dcb640eda/staging/club-school-20261231/part-1/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "19 özgün sunucu konuşması, gerçek CC/CC0 arşiv fotoğrafları, -16.8 LUFS.",
+      "publishedAt": "2026-12-31T13:01:58Z"
+    },
+    {
+      "id": "7d20dd43408bb2dd4516bf51aa97ce7831ee842c3311b37e1800434d79043d99",
+      "sha256": "7d20dd43408bb2dd4516bf51aa97ce7831ee842c3311b37e1800434d79043d99",
+      "title": "Gece Sineması | Mary Dugan sonrası sinema değerlendirmesi ve yıl sonu",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 376,
+      "bytes": 16859916,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/59ba5dcf76ab688a939ee8653ed8612057d2bb53/staging/mary-dugan-review-levelled-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/59ba5dcf76ab688a939ee8653ed8612057d2bb53/staging/mary-dugan-review-levelled-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Münevver Şimşek V4, 851 özgün kelime, gerçek CC/CC0 dönem sineması fotoğrafları, film ses ve stilleri kullanılmadı, -18.3 LUFS.",
+      "publishedAt": "2026-12-31T13:01:58Z"
     }
   ],
   "retiredIds": [
