@@ -38,7 +38,7 @@ def voice(path):
 def clip(still,frames,out,idx):
  z="1+0.03*on/"+str(max(frames-1,1)) if idx%2==0 else "1.03-0.03*on/"+str(max(frames-1,1))
  vf=f"zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1280x720:fps=30,setsar=1"
- run(['ffmpeg','-v','error','-nostdin','-y','-loop','1','-framerate','30','-i',str(still),'-vf',vf,'-frames:v',str(frames),'-an','-c:v','libx264','-threads',str(threads),'-profile:v','high','-preset','veryfast','-crf','24','-maxrate','370k','-bufsize','740k','-pix_fmt','yuv420p','-g','60','-keyint_min','60','-sc_threshold','0','-video_track_timescale','90000',str(out)])
+ run(['ffmpeg','-v','error','-nostdin','-y','-loop','1','-framerate','30','-i',str(still),'-vf',vf,'-frames:v',str(frames),'-an','-c:v','libx264','-threads',str(threads),'-profile:v','high','-preset','veryfast','-crf','18','-maxrate','1500k','-bufsize','3000k','-pix_fmt','yuv420p','-g','60','-keyint_min','60','-sc_threshold','0','-video_track_timescale','90000',str(out)])
 def render():
  seen=collections.Counter();manifest=[];queue=[];last=None;detail=False
  with wave.open('narration.wav','wb') as sound:
@@ -62,8 +62,10 @@ def render():
   end.save('stills/credit.jpg',quality=91);n=180;out=pathlib.Path('clips/credit.mp4');clip('stills/credit.jpg',n,out,0);queue.append(out);sound.writeframes(np.zeros(n*SAMPLE_PER_FRAME,np.int16).tobytes())
   manifest.append({'shot':len(script)+1,'chapter':'closing-credit','frames':n,'seconds':6})
  pathlib.Path('shot-manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
- pathlib.Path('concat.txt').write_text(''.join("file '"+str(x)+"'\n" for x in queue))
- run(['ffmpeg','-v','error','-nostdin','-y','-f','concat','-safe','0','-i','concat.txt','-c','copy','video-only.mp4'])
+ pathlib.Path('concat.txt').write_text(''.join("file '"+str(x)+"'\nduration "+str(m['frames']/FPS)+"\n" for x,m in zip(queue,manifest)))
+ # Reset the concat clock by decoded frame number. A constant-rate final encode avoids rounded MP4 container durations accumulating between shots.
+ count=sum(m['frames'] for m in manifest)
+ run(['ffmpeg','-v','error','-nostdin','-y','-f','concat','-safe','0','-i','concat.txt','-vf','setpts=N/(30*TB)','-r','30','-fps_mode','cfr','-frames:v',str(count),'-an','-c:v','libx264','-threads',str(threads),'-profile:v','high','-preset','veryfast','-crf','24','-maxrate','370k','-bufsize','740k','-pix_fmt','yuv420p','-g','60','-keyint_min','60','-sc_threshold','0','-video_track_timescale','90000','video-only.mp4'])
  run(['ffmpeg','-v','error','-nostdin','-y','-i','video-only.mp4','-i','narration.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-16:LRA=11:TP=-1.2,aresample=48000','-c:a','aac','-b:a','128k','-ar','48000','-ac','2','-movflags','+faststart','programme.mp4'])
  thumbs=Image.new('RGB',(1280,((len(manifest)+7)//8)*95),(18,20,22));d=ImageDraw.Draw(thumbs)
  for i,m in enumerate(manifest):
