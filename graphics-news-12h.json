@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T15:06:43Z",
+  "checkedAt": "2026-12-31T15:08:46Z",
   "headlines": [
     {
       "source": "Karabulutspor / Akhisar Haber / beIN SPORTS",
@@ -11,12 +11,12 @@
       "body": "Denizli Acıpayam’daki trafik kazasında Muhammet Enes Akgün ve Ramazan Akadar hayatlarını kaybetti. Akgün geçen sezon Kayalıoğluspor formasını giymişti. Ailelerine ve spor camiamıza başsağlığı diliyoruz."
     },
     {
-      "source": "ESPN • maç içi skor",
+      "source": "ESPN • kesin maç sonucu",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231",
-      "publishedAt": "2026-12-31T18:05:00+03:00",
-      "category": "SUUDİ • MAÇ İÇİ",
-      "title": "Al Ettifaq 2-1 Al Fayha (90+6. dakika)",
-      "body": "18.05 TSİ kontrolünde maç devam ediyordu. Jordan Larsson 3., Moussa Dembélé 56.; Al Fayha'dan Fashion Sakala 90+1. dakikada gol attı."
+      "publishedAt": "2026-12-31T18:08:06+03:00",
+      "category": "SUUDİ • MAÇ SONU",
+      "title": "Al Ettifaq 2-1 Al Fayha (MAÇ SONU)",
+      "body": "Al Ettifaq, Jordan Larsson (3′) ve Moussa Dembélé'nin (56′) golleriyle kazandı. Al Fayha'nın golü Fashion Sakala'dan 90+1'de geldi."
     },
     {
       "source": "Skispringen • yarış canlı anlatımı",
