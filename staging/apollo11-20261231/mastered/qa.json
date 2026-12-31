@@ -1,0 +1,115 @@
+{
+  "totalSeconds": 1708.5333329999999,
+  "inputCommit": "6d901f3e5eb571da8b8bcde1b39767997cc64f49",
+  "masteredOnlyAudio": true,
+  "parts": [
+    {
+      "part": 1,
+      "name": "apollo11-part1",
+      "title": "Apollo 11 | Ay'a Yolculuk — Hazırlık ve Kalkış",
+      "file": "apollo11-part1.mp4",
+      "durationSeconds": 657.533333,
+      "sizeBytes": 63454022,
+      "sha256": "5615541035bbad390b59ca6ad5ae048d71e28a8a1a699af5daf7c02d3ade4d1a",
+      "format": "H264 1280x720 30fps AAC 48k stereo",
+      "fullDecodePassed": true,
+      "audioLevels": {
+        "mean_volume": -19.7,
+        "max_volume": -2.3
+      },
+      "frames": 19726,
+      "archivalClips": 13,
+      "originalNarrationSeconds": 634.01,
+      "sourceAudioUsed": false,
+      "videoPackets": 19726,
+      "videoPacketSha256": "ff10faa25f51338d2952f54303f921e8638bf67da7dc886b1f94e966974f01d5",
+      "inputSha256": "423d57e91f4c471bc961a3b75fa1892afe583b0d53a26284c764dfc1d83bdbb7",
+      "videoStreamCopyIdentical": true,
+      "audioDurationSeconds": 657.533,
+      "videoDurationSeconds": 657.533333,
+      "loudness": {
+        "integratedLUFS": -16.0,
+        "loudnessRangeLU": 2.6,
+        "truePeakDBTP": -1.9
+      },
+      "audioRemaster": {
+        "gainDB": 2.8,
+        "oversampleHz": 192000,
+        "limiterLinear": 0.68,
+        "aacKbps": 128
+      }
+    },
+    {
+      "part": 2,
+      "name": "apollo11-part2",
+      "title": "Apollo 11 | Ay'a Yolculuk — Ay Yüzeyi",
+      "file": "apollo11-part2.mp4",
+      "durationSeconds": 644.5,
+      "sizeBytes": 45965782,
+      "sha256": "49b28242577943275f6fe9811a45c3614fef93339c6f60ee2012cd596cf69758",
+      "format": "H264 1280x720 30fps AAC 48k stereo",
+      "fullDecodePassed": true,
+      "audioLevels": {
+        "mean_volume": -19.7,
+        "max_volume": -2.6
+      },
+      "frames": 19335,
+      "archivalClips": 13,
+      "originalNarrationSeconds": 620.88,
+      "sourceAudioUsed": false,
+      "videoPackets": 19335,
+      "videoPacketSha256": "ac91359dcfe26afda078088b03650eb4c6656e976543898ad1ff95653de86ae1",
+      "inputSha256": "25810a0ccbfe5664e3f9bde3def2dc8bd3435ad18a9c99d8fdf39a10f5176a28",
+      "videoStreamCopyIdentical": true,
+      "audioDurationSeconds": 644.5,
+      "videoDurationSeconds": 644.5,
+      "loudness": {
+        "integratedLUFS": -16.0,
+        "loudnessRangeLU": 2.6,
+        "truePeakDBTP": -2.1
+      },
+      "audioRemaster": {
+        "gainDB": 2.7,
+        "oversampleHz": 192000,
+        "limiterLinear": 0.68,
+        "aacKbps": 128
+      }
+    },
+    {
+      "part": 3,
+      "name": "apollo11-part3",
+      "title": "Apollo 11 | Ay'a Yolculuk — Dünya'ya Dönüş",
+      "file": "apollo11-part3.mp4",
+      "durationSeconds": 406.5,
+      "sizeBytes": 38586229,
+      "sha256": "e5da38c64b96eba93fc01da90fc3f7c63f3957dfd339157e42009e6c9a2b86fd",
+      "format": "H264 1280x720 30fps AAC 48k stereo",
+      "fullDecodePassed": true,
+      "audioLevels": {
+        "mean_volume": -19.7,
+        "max_volume": -2.5
+      },
+      "frames": 12195,
+      "archivalClips": 9,
+      "originalNarrationSeconds": 390.2,
+      "sourceAudioUsed": false,
+      "videoPackets": 12195,
+      "videoPacketSha256": "edfdfd9c4017bff9f77e8cd0f4b370dade617c54a9a03dd7aa7dd127ea0fe13e",
+      "inputSha256": "1bec43e35c7568eb9ef2f850de7b826ff9497cddf84a31ff0ea8a94baa9b6087",
+      "videoStreamCopyIdentical": true,
+      "audioDurationSeconds": 406.5,
+      "videoDurationSeconds": 406.5,
+      "loudness": {
+        "integratedLUFS": -16.0,
+        "loudnessRangeLU": 2.5,
+        "truePeakDBTP": -2.1
+      },
+      "audioRemaster": {
+        "gainDB": 2.6,
+        "oversampleHz": 192000,
+        "limiterLinear": 0.68,
+        "aacKbps": 128
+      }
+    }
+  ]
+}
