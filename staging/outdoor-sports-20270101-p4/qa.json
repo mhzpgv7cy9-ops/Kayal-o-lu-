@@ -1,0 +1,21 @@
+{
+  "title": "Doğada Spor | Akıntının Ritmi: Rafting",
+  "part": 4,
+  "file": "dogada-spor-p4.mp4",
+  "durationSeconds": 600.0,
+  "sizeBytes": 55806884,
+  "sha256": "8a1cf20ef847a3171bbbc3c4cac15117980ed15f51892827cfba2d5bfe178a9b",
+  "format": "H264 1280x720 30fps AAC48k stereo",
+  "fullDecodePassed": true,
+  "frames": 18000,
+  "loudness": {
+    "integratedLUFS": -17.8,
+    "truePeakDBTP": -4.0
+  },
+  "sourceAudioUsed": false,
+  "sourceAudioRetained": false,
+  "voiceSeconds": 411.61,
+  "visualSourceSeconds": 594,
+  "creditSeconds": 6,
+  "sourceCount": 11
+}
