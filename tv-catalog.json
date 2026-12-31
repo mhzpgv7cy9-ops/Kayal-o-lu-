@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T14:45:13Z",
+  "updatedAt": "2026-12-31T14:47:29Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2606,6 +2606,21 @@
       "creator": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center / Kayalıoğluspor TV",
       "notes": "2026 gerçek NASA raw yörünge fotoğraf dizileri, sessiz kaynak (0 audio stream), özgün Türkçe seslendirme, kaynak atıf; bağımsız SHA, tam decode ve görsel QA.",
       "publishedAt": "2026-12-31T14:45:13Z"
+    },
+    {
+      "id": "2a4438e7e33b33c2530cd066d178cda250ea29f97e08a48441239146b1e8e1da",
+      "sha256": "2a4438e7e33b33c2530cd066d178cda250ea29f97e08a48441239146b1e8e1da",
+      "title": "Yeryüzü Yörüngeden | Karalar ve sular • 3/5",
+      "type": "documentary",
+      "date": "2027-01-01",
+      "durationSeconds": 540,
+      "bytes": 53474144,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/0b5f134b6b214516faa8e1d85819a645d93927cf/staging/earth-orbit-20261231-p3-photoedition/yeryuzu-yorungeden-p3-yeryuzu-fotograflari.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/0b5f134b6b214516faa8e1d85819a645d93927cf/staging/earth-orbit-20261231-p3-photoedition/rights.json",
+      "license": "Public Domain",
+      "creator": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center / Kayalıoğluspor TV",
+      "notes": "540s, 420s gerçek yörünge çekimi + 120s beş özgün NASA arşiv fotoğrafı (İzmir dahil); aynı özgün Türkçe anlatım, bağımsız SHA/tam decode, onaylı kaynak atıfları. Müzik yok.",
+      "publishedAt": "2026-12-31T14:47:29Z"
     }
   ],
   "retiredIds": [
@@ -2648,7 +2663,8 @@
     "d8eec577fabf133d61e6802b1de5adc6e60f5f007af3dc8aa115b5de5c3c3625",
     "25b6af272d4af2766a77aee277f070bef9d4dfab904d944deca2fe76a7a46b09",
     "aa5bac28c4147d2b1d86105e3de16f19ea8569802b793a1b9500dc2cd393f774",
-    "d5b1e43e13a30f3db5c7cfb49ee8c0a4327ce6f58dcef3dccd20120c0e52b256"
+    "d5b1e43e13a30f3db5c7cfb49ee8c0a4327ce6f58dcef3dccd20120c0e52b256",
+    "201643a198b1d0c5807dbe055fd6efed58641d69d956be8df99b36614c32948e"
   ],
   "hiddenArchiveIds": [
     "608429586d95a4244f9d0eb2b10a9b1ebffbfdf460ea5083af411155f46e3635",
