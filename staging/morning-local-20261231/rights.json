@@ -1,0 +1,50 @@
+{
+  "programme": "Günaydın Özmacırlar | Kayalıoğluspor yıl sonu dosyası",
+  "date": "2026-12-31",
+  "intendedSlot": "08.00–10.00 TSİ",
+  "status": "Planlanan arşiv değerlendirmesi — yeni sonuç ilanı değil",
+  "originalScript": "16 özgün karşılıklı konuşma; kesin maç skorları, tarihli tablo, kullanıcı tarafından sağlanan teknik direktör değerlendirmesinin özeti. Derbi sözcüğü kullanılmaz.",
+  "rights": "Özgün yerel anlatım ve bilgi grafikleri; önceden kaydedilmiş kulüp arşivindeki kullanıcı tarafından sağlanan takım fotoğrafı. Üçüncü taraf maç yayınları veya SomadaSpor filigranlı fotoğrafları kullanılmadı. Müzik kullanılmadı.",
+  "voice": "EMA Lightning Apache-2.0 model; Selin/Ozan iki kurgusal sunucu, aynı onaylı modelin ayrı tını efektleri, gerçek kişi değildir.",
+  "sources": [
+    "https://manisaaskf.com.tr/puan-durumlari?group=28&league=4&season=1",
+    "https://amatorskor.com.tr/takim/manisa-kayalioglu",
+    "https://www.akhisardahaber.com/spor/derbide-kayalioglu-karabulutu-farkli-yendi-lige-renk-geldi/520",
+    "https://www.akhisardahaber.com/spor/kayalioglu-lideri-deplasmanda-yendi-akhisari-zirveye-tasidi/571",
+    "https://www.akhisardahaber.com/spor/akhisar-1922-spor-kayalioglusporu-deplasmanda-hezimete-ugratti-4-0/602",
+    "https://www.akhisardahaber.com/spor/derbide-karakulutsporu-yenen-akhisar-1922-liderligi-sevdi/664",
+    "https://somadaspor.com/turgutalp-genclikspor-kayaliogluspora-1-0-maglup-oldu-158204.html",
+    "https://www.akhisardahaber.com/spor/kayaliogluspor-golmarmaraspora-fark-yapti/760",
+    "https://amatorskor.com.tr/takim/manisa-kayalioglu",
+    "Kulübün 19 Aralık sonrası teknik direktör Deniz Kerem Kaçar röportaj metni (kullanıcı tarafından sağlandı)."
+  ],
+  "media": {
+    "team": {
+      "path": "media/team.webp",
+      "label": "Kayalıoğluspor kulüp arşivi",
+      "author": "Kulüp",
+      "license": "Kulüp tarafından sağlandı",
+      "note": "Arşiv takım fotoğrafı; bu maçın anlık görüntüsü değildir.",
+      "source": "public/media/takim-siyah.webp; ks-tv-program-sources.txt — ks-tv-karabulut.mp4",
+      "sha256": "27ae53ef85772c0d98574c30f18dd67c9c9c28bc1608d925e2928ac0f92851f9"
+    },
+    "gol-card": {
+      "path": "media/gol-card.webp",
+      "label": "19 Aralık 2026 • Kayalıoğlu Stadı",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün skor grafiği",
+      "note": "Arşiv sonuç grafiği, maç videosu değildir.",
+      "source": "public/media/golmarmara-ozet.webp; original club programme asset",
+      "sha256": "3b2d9583dadb9ecc34898d4aa4240b135282ee76b224e0f9ce10815ea0d9f166"
+    },
+    "standings": {
+      "path": "media/standings.jpg",
+      "label": "Resmî puan tablosu • 27 Aralık 2026",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Manisa ASKF verilerinden hazırlanmış tarihli puan tablosu.",
+      "source": "https://manisaaskf.com.tr/puan-durumlari?group=28&league=4&season=1",
+      "sha256": "33847b5954b554547b65f9e7ac03b59ca27326bdc41d23dc16752680949178b3"
+    }
+  }
+}

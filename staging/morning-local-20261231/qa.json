@@ -1,0 +1,15 @@
+{
+  "id": "morning-local-20261231",
+  "title": "Günaydın Özmacırlar | Kayalıoğluspor yıl sonu dosyası",
+  "actualDuration": 404.754362,
+  "durationSeconds": 404.754,
+  "frames": 12142,
+  "bytes": 24563397,
+  "sha256": "2212d5ae75ecc7a8791e5e1010ecc70a3eb74888af9f502df1162f16469a784a",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "levels": {
+    "mean_volume": -22.0,
+    "max_volume": -4.7
+  }
+}
