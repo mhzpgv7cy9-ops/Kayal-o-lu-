@@ -1,0 +1,194 @@
+{
+  "headlines": [
+    {
+      "name": "01-f",
+      "display": "Yeni yıl • Akhisar ve 1. Amatör",
+      "narration": "İyi akşamlar, Kayalıoğluspor TV'de Lig Masası'na hoş geldiniz. Ben Derya Akın. Yılın son akşamında Kerem Yalçın'la birlikte, hafta boyunca en çok konuşacağımız futbol konularını masaya yatırıyoruz. Bu haftaki temamız Manisa ve Türkiye. Önce mahallemizden, Akhisar grubundan başlayıp Manisa'nın diğer birinci amatör gruplarını tek tek konuşacağız. Ardından Süper Amatör, Profesyonelliğe Geçiş Ligi, Türkiye ligleri ve yeni yıl kupaları var."
+    },
+    {
+      "name": "02-m",
+      "display": "Lig Masası • 31 Aralık–6 Ocak",
+      "narration": "İyi akşamlar Derya. Futbol sohbeti yapmanın en güzel tarafı, yalnızca büyük takımları değil mahallemizde oynayan kulüpleri de aynı ciddiyetle ele alabilmek. Bu akşam elimizde resmi puan tabloları, tamamlanan maçların sonuçları ve üç Ocak hafta sonunun yeni bülteni var. Henüz oynanmayan bir karşılaşmaya skor vermeyeceğiz ama puanlar ve fikstür üzerinden önümüzdeki yarışın neye benzediğini tartışacağız.",
+      "media": "akhisarcity"
+    },
+    {
+      "name": "03-f",
+      "display": "Akhisar grubu • 7 takım",
+      "narration": "Akhisar grubunun tablosunu ekrana getirelim. Akhisar bin dokuz yüz yirmi iki, sekiz maçta yirmi iki puanla lider. Karakurt Gençlik dokuz maçta on dokuz puanla ikinci. Kayalıoğluspor sekiz maçta on sekiz puanla üçüncü. Karabulut on iki, Kırkağaç Altay yedi, Turgutalp altı ve Gölmarmara dört puanda. Tablodaki maç sayılarının farklı olması, puan farkına bakarken çok önemli.",
+      "media": "akhisar"
+    },
+    {
+      "name": "04-m",
+      "display": "Akhisar • Lider ile 4 puan fark",
+      "narration": "Tam da öyle. Bir maç fazlası olan ikincinin puanı on dokuz. Aynı sayıda maç oynayan Akhisar bin dokuz yüz yirmi iki ve Kayalıoğlu arasında dört puan var. Lider yedi galibiyet ve bir beraberlik alırken Kayalıoğlu altı galibiyet ve iki mağlubiyet aldı. Sekiz maçta yirmi dört olası puanın lider yirmi ikisini, Kayalıoğlu on sekizini topladı. Bu iki performansın güçlü taraflarını ayrı konuşmak gerekiyor.",
+      "media": "akhisar"
+    },
+    {
+      "name": "05-f",
+      "display": "Kayalıoğlu • 6 galibiyet, 2 mağlubiyet",
+      "narration": "Kayalıoğlu sekiz maçının altısını kazanmış. Bu, dört maçtan üçünü kazanmasına karşılık geliyor. On sekiz gol atıp on gol yemiş, averajı artı sekiz. Karakurt dokuz maçta yirmi üç golle daha yüksek bir toplamda ama bir maç fazla oynamış. Peki Kerem, sadece gol sayısını değil maç başına üretimi karşılaştırdığımızda bize ne anlatıyor?",
+      "media": "kayali"
+    },
+    {
+      "name": "06-m",
+      "display": "Kayalıoğlu • Gol ortalaması",
+      "narration": "Kayalıoğlu için maç başına ikiden biraz fazla gol, yenilen gol ise birin biraz üzerinde. Karakurt dokuz maçta yirmi üç gol atarak maç başına iki buçuğun üzerine çıkıyor. Akhisar bin dokuz yüz yirmi iki ise sekiz maçta yedi gol yemiş, maç başına birin altında. Puan farkını açıklayabilecek önemli unsurlardan biri, savunma istikrarı ile gol üretiminin dengeli olması.",
+      "media": "kayali"
+    },
+    {
+      "name": "07-f",
+      "display": "Gölmarmara karşılaşması • 4–0",
+      "narration": "On dokuz Aralık'ta Gölmarmara'yı dört sıfır yenen Kayalıoğlu, sezonun ilk karşılaşmasında aynı rakibine üç bir kaybetmişti. İki karşılaşma arasındaki sonuç farkı dikkate değer. Bir maçta rakibe üç gol veren takım, ikinci karşılaşmada gol yemeden dört kez skor üretti. Bu bize yeni yılın eşleşmelerinde eski maç sonucundan tek başına kesin hüküm çıkaramayacağımızı da gösteriyor.",
+      "media": "golmarmara"
+    },
+    {
+      "name": "08-m",
+      "display": "Rövanşta oyunun şartları",
+      "narration": "Aynen. Rakip aynı olsa da saha, oyuncu formu, hazırlık ve oyunun içinde karşılaşılan durumlar değişebiliyor. Bir teknik ekip ilk maçta sorun yaşadığı bölgeleri inceleyip ikinci maç için bazı önlemler alabilir. Elde yalnızca iki sonucun bulunduğu durumda belirli taktik değişikliğini olmuş gibi anlatmayalım. Ama Kayalıoğlu'nun ikinci karşılaşmada daha net bir sonuç aldığını, gol dağılımının ve savunma sonucunun iyileştiğini rahatlıkla söyleyebiliriz.",
+      "media": "golmarmara"
+    },
+    {
+      "name": "09-f",
+      "display": "Turgutalp deplasmanı • 0–1",
+      "narration": "On üç Aralık'ta Soma Atatürk Stadı'nda oynanan Turgutalp karşılaşması da farklı bir maç hikâyesi. İlk yarı sıfır sıfır tamamlandı. Yetmiş beşinci dakikada Fırat Aydan'ın golü Kayalıoğlu'na deplasmanda bir sıfırlık galibiyeti getirdi. Dört sıfırlık skorla bir sıfırlık skor, puan tablosuna aynı üç puanı ekliyor. Ancak oyunu sürdürme ve sonuç alma açısından farklı deneyimler.",
+      "media": "turgutalp"
+    },
+    {
+      "name": "10-m",
+      "display": "Bir gol farkla kazanmak",
+      "narration": "Bu tür maçları izlemek taraftar için bazen daha yorucu oluyor Derya. Son bölümde her duran top, her top kaybı önemli. Bir sıfır öne geçince takımın sadece geri çekilmesi şart değil. Topu tutarak rakibin atak sayısını azaltmak da bir savunma yöntemi. Rakibin oyuncuları öne çıktığında boşalan bölgelerle doğru anda hücum edilebilir. Bunlar bir gol üstünlüğüyle oynarken teknik ekiplerin değerlendirebileceği genel oyun seçenekleri.",
+      "media": "taktik1"
+    },
+    {
+      "name": "11-f",
+      "display": "26 Aralık • 10. hafta",
+      "narration": "Geçtiğimiz hafta sonu Kayalıoğlu bay geçti. Resmi fikstürde yirmi altı Aralık Cumartesi günü Kırkağaç Altay karşısında Akhisar bin dokuz yüz yirmi iki hükmen üç sıfır kazandı. Gölmarmara ile Karabulut karşılaşması dört beş tamamlandı. Soma'da Turgutalp Gençlik'in rakibi Karakurt Gençlik oldu; Karakurt dört bir kazandı. Bu üç sonucun ardından lider ve ikinci sıra yerlerini korudu.",
+      "media": "week10"
+    },
+    {
+      "name": "12-m",
+      "display": "Karabulut • Gol üretimi",
+      "narration": "Karabulut'un dört beşlik Gölmarmara galibiyeti, yeni yıl derbisi öncesinde ilgi çekiyor. Dokuz maçta yirmi bir gol atmış, on dokuz gol yemiş bir takım var. Kayalıoğlu'nun hücum üretimi biraz daha düşük toplamda görünüyor ama bir maç eksiği var. Yenilen gol farkı ise dokuz. Karabulut'un gol atabildiği, fakat rakiplerine de gol fırsatı verdiği bir sonuç profili söz konusu.",
+      "media": "derby"
+    },
+    {
+      "name": "13-f",
+      "display": "15 Kasım • İlk karşılaşma",
+      "narration": "Bu iki takım on beş Kasım'da Kayalıoğlu'nda karşı karşıya gelmişti. Ev sahibi Kayalıoğlu üç sıfır kazandı. Golleri İsmail Çiftçi, Koray Uslu ve Emre Aydoğan attı. Birinci karşılaşmanın sonucunu yeni yıl rövanşına hazırlık bakımından değerli buluyorum. Fakat eski skor, ikinci maçın otomatik olarak aynı şekilde biteceği anlamına gelmiyor. İki takımın da sahaya çıkacağı şartlar yeni.",
+      "media": "firstderby"
+    },
+    {
+      "name": "14-m",
+      "display": "10 Ocak • Planlanan derbi",
+      "narration": "Genel sezon fikstüründe Karabulut ile Kayalıoğlu'nun rövanşı on Ocak Pazar günü Kovalık'ta saat on üçte yer alıyor. Bugün yayımlanan, iki ile altı Ocak arasındaki kesin haftalık bültenin içinde bu karşılaşma bulunmuyor. Dolayısıyla bu tarih genel fikstürdeki ön bilgi olarak kalıyor. Maça gidecek taraftarlar sonraki resmi bülteni takip etmeli. Kayalıoğlu bu haftaki yetişkin maç programında görünmüyor.",
+      "media": "planned"
+    },
+    {
+      "name": "15-f",
+      "display": "Derbi • Orta saha dengesi",
+      "narration": "Bir taraftar olarak sahaya nasıl bakmamız gerektiğini konuşalım. Ben Kayalıoğlu açısından öncelikle Karabulut'un top kazandıktan sonra hangi oyuncularla ileri çıktığını izlemek isterim. Takımın pas seçeneklerinin merkezde çoğalması, rakip savunmanın kararını zorlaştırabilir. Bir orta saha oyuncusu savunmanın önüne yaklaşıp pas alınca, diğerinin ileri hareketi yeni boşluk oluşturur. Bu tür hareketler, özellikle derbilerde pozisyon hazırlamanın yollarından biri.",
+      "media": "taktik1"
+    },
+    {
+      "name": "16-m",
+      "display": "Derbi • Top kaybı sonrası",
+      "narration": "Benim izleyeceğim ilk konu ise top kaybından sonraki düzen olur. Hücuma çok oyuncu çıkınca topun kaybedilmesi halinde geride kalan alanlar önemli. Kayalıoğlu'nun özellikle merkezdeki pas bağlantısını koruması, kanatlarda beklerin ne zaman ileri gideceğinin planlanması gibi unsurlar taktik hazırlık açısından değerli. Rakibe yakın markaj yaparken arkadaki alanı da savunmak gerekir. Bu değerlendirme, iki takımın gelecekteki maçına yönelik bir oyun okuma çerçevesi.",
+      "media": "taktik2"
+    },
+    {
+      "name": "17-f",
+      "display": "Fikstür ve puan hesabı",
+      "narration": "Kayalıoğlu'nun puan tablosundaki on sekiz puanı, Karakurt'un bir gerisinde. Takım bir karşılaşmada üç puan kazanırsa hanesi yirmi bire çıkar. Ancak diğer takımların puanları da kendi maçlarına göre değişeceğinden, yalnızca bu hesapla bir sonraki sıra ilan edilemez. Aynı şekilde liderin dört puan önde olması, zirve yarışındaki her maçın önemini artırıyor. Bir haftanın tablosuyla sezonun son tablosunu birbirine karıştırmamak gerekiyor.",
+      "media": "akhisar"
+    },
+    {
+      "name": "18-m",
+      "display": "Merkez A • Hacırahmanlı 25 puan",
+      "narration": "Şimdi Manisa'nın Merkez A grubuna geçiyoruz. Bi Eksper Hacırahmanlı on maçta yirmi beş puanla lider. Laleli Spor yirmi bir, Mütevelli on dokuz, Donatım on beş puanda. Selimşahlar on dört, Barbaros on üç, Karaağaçlı Teknik on ve Anadolu kırk beş sıfır puanda. Hacırahmanlı'nın gol toplamı kırk iki, yediği gol on. Averaj farkı artı otuz iki.",
+      "media": "merkeza"
+    },
+    {
+      "name": "19-f",
+      "display": "Merkez A • Gol farkı ve puan",
+      "narration": "Merkez A'da liderin maç başına dört golün üzerine çıkması ve ortalama bir gol yemesi, puan tablosundaki avantajını açıklayan güçlü bir veri. Laleli'nin yedi galibiyeti var, liderin sekiz. Selimşahlar'ın artı on iki averajı beşinci sıradaki konumuna rağmen dikkat çekiyor. Bazı takımlar büyük farklı kazanıp yakın skorlarla kaybettiğinde averajı yüksek olsa dahi puan kaybedebiliyor. Averaj ile puan arasında her zaman aynı sıra oluşmuyor.",
+      "media": "merkeza"
+    },
+    {
+      "name": "20-m",
+      "display": "Merkez A • Tarihi Manisa stadı",
+      "narration": "Manisa'nın futbol kültürünü düşündüğümüzde farklı ilçelerin ve mahallelerin sahada birbirini bulması da önemli. Ekrandaki Manisa On Dokuz Mayıs Stadı fotoğrafı iki bin on üçten bir arşiv karesi. Bugünün bir amatör lig müsabakasının görüntüsü değil. Profesyonel veya amatör fark etmeksizin tribündeki heyecan benzer. Bir takımın sezon boyunca istikrarlı çalışmasını ve kendi mahallesine futbol sevgisini taşımak için gösterdiği emeği unutmamak gerekiyor.",
+      "media": "manisa"
+    },
+    {
+      "name": "21-f",
+      "display": "Merkez B • Yunusemre 30 puan",
+      "narration": "Merkez B'de Yunusemre Belediyespor on maçta on galibiyet alarak otuz puana ulaştı. Tirkeş yirmi üç, Gümülceli on dokuz, Manisa Çarşı on yedi puanda. Kayapınar Çevik on iki, D M Yıldırım on, Karaağaçlı Pomak altı ve Hamzabeyli sıfır puanda. Lider elli üç gol atıp on bir gol yedi. On maçın tamamını kazanmış olması sezonun en güçlü başlangıçlarından biri.",
+      "media": "merkezb"
+    },
+    {
+      "name": "22-m",
+      "display": "Merkez B • Tirkeş’in savunması",
+      "narration": "İlginç tarafı, Tirkeş'in liderden daha az gol yemiş olması. Tirkeş on maçta yedi gol yedi, Yunusemre on bir gol. Fakat Yunusemre elli üç gol atarken Tirkeş on sekiz gol atmış. Liderliğin arkasında sadece savunma değil, hücumdaki büyük üretim farkı da var. İkinci sıradaki takım için güçlü savunmayı daha çok pozisyon üretimiyle tamamlamak, sezon devamında incelenebilecek önemli bir konu.",
+      "media": "merkezb"
+    },
+    {
+      "name": "23-f",
+      "display": "Turgutlu • Ege Spor 27 puan",
+      "narration": "Turgutlu grubu dokuz maç sonrasında Ege Spor'un yirmi yedi puanlık liderliğiyle devam ediyor. Turgutlu Futbol Spor Kulübü yirmi dört, Ahmetli Belediye on dokuz, Avşar on üç puanda. Ege Spor dokuz maçta elli bir gol attı. Turgutlu Futbol'un tek mağlubiyeti var. Ahmetli altı galibiyet, bir beraberlik ve iki mağlubiyetle üçüncü sırada. Bu hafta sonu üçünün de maçı var.",
+      "media": "turgutlu"
+    },
+    {
+      "name": "24-m",
+      "display": "3 Ocak • Kesin Turgutlu programı",
+      "narration": "Bugünkü on dokuzuncu hafta bülteninde yetişkin birinci amatör lig için üç karşılaşma yer aldı. Üç Ocak Pazar günü Atatepe'de saat on üçte Çatalköprü ile Ege Spor, saat on dörtte Ahmetli sahasında Ahmetli Belediye ile Turgutlu Futbol karşılaşacak. Atatepe'deki ikinci maç saat on beş otuzda; Turgutlu Avşar ile Kasaba Spor. Bu üç karşılaşmanın tarih ve saatleri resmi bültende yayımlandı.",
+      "media": "turgutluweek"
+    },
+    {
+      "name": "25-f",
+      "display": "Ege Spor • 9 maç, 9 galibiyet",
+      "narration": "Ege Spor açısından Çatalköprü deplasmanı liderlik serisini sürdürmek için yeni bir karşılaşma. Dokuz maçta elli bir gol, ortalama beşten fazla gol demek. Fakat Çatalköprü'nün kendi maçını oynayacağı ve bir takımın önceki galibiyetlerinin yeni sonucu belirlemeyeceği unutulmamalı. Ege'nin hücumu kadar geçiş savunması, ilk sıradaki konumunu koruması açısından önem taşıyor.",
+      "media": "turgutlu"
+    },
+    {
+      "name": "26-m",
+      "display": "Ahmetli – Turgutlu Futbol • Takip yarışı",
+      "narration": "Ahmetli Belediye ile Turgutlu Futbol arasındaki fark beş puan. İki takımın bu hafta aynı sahada karşı karşıya gelmesi, puan farkının değişmesine doğrudan etki edecek. Ahmetli'nin sezon boyunca yirmi dokuz gol attığını, Turgutlu Futbol'un otuz iki golle mücadele ettiğini görüyoruz. Bu maçta iki takımın orta saha mücadelesi ile ceza alanına yaptığı koşular, izleyenler için dikkat edilecek konular.",
+      "media": "turgutluweek"
+    },
+    {
+      "name": "27-f",
+      "display": "Salihli • Kocaçeşme 27, 45 Salihli 24",
+      "narration": "Salihli grubunda son resmi tablo yirmi altı Aralık'ta güncellendi. Kocaçeşme dokuz maçta yirmi yedi puanla lider. Kırk beş Salihli yirmi dört puanla ikinci. Taytan'ın sekiz maçta on beş, Poyrazdamları'nın dokuz maçta on iki puanı var. Salihli Ülkü yedi, Gençlerbirliği dört, Salihli Beylikli sıfır puanda. Zirvedeki iki takımın puan farkı yalnızca üç.",
+      "media": "salihli"
+    },
+    {
+      "name": "28-m",
+      "display": "Salihli • İki gol yiyen takım",
+      "narration": "Kocaçeşme elli iki gol atıp altı gol yedi. Kırk beş Salihli kırk yedi gol atıp yalnızca iki gol yedi. İki takımın averajları sırasıyla artı kırk altı ve artı kırk beş. Böyle yakın averaj değerleriyle aralarında üç puan olması, dokuz maçtaki tek mağlubiyetin etkisini gösteriyor. İki farklı form profili var: birinde çok yüksek hücum üretimi, diğerinde gol yememe istikrarı.",
+      "media": "salihli"
+    },
+    {
+      "name": "29-f",
+      "display": "Alaşehir • Killik ve Uluderbent",
+      "narration": "Altıncı birinci amatör grup Alaşehir. Resmi tablo altı Aralık'tan beri bu şekilde: Killik Gençlerbirliği Belediye beş maçta on üç puanla lider. Uluderbent on, Salihli Yıldırım dokuz, Demirci Belediye altı, Tırazlar ve Akhisar bin sekiz yüz seksen beş üç puanda. Killik dört galibiyet ve bir beraberlik almış; on dört gol atıp üç gol yemiş. Bu grubun güncelleme tarihi, ekrandaki diğer tablolar kadar yeni değil.",
+      "media": "alasehir"
+    },
+    {
+      "name": "30-m",
+      "display": "Alaşehir • Beş maçlık örneklem",
+      "narration": "Beş maçta on üç puan, on beş olası puanın büyük bölümünün alınmış olması demek. Killik'in henüz kaybetmemesi öne çıkıyor. Fakat diğer merkez gruplarında on maç oynanmış; sayıların doğrudan karşılaştırılması adil olmaz. Aynı nedenle bir ligde otuz puana çıkan takımla burada on üç puanlı takımın toplam puanını yan yana koyup güç sıralaması yapmak doğru bir analiz değildir. Maç sayıları ve lig yapısı dikkate alınmalı.",
+      "media": "alasehir"
+    },
+    {
+      "name": "31-f",
+      "display": "Manisa 1. Amatör • Bölüm özeti",
+      "narration": "Altı grubun hepsinde farklı bir zirve hikâyesi var. Akhisar'da Akhisar bin dokuz yüz yirmi iki, Merkez A'da Hacırahmanlı, Merkez B'de Yunusemre, Turgutlu'da Ege Spor, Salihli'de Kocaçeşme ve Alaşehir'de Killik lider. Bunların beşi yenilgisiz; Merkez A lideri Hacırahmanlı bir kez kaybetmiş. Tablolardaki grup liderlerinin maç sayıları ve gol verimleri farklı, ama ortak nokta sezon boyunca istikrarlı puan toplamış olmaları.",
+      "media": "leaders"
+    },
+    {
+      "name": "32-m",
+      "display": "Süper Amatör sırada",
+      "narration": "Birinci amatör futbol, Manisa'nın büyük bir spor ağına sahip olduğunu bir kez daha ortaya koyuyor. Bu hafta yetişkin liginde resmi programın daha sınırlı olduğunu görüyoruz ama futbol, altyapı karşılaşmalarıyla kesintisiz devam ediyor. Lig Masası'nın ilk bölümünde mahallemizin ve diğer grupların verilerini konuştuk. Birazdan Süper Amatör gruplarının zirvesine, Profesyonelliğe Geçiş Ligi'ndeki Manisa ekiplerine ve hafta sonu altyapı maçlarına bakacağız."
+    }
+  ]
+}

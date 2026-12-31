@@ -1,0 +1,26 @@
+{
+  "programme": "Lig Masası | Manisa 1. Amatör | 31 Aralık 2026",
+  "date": "2026-12-31",
+  "week": "31 Aralık 2026–6 Ocak 2027",
+  "intendedSlot": "20.00 TSİ",
+  "asOf": "2026-12-31 12.15 TSİ",
+  "format": "Özgün karşılıklı Türkçe spor yorumları, kurgusal Derya Akın ve Kerem Yalçın.",
+  "rights": "Özgün veriye dayalı analiz ve bilgi grafikleri; hiçbir korunan maç görüntüsü, haber fotoğrafı, gazete sayfası veya müzik yok. Wikimedia CC BY-SA fotoğrafları kırpılmadan yalnızca çözünürlük uyumu için yeniden ölçeklenir; özgün eserlerin ve yeniden boyutlandırılmış dosyaların CC BY-SA lisansı korunur. Ekranda tarih, yazar ve lisans; kaynak URL ve tam atıf credits.txt. Onaylı yapay zekâ sunucular; EMA Lightning Apache-2.0, Rhubarb MIT. NotebookLM kullanılmadı.",
+  "notes": "ASKF resmi HTML 31 Aralık doğrudan sorgulandı; önbellekte daha eski Salihli/Süper A tabloları bulunabildiğinden canlı tablo esas alındı. Grup tarihlerinin her biri görsellerde. 10 Ocak yalnızca genel fikstür, 31 Aralık haftalık kesin bültende yer almıyor; kesin maç olarak sunulmaz. 19 Aralık 4-0 kullanıcıya ait maç verisi/önceki doğrulama; yerel kaynak futbol skoru teyidi. Manisa 19 Mayıs ve Akhisar Şehir fotoğrafları gerçek arşiv, söz konusu amatör maçın sahası/görüntüsü olarak sunulmaz.",
+  "sources": [
+    "https://manisaaskf.com.tr/puan-durumlari?group=25&league=4&season=1",
+    "https://manisaaskf.com.tr/puan-durumlari?group=26&league=4&season=1",
+    "https://manisaaskf.com.tr/puan-durumlari?group=27&league=4&season=1",
+    "https://manisaaskf.com.tr/puan-durumlari?group=28&league=4&season=1",
+    "https://manisaaskf.com.tr/puan-durumlari?group=29&league=4&season=1",
+    "https://manisaaskf.com.tr/puan-durumlari?group=30&league=4&season=1",
+    "https://manisaaskf.com.tr/fikstur?group=28&league=4&season=1&week=10",
+    "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2",
+    "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2/indir/pdf",
+    "https://amatorskor.com.tr/takim/manisa-kayalioglu",
+    "https://www.akhisardahaber.com/spor/derbide-kayalioglu-karabulutu-farkli-yendi-lige-renk-geldi/520",
+    "https://somadaspor.com/turgutalp-genclikspor-kayaliogluspora-1-0-maglup-oldu-158204.html",
+    "https://www.akhisardahaber.com/spor/karabulut-kazandi-kayalioglu-kaybetti/423",
+    "https://www.akhisardahaber.com/spor/kayalioglu-golmarmaraspor-golmarmaraspor/760"
+  ]
+}

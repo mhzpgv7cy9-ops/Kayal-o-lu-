@@ -1,0 +1,650 @@
+{
+  "akhisar": {
+    "title": "1. AMATÖR • AKHİSAR",
+    "sub": "ASKF • 27.12.2026 18.22",
+    "rows": [
+      [
+        "Akhisar 1922",
+        8,
+        7,
+        1,
+        0,
+        20,
+        7,
+        13,
+        22
+      ],
+      [
+        "Karakurt Gnç.",
+        9,
+        6,
+        1,
+        2,
+        23,
+        11,
+        12,
+        19
+      ],
+      [
+        "Kayalıoğlu",
+        8,
+        6,
+        0,
+        2,
+        18,
+        10,
+        8,
+        18
+      ],
+      [
+        "Karabulut",
+        9,
+        4,
+        0,
+        5,
+        21,
+        19,
+        2,
+        12
+      ],
+      [
+        "Kırkağaç Altay",
+        9,
+        2,
+        1,
+        6,
+        11,
+        26,
+        -15,
+        7
+      ],
+      [
+        "Turgutalp Gnç.",
+        9,
+        2,
+        0,
+        7,
+        9,
+        20,
+        -11,
+        6
+      ],
+      [
+        "Gölmarmara",
+        8,
+        1,
+        1,
+        6,
+        14,
+        23,
+        -9,
+        4
+      ]
+    ]
+  },
+  "merkeza": {
+    "title": "1. AMATÖR • MERKEZ A",
+    "sub": "ASKF • 27.12.2026 20.41",
+    "rows": [
+      [
+        "Bi Eksper Hacırahmanlı",
+        10,
+        8,
+        1,
+        1,
+        42,
+        10,
+        32,
+        25
+      ],
+      [
+        "Laleli Spor",
+        10,
+        7,
+        0,
+        3,
+        29,
+        21,
+        8,
+        21
+      ],
+      [
+        "Mütevelli Spor",
+        10,
+        6,
+        1,
+        3,
+        24,
+        19,
+        5,
+        19
+      ],
+      [
+        "Donatım Spor",
+        10,
+        5,
+        0,
+        5,
+        21,
+        25,
+        -4,
+        15
+      ],
+      [
+        "Selimşahlar",
+        10,
+        4,
+        2,
+        4,
+        31,
+        19,
+        12,
+        14
+      ],
+      [
+        "45 Manisa Barbaros",
+        10,
+        4,
+        1,
+        5,
+        20,
+        14,
+        6,
+        13
+      ],
+      [
+        "Karaağaçlı Teknik",
+        10,
+        3,
+        1,
+        6,
+        25,
+        18,
+        7,
+        10
+      ],
+      [
+        "Anadolu 45 FK",
+        10,
+        0,
+        0,
+        10,
+        8,
+        74,
+        -66,
+        0
+      ]
+    ]
+  },
+  "merkezb": {
+    "title": "1. AMATÖR • MERKEZ B",
+    "sub": "ASKF • 26.12.2026 17.40",
+    "rows": [
+      [
+        "Yunusemre Bld.",
+        10,
+        10,
+        0,
+        0,
+        53,
+        11,
+        42,
+        30
+      ],
+      [
+        "Tirkeş Spor",
+        10,
+        7,
+        2,
+        1,
+        18,
+        7,
+        11,
+        23
+      ],
+      [
+        "Gümülceli Spor",
+        10,
+        6,
+        1,
+        3,
+        28,
+        17,
+        11,
+        19
+      ],
+      [
+        "M.Çarşı FK",
+        10,
+        5,
+        2,
+        3,
+        31,
+        20,
+        11,
+        17
+      ],
+      [
+        "Kayapınar Çevik",
+        10,
+        4,
+        0,
+        6,
+        18,
+        24,
+        -6,
+        12
+      ],
+      [
+        "DM.Yıldırım",
+        10,
+        3,
+        1,
+        6,
+        26,
+        26,
+        0,
+        10
+      ],
+      [
+        "Karaağaçlı Pomak",
+        10,
+        2,
+        0,
+        8,
+        12,
+        32,
+        -20,
+        6
+      ],
+      [
+        "Hamzabeyli Spor",
+        10,
+        0,
+        0,
+        10,
+        6,
+        55,
+        -49,
+        0
+      ]
+    ]
+  },
+  "turgutlu": {
+    "title": "1. AMATÖR • TURGUTLU",
+    "sub": "ASKF • 23.12.2026 14.54",
+    "rows": [
+      [
+        "Ege Spor",
+        9,
+        9,
+        0,
+        0,
+        51,
+        9,
+        42,
+        27
+      ],
+      [
+        "Turgutlu Futbol SK",
+        9,
+        8,
+        0,
+        1,
+        32,
+        14,
+        18,
+        24
+      ],
+      [
+        "Ahmetli Bld.",
+        9,
+        6,
+        1,
+        2,
+        29,
+        10,
+        19,
+        19
+      ],
+      [
+        "Turgutlu Avşar",
+        9,
+        4,
+        1,
+        4,
+        22,
+        29,
+        -7,
+        13
+      ],
+      [
+        "Turgutlu 1984 SK",
+        9,
+        2,
+        2,
+        5,
+        21,
+        34,
+        -13,
+        8
+      ],
+      [
+        "Çatalköprü",
+        9,
+        2,
+        1,
+        6,
+        19,
+        28,
+        -9,
+        7
+      ],
+      [
+        "Kasaba Spor",
+        9,
+        1,
+        2,
+        6,
+        10,
+        31,
+        -21,
+        5
+      ],
+      [
+        "Urganlı Gediz",
+        9,
+        0,
+        1,
+        8,
+        11,
+        40,
+        -29,
+        1
+      ]
+    ]
+  },
+  "salihli": {
+    "title": "1. AMATÖR • SALİHLİ",
+    "sub": "ASKF • 26.12.2026 17.38",
+    "rows": [
+      [
+        "Kocaçeşme Spor",
+        9,
+        9,
+        0,
+        0,
+        52,
+        6,
+        46,
+        27
+      ],
+      [
+        "45 Salihli Spor",
+        9,
+        8,
+        0,
+        1,
+        47,
+        2,
+        45,
+        24
+      ],
+      [
+        "Taytan Spor",
+        8,
+        5,
+        0,
+        3,
+        24,
+        21,
+        3,
+        15
+      ],
+      [
+        "Poyrazdamları",
+        9,
+        4,
+        0,
+        5,
+        28,
+        28,
+        0,
+        12
+      ],
+      [
+        "Salihli Ülkü",
+        9,
+        2,
+        1,
+        6,
+        15,
+        37,
+        -22,
+        7
+      ],
+      [
+        "S.Gençlerbirliği",
+        8,
+        1,
+        1,
+        6,
+        9,
+        37,
+        -28,
+        4
+      ],
+      [
+        "Salihli Beylikli",
+        8,
+        0,
+        0,
+        8,
+        8,
+        52,
+        -44,
+        0
+      ]
+    ]
+  },
+  "alasehir": {
+    "title": "1. AMATÖR • ALAŞEHİR",
+    "sub": "ASKF • 06.12.2026 00.13",
+    "rows": [
+      [
+        "Killik GB Bld.",
+        5,
+        4,
+        1,
+        0,
+        14,
+        3,
+        11,
+        13
+      ],
+      [
+        "Uluderbent",
+        5,
+        3,
+        1,
+        1,
+        10,
+        6,
+        4,
+        10
+      ],
+      [
+        "Salihli Yıldırım",
+        5,
+        3,
+        0,
+        2,
+        9,
+        9,
+        0,
+        9
+      ],
+      [
+        "Demirci Bld.",
+        5,
+        2,
+        0,
+        3,
+        11,
+        12,
+        -1,
+        6
+      ],
+      [
+        "Tırazlar FK",
+        5,
+        1,
+        0,
+        4,
+        7,
+        12,
+        -5,
+        3
+      ],
+      [
+        "Akhisar 1885",
+        5,
+        1,
+        0,
+        4,
+        9,
+        18,
+        -9,
+        3
+      ]
+    ]
+  },
+  "akhisarcity": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/56/Akhisar_%C5%9Eehir_Stadium.jpg",
+    "label": "Akhisar Şehir Stadı • 24.11.2025 (arşiv)",
+    "author": "Koray",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Akhisar_%C5%9Eehir_Stadium.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceSHA256": "0b6d17436fdf157c5c56f22c4cf9361f94bd6fbdb28d8b517820052fdbd74fae",
+    "fallback": "akhisar"
+  },
+  "manisa": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/6/60/Manisa_19_May%C4%B1s_Stadyumu.jpg",
+    "label": "Manisa 19 Mayıs Stadı • 23.08.2013 (arşiv)",
+    "author": "Sabri76",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Manisa_19_May%C4%B1s_Stadyumu.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceSHA256": "3ee2f6ef713107690bf3e5338db3599fd7fa10344ba0f2a51a39aabb6489b24e",
+    "fallback": "merkeza"
+  },
+  "kayali": {
+    "title": "KAYALIOĞLU • 8 MAÇ",
+    "sub": "31 Aralık değerlendirmesi • ASKF 27.12",
+    "lines": [
+      "6 galibiyet / 2 mağlubiyet • %75 G",
+      "18 gol / 10 yenilen • +8",
+      "Maç başına 2,25 gol / 1,25 yenilen",
+      "18 puan • 3. sıra • 1 maç eksik (Karakurt’a göre)"
+    ]
+  },
+  "golmarmara": {
+    "title": "KAYALIOĞLU – GÖLMARMARA",
+    "sub": "1. Amatör • iki karşılaşma",
+    "lines": [
+      "31 Ekim • Gölmarmara 3–1 Kayalıoğlu",
+      "19 Aralık • Kayalıoğlu 4–0 Gölmarmara",
+      "İki maç: 1 G / 1 M • 5 gol / 3 yenilen"
+    ]
+  },
+  "turgutalp": {
+    "title": "TURGUTALP GNÇ. 0–1 KAYALIOĞLU",
+    "sub": "13 Aralık 2026 • Soma Atatürk Stadı",
+    "lines": [
+      "İlk yarı: 0–0",
+      "75′ • Fırat Aydan",
+      "Deplasmanda 3 puan",
+      "24 Ekim • Kayalıoğlu 3–0 Turgutalp"
+    ]
+  },
+  "week10": {
+    "title": "AKHİSAR GRUBU • 10. HAFTA",
+    "sub": "26 Aralık • ASKF resmi fikstür",
+    "lines": [
+      "Kırkağaç Altay 0–3 Akhisar 1922 (H)",
+      "Gölmarmara 4–5 Karabulut",
+      "Turgutalp Gnç. 1–4 Karakurt Gnç.",
+      "Kayalıoğlu • BAY"
+    ]
+  },
+  "derby": {
+    "title": "KAYALIOĞLU VE KARABULUT",
+    "sub": "27 Aralık 2026 ASKF tablosu",
+    "lines": [
+      "Kayalıoğlu • 8 maç / 18 puan",
+      "18 gol / 10 yenilen • +8",
+      "Karabulut • 9 maç / 12 puan",
+      "21 gol / 19 yenilen • +2"
+    ]
+  },
+  "firstderby": {
+    "title": "KAYALIOĞLU 3–0 KARABULUT",
+    "sub": "15 Kasım 2026 • Kayalıoğlu",
+    "lines": [
+      "İsmail Çiftçi",
+      "Koray Uslu",
+      "Emre Aydoğan",
+      "İlk karşılaşma sonucu"
+    ]
+  },
+  "planned": {
+    "title": "KARABULUT – KAYALIOĞLU",
+    "sub": "Genel sezon fikstürü • henüz kesin haftalık bültende değil",
+    "lines": [
+      "Plan: 10 Ocak 2027 Pazar • 13.00",
+      "Kovalık • Genel fikstür ön bilgisi",
+      "31 Aralık yayımlanan 19. hafta bülteninde yer almıyor",
+      "Kesin saat ve saha için sonraki ASKF bülteni takip edilmeli"
+    ]
+  },
+  "taktik1": {
+    "title": "TAKTİK MASASI • MERKEZ",
+    "sub": "Yorum • gelecekteki maçı izleme çerçevesi",
+    "lines": [
+      "Topa sahipken merkezde pas seçenekleri",
+      "Oyuncuların çapraz ve ileri koşuları",
+      "Topu kazandıktan sonra pas bağlantısı",
+      "Pozisyonu sürdürmek ve oyunu yönetmek"
+    ]
+  },
+  "taktik2": {
+    "title": "TAKTİK MASASI • GEÇİŞ SAVUNMASI",
+    "sub": "Yorum • gelecekteki maçı izleme çerçevesi",
+    "lines": [
+      "Top kaybı sonrası ilk yerleşim",
+      "Beklerin ileri hareketinin zamanı",
+      "Merkezde güvenli pas bağlantısı",
+      "Rakibin açılan alanını savunmak"
+    ]
+  },
+  "turgutluweek": {
+    "title": "3 OCAK • RESMİ HAFTALIK BÜLTEN",
+    "sub": "ASKF 19. hafta • 31 Aralık 2026",
+    "lines": [
+      "13.00 • Çatalköprü – Ege Spor (Atatepe)",
+      "14.00 • Ahmetli Bld. – Turgutlu Futbol (Ahmetli)",
+      "15.30 • Turgutlu Avşar – Kasaba (Atatepe)"
+    ]
+  },
+  "leaders": {
+    "title": "MANİSA • 1. AMATÖR ZİRVELER",
+    "sub": "31 Aralık • resmî son güncellemelere göre",
+    "lines": [
+      "Akhisar 1922 • 22 | Hacırahmanlı • 25",
+      "Yunusemre Bld. • 30 | Ege Spor • 27",
+      "Kocaçeşme • 27 | Killik GB Bld. • 13",
+      "Farklı maç sayıları • grup tabloları ayrı değerlendirilir"
+    ]
+  }
+}
