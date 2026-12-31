@@ -17,32 +17,30 @@ def number(x):
 def timed(t):return 'saat '+words_int(t.hour)+((' '+words_int(t.minute)) if t.minute else '')
 def dated(t):return words_int(t.day)+' '+months[t.month-1]
 def climatic(x):
- if x['condition'] and x['low'] is not None and x['high'] is not None:return x['condition'].lower()+', en düşük '+number(x['low'])+', en yüksek '+number(x['high'])+' derece'
+ if x['condition'] and x['low'] is not None and x['high'] is not None:return x['condition'].lower()+', '+number(x['low'])+' ile '+number(x['high'])+' derece arası'
  if x['low'] is not None and x['high'] is not None:return 'hava olayı tanımı mevcut değil, en düşük '+number(x['low'])+', en yüksek '+number(x['high'])+' derece'
  if x['condition']:return x['condition'].lower()+', sıcaklık tahmini mevcut değil'
  return 'günlük tahmin değeri mevcut değil'
 def observation(d):
  o=d.get('observation')
- if not o:return 'İstasyondan alınabilen güncel ölçüm bilgisi yok.'
- if not o['fresh']:return 'Güncel istasyon ölçümü mevcut değil.'
- t=datetime.datetime.fromisoformat(o['timeTSI']);s='Son istasyon ölçümü '+timed(t)+', sıcaklık '+number(o['temperature'])+' derece'
- if t.date()!=today:s='Son istasyon ölçümü '+dated(t)+', '+timed(t)+', sıcaklık '+number(o['temperature'])+' derece'
- if o.get('humidityPct') is not None:s+=', nem yüzde '+number(o['humidityPct'])
+ if not o:return 'Güncel ölçüm yok.'
+ if not o['fresh']:return 'Güncel ölçüm yok.'
+ t=datetime.datetime.fromisoformat(o['timeTSI']);s='Son ölçüm '+timed(t)+', '+number(o['temperature'])+' derece'
+ if t.date()!=today:s='Son ölçüm '+dated(t)+', '+timed(t)+', '+number(o['temperature'])+' derece'
  return s+'.'
 def forecast_line(label,x):return label+' için günlük tahmin '+climatic(x)+'.'
-def district_name(d):return d['district']+' için'
+def district_name(d):return d['district']
 edition='On altı bültenimizin' if slot=='16:00' else 'On dokuz ana haberimizin' if slot=='19:00' else 'Ön izleme'
-intro=edition+' sonunda Manisa ve ilçelerinin hava durumuna bakalım. Meteoroloji Genel Müdürlüğü verilerini '+dated(r)+', '+timed(r)+' itibarıyla kontrol ettik. Ekranda üç günlük tahmin ile istasyonun son gözlemini ayrı ayrı göreceksiniz.'
+intro=edition+' sonunda Manisa ve ilçelerinin hava durumuna bakalım. Meteoroloji Genel Müdürlüğü verilerini '+dated(r)+', '+timed(r)+' itibarıyla kontrol ettik. Üç günlük tahmin ve istasyonun son ölçümü ekranda ayrı. Sıcaklık aralıkları günlük en düşük ve en yüksek değerlerdir.'
 feed=[{'name':'00-opening','type':'open','narration':intro}]
 for i,d in enumerate(f['districts'],1):
- a,b,c=d['forecast'];prefix=district_name(d)+', '
+ a,b,c=d['forecast'];prefix=district_name(d)+'. '
  if slot=='19:00':
-  n=prefix+dated(datetime.date.fromisoformat(b['date']))+' Cuma' if datetime.date.fromisoformat(b['date']).weekday()==4 else prefix+dated(datetime.date.fromisoformat(b['date']))+' '+week[datetime.date.fromisoformat(b['date']).weekday()]
-  n+=' günü '+climatic(b)+'. '+forecast_line(dated(datetime.date.fromisoformat(c['date'])),c)+' '+observation(d)
+  n=prefix+'Yarın '+climatic(b)+'. '+week[datetime.date.fromisoformat(c['date']).weekday()]+' günü '+climatic(c)+'. '+observation(d)
  else:
-  n=prefix+'bugünün günlük tahmini '+climatic(a)+'. Yarın '+dated(datetime.date.fromisoformat(b['date']))+' günü '+climatic(b)+'. '+observation(d)
- if d['district']=='Şehzadeler' and f['centralShared']:n+=' Şehzadeler ve Yunusemre, Meteoroloji Genel Müdürlüğünün ortak Manisa merkez istasyonunu kullanıyor.'
- if d['district']=='Yunusemre' and f['centralShared']: n+=' Bu değerler Manisa merkez istasyonuna ait, Şehzadeler ile ortaktır.'
+  n=prefix+'Bugün '+climatic(a)+'. Yarın '+climatic(b)+'. '+observation(d)
+ if d['district']=='Şehzadeler' and f['centralShared']:n+=' Şehzadeler ile Yunusemre ortak Manisa merkez istasyonunu kullanıyor.'
+ if d['district']=='Yunusemre' and f['centralShared']: n+=' Manisa merkez verileri Şehzadeler ile ortak.'
  feed.append({'name':f'{i:02}-district','type':'district','district':d['district'],'districtIndex':i,'narration':n})
 valid=[(d['district'],d['forecast'][1]) for d in f['districts'] if d['forecast'][1]['low'] is not None and d['forecast'][1]['high'] is not None]
 summary={'validTomorrow':len(valid),'districtCount':17}
