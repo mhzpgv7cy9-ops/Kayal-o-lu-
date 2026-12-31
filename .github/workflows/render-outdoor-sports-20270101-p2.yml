@@ -21,6 +21,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq; sudo apt-get install -y ffmpeg fonts-dejavu-core; fi
           R="$GITHUB_WORKSPACE/staging/outdoor-sports-20270101-p2"
           W="$RUNNER_TEMP/creditfix"
           mkdir "$W"
