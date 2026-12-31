@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T13:07:46Z",
+  "updatedAt": "2026-12-31T13:22:24Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2351,6 +2351,21 @@
       "creator": "NOAA Ocean Exploration / Kayalıoğluspor TV",
       "notes": "385s yayın sürümü. 7 tam anlatım alt bölümü, gerçek NOAA ROV görüntüleri, özgün Türkçe seslendirme, −17.8 LUFS. Bağımsız SHA ve tam A/V decode doğrulandı.",
       "publishedAt": "2026-12-31T13:16:45Z"
+    },
+    {
+      "id": "17107c1b20aa76bb5ace91b75c79d844ed7cb062e6595784a99bef4b4617385e",
+      "sha256": "17107c1b20aa76bb5ace91b75c79d844ed7cb062e6595784a99bef4b4617385e",
+      "title": "Sinemada Ne Var? | 1 Ocak 2027 vizyon ve seans rehberi",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 337,
+      "bytes": 8440524,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e63594ad34be02861a758744ae87f5d82631d01e/staging/sinemada-ne-var-levelled-20270101/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e63594ad34be02861a758744ae87f5d82631d01e/staging/sinemada-ne-var-levelled-20270101/rights.json",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Kayalıoğluspor TV / licensed Wikimedia photographers",
+      "notes": "336.700s, 6 gerçek lisanslı fotoğraf, özgün Türkçe anlatım, resmî fragmanlara yönlendirme. Fragman yayın izni doğrulanamadığından fragman dosyası veya müzik kullanılmadı. Bağımsız SHA ve tam decode PASS; −18.6 LUFS, −3.2 dBTP.",
+      "publishedAt": "2026-12-31T13:22:24Z"
     }
   ],
   "retiredIds": [

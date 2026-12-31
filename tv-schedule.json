@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2026-12-31T13:07:46Z",
+  "updatedAt": "2026-12-31T13:22:24Z",
   "days": [
     {
       "date": "2026-12-30",
@@ -165,6 +165,17 @@
             "8a087b0f93bdd119e3a6941739314dc63112ee1fbfeab8695a581fce334a92d1",
             "f13ea1ae5bc7950873811c3343cb991326b9693041f6dee9829f6728c4fcd792",
             "7d20dd43408bb2dd4516bf51aa97ce7831ee842c3311b37e1800434d79043d99"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "slots": {
+        "culture": {
+          "programId": "2027-01-01-culture",
+          "items": [
+            "17107c1b20aa76bb5ace91b75c79d844ed7cb062e6595784a99bef4b4617385e"
           ]
         }
       }
