@@ -1,0 +1,276 @@
+{
+  "programme": "Günaydın Özmacırlar | Bir Şehrin Hafızası: Akhisar Kültürü ve Spor",
+  "date": "2026-12-31",
+  "slot": "08.00–10.00 TSİ",
+  "kind": "Original year-end cultural feature, not breaking news",
+  "originalScript": "28 original conversational turns in Turkish. Evaluations/recommendations framed as fictional hosts opinions; historical facts sourced. No current league, market, exhibition or outage headline overlap. No invented interviews, current schedules or anecdotal claims.",
+  "visuals": "Verified real dated archival local photography, source labels, authors and licenses on-screen, no external copyrighted broadcast or music. CC BY-SA photos displayed as separate unmodified resized archival stills with attribution, exact license URL and no crop. Any altered photo subset covered by same license, no endorsement. No photograph identifies a current event.",
+  "audio": "EMA Lightning Apache-2.0 offline, established two fictional synthetic timbres, AI presenters clearly labeled. Rhubarb v1.14.0 phonetic visemes, MIT. Original script, no music.",
+  "sources": [
+    {
+      "url": "https://manisa.ktb.gov.tr/TR-73011/tepe-mezarligi-oren-yeri--akhisar.html",
+      "use": "Turns 02–04: Early Bronze Age, weaving, transport crossroads, Roman colonnaded street, architectural pieces and coins."
+    },
+    {
+      "url": "https://muze.gov.tr/muze-detay?DistId=MRK&SectionId=AKH02",
+      "use": "Turn 05: former school/teachers house, 18 May 2012 museum opening and collections."
+    },
+    {
+      "url": "https://muze.gov.tr/s3/MysFileLibrary/Manisa%20Akhisar%20M%C3%BCzesi-74883670-9ce6-42d9-9b07-4965dcd957b4.pdf#page=2",
+      "use": "Turns 06–08: museum collections; fifth century BCE Gökçeler relief depicting man with bird."
+    },
+    {
+      "url": "https://www.cambridge.org/core/journals/anatolian-studies/article/abs/an-anatolianpersian-tomb-relief-from-gokceler-in-lydia/45DEF1B2282D3C7E608D044D562EF436",
+      "use": "Turn 07: primary archaeological publication by research authors, find location near Gökçeler."
+    },
+    {
+      "url": "https://www.akhisar.bel.tr/akhisar/tarihi-zeynelzade-kutuphanesi",
+      "use": "Turns 10–12: historic library and 923 manuscripts, Katip Çelebi work, restoration."
+    },
+    {
+      "url": "https://manisa.ktb.gov.tr/TR-72947/akhisar.html",
+      "use": "Turn 13: farming, tobacco and olives in district economy."
+    },
+    {
+      "url": "https://ci.turkpatent.gov.tr/cografi-isaretler/38037",
+      "use": "Turn 14: registered Akhisar Domat olive geographical indication."
+    },
+    {
+      "url": "https://ci.turkpatent.gov.tr/cografi-isaretler/38036",
+      "use": "Turn 14: registered Akhisar Uslu olive geographical indication."
+    },
+    {
+      "url": "https://ci.turkpatent.gov.tr/files/legacy/GeographicalSigns/166.pdf#page=5",
+      "use": "Turn 14: Domat green table olive."
+    },
+    {
+      "url": "https://ci.turkpatent.gov.tr/Files/GeographicalSigns/165.pdf#page=4",
+      "use": "Turn 14: Uslu dark mature fruit."
+    },
+    {
+      "url": "https://ci.turkpatent.gov.tr/cografi-isaretler?cityId=45&page=1",
+      "use": "Turn 15: Domat/Uslu olive oil registered 28 March 2022 as mahreç."
+    },
+    {
+      "url": "https://ci.turkpatent.gov.tr/cografi-isaretler?cityId=45&page=2",
+      "use": "Turn 16: Akhisar köfte GI registered 09 Jan 2018, mahreç."
+    },
+    {
+      "url": "https://www.tff.org/default.aspx?ftxtID=29203&pageID=267",
+      "use": "Turn 18: historical 10 May 2018 Turkish Cup final, score 3–2."
+    },
+    {
+      "url": "https://www.akhisar.bel.tr/tesis/spor-toto-akhisar-stadyumu",
+      "use": "Turn 19: stadium opened 28 Jan 2018."
+    },
+    {
+      "url": "https://www.tff.org/Resources/Tamsaha/ZTK-Finali-2019/6-7/",
+      "use": "Turn 19: inaugural Antalyaspor match at new stadium."
+    },
+    {
+      "url": "https://www.akhisar.bel.tr/haber/golet-alani-artik-eskisinden-cok-daha-guzel",
+      "use": "Turn 21: past municipal Gölet sports facility work."
+    },
+    {
+      "url": "https://www.akhisar.bel.tr/haber/sokak-basketbol-turnuvasi-basladi",
+      "use": "Turn 22: historical 3x3 festival basketball tournament categories."
+    },
+    {
+      "url": "https://www.akhisar.bel.tr/haber/akhisar-belediyesi-olimpik-yuzme-havuzu-ve-spor-kompleksi-yeni-sezona-kapilarini-aciyor",
+      "use": "Turn 23: 2022 renovation and facilities; no present-day operating hours/prices."
+    },
+    {
+      "url": "https://www.akhisar.bel.tr/haber/akhisar-belediyesi-spor-merkezi-acildi",
+      "use": "Turn 23: historic gym, gymnastics and sports-center classes."
+    }
+  ],
+  "renderAssets": {
+    "hostRigSha256": "2a0534a7b1627d399fa09f6fd94740770dc97c4924b00f7b89e7efae0241a6d9",
+    "userApprovedHostPackage": "libfile_52b96c1a25c88191b95bc207c183261c",
+    "clubMarkSha256": "707ac8b5148bf006a84ef2f35215036cf790194154a39c841e466c9e5edbd0d8",
+    "modelRepository": "https://huggingface.co/canberkkkkkk/ema-lightning",
+    "rhubarb": "https://github.com/DanielSWolf/rhubarb-lip-sync/releases/tag/v1.14.0"
+  },
+  "media": {
+    "ruins": {
+      "path": "media/ruins.jpg",
+      "label": "Tiyatira kalıntıları • 2007",
+      "author": "Akkinvet",
+      "license": "Kamu malı",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-user",
+      "note": "Wikimedia Commons • Arşiv fotoğrafı; çekim 2007-10-26",
+      "source": "https://commons.wikimedia.org/wiki/File:Ruins_of_Thyateira.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Ruins_of_Thyateira.jpg",
+      "date": "2007-10-26",
+      "original_dimensions": [
+        1936,
+        1288
+      ],
+      "source_sha256": "001b1ffaef4b89e87f3ef4607287e9f35a8cc8828e4ad1a6c9a116aabb1a1716",
+      "sha256": "55ac40e833a65b9ca68195217957996d98c36aa4ad5cd237e40002c3f70616c8",
+      "transformation": "EXIF orientation corrected and uniformly resized only; no crop or other edit"
+    },
+    "columns": {
+      "path": "media/columns.jpg",
+      "label": "Tiyatira sütunları • 2020",
+      "author": "Pragdon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Wikimedia Commons • Arşiv fotoğrafı; çekim 2020-07-22",
+      "source": "https://commons.wikimedia.org/wiki/File:Columns_of_Thiatira.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Columns_of_Thiatira.jpg",
+      "date": "2020-07-22",
+      "original_dimensions": [
+        4032,
+        3024
+      ],
+      "source_sha256": "9a1337066db233751f350e7760b4d4e1143393c954140d4052500bda592e9bfb",
+      "sha256": "60680d9921df9c85bc104a34ccd8bf291dd1990e7d9fd060e67c7318d66d5d6b",
+      "transformation": "EXIF orientation corrected and uniformly resized only; no crop or other edit"
+    },
+    "museum": {
+      "path": "media/museum.jpg",
+      "label": "Akhisar Müzesi dışı • 2024",
+      "author": "Pragdon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Wikimedia Commons • Arşiv fotoğrafı; çekim 2024-08-11",
+      "source": "https://commons.wikimedia.org/wiki/File:Akhisar_Museum.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Akhisar_Museum.jpg",
+      "date": "2024-08-11",
+      "original_dimensions": [
+        3767,
+        2825
+      ],
+      "source_sha256": "adeb1cd68a015488cd19f7246344ae6d164471cf8b0e1a03a2e66c73bd3ec9d1",
+      "sha256": "a72b48347871542323a157215338d09c9ef9ec176a99985fa9fb4505d1760c65",
+      "transformation": "EXIF orientation corrected and uniformly resized only; no crop or other edit"
+    },
+    "lamps": {
+      "path": "media/lamps.jpg",
+      "label": "Müzede pişmiş toprak kandiller • 2025",
+      "author": "Pragdon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Wikimedia Commons • Arşiv fotoğrafı; çekim 2025-06-15",
+      "source": "https://commons.wikimedia.org/wiki/File:Ancient_oil_lamps%2C_Akhisar_Museum.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Ancient_oil_lamps%2C_Akhisar_Museum.jpg",
+      "date": "2025-06-15",
+      "original_dimensions": [
+        3456,
+        2304
+      ],
+      "source_sha256": "34a2ea77cbb2af792746e6166148fe6293c3f0819677d3c4d8621ffa3401f6fc",
+      "sha256": "cc237de122d32276fe04c6f4069efeb434e1774f32c72c87c9cf55997b467f36",
+      "transformation": "EXIF orientation corrected and uniformly resized only; no crop or other edit"
+    },
+    "relief": {
+      "path": "media/relief.jpg",
+      "label": "Gökçeler kabartması • 2025",
+      "author": "Pragdon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Wikimedia Commons • Arşiv fotoğrafı; çekim 2025-06-15",
+      "source": "https://commons.wikimedia.org/wiki/File:G%C3%B6k%C3%A7eler_relief.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/G%C3%B6k%C3%A7eler_relief.jpg",
+      "date": "2025-06-15",
+      "original_dimensions": [
+        1742,
+        3258
+      ],
+      "source_sha256": "61d943ba15196080b886be4e9580722e46b7fe9130001b96f013e018d39e4a4a",
+      "sha256": "af3e8e51a2e128f991fb05c42c6604d01ec1bcf5c1ecfa481d7dff9bdf8a3d10",
+      "transformation": "EXIF orientation corrected and uniformly resized only; no crop or other edit"
+    },
+    "loom": {
+      "path": "media/loom.jpg",
+      "label": "Müzede halı dokuma tezgâhı • 2025",
+      "author": "Pragdon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Wikimedia Commons • Arşiv fotoğrafı; çekim 2025-02-15",
+      "source": "https://commons.wikimedia.org/wiki/File:Carpet_loom%2C_Akhisar_Museum.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Carpet_loom%2C_Akhisar_Museum.jpg",
+      "date": "2025-02-15",
+      "original_dimensions": [
+        3032,
+        2715
+      ],
+      "source_sha256": "44d4e8137237979149b5347c87857360c8e95d509b4c7b533668616156336cd8",
+      "sha256": "1967f5aa24bf6b8f6bcbcc010c1d783e1e444c4c74a01773bc4fd15d0616fe8e",
+      "transformation": "EXIF orientation corrected and uniformly resized only; no crop or other edit"
+    },
+    "library": {
+      "path": "media/library.jpg",
+      "label": "Zeynelzade Kütüphanesi • 2025",
+      "author": "Pragdon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Wikimedia Commons • Arşiv fotoğrafı; çekim 2025-03-15",
+      "source": "https://commons.wikimedia.org/wiki/File:Zeynelzade_Library%2C_Akhisar%2C_Manisa%2C_T%C3%BCrkiye_%282025%29.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Zeynelzade_Library%2C_Akhisar%2C_Manisa%2C_T%C3%BCrkiye_%282025%29.jpg",
+      "date": "2025-03-15",
+      "original_dimensions": [
+        3511,
+        2851
+      ],
+      "source_sha256": "083eca1cec6b494f2909a5d26f4f304d038347bb0a9a572bc6d19561d7ad27fd",
+      "sha256": "abb4118e81af7a2859805868fbcd3300a60f0e6a3ef5bcc37ee76b12a8e86179",
+      "transformation": "EXIF orientation corrected and uniformly resized only; no crop or other edit"
+    },
+    "librarydoor": {
+      "path": "media/librarydoor.jpg",
+      "label": "Zeynelzade Kütüphanesi girişi • 2025",
+      "author": "Pragdon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Wikimedia Commons • Arşiv fotoğrafı; çekim 2025-03-15",
+      "source": "https://commons.wikimedia.org/wiki/File:Entrance_of_Zeynelzade_Library%2C_Akhisar%2C_Manisa%2C_T%C3%BCrkiye_%282025%29.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Entrance_of_Zeynelzade_Library%2C_Akhisar%2C_Manisa%2C_T%C3%BCrkiye_%282025%29.jpg",
+      "date": "2025-03-15",
+      "original_dimensions": [
+        3024,
+        4032
+      ],
+      "source_sha256": "053e21aea5862555cd7355f005d19952a7d01f6d9cd5dc0f6c4424e24c445617",
+      "sha256": "0f0b1037f86b2f14ce6a0f38099ed38c2ae77416542a609fd76db343a5d486bc",
+      "transformation": "EXIF orientation corrected and uniformly resized only; no crop or other edit"
+    },
+    "ornaments": {
+      "path": "media/ornaments.jpg",
+      "label": "Kütüphane duvar süslemeleri • 2025",
+      "author": "Pragdon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Wikimedia Commons • Arşiv fotoğrafı; çekim 2025-03-15",
+      "source": "https://commons.wikimedia.org/wiki/File:Wall_Ornaments_of_Zeynelzade_Library%2C_Akhisar%2C_Manisa_%282025%29.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Wall_Ornaments_of_Zeynelzade_Library%2C_Akhisar%2C_Manisa_%282025%29.jpg",
+      "date": "2025-03-15",
+      "original_dimensions": [
+        2732,
+        2570
+      ],
+      "source_sha256": "cacdf89f3081922bce9972035ec35e7d1e09d25576365bc7db2f1cddffec80e1",
+      "sha256": "58c94615930f5291931608bca6c23d97f4f5ad020e59438a7c643461081dc84a",
+      "transformation": "EXIF orientation corrected and uniformly resized only; no crop or other edit"
+    },
+    "kofte": {
+      "path": "media/kofte.jpg",
+      "label": "Akhisar köftesi • 2017",
+      "author": "Pragdon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Wikimedia Commons • Arşiv fotoğrafı; çekim 2017-06-27",
+      "source": "https://commons.wikimedia.org/wiki/File:Akhisar_k%C3%B6fte.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Akhisar_k%C3%B6fte.jpg",
+      "date": "2017-06-27",
+      "original_dimensions": [
+        3811,
+        2858
+      ],
+      "source_sha256": "c752bdc624843874dc0105b5ee6c71d524aae88a604bf0917829f2a97d447764",
+      "sha256": "5406ed0d17a872d66227ecadb822512c312673abe2fa50ab0b1647c40e40506f",
+      "transformation": "EXIF orientation corrected and uniformly resized only; no crop or other edit"
+    }
+  }
+}

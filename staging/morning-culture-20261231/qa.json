@@ -1,0 +1,15 @@
+{
+  "id": "morning-culture-20261231",
+  "title": "Günaydın Özmacırlar | Bir Şehrin Hafızası: Akhisar kültürü ve spor",
+  "actualDuration": 688.987696,
+  "durationSeconds": 688.988,
+  "frames": 20669,
+  "bytes": 39683273,
+  "sha256": "0fe4e35cefefb5d434b2785b167f677216d9932787dc0afec0ac2a03877fe073",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "levels": {
+    "mean_volume": -22.1,
+    "max_volume": -4.6
+  }
+}

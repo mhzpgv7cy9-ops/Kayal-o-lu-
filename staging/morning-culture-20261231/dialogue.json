@@ -1,0 +1,154 @@
+{
+  "headlines": [
+    {
+      "name": "01-f",
+      "display": "Yıl sonu dosyası • Bir şehrin hafızası",
+      "narration": "Günaydın Özmacırlar. Yılın son sabahında bir maç sonucundan, bir puan tablosundan daha geniş bir hikâyeye bakalım. Akhisar'ın sokaklarına, müzesine, eski taşlarına, kütüphanesine ve spor alanlarına doğru küçük bir yolculuk yapacağız. Bu bir son dakika bülteni değil; geçmişten bugüne taşıdığımız değerleri konuşacağımız bir kültür ve spor dosyası. Ozan, yaşadığımız şehri tanımak için nereden başlayalım?"
+    },
+    {
+      "name": "02-m",
+      "display": "Tiyatira • Kentin altında tarih",
+      "narration": "Selin, en güzel başlangıç bence yürüyerek ulaşabileceğimiz bir yer. Akhisar'ın merkezindeki Tepe Mezarlığı ören yeri, antik Tiyatira kentinin bugün görülebilen parçalarından biri. Uzaklara gitmeden, günlük hayatın devam ettiği sokakların yanı başında geçmişle karşılaşıyoruz. Kentin kökleri erken tunç çağına kadar uzanıyor. Bu taşlara bakmak, bir şehrin yalnızca bugünkü binalarından ibaret olmadığını hatırlatıyor.",
+      "media": "ruins"
+    },
+    {
+      "name": "03-f",
+      "display": "Tiyatira • Ticaret yollarının kavşağı",
+      "narration": "Antik Tiyatira'yı önemli kılan şeylerden biri de konumuydu. Batı Anadolu'nun farklı merkezlerine giden yolların birleştiği bir noktadaydı. Ticaret açısından değerliydi ve dokumacılık merkezlerinden biri olarak tanınıyordu. Bugün ekrandaki gerçek fotoğrafta sütunları görüyoruz. Bu sütunları bir zamanlar burada yaşamış insanların gündelik hayatına açılan bir pencere gibi düşünmek mümkün. Bir alışverişi, bir yolculuğu veya bir zanaatkârın çalışmasını hayal edebiliriz; ama tarihin kanıtını taş ve buluntular oluşturuyor.",
+      "media": "columns"
+    },
+    {
+      "name": "04-m",
+      "display": "Tepe Mezarlığı • Roma dönemi kalıntıları",
+      "narration": "Kazılarda Roma döneminden sütunlu bir caddeye, mimari parçalara ve sikkelere ulaşıldı. Bir sikke sadece para birimi hakkında değil, bir toplumun başka yerlerle kurduğu ilişkiler hakkında da ipucu verebilir. Mimari parçalar ise yapı tekniğini anlamamıza yardımcı oluyor. Kazının anlamı, toprağın altından çıkan eşyayı hemen alıp bir vitrine yerleştirmekten ibaret değil; nesnenin nereden, hangi katmandan geldiğini de kayda geçirmek."
+    },
+    {
+      "name": "05-f",
+      "display": "Akhisar Müzesi • Eski okul, yeni hafıza",
+      "narration": "Tam burada müzeye geçelim. Akhisar Müzesi, daha önce Ali Şefik Ortaokulu ve öğretmenevi olarak kullanılan bir binada on sekiz Mayıs iki bin on iki tarihinde açıldı. Akhisar ve çevresinde bulunan arkeolojik ve etnografik eserler burada bir araya getirildi. Eski bir eğitim binasının kültürel bir mekâna dönüşmesi güzel bir örnek. Bir zamanlar öğrencilerin geçtiği koridorlarda şimdi başka kuşakların ürettiği eşyaları inceliyoruz.",
+      "media": "museum"
+    },
+    {
+      "name": "06-m",
+      "display": "Müze • Küçük nesnelerin anlattıkları",
+      "narration": "Ekranda farklı dönemlere ait pişmiş toprak kandiller var. Bu tür nesneler geçmişi yalnızca kralların, büyük binaların veya önemli savaşların üzerinden okumamak gerektiğini gösteriyor. İnsanlar evlerini aydınlatıyor, çanaklar kullanıyor, yemek hazırlıyor, üretiyor ve çalışıyordu. Bir kandilin biçimine bakıp o dönemin tamamı hakkında hüküm vermek doğru olmaz; ama öteki buluntularla beraber her parça resmin bir bölümünü tamamlar.",
+      "media": "lamps"
+    },
+    {
+      "name": "07-f",
+      "display": "Gökçeler • Taşa işlenen bir iz",
+      "narration": "Bir başka gerçek müze fotoğrafımız Akhisar'ın Gökçeler Mahallesi'nde bulunan kireçtaşı kabartmaya ait. Eserin milattan önce beşinci yüzyıla tarihlendiği ve erkek figürünün elinde bir kuş tuttuğu belirtiliyor. Bu örneği şehir merkezinden daha geniş bir coğrafyaya bakmak için seçtik. Akhisar'ın tarihini anlatırken yalnızca merkezdeki kalıntılara değil, çevrede yer alan mahallelerde keşfedilen eserlere de önem vermek gerekiyor.",
+      "media": "relief"
+    },
+    {
+      "name": "08-m",
+      "display": "Müze • Üretim ve ustalık",
+      "narration": "Müzede yer alan etnografik koleksiyon da aynı derecede kıymetli. Ekranda bir halı dokuma tezgâhı görüyorsun Selin. Her ipliğin doğru yere geçmesi, sabır ve beceri gerektiriyor. İnsanlar desenleri kuşaktan kuşağa aktarabiliyor ama her usta kendi işçiliğiyle o geleneğe yeni bir katkı yapıyor. Müzede böyle bir tezgâh görmek, bir ürünün yalnızca son halini değil, onu ortaya çıkaran üretim sürecini düşünmemizi sağlıyor.",
+      "media": "loom"
+    },
+    {
+      "name": "09-f",
+      "display": "Şehri tanımak • Bir aile gezisi",
+      "narration": "Bu yüzden müze gezisini yalnızca okulda verilen bir ödev gibi görmemek gerektiğini düşünüyorum. Bir çocukla müzede dolaşırken ona uzun tarih ezberletmek yerine, bu eşya ne işe yarıyordu, bugün buna benzer ne kullanıyoruz, diye sormak çok güzel bir başlangıç olabilir. Bir genç de kendi ilgi alanını bulabilir; çizim merakı olan biri bir kabartmaya, tarihe ilgi duyan biri yazılı bir belgeye daha dikkatli bakabilir."
+    },
+    {
+      "name": "10-m",
+      "display": "Zeynelzade • Bilginin saklandığı yer",
+      "narration": "Akhisar'ın hafızasında taşlar kadar kitaplar da var. Hashoca Camii avlusundaki tarihi Zeynelzade Kütüphanesi, ilçenin ilk kütüphanesi olarak tanıtılıyor. Belediye kayıtlarında vakfın başlangıcında dokuz yüz yirmi üç el yazması eserden oluşan bir koleksiyondan söz ediliyor. Aralarında Kâtip Çelebi'nin çok önemli bibliyografya çalışması da bulunuyor. Bir kütüphanenin kurulması, yaşadığı dönemin insanlarının sonraki nesillere bilgi bırakma isteğini ortaya koyuyor.",
+      "media": "library"
+    },
+    {
+      "name": "11-f",
+      "display": "Zeynelzade • Mimari ve koruma",
+      "narration": "Bu gerçek fotoğrafta tarihi kütüphanenin girişini görüyoruz. Kütüphaneyi korumak yalnızca içindeki kitapları saklamak anlamına gelmiyor; yapının mimarisini ve bulunduğu çevreyi de korumak gerekiyor. Belediyenin açıklamalarında yapının kültür hayatına kazandırılması için restorasyon çalışmalarından bahsediliyor. Yeni yılı karşılarken böyle tarihi mekânların bir kent için ne anlama geldiğini çocuklarımıza anlatmamız, geçmiş ile gelecek arasında sağlam bir bağ kurmamıza yardımcı olur.",
+      "media": "librarydoor"
+    },
+    {
+      "name": "12-m",
+      "display": "Kütüphane • Sadece kitap ödünç almak değil",
+      "narration": "Kütüphanelerin güzel yanı, farklı merakları aynı çatı altında toplayabilmesi. Futbolu seven biri spor tarihi okuyabilir, mimariye meraklı olan biri eski yapıların planlarını araştırabilir. Bir mahalle kulübü bile arşivindeki fotoğrafları, eski belgeleri ve formaları belirli bir düzen içinde sakladığında geleceğe ulaşan bir kaynak oluşturur. İnsanların hatırladığı ayrıntılar değerli; ancak belleğimizi belgelerle desteklemek, yıllar sonra bu bilgiyi başkalarına aktarırken daha güvenilir hale getiriyor.",
+      "media": "ornaments"
+    },
+    {
+      "name": "13-f",
+      "display": "Zeytin • Akhisar'ın üretim kimliği",
+      "narration": "Taş, toprak ve kitaplardan şimdi sofralarımıza geçelim. Akhisar denildiğinde zeytini anmadan olmaz. Tarım ilçenin ekonomik hayatında önemli bir yer tutuyor; özellikle sofralık yeşil zeytin üretimi öne çıkıyor. Tütün de geçmişte önemli bir yer tutmuş. Bu değişim, bir şehrin üretim kimliğinin zaman içinde dönüşebildiğini gösteriyor. Üreticinin bilgisi, yerel ekonominin ve ailelerin hayatının güçlü bir parçası."
+    },
+    {
+      "name": "14-m",
+      "display": "Domat ve Uslu • Köklü iki çeşit",
+      "narration": "Akhisar Domat Zeytini ve Akhisar Uslu Zeytini, yöremizin iki coğrafi işaretli ürünü. İkisi de iki bin on iki yılında menşe adı olarak tescillenmiş. Domat çeşidinin yeşil sofralık zeytin olarak değerlendirilmesi, Uslu'nun ise olgunlukta koyu renk alması kayıtlardaki özellikler arasında. Bu iki ürünün özelliklerini öğrenmek, zeytinlerin hepsini aynı isimle ve aynı beklentiyle değerlendirmemek için güzel bir fırsat."
+    },
+    {
+      "name": "15-f",
+      "display": "Coğrafi işaret • Ürünün kimliğini korumak",
+      "narration": "Ozan, coğrafi işaret deyince aklımıza bazen yalnızca ambalaj üzerindeki bir işaret geliyor. Oysa orada ürünün belirli bir coğrafyayla ilişkisinin korunması, üretim koşullarının tanımlanması ve denetlenmesi gibi daha geniş bir mesele var. Akhisar Domat ve Uslu zeytinyağları da iki bin yirmi iki yılında mahreç işareti olarak tescil edildi. İsimlerin korunması, ürünün geldiği yörenin emeğinin tanınması açısından önemli."
+    },
+    {
+      "name": "16-m",
+      "display": "Akhisar köftesi • Yerel tat",
+      "narration": "Zeytinin yanında başka bir tanıdık tat daha var: Akhisar köftesi. İki bin on sekiz yılında mahreç işareti olarak tescil edilen yerel lezzetlerden biri. Ekrandaki fotoğraf iki bin on yedi yılından gerçek bir Akhisar köftesi sunumu. Şehir kültüründe yemeklerin yeri büyük. Çünkü sofraya oturmak, aynı zamanda insanlarla vakit geçirmek, konuşmak ve birlikte bir hatıra oluşturmaktır.",
+      "media": "kofte"
+    },
+    {
+      "name": "17-f",
+      "display": "Kültürel değer • Her kuşak yeni bir halka",
+      "narration": "Yerel ürünlere böyle bakınca tarih yalnızca geçmişte kalan bir şey olmaktan çıkıyor. Bir üretici, bir aşçı, bir zanaatkâr veya bir öğretmen bugün yaptığı işle bir şehirdeki ortak hayatı şekillendiriyor. Yeni nesiller de bu bilgiyi öğrenip kendi yöntemleriyle geliştirebilirler. Elbette her geleneği aynı biçimde sürdürmek zorunda değiliz; önemli olan onu tanımak ve nereden geldiğini anlamak."
+    },
+    {
+      "name": "18-m",
+      "display": "Akhisar'ın spor hafızası • 2018",
+      "narration": "İşte bu noktada sporla kültür arasında bir bağ kurabiliriz. Akhisar'ın futbol hafızasında iki bin on sekiz yılının özel bir yeri var. On Mayıs günü Türkiye Kupası finali Diyarbakır'da oynandı. Akhisarspor, Fenerbahçe'yi üç iki yenerek kupanın sahibi oldu. Bir ilçe takımının ulusal ölçekte elde ettiği bu başarı geçmiş bir olay; bugün için yeni bir maç sonucu değil."
+    },
+    {
+      "name": "19-f",
+      "display": "Stadyum • 28 Ocak 2018",
+      "narration": "Aynı yıl Akhisar'ın yeni stadyumu da açıldı. Açılış yirmi sekiz Ocak iki bin on sekiz günü yapıldı ve takım Antalyaspor karşılaşmasıyla yeni stadına kavuştu. Stadyumlar yalnızca maçın oynandığı yerler değil; taraftarlar için bir araya gelinen ve ortak duyguların yaşandığı mekânlar."
+    },
+    {
+      "name": "20-m",
+      "display": "Spor • Kupa dışında da hikâye var",
+      "narration": "Başarıyı yalnızca kaldırılan kupayla ölçmeyelim. Bir semt takımının düzenli idman yapabilmesi, bir altyapı sporcusunun antrenmanlara başlaması veya bir ailenin çocuğunun spor yapmasına destek olması da bu hikâyenin bir parçası. Büyük bir takımın basına yansıyan başarısı kadar, saha kenarında sürdürülen emek de önemli. O emeği görünür kılmak, yerel spor kültürünü anlamanın en doğru yollarından biri."
+    },
+    {
+      "name": "21-f",
+      "display": "Gölet • Spor ve kamusal alan",
+      "narration": "Üstelik spor alanı deyince sadece stadyumu düşünmemek gerekiyor. Akhisar Belediyesi'nin geçmiş yıllardaki Gölet alanı çalışmalarına ilişkin açıklamalarında futbol, basketbol, tenis ve voleybol sahaları, açık hava egzersiz alanları ve çocuk oyun parkurlarından söz ediliyor. Hüsnü Kahraman Kültür Parkı içerisinde yer alan bu alanlar, sporun bir maç bileti almadan da gündelik hayatın parçası olabilmesi fikri için önemli."
+    },
+    {
+      "name": "22-m",
+      "display": "Gölet • Sokak basketbolu arşivi",
+      "narration": "Çağlak Festivali kapsamında burada düzenlenen bir sokak basketbolu turnuvası da belediyenin haber arşivinde kayıtlı. Erkek ve kız takımlarının farklı yaş kategorilerinde üçe üç basketbol oynadığı bir etkinlikten söz ediliyor. Bu geçmiş organizasyonu hatırlatmamızın nedeni, sporun futbol sahasıyla sınırlı olmadığını göstermek. Mahallede bir basketbol potası veya bir voleybol filesi olması, yeni ilgi alanlarına kapı açabilir."
+    },
+    {
+      "name": "23-f",
+      "display": "Spor ve şehir • Yüzme, jimnastik, farklı branşlar",
+      "narration": "Akhisar'da belediyenin iki bin yirmi iki yılında yenilediğini bildirdiği Erdoğan Kanburoğlu Olimpik Yüzme Havuzu ve Spor Kompleksi de bu çeşitliliğe bir örnek. Geçmiş duyurularda spor salonu ile jimnastik ve yüzme gibi farklı faaliyetlerden bahsediliyor. Bir kentin farklı spor dallarına yer açmasının, çocukların ve yetişkinlerin kendilerine uygun bir hareket biçimi bulmasını kolaylaştırabileceğini konuşuyoruz."
+    },
+    {
+      "name": "24-m",
+      "display": "Farklı yaşlar • Aynı şehir",
+      "narration": "Sporla tanışmak için herkesin aynı seviyede olması gerekmez Selin. Çocuk oyunla başlar, yetişkin düzenli bir uğraş arayabilir, bir başkası da müsabakaları izlemekten keyif alır. Önemli olan farklı yaş ve yetenek düzeyindeki insanlara açık, güvenli ve saygılı bir kültür oluşturmak. Bir müsabaka salonunun, bir mahalle sahasının veya bir parkın değerini, sadece kaç kişinin şampiyon olduğuyla ölçemeyiz."
+    },
+    {
+      "name": "25-f",
+      "display": "Tribün kültürü • Saygı ve aidiyet",
+      "narration": "Akhisar’ın eski şehir stadı da kentin spor hafızasının bir parçası. Şehirlerin değişmesiyle spor mekânları da değişiyor. Tribün hafızası, yıllar içinde biriken ortak sevinçler ve zaman zaman yaşanan hayal kırıklıklarıyla oluşuyor. Bir takımı desteklemek, başka bir takımın taraftarına saygı duymayı engellememeli. Amatör maçta da profesyonel maçta da spora yakışan tutum, oyunun içinde kalabilmektir."
+    },
+    {
+      "name": "26-m",
+      "display": "Yeni nesiller • Bir arşiv önerisi",
+      "narration": "Yeni yıl için küçük bir önerimiz var. Ailenizde veya mahallenizde eskiden spor yapmış, bir zanaatla uğraşmış, müzeye veya kütüphaneye emek vermiş birini tanıyorsanız, ondan izin alarak anılarını kaydetmeyi düşünebilirsiniz. Fotoğrafların tarihini, yerini ve kimlerin göründüğünü doğru şekilde not edin. Bir gün bu kayıtlar, sonraki kuşağın kendi yaşadığı yeri daha iyi anlamasına yardımcı olabilir."
+    },
+    {
+      "name": "27-f",
+      "display": "Bir şehrin hafızası • Yılın son sabahı",
+      "narration": "Bugünkü yolculuğumuzda antik kentin kalıntılarından müzeye, tarihi kütüphaneden zeytine, yerel lezzetlerden spor alanlarına uzandık. Bunlar farklı başlıklar ama hepsinin ortak noktası var: Bir şehrin değerini orada yaşayan insanlar oluşturuyor. Bir zeytin üreticisinin, bir kütüphanecinin, bir öğretmenin, bir spor emekçisinin katkısı birbirinden farklı olabilir; fakat yaşadığımız yere ait ortak hafızayı birlikte büyütüyoruz."
+    },
+    {
+      "name": "28-m",
+      "display": "Günaydın Özmacırlar • Yeni yıla bir dilek",
+      "narration": "Yılın son sabahında bütün Özmacırlara, Akhisar'da ve başka şehirlerde bizi izleyen herkese güzel bir gün diliyoruz. Yeni yılda daha çok spor yapabildiğimiz, tarihimize sahip çıkabildiğimiz, çocuklarımızın merakına alan açtığımız bir şehir olsun. Müzeyi gezmek, bir kütüphaneye uğramak veya bir müsabakayı saygıyla izlemek, küçük ama değerli adımlar. Günaydın Özmacırlar kültür ve spor dosyasının sonuna geldik. Yayınımız devam ediyor."
+    }
+  ]
+}
