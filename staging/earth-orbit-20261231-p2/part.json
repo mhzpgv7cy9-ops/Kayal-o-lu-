@@ -1,0 +1,162 @@
+{
+  "part": 2,
+  "title": "Yeryüzü Yörüngeden | Bulutların dili",
+  "output": "yeryuzu-yorungeden-p2.mp4",
+  "assets": [
+    {
+      "id": "s01",
+      "file": "ISS075-E-29087-34019-20260729-Day.mp4",
+      "category": "day",
+      "declaredFrames": 4933,
+      "url": "https://eol.jsc.nasa.gov/BeyondThePhotography/CrewEarthObservationsVideos/AutomaticallyGenerated/ISS075-E-29087-34019-20260729-Day.mp4",
+      "sha256": "aea10a39e0735f36efa61bf82b77691b828b3d800671d6fdbd0fbf900c3832fb",
+      "sizeBytes": 73174618,
+      "durationSeconds": 197.32,
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 854,
+        "avg_frame_rate": "25/1",
+        "duration": "197.320000",
+        "nb_frames": "4933",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "audioStreams": 0,
+      "start": 5,
+      "seconds": 185
+    },
+    {
+      "id": "s02",
+      "file": "ISS074-E-862582-866319-20260721-Day.mp4",
+      "category": "day",
+      "declaredFrames": 3738,
+      "url": "https://eol.jsc.nasa.gov/BeyondThePhotography/CrewEarthObservationsVideos/AutomaticallyGenerated/ISS074-E-862582-866319-20260721-Day.mp4",
+      "sha256": "104d08e8e048f4fb3f59715ddb4506a7bee6a91e280460a5ef583edc4dcee7b0",
+      "sizeBytes": 63220383,
+      "durationSeconds": 149.52,
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 854,
+        "avg_frame_rate": "25/1",
+        "duration": "149.520000",
+        "nb_frames": "3738",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "audioStreams": 0,
+      "start": 7,
+      "seconds": 135
+    },
+    {
+      "id": "s03",
+      "file": "ISS075-E-25398-29083-20260727-Day.mp4",
+      "category": "day",
+      "declaredFrames": 3686,
+      "url": "https://eol.jsc.nasa.gov/BeyondThePhotography/CrewEarthObservationsVideos/AutomaticallyGenerated/ISS075-E-25398-29083-20260727-Day.mp4",
+      "sha256": "87de152152becef30815f774f5579e7384c08311aeb406e500728b9c906823ef",
+      "sizeBytes": 58510949,
+      "durationSeconds": 147.44,
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 854,
+        "avg_frame_rate": "25/1",
+        "duration": "147.440000",
+        "nb_frames": "3686",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "audioStreams": 0,
+      "start": 6,
+      "seconds": 135
+    },
+    {
+      "id": "s06",
+      "file": "ISS074-E-472570-475874-20260412-Day.mp4",
+      "category": "day",
+      "declaredFrames": 3305,
+      "url": "https://eol.jsc.nasa.gov/BeyondThePhotography/CrewEarthObservationsVideos/AutomaticallyGenerated/ISS074-E-472570-475874-20260412-Day.mp4",
+      "sha256": "b704d40cb0d16cd2a1aa4bc87c03bec8d3e499575cd39ff78555bc6edb7217dd",
+      "sizeBytes": 46673806,
+      "durationSeconds": 132.2,
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 854,
+        "avg_frame_rate": "25/1",
+        "duration": "132.200000",
+        "nb_frames": "3305",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "audioStreams": 0,
+      "start": 10,
+      "seconds": 85
+    }
+  ],
+  "blocks": [
+    {
+      "name": "p2s01",
+      "title": "Atmosferin canlı perdesi",
+      "narration": "Yeryüzü Yörüngeden belgeselimizin ikinci bölümünde, Dünya’nın etrafındaki atmosferi ve suyun gökyüzündeki yolculuğunu inceliyoruz. Ekrandaki gerçek fotoğraf dizileri, Uluslararası Uzay İstasyonu’ndan iki bin yirmi altı yılında yapılan gözlemlerden oluşturuldu. Uzaydan bakıldığında, hava dediğimiz görünmez ortamın varlığını çoğunlukla bulutlar haber verir. Bulutların beyazlığı, havada asılı kalan son derece küçük su damlacıkları ve buz kristallerinin Güneş ışığını dağıtmasından kaynaklanır. Bu görüntülerde kimi zaman geniş perdeler, kimi zaman küçük kümeler, kimi zaman da birbirinden farklı tabakalar görülür. Burada herhangi bir bulutun adını yalnızca biçimine bakarak kesinleştirmeyeceğiz; onun yerine bütün bulutları oluşturan fiziksel süreçleri ele alacağız."
+    },
+    {
+      "name": "p2s02",
+      "title": "Buharlaşma ve ilk adım",
+      "narration": "Suyun büyük yolculuğu, yeryüzü ile atmosfer arasında gidip gelmesiyle sürer. Güneş’in sağladığı enerji, okyanusların, göllerin ve toprağın yüzeyindeki suyun bir bölümünün gaz haline geçmesini sağlar. Bitkiler de yaprakları üzerinden atmosfere su buharı aktarır. Su buharı normal koşullarda gözle görünmez. Bu nedenle gökyüzünde gördüğümüz beyaz oluşum, buharın kendisi değil, onun yeniden yoğunlaşmasıyla oluşan küçük su damlacıkları veya buz kristalleridir. Yeryüzünün farklı bölgeleri farklı miktarda enerji aldığından buharlaşma da her yerde aynı hızda gerçekleşmez. Okyanuslar suyun büyük depoları olarak bu dolaşımın önemli bir parçasıdır. Ancak havanın taşıdığı su sınır tanımaz; rüzgârlarla uzak bölgelere ulaşabilir."
+    },
+    {
+      "name": "p2s03",
+      "title": "Bir bulut nasıl doğar",
+      "narration": "Hava kütlesi yükseldikçe çevresindeki basınç genellikle azalır. Genişleyen ve soğuyan havanın taşıyabildiği su buharı miktarı da değişir. Uygun sıcaklık ve nem koşullarında su buharı, havadaki çok küçük parçacıkların çevresinde yoğunlaşmaya başlar. Bu parçacıklar arasında deniz tuzları ve doğal tozlar gibi kaynaklardan gelen aerosoller bulunabilir. Bir araya gelen çok sayıda damlacık, daha yüksek ve soğuk yerlerde ise buz kristalleri, gözle görülür bir bulut oluşturur. Bulutlar bu nedenle yalnızca suyun varlığını değil, havanın hareketini de anlamamıza yardımcı olur. Bir bulutun zaman içindeki değişimi, atmosferdeki yükselen ve alçalan hava akımlarının ipuçlarını verebilir."
+    },
+    {
+      "name": "p2s04",
+      "title": "Bulut biçimleri ve hareket",
+      "narration": "Yeryüzünden gökyüzüne baktığımızda bir bulutun yalnızca alt bölümünü görürüz. Yörüngeden bakış, çoğu zaman bulutların üstünü ve geniş alanlara dağılışını gösterir. Farklı rüzgârlar ve sıcaklık koşulları, bulutların çok çeşitli şekiller almasına neden olabilir. Kimi bulutlar ince şeritler halinde yayılırken kimileri geniş kümeler oluşturur. Dağ sıraları, kıyılar ve büyük hava sistemleri bu desenleri etkileyebilir. Yine de tek bir fotoğrafın bize bütün meteorolojik bilgileri vermediğini unutmamak gerekir. Bir bulutun yüksekliğini, sıcaklığını ve taşıdığı su miktarını ölçmek için özel araçlar kullanılır. Uzaydan çekilen sıradan görüntüler, bu daha ayrıntılı ölçümlere görsel bir bağlam sağlayabilir."
+    },
+    {
+      "name": "p2s05",
+      "title": "Yağış ve yüzey suları",
+      "narration": "Bulutlardaki su damlacıkları veya buz kristalleri uygun koşullarda büyüyerek ağırlaşır. Yerçekimi ve hava hareketleri sonucunda bir bölümü yağmur, kar ya da başka yağış türleri halinde yeryüzüne ulaşır. Toprağa düşen suyun bir kısmı yer altına sızar, bir kısmı yüzeyde akarak dereleri ve nehirleri besler. Bitkiler bu suyun bir bölümünü kullanır; geri kalanı çeşitli yollarla tekrar atmosfere ya da denizlere dönebilir. Böylece su döngüsü sürekli devam eder. Bu dolaşımın zamanlaması ve miktarı tarım, içme suyu ve doğal ekosistemler açısından büyük önem taşır. Dünya’nın uzaydan gözlemlenmesi, geniş bölgelerdeki yağışları ve su kaynaklarını değerlendirmek için önemli bir yardımcıdır."
+    },
+    {
+      "name": "p2s06",
+      "title": "Bulutlar ve enerji dengesi",
+      "narration": "Bulutların Dünya’nın sıcaklığı üzerinde de etkileri vardır. Açık renkli bulutların bir bölümü Güneş’ten gelen ışığı tekrar uzaya yansıtır. Bu, yüzeyin alacağı enerjiyi azaltabilir. Bulutlar aynı zamanda yeryüzü ve atmosfer tarafından yayılan ısı enerjisinin geçişini de etkiler. Ortaya çıkan toplam etki, bulutun yüksekliğine, kalınlığına, türüne ve günün saatine göre değişebilir. Bu nedenle bütün bulutlar Dünya’yı aynı yönde ve aynı miktarda etkilemez. Bilim insanları yıllar boyunca yapılan uydu gözlemlerinden faydalanarak bu enerji alışverişini araştırırlar. Böyle bir araştırmanın konusu yalnızca bugün gördüğümüz gökyüzü değil, yeryüzünün uzun vadede nasıl değiştiğidir."
+    },
+    {
+      "name": "p2s07",
+      "title": "Hava gözlem uyduları",
+      "narration": "Görüntülerimizin kaynağı insanlı Uluslararası Uzay İstasyonu. Ancak meteorolojik araştırmalar, özel olarak tasarlanmış insansız uydularla da yürütülür. Bazı uydular Dünya’nın dönüşüyle uyumlu bir yörüngede kalır ve aynı geniş coğrafyaya sürekli bakabilir. Böylece bir hava sisteminin saatler içindeki hareketini takip etmek kolaylaşır. Başka uydular ise kutuplara yakın yörüngeler boyunca ilerler ve farklı bölgelerden ölçümler toplayarak küresel kapsam sağlar. Bu iki yaklaşım birbirini tamamlar. Görünür ışıkla alınan görüntülerin yanında kızılötesi ölçümler, bulutların sıcaklığı ve atmosferdeki su buharı hakkında başka bilgiler sunar. Meteoroloji bu verileri yerdeki gözlemler ve hesaplama modelleriyle birlikte değerlendirir."
+    },
+    {
+      "name": "p2s08",
+      "title": "Hava ile iklimin farkı",
+      "narration": "Bir uzay fotoğrafı, belirli bir anda ve belirli bir yerdeki durumu yansıtır. Hava durumu da saatler ya da günler içinde değişebilen koşulları ifade eder. İklim ise daha uzun dönemlerdeki sıcaklık, yağış ve başka atmosfer olaylarının düzeniyle ilgilidir. Bu nedenle tek bir çok sıcak, soğuk veya bulutlu günün görüntüsüyle bir ülkenin iklimi hakkında kesin bir sonuca varmak doğru olmaz. Bilimsel değerlendirme için uzun süre boyunca, karşılaştırılabilir yöntemlerle toplanmış kayıtlar gerekir. Uydu gözlemleri bu uzun kayıtların oluşturulmasında büyük önem taşır. İzlediğimiz arşiv görüntüleri de geçmişteki bir anın korunmasına örnektir. Gelecekteki araştırmalar için güvenilir veriler, bugünün dikkatli gözlemleriyle birikir."
+    },
+    {
+      "name": "p2s09",
+      "title": "Suya yeniden bakmak",
+      "narration": "Bir damla su ile büyük bir okyanus, aynı dolaşımın farklı ölçeklerdeki parçalarıdır. Yeryüzünden yükselen suyun bulutlar yoluyla taşınması, yağışlarla toprağa dönmesi ve akarsularla denizlere ulaşması Dünya’nın yaşayan sistemini birbirine bağlar. Bulutların uzaydan izlenen hareketi, bu yolculuğun görünür bölümlerinden biridir. Kamera kaydındaki her beyaz oluşumu ayrı ayrı tanımlamak yerine atmosferin bir bütün olarak nasıl çalıştığını düşünmek daha anlamlı olabilir. Bilimin amacı görünüşün arkasındaki bu ilişkileri açığa çıkarmaktır. Bir sonraki bölümde bakışımızı yeniden yeryüzüne çevireceğiz; karaların, suların ve insan faaliyetlerinin geniş ölçekte bıraktığı izleri konuşacağız. Şimdilik gerçek yörünge görüntülerini izlemeyi sürdürelim."
+    }
+  ],
+  "factSources": [
+    "https://science.nasa.gov/kids/earth/how-do-clouds-form/",
+    "https://science.nasa.gov/kids/earth/what-is-the-water-cycle/",
+    "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+    "https://science.nasa.gov/earth/earth-observatory/global-maps/cloud-fraction-water-vapor/",
+    "https://www.noaa.gov/jetstream/weather-satellites",
+    "https://www.ospo.noaa.gov/products/imagery/faq/index.html"
+  ]
+}
