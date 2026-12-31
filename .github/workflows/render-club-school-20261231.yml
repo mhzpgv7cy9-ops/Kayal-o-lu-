@@ -1,0 +1,92 @@
+name: Amateur Club School four original episodes (isolated staging)
+on:
+  push:
+    branches: ['staging/club-school-20261231']
+    paths: ['staging/club-school-20261231/academy.json', '.github/workflows/render-club-school-20261231.yml']
+permissions:
+  contents: write
+concurrency:
+  group: club-school-20261231
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.ref == 'refs/heads/staging/club-school-20261231'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/club-school-20261231
+          fetch-depth: 1
+          sparse-checkout: staging/club-school-20261231
+      - name: Render and individually verify four original episodes
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$GITHUB_WORKSPACE/staging/club-school-20261231"
+          work="$RUNNER_TEMP/club-school"
+          mkdir -p "$work"
+          cp "$root/academy.json" "$root/prepare.py" "$work/"
+          cd "$work"
+          curl -fsSL --retry 3 --max-time 180 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2882a82079e67ca8e51da1dcfdf6a62debcb4bd8/staging/noon-sport-20261231/input.zip' -o input.zip
+          echo '4826dafab0e40acf0296694b408e83c568b9d38ff8bb5f83ba245b3c1c24a158  input.zip' | sha256sum -c -
+          unzip -q input.zip
+          echo '3cf7887805d7209d41d77ac2e8cb3590a5cd9a4552c4e2c5eca49bcad5126a44  local/host-rig.png' | sha256sum -c -
+          echo '707ac8b5148bf006a84ef2f35215036cf790194154a39c841e466c9e5edbd0d8  local/ks-tv-playout-logo.png' | sha256sum -c -
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg
+          fi
+          ffmpeg -hide_banner -filters | grep rubberband
+          curl -fsSL --retry 3 --max-time 180 'https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip' -o rhubarb.zip
+          echo 'a9a9074862cff47b2d59b8bf399a678a3b0b74f9452ad6ad94cb292913dd8667  rhubarb.zip' | sha256sum -c -
+          unzip -q rhubarb.zip
+          echo 'd9aefa0627f843cd306333cc761368c4750ceddfa43236f0e607fa074249390c  Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb' | sha256sum -c -
+          chmod +x Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb
+          mkdir -p opencv-fast
+          bash ema/restore.sh
+          python3 -m venv renderenv
+          renderenv/bin/python -m pip install --disable-pip-version-check 'numpy==2.3.5' 'Pillow==12.0.0' 'scipy==1.16.3' 'opencv-python-headless==4.10.0.84'
+          source renderenv/bin/activate
+          sed -i 's/31 ARALIK 2026  •  ÖĞLE SPOR HABERLERİ/AMATÖR KULÜBÜN OKULU/g' local/render_duo.py
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for i in 1 2 3 4; do
+            cd "$work"
+            rm -rf local/voices local/adjusted local/cues local/clips part-photos
+            rm -f local/academy.mp4
+            mkdir -p local/voices local/adjusted local/cues local/clips
+            renderenv/bin/python prepare.py "$i"
+            EMA_THREADS=3 ema/venv/bin/python ema/render.py --feed local/dialogue.json --out local/voices --speed .94 --seed 73 --skip-existing > tts.log
+            tail -n 1 tts.log
+            OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 renderenv/bin/python local/render_all.py
+            final=local/academy.mp4
+            part="$root/part-$i"
+            mkdir -p "$part"
+            ffmpeg -nostdin -hide_banner -v info -xerror -threads 2 -i "$final" -map 0:v -map 0:a -af ebur128=peak=true -f null - 2> ebur.log
+            ffprobe -v error -show_streams -show_format -of json "$final" > "$part/probe.json"
+            python3 - "$final" "$part" "$i" <<'PY'
+          import pathlib,hashlib,sys,json,re
+          p=pathlib.Path(sys.argv[1]);q=pathlib.Path(sys.argv[2]);i=int(sys.argv[3]);d=json.loads((q/'probe.json').read_text());v,a=d['streams']
+          assert v['codec_name']=='h264' and v['width']==1280 and v['height']==720 and v['avg_frame_rate']=='30/1'
+          assert a['codec_name']=='aac' and a['sample_rate']=='48000' and a['channels']==2
+          dur=float(d['format']['duration']);assert 440<dur<730 and p.stat().st_size<90000000
+          assert abs(float(v['duration'])-float(a['duration']))<0.10
+          h=hashlib.sha256(p.read_bytes()).hexdigest();log=pathlib.Path('ebur.log').read_text().split('Summary:')[-1]
+          loud=float(re.search(r'I:\s+(-?[0-9.]+) LUFS',log).group(1));peak=float(re.search(r'Peak:\s+(-?[0-9.]+) dBFS',log).group(1));assert -19<=loud<=-14 and peak<=-1
+          data=json.loads(pathlib.Path('academy.json').read_text())['parts'][i-1]
+          m={'id':'club-school-20261231-part-'+str(i),'title':data['title'],'durationSeconds':dur,'actualDuration':dur,'frames':int(v['nb_frames']),'bytes':p.stat().st_size,'sha256':h,'fullDecodePassed':True,'format':'1280x720 H264 30fps AAC 48k stereo','integratedLUFS':loud,'truePeakDbTP':peak}
+          (q/'qa.json').write_text(json.dumps(m,ensure_ascii=False,indent=2));(q/'manifest.sha256').write_text(h+'  programme.mp4\n')
+          print('ACADEMY_QA_PASS',i,json.dumps(m,ensure_ascii=False),flush=True)
+          PY
+            cp "$final" "$part/programme.mp4"
+            cp local/rights.json local/media-rights.json local/dialogue.json local/programme.json "$part/"
+            cp -r part-photos "$part/photos"
+            (cd "$part"; sha256sum -c manifest.sha256)
+            cd "$GITHUB_WORKSPACE"
+            git add "staging/club-school-20261231/part-$i"
+            git commit -m "Verified Club School original episode $i, rights and QA"
+            git push origin HEAD:refs/heads/staging/club-school-20261231
+            echo "ACADEMY_COMMITTED_PART $i $(git rev-parse HEAD)"
+          done
