@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-31",
+  "researchCutoff": "2026-12-31 17.32 TSİ",
+  "voice": "Existing approved Kayalıoğluspor TV synthetic Münevver Şimşek V4, single offline voice EMA seed18",
+  "music": "None; no third-party audio or music",
+  "video": "Own original news cards and synthetic presenter, 12 CC-licensed or CC0 archival photos with visible author, date, license, proportional unchanged composition. No third-party broadcasts or likeness endorsement.",
+  "factualSources": [
+    {
+      "segment": "01-opening",
+      "sources": [
+        "https://www.paokbc.gr/en/news/team/3936-omer-yurtseven-joins-paok-until-2029"
+      ]
+    },
+    {
+      "segment": "02-omer",
+      "sources": [
+        "https://www.paokbc.gr/en/news/team/3936-omer-yurtseven-joins-paok-until-2029"
+      ]
+    },
+    {
+      "segment": "03-efes",
+      "sources": [
+        "https://www.euroleaguebasketball.com/en/news/efes-routs-barcelona-strazel-cordinier-return"
+      ]
+    },
+    {
+      "segment": "04-besiktas",
+      "sources": [
+        "https://www.euroleaguebasketball.com/en/games/2026-27/fc-bayern-munich-besiktas-fuzul-istanbul/e2026/198",
+        "https://bjk.com.tr/tr/fikstur/2/10/686/670/5094"
+      ]
+    },
+    {
+      "segment": "05-bsl",
+      "sources": [
+        "https://www.aa.com.tr/tr/spor/basketbol-super-liginde-14-haftanin-perdesi-yarin-acilacak/4176678",
+        "https://www.tbf.org.tr/ligler/10688/haberler"
+      ]
+    },
+    {
+      "segment": "06-turgutlu",
+      "sources": [
+        "https://www.turgutluyanki.com/turgutlu-belediyespor-melikgaziye-4-sayi-farkla-yenildi/124580",
+        "https://www.turgutluhaber.com/turgutlu-belediyespor-evinde-melikgazi-basketbola-maglup-oldu/34719/"
+      ]
+    },
+    {
+      "segment": "07-nba",
+      "sources": [
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
+        "https://www.sporekrani.com/home/day/2026-12-31"
+      ]
+    },
+    {
+      "segment": "08-basaksehir",
+      "sources": [
+        "https://ibfk.com.tr/haberler/ykt-filo-kulubumuzun-yeni-isim-sponsoru-oldu"
+      ]
+    },
+    {
+      "segment": "09-kocaeli",
+      "sources": [
+        "https://kocaelispor.com.tr/haber/tesekkurler-muharrem-cinan",
+        "https://www.aa.com.tr/tr/spor/kocaelispor-muharrem-cinan-ile-yollarini-ayirdi/4176665"
+      ]
+    },
+    {
+      "segment": "10-transfer",
+      "sources": [
+        "https://www.tottenhamhotspur.com/news/1272184",
+        "https://www.trabzonspor.org.tr/tr/haberler/kamuoyuna-duyuru-84-24-12-2026"
+      ]
+    },
+    {
+      "segment": "11-saudi",
+      "sources": [
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231",
+        "https://images.spl.com.sa/image/private/fl_attachment/prd/azyhwhq5kay9wqq335vy.pdf",
+        "https://www.spl.com.sa/en/fixtures-results"
+      ]
+    },
+    {
+      "segment": "12-volley",
+      "sources": [
+        "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53",
+        "https://fikstur.tvf.org.tr/FHS/MjAyNi0yMDI3/Sw%3D%3D/U1VMVEFOTEFS/Vm9kYWZvbmUgU3VsdGFubGFyIExpZ2k%3D"
+      ]
+    },
+    {
+      "segment": "13-tabletennis",
+      "sources": [
+        "https://www.akhisarpress.com/akhisar-seyh-isa-anadolu-lisesi-2026ya-kupayla-veda-etti"
+      ]
+    },
+    {
+      "segment": "14-chess",
+      "sources": [
+        "https://www.tsf.org.tr/haber/gm-ediz-guerel-duenya-ikincisi",
+        "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
+      ]
+    },
+    {
+      "segment": "15-chesswomen",
+      "sources": [
+        "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/",
+        "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
+      ]
+    },
+    {
+      "segment": "16-ski",
+      "sources": [
+        "https://assets.fis-ski.com/DB/v2/download/competition-attachment/a0412854-ff7d-499e-ab1b-23bd13c4f905.pdf",
+        "https://www.fis-ski.com/DB/general/event-details.html?eventid=63031&seasoncode=2027&sectorcode=JP",
+        "https://assets.fis-ski.com/DB/v2/download/competition-attachment/12055681-fcc7-45a7-8af5-debaac4dca30.pdf",
+        "https://assets.fis-ski.com/DB/v2/download/competition-attachment/02e97ebb-dd9c-4b62-8805-8514f71aee8c.pdf"
+      ]
+    },
+    {
+      "segment": "99-close",
+      "sources": []
+    }
+  ],
+  "photos": {
+    "omer": {
+      "file": "omer.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/9/9d/%C3%96mer_Yurtseven_77_Panathinaikos_BC_20241025_(2).jpg",
+      "label": "Ömer Yurtseven, Panathinaikos–Fenerbahçe • 25.10.2024",
+      "credit": "Zafer",
+      "license": "CC BY 4.0",
+      "note": "Fotoğraf | creativecommons.org/licenses/by/4.0/ | Orantılı görüntü.",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%96mer_Yurtseven_77_Panathinaikos_BC_20241025_(2).jpg"
+    },
+    "paok": {
+      "file": "paok.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/6/6e/PAOK_Sports_Arena_2026.jpg",
+      "label": "PAOK Sports Arena, Selanik • 31.10.2026",
+      "credit": "El Ivan Greco",
+      "license": "CC BY-SA 4.0",
+      "note": "Fotoğraf | creativecommons.org/licenses/by-sa/4.0/ | Orantılı görüntü.",
+      "source": "https://commons.wikimedia.org/wiki/File:PAOK_Sports_Arena_2026.jpg"
+    },
+    "efes": {
+      "file": "efes.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Basketball_Development_Center_20241229_(2).jpg",
+      "label": "Basketbol Gelişim Merkezi, Anadolu Efes–Karşıyaka • 29.12.2024",
+      "credit": "Zafer",
+      "license": "CC BY 4.0",
+      "note": "Fotoğraf | creativecommons.org/licenses/by/4.0/ | Orantılı görüntü.",
+      "source": "https://commons.wikimedia.org/wiki/File:Basketball_Development_Center_20241229_(2).jpg"
+    },
+    "wilbekin": {
+      "file": "wilbekin.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Scottie_Wilbekin_12_Be%C5%9Fikta%C5%9F_MB_Euroleague_20261118_(1).JPG",
+      "label": "Scottie Wilbekin, Beşiktaş–Real Madrid • 18.11.2026",
+      "credit": "Zafer",
+      "license": "CC BY-SA 4.0",
+      "note": "Fotoğraf | creativecommons.org/licenses/by-sa/4.0/ | Orantılı görüntü.",
+      "source": "https://commons.wikimedia.org/wiki/File:Scottie_Wilbekin_12_Be%C5%9Fikta%C5%9F_MB_Euroleague_20261118_(1).JPG"
+    },
+    "sap": {
+      "file": "sap.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/1/18/M%C3%BCnchen-Am_Riesenfeld_Olympiapark_SAP_Garden_170.jpg",
+      "label": "SAP Garden, Münih • 09.10.2024",
+      "credit": "GFreihalter",
+      "license": "CC BY-SA 4.0",
+      "note": "Fotoğraf | creativecommons.org/licenses/by-sa/4.0/ | Orantılı görüntü.",
+      "source": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen-Am_Riesenfeld_Olympiapark_SAP_Garden_170.jpg"
+    },
+    "wembanyama": {
+      "file": "wembanyama.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/6/65/Victor_Wembanyama_San_Antonio_Spurs_2024.jpg",
+      "label": "Victor Wembanyama, Portland–San Antonio • 13.12.2024",
+      "credit": "Frenchieinportland",
+      "license": "CC BY 4.0",
+      "note": "Fotoğraf | creativecommons.org/licenses/by/4.0/ | Orantılı görüntü.",
+      "source": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg"
+    },
+    "basaksehir": {
+      "file": "basaksehir.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Fatih_Terim_Stadium.jpg",
+      "label": "Başakşehir Fatih Terim Stadı • 17.11.2015",
+      "credit": "Maurice Flesier",
+      "license": "CC BY-SA 4.0",
+      "note": "Fotoğraf | creativecommons.org/licenses/by-sa/4.0/ | Orantılı görüntü.",
+      "source": "https://commons.wikimedia.org/wiki/File:Fatih_Terim_Stadium.jpg"
+    },
+    "richarlison": {
+      "file": "richarlison.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/0/05/Brazil_vs_Serbia_WC2022_Richarlison%2C_Vanja_Milinkovic-Savic%2C_Lukic_and_Veljkovic.jpg",
+      "label": "Richarlison, Brezilya–Sırbistan Dünya Kupası • 2022",
+      "credit": "Hossein Zohrevand / Tasnim News Agency",
+      "license": "CC BY 4.0",
+      "note": "Fotoğraf | creativecommons.org/licenses/by/4.0/ | Orantılı görüntü.",
+      "source": "https://commons.wikimedia.org/wiki/File:Brazil_vs_Serbia_WC2022_Richarlison%2C_Vanja_Milinkovic-Savic%2C_Lukic_and_Veljkovic.jpg"
+    },
+    "riyadstadium": {
+      "file": "riyadstadium.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/4/45/Alawwal_stadium.jpg",
+      "label": "Al-Awwal Park, Riyad • 24.04.2023",
+      "credit": "Alawaalpark stadium / Adel Alsharaee (EXIF)",
+      "license": "CC BY-SA 4.0",
+      "note": "Fotoğraf | creativecommons.org/licenses/by-sa/4.0/ | Orantılı görüntü.",
+      "source": "https://commons.wikimedia.org/wiki/File:Alawwal_stadium.jpg"
+    },
+    "manisa": {
+      "file": "manisa.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Manisa_BB_WV_TWVL_20261004_(1).JPG",
+      "label": "Manisa BBSK, Fenerbahçe karşılaşması • 04.10.2026",
+      "credit": "Zafer",
+      "license": "CC BY-SA 4.0",
+      "note": "Fotoğraf | creativecommons.org/licenses/by-sa/4.0/ | Orantılı görüntü.",
+      "source": "https://commons.wikimedia.org/wiki/File:Manisa_BB_WV_TWVL_20261004_(1).JPG"
+    },
+    "gurel": {
+      "file": "gurel.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/0/00/FIDE_Grand_Swiss_2025_Samarkand_Ediz_Gurel.jpg",
+      "label": "Ediz Gürel, Semerkant • 05.09.2025",
+      "credit": "TheBoburshokh",
+      "license": "CC0 1.0",
+      "note": "Fotoğraf | creativecommons.org/publicdomain/zero/1.0/ | Orantılı görüntü.",
+      "source": "https://commons.wikimedia.org/wiki/File:FIDE_Grand_Swiss_2025_Samarkand_Ediz_Gurel.jpg"
+    },
+    "prevc": {
+      "file": "prevc.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Nika_Prevc_W_1st_run_Lillehammer_22-11-26_(1).jpg",
+      "label": "Nika Prevc, Lillehammer • 22.11.2026",
+      "credit": "Tournasol7 / Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "note": "Fotoğraf | creativecommons.org/licenses/by-sa/4.0/ | Orantılı görüntü.",
+      "source": "https://commons.wikimedia.org/wiki/File:Nika_Prevc_W_1st_run_Lillehammer_22-11-26_(1).jpg"
+    }
+  }
+}
