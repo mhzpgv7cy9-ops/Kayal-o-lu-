@@ -1,0 +1,30 @@
+name: Independently verify published cinema agenda bytes
+on:
+  push:
+    branches: ['staging/sinemada-ne-var-raw-verify-20270101']
+    paths: ['.github/workflows/verify-sinemada-ne-var-raw.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Download final immutable asset and validate
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
+          curl -fsSL --retry 2 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e63594ad34be02861a758744ae87f5d82631d01e/staging/sinemada-ne-var-levelled-20270101/programme.mp4' -o final.mp4
+          test "$(wc -c < final.mp4)" = 8440524
+          echo '17107c1b20aa76bb5ace91b75c79d844ed7cb062e6595784a99bef4b4617385e  final.mp4' | sha256sum -c -
+          ffmpeg -nostdin -v info -threads 2 -xerror -i final.mp4 -map 0:v -map 0:a -af ebur128=peak=true -f null - 2> qa.log
+          tail -n 16 qa.log
+          ffprobe -v error -show_streams -show_format -of json final.mp4 > probe.json
+          python3 - <<'PY'
+          import json,re
+          p=json.load(open('probe.json'));v,a=p['streams'];assert v['codec_name']=='h264' and v['width']==1280 and v['height']==720 and v['avg_frame_rate']=='30/1' and int(v['nb_frames'])==10101 and a['codec_name']=='aac' and a['sample_rate']=='48000' and a['channels']==2
+          assert abs(float(p['format']['duration'])-336.7)<.05
+          s=open('qa.log').read().rsplit('Summary:',1)[-1];l=float(re.search(r'I:\s+(-?[\d.]+) LUFS',s).group(1));t=float(re.search(r'Peak:\s+(-?[\d.]+) dBFS',s).group(1));assert -19.2<l<-15 and t<=-1
+          print('FINAL RAW VERIFIED',{'bytes':8440524,'duration':336.7,'frames':10101,'lufs':l,'truePeak':t,'sha256':'17107c1b20aa76bb5ace91b75c79d844ed7cb062e6595784a99bef4b4617385e'})
+          PY
