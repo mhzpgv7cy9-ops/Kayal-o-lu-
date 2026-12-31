@@ -1,5 +1,5 @@
 """Render a newly voiced documentary, using only verified Commons file-page licences."""
-import pathlib,json,urllib.request,urllib.parse,time,hashlib,concurrent.futures as cf,subprocess as sp,sys,re,math,wave,io
+import pathlib,json,urllib.request,urllib.parse,urllib.error,time,hashlib,concurrent.futures as cf,subprocess as sp,sys,re,math,wave,io
 from lxml import html
 from PIL import Image,ImageOps,ImageDraw,ImageFont,ImageFilter
 ROOT=pathlib.Path.cwd(); P=ROOT/'local'
@@ -13,9 +13,15 @@ def fetch(url):
   try:
    req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 (compatible; KayalioglusporTV educational documentary; rights verification)'})
    with urllib.request.urlopen(req,timeout=90) as f:return f.read()
+  except urllib.error.HTTPError as err:
+   if n==3:raise
+   if err.code==429:
+    retry=err.headers.get('Retry-After','90');wait=int(retry) if retry.isdigit() else 90
+    print('Respecting Wikimedia Retry-After',wait,flush=True);time.sleep(max(wait,90))
+   else:time.sleep(8*(n+1))
   except Exception:
    if n==3:raise
-   time.sleep(3*(n+1))
+   time.sleep(10*(n+1))
 def text_nodes(t,q):
  return [x.text_content().strip() if not isinstance(x,str) else str(x) for x in t.xpath(q)]
 def normalized(s):return ' '.join(s.split())
@@ -51,21 +57,33 @@ def acquire(pair):
  desc=normalized(' '.join(text_nodes(t,'//td[@id="fileinfotpl_desc"]/following-sibling::td[1]')))[:500]
  href=text_nodes(t,'//div[contains(concat(" ",normalize-space(@class)," ")," fullImageLink ")]/a/@href')
  assert len(href)==1 and 'upload.wikimedia.org' in href[0],(title,href)
- url=href[0].split('?')[0]; data=fetch(url)
+ url=href[0].split('?')[0]
+ # Use standard thumbnails explicitly provided by Wikimedia (lower bandwidth); never generate arbitrary image sizes.
+ thumb=[]
+ for h in t.xpath('//a[contains(@href,"/thumb/")]/@href'):
+  m=re.search(r'/(\d+)px-',h)
+  if m and 'upload.wikimedia.org' in h and int(m.group(1))<=1920:thumb.append((int(m.group(1)),h.split('?')[0]))
+ thumb.sort(key=lambda pair:(pair[0]>=960,pair[0]<=1280,pair[0]),reverse=True)
+ if thumb:download_url=thumb[0][1]
+ else:
+  # Wikimedia supplies no thumbnail for small original files; source file may be used as provided.
+  download_url=url
+ print('IMAGE_URL',title,download_url,flush=True)
+ time.sleep(3);data=fetch(download_url);time.sleep(3)
  im=ImageOps.exif_transpose(Image.open(io.BytesIO(data))).convert('RGB')
- assert im.width>=600 and im.height>=400,(title,im.size)
+ assert max(im.size)>=600 and min(im.size)>=350,(title,im.size)
  im.thumbnail((2400,2400),Image.Resampling.LANCZOS)
  out=P/'photos'/f'{i:02d}.jpg';im.save(out,quality=95)
  pageout=P/'photos'/f'{i:02d}-source.html';pageout.write_bytes(raw)
- record={'id':i,'title':title,'creator':author,'licence':lic,'licenceUrl':link,'sourcePage':q,'originalUrl':url,'originalSha256':hashlib.sha256(data).hexdigest(),'originalBytes':len(data),'resizedSha256':hashlib.sha256(out.read_bytes()).hexdigest(),'description':desc,'modifications':'Proportional resize, complete photo view and editorial detail crops with separate credit. Image adaptation retains original image licence. No generative alteration. Documentary narration is original.'}
+ record={'id':i,'title':title,'creator':author,'licence':lic,'licenceUrl':link,'sourcePage':q,'originalUrl':url,'downloadUrl':download_url,'uniqueDownloadSha256':hashlib.sha256(data).hexdigest(),'downloadSha256':hashlib.sha256(data).hexdigest(),'downloadBytes':len(data),'resizedSha256':hashlib.sha256(out.read_bytes()).hexdigest(),'description':desc,'modifications':'Proportional resize, complete photo view and editorial detail crops with separate credit. Image adaptation retains original image licence. No generative alteration. Documentary narration is original.'}
  print('PHOTO_OK',i,title,lic,author[:80],len(data),flush=True);return record
 if sys.argv[2]=='prepare':
- with cf.ThreadPoolExecutor(max_workers=3) as e:rights=list(e.map(acquire,enumerate(cfg['rows'],1)))
+ with cf.ThreadPoolExecutor(max_workers=1) as e:rights=list(e.map(acquire,enumerate(cfg['rows'],1)))
  rows=[{'name':f'{i:02d}-f','display':r['title'],'narration':r['narration'],'media':str(i)} for i,r in enumerate(cfg['rows'],1)]
  for r in rows:
   assert not re.search(r'\b(nokta|virgül|parantez|tırnak)\b',r['narration'],re.I),r['name']
  dump(P/'dialogue.json',{'headlines':rows})
- dump(P/'rights.json',{'title':cfg['title'],'sources':cfg['sources'],'script':'Original educational Turkish narration, factual paraphrase of primary sources','audio':'EMA Lightning (Apache 2.0), fictional AI narrator; no music','visuals':rights,'usage':'Individual photo credit visible throughout its use; Commons file pages and original hash verified at acquisition; collection of independently licensed visual works. Photo adaptations are offered under each original licence.'})
+ dump(P/'rights.json',{'title':cfg['title'],'sources':cfg['sources'],'script':'Original educational Turkish narration, factual paraphrase of primary sources','audio':'EMA Lightning (Apache 2.0), fictional AI narrator; no music','visuals':rights,'usage':'Individual photo credit visible throughout its use; Commons file pages and exact downloaded Wikimedia derivative SHA-256 verified at acquisition; collection of independently licensed visual works. Photo adaptations are offered under each original licence.'})
  print('PREPARED',cfg['title'],len(rows),sum(len(r['narration'].split()) for r in rows),flush=True)
  sys.exit()
 # Natural spoken programme, fitted to around 9:10 without omitted words.
