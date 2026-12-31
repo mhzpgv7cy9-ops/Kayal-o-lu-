@@ -2306,6 +2306,21 @@
       "creator": "NOAA Ocean Exploration / Kayalıoğluspor TV",
       "notes": "Gerçek NOAA ROV görüntüleri, özgün Türkçe seslendirme, kaynak sesi yok; bağımsız tam decode ve SHA doğrulandı.",
       "publishedAt": "2026-12-31T13:07:46Z"
+    },
+    {
+      "id": "88ca165920fed4ef97907e83c5f1d35f5b52830b7e3ac51319a89f9293811050",
+      "sha256": "88ca165920fed4ef97907e83c5f1d35f5b52830b7e3ac51319a89f9293811050",
+      "title": "Amatör Kulübün Okulu | 4. Bölüm: Kulüp yönetimi ve uzun vadeli gelişim",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 546,
+      "bytes": 15228795,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/1b8a5002e12fb62357e54ebcc773fc95cba074e5/staging/club-school-fit-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/1b8a5002e12fb62357e54ebcc773fc95cba074e5/staging/club-school-fit-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "545.8s yayın kurgusu; özgün iki sunucu, ses tonu korundu; -16.8 LUFS, -3.3 dBTP; bağımsız SHA ve tam decode doğrulandı.",
+      "publishedAt": "2026-12-31T13:13:15Z"
     }
   ],
   "retiredIds": [
