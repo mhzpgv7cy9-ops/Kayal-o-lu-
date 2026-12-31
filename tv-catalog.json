@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T11:10:09Z",
+  "updatedAt": "2026-12-31T11:20:39Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2081,6 +2081,21 @@
       "creator": "Kayalıoğluspor TV • MGM verileri",
       "notes": "MGM 14:04 TSİ veri kontrolü, 14:02 gözlemleri: 17 ilçe, 51 tahmin hücresi. Özgün animasyon ve ses, -16.8 LUFS.",
       "publishedAt": "2026-12-31T11:10:09Z"
+    },
+    {
+      "id": "9a6b79a7f25e2d18d94dc5194bf6703f1e983e6d582f7b6f26e9e7930dcfb3e7",
+      "sha256": "9a6b79a7f25e2d18d94dc5194bf6703f1e983e6d582f7b6f26e9e7930dcfb3e7",
+      "title": "16.00 Ara Haber | Spor Masası — Derya Akın ve Kerem Yalçın",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 653,
+      "bytes": 31637069,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/48c38c374af6df77793fed80602cdbb8b86782ea/staging/ara16-sport-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/48c38c374af6df77793fed80602cdbb8b86782ea/staging/ara16-sport-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "23 özgün sunucu konuşması, 8 hakları doğrulanmış arşiv görseli, sonuçlar ve güncel spor gelişmeleri. -16.7 LUFS.",
+      "publishedAt": "2026-12-31T11:20:39Z"
     }
   ],
   "retiredIds": [
