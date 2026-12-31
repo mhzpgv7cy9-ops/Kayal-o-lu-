@@ -1,0 +1,433 @@
+{
+  "supa": {
+    "title": "SÜPER AMATÖR • A",
+    "sub": "ASKF • 26.12.2026 17.12",
+    "rows": [
+      [
+        "Çağlak İdman Yurdu",
+        6,
+        5,
+        1,
+        0,
+        16,
+        3,
+        13,
+        16
+      ],
+      [
+        "Saruhanlı Bld.",
+        5,
+        4,
+        0,
+        1,
+        15,
+        6,
+        9,
+        12
+      ],
+      [
+        "Paşaköy FK",
+        6,
+        4,
+        0,
+        2,
+        14,
+        6,
+        8,
+        12
+      ],
+      [
+        "Çınaroba Spor",
+        6,
+        4,
+        0,
+        2,
+        13,
+        10,
+        3,
+        12
+      ],
+      [
+        "S.Seyrantepe",
+        5,
+        2,
+        1,
+        2,
+        6,
+        5,
+        1,
+        7
+      ],
+      [
+        "Acar İdman Yurdu",
+        5,
+        2,
+        0,
+        3,
+        8,
+        13,
+        -5,
+        6
+      ],
+      [
+        "Soma 301 Karaelmas",
+        5,
+        1,
+        0,
+        4,
+        8,
+        13,
+        -5,
+        3
+      ],
+      [
+        "Bakır GB",
+        8,
+        0,
+        0,
+        8,
+        0,
+        24,
+        -24,
+        0
+      ]
+    ]
+  },
+  "supb": {
+    "title": "SÜPER AMATÖR • B",
+    "sub": "ASKF • 27.12.2026 18.16",
+    "rows": [
+      [
+        "Salihli Bld.",
+        5,
+        4,
+        1,
+        0,
+        13,
+        2,
+        11,
+        13
+      ],
+      [
+        "Köprübaşı Bld.",
+        5,
+        4,
+        0,
+        1,
+        14,
+        4,
+        10,
+        12
+      ],
+      [
+        "Alaşehir Bld.",
+        5,
+        3,
+        1,
+        1,
+        16,
+        10,
+        6,
+        10
+      ],
+      [
+        "Kula Spor",
+        5,
+        2,
+        1,
+        2,
+        5,
+        9,
+        -4,
+        7
+      ],
+      [
+        "Sarıgöl GB",
+        5,
+        2,
+        0,
+        3,
+        6,
+        12,
+        -6,
+        6
+      ],
+      [
+        "Köseali Spor",
+        5,
+        1,
+        1,
+        3,
+        4,
+        8,
+        -4,
+        4
+      ],
+      [
+        "Selendi Bld.",
+        5,
+        1,
+        0,
+        4,
+        8,
+        12,
+        -4,
+        3
+      ],
+      [
+        "1984 Salihli Spor",
+        5,
+        0,
+        2,
+        3,
+        4,
+        13,
+        -9,
+        2
+      ]
+    ]
+  },
+  "supc": {
+    "title": "SÜPER AMATÖR • C",
+    "sub": "ASKF • 27.12.2026 18.17",
+    "rows": [
+      [
+        "Yıldız Spor 45 FK",
+        5,
+        4,
+        0,
+        1,
+        13,
+        1,
+        12,
+        12
+      ],
+      [
+        "M.Başakşehir",
+        5,
+        3,
+        0,
+        2,
+        11,
+        11,
+        0,
+        9
+      ],
+      [
+        "7 Eylül Turgutlu",
+        4,
+        2,
+        1,
+        1,
+        13,
+        6,
+        7,
+        7
+      ],
+      [
+        "Aral İstasyon",
+        4,
+        2,
+        1,
+        1,
+        8,
+        3,
+        5,
+        7
+      ],
+      [
+        "Horozköy Spor",
+        4,
+        1,
+        2,
+        1,
+        6,
+        5,
+        1,
+        5
+      ],
+      [
+        "Selvilitepe",
+        4,
+        1,
+        0,
+        3,
+        7,
+        16,
+        -9,
+        3
+      ],
+      [
+        "Çıkrıkçı Spor",
+        4,
+        0,
+        0,
+        4,
+        2,
+        18,
+        -16,
+        0
+      ]
+    ]
+  },
+  "pgl": {
+    "title": "PROFESYONELLİĞE GEÇİŞ • 10. GRUP",
+    "sub": "TFF resmi tablo • 13 maç sonu • 27 Aralık",
+    "rows": [
+      [
+        "Manisa 1965 Nurlupınar",
+        13,
+        12,
+        1,
+        0,
+        24,
+        5,
+        19,
+        37
+      ],
+      [
+        "İzton Torbalı",
+        13,
+        9,
+        2,
+        2,
+        25,
+        10,
+        15,
+        29
+      ],
+      [
+        "İncirliova Bld.",
+        13,
+        8,
+        5,
+        0,
+        22,
+        11,
+        11,
+        29
+      ],
+      [
+        "Güzelbahçe Futbol",
+        13,
+        6,
+        4,
+        3,
+        20,
+        11,
+        9,
+        22
+      ],
+      [
+        "Otofora Yeşilova",
+        13,
+        5,
+        5,
+        3,
+        19,
+        16,
+        3,
+        20
+      ],
+      [
+        "Manisaspor",
+        13,
+        6,
+        2,
+        5,
+        18,
+        16,
+        2,
+        20
+      ],
+      [
+        "Aydın BŞB Spor",
+        13,
+        5,
+        4,
+        4,
+        20,
+        17,
+        3,
+        19
+      ],
+      [
+        "Akhisar 45 Futbol",
+        13,
+        5,
+        3,
+        5,
+        18,
+        14,
+        4,
+        18
+      ]
+    ]
+  },
+  "akhisararena": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Spor_Toto_Akhisar_Stadyumu_20181118_%281%29.jpg",
+    "label": "Spor Toto Akhisar Stadı • 18.11.2018 (arşiv)",
+    "author": "Sakhalinio",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Spor_Toto_Akhisar_Stadyumu_20181118_(1).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceSHA256": "61cf72427ace0eda01ffba9cd0fdb12732f84f3da6a3c611066b79428822fe98",
+    "fallback": "pgl"
+  },
+  "pglresults": {
+    "title": "PGL 10. GRUP • 13. HAFTA",
+    "sub": "27 Aralık 2026 • TFF",
+    "lines": [
+      "İzmir Çoruhlu 1–2 Manisa 1965 Nurlupınar",
+      "Manisaspor 2–1 Manisa Karaköy",
+      "Çine Madran 1–4 Akhisar 45",
+      "Manisa Karaköy • 13 maç / 12 puan"
+    ]
+  },
+  "youth1": {
+    "title": "2 OCAK • GELİŞİM LİGLERİ",
+    "sub": "ASKF • 19. hafta bülteni",
+    "lines": [
+      "11.00 • Akhisar Bld. U16 – Uşakspor (Kovalık)",
+      "13.00 • Akhisar Bld. U17 – Uşakspor (Kovalık)",
+      "11.00 • Manisa FK U16 – Alanyaspor (Tevfik Lav)",
+      "13.00 • Manisa FK U17 – Alanyaspor (Tevfik Lav)"
+    ]
+  },
+  "youth2": {
+    "title": "2 OCAK • U14 PLAY-OFF",
+    "sub": "ASKF • 19. hafta bülteni",
+    "lines": [
+      "13.00 • Gölmarmara – Akhisarspor (Saruhanlı)",
+      "15.00 • Akhisar Yıldırım – Kırkağaç Spor (Kovalık)",
+      "13.00 • Turgutlu Egeli – Turgutlu Futbol (Atatepe)"
+    ]
+  },
+  "women": {
+    "title": "3 OCAK • KADINLAR 1. LİG",
+    "sub": "ASKF • 19. hafta bülteni",
+    "lines": [
+      "Soma Zafer Spor – Telsiz Spor",
+      "14.30 • Soma Atatürk Stadı"
+    ]
+  },
+  "youth3": {
+    "title": "3 OCAK • U19 / U17",
+    "sub": "ASKF • 19. hafta bülteni",
+    "lines": [
+      "14.00 • Soma 301 Karaelmas – Akhisar 1922",
+      "U19 • Linyit sahası",
+      "15.00 • Karabulut – Somaspor",
+      "U17 • Kovalık"
+    ]
+  },
+  "pglfuture": {
+    "title": "PGL 10. GRUP • 14. HAFTA",
+    "sub": "24 Ocak 2027 • 14.30 • TFF resmi program",
+    "lines": [
+      "Akhisar 45 – Güzelbahçe",
+      "Manisaspor – Manisa 1965 Nurlupınar",
+      "Yeşilova – Manisa Karaköy"
+    ]
+  }
+}

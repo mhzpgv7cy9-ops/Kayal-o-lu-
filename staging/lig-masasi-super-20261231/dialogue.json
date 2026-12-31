@@ -1,0 +1,152 @@
+{
+  "headlines": [
+    {
+      "name": "01-f",
+      "display": "Süper Amatör • 3 grup",
+      "narration": "Lig Masası'nın ikinci bölümünde yine Manisa'dayız. Derya Akın ve Kerem Yalçın olarak şimdi Tahir Mersinli sezonunda mücadele eden Süper Amatör gruplarına bakıyoruz. A, B ve C olmak üzere üç ayrı grup var. Birkaç haftalık puan tablolarında bazı takımların maç sayısı eşit değil. Bu nedenle sıralamayı ve matematiksel ihtimalleri maç sayılarıyla birlikte değerlendireceğiz."
+    },
+    {
+      "name": "02-m",
+      "display": "Süper Amatör A • Çağlak 16",
+      "narration": "A grubunun güncel resmi tablosu yirmi altı Aralık saat on yedi on ikide kayda geçmiş. Çağlak İdman Yurdu altı maçta beş galibiyet ve bir beraberlikle on altı puan topladı. Saruhanlı Belediye beş maçta on iki, Paşaköy altı maçta on iki, Çınaroba altı maçta on iki puana sahip. Üç takipçinin puanları aynı, fakat oynanan karşılaşma sayıları farklı.",
+      "media": "supa"
+    },
+    {
+      "name": "03-f",
+      "display": "A Grubu • Savunma ve gol verimi",
+      "narration": "Çağlak on altı gol atıp üç gol yemiş. Saruhanlı beş maçta on beş gol kaydetmiş, Paşaköy altı maçta on dört, Çınaroba on üç gol atmış. Liderin yenilgisiz olması ve maç başına yarım gol yemesi dikkat çekiyor. Öte yandan Saruhanlı'nın daha az maçta aynı on iki puanı toplaması, mevcut sıralamanın maç sayılarından etkilenebileceğini bize gösteriyor.",
+      "media": "supa"
+    },
+    {
+      "name": "04-m",
+      "display": "A Grubu • 12 puanlı 3 takım",
+      "narration": "Üç takım on iki puanda. Saruhanlı'nın artı dokuz, Paşaköy'ün artı sekiz, Çınaroba'nın artı üç averajı var. Aralarındaki mevcut puan farkı sıfır. Sayılar çok yakınsa bir karşılaşma sıralamanın şeklini değiştirebilir. A grubunun üst sıralarında liderle takipçiler arasındaki dört puan fark, bir galibiyetten biraz fazla. Ama Saruhanlı'nın bir karşılaşma daha az oynaması özellikle göz önünde bulundurulmalı.",
+      "media": "supa"
+    },
+    {
+      "name": "05-f",
+      "display": "A Grubu • Orta ve alt sıralar",
+      "narration": "Seyrantepe beş maçta yedi, Acar İdman Yurdu beş maçta altı, Soma üç yüz bir Karaelmas beş maçta üç puanla yer alıyor. Bakır Gençlerbirliği sekiz maçta sıfır puanda. Maç sayısı farkları belirgin. Tabloya göre lider altı müsabaka oynamışken son sıradaki takım sekiz maçla yazılmış durumda. Her kulübün kendi resmi karşılaşma kayıtlarını ayrı değerlendirmek gerekiyor.",
+      "media": "supa"
+    },
+    {
+      "name": "06-m",
+      "display": "Süper Amatör B • Salihli 13",
+      "narration": "B grubuna geçelim. Salihli Belediye beş maçta on üç puanla önde. Köprübaşı Belediye on iki, Alaşehir Belediye on, Kula Spor yedi puana sahip. Sarıgöl Gençlerbirliği altı, Köseali dört, Selendi Belediye üç, bin dokuz yüz seksen dört Salihli Spor iki puanda. Burada ilk sekiz takımın tamamı beş maç oynamış. Bu açıdan puan karşılaştırması daha doğrudan yapılabiliyor.",
+      "media": "supb"
+    },
+    {
+      "name": "07-f",
+      "display": "B Grubu • Üç farklı profil",
+      "narration": "Salihli Belediye on üç gol atıp yalnızca iki gol yemiş. Köprübaşı on dört gol atmış ve dört gol yemiş; Alaşehir on altı golle üç takımın en çok gol atanı fakat on gol yemiş. Puan tablosunun ilk üçünde farklı profiller görüyoruz. Alaşehir'in yüksek gol üretimi var, Salihli'nin savunma sonucu de çok güçlü. Köprübaşı ise iki takımın arasında dengeli bir tablo ortaya koyuyor.",
+      "media": "supb"
+    },
+    {
+      "name": "08-m",
+      "display": "Bir puanlık fark",
+      "narration": "Salihli'nin Köprübaşı üzerindeki avantajı bir puan. On beş olası puanın on üçünü almış lider. Köprübaşı'nın beş maçtan dört galibiyeti var. Alaşehir'in üç galibiyet ve bir beraberlikle topladığı on puan da zirveyi yakından izlediğini gösteriyor. Böyle kısa bir sezonda özellikle ilk haftalarda sınırları dar olan puan farkları, takımların bir sonraki müsabakasına ayrı önem kazandırıyor.",
+      "media": "supb"
+    },
+    {
+      "name": "09-f",
+      "display": "B Grubu • Alt sıra mücadelesi",
+      "narration": "Kula Spor'un beş maçta beş golü ve dokuz yenilen golü var. Sarıgöl altı gol atmış, on iki gol yemiş. Köseali ise dört gol atıp sekiz gol yemiş. Bu takımlar arasındaki küçük puan farkları, yakın skorla geçen karşılaşmalarda alınacak beraberliklerin bile lig tablosuna etkisini artırıyor. Öndeyken oyunu kontrol edebilmek kadar, gerideyken panik yapmadan pozisyon üretmek de önem taşıyor.",
+      "media": "supb"
+    },
+    {
+      "name": "10-m",
+      "display": "Süper Amatör C • Yıldız Spor 45",
+      "narration": "C grubunda Yıldız Spor kırk beş, beş maçta dört galibiyet ve bir mağlubiyetle on iki puanda. Manisa Başakşehir dokuz puanla ikinci. Yedi Eylül Turgutlu ile Aral İstasyon, dört maçta yedişer puanla üçüncü ve dördüncü sıradalar. Horozköy beş, Selvilitepe üç ve Çıkrıkçı sıfır puanda. Yine maç sayılarının farklı olduğu bir grup görüyoruz.",
+      "media": "supc"
+    },
+    {
+      "name": "11-f",
+      "display": "C Grubu • 13 gol, 1 yenilen",
+      "narration": "Yıldız Spor kırk beşin dikkat çeken istatistiği, beş maçta yalnızca bir gol yemesi. On üç golle artı on iki averajı var. Yedi Eylül Turgutlu da dört maçta on üç gol atmış ve altı gol yemiş. Hücumda üretim oranı açısından Turgutlu, maç başına üçten fazla gol atıyor. Liderin gol yememe performansı, puan üstünlüğünün güçlü yanlarından biri.",
+      "media": "supc"
+    },
+    {
+      "name": "12-m",
+      "display": "C Grubu • Maç başına puan",
+      "narration": "Yıldız Spor'un beş maçta on iki puanı, maç başına yaklaşık iki buçuk puan. Yedi Eylül ve Aral İstasyon dört maçta yedi puan toplamış. Bir maç daha oynadıklarında puanları kendi sonuçlarına göre değişebilir. Bu yüzden C grubunda sıralamaya bakarken hem toplam puan hem maç sayısı bilgisi izleyiciye aynı anda verilmeli. Matematik, tabloyu daha doğru okumamıza yardımcı oluyor.",
+      "media": "supc"
+    },
+    {
+      "name": "13-f",
+      "display": "Profesyonelliğe Geçiş Ligi • 10. Grup",
+      "narration": "Şimdi Manisa ekiplerinin ülke çapındaki yarışına geçelim. Profesyonelliğe Geçiş Ligi'nin onuncu grubunda ilk devrenin on üç maçı tamamlandı. Manisa bin dokuz yüz altmış beş Nurlupınar Gençlergücü, otuz yedi puanla açık farkla lider. İzton Torbalı ve İncirliova Belediye yirmi dokuzar puanla takipte. Güzelbahçe yirmi iki puana sahip. Yeşilova ve Manisaspor yirmi puanda. Akhisar kırk beş, on sekiz puanla sekizinci sırada.",
+      "media": "pgl"
+    },
+    {
+      "name": "14-m",
+      "display": "PGL • Nurlupınar 37 puan",
+      "narration": "Nurlupınar on üç maçta on iki galibiyet ve bir beraberlikle yenilmedi. Otuz dokuz olası puanın otuz yedisini toplamış. Yirmi dört gol atıp beş gol yemiş, averajı artı on dokuz. İncirliova da henüz kaybetmedi ama beş beraberliği var. Aynı ligde iki yenilgisiz takımın puanlarının sekiz farklı olması, kazanılan maçların ve beraberliklerin farklı puan değerinden kaynaklanıyor.",
+      "media": "pgl"
+    },
+    {
+      "name": "15-f",
+      "display": "27 Aralık • Manisa ekipleri",
+      "narration": "Yirmi yedi Aralık Pazar günü Nurlupınar, İzmir Çoruhlu deplasmanında iki bir kazandı. Manisaspor ile Manisa Karaköy karşılaşması ise Manisaspor'un iki bir galibiyetiyle tamamlandı. Akhisar kırk beş, Çine Madran deplasmanında dört bir galip geldi. Bu üç maçın sonucu Manisa temsilcilerinin yeni yıla nasıl girdiğini görmek açısından önemli.",
+      "media": "pglresults"
+    },
+    {
+      "name": "16-m",
+      "display": "Akhisar 45 • 18 puan",
+      "narration": "Akhisar kırk beş on üç maç sonunda beş galibiyet, üç beraberlik ve beş mağlubiyet aldı. On sekiz gol atıp on dört gol yedi. Artı dört averajıyla on sekiz puana sahip. Manisaspor altı galibiyet, iki beraberlik ve beş mağlubiyetle yirmi puan topladı. İki takımın arasında yalnızca iki puan var. Karaköy on iki puanla on birinci sırada.",
+      "media": "pgl"
+    },
+    {
+      "display": "PGL • 24 Ocak fikstürü",
+      "narration": "Onuncu grubun ikinci yarısı için resmi program yirmi dört Ocak Pazar günü saat on dört otuzda başlayacak. Akhisar kırk beş evinde Güzelbahçe ile oynayacak. Manisaspor, ilk yarıyı yenilgisiz bitiren Nurlupınar Gençlergücü'nü ağırlayacak. Manisa Karaköy ise Yeşilova deplasmanına çıkacak. İkinci devrenin başlangıcında bir Manisa derbisinin olması, yeni yıl fikstürüne ayrı bir heyecan katıyor.",
+      "media": "pglfuture",
+      "name": "17-f"
+    },
+    {
+      "display": "PGL • 2027’ye hazırlık",
+      "narration": "Bu ara kulüplere ilk yarıda yaptıkları çalışmaları değerlendirme fırsatı da veriyor. Bir takımın ocak ayında hazırlık yaparken ilk devre istatistiğine bakması, eksik kalan oyun bağlantılarını saptamak için faydalı. Nurlupınar gibi güçlü bir başlangıç yapan takımın istikrarı sürdürmesi, diğer kulüplerinse yeni yarıda puan farklarını azaltmak için kendi performansını geliştirmesi önemli.",
+      "media": "pglfuture",
+      "name": "18-m"
+    },
+    {
+      "name": "19-f",
+      "display": "Akhisar • Futbol kültürü",
+      "narration": "Ekrandaki Spor Toto Akhisar Stadyumu fotoğrafı iki bin on sekizden gerçek bir arşiv karesi. Bugünkü maç görüntüsü değil, ilçemizin profesyonel futbol hafızasının bir parçası. Manisa'nın profesyonelliğe giden yolunda lig seviyeleri değişse de futbolun yerel kültürü devam ediyor. Tribünler, mahalleler ve altyapılar, kulüp başarısının sadece bir sezonun puan tablosundan çok daha geniş bir hikâyesini oluşturuyor.",
+      "media": "akhisararena"
+    },
+    {
+      "name": "20-m",
+      "display": "2 Ocak • Altyapı maçları",
+      "narration": "Yılın ilk hafta sonunda yetişkin amatör maç sayısı az görünse de altyapılarda yoğun program var. İki Ocak Cumartesi günü Kovalık'ta Akhisar Belediyespor ile Uşakspor'un on altı yaş altı gelişim ligi maçı saat on birde, on yedi yaş altı gelişim ligi maçı saat on üçte oynanacak. Aynı gün Manisa Futbol Kulübü ile Alanyaspor'un yaş grubu karşılaşmaları Tevfik Lav sahasında var.",
+      "media": "youth1"
+    },
+    {
+      "name": "21-f",
+      "display": "2 Ocak • U14 Play-Off",
+      "narration": "On dört yaş altı play-off programında iki Ocak saat on üçte Gölmarmara ile Akhisarspor Saruhanlı sahasında karşılaşacak. Akhisar Yıldırım ile Kırkağaç Spor'un karşılaşması Kovalık'ta saat on beşte. Atatepe'de Turgutlu Egeli Spor ile Turgutlu Futbol Spor Kulübü saat on üçte karşı karşıya gelecek. Bu farklı sahalardaki maçlar, Manisa'nın altyapılarda ne kadar hareketli olduğunu gösteriyor.",
+      "media": "youth2"
+    },
+    {
+      "name": "22-m",
+      "display": "3 Ocak • Kadınlar 1. Lig",
+      "narration": "Üç Ocak Pazar günü Soma Zafer Spor ile Telsiz Spor, kadınlar birinci liginde Soma Atatürk Stadı'nda saat on dört otuzda karşılaşacak. Kadın futbolunda ulusal liglerin yanı sıra yerel kulüplerin mücadeleleri önemli bir yer tutuyor. Bu karşılaşma da Manisa'nın yeni yıl hafta sonu programında yer alan yetişkin maçlardan biri. Aynı gün altyapıda Soma ve Akhisar ekiplerinin karşılaşmaları devam edecek.",
+      "media": "women"
+    },
+    {
+      "name": "23-f",
+      "display": "3 Ocak • U19 ve U17",
+      "narration": "Soma üç yüz bir Karaelmas ile Akhisar bin dokuz yüz yirmi iki, on dokuz yaş altı liginde üç Ocak saat on dörtte Linyit sahasında karşılaşacak. Karabulut ile Somaspor'un on yedi yaş altı maçı aynı gün Kovalık'ta saat on beşte. Yetişkin takımın maç vermediği haftalarda bile altyapı antrenörlerinin ve oyuncuların müsabaka takvimi kesintisiz devam ediyor.",
+      "media": "youth3"
+    },
+    {
+      "name": "24-m",
+      "display": "Altyapı • Gelişim ve süreklilik",
+      "narration": "Genç futbolcular için skor elbette önemlidir ama gelişim yalnızca galibiyetten ibaret değil. Oyuncuların farklı oyun durumlarında doğru karar verme becerisi, fiziksel yükün yaşlarına uygun biçimde planlanması ve saha içi iletişimleri önem taşıyor. Bir yetişkin kulübünün gelecekte kendi oyuncusunu yetiştirebilmesi için altyapıların düzenli maç yapması, tesislere erişimi ve antrenörlerin sürekliliği de çok değerli.",
+      "media": "youth3"
+    },
+    {
+      "name": "25-f",
+      "display": "31 Aralık–6 Ocak • Hafta planı",
+      "narration": "Lig Masası'nın Manisa bölümünde birinci amatör ve Süper Amatör gruplarının son resmi tablolarını, Profesyonelliğe Geçiş Ligi'nin onuncu grubundaki Manisa ekiplerini ve haftanın resmi müsabaka programından bazı karşılaşmaları ele aldık. Yeni yılın ilk günleri amatör futbol açısından da boş değil. Futbolseverler maç programlarını takip edebilir, gençlerin ve mahalle kulüplerinin yanında olabilir. Birazdan Türkiye profesyonel liglerine ve Süper Kupa takvimine geçeceğiz."
+    }
+  ]
+}

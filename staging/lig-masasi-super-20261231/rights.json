@@ -1,0 +1,19 @@
+{
+  "programme": "Lig Masası | Süper Amatör ve Profesyonelliğe Geçiş Ligi | 31 Aralık 2026",
+  "date": "2026-12-31",
+  "week": "31 Aralık 2026–6 Ocak 2027",
+  "intendedSlot": "20.00 TSİ",
+  "asOf": "2026-12-31 12.15 TSİ",
+  "format": "Özgün karşılıklı Türkçe spor yorumları; kurgusal Derya Akın ve Kerem Yalçın.",
+  "rights": "Özgün veri grafikleri ve tam çerçeve, yalnız teknik yeniden ölçekleme ile kullanılan CC BY-SA 4.0 arşiv fotoğrafı; fotoğrafın lisansı korunur; ekranda eser sahibi, lisans ve gerçek tarih. Kaynaklar/credits.txt. Korunan spor yayınları, tam gazete sayfaları veya müzik yok. EMA Lightning Apache-2.0, Rhubarb MIT. NotebookLM kullanılmadı.",
+  "notes": "Doğrudan resmi ASKF HTML doğrulamasıyla 26 Aralık güncellenen Süper Amatör A eski önbellek verilerine tercih edildi. TFF PGL 10. grup 13. haftası resmi sonuçları. 19. hafta ASKF bülteni 31 Aralık'ta yayımlandı, 2–6 Ocak karşılaşmaları; tarih yazım hatası olan 6 Ocak 2026 satırları kullanılmadı.",
+  "sources": [
+    "https://manisaaskf.com.tr/puan-durumlari?group=31&league=5&season=1",
+    "https://manisaaskf.com.tr/puan-durumlari?group=32&league=5&season=1",
+    "https://manisaaskf.com.tr/puan-durumlari?group=33&league=5&season=1",
+    "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2",
+    "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2/indir/pdf",
+    "https://www.tff.org/default.aspx?grupID=3947&pageID=1596",
+    "https://www.tff.org/Default.aspx?grupID=3947&hafta=14&pageID=1596"
+  ]
+}
