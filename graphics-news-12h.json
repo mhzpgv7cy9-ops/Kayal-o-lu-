@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T22:09:59Z",
+  "checkedAt": "2026-12-31T23:03:57Z",
   "headlines": [
     {
       "source": "Türkiye Futbol Federasyonu",
@@ -11,12 +11,36 @@
       "body": "2026–27 sezonunun ikinci transfer ve tescil dönemi 1 Ocak itibarıyla başladı. TFF’nin ilan ettiği takvime göre 5 Şubat 2027’de sona erecek."
     },
     {
+      "source": "NBA maç sonucu",
+      "url": "https://www.nba.com/games?date=2026-12-31",
+      "publishedAt": "2026-12-31T23:03:57Z",
+      "category": "NBA • MAÇ SONU",
+      "title": "Orlando Magic 135–110 Indiana Pacers",
+      "body": "31 Aralık NBA karşılaşmasında Orlando, Indiana deplasmanında 135–110 kazandı."
+    },
+    {
+      "source": "NBA maç sonucu",
+      "url": "https://www.nba.com/games?date=2026-12-31",
+      "publishedAt": "2026-12-31T23:03:57Z",
+      "category": "NBA • MAÇ SONU",
+      "title": "Atlanta Hawks 128–111 Milwaukee Bucks",
+      "body": "Atlanta, Milwaukee karşısında maçı 128–111 kazandı."
+    },
+    {
+      "source": "NBA maç sonucu",
+      "url": "https://www.nba.com/games?date=2026-12-31",
+      "publishedAt": "2026-12-31T23:03:57Z",
+      "category": "NBA • MAÇ SONU",
+      "title": "Cleveland Cavaliers 135–123 LA Clippers",
+      "body": "Cleveland, Los Angeles Clippers karşısında 135–123 galip geldi."
+    },
+    {
       "source": "NBA canlı maç verisi",
       "url": "https://www.nba.com/games?date=2026-12-31",
-      "publishedAt": "2026-12-31T22:09:59Z",
+      "publishedAt": "2026-12-31T23:03:57Z",
       "category": "NBA • CANLI SKOR",
-      "title": "NBA'de dört karşılaşma sürüyor",
-      "body": "01.09 TSİ anlık skor kontrolü: Orlando 115–87 Indiana, Atlanta 114–103 Milwaukee, Cleveland 121–103 LA Clippers, Minnesota 53–52 Denver. Sonuçlar henüz kesinleşmiş olarak gösterilmiyor."
+      "title": "Denver 93–87 Minnesota",
+      "body": "02:03 TSİ anlık skor: Denver Nuggets 93–87 Minnesota Timberwolves. Maç devam ediyor."
     },
     {
       "source": "Erzurum Cumhuriyet Başsavcılığı / AA / DHA",
