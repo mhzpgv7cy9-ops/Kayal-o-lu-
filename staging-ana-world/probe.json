@@ -83,7 +83,7 @@
       "start_time": "0.000000",
       "duration_ts": 77147184,
       "duration": "1607.233000",
-      "bit_rate": "124500",
+      "bit_rate": "125945",
       "nb_frames": "75341",
       "extradata_size": 5,
       "disposition": {
@@ -114,15 +114,15 @@
     }
   ],
   "format": {
-    "filename": "/home/runner/work/_temp/ana-world/night-news/out/ana-haber-dunya-turkiye-20261231-1900.mp4",
+    "filename": "candidate.mp4",
     "nb_streams": 2,
     "nb_programs": 0,
     "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
     "format_long_name": "QuickTime / MOV",
     "start_time": "0.000000",
     "duration": "1607.233333",
-    "size": "44130515",
-    "bit_rate": "219659",
+    "size": "44420857",
+    "bit_rate": "221104",
     "probe_score": 100,
     "tags": {
       "major_brand": "isom",
