@@ -1,0 +1,15 @@
+{
+  "id": "morning-manisa-20261231",
+  "title": "Günaydın Özmacırlar | Manisa amatör futbolu diğer sekiz grup",
+  "actualDuration": 550.921029,
+  "durationSeconds": 550.921,
+  "frames": 16527,
+  "bytes": 27365179,
+  "sha256": "1d26a573fe9e08f26e0ca9215a8f1b6ae53997c427fa6f7ce783150ef2167740",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "levels": {
+    "mean_volume": -21.9,
+    "max_volume": -4.8
+  }
+}

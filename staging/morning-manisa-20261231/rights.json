@@ -1,0 +1,114 @@
+{
+  "programme": "Günaydın Özmacırlar | Manisa amatör futbolu diğer sekiz grup",
+  "date": "2026-12-31",
+  "intendedSlot": "08.00–10.00 TSİ",
+  "status": "Tarihli yıl sonu değerlendirmesi; yeni maç sonucu ilanı değil",
+  "sources": [
+    {
+      "url": "https://manisaaskf.com.tr/puan-durumlari?group=0&league=4&season=1",
+      "sha256": "f640de4a1ad3a88a05a8114d6993f00b07324d25ee6ffacc9bde3641672da181",
+      "captured": "2026-12-31 04:37 TSİ"
+    },
+    {
+      "url": "https://manisaaskf.com.tr/puan-durumlari?group=0&league=5&season=1",
+      "sha256": "fc0ca8c11da8d7d50925347ee9cfe598757ffc398bb29140cb49823933e13115",
+      "captured": "2026-12-31 04:37 TSİ"
+    },
+    {
+      "url": "https://manisaaskf.com.tr/haftalik-bultenler/18hafta-bulten",
+      "sha256": "1a4653d2cc033af1bb8872d330b99a284844555ee9b105be2c9740665092727f",
+      "captured": "2026-12-31 04:37 TSİ"
+    },
+    {
+      "url": "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten",
+      "sha256": "20ca8bb15455a6737795f7009d253743299f710a1edf0d60c004d1105a9ba044",
+      "captured": "2026-12-31 04:37 TSİ"
+    }
+  ],
+  "script": "20 özgün karşılıklı konuşma, 1326 kelime. Yetişkin futbol, Süper Amatör 3 grup ve 1. Amatör Akhisar dışındaki 5 grup. Orijinal puan verileri ve fikstür tarihleri, doğrulanmamış maç sonuçları okunmaz.",
+  "rights": "Özgün Turkish narration and original factual graphics from publicly available official league result/table facts; no third-party footage, music, club photographs or licensed media. Same authorized fictional presenter rig and station mark.",
+  "voice": "Original Turkish EMA Lightning Apache-2.0 voice, two fictional hosts Selin Kaya/Ozan Ege (different timbre effects); no real human identity or claimed human broadcaster.",
+  "media": {
+    "ala": {
+      "path": "media/ala.jpg",
+      "label": "27 Aralık 2026 tarihli puan tablosu",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Manisa ASKF verilerinden hazırlanmış tarihli puan tablosu.",
+      "source": "https://manisaaskf.com.tr/puan-durumlari?group=0&league=4&season=1",
+      "sha256": "4fcc7afbee50de92871544b5d306e453a42d7f2e4e6ae4e70f02e1e87370fca9"
+    },
+    "merkez-a": {
+      "path": "media/merkez-a.jpg",
+      "label": "27 Aralık 2026 tarihli puan tablosu",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Manisa ASKF verilerinden hazırlanmış tarihli puan tablosu.",
+      "source": "https://manisaaskf.com.tr/puan-durumlari?group=0&league=4&season=1",
+      "sha256": "f83ded3bddf4ecd7f9d04a0fda53d3edb8e02f7f946ee44d6640a57467af99c1"
+    },
+    "merkez-b": {
+      "path": "media/merkez-b.jpg",
+      "label": "27 Aralık 2026 tarihli puan tablosu",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Manisa ASKF verilerinden hazırlanmış tarihli puan tablosu.",
+      "source": "https://manisaaskf.com.tr/puan-durumlari?group=0&league=4&season=1",
+      "sha256": "69b98ad52b61dcb21d497bb0182be6bb3ec455416c6f8d5a0b048f8c5501720f"
+    },
+    "salihli": {
+      "path": "media/salihli.jpg",
+      "label": "27 Aralık 2026 tarihli puan tablosu",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Manisa ASKF verilerinden hazırlanmış tarihli puan tablosu.",
+      "source": "https://manisaaskf.com.tr/puan-durumlari?group=0&league=4&season=1",
+      "sha256": "2350607bdb82bf1b181c750ca933b22e8cf9983fbf77b35faf256cb0a890b202"
+    },
+    "turgutlu": {
+      "path": "media/turgutlu.jpg",
+      "label": "27 Aralık 2026 tarihli puan tablosu",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Manisa ASKF verilerinden hazırlanmış tarihli puan tablosu.",
+      "source": "https://manisaaskf.com.tr/puan-durumlari?group=0&league=4&season=1",
+      "sha256": "39fc02b68b2fd612a4be2e811d5b00c0b8d5b567c0ac09b22a6e43a9e8337922"
+    },
+    "sal-a": {
+      "path": "media/sal-a.jpg",
+      "label": "27 Aralık 2026 tarihli puan tablosu",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Manisa ASKF verilerinden hazırlanmış tarihli puan tablosu.",
+      "source": "https://manisaaskf.com.tr/puan-durumlari?group=0&league=5&season=1",
+      "sha256": "1b9dd4263cdaf87b4fbe58d98f0cd9ea96f4c902ca6991e1146ca9be269fd638"
+    },
+    "sal-b": {
+      "path": "media/sal-b.jpg",
+      "label": "27 Aralık 2026 tarihli puan tablosu",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Manisa ASKF verilerinden hazırlanmış tarihli puan tablosu.",
+      "source": "https://manisaaskf.com.tr/puan-durumlari?group=0&league=5&season=1",
+      "sha256": "41a1a6989ad8f484e051028d9139aac86d7133cce9980e7a025f2cb298670508"
+    },
+    "sal-c": {
+      "path": "media/sal-c.jpg",
+      "label": "27 Aralık 2026 tarihli puan tablosu",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Manisa ASKF verilerinden hazırlanmış tarihli puan tablosu.",
+      "source": "https://manisaaskf.com.tr/puan-durumlari?group=0&league=5&season=1",
+      "sha256": "b28db8b10481accedd0afc7757713c9c717a203bc8de845b16cd168d2f442bf5"
+    },
+    "turgutlu-next": {
+      "path": "media/turgutlu-next.jpg",
+      "label": "3 Ocak 2027 • Planlanan maçlar",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "30 Aralık tarihli Manisa ASKF bülteni; son duyuruyu takip edin.",
+      "source": "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten",
+      "sha256": "896289997ac7bd696525945b85fce4e1d3970d85e27b54136ef39d126942dd4b"
+    }
+  }
+}
