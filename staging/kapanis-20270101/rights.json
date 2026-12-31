@@ -1,0 +1,20 @@
+{
+  "title": "Kayalıoğluspor TV yayın duyurusu",
+  "creator": "Kayalıoğluspor TV",
+  "license": "Club-owned",
+  "sources": [
+    {
+      "asset": "Kayaliogluspor-TV-Filigran.png",
+      "rights": "User-provided club branding; preserved without alteration"
+    },
+    {
+      "asset": "Closing notice",
+      "rights": "Original text and graphic by user request"
+    }
+  ],
+  "audio": "Silent AAC, no third-party music",
+  "durationSeconds": 300,
+  "sha256": "c64be7de963ba86c103f90d82cdcbb5c0f334dd7ebe69aa93178cd274d544074",
+  "bytes": 1976662,
+  "notes": "Manual-only; shown after New Year countdown, never schedule early."
+}
