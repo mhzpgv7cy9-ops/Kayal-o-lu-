@@ -1,0 +1,37 @@
+name: Prepare same V4 Turkish presenter toolchain (isolated staging)
+on:
+  push:
+    branches: ['staging/ana-haber-world-20261231']
+    paths: ['.github/workflows/prepare-ana-haber-world-20261231.yml']
+permissions:
+  contents: write
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/ana-haber-world-20261231
+          fetch-depth: 1
+          sparse-checkout: staging-ana-world
+      - shell: bash
+        run: |
+          set -euo pipefail
+          root="$GITHUB_WORKSPACE/staging-ana-world"
+          mkdir -p "$root"/toolchain
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2e517e0b4e62659a26eb3caf7eda3fc51e3c6615/staging/noon-local-20261231/source.zip' -o v4.zip
+          echo 'cc748ec9616c07a1dca25555fd2d33a4d5b1b8ffd21e97a2ac78ae62f23b896c  v4.zip' | sha256sum -c -
+          unzip -Z1 v4.zip > "$root"/toolchain/source-list.txt
+          for f in night-news/render_local.py night-presenter/render_anchor.py night-presenter/README.md ema/restore.sh ema/render.py ema/requirements-verified.txt ema/README.md; do
+            dest="$root/toolchain/$(basename "$f")"
+            unzip -p v4.zip "$f" > "$dest"
+            test -s "$dest"
+          done
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add staging-ana-world/
+          git commit -m 'Extract verified V4/EMA renderer source for this isolated bulletin'
+          git push origin HEAD:refs/heads/staging/ana-haber-world-20261231
