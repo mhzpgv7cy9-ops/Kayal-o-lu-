@@ -1,0 +1,15 @@
+{
+  "id": "sinemada-ne-var-levelled-20270101",
+  "durationSeconds": 336.7,
+  "actualDuration": 336.7,
+  "frames": 10101,
+  "bytes": 8440524,
+  "sha256": "17107c1b20aa76bb5ace91b75c79d844ed7cb062e6595784a99bef4b4617385e",
+  "fullDecodePassed": true,
+  "integratedLUFS": -18.6,
+  "truePeakDBTP": -3.2,
+  "videoBitstreamSHA256": "f520a5c8cff5095644ec157a0294c540e00dd1730e0781aec08a31861de9301a",
+  "videoUnchanged": true,
+  "sourceSHA256": "180d39b525a1f729c4ecfdf688c1e2db547d9f4af2cb7dc87c51f7e9f783e364",
+  "format": "1280x720 H264 30fps AAC 48k stereo 128k"
+}

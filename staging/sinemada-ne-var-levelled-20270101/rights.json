@@ -1,0 +1,61 @@
+{
+  "visuals": {
+    "gordion": {
+      "file": "gordion.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/d/df/Gordion_Antik_Kenti_%2819.05.2023%29_70.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Gordion_Antik_Kenti_(19.05.2023)_70.jpg",
+      "label": "GORDİON ANTİK KENTİ • 19 MAYIS 2023",
+      "credit": "Gargarapalvin (Görkem Yavuz) • CC BY 4.0",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "Gerçek ören yeri fotoğrafı; animasyon filminden kare değildir."
+    },
+    "simu": {
+      "file": "simu-liu.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/0/0d/2026_Avengers_Doomsday_Canadian_Premiere_-_Toronto_-_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2026_Avengers_Doomsday_Canadian_Premiere_-_Toronto_-_01.jpg",
+      "label": "SİMU LİU • AVENGERS: DOOMSDAY TORONTO GALASI • 16 ARALIK 2026",
+      "credit": "Pris T Toronto • CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Kanada galasından bağımsız fotoğraf; film sahnesi değildir."
+    },
+    "denis": {
+      "file": "denis-dune.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/8/81/Denis_Villeneuve_Dune_Premiere_Presentation.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_Dune_Premiere_Presentation.jpg",
+      "label": "DENIS VILLENEUVE • DUNE: PART THREE GALASI • 2 ARALIK 2026",
+      "credit": "SkywalkerEccleston • CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Yönetmenin gala fotoğrafı; filmden sahne değildir."
+    },
+    "aile": {
+      "file": "aile-gala.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Aile_Aras%C4%B1nda_%C4%B0zmir_galas%C4%B1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Aile_Aras%C4%B1nda_İzmir_galası.jpg",
+      "label": "AİLE ARASINDA (İLK FİLM) • İZMİR GALASI • 2 ARALIK 2017",
+      "credit": "BSRF • CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "2017 tarihli ilk filmin gala arşivi; devam filmi çekimi değildir."
+    },
+    "demet": {
+      "file": "demet.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/9/9e/DemetEvgar2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:DemetEvgar2.jpg",
+      "label": "DEMET EVGAR • 2010",
+      "credit": "Selin Demircioğlu • CC BY 3.0",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "note": "Oyuncunun 2010 arşiv portresi."
+    },
+    "hopa": {
+      "file": "hopa.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Mer_Noire_entre_Rize_et_Hopa.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mer_Noire_entre_Rize_et_Hopa.jpg",
+      "label": "RİZE İLE HOPA ARASINDA KARADENİZ • 3 EYLÜL 2006",
+      "credit": "Jean & Nathalie • CC BY 2.0",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "Karadeniz coğrafyasının gerçek arşiv fotoğrafı; film sahnesi veya çekim mekânı iddiası değildir."
+    }
+  },
+  "presenter": "Approved synthetic V4 Münevver same EMA voice; original fact cards",
+  "trailers": "None downloaded or rebroadcast, official links only",
+  "music": "None"
+}
