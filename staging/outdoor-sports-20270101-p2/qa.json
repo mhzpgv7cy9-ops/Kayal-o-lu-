@@ -1,0 +1,21 @@
+{
+  "title": "Doğada Spor | Kayalık Arazide Hareket",
+  "part": 2,
+  "file": "dogada-spor-p2.mp4",
+  "durationSeconds": 600.0,
+  "sizeBytes": 55450179,
+  "sha256": "ec863873f678f0977042942e186ddf2020bdf66e6bc3ec58c6ff60f24d230426",
+  "format": "H264 1280x720 30fps AAC48k stereo",
+  "fullDecodePassed": true,
+  "frames": 18000,
+  "loudness": {
+    "integratedLUFS": -17.8,
+    "truePeakDBTP": -3.8
+  },
+  "sourceAudioUsed": false,
+  "sourceAudioRetained": false,
+  "voiceSeconds": 410.38,
+  "visualSourceSeconds": 594,
+  "creditSeconds": 6,
+  "sourceCount": 12
+}

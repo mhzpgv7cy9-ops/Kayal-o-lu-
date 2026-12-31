@@ -1,0 +1,710 @@
+{
+  "license": "National Park Service public-domain B-roll, explicit full-use grant on each linked source archive page; no implied NPS endorsement.",
+  "creditOnSeparateEndCard": true,
+  "rightsURL": "https://www.nps.gov/jotr/learn/photosmultimedia/broll.htm",
+  "assets": [
+    {
+      "group": "climb",
+      "rightsPage": "https://www.nps.gov/jotr/learn/photosmultimedia/rock-climbing-clips.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=E1A6784D-FCD6-458C-95AD-B12AB410DA11",
+      "title": "Rock Climbers in Hidden Valley Campground",
+      "description": "Rock climbers on Dandelion, 5.10a, and Toe Jam, 5.7. These routes are located on The Old Woman Rock in Hidden Valley Campground. ",
+      "date": "2021-05-09",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/272ccd66-7b62-483e-b6e0-c180265af1b0720p.mp4",
+      "vtt": null,
+      "id": "s042",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30000/1001",
+            "duration": "60.060000",
+            "nb_frames": "1800",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "60.020000",
+            "nb_frames": "2815",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "60.060000",
+          "size": "10185331"
+        }
+      },
+      "file": "s042.mp4",
+      "start": 0.4,
+      "seconds": 58,
+      "sourceDuration": 60.06,
+      "sourceContainerSize": 10185331,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "ddf958db035f4aaf24b2a9557ff7bf80f1e08a4b2635a7b031e60b047f37b901",
+      "videoOnlyExtractBytes": 9426470
+    },
+    {
+      "group": "climb",
+      "rightsPage": "https://www.nps.gov/jotr/learn/photosmultimedia/rock-climbing-clips.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=F09F97F0-8950-4056-BFBB-AA65055EF881",
+      "title": "Climbers on Old Woman Rock Timelapse",
+      "description": "Multiple rock climbing parties on a formation in Hidden Valley Campground called Old Woman Rock. ",
+      "date": "2021-05-07",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/61aaed0a-eec0-42b6-ae61-eba5e1f3d2e8720p.mp4",
+      "vtt": null,
+      "id": "s043",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30000/1001",
+            "duration": "60.060000",
+            "nb_frames": "1800",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "60.020000",
+            "nb_frames": "2815",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "60.060000",
+          "size": "7143103"
+        }
+      },
+      "file": "s043.mp4",
+      "start": 0.4,
+      "seconds": 58,
+      "sourceDuration": 60.06,
+      "sourceContainerSize": 7143103,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "5beefb18066e4d01f8f94e3faaedb6de20b68968f8a8cbb06390a20c5e04c63b",
+      "videoOnlyExtractBytes": 6384194
+    },
+    {
+      "group": "climb",
+      "rightsPage": "https://www.nps.gov/jotr/learn/photosmultimedia/rock-climbing-clips.htm",
+      "page": "https://www.nps.gov/media/video/view.htm?id=6CF906D8-6218-4B5C-AACA-381BDDC02FEE",
+      "title": "Boulderers Hiking with Crash Pads",
+      "description": "B-roll footage of boulders on the Barker Dam Trail carrying crash pads. In the foreground a Mojave yucca is in bloom. ",
+      "date": "2021-05-07",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/1ff538a1-7283-44f4-b26e-4be04f58a312720p.mp4",
+      "vtt": null,
+      "id": "s044",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30000/1001",
+            "duration": "15.015000",
+            "nb_frames": "450",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "14.985333",
+            "nb_frames": "704",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "15.015000",
+          "size": "2656509"
+        }
+      },
+      "file": "s044.mp4",
+      "start": 0.4,
+      "seconds": 13,
+      "sourceDuration": 15.015,
+      "sourceContainerSize": 2656509,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "b916633d7f32977495f3c6fb97f2ac65261d5a92e3de05cd8057c9a5c5fa9967",
+      "videoOnlyExtractBytes": 2466361
+    },
+    {
+      "id": "s093-3",
+      "group": "climb",
+      "page": "https://www.nps.gov/media/video/view.htm?id=A45A7B7C-295C-4718-B5FA-FE30882C291F",
+      "rightsPage": "https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm",
+      "title": "Yosemite Stock Footage 2021",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/787c8143-9811-4037-ac56-8c873be9b798720p.mp4",
+      "date": null,
+      "vtt": null,
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30000/1001",
+            "duration": "733.199133",
+            "nb_frames": "21974",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "733.172000",
+            "nb_frames": "34369",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "733.199133",
+          "size": "216364008"
+        }
+      },
+      "file": "s093.mp4",
+      "start": 12,
+      "seconds": 46,
+      "sourceDuration": 733.199133,
+      "sourceContainerSize": 216364008,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "0da6c14788f438d9a871b700cb0e730fac03b61cf40af47c1a15e04ac96aaf94",
+      "videoOnlyExtractBytes": 206968783
+    },
+    {
+      "id": "s093-4",
+      "group": "climb",
+      "page": "https://www.nps.gov/media/video/view.htm?id=A45A7B7C-295C-4718-B5FA-FE30882C291F",
+      "rightsPage": "https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm",
+      "title": "Yosemite Stock Footage 2021",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/787c8143-9811-4037-ac56-8c873be9b798720p.mp4",
+      "date": null,
+      "vtt": null,
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30000/1001",
+            "duration": "733.199133",
+            "nb_frames": "21974",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "733.172000",
+            "nb_frames": "34369",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "733.199133",
+          "size": "216364008"
+        }
+      },
+      "file": "s093.mp4",
+      "start": 58,
+      "seconds": 30,
+      "sourceDuration": 733.199133,
+      "sourceContainerSize": 216364008,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "0da6c14788f438d9a871b700cb0e730fac03b61cf40af47c1a15e04ac96aaf94",
+      "videoOnlyExtractBytes": 206968783
+    },
+    {
+      "id": "s093-5",
+      "group": "climb",
+      "page": "https://www.nps.gov/media/video/view.htm?id=A45A7B7C-295C-4718-B5FA-FE30882C291F",
+      "rightsPage": "https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm",
+      "title": "Yosemite Stock Footage 2021",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/787c8143-9811-4037-ac56-8c873be9b798720p.mp4",
+      "date": null,
+      "vtt": null,
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30000/1001",
+            "duration": "733.199133",
+            "nb_frames": "21974",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "733.172000",
+            "nb_frames": "34369",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "733.199133",
+          "size": "216364008"
+        }
+      },
+      "file": "s093.mp4",
+      "start": 148,
+      "seconds": 27,
+      "sourceDuration": 733.199133,
+      "sourceContainerSize": 216364008,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "0da6c14788f438d9a871b700cb0e730fac03b61cf40af47c1a15e04ac96aaf94",
+      "videoOnlyExtractBytes": 206968783
+    },
+    {
+      "id": "s093-6",
+      "group": "climb",
+      "page": "https://www.nps.gov/media/video/view.htm?id=A45A7B7C-295C-4718-B5FA-FE30882C291F",
+      "rightsPage": "https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm",
+      "title": "Yosemite Stock Footage 2021",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/787c8143-9811-4037-ac56-8c873be9b798720p.mp4",
+      "date": null,
+      "vtt": null,
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30000/1001",
+            "duration": "733.199133",
+            "nb_frames": "21974",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "733.172000",
+            "nb_frames": "34369",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "733.199133",
+          "size": "216364008"
+        }
+      },
+      "file": "s093.mp4",
+      "start": 282,
+      "seconds": 43,
+      "sourceDuration": 733.199133,
+      "sourceContainerSize": 216364008,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "0da6c14788f438d9a871b700cb0e730fac03b61cf40af47c1a15e04ac96aaf94",
+      "videoOnlyExtractBytes": 206968783
+    },
+    {
+      "id": "s093-7",
+      "group": "climb",
+      "page": "https://www.nps.gov/media/video/view.htm?id=A45A7B7C-295C-4718-B5FA-FE30882C291F",
+      "rightsPage": "https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm",
+      "title": "Yosemite Stock Footage 2021",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/787c8143-9811-4037-ac56-8c873be9b798720p.mp4",
+      "date": null,
+      "vtt": null,
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30000/1001",
+            "duration": "733.199133",
+            "nb_frames": "21974",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "733.172000",
+            "nb_frames": "34369",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "733.199133",
+          "size": "216364008"
+        }
+      },
+      "file": "s093.mp4",
+      "start": 420,
+      "seconds": 73,
+      "sourceDuration": 733.199133,
+      "sourceContainerSize": 216364008,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "0da6c14788f438d9a871b700cb0e730fac03b61cf40af47c1a15e04ac96aaf94",
+      "videoOnlyExtractBytes": 206968783
+    },
+    {
+      "id": "s093-8",
+      "group": "climb",
+      "page": "https://www.nps.gov/media/video/view.htm?id=A45A7B7C-295C-4718-B5FA-FE30882C291F",
+      "rightsPage": "https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm",
+      "title": "Yosemite Stock Footage 2021",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/787c8143-9811-4037-ac56-8c873be9b798720p.mp4",
+      "date": null,
+      "vtt": null,
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30000/1001",
+            "duration": "733.199133",
+            "nb_frames": "21974",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "733.172000",
+            "nb_frames": "34369",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "733.199133",
+          "size": "216364008"
+        }
+      },
+      "file": "s093.mp4",
+      "start": 578,
+      "seconds": 66,
+      "sourceDuration": 733.199133,
+      "sourceContainerSize": 216364008,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "0da6c14788f438d9a871b700cb0e730fac03b61cf40af47c1a15e04ac96aaf94",
+      "videoOnlyExtractBytes": 206968783
+    },
+    {
+      "id": "s095",
+      "group": "hike",
+      "page": "https://www.nps.gov/media/video/view.htm?id=E4615CC9-6816-447A-8CBE-AC231306154C",
+      "rightsPage": "https://www.nps.gov/blca/learn/photosmultimedia/b-roll.htm",
+      "title": "Visitors at Gunnison Point",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/091b645f-886d-412e-82a0-02c2028fd942720p.mp4",
+      "date": null,
+      "vtt": null,
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "60000/1001",
+            "duration": "110.110000",
+            "nb_frames": "6600",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "110.068000",
+            "nb_frames": "5161",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "110.110000",
+          "size": "55490977"
+        }
+      },
+      "file": "s095.mp4",
+      "start": 0.4,
+      "seconds": 108,
+      "sourceDuration": 110.11,
+      "sourceContainerSize": 55490977,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "7addf7bb7eb84986f4828b851a246bd7c1b86dcd0f630c8d9f037aa38395acee",
+      "videoOnlyExtractBytes": 54056418
+    },
+    {
+      "id": "s098",
+      "group": "hike",
+      "page": "https://www.nps.gov/media/video/view.htm?id=4D68A398-02B9-440D-893A-5675B23CA6F0",
+      "rightsPage": "https://www.nps.gov/blca/learn/photosmultimedia/b-roll.htm",
+      "title": "Visitor takes in View",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/c94f6ebf-ade4-4495-8ca5-6296dcd62623720p.mp4",
+      "date": null,
+      "vtt": null,
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30/1",
+            "duration": "34.933333",
+            "nb_frames": "1048",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "34.910667",
+            "nb_frames": "1638",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "34.933333",
+          "size": "4701848"
+        }
+      },
+      "file": "s098.mp4",
+      "start": 0.4,
+      "seconds": 32,
+      "sourceDuration": 34.933333,
+      "sourceContainerSize": 4701848,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "7c1470f098c338fa5ebd81aa2dee4fb169e42a704b884d6413ef7a36062f119c",
+      "videoOnlyExtractBytes": 4253194
+    },
+    {
+      "id": "s099",
+      "group": "hike",
+      "page": "https://www.nps.gov/media/video/view.htm?id=CC8B66C2-0947-421E-A522-2B7477D91B23",
+      "rightsPage": "https://www.nps.gov/blca/learn/photosmultimedia/b-roll.htm",
+      "title": "Visitors Hiking",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/eb9ef1a0-29bb-457e-b9a3-55ff47032904720p.mp4",
+      "date": null,
+      "vtt": null,
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30/1",
+            "duration": "42.100000",
+            "nb_frames": "1263",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "width": null,
+            "height": null,
+            "avg_frame_rate": "0/0",
+            "duration": "42.078667",
+            "nb_frames": "1974",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "42.100000",
+          "size": "13423373"
+        }
+      },
+      "file": "s099.mp4",
+      "start": 0.4,
+      "seconds": 40,
+      "sourceDuration": 42.1,
+      "sourceContainerSize": 13423373,
+      "license": "Explicit NPS public domain B-roll",
+      "credit": "U.S. National Park Service archive",
+      "videoOnlyExtractSha256": "5438b96896556805066892cb79fc5103a1e45657f193d685502cbf1c81e0c1c4",
+      "videoOnlyExtractBytes": 12882969
+    }
+  ],
+  "factSources": [
+    "https://www.nps.gov/jotr/planyourvisit/no_climbing.htm?mobile-app=true&theme=dark",
+    "https://www.nps.gov/blca/planyourvisit/hikingtrails.htm",
+    "https://www.nps.gov/articles/leave-no-trace-seven-principles.htm",
+    "https://www.nps.gov/yose/learn/photosmultimedia/b-roll.htm"
+  ],
+  "sequence": [
+    {
+      "name": "p2s1",
+      "narration": "Kaya tırmanışında hedef, yalnızca daha yükseğe ulaşmak değildir. Bir sporcunun bedenindeki denge, hareketin sırası ve bulunduğu yüzeyi tanıması bu sporun temel özellikleri arasında yer alır. Amerika'daki Caşua Tri Milli Parkı'ndan gelen gerçek arşiv görüntülerinde, kayalık bir oluşum üzerinde tırmanan insanları izliyoruz. Tırmanışın farklı dalları vardır. Bazıları yapay salon duvarlarında yapılırken, bazıları doğal kaya yüzeylerinde gerçekleşir. Her dalın kendi eğitim, ekipman ve güvenlik gereksinimleri bulunur. Biz bu görüntülerde bir tırmanış dersinden çok, sporun doğayla olan ilişkisine bakacağız. Bu kayıtları izlemek, kişinin deneyimsiz olduğu bir rotaya kendi başına çıkması için yeterli değildir."
+    },
+    {
+      "name": "p2s2",
+      "narration": "Zamanı hızlandırılmış görüntülerde bir kaya yüzeyinin üzerinde farklı tırmanış gruplarının hareket etmesi görülüyor. Dikkat ederseniz, tırmanan kişiler tek başlarına hareket etseler bile çoğu zaman yerde ve çevrede başka ekip üyeleri vardır. Tırmanışta karşılıklı güven ve açık iletişim önemlidir. Ekipman seçimlerinin ve kullanımının, eğitim almış kişiler tarafından doğru biçimde öğrenilmesi gerekir. Sadece bir videoya bakarak güvenli bir teknik edinildiği varsayılamaz. Sporun kaya üzerinde gerçekleşen kısa ve alçak rotalarından biri de kaya tırmanışının özel bir türüdür. Burada görülen kalın matları taşıyan sporcular, bu faaliyete hazırlanıyor. Bir doğa sporu, hareket başlamadan çok önce planlama ve sorumluluk gerektirir."
+    },
+    {
+      "name": "p2s3",
+      "narration": "Kayalık arazinin görünümü ile sporcunun o arazide yaşayacağı deneyim arasında büyük fark bulunur. Kaliforniya'daki Yosemiti Milli Parkı'nın arşiv görüntüleri bize bu farkı geniş bir açıdan gösteriyor. Yüksek kaya yüzeyleri, suyun oluşturduğu vadiler ve aralarındaki çok farklı yükseltiler bölgenin tanıdık görüntüleridir. Bir kaya oluşumunun biçimi ve eğimi, hareket seçeneklerini etkiler. Yürüyüşçüler için uygun olan bir yüzey, tırmanış için uygun olmayabilir. Tırmanışa elverişli görünen bir duvar da ziyaretçilere açık olmak zorunda değildir. Bazı alanlar doğa koruma veya güvenlik nedeniyle kısıtlanabilir. Bu yüzden önceden güncel ve yerel koşulları öğrenmek, spora başlamanın önemli bir parçasıdır."
+    },
+    {
+      "name": "p2s4",
+      "narration": "Kayalık arazide hareket ederken bedenin denge kuran kasları sürekli çalışır. Düz zeminde kolayca attığımız bir adım, eğimli veya düzensiz bir yüzeyde daha fazla dikkat isteyebilir. Yükselti kazanırken hem enerji kullanımı hem de hareketin ritmi değişebilir. Arşivde yüksek bir patikada ilerleyen yürüyüşçüyü görüyoruz. Böyle bir yolculukta bir sonraki adımı seçmek, çoğu zaman hız kazanmaktan daha önemlidir. Bedenin verdiği zorlanma işaretlerini dikkate almak, gerektiğinde dinlenmek ve o gün için yapılabilir bir hedef belirlemek spor kültürünün parçasıdır. Deneyimli bir sporcu da doğa koşullarına karşı her şeyin kendi kontrolünde olduğunu varsaymamalıdır."
+    },
+    {
+      "name": "p2s5",
+      "narration": "Bir kayanın üzerine düşen ışık, yüzeyin biçimini ve dokusunu çok farklı gösterebilir. Uzakta görülen granit duvarlarının üzerinde küçük çatlaklar ya da çıkıntılar bulunur. Doğa sporlarında bu tür ayrıntılar, çevrenin fiziksel yapısını anlamamıza yardımcı olur. Ancak bir fotoğrafın veya uzaktan çekilmiş bir görüntünün gösterdiği ayrıntı, kayanın sağlamlığını kesin olarak kanıtlamaz. Bir yüzeyin dışarıdan görünüşünden güvenli olduğu sonucuna varmak doğru değildir. Doğal kaya sürekli olarak aşınır ve farklı koşullardan etkilenebilir. Sporcuların bulundukları alandaki kurallara uyması, gerekli eğitimleri alması ve uzman rehberliğinden yararlanması önemlidir. Gözlem yapmak, doğaya karşı dikkatli olmanın başlangıcıdır."
+    },
+    {
+      "name": "p2s6",
+      "narration": "Yosemiti'nin gerçek görüntülerinde yürüyüşçülerin suyun yanından, ağaçlarla çevrili patikalardan ve kaya basamaklarının arasından geçtiği görülüyor. Bu yolculukların her biri farklı bir spor deneyimi oluşturabilir. Bir günün yürüyüş koşulları, bir önceki güne göre bile değişebilir. Suyun yüksekliği, yağış, rüzgâr veya zemindeki kayganlık gibi unsurlar hareketin güvenliğini etkiler. Planlanan her güzergâhı mutlaka tamamlamak gibi bir zorunluluk yoktur. Koşullar elverişsiz hale geldiğinde geri dönmek, bir başarısızlık olarak görülmemelidir. Doğada kendini sınamak ile düşünmeden risk almak birbirinden farklıdır. Sporcular bazen en iyi performanslarını, kendilerine doğru sınırı koymayı başararak gösterirler."
+    },
+    {
+      "name": "p2s7",
+      "narration": "Doğada spor yapmak, birçok yaştan ve farklı deneyim seviyelerinden insanın bir araya gelmesine fırsat tanır. Ekranda kimi ziyaretçilerin yürümek, kimi ziyaretçilerin ise bir manzara noktasında soluklanmak için bulunduğu görüntüleri görüyoruz. Doğal alanlarda herkes aynı hızda hareket etmek veya aynı fiziksel hedefe yönelmek zorunda değildir. Bir kişinin kısa yürüyüş yapması, bir başkasının uzun bir patika seçmesi kadar değerlidir. Önemli olan, kişinin deneyimine ve koşullarına uygun bir etkinliği seçmesidir. Sporun yalnızca üstün performans anlamına gelmediğini hatırlamak, doğa etkinliklerini daha kapsayıcı bir hale getirebilir. Patika, farklı insanların birbirine saygı göstererek paylaşabileceği bir alandır."
+    },
+    {
+      "name": "p2s8",
+      "narration": "Şimdi Colorado eyaletindeki Ganısın'un Kara Kanyonu'na ait arşivlerden görüntüler izliyoruz. Burada ziyaretçiler, derin bir vadinin kenarından manzaraya bakıyor. Doğa sporlarında yalnızca hareket edilen zemin değil, çevrenin yüksekliği ve açıklığı da insanın algısını etkiler. Bir yamaç veya uçurumdan bakmak, güvenli bir seyir alanında bile güçlü duygular uyandırabilir. Bu hisleri bastırmak ya da kendini gereksiz yere zorlamak, sporun şartı değildir. Doğal alanlarda belirlenmiş geçişlere ve sınırlandırılmış bölgelere saygı göstermek gerekir. Bir sporcunun cesareti, her yere ulaşma iddiasında değil, bulunduğu koşulları doğru değerlendirmesinde de görülebilir."
+    },
+    {
+      "name": "p2s9",
+      "narration": "Kayalık bölgelerin etrafındaki kısa patikalar, ziyaretçilere araziyi farklı açılardan görme imkânı verir. Bir yürüyüşçü için bu deneyim yalnızca adım atmak değildir. Zaman zaman durmak, çevreyi incelemek ve ilerlemeden önce koşulları değerlendirmek de yolculuğun parçasıdır. Bir doğal alan, geniş veya boş görünse bile içinde hassas bitki örtüsü ve canlılar bulunabilir. İnsanlar belirlenmiş patikalardan ayrıldığında, aynı küçük hareketin çok sayıda ziyaretçi tarafından tekrarlanması büyük bir etkiye yol açabilir. Doğaya zarar vermeden spor yapma anlayışı, hem ziyaretçilerin hem de alanın geleceğini düşünmeyi içerir. Parklarda sürdürülebilir spor kültürü, bireysel alışkanlıklarla başlar."
+    },
+    {
+      "name": "p2s10",
+      "narration": "Bu bölümde kaya tırmanışının ve kayalık arazide yürüyüşün farklı yönlerini görmüş olduk. Birinde kısa fakat yoğun hareketler öne çıkarken, diğerinde daha uzun süreli dayanıklılık ve sürekli dikkat gerekebilir. İkisinin ortak noktası, sporcunun çevresine karşı sorumluluk taşımasıdır. Bir parkın manzarasına bakarak onun koşullarını tanıdığımızı varsaymamalıyız. Güncel park bilgilerinden yararlanmak, doğru eğitim ve hazırlıkla etkinliğe başlamak gerekir. İzlediğiniz arşiv görüntüleri Caşua Tri, Yosemiti ve Ganısın'un Kara Kanyonu'ndan seçildi. Bunlar gerçek kayıtlar olup günümüze ait bir rota önerisi değildir. Bir sonraki bölümde suyun üzerinde hareket eden sporcuları ve kürekle ilerlemenin ekip içindeki ritmini ele alacağız."
+    }
+  ],
+  "voiceStats": [
+    {
+      "name": "p2s1",
+      "seconds": 41.45,
+      "tempo": 1,
+      "originalVoiceSha256": "8a13a7c9563cc9a5bfc7ce38d9c5e0df49d0a7a7a707af6f7132702b02497859"
+    },
+    {
+      "name": "p2s2",
+      "seconds": 42.41,
+      "tempo": 1,
+      "originalVoiceSha256": "bed63666eec874c1b2e517109808eaa804bfc3501b0cc3cdb0e4f9fc92bf9590"
+    },
+    {
+      "name": "p2s3",
+      "seconds": 41.37,
+      "tempo": 1,
+      "originalVoiceSha256": "181d6a1d516288efa492ca64bb6e278cd7ef0c27311062683a7c4350b37bfc0f"
+    },
+    {
+      "name": "p2s4",
+      "seconds": 38.33,
+      "tempo": 1,
+      "originalVoiceSha256": "841288a0a8b368978a0c8114b94fc01ac752c970bb9087e2c87961e45a64b750"
+    },
+    {
+      "name": "p2s5",
+      "seconds": 42.22,
+      "tempo": 1,
+      "originalVoiceSha256": "c3b61719efe058ff6b49a4569e6fe301f4e81cef5fcb8149b3103b5fa99b8fde"
+    },
+    {
+      "name": "p2s6",
+      "seconds": 41.4,
+      "tempo": 1,
+      "originalVoiceSha256": "5f6c5bc8509605f07dee4110b99c37687d1abc7eacf0b3fcb0a938d1a9c75bb6"
+    },
+    {
+      "name": "p2s7",
+      "seconds": 41.53,
+      "tempo": 1,
+      "originalVoiceSha256": "f6ba67ad857764d19005b57d18500c6da0d071562bc20fda33c01ce83b6c9cab"
+    },
+    {
+      "name": "p2s8",
+      "seconds": 38.49,
+      "tempo": 1,
+      "originalVoiceSha256": "3d6276dff78675bb1ca2328bcfbd88ca3c91055c55eee1babb722f88f3388448"
+    },
+    {
+      "name": "p2s9",
+      "seconds": 40.69,
+      "tempo": 1,
+      "originalVoiceSha256": "ebe6252feb768aef823fefe1bf0deaa70b41fdb6e7093b5433063966147ed993"
+    },
+    {
+      "name": "p2s10",
+      "seconds": 42.49,
+      "tempo": 1,
+      "originalVoiceSha256": "53f68f74eb8b5e4d74c950c77ba291b9ddf26cebb1b15be46c916e7aecc6b30c"
+    }
+  ],
+  "audio": "Original Turkish educational narration rendered offline with same female EMA voice; source video stream only copied from explicit public-domain B-roll URLs, all source audio discarded and none retained; no music.",
+  "visualTreatment": "Real B-roll footage; exact distinct intervals at archived speed; proportional full-image fit and same-image soft side fill where applicable; no added decorative text, only separate 6-second credit."
+}
