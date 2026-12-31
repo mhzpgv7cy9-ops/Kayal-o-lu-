@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T19:09:30.000Z",
+  "checkedAt": "2026-12-31T20:03:15Z",
   "headlines": [
     {
       "source": "Erzurum Cumhuriyet Başsavcılığı / AA / DHA",
@@ -19,6 +19,14 @@
       "body": "Denizli Acıpayam’daki trafik kazasında Muhammet Enes Akgün ve Ramazan Akadar hayatlarını kaybetti. Akgün geçen sezon Kayalıoğluspor formasını giymişti. Ailelerine ve spor camiamıza başsağlığı diliyoruz."
     },
     {
+      "source": "NBA canlı maç verisi • 23.03 TSİ",
+      "url": "https://www.nba.com/games?date=2026-12-31",
+      "publishedAt": "2026-12-31T20:03:15Z",
+      "category": "NBA • CANLI SKOR",
+      "title": "Charlotte Hornets 73-89 San Antonio Spurs",
+      "body": "23.03 TSİ anlık kontrol: 4. çeyrekte bitime 9 dakika 54 saniye var. San Antonio 16 sayı önde."
+    },
+    {
       "source": "ESPN • kesin maç sonucu",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231",
       "publishedAt": "2026-12-31T21:05:00+03:00",
@@ -33,14 +41,6 @@
       "category": "SUUDİ • MAÇ SONU",
       "title": "Al Ittihad 2-2 Al Taawoun (MAÇ SONU)",
       "body": "Al Ittihad: En-Nesyri 29′, Sharahili 88′. Al Taawoun: Hamdallah 57′, Al Aqel 90+3′. Karşılaşma 2-2 beraberlikle tamamlandı."
-    },
-    {
-      "source": "ESPN • 22.05 TSİ",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
-      "publishedAt": "2026-12-31T22:05:00+03:00",
-      "category": "NBA • CANLI SKOR",
-      "title": "Charlotte Hornets 47-42 San Antonio Spurs",
-      "body": "22.05 TSİ kontrolünde 2. çeyreğin bitimine 5 dakika 12 saniye var. Charlotte 5 sayı önde."
     },
     {
       "source": "Skispringen / Eurosport • kesin sonuç",
@@ -169,22 +169,6 @@
       "category": "DÜNYA • FUTBOL",
       "title": "Ronaldo 1.000 gol hedefine 8 gol uzaklıkta",
       "body": "Cristiano Ronaldo’nun resmî maçlardaki kariyer toplamı 992: kulüplerinde 846, Portekiz Millî Takımı’nda 146 gol."
-    },
-    {
-      "source": "Anadolu Ajansı",
-      "url": "https://h.aa.com.tr/tr/spor/turkiye-triatlonda-olimpiyat-madalyasina-odaklandi/4176519",
-      "publishedAt": "2026-12-31T10:38:00+03:00",
-      "category": "TÜRKİYE • TRİATLON",
-      "title": "Triatlonda olimpiyat kotası ve madalya hedefi",
-      "body": "Federasyon Başkanı Bayram Yalçınkaya 2028 Los Angeles'a kadın ve erkek sporcu göndermeyi, 2032'de karma bayrakta madalya hedeflediklerini açıkladı."
-    },
-    {
-      "source": "TFF / Anadolu Ajansı",
-      "url": "https://aa.com.tr/tr/spor/futbolda-ara-transfer-donemi-yarin-baslayacak/4176515",
-      "publishedAt": "2026-12-31T10:37:00+03:00",
-      "category": "TÜRKİYE • FUTBOL",
-      "title": "Profesyonel futbolda ara transfer yarın başlıyor",
-      "body": "TFF'nin ilan ettiği ikinci transfer ve tescil dönemi 1 Ocak–5 Şubat 2027. Amatör futbol için ayrı takvim 4 Ocak–26 Mart."
     }
   ]
 }
