@@ -1,0 +1,117 @@
+{
+  "part": 1,
+  "title": "Derin Deniz | Mercanlar ve Florida yamacı",
+  "output": "derin-deniz-p1.mp4",
+  "assets": [
+    {
+      "file": "01.mp4",
+      "dive": "01",
+      "dateTR": "27 Ekim 2021",
+      "sourceFilename": "EX2107_VID_20211027T163000Z_ROVHD_Low.mp4",
+      "url": "https://data.nodc.noaa.gov/oer/video/EX2107/Video/EX2107_DIVE01_20211027/Compressed/EX2107_VID_20211027T163000Z_ROVHD_Low.mp4",
+      "sizeBytes": 68837322,
+      "sha256": "d6ff518d037ef7f00c5aec821fba1fdd75f25bf7ed6e85641a40c1c96d4be491",
+      "durationSeconds": 299.968,
+      "startSeconds": 20,
+      "endSeconds": 260,
+      "creator": "NOAA Ocean Exploration, Windows to the Deep 2021",
+      "license": "Public domain, expedition-specific official permission"
+    },
+    {
+      "file": "02c.mp4",
+      "dive": "09",
+      "dateTR": "8 Kasım 2021",
+      "sourceFilename": "EX2107_VID_20211108T170000Z_ROVHD_Low.mp4",
+      "url": "https://data.nodc.noaa.gov/oer/video/EX2107/Video/EX2107_DIVE09_20211108/Compressed/EX2107_VID_20211108T170000Z_ROVHD_Low.mp4",
+      "sizeBytes": 68719441,
+      "sha256": "0de05835db993ee3a03026fabb58d26f184189cc4f5385ec1de861406384a6ca",
+      "durationSeconds": 299.989333,
+      "startSeconds": 20,
+      "endSeconds": 260,
+      "creator": "NOAA Ocean Exploration, Windows to the Deep 2021",
+      "license": "Public domain, expedition-specific official permission"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "s01a",
+      "title": "Okyanusun karanlık dünyası",
+      "narration": "Kayalıoğluspor teve bilim ve doğa kuşağına hoş geldiniz. Bu belgeselde gerçek bir derin deniz keşfinin kameralarına eşlik ediyoruz. Yirmi yedi Ekim ile on dört Kasım iki bin yirmi bir tarihleri arasında, Amerikan Ulusal Okyanus ve Atmosfer İdaresinin araştırma gemisi, Kuzey Atlantik'teki derin deniz alanlarını araştırdı. Seferde on dört robotlu dalış gerçekleştirildi. Dalışların ulaştığı derinlikler yaklaşık dört yüz yetmiş beş metre ile üç bin altı yüz elli metre arasında değişti. Kameralar, insanların doğrudan kolaylıkla ulaşamadığı bu dünyayı bilim insanlarına taşıdı. Ekranda gördüğünüz görüntüler yeniden canlandırma değil, gerçek araştırma kamerasının kayıtları. İlk durağımız, deniz tabanında geniş alanlara yayılan mercan yapılarıyla tanınan bir yaşam alanı. Okyanusun karanlığında, robotun ışıklarının aydınlattığı küçük bir bölümden çevreyi gözlemliyoruz.",
+      "slot": 0,
+      "sourceFile": "01.mp4",
+      "sourceTimeStart": 20,
+      "sourceTimeEnd": 80
+    },
+    {
+      "name": "s01b",
+      "title": "Bir araştırma robotunun gözünden",
+      "narration": "Derin deniz araştırmalarında uzaktan yönetilen araçlar, bir geminin güvertesinden kumanda edilerek okyanusun altında çalıştırılır. Bu seferde kullanılan araçlar, deniz tabanının görüntülerini araştırmacılara ulaştıracak yüksek çözünürlüklü kameralar taşır. Araçta bulunan ışıklar, güneş ışığının ulaşmadığı ortamlarda görüntü almayı mümkün kılar. Kameranın önünde zaman zaman araştırma aracının mekanik parçalarını görebilirsiniz. Robotun hareketleri, gözlem yapılan zemine gereksiz temas etmemek için dikkatle yönetilir. Deniz tabanının konumu, derinliği ve araştırma sırasında kaydedilen başka ölçümler, görüntülerle birlikte değerlendirilir. Böylece bilim insanları yalnızca güzel görüntüler elde etmekle kalmaz, aynı zamanda gördükleri yaşam alanının fiziksel özellikleri hakkında da bilgi edinirler. Bir kameranın kaydettiği bu gerçek manzara, sonradan başka araştırmacıların da inceleyebileceği bir bilimsel belge haline gelir.",
+      "slot": 1,
+      "sourceFile": "01.mp4",
+      "sourceTimeStart": 80,
+      "sourceTimeEnd": 140
+    },
+    {
+      "name": "s01c",
+      "title": "Soğuk su mercanları",
+      "narration": "Mercan dediğimizde çoğu zaman aklımıza sıcak ve aydınlık tropikal denizler gelir. Oysa mercanların bazıları okyanusun oldukça derin, soğuk ve karanlık bölgelerinde yaşayabilir. Bu canlılar, suyla taşınan besin parçacıklarını yakalayarak yaşamlarını sürdürür. Kolonilerinin sert iskeletleri, zaman içinde üst üste birikerek başka canlıların yararlanabileceği üç boyutlu yapılar oluşturabilir. Araştırmacılar bu ilk dalışta geniş mercan kalıntılarının bulunduğu yerlerden canlı kolonilerin arttığı daha yüksek bölgelere doğru ilerlemişlerdi. Ekrandaki karmaşık görüntüye yakından baktığımızda, derin deniz tabanının her yerde düz ve boş olmadığını görüyoruz. Eski mercanların oluşturduğu parçalar bile bu çevrenin yapısını etkiler. Bilim insanları bu tür habitatların nerede bulunduğunu ve hangi canlılara ev sahipliği yaptığını belirleyerek onların korunmasına ilişkin çalışmalara temel oluşturur.",
+      "slot": 2,
+      "sourceFile": "01.mp4",
+      "sourceTimeStart": 140,
+      "sourceTimeEnd": 200
+    },
+    {
+      "name": "s01d",
+      "title": "Bir yaşam alanını belgelemek",
+      "narration": "Deniz tabanında bulunan bir habitatı tanımak, yalnızca tek bir görüntüden ibaret değildir. Araştırmacılar farklı bölgelerde yapılan gözlemleri karşılaştırır. Canlı ve ölü mercanların dağılımı, kaya parçalarının çeşitliliği ve tabandaki eğim gibi ayrıntılar, yaşam alanının yapısını anlamaya yardımcı olur. Kamera yavaşça ilerlerken, bu farklılıkların çevreyle nasıl birleştiğini gözlemleyebiliriz. Derin denizde yaşayan birçok organizma, üzerinde bulunduğu zemine ve akıntıların taşıdığı besinlere bağımlıdır. Dolayısıyla herhangi bir bölgedeki canlı çeşitliliğini anlamak için o bölgenin jeolojisini ve çevre koşullarını da incelemek gerekir. Bu seferin ilk dalışı, böyle bir keşfin değerini gösteriyor. Görüntüler zamanla başka araştırmaların da başlangıcı olabilir. Şimdi bir sonraki arşiv kaydıyla Florida kıyıları yakınındaki başka bir derin deniz yamacına geçeceğiz.",
+      "slot": 3,
+      "sourceFile": "01.mp4",
+      "sourceTimeStart": 200,
+      "sourceTimeEnd": 260
+    },
+    {
+      "name": "s02a",
+      "title": "Florida açıklarındaki yamaç",
+      "narration": "Yolculuğumuz sekiz Kasım iki bin yirmi bir tarihinde gerçekleştirilen dokuzuncu dalışla devam ediyor. Araştırmanın dokuzuncu dalışı, Florida Boğazı'nın batı ucuna yakın, Dry Tortugas adalarının güneyindeki bir deniz tabanı yamacında gerçekleşti. Bu bölgenin görüntülerinde, deniz tabanı boyunca değişen yüzeyleri gözlemliyoruz. Bir yamaçta yaşam alanları birbirine çok yakın mesafelerde bile farklılaşabilir. Kayalık alanlar, daha ince tortullarla kaplanmış bölgelere komşu olabilir. Bu değişiklikler yerleşik canlılar için farklı ortamlar oluşturur. Deniz tabanında yaşayan hayvanların bir kısmı hareket ederek besin ararken, bazıları belirli bir yere tutunur ve akıntıyla gelen besinlerden yararlanır. Derin deniz araştırmalarında kameranın görevi, bu çeşitliliği doğrudan gözlemleyerek dünya üzerindeki başka bölgelerle karşılaştırılabilecek bir kayıt oluşturmaktır.",
+      "slot": 4,
+      "sourceFile": "02c.mp4",
+      "sourceTimeStart": 20,
+      "sourceTimeEnd": 80
+    },
+    {
+      "name": "s02b",
+      "title": "Yumuşakçaların dünyası",
+      "narration": "Bu dokuzuncu dalış, sefer sırasında kalamar ve diğer yumuşakçaların gözlemlenmesi bakımından özellikle dikkat çekiciydi. Bilim ekibi, dalış boyunca su sütununda yüzen ve deniz tabanında dinlenen çeşitli kısa yüzgeçli kalamarlar kaydetti. Yumuşakçalar çok geniş bir hayvan topluluğudur; ahtapotlar, kalamarlar ve salyangozlar da bu topluluğun üyeleridir. Birbirinden farklı yaşam biçimleri olan bu canlılar, deniz ekosistemlerinin önemli parçalarıdır. Bazıları avlanırken başka hayvanlara besin sağlayabilir. Görüntülerdeki hareketli hayvanların kimliğini kesin olarak belirlemek için bilim insanlarının ayrıntıları incelemesi gerekir. Üstelik bir dalışın kaydında görülen her canlı hemen tür düzeyinde tanımlanamayabilir. Bilimsel gözlem, görüleni dikkatle kaydetmek ve eldeki kanıtların izin verdiği ölçüde yorumlamakla başlar.",
+      "slot": 5,
+      "sourceFile": "02c.mp4",
+      "sourceTimeStart": 80,
+      "sourceTimeEnd": 140
+    },
+    {
+      "name": "s02c",
+      "title": "Zemine uyum sağlayan balıklar",
+      "narration": "Bu araştırma alanında dikkat çekici gözlemlerden biri de deniz tabanında durmaya uyum sağlamış balıklardı. Bilim ekibi, dalış sırasında değiştirilmiş uzun yüzgeçleriyle taban üzerinde durabilen birkaç tripod balığı kaydetmişti. Farklı hayvanların aynı çevre koşullarına farklı biçimlerde uyum sağladığını düşünmek, ekosistemi anlamamız açısından önemlidir. Derin suda güneş ışığı yokluğu ve besinlerin sınırlı bulunması, canlıların beslenme ve hareket biçimlerini etkileyebilir. Bazıları geniş bir alanı dolaşır, bazıları ise uygun bir yerde bekleyerek akıntıların taşıdığı besinlere ulaşır. Deniz araştırmalarında yalnızca hayvanın görünüşü değil, nasıl hareket ettiği ve çevresiyle nasıl ilişki kurduğu da önem taşır. Bu nedenle gerçek zaman içinde kaydedilen görüntüler, bilim insanlarına tek bir fotoğrafın anlatamadığı davranışları inceleme fırsatı sunuyor.",
+      "slot": 6,
+      "sourceFile": "02c.mp4",
+      "sourceTimeStart": 140,
+      "sourceTimeEnd": 200
+    },
+    {
+      "name": "s02d",
+      "title": "Derin denizi anlamak",
+      "narration": "Karanlık deniz tabanına bakarken uzun süre hareket olmadığını düşünebiliriz. Fakat bir robotun ışıklarının aydınlattığı dar alan, çok geniş bir ekosistemin yalnızca küçük bir parçasıdır. Bilim insanları farklı saatlerde ve konumlarda kaydedilmiş görüntüleri birlikte değerlendirdiğinde, bu yaşam ortamına ilişkin daha geniş bir tablo ortaya çıkar. Aynı seferde derin su mercanları, süngerler, balıklar, kalamarlar ve daha birçok canlı gözlemlenmişti. Bu kayıtlar incelendikçe canlıların dağılımına ilişkin bilgi de artar. Açık bilim anlayışı sayesinde görüntü ve ölçümler yeni araştırmacıların kullanımına sunulabilir. Böylece denizin altındaki bir araştırma, yıllar sonra bile başka soruların yanıtlanmasına katkıda bulunur. Birinci bölümümüz burada sona eriyor. Bir sonraki bölümde, okyanusun daha derinindeki tepeleri ve dik kaya yüzeylerini inceleyen gerçek arşiv görüntülerine geçeceğiz.",
+      "slot": 7,
+      "sourceFile": "02c.mp4",
+      "sourceTimeStart": 200,
+      "sourceTimeEnd": 260
+    }
+  ],
+  "factSources": [
+    "https://oceanexplorer.noaa.gov/expedition/ex2107/",
+    "https://oceanexplorer.noaa.gov/expedition-feature/okeanos-ex2107-features-summary/",
+    "https://oceanexplorer.noaa.gov/technology/subs-deep-discoverer/",
+    "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2107-gallery-media-dive01-lophelia/",
+    "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2107-gallery-media-dive09-mollusk-monday/",
+    "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2107-gallery-media-dive09-tripod-fish/"
+  ]
+}
