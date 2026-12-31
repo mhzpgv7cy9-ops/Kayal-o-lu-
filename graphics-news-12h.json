@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T17:06:00.000Z",
+  "checkedAt": "2026-12-31T18:05:00.000Z",
   "headlines": [
     {
       "source": "Karabulutspor / Akhisar Haber / beIN SPORTS",
@@ -11,20 +11,20 @@
       "body": "Denizli Acıpayam’daki trafik kazasında Muhammet Enes Akgün ve Ramazan Akadar hayatlarını kaybetti. Akgün geçen sezon Kayalıoğluspor formasını giymişti. Ailelerine ve spor camiamıza başsağlığı diliyoruz."
     },
     {
-      "source": "ESPN • 20.06 TSİ",
+      "source": "ESPN • kesin maç sonucu",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231",
-      "publishedAt": "2026-12-31T20:06:00+03:00",
-      "category": "SUUDİ • CANLI SKOR",
-      "title": "Al Kholood 1-3 Al Hazem (90+4′)",
-      "body": "Al Hazem: Acolatse 33′, Pululu 60′, Sayoud 88′. Al Kholood: Coba da Costa 70′. 20.06 TSİ kontrolünde maç ikinci yarı uzatmalarında."
+      "publishedAt": "2026-12-31T21:05:00+03:00",
+      "category": "SUUDİ • MAÇ SONU",
+      "title": "Al Kholood 1-3 Al Hazem (MAÇ SONU)",
+      "body": "Al Hazem, Acolatse (33′), Pululu (60′ penaltı) ve Sayoud (88′) golleriyle kazandı. Al Kholood’un golü Coba da Costa’dan 70′ penaltıyla geldi."
     },
     {
-      "source": "ESPN • 20.06 TSİ",
+      "source": "ESPN • 21.05 TSİ",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231",
-      "publishedAt": "2026-12-31T20:06:00+03:00",
+      "publishedAt": "2026-12-31T21:05:00+03:00",
       "category": "SUUDİ • CANLI SKOR",
-      "title": "Al Ittihad 0-0 Al Taawoun (5′)",
-      "body": "20.06 TSİ kontrolünde Suudi Pro Ligi karşılaşması ilk yarının 5. dakikasında golsüz devam ediyor."
+      "title": "Al Ittihad 1-0 Al Taawoun (DEVRE ARASI)",
+      "body": "Youssef En-Nesyri 29. dakikada Al Ittihad’ı öne geçirdi. 21.05 TSİ kontrolünde ilk yarı 1-0 tamamlandı."
     },
     {
       "source": "Skispringen / Eurosport • kesin sonuç",
@@ -169,14 +169,6 @@
       "category": "TÜRKİYE • FUTBOL",
       "title": "Profesyonel futbolda ara transfer yarın başlıyor",
       "body": "TFF'nin ilan ettiği ikinci transfer ve tescil dönemi 1 Ocak–5 Şubat 2027. Amatör futbol için ayrı takvim 4 Ocak–26 Mart."
-    },
-    {
-      "source": "AFAD",
-      "url": "https://deprem.afad.gov.tr/event-detail/604602",
-      "publishedAt": "2026-12-31T08:20:15+03:00",
-      "category": "MANİSA • AKHİSAR",
-      "title": "Akhisar’da 3,6 büyüklüğünde deprem",
-      "body": "AFAD, 31 Aralık saat 08.20’de Akhisar merkezli 3,6 (ML) büyüklüğünde, 7 km derinlikte sarsıntı kaydetti."
     }
   ]
 }
