@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T14:19:11Z",
+  "updatedAt": "2026-12-31T14:45:13Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2531,6 +2531,81 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "333.4s. MGM 17:04 alımı/17:02 ölçümleri, 1–3 Ocak 51/51 tahmin doğrulandı. Bağımsız tam decode ve SHA, −16.7 LUFS/−4.1dBTP.",
       "publishedAt": "2026-12-31T14:19:11Z"
+    },
+    {
+      "id": "6816d2a655a39880141a785945984220be3a040fb1fdcfb295371f694df6cb32",
+      "sha256": "6816d2a655a39880141a785945984220be3a040fb1fdcfb295371f694df6cb32",
+      "title": "Yeryüzü Yörüngeden | Yörüngeden bakış • 1/5",
+      "type": "documentary",
+      "date": "2027-01-01",
+      "durationSeconds": 540,
+      "bytes": 43238356,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/601579135e3ec6690579a9acd28c7fab0525b6e3/staging/earth-orbit-20261231-p1/yeryuzu-yorungeden-p1.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/601579135e3ec6690579a9acd28c7fab0525b6e3/staging/earth-orbit-20261231-p1/rights.json",
+      "license": "Public Domain",
+      "creator": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center / Kayalıoğluspor TV",
+      "notes": "2026 gerçek NASA raw yörünge fotoğraf dizileri, sessiz kaynak (0 audio stream), özgün Türkçe seslendirme, kaynak atıf; bağımsız SHA, tam decode ve görsel QA.",
+      "publishedAt": "2026-12-31T14:45:13Z"
+    },
+    {
+      "id": "3bc0b36fde505edd4e5d51ae1196585a3c80526289375d7642e5429e809abc3e",
+      "sha256": "3bc0b36fde505edd4e5d51ae1196585a3c80526289375d7642e5429e809abc3e",
+      "title": "Yeryüzü Yörüngeden | Bulutların dili • 2/5",
+      "type": "documentary",
+      "date": "2027-01-01",
+      "durationSeconds": 540,
+      "bytes": 50592438,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/0086d754a32f8003acd0254877fe5a1806b9a448/staging/earth-orbit-20261231-p2/yeryuzu-yorungeden-p2.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/0086d754a32f8003acd0254877fe5a1806b9a448/staging/earth-orbit-20261231-p2/rights.json",
+      "license": "Public Domain",
+      "creator": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center / Kayalıoğluspor TV",
+      "notes": "2026 gerçek NASA raw yörünge fotoğraf dizileri, sessiz kaynak (0 audio stream), özgün Türkçe seslendirme, kaynak atıf; bağımsız SHA, tam decode ve görsel QA.",
+      "publishedAt": "2026-12-31T14:45:13Z"
+    },
+    {
+      "id": "201643a198b1d0c5807dbe055fd6efed58641d69d956be8df99b36614c32948e",
+      "sha256": "201643a198b1d0c5807dbe055fd6efed58641d69d956be8df99b36614c32948e",
+      "title": "Yeryüzü Yörüngeden | Karalar ve sular • 3/5",
+      "type": "documentary",
+      "date": "2027-01-01",
+      "durationSeconds": 540,
+      "bytes": 47970799,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/15252ea4ca1bccb93e56fe6ec57063af782e7046/staging/earth-orbit-20261231-p3/yeryuzu-yorungeden-p3.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/15252ea4ca1bccb93e56fe6ec57063af782e7046/staging/earth-orbit-20261231-p3/rights.json",
+      "license": "Public Domain",
+      "creator": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center / Kayalıoğluspor TV",
+      "notes": "2026 gerçek NASA raw yörünge fotoğraf dizileri, sessiz kaynak (0 audio stream), özgün Türkçe seslendirme, kaynak atıf; bağımsız SHA, tam decode ve görsel QA.",
+      "publishedAt": "2026-12-31T14:45:13Z"
+    },
+    {
+      "id": "56c5ce65f06651aca2eeb448b36da2e25ef9bc90605a711868f0864f3e9a1654",
+      "sha256": "56c5ce65f06651aca2eeb448b36da2e25ef9bc90605a711868f0864f3e9a1654",
+      "title": "Yeryüzü Yörüngeden | Gece yaşayan dünya • 4/5",
+      "type": "documentary",
+      "date": "2027-01-01",
+      "durationSeconds": 540,
+      "bytes": 42200684,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/5593dbb05d5aded4be886538b52fa27e9559b1ac/staging/earth-orbit-20261231-p4/yeryuzu-yorungeden-p4.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/5593dbb05d5aded4be886538b52fa27e9559b1ac/staging/earth-orbit-20261231-p4/rights.json",
+      "license": "Public Domain",
+      "creator": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center / Kayalıoğluspor TV",
+      "notes": "2026 gerçek NASA raw yörünge fotoğraf dizileri, sessiz kaynak (0 audio stream), özgün Türkçe seslendirme, kaynak atıf; bağımsız SHA, tam decode ve görsel QA.",
+      "publishedAt": "2026-12-31T14:45:13Z"
+    },
+    {
+      "id": "df8af56a4ae9b5d1a557cdf53312014206f078b6751fd0bd9cc9b9beb1a765f0",
+      "sha256": "df8af56a4ae9b5d1a557cdf53312014206f078b6751fd0bd9cc9b9beb1a765f0",
+      "title": "Yeryüzü Yörüngeden | Geceden gündüze • 5/5",
+      "type": "documentary",
+      "date": "2027-01-01",
+      "durationSeconds": 540,
+      "bytes": 45187103,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/6e3cae0c5fdf7d6f297cb8c5d285bc90517f112b/staging/earth-orbit-20261231-p5/yeryuzu-yorungeden-p5.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/6e3cae0c5fdf7d6f297cb8c5d285bc90517f112b/staging/earth-orbit-20261231-p5/rights.json",
+      "license": "Public Domain",
+      "creator": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center / Kayalıoğluspor TV",
+      "notes": "2026 gerçek NASA raw yörünge fotoğraf dizileri, sessiz kaynak (0 audio stream), özgün Türkçe seslendirme, kaynak atıf; bağımsız SHA, tam decode ve görsel QA.",
+      "publishedAt": "2026-12-31T14:45:13Z"
     }
   ],
   "retiredIds": [
