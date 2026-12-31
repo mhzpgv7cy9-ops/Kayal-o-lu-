@@ -1,0 +1,105 @@
+name: Mary Dugan Turkish dubbing draft
+on:
+  push:
+    branches: [tv-hourly]
+    paths:
+      - .github/workflows/mary-dugan-turkish-dub.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mary-dugan-tr-dub
+  cancel-in-progress: false
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: tv-hourly
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install local offline models and encoder
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core; fi
+          python -m venv "$RUNNER_TEMP/dub-venv"
+          . "$RUNNER_TEMP/dub-venv/bin/activate"
+          pip install --no-cache-dir 'torch>=2.6,<3' --index-url https://download.pytorch.org/whl/cpu
+          pip install --no-cache-dir 'faster-whisper>=1.1,<2' 'transformers>=4.48,<5' sentencepiece sacremoses scipy soundfile 'espeakng-loader==0.2.4' huggingface_hub
+      - name: Produce real three-minute Turkish dubbing preview
+        shell: bash
+        run: |
+          set -euo pipefail
+          . "$RUNNER_TEMP/dub-venv/bin/activate"
+          export OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false HF_HOME="$RUNNER_TEMP/dub-hf"
+          mkdir -p "$RUNNER_TEMP/dub-preview"
+          python -m py_compile tools/mary-dugan-tr-dub.py
+          python tools/mary-dugan-tr-dub.py preview public/media/features/mary-dugan-1929/part-00.mp4 "$RUNNER_TEMP/dub-preview/ornek.mp4"
+          cat > "$RUNNER_TEMP/dub-preview/README.txt" <<'EOF'
+          Mary Dugan Davası (1929) - 3 dakikalık Türkçe yapay seslendirme örneği.
+          Kaynak: V17 arşivindeki özgün film, ilk bölümün 02:00-05:00 aralığı.
+          Ses: Türkçe sentetik iki ses, oddadmix/tiny-voca-turkish (Apache-2.0), https://huggingface.co/oddadmix/tiny-voca-turkish
+          Çeviri: Helsinki-NLP/opus-tatoeba-en-tr, kaynak İngilizce konuşmalar; otomatik çeviri ve konuşmacı sınıflandırması kusurlu olabilir.
+          Özgün diyalog otomatik kısılır; ortam sesi korunmaya çalışılır. Dudak senkronu veya oyuncu başına doğru ses garantisi yoktur.
+          Yeni müzik eklenmemiştir. Bu dosya önizlemedir, canlı yayın listesine dahil edilmemiştir.
+          EOF
+      - name: Commit review preview without touching live schedule
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'KayaliCast dub assembler'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git fetch origin tv-hourly
+            git reset --hard origin/tv-hourly
+            mkdir -p staging/mary-dugan-tr-dub-preview
+            cp "$RUNNER_TEMP/dub-preview/"* staging/mary-dugan-tr-dub-preview/
+            git add staging/mary-dugan-tr-dub-preview
+            git diff --cached --quiet || git commit -m 'Stage Turkish two-voice dubbing preview, not scheduled'
+            if git push origin HEAD:tv-hourly; then exit 0; fi
+          done
+          exit 1
+      - name: Wait for verified eight-part Turkish subtitle edition
+        shell: bash
+        run: |
+          set -euo pipefail
+          for i in $(seq 1 90); do
+            git fetch origin tv-hourly
+            git reset --hard origin/tv-hourly
+            if [ -s public/media/features/mary-dugan-1929-tr/manifest.json ] && [ -s public/media/features/mary-dugan-1929-tr/part-07.tr.srt ]; then
+              echo "Full translation ready"
+              exit 0
+            fi
+            sleep 60
+          done
+          echo "Full subtitle preparation has not completed; preview remains staged."
+          exit 1
+      - name: Build entire 113-minute Turkish dubbing draft
+        shell: bash
+        run: |
+          set -euo pipefail
+          . "$RUNNER_TEMP/dub-venv/bin/activate"
+          export OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false HF_HOME="$RUNNER_TEMP/dub-hf"
+          mkdir -p "$RUNNER_TEMP/dub-full"
+          python tools/mary-dugan-tr-dub.py full public/media/features/mary-dugan-1929 public/media/features/mary-dugan-1929-tr "$RUNNER_TEMP/dub-full"
+          cp "$RUNNER_TEMP/dub-preview/README.txt" "$RUNNER_TEMP/dub-full/sources.txt"
+          printf '\nTam film taslağı: Türkçe altyazı ve seslendirme, sekiz doğrulanmış bölüm. İnsan kontrolü ve onayından önce canlı yayın listesine eklenmez.\n' >> "$RUNNER_TEMP/dub-full/sources.txt"
+      - name: Stage full draft for review only
+        shell: bash
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3; do
+            git fetch origin tv-hourly
+            git reset --hard origin/tv-hourly
+            mkdir -p staging/mary-dugan-tr-dub
+            cp "$RUNNER_TEMP/dub-full/"* staging/mary-dugan-tr-dub/
+            git add staging/mary-dugan-tr-dub
+            git diff --cached --quiet || git commit -m 'Stage full Turkish dubbing for review; preserve live schedule'
+            if git push origin HEAD:tv-hourly; then exit 0; fi
+          done
+          exit 1
