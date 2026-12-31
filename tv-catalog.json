@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T16:32:55Z",
+  "updatedAt": "2026-12-31T17:23:15.729Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2816,6 +2816,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "720.000 s; önceki 742.8 s bölümün hiçbir cümlesi veya görüntüsü çıkarılmadan 1.0316667×, ses perdesi korunarak hızlandırıldı. Bağımsız raw SHA/tam decode, −18.7 LUFS/−4.0 dBTP.",
       "publishedAt": "2026-12-31T15:34:01Z"
+    },
+    {
+      "id": "b81f3b95f11a6b70d3fc4311f0e21819708fba46002abd9340caade8a8e35c9b",
+      "sha256": "b81f3b95f11a6b70d3fc4311f0e21819708fba46002abd9340caade8a8e35c9b",
+      "title": "Yılbaşı Özel · 2027 Sesli Geri Sayım (ARA)",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 17,
+      "bytes": 2206479,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/542dc98eb9138ce9784ddd57ece7cb13de8f5602/staging/newyear-countdown-2027/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/542dc98eb9138ce9784ddd57ece7cb13de8f5602/staging/newyear-countdown-2027/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Yalnızca özel gece arası/otomatik kesin saat eklentisi için; normal yayın planına atanmadı, erken otomatik oynatma yok. 10→1 doğal Türkçe sayım ve 7sn kutlama, 17sn 720p30 AAC; bağımsız raw SHA ve tam decode geçti.",
+      "publishedAt": "2026-12-31T17:23:15.729Z"
     }
   ],
   "retiredIds": [
