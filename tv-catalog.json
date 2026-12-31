@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T11:06:42Z",
+  "updatedAt": "2026-12-31T11:10:09Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2066,6 +2066,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "14 özgün Türkçe haber bölümü, 9 izinli arşiv fotoğrafı; Karabulutspor başsağlığı ilk haber. Ses -16.8 LUFS/-1.9dBTP.",
       "publishedAt": "2026-12-31T11:06:42Z"
+    },
+    {
+      "id": "6dfe42d1030052b00d710c047a776371a709f7153209efdac12061ab1893123a",
+      "sha256": "6dfe42d1030052b00d710c047a776371a709f7153209efdac12061ab1893123a",
+      "title": "16.00 • Manisa Hava Durumu | 17 ilçe",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 244,
+      "bytes": 12636908,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/defc43bfe422e88f455339209b9bc985f0d19c1e/staging/manisa-weather-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/defc43bfe422e88f455339209b9bc985f0d19c1e/staging/manisa-weather-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV • MGM verileri",
+      "notes": "MGM 14:04 TSİ veri kontrolü, 14:02 gözlemleri: 17 ilçe, 51 tahmin hücresi. Özgün animasyon ve ses, -16.8 LUFS.",
+      "publishedAt": "2026-12-31T11:10:09Z"
     }
   ],
   "retiredIds": [
