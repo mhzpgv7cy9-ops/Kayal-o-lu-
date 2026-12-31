@@ -34,14 +34,14 @@ jobs:
           data=json.loads(Path(__import__('os').environ['GITHUB_WORKSPACE'], 'staging/outdoor-sports-20270101-p6/part.json').read_text())
           Path('credit.txt').write_text(data['creditText'].replace(r'\n','\n'))
           PY
-          ffmpeg -nostdin -v error -y -i input.mp4 -map 0:v:0 -an -t 594 -c:v copy picture.mp4
+          ffmpeg -nostdin -v error -y -i input.mp4 -map 0:v:0 -an -frames:v 17820 -c:v copy picture.mp4
           ffmpeg -nostdin -v error -y -f lavfi -i color=c=0x101820:s=1280x720:r=30 -t 6 -vf 'drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf:textfile=credit.txt:fontcolor=white:fontsize=25:line_spacing=17:x=(w-text_w)/2:y=(h-text_h)/2,format=yuv420p,setsar=1' -an -c:v libx264 -preset veryfast -crf 25 -maxrate 650k -bufsize 1300k -g 60 -keyint_min 30 -sc_threshold 0 -profile:v main -level 3.1 -threads 3 -pix_fmt yuv420p -movflags +faststart credit.mp4
           printf "file 'picture.mp4'\nfile 'credit.mp4'\n" > concat.txt
           ffmpeg -nostdin -v error -y -f concat -safe 0 -i concat.txt -i input.mp4 -map 0:v:0 -map 1:a:0 -c copy -t 600 -movflags +faststart output.mp4
           ffmpeg -nostdin -v error -xerror -i output.mp4 -map 0:v:0 -map 0:a:0 -f null -
           for f in input output; do
             ffmpeg -nostdin -v error -i "$f.mp4" -map 0:a:0 -c copy -f streamhash -hash sha256 "$f.audio.sha"
-            ffmpeg -nostdin -v error -i "$f.mp4" -t 594 -map 0:v:0 -c copy -f streamhash -hash sha256 "$f.video.sha"
+            ffmpeg -nostdin -v error -i "$f.mp4" -frames:v 17820 -map 0:v:0 -c copy -f streamhash -hash sha256 "$f.video.sha"
           done
           cmp input.audio.sha output.audio.sha
           cmp input.video.sha output.video.sha
@@ -51,7 +51,7 @@ jobs:
           import os,json,hashlib,subprocess
           from pathlib import Path
           r=Path(os.environ['R']);p=Path('output.mp4');v,a=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-of','json',str(p)]))['streams']
-          assert v['nb_frames']=='18000' and v['duration']=='600.000000' and a['duration']=='600.000000'
+          print(v['nb_frames'],v['duration'],a['duration']);assert v['nb_frames']=='18000' and v['duration']=='600.000000' and a['duration']=='600.000000'
           qa=json.loads((r/'qa.json').read_text())
           qaq=qa.copy();qa.update(sizeBytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest(),creditCorrected=True,originalAudioBitstreamUnchanged=True,first594SecondsVideoBitstreamUnchanged=True)
           (r/'qa.json').write_text(json.dumps(qa,ensure_ascii=False,indent=2)+'\n');(r/'manifest.sha256').write_text(qa['sha256']+'  '+qa['file']+'\n');(r/qa['file']).write_bytes(p.read_bytes());print(qa)
