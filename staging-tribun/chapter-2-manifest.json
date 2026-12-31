@@ -1,0 +1,102 @@
+{
+  "file": "Tribunlerin-Hikayesi-Bolum-2.mp4",
+  "chapter": 2,
+  "duration": 477.733333,
+  "frames": 14332,
+  "size": 47928809,
+  "sha256": "4dae0180d5f37c6ba60117133d59dd5765e68fc1873bde09952fe29c5140a8ad",
+  "video": "h264",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "audio": "aac",
+  "sampleRate": 48000,
+  "channels": 2,
+  "decodedAV": "pass",
+  "scenes": [
+    {
+      "name": "09-eski-bilet",
+      "frames": 1834,
+      "shots": 3,
+      "visualAssets": [
+        13,
+        14,
+        9
+      ]
+    },
+    {
+      "name": "10-ilk-milli",
+      "frames": 1673,
+      "shots": 3,
+      "visualAssets": [
+        14,
+        13,
+        15
+      ]
+    },
+    {
+      "name": "11-montevideo",
+      "frames": 1780,
+      "shots": 3,
+      "visualAssets": [
+        15,
+        16,
+        19
+      ]
+    },
+    {
+      "name": "12-kuplar",
+      "frames": 1811,
+      "shots": 3,
+      "visualAssets": [
+        17,
+        19,
+        15
+      ]
+    },
+    {
+      "name": "13-buenos-aires",
+      "frames": 1819,
+      "shots": 3,
+      "visualAssets": [
+        18,
+        17,
+        16
+      ]
+    },
+    {
+      "name": "14-deplasman",
+      "frames": 1837,
+      "shots": 4,
+      "visualAssets": [
+        20,
+        21,
+        24,
+        25
+      ]
+    },
+    {
+      "name": "15-renkler",
+      "frames": 1843,
+      "shots": 4,
+      "visualAssets": [
+        23,
+        24,
+        22,
+        21
+      ]
+    },
+    {
+      "name": "16-belge",
+      "frames": 1735,
+      "shots": 4,
+      "visualAssets": [
+        7,
+        13,
+        20,
+        21
+      ]
+    }
+  ],
+  "loudness": ".8 S: -18.0     I: -16.7 LUFS       LRA:   2.5 LU\n[Parsed_ebur128_0 @ 0x55fc90eebf80] t: 477.667    TARGET:-23 LUFS    M: -21.6 S: -18.0     I: -16.7 LUFS       LRA:   2.5 LU\n[out#0/null @ 0x55fc90e36440] video:0kB audio:89564kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown\nsize=N/A time=00:07:57.72 bitrate=N/A speed= 352x    \n[Parsed_ebur128_0 @ 0x55fc90eebf80] Summary:\n\n  Integrated loudness:\n    I:         -16.7 LUFS\n    Threshold: -26.8 LUFS\n\n  Loudness range:\n    LRA:         2.5 LU\n    Threshold: -36.8 LUFS\n    LRA low:   -18.0 LUFS\n    LRA high:  -15.6 LUFS\n"
+}

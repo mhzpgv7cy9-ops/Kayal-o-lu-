@@ -1,0 +1,321 @@
+{
+  "programme": "Tribünlerin Hikâyesi",
+  "totalDuration": 1426.9,
+  "fullDecodePassed": true,
+  "sourceMediaCount": 33,
+  "voiceParagraphCount": 24,
+  "chapters": [
+    {
+      "file": "Tribunlerin-Hikayesi-Bolum-1.mp4",
+      "chapter": 1,
+      "duration": 457.3,
+      "frames": 13719,
+      "size": 49243752,
+      "sha256": "64bcc9cf76ae4fe99a06d8bcf3c8bbd2febbcc946ad5a390190c2ac0c0c70133",
+      "video": "h264",
+      "width": 1280,
+      "height": 720,
+      "fps": 30,
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "decodedAV": "pass",
+      "scenes": [
+        {
+          "name": "01-acilis",
+          "frames": 1680,
+          "shots": 5,
+          "visualAssets": [
+            1,
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "name": "02-kural",
+          "frames": 1747,
+          "shots": 4,
+          "visualAssets": [
+            4,
+            11,
+            12,
+            3
+          ]
+        },
+        {
+          "name": "03-bilet",
+          "frames": 1679,
+          "shots": 4,
+          "visualAssets": [
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "name": "04-yuzler",
+          "frames": 1689,
+          "shots": 3,
+          "visualAssets": [
+            2,
+            3,
+            1
+          ]
+        },
+        {
+          "name": "05-saha",
+          "frames": 1769,
+          "shots": 4,
+          "visualAssets": [
+            3,
+            4,
+            12,
+            5
+          ]
+        },
+        {
+          "name": "06-giris",
+          "frames": 1692,
+          "shots": 3,
+          "visualAssets": [
+            6,
+            5,
+            9
+          ]
+        },
+        {
+          "name": "07-avrupa",
+          "frames": 1743,
+          "shots": 4,
+          "visualAssets": [
+            11,
+            12,
+            1,
+            5
+          ]
+        },
+        {
+          "name": "08-istanbul",
+          "frames": 1720,
+          "shots": 2,
+          "visualAssets": [
+            13,
+            14
+          ]
+        }
+      ],
+      "loudness": ".7 S: -17.9     I: -16.8 LUFS       LRA:   2.5 LU\n[Parsed_ebur128_0 @ 0x55c6086d19c0] t: 457.3      TARGET:-23 LUFS    M: -18.4 S: -18.0     I: -16.8 LUFS       LRA:   2.5 LU\n[out#0/null @ 0x55c6086793c0] video:0kB audio:85744kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown\nsize=N/A time=00:07:37.28 bitrate=N/A speed= 347x    \n[Parsed_ebur128_0 @ 0x55c6086d19c0] Summary:\n\n  Integrated loudness:\n    I:         -16.8 LUFS\n    Threshold: -26.9 LUFS\n\n  Loudness range:\n    LRA:         2.5 LU\n    Threshold: -36.9 LUFS\n    LRA low:   -18.2 LUFS\n    LRA high:  -15.7 LUFS\n"
+    },
+    {
+      "file": "Tribunlerin-Hikayesi-Bolum-2.mp4",
+      "chapter": 2,
+      "duration": 477.733333,
+      "frames": 14332,
+      "size": 47928809,
+      "sha256": "4dae0180d5f37c6ba60117133d59dd5765e68fc1873bde09952fe29c5140a8ad",
+      "video": "h264",
+      "width": 1280,
+      "height": 720,
+      "fps": 30,
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "decodedAV": "pass",
+      "scenes": [
+        {
+          "name": "09-eski-bilet",
+          "frames": 1834,
+          "shots": 3,
+          "visualAssets": [
+            13,
+            14,
+            9
+          ]
+        },
+        {
+          "name": "10-ilk-milli",
+          "frames": 1673,
+          "shots": 3,
+          "visualAssets": [
+            14,
+            13,
+            15
+          ]
+        },
+        {
+          "name": "11-montevideo",
+          "frames": 1780,
+          "shots": 3,
+          "visualAssets": [
+            15,
+            16,
+            19
+          ]
+        },
+        {
+          "name": "12-kuplar",
+          "frames": 1811,
+          "shots": 3,
+          "visualAssets": [
+            17,
+            19,
+            15
+          ]
+        },
+        {
+          "name": "13-buenos-aires",
+          "frames": 1819,
+          "shots": 3,
+          "visualAssets": [
+            18,
+            17,
+            16
+          ]
+        },
+        {
+          "name": "14-deplasman",
+          "frames": 1837,
+          "shots": 4,
+          "visualAssets": [
+            20,
+            21,
+            24,
+            25
+          ]
+        },
+        {
+          "name": "15-renkler",
+          "frames": 1843,
+          "shots": 4,
+          "visualAssets": [
+            23,
+            24,
+            22,
+            21
+          ]
+        },
+        {
+          "name": "16-belge",
+          "frames": 1735,
+          "shots": 4,
+          "visualAssets": [
+            7,
+            13,
+            20,
+            21
+          ]
+        }
+      ],
+      "loudness": ".8 S: -18.0     I: -16.7 LUFS       LRA:   2.5 LU\n[Parsed_ebur128_0 @ 0x55fc90eebf80] t: 477.667    TARGET:-23 LUFS    M: -21.6 S: -18.0     I: -16.7 LUFS       LRA:   2.5 LU\n[out#0/null @ 0x55fc90e36440] video:0kB audio:89564kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown\nsize=N/A time=00:07:57.72 bitrate=N/A speed= 352x    \n[Parsed_ebur128_0 @ 0x55fc90eebf80] Summary:\n\n  Integrated loudness:\n    I:         -16.7 LUFS\n    Threshold: -26.8 LUFS\n\n  Loudness range:\n    LRA:         2.5 LU\n    Threshold: -36.8 LUFS\n    LRA low:   -18.0 LUFS\n    LRA high:  -15.6 LUFS\n"
+    },
+    {
+      "file": "Tribunlerin-Hikayesi-Bolum-3.mp4",
+      "chapter": 3,
+      "duration": 491.866667,
+      "frames": 14756,
+      "size": 54960317,
+      "sha256": "752fa9c66da3ac25859f8fa40a91a00e6dffb2b44889f63f7469a416b57f2b59",
+      "video": "h264",
+      "width": 1280,
+      "height": 720,
+      "fps": 30,
+      "audio": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "decodedAV": "pass",
+      "scenes": [
+        {
+          "name": "17-afrika",
+          "frames": 1659,
+          "shots": 6,
+          "visualAssets": [
+            27,
+            28,
+            29,
+            25
+          ]
+        },
+        {
+          "name": "18-kucuk-saha",
+          "frames": 1942,
+          "shots": 6,
+          "visualAssets": [
+            22,
+            26,
+            30,
+            32
+          ]
+        },
+        {
+          "name": "19-gonullu",
+          "frames": 2049,
+          "shots": 7,
+          "visualAssets": [
+            26,
+            30,
+            31,
+            33
+          ]
+        },
+        {
+          "name": "20-okul",
+          "frames": 1829,
+          "shots": 6,
+          "visualAssets": [
+            32,
+            30,
+            29
+          ]
+        },
+        {
+          "name": "21-taraftar",
+          "frames": 1820,
+          "shots": 6,
+          "visualAssets": [
+            27,
+            29,
+            23,
+            24
+          ]
+        },
+        {
+          "name": "22-kayalioglu",
+          "frames": 1844,
+          "shots": 4,
+          "visualAssets": [
+            26,
+            22,
+            1,
+            24
+          ]
+        },
+        {
+          "name": "23-gelecek",
+          "frames": 1739,
+          "shots": 6,
+          "visualAssets": [
+            13,
+            8,
+            31,
+            33
+          ]
+        },
+        {
+          "name": "24-kapanis",
+          "frames": 1874,
+          "shots": 8,
+          "visualAssets": [
+            25,
+            27,
+            32,
+            31,
+            1
+          ]
+        }
+      ],
+      "loudness": ".9 S: -17.4     I: -16.8 LUFS       LRA:   2.4 LU\n[Parsed_ebur128_0 @ 0x5630fe5f5900] t: 491.833    TARGET:-23 LUFS    M: -21.4 S: -17.5     I: -16.8 LUFS       LRA:   2.4 LU\n[out#0/null @ 0x5630fe4c0040] video:0kB audio:92220kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown\nsize=N/A time=00:08:11.85 bitrate=N/A speed= 358x    \n[Parsed_ebur128_0 @ 0x5630fe5f5900] Summary:\n\n  Integrated loudness:\n    I:         -16.8 LUFS\n    Threshold: -26.9 LUFS\n\n  Loudness range:\n    LRA:         2.4 LU\n    Threshold: -36.9 LUFS\n    LRA low:   -18.1 LUFS\n    LRA high:  -15.6 LUFS\n"
+    }
+  ]
+}

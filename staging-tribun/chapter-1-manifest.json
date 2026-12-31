@@ -1,0 +1,103 @@
+{
+  "file": "Tribunlerin-Hikayesi-Bolum-1.mp4",
+  "chapter": 1,
+  "duration": 457.3,
+  "frames": 13719,
+  "size": 49243752,
+  "sha256": "64bcc9cf76ae4fe99a06d8bcf3c8bbd2febbcc946ad5a390190c2ac0c0c70133",
+  "video": "h264",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "audio": "aac",
+  "sampleRate": 48000,
+  "channels": 2,
+  "decodedAV": "pass",
+  "scenes": [
+    {
+      "name": "01-acilis",
+      "frames": 1680,
+      "shots": 5,
+      "visualAssets": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "name": "02-kural",
+      "frames": 1747,
+      "shots": 4,
+      "visualAssets": [
+        4,
+        11,
+        12,
+        3
+      ]
+    },
+    {
+      "name": "03-bilet",
+      "frames": 1679,
+      "shots": 4,
+      "visualAssets": [
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "name": "04-yuzler",
+      "frames": 1689,
+      "shots": 3,
+      "visualAssets": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "05-saha",
+      "frames": 1769,
+      "shots": 4,
+      "visualAssets": [
+        3,
+        4,
+        12,
+        5
+      ]
+    },
+    {
+      "name": "06-giris",
+      "frames": 1692,
+      "shots": 3,
+      "visualAssets": [
+        6,
+        5,
+        9
+      ]
+    },
+    {
+      "name": "07-avrupa",
+      "frames": 1743,
+      "shots": 4,
+      "visualAssets": [
+        11,
+        12,
+        1,
+        5
+      ]
+    },
+    {
+      "name": "08-istanbul",
+      "frames": 1720,
+      "shots": 2,
+      "visualAssets": [
+        13,
+        14
+      ]
+    }
+  ],
+  "loudness": ".7 S: -17.9     I: -16.8 LUFS       LRA:   2.5 LU\n[Parsed_ebur128_0 @ 0x55c6086d19c0] t: 457.3      TARGET:-23 LUFS    M: -18.4 S: -18.0     I: -16.8 LUFS       LRA:   2.5 LU\n[out#0/null @ 0x55c6086793c0] video:0kB audio:85744kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown\nsize=N/A time=00:07:37.28 bitrate=N/A speed= 347x    \n[Parsed_ebur128_0 @ 0x55c6086d19c0] Summary:\n\n  Integrated loudness:\n    I:         -16.8 LUFS\n    Threshold: -26.9 LUFS\n\n  Loudness range:\n    LRA:         2.5 LU\n    Threshold: -36.9 LUFS\n    LRA low:   -18.2 LUFS\n    LRA high:  -15.7 LUFS\n"
+}
