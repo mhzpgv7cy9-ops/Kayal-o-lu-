@@ -1,0 +1,27 @@
+{
+  "title": "Herkes İçin Maç Günü",
+  "chapter": 5,
+  "durationSeconds": 597.5,
+  "targetSeconds": 597.5,
+  "frames": 17925,
+  "bytes": 56868670,
+  "sha256": "3255757a72f2a27f1402f057508933d68a06f0945188b8e13d95b664814a3017",
+  "format": "1280x720 H264 30fps AAC48k stereo",
+  "integratedLufs": -16.7,
+  "truePeakDbfs": -3.5,
+  "fullDecodePassed": true,
+  "distinctLicensedAssets": 10,
+  "distinctPhotos": 10,
+  "videoSeconds": 0.0,
+  "noMusic": true,
+  "sourceAudioUsed": false,
+  "speechPitchPreservingTempo": 0.9399633372901476,
+  "words": 1182,
+  "scenes": 13,
+  "noFiller": true,
+  "audioPacketHashUnchanged": "SHA256=f52edd111e78e214e4172c8905ee87079a509f2d2380190afb112265bdf213b1",
+  "preciseJapanPhotoFrameRange": [
+    4497,
+    4948
+  ]
+}
