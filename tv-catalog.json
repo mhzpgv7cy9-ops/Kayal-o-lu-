@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T01:35:35Z",
+  "updatedAt": "2026-12-31T01:42:59Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -1407,6 +1407,36 @@
       "creator": "Kayalıoğluspor TV • Selin Kaya / Ozan Ege (yapay zekâ)",
       "notes": "31 Aralık sabahı için tarihli ve doğrulanmış yerel sezon değerlendirmesi. 16 özgün karşılıklı konuşma, kulüp arşiv fotoğrafı ve özgün grafikler. Tam A/V çözümleme, uzak SHA ve ses seviyesi kontrolü doğrulandı.",
       "publishedAt": "2026-12-31T01:35:35Z"
+    },
+    {
+      "id": "593126d817f59790a784b50929b63fe217d948312f74ab75d3ff0d360ded2046",
+      "sha256": "593126d817f59790a784b50929b63fe217d948312f74ab75d3ff0d360ded2046",
+      "title": "08.00 • Günaydın Özmacırlar | Açılış ve Akhisar gündemi",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 201,
+      "bytes": 11310631,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/089de50c05743ec321654e86682485e344fe46f2/staging/morning-opening-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/089de50c05743ec321654e86682485e344fe46f2/staging/morning-opening-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV • Selin Kaya / Ozan Ege (yapay zekâ)",
+      "notes": "31 Aralık tarihli gerçek sabah açılışı, 10 özgün konuşma, orijinal 5 saniyelik jenerik bir kez, iki CC0 Akhisar arşiv fotoğrafı. Planlı elektrik çalışması, pazar ve kültür etkinliği.",
+      "publishedAt": "2026-12-31T01:42:59Z"
+    },
+    {
+      "id": "c987f5060ff59aaf519ef5ebaa7c641411cec9e141bd28eee3388336fdc31bfc",
+      "sha256": "c987f5060ff59aaf519ef5ebaa7c641411cec9e141bd28eee3388336fdc31bfc",
+      "title": "08.00 • Günaydın Özmacırlar | Spor ve gündem",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 480,
+      "bytes": 24811977,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/a97041591bd3ba2e23fa83a3c9076702bf6bb1f0/staging/morning-news-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/a97041591bd3ba2e23fa83a3c9076702bf6bb1f0/staging/morning-news-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV • Selin Kaya / Ozan Ege (yapay zekâ)",
+      "notes": "31 Aralık tarihli spor ve kültür gündemi: FIDE finali, basketbol, ekonomi takvimi ve etkinlikler. 18 özgün iki sunucu dönüşü ve özgün grafikler. Tam A/V ve SHA doğrulandı.",
+      "publishedAt": "2026-12-31T01:42:59Z"
     }
   ],
   "retiredIds": [
