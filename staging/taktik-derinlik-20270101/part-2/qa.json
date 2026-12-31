@@ -1,0 +1,37 @@
+{
+  "part": 2,
+  "title": "Taç atışında üç oyuncu bağlantısı",
+  "seconds": 597.5,
+  "frames": 17925,
+  "sourceSpeechSeconds": 481.87,
+  "atempo": 0.813282700421941,
+  "sceneSeconds": [
+    50.3,
+    52.8,
+    48.4,
+    47.5,
+    51.6,
+    49.1,
+    51.2,
+    48.0,
+    52.5,
+    46.7,
+    46.6,
+    52.8
+  ],
+  "bytes": 25097010,
+  "sha256": "0c0cdf9c3109526596270e966b8bc7c477932925284952d4b6bf2fc148d266d9",
+  "fullDecode": "PASS",
+  "voice": "EMA Turkish synthetic female, same voice throughout, offline",
+  "video": "720p30 H264 baseline AAC48k stereo",
+  "sources": [
+    "https://www.fifatrainingcentre.com/en/game/tournaments/fu17wwcfu17wwc/2026/throw-ins-generating-attempts-at-goal-in-the-attacking-half.php",
+    "https://www.theifab.com/laws/latest/the-throw-in/",
+    "https://www.theifab.com/laws/latest/offside/"
+  ],
+  "audioMaster": "Measured audio-only soft-knee limiter followed by calibrated level gain; 192kbps AAC; unchanged original narration and video",
+  "integratedLUFS": -17.0,
+  "truePeakDbTP": -3.0,
+  "actualDuration": 597.5,
+  "fullDecodePassed": true
+}

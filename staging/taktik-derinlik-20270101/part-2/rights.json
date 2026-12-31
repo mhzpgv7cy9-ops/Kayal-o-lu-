@@ -1,0 +1,25 @@
+{
+  "programme": "Taç atışında üç oyuncu bağlantısı",
+  "date": "2027-01-01",
+  "editorialSources": [
+    "https://www.fifatrainingcentre.com/en/game/tournaments/fu17wwcfu17wwc/2026/throw-ins-generating-attempts-at-goal-in-the-attacking-half.php",
+    "https://www.theifab.com/laws/latest/the-throw-in/",
+    "https://www.theifab.com/laws/latest/offside/"
+  ],
+  "photo": {
+    "key": "throw",
+    "file": "Football throw-in.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Football_throw-in.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Football_throw-in.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "author": "Keiteay",
+    "description": "English: César Araújo (5) executing a throw-in during the Orlando City-Atlas match on August 2, 2025",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceSha256": "f603627bb843b48f479a6b5ad3834bd2bf9b2a83bf03828d94f00663b7576ac5",
+    "jpgSha256": "b5cf0f150bd9462f33b08a784535f92c9b9a6d1ef4c3b6f9f9c97a8cfe932481",
+    "note": "Gerçek arşiv fotoğrafı; taktik animasyonları temsilidir. Fotoğrafın kendisi kırpılmadan ölçeklendi."
+  },
+  "visuals": "Original tactical animation; schematic position examples, not actual matches.",
+  "audio": "Original Turkish text, EMA offline synthetic speech; no music or third-party recordings.",
+  "license": "Club-owned programme; one CC0 archive image."
+}
