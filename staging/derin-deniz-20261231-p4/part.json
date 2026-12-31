@@ -1,0 +1,117 @@
+{
+  "part": 4,
+  "title": "Derin Deniz | Derin su resifleri ve milyonlarca tepe",
+  "output": "derin-deniz-p4.mp4",
+  "assets": [
+    {
+      "file": "07b.mp4",
+      "dive": "12",
+      "dateTR": "12 Kasım 2021",
+      "sourceFilename": "EX2107_VID_20211112T194459Z_ROVHD_Low.mp4",
+      "url": "https://data.nodc.noaa.gov/oer/video/EX2107/Video/EX2107_DIVE12_20211112/Compressed/EX2107_VID_20211112T194459Z_ROVHD_Low.mp4",
+      "sizeBytes": 68774677,
+      "sha256": "bb28045902ff43f74b32b1d6d3e01e6ad957f969b98d408e283b6c9e0dcf3f33",
+      "durationSeconds": 300.074667,
+      "startSeconds": 20,
+      "endSeconds": 260,
+      "creator": "NOAA Ocean Exploration, Windows to the Deep 2021",
+      "license": "Public domain, expedition-specific official permission"
+    },
+    {
+      "file": "08.mp4",
+      "dive": "14",
+      "dateTR": "14 Kasım 2021",
+      "sourceFilename": "EX2107_VID_20211114T172000Z_ROVHD_Low.mp4",
+      "url": "https://data.nodc.noaa.gov/oer/video/EX2107/Video/EX2107_DIVE14_20211114/Compressed/EX2107_VID_20211114T172000Z_ROVHD_Low.mp4",
+      "sizeBytes": 68809763,
+      "sha256": "86702f01cbcd8111e0d2eb87893ed90ba51ddd15085483122ac9244836ba2217",
+      "durationSeconds": 299.989333,
+      "startSeconds": 20,
+      "endSeconds": 260,
+      "creator": "NOAA Ocean Exploration, Windows to the Deep 2021",
+      "license": "Public domain, expedition-specific official permission"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "s07a",
+      "title": "Deniz tepelerindeki yaşam",
+      "narration": "Derin Deniz belgeselimizin dördüncü ve son bölümüne hoş geldiniz. Bu görüntüler on iki Kasım iki bin yirmi bir tarihinde yapılan on ikinci dalışta kaydedildi. Bilim ekibi burada deniz tabanındaki küçük yükseltilerden oluşan kuzeydeki bir bölgeyi araştırmıştı. Kameranın aydınlattığı zeminde karmaşık bir doku, kayalar, eski mercan parçaları ve farklı canlılar görünüyor. Derin su mercanlarının oluşturduğu iskeletler ve başka sert yapılar, yaşam alanlarının çeşitlenmesine katkıda bulunabilir. Bu bölgelerde organizmalar aynı fiziksel ortamı paylaşırken birbirleriyle çok farklı ilişkiler kurabilir. Bazıları tabana tutunur, bazıları başka canlıların üzerinde yaşar, bazıları çevrede hareket eder. Bir araştırma dalışında bilim insanları bu ilişkileri gözlemlemek için kameraları kullanır. Şimdi okyanusun bu dikkat çekici yaşam alanını gerçek görüntüler üzerinden birlikte inceleyelim.",
+      "slot": 0,
+      "sourceFile": "07b.mp4",
+      "sourceTimeStart": 20,
+      "sourceTimeEnd": 80
+    },
+    {
+      "name": "s07b",
+      "title": "Canlılar ve barınaklar",
+      "narration": "On ikinci dalış süresince araştırmacılar, eski mercan kalıntılarının yaygın olduğu bir deniz tabanını gözlemlemişti. Bu ortamda farklı hayvanlar, kendilerine uygun yaşam alanlarını bulabilir. Deniz anemonları gibi bazı canlılar başka sert yüzeylere tutunabilirken, bazı yengeçler ve başka hareketli hayvanlar çevrelerindeki yapıları gizlenmek veya besin bulmak amacıyla kullanabilir. Ekibin bu dalıştaki ilginç gözlemlerinden biri, bir süngeri sırtında taşıyan küçük bir yengeçti. Bir canlının başka bir canlıyla ilişkisi, deniz ekosistemlerinin ne kadar karmaşık olduğunu anlamamıza yardımcı olur. Bilim insanları bu davranışları kaydettiğinde, okyanustaki yaşamın biçim ve renklerden çok daha fazlasını içerdiğini de görürüz. Canlıların çevreleriyle nasıl etkileşimde bulunduğu, bilimsel incelemelerde önemli bir araştırma konusudur.",
+      "slot": 1,
+      "sourceFile": "07b.mp4",
+      "sourceTimeStart": 80,
+      "sourceTimeEnd": 140
+    },
+    {
+      "name": "s07c",
+      "title": "Doğal çevrenin ayrıntıları",
+      "narration": "Deniz tabanına yakından bakıldığında küçük canlıların ve çeşitli yüzeylerin sayısı artıyor gibi görünebilir. Bunun nedeni kameranın daha küçük bir alanı ayrıntılı biçimde göstermesidir. Geniş bir manzaranın içinde gözden kaçabilecek küçük organizmalar, yakın görüntülerde fark edilebilir. Derin deniz biyologları için bu ayrıntılar önemlidir. Bir hayvanın türünü tanımak için bazen gövdesinin biçimine, üzerinde bulunan küçük yapılara veya hareket tarzına bakılması gerekir. Daha kapsamlı araştırmalar ise örneklerin ayrıntılı incelenmesini gerektirebilir. Canlıların bulunduğu derinlik ve habitatın özellikleri, onların neden belirli bölgelerde görüldüğüne ilişkin bilgiler sağlayabilir. Kameranın kaydettiği görüntülerin zamana ve konuma ilişkin verilerle birlikte arşivlenmesi, bilimsel gözlemleri sonradan yeniden inceleyebilme olanağı sağlar.",
+      "slot": 2,
+      "sourceFile": "07b.mp4",
+      "sourceTimeStart": 140,
+      "sourceTimeEnd": 200
+    },
+    {
+      "name": "s07d",
+      "title": "Küçük gözlemlerden büyük bilgilere",
+      "narration": "Bir keşif dalışı sırasında elde edilen küçük gözlemler, farklı araştırmacılar tarafından bir araya getirildiğinde çok daha geniş bir anlam kazanabilir. Bir bölgenin canlı çeşitliliğini öğrenmek, orada yaşayan her organizmayı tek bir dalışta görmeyi gerektirmez. Farklı zamanlarda yapılan dalışlar, farklı araştırma yöntemleri ve örneklerin bilimsel değerlendirilmesi birlikte daha kapsamlı bir bilgi sağlar. Bu nedenle derin deniz araştırmalarında verilerin düzenli biçimde arşivlenmesi önem taşır. Bir zamanlar karanlık ve erişilmez görünen deniz tabanının görüntüleri, bugün birçok bilim insanının çalışma ortamına ulaşabiliyor. Bu görüntülere bakarak okyanusların yalnızca yüzeyde gördüğümüz sulardan ibaret olmadığını daha iyi kavrayabiliyoruz. Son durağımızda, bu keşif seferinin son dalışına ait gerçek görüntüleri izleyerek çok büyük mercan tepelerinin oluştuğu bölgeye gideceğiz.",
+      "slot": 3,
+      "sourceFile": "07b.mp4",
+      "sourceTimeStart": 200,
+      "sourceTimeEnd": 260
+    },
+    {
+      "name": "s08a",
+      "title": "Milyonlarca mercan tepesinin bölgesi",
+      "narration": "On dört Kasım iki bin yirmi birde, araştırma seferinin on dördüncü ve son dalışı gerçekleşti. Ekip, Florida açıklarındaki özel bir derin su mercanı alanına dönmüştü. Bölgede deniz tabanında yükselen çok sayıda mercan tepesi bulunuyor. Bu dalışta yaklaşık kırk beş metre yüksekliğindeki bir mercan tepesinin incelendiği bildirildi. Böyle bir yapının oluşması çok uzun dönemler boyunca devam etmiş bir süreçtir. Ekrandaki karmaşık mercan kalıntılarına ve zeminin yapısına bakarken, deniz canlılarının yalnızca yaşam alanlarında bulunmadığını, kimi zaman bu alanların fiziksel yapısının oluşmasına da katkıda bulunduğunu hatırlıyoruz. Derin denizlerde geniş mercan yapılarının ortaya çıkması, bu küçük canlıların uzun zaman ölçekleri içindeki etkisinin ne kadar büyük olabileceğini gösterir.",
+      "slot": 4,
+      "sourceFile": "08.mp4",
+      "sourceTimeStart": 20,
+      "sourceTimeEnd": 80
+    },
+    {
+      "name": "s08b",
+      "title": "Canlı mercanların büyümesi",
+      "narration": "Araştırmacılar bu son dalışta tepenin yamaçları boyunca ilerlerken, eski mercan kalıntılarından canlı mercanların arttığı bölgelere geçişi kaydetmişlerdi. Yaklaşık sekiz yüz yirmi iki metre derinlikte canlı soğuk su mercanlarının gözlemlendiği raporlandı. Mercan kolonilerinin sert iskeletlerinin zaman içinde birikmesi, daha sonra yerleşen canlılar için bir temel oluşturabilir. Böylece geçmişte yaşayan canlıların kalıntıları, bugün yaşayan başka organizmaların çevresini şekillendirebilir. Bu kayıtlarda görünen karmaşık yapı, deniz tabanının yaşam açısından önemli ayrıntılar içerebildiğini hatırlatıyor. Her küçük dal veya boşluğun, farklı bir organizma için uygun bir ortam olabilmesi mümkün. Bu tür yaşam alanlarının tanınması ve haritalanması, gelecekteki bilimsel araştırmalar ve koruma çalışmaları açısından değerlidir.",
+      "slot": 5,
+      "sourceFile": "08.mp4",
+      "sourceTimeStart": 80,
+      "sourceTimeEnd": 140
+    },
+    {
+      "name": "s08c",
+      "title": "Okyanusun mirası",
+      "narration": "Deniz tabanındaki büyük mercan oluşumlarını anlamak için, bilim insanları hem yaşayan kolonileri hem de jeolojik yapıları inceler. Çünkü bu çevrenin bugünkü görünüşü, çok uzun zaman boyunca devam eden doğal süreçlerin sonucudur. Araştırma gemisinin elde ettiği haritalar ve robotla kaydedilen yakın görüntüler, birbirini tamamlayan bilgiler sağlar. Harita geniş alanların yapısını gösterirken, kamera görüntüsü bir bölgedeki canlıların ve yüzeyin daha ayrıntılı görünümünü sunar. Bilim insanları bu iki tür kaydı birlikte kullanarak çevre hakkında yeni sorular sorabilirler. Okyanusların derin bölgeleri hakkındaki bilgimize rağmen, araştırılmayı bekleyen çok sayıda yaşam alanı bulunuyor. Bu yüzden her yeni keşif, hem mevcut bilgilerimizi geliştirmek hem de dünyamızın doğal çeşitliliğini tanımak açısından önemli bir adımdır.",
+      "slot": 6,
+      "sourceFile": "08.mp4",
+      "sourceTimeStart": 140,
+      "sourceTimeEnd": 200
+    },
+    {
+      "name": "s08d",
+      "title": "Derin deniz yolculuğunun sonu",
+      "narration": "Bu dört bölümlük yolculuğumuzda Kuzey Atlantik ve Florida açıklarındaki gerçek keşif görüntülerini izledik. Derin deniz mercanlarıyla başlayan gezimiz, kayalık duvarlar, araştırma robotları, deniz tabanındaki sıra dışı oluşumlar ve yeniden mercanların inşa ettiği büyük yaşam alanlarıyla devam etti. Okyanusların korunması için öncelikle bu çevreleri tanımaya ve anlamaya ihtiyacımız var. Bilim insanlarının titizlikle kaydettiği görüntüler, bizlere dünyanın altında bulunan bu etkileyici ortamı görme fırsatı veriyor. Belgesel boyunca iki bin yirmi bir tarihli gerçek araştırma kayıtlarını, özgün Türkçe anlatımla bir araya getirdik. Görüntüler Amerikan Ulusal Okyanus ve Atmosfer İdaresinin kamuya açık araştırma arşivlerinden alındı. Kayalıoğluspor teve bilim ve doğa kuşağında bizi izlediğiniz için teşekkür ediyoruz. Okyanusları tanımaya ve korumaya devam etmek dileğiyle, bir sonraki belgeselde görüşmek üzere.",
+      "slot": 7,
+      "sourceFile": "08.mp4",
+      "sourceTimeStart": 200,
+      "sourceTimeEnd": 260
+    }
+  ],
+  "factSources": [
+    "https://oceanexplorer.noaa.gov/expedition/ex2107/",
+    "https://oceanexplorer.noaa.gov/expedition-feature/okeanos-ex2107-features-summary/",
+    "https://oceanexplorer.noaa.gov/technology/subs-deep-discoverer/",
+    "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2107-gallery-media-dive12-soft-coral/",
+    "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2107-gallery-media-dive14-million-years/",
+    "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2107-gallery-media-dive14-lophelia/"
+  ]
+}
