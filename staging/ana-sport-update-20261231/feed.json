@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-31",
+  "slot": "19:00",
+  "state": "FINAL_RESEARCH_VERIFIED",
+  "researchCutoff": "2026-12-31 18.03 TSİ",
+  "headlines": [
+    {
+      "name": "01-update",
+      "category": "SPOR | SON DURUM",
+      "display_title": "Suudi Ligi'nde geç gol, Garmisch'te 142 m",
+      "subtitle": "31 Aralık • 18.03 TSİ | Yalnızca teyitli ara sonuçlar",
+      "source": "KAYALIOĞLUSPOR TV | ANA HABER • SON DURUM",
+      "narration": "Spor bültenimize son dakikadan iki yeni not. Suudi Arabistan'da El Feyha, uzatmanın birinci dakikasında Feşın Sakala'nın golüyle farkı bire indirdi. Saat on sekiz sıfır üç itibarıyla El İttifak, doksan artı beşinci dakikada iki, bir önde. Almanya'da ise kadınlar Dört Tepe Turnuvası'nın final turu, rüzgâr nedeniyle gecikmeli başladı. Sloven Nika Vodan'ın yüz kırk iki metrelik atlayışı tepenin kadınlar rekoru olarak bildirildi. Saat on yedi kırk iki itibarıyla Alexandria Lutit iki yüz elli altı tam onda sekiz puanla ara liderdi.",
+      "rows": [
+        "18.03 TSİ | 90+5′: Al Ettifaq 2–1 Al Fayha",
+        "Fashion Sakala 90+1′",
+        "17.35 TSİ | Nika Vodan 142 m",
+        "17.42 TSİ | Alexandria Loutitt 256,8 puan (ara lider)"
+      ],
+      "stat": [
+        "142 m",
+        "NIKA VODAN",
+        "Garmisch • 17.35 TSİ"
+      ],
+      "photos": [
+        "vodan"
+      ],
+      "sources": [
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231",
+        "https://www.skispringen.com/live-vierschanzentournee-in-garmisch-partenkirchen-langer-skisprung-tag-mit-maenner-und-frauen/",
+        "https://www.fis-ski.com/DB/general/event-details.html?eventid=63031&seasoncode=2027&sectorcode=JP"
+      ]
+    }
+  ],
+  "photos": {
+    "vodan": {
+      "file": "vodan.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Nika_Vodan_W_1st_run_Lillehammer_22-11-26_(3).jpg",
+      "label": "Nika Vodan, Lillehammer • 22.11.2026",
+      "credit": "Tournasol7 / Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "note": "Fotoğraf | creativecommons.org/licenses/by-sa/4.0/ | Orantılı görüntü.",
+      "source": "https://commons.wikimedia.org/wiki/File:Nika_Vodan_W_1st_run_Lillehammer_22-11-26_(3).jpg"
+    }
+  }
+}
