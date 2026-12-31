@@ -1,0 +1,18 @@
+{
+  "id": "mary-dugan-review-20261231",
+  "title": "Sinema Kulübü | Mary Dugan Davası değerlendirmesi ve yıl sonu kapanışı",
+  "researchCutoff": "2026-12-31T15:52:00+03:00",
+  "actualDuration": 376.0,
+  "durationSeconds": 376.0,
+  "frames": 11280,
+  "bytes": 16852076,
+  "sha256": "4c3f836f4da53640eb92c7b40a7c65ee7f9fcd4eba597a6be5f098cbb746fdad",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo 128k",
+  "levels": {
+    "mean_volume": -20.5,
+    "max_volume": -0.7
+  },
+  "voiceParagraphs": 8,
+  "photoCount": 4
+}
