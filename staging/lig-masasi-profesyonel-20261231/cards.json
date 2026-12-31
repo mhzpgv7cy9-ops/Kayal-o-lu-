@@ -1,0 +1,320 @@
+{
+  "super": {
+    "title": "TRENDYOL SÜPER LİG • 16. HAFTA",
+    "sub": "TFF • İlk devre sonunda • İlk 8",
+    "rows": [
+      [
+        "Galatasaray",
+        16,
+        12,
+        3,
+        1,
+        38,
+        20,
+        18,
+        39
+      ],
+      [
+        "Beşiktaş",
+        16,
+        11,
+        2,
+        3,
+        40,
+        18,
+        22,
+        35
+      ],
+      [
+        "Trabzonspor",
+        16,
+        11,
+        1,
+        4,
+        32,
+        12,
+        20,
+        34
+      ],
+      [
+        "Amed",
+        16,
+        10,
+        3,
+        3,
+        38,
+        19,
+        19,
+        33
+      ],
+      [
+        "Kocaelispor",
+        16,
+        9,
+        3,
+        4,
+        21,
+        14,
+        7,
+        30
+      ],
+      [
+        "Fenerbahçe",
+        16,
+        8,
+        4,
+        4,
+        39,
+        15,
+        24,
+        28
+      ],
+      [
+        "Kasımpaşa",
+        16,
+        7,
+        7,
+        2,
+        23,
+        16,
+        7,
+        28
+      ],
+      [
+        "Başakşehir",
+        16,
+        7,
+        4,
+        5,
+        31,
+        25,
+        6,
+        25
+      ]
+    ]
+  },
+  "super2": {
+    "title": "SÜPER LİG • 9–18",
+    "sub": "TFF • 16 maç • Puan sıralaması",
+    "lines": [
+      "9. Çaykur Rizespor 23 • 10. Göztepe 22",
+      "11. Gençlerbirliği 18 • 12. Konyaspor 17",
+      "13. Çorum FK 16 • 14. Erzurumspor 16",
+      "15. Alanyaspor 14 • 16. Samsunspor 14",
+      "17. Gaziantep FK 9 • 18. Eyüpspor 4"
+    ]
+  },
+  "superlast": {
+    "title": "SÜPER LİG • 16. HAFTA SONUÇLARI",
+    "sub": "TFF • 21 Aralık 2026'da tamamlandı",
+    "lines": [
+      "Kasımpaşa 0–0 Fenerbahçe • Amed 3–0 Göztepe",
+      "Başakşehir 1–1 Erzurum • Konya 1–0 Eyüp",
+      "Galatasaray 1–1 Alanya • Beşiktaş 3–0 Rize",
+      "Gençlerbirliği 2–1 Çorum • Samsun 1–1 Gaziantep",
+      "Trabzonspor 0–1 Kocaelispor"
+    ]
+  },
+  "supernext": {
+    "title": "SÜPER LİG • 17. HAFTA",
+    "sub": "TFF • 15–18 Ocak 2027 • TSİ",
+    "lines": [
+      "15 Ocak 20.00 Gaziantep – Galatasaray",
+      "16 Ocak 16.00 Çorum – Konya | 19.00 Fenerbahçe – Amed",
+      "17 Ocak 13.30 Rize – Gençlerbirliği | 16.00 Eyüp – Samsun",
+      "17 Ocak 16.00 Erzurum – Trabzon | 19.00 Göztepe – Beşiktaş",
+      "18 Ocak 20.00 Alanya – Başakşehir | Kocaeli – Kasımpaşa"
+    ]
+  },
+  "one": {
+    "title": "TRENDYOL 1. LİG • İLK 7",
+    "sub": "TFF • 19. hafta tamamlandı",
+    "rows": [
+      [
+        "Bursaspor",
+        19,
+        14,
+        3,
+        2,
+        41,
+        14,
+        27,
+        45
+      ],
+      [
+        "Kayserispor",
+        19,
+        11,
+        5,
+        3,
+        44,
+        20,
+        24,
+        38
+      ],
+      [
+        "Iğdır FK",
+        19,
+        11,
+        5,
+        3,
+        26,
+        17,
+        9,
+        38
+      ],
+      [
+        "Batman Petrol",
+        19,
+        11,
+        3,
+        5,
+        38,
+        29,
+        9,
+        36
+      ],
+      [
+        "Esenler Erok",
+        19,
+        9,
+        6,
+        4,
+        35,
+        20,
+        15,
+        33
+      ],
+      [
+        "Bodrum FK",
+        19,
+        9,
+        6,
+        4,
+        31,
+        19,
+        12,
+        33
+      ],
+      [
+        "Keçiörengücü",
+        19,
+        9,
+        6,
+        4,
+        32,
+        22,
+        10,
+        33
+      ]
+    ]
+  },
+  "manisa": {
+    "title": "MANİSA FK • 19. HAFTA",
+    "sub": "TFF • 31 Aralık 2026 itibarıyla",
+    "lines": [
+      "13. sıra • 21 puan • 19 maç",
+      "5 galibiyet • 6 beraberlik • 8 mağlubiyet",
+      "32 gol • 30 yenilen gol • +2 averaj",
+      "21 Aralık: Manisa FK 6–2 Sarıyer",
+      "10 Ocak 19.00: Manisa FK – Boluspor"
+    ]
+  },
+  "onelast": {
+    "title": "1. LİG • 19. HAFTA SONUÇLARI",
+    "sub": "TFF • 18–21 Aralık • Seçili maçlar",
+    "lines": [
+      "Bursaspor 2–0 Ümraniye • Batman 3–2 Antalya",
+      "Kayserispor 1–1 Boluspor • Erok 8–1 Bandırma",
+      "Karagümrük 1–2 Bodrum • İstanbul 3–0 Sivas",
+      "Iğdır 2–0 Van • Muğla 1–3 Keçiören",
+      "Mardin 1–1 Pendik • Manisa 6–2 Sarıyer"
+    ]
+  },
+  "onenext": {
+    "title": "1. LİG • 20. HAFTA",
+    "sub": "TFF • 8–11 Ocak 2027 • TSİ",
+    "lines": [
+      "8 Ocak 20.00 Bursa – Bodrum",
+      "9 Ocak 13.30 Mardin – Ümraniye | 19.00 Erok – Sivas",
+      "10 Ocak 13.30 Batman – Pendik | 16.00 Karagümrük – Iğdır",
+      "10 Ocak 16.00 Kayseri – Van | 19.00 Manisa FK – Bolu",
+      "11 Ocak 20.00 Muğla – Sarıyer"
+    ]
+  },
+  "two": {
+    "title": "2. LİG • BEYAZ GRUP",
+    "sub": "TFF • ilk 5 • 17 maç",
+    "lines": [
+      "1. Elazığspor 42 • 46–10 • +36",
+      "2. Muşspor 39 • 50–18 • +32",
+      "3. Gebzespor 39 • 43–20 • +23",
+      "4–5. Şanlıurfa 35 • Aliağa 35",
+      "12. Somaspor 19 • 24–29 • −5"
+    ]
+  },
+  "twored": {
+    "title": "2. LİG • KIRMIZI GRUP",
+    "sub": "TFF • 16 maç • üst sıralar",
+    "lines": [
+      "52 Orduspor 34 • 24 Erzincanspor 33",
+      "Beyoğlu Yeni Çarşı 31",
+      "Ankara Demir 29 • Maraş İstiklal 29 • Sakarya 29",
+      "Örnek: Ankaragücü 5G + 5B = 20",
+      "Resmî puan 17 • 3 puan kesintisi"
+    ]
+  },
+  "three": {
+    "title": "3. LİG • 3 GRUP",
+    "sub": "TFF • 17 maç • grup üst sıraları",
+    "lines": [
+      "Grup 1: Fatsa Bld 32 • K. Sinop 30 • Pazar/Amasya 29",
+      "Grup 2: Eskişehir 40 • Etimesgut 39 • Karşıyaka 36",
+      "Grup 2: Gemlik 34 • Balıkesir 33",
+      "Grup 3: Malatya Yeşilyurt 40 • +40 averaj",
+      "Grup 3: Bitlis/Niğde/Mazıdağı 38 • Erciyes 37"
+    ]
+  },
+  "cup": {
+    "title": "TURKCELL SÜPER KUPA 2026",
+    "sub": "TFF • 2027 Ocak • TSİ",
+    "lines": [
+      "4 Ocak 20.30 Galatasaray – Konyaspor",
+      "Yeni Adana Stadyumu • yarı final",
+      "5 Ocak 20.30 Trabzonspor – Fenerbahçe",
+      "Gürsel Aksel Stadyumu • yarı final",
+      "9 Ocak 20.30 • final • Antalya"
+    ]
+  },
+  "cupformat": {
+    "title": "KUPA TAKVİMİ",
+    "sub": "TFF • Sonraki organizasyonlar",
+    "lines": [
+      "Süper Kupa: tek maç eleme",
+      "90 dakika eşitlik → 2 × 15 dakika uzatma",
+      "Eşitlik sürerse → penaltı atışları",
+      "Türkiye Kupası son 16: 12–14 Ocak",
+      "2. ve 3. Lig: ikinci devre 16 Ocak"
+    ]
+  },
+  "adana": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c0/New_Adana_Stadium_I.png",
+    "label": "Yeni Adana Stadı • 16.10.2021 (arşiv)",
+    "author": "Seyhan668",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:New_Adana_Stadium_I.png",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceSHA256": "08d0b8f74dfff1fd9c66cb6b744ff94140667bb90f31bd58dd11af69b8bb1638",
+    "fallback": "cup"
+  },
+  "izmir": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/1/13/G%C3%B6ztepe_Stadyumu.jpg",
+    "label": "Gürsel Aksel Stadı • 03.04.2020 (arşiv)",
+    "author": "Estin Giç Giç",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:G%C3%B6ztepe_Stadyumu.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceSHA256": "6fe5b8850f7d9844e6d9a146279e6bb0f9d593509c482b4b09dbc6ee86e1213c",
+    "fallback": "cup"
+  }
+}

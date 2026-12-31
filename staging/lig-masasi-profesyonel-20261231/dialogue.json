@@ -1,0 +1,171 @@
+{
+  "headlines": [
+    {
+      "name": "01-f",
+      "display": "Türkiye futbolu • İlk devre değerlendirmesi",
+      "narration": "Lig Masası'nın son bölümünde Türkiye profesyonel futbolunu konuşacağız. Türkiye Futbol Federasyonu'nun açıkladığı tablolar üzerinden Süper Lig, birinci lig, ikinci lig ve üçüncü lig yarışlarını ele alacağız. Yeni yılın ilk haftasında liglerin çoğu devre arasında, ama kupada heyecan başlıyor. Önce zirve tablosuyla başlayalım, ardından Manisa'nın profesyonel takımlarına ve Ocak takvimine geçelim.",
+      "media": "super"
+    },
+    {
+      "name": "02-m",
+      "display": "Süper Lig • 39 puanla lider",
+      "narration": "Süper Lig'de on altı hafta geride kaldı. Galatasaray on iki galibiyet, üç beraberlik, bir mağlubiyetle otuz dokuz puanda. Beşiktaş otuz beş, Trabzonspor otuz dört, Amed otuz üç, Kocaeli otuz, Fenerbahçe ile Kasımpaşa yirmi sekiz puanda. Zirvenin ilk dört takımı arasındaki fark altı puan. Oynanan maç sayıları eşit, dolayısıyla bu farkları doğrudan karşılaştırabiliyoruz.",
+      "media": "super"
+    },
+    {
+      "name": "03-f",
+      "display": "Süper Lig • Puan ve averaj",
+      "narration": "İlginç bir tablo var. Beşiktaş kırk golle birinci sıradaki Galatasaray'dan iki gol fazla üretmiş. Fenerbahçe artı yirmi dörtle en yüksek averaja sahip ama altıncı sırada. Trabzonspor yalnızca on iki gol yemiş, en az gol yiyen ekip. Demek ki üç farklı ölçütün üç farklı lideri var. Şampiyonluk yarışı değerlendirilirken yalnızca atılan gol sayısını kullanmak yanıltıcı olur.",
+      "media": "super"
+    },
+    {
+      "name": "04-m",
+      "display": "Süper Lig • 39/48 olası puan",
+      "narration": "Galatasaray kırk sekiz olası puanın otuz dokuzunu toplamış. Bunun karşılığı yüzde seksen birin biraz üzerinde. Beşiktaş on bir maç kazanmış, Galatasaray on iki. Eşit sayıda maçta alınan ekstra bir galibiyet ve bir beraberlik, aradaki dört puanı açıklıyor. Fenerbahçe ise en yüksek averajına rağmen on altı karşılaşmanın sekizini kazanmış, dördünde berabere kalmış ve dördünde mağlup olmuş. Sekiz maçtan üç puan alamamış olması, yüksek averajına karşı puan tablosundaki yeri açıklıyor.",
+      "media": "super"
+    },
+    {
+      "name": "05-f",
+      "display": "Süper Lig • Son tamamlanan maçlar",
+      "narration": "On altıncı haftaya bakalım. Kasımpaşa ile Fenerbahçe golsüz berabere kaldı. Galatasaray Alanyaspor'la bir bir oynadı. Amed Göztepe'yi üç sıfır, Beşiktaş Rizespor'u üç sıfır yendi. Kocaelispor Trabzon deplasmanından bir sıfırlık galibiyet aldı. Trabzon'un ilk devredeki dördüncü yenilgisinin ardından zirvenin puan farkını, Beşiktaş'ın üç puan daha alması şekillendirdi.",
+      "media": "superlast"
+    },
+    {
+      "name": "06-m",
+      "display": "Süper Lig • Bir gollü maçlar",
+      "narration": "Futbolda bir sıfır kazandığınız maç ile üç sıfır kazandığınız maç lig tablosunda aynı üç puanı getiriyor. Kocaeli'nin yirmi bir golle otuz puan toplaması, Fenerbahçe'nin otuz dokuz golle yirmi sekizde kalması bunun iyi bir örneği. Sonuçları maç maç ayırmadan, her golün puan karşılığını ya da takımların taktik niyetini kesin olarak çıkarmak mümkün değil. Ama kazanılan yakın maçların, toplam puanı ciddi biçimde taşıdığını biliyoruz.",
+      "media": "super"
+    },
+    {
+      "name": "07-f",
+      "display": "Süper Lig • Alt sıralar",
+      "narration": "Orta ve alt sıralarda Rize yirmi üç, Göztepe yirmi iki puanda. Gençlerbirliği on sekiz, Konyaspor on yedi, Çorum ile Erzurum on altı, Alanya ile Samsun on dört. Gaziantep dokuz, Eyüpspor dört puanda. Dokuzuncu ile on altıncı sıra arasındaki fark yalnızca dokuz puan. İkinci yarıda yakın puanlı takımlar birbirleriyle oynadıkça bu aritmetik değişebilir.",
+      "media": "super2"
+    },
+    {
+      "name": "08-m",
+      "display": "Süper Lig • Ocak dönüşü",
+      "narration": "Ligin on yedinci haftası on beş Ocak Cuma akşamı Gaziantep ile Galatasaray'ın karşılaşmasıyla başlayacak. On altı Ocak'ta Çorum Konyaspor'u, Fenerbahçe Amed'i ağırlayacak. Pazar günü Rize Gençlerbirliği ile oynarken Eyüp ile Samsun ve Erzurum ile Trabzon karşılaşacak. Göztepe Beşiktaş maçı akşam saatlerinde. On sekiz Ocak'ta Alanya Başakşehir ve Kocaeli Kasımpaşa maçları var.",
+      "media": "supernext"
+    },
+    {
+      "name": "09-f",
+      "display": "Süper Lig • Devre arası planı",
+      "narration": "Bir lig arası, futbolcunun yalnızca dinlendiği bir dönem değil. Antrenman yükü düşürülüp yeniden yükseltilirken teknik ekibin, sezonun ilk bölümünde takımının hangi oyun durumlarından puan kaybettiğini incelemesi gerekir. Mesela gol üretiminde güçlü ama maç kazanma sıklığı geride olan ekiple, kısıtlı gol sayısına karşı daha yüksek puan toplamış ekibin analiz soruları farklıdır. Bu farklılığı göz önünde bulundurmak, bir takımı sadece puanı ya da averajıyla değerlendirmekten daha sağlıklı.",
+      "media": "super"
+    },
+    {
+      "name": "10-m",
+      "display": "1. Lig • Bursaspor 45 puan",
+      "narration": "Şimdi birinci lige geçelim. On dokuz maç sonunda Bursaspor kırk beş puanla lider. Kayserispor ile Iğdır otuz sekiz, Batman Petrol otuz altı, Esenler Erok, Bodrum ve Keçiörengücü otuz üçer puanda. Bursaspor rakiplerinden yedi puan önde. On dört galibiyet üç beraberlik ve iki mağlubiyet aldı. Kayseri ise takım başına atılan gollerde kırk dörtle Bursa'nın kırk birini geçiyor.",
+      "media": "one"
+    },
+    {
+      "name": "11-f",
+      "display": "1. Lig • Aynı puan, farklı profiller",
+      "narration": "Kayseri ve Iğdır'ın galibiyet, beraberlik ve mağlubiyet sayıları tamamen aynı. On bir, beş ve üç. Dolayısıyla ikisi de otuz sekiz puanda. Kayseri kırk dört gol atmış, Iğdır yirmi altı. Kayseri yirmi gol yemiş, Iğdır on yedi. İki kulübün artı yirmi dört ve artı dokuz averajları birbirinden farklı, ancak yarışa başladıkları puanlar eşit. Bu da ligin aynı puanlı takımlarının birbirinden ne kadar farklı sonuç üretmiş olabileceğini gösteriyor.",
+      "media": "one"
+    },
+    {
+      "name": "12-m",
+      "display": "Manisa FK • 6–2 ev sahibi galibiyeti",
+      "narration": "Bizim bölgemizde Manisa Futbol Kulübü on dokuzuncu haftada Sarıyer'i altı iki yendi. İlk devreyi yirmi bir puan ve artı iki averajla on üçüncü sırada tamamladı. Beş galibiyet, altı beraberlik, sekiz mağlubiyet; otuz iki gol ve otuz yenilen gol. Bu son maçtaki altı gol, takımın ilk yarıdaki tüm gol toplamının yaklaşık beşte birini oluşturuyor.",
+      "media": "manisa"
+    },
+    {
+      "name": "13-f",
+      "display": "Manisa FK • Son maçın etkisi",
+      "narration": "O maçtan önce geriye hesapladığımızda yirmi altı gol atıp yirmi sekiz gol yemiş bir takım vardı. Altı iki kazanarak hem galibiyet hanesine üç puan yazdırdı hem averajını eksi ikiden artı ikiye yükseltti. Hem puan hem averaj açısından etkili bir hafta oldu. Ama tek bir karşılaşmanın sonucu, on dokuz haftalık genel formu tek başına değiştirmez; ikinci yarıda benzer puanları istikrarlı toplaması gerekiyor.",
+      "media": "manisa"
+    },
+    {
+      "name": "14-m",
+      "display": "1. Lig • Diğer sonuçlar",
+      "narration": "Birinci ligin son haftasında Esenler Erok Bandırmaspor'u sekiz bir yendi. Bursaspor Ümraniye'yi iki sıfır, Batman Antalya'yı üç iki, Iğdır Van'ı iki sıfır geçti. Kayseri Boluspor'la bir bir, Mardin Pendik'le bir bir berabere kaldı. Başka bir dikkat çekici sonuç İstanbulspor'un Sivasspor'a karşı üç sıfırlık skoruydu. Bu sonuçların hepsi on dokuzuncu haftanın tamamlanan resmi müsabakaları.",
+      "media": "onelast"
+    },
+    {
+      "name": "15-f",
+      "display": "1. Lig • 8–11 Ocak dönüşü",
+      "narration": "Birinci lig Süper Lig'den önce dönüyor. Sekiz Ocak akşamında Bursaspor ile Bodrum karşı karşıya. On Ocak Pazar günü saat on dokuzda Manisa Futbol Kulübü Boluspor'u ağırlayacak. Manisa takımının devre arası sonrasındaki ilk lig sınavı kendi evinde olacak. Aynı gün Batman Pendik'le, Kayseri Van'la ve Karagümrük Iğdır'la karşılaşacak. On bir Ocak'taki Muğla Sarıyer maçı haftayı kapatıyor.",
+      "media": "onenext"
+    },
+    {
+      "name": "16-m",
+      "display": "Manisa FK • Puan hedefi hesabı",
+      "narration": "Manisa'nın yirmi bir puanıyla on yedinci sıradaki on yedi puan arasında dört, yedinci sıradaki otuz üç puan arasında on iki fark var. Bu sayıları bir hedef veya tahmin diye değil, ligin mevcut mesafesini görmek için kullanıyorum. Galibiyet sayısı artarsa fark hızlı değişebilir. Ama rakiplerin de puan almaya devam edeceğini hesaba katmak gerekiyor. İlk devreyi tamamlayan bir takım için doğru kıyas, önce kendi ilk devre puan hızını ve yakın rakiplerini karşılaştırmak.",
+      "media": "manisa"
+    },
+    {
+      "name": "17-f",
+      "display": "2. Lig • Beyaz Grup",
+      "narration": "İkinci ligin Beyaz Grubu'nda on yedi maç sonunda Elazığspor kırk iki puanla lider. Muşspor ve Gebzespor otuz dokuzar, Şanlıurfaspor ve Aliağa otuz beşer puanda. Elazığ kırk altı gol atıp on gol yemiş, Muşspor elli gol atıp on sekiz gol yemiş. İlk iki sıradaki iki farklı güçlü yön çok net: Elazığ en iyi savunma, Muş en yüksek hücum üretimiyle dikkat çekiyor.",
+      "media": "two"
+    },
+    {
+      "name": "18-m",
+      "display": "Somaspor • 19 puan",
+      "narration": "Somaspor on yedi maçta beş galibiyet, dört beraberlik ve sekiz mağlubiyetle on dokuz puan topladı. Yirmi dört gol attı, yirmi dokuz gol yedi, averajı eksi beş. On ikinci sırada. Isparta ve Menemen de on dokuz puanda. Bir takım için orta sıralarda beraberlikleri galibiyete çevirmek, her seferinde iki ek puan anlamına geliyor. Yalnızca dört maçta böyle bir fark ortaya çıksa sekiz ek puan ederdi; tamamen aritmetik bir örnek olarak söylüyorum.",
+      "media": "two"
+    },
+    {
+      "name": "19-f",
+      "display": "2. Lig • Kırmızı Grup",
+      "narration": "Kırmızı Grup'ta elli iki Orduspor on altı maçta otuz dört puanla önde. Erzincan otuz üç, Beyoğlu Yeni Çarşı otuz bir puanda; Ankara Demir, Maraş İstiklal ve Sakarya yirmi dokuzar puan topladı. İlk altı takım arasında yalnızca beş puan var. İkinci yarıya girerken zirve yarışı açısından çok sıkışık bir görünüm söz konusu. İki haftalık sonuçlar bile bu sıralamanın rengini değiştirebilir.",
+      "media": "twored"
+    },
+    {
+      "name": "20-m",
+      "display": "2. Lig • Puan kesintileri",
+      "narration": "Tablolara bakarken bir matematik ayrıntısı da var. Ankaragücü beş galibiyet ve beş beraberlikle sahadaki sonuçlardan yirmi puan elde etmiş, ama resmi tabloda üç puan kesintisiyle on yedi puan yer alıyor. Puan kesintisi olan takımların galibiyet sayılarını üçle çarpmak ve beraberlikleri eklemek, resmi puanı her zaman vermez. Dolayısıyla lig tablolarında resmi puan hanesini esas almak, doğruluk açısından önemli.",
+      "media": "twored"
+    },
+    {
+      "name": "21-f",
+      "display": "3. Lig • 1. ve 2. Grup",
+      "narration": "Üçüncü lige geçelim. Birinci grupta Fatsa Belediye otuz iki puanla önde, Küçükçekmece Sinop otuz, Pazar ve Amasya yirmi dokuz puanda. İkinci grupta Eskişehirspor kırk, Etimesgut otuz dokuz, Karşıyaka otuz altı, Gemlik otuz dört, Balıkesir otuz üç puanda. Eskişehir ile Etimesgut'un averajı aynı, ikisi de artı otuz dört. Biri kırk sekiz gol atıp on dört yemiş, diğeri kırk iki atıp sekiz yemiş.",
+      "media": "three"
+    },
+    {
+      "name": "22-m",
+      "display": "3. Lig • 3. Grup",
+      "narration": "Üçüncü grubun lideri Malatya Yeşilyurt kırk puanla. Bitlis, Niğde ve Mazıdağı otuz sekizer, Erciyes otuz yedi puanda. Malatya'nın elli altı golü ve on altı yenilen golü artı kırk averaj getiriyor. İlk beş takım arasındaki fark sadece üç puan. Türkiye'nin alt liglerinde devre arası sonrasında ilk haftalardaki doğrudan rakip karşılaşmaları çok önemli. İkinci ve üçüncü lig için federasyon sezon planında ikinci devre on altı Ocak'ta başlayacak.",
+      "media": "three"
+    },
+    {
+      "name": "23-f",
+      "display": "Süper Kupa • 4 Ocak",
+      "narration": "Bu haftanın sahiden oynanacak büyük maçlarına geldik. Turkcell Süper Kupa iki bin yirmi altı organizasyonu, yeni yılın ilk günlerinde oynanacak. Dört Ocak Pazartesi akşamı Galatasaray ile Konyaspor saat yirmi otuzda Yeni Adana Stadyumu'nda karşılaşacak. Galatasaray geçen sezonun lig şampiyonu; Konyaspor kupa finalisti. Bu ekrandaki stadyum görüntüsü tarihi belirtilen bir arşiv fotoğrafı, maç elbette henüz oynanmadı.",
+      "media": "adana"
+    },
+    {
+      "name": "24-m",
+      "display": "Süper Kupa • 5 Ocak",
+      "narration": "İkinci yarı final beş Ocak Salı günü aynı saatte, İzmir'deki Gürsel Aksel Stadyumu'nda Trabzonspor ile Fenerbahçe arasında oynanacak. Trabzonspor geçen sezonun Türkiye Kupası şampiyonu, Fenerbahçe lig ikincisi. İki yarı finalin galipleri dokuz Ocak'ta Antalya'da finalde buluşacak. Dolayısıyla bu haftaki programımızın iki büyük maç günü Pazartesi ve Salı.",
+      "media": "izmir"
+    },
+    {
+      "name": "25-f",
+      "display": "Süper Kupa • Tek maç eleme",
+      "narration": "Lig ile kupanın taktik mantığı farklı. Ligde sezon boyunca puan biriktiriyorsunuz; kupada tek bir maç sizi finale ya da elenmeye götürüyor. Doksan dakika sonunda eşitlik varsa on beşer dakikadan iki uzatma devresi oynanıyor. Eşitlik yine bozulmazsa penaltı atışlarına geçiliyor. Bu nedenle teknik ekipler maç boyunca yeni skor durumuna göre risk dengesini ayarlamak zorunda.",
+      "media": "cupformat"
+    },
+    {
+      "name": "26-m",
+      "display": "Süper Kupa • Yeni yıl maç takvimi",
+      "narration": "Yeni yıl haftasının iki yarı finalini ekranda tekrar değil, takvim olarak birlikte görelim. Dört Ocak Galatasaray Konyaspor, beş Ocak Trabzon Fenerbahçe. İki maçın başlama saati yirmi otuz. Dokuz Ocak'taki final Antalya'da. Türkiye Kupası son on altı turu ise on iki ile on dört Ocak arasında oynanacak. Kupa eşleşmelerinin kura çekimi yirmi beş Aralık'ta yapıldı, tarih programı yirmi sekiz Aralık'ta açıklandı.",
+      "media": "cup"
+    },
+    {
+      "name": "27-f",
+      "display": "Lig Masası • Hafta özeti",
+      "narration": "Bu akşam Türkiye liglerindeki puan dağılımını, takımların gol ve savunma profillerini, Manisa ile Soma'nın yarıştaki yerini ve yeni yılın ilk kupa maçlarını ele aldık. Puan tabloları tamamlanmış müsabakalara dayanıyor; henüz yapılmamış maçlar için yalnızca resmi tarihleri kullandık. Yılın son gününde, futbolun sadece büyük statlarda olmadığını bir kez daha hatırlamak da önemli. Manisa'nın mahalle kulüpleri de aynı futbol ailesinin parçası.",
+      "media": "cupformat"
+    },
+    {
+      "name": "28-m",
+      "display": "Lig Masası • 31 Aralık 2026",
+      "narration": "Bu akşamlık Lig Masası'nın sonuna geldik. Kayalıoğluspor TV'de bizlerle birlikte olduğunuz için teşekkür ederiz. Ben Kerem Yalçın, Derya Akın'la birlikte yeni yılın sağlık, huzur ve sporla dolu geçmesini dilerim. Manisa'dan Türkiye'nin dört bir yanına, sahaya çıkan bütün oyunculara, antrenörlere ve tribündeki futbolseverlere iyi akşamlar. Yeni yılda görüşmek üzere."
+    }
+  ]
+}
