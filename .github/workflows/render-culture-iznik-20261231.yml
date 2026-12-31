@@ -32,7 +32,10 @@ jobs:
           cd "$work"
           python3 -m venv env
           env/bin/python -m pip install --disable-pip-version-check 'numpy==2.3.5' 'Pillow==12.0.0'
-          env/bin/python fetch.py
+          if [ -s "$root/media-rights.json" ]; then
+            cp -r "$root/media" "$root/metadata" "$root/media-rights.json" .
+            env/bin/python -c 'import json,pathlib,hashlib; a=json.load(open("media-rights.json")); assert len(a)==26; assert all(x["isPublicDomain"] and hashlib.sha256(pathlib.Path(x["preparedFile"]).read_bytes()).hexdigest()==x["preparedSha256"] for x in a); print("preserved 26 photos verified")'
+          else env/bin/python fetch.py; fi
           cp -r media metadata media-rights.json "$root/"
           cd "$GITHUB_WORKSPACE"
           git config user.name 'github-actions[bot]'
@@ -55,8 +58,8 @@ jobs:
           fi
           echo '4826dafab0e40acf0296694b408e83c568b9d38ff8bb5f83ba245b3c1c24a158  recovery.zip' | sha256sum -c -
           unzip -q recovery.zip 'ema/*'
-          bash ema/restore.sh
           if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
+          bash ema/restore.sh
       - name: Render original culture and arts programme
         shell: bash
         run: |
