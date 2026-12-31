@@ -15,5 +15,100 @@
     "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2/indir/pdf",
     "https://www.tff.org/default.aspx?grupID=3947&pageID=1596",
     "https://www.tff.org/Default.aspx?grupID=3947&hafta=14&pageID=1596"
-  ]
+  ],
+  "media": {
+    "supa": {
+      "path": "media/supa.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "fcd51e4b8ff70849818cf10a655f30f08c40683f4741209de8c4431904baeb34"
+    },
+    "supb": {
+      "path": "media/supb.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "2c56324dda90bcece2e8af61c7eff1ca4320d7b2a660d170b7e5c7f4c287cda4"
+    },
+    "supc": {
+      "path": "media/supc.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "cd38483fae1d01a703720e39a3f92742218d6c3b4543de08b5bce88da66af6d5"
+    },
+    "pgl": {
+      "path": "media/pgl.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "75a6299c880a717ac723715088613d726ef0c258210329545508b243652f5446"
+    },
+    "pglresults": {
+      "path": "media/pglresults.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "97bcadb7774d31202d00f69b7bd33cbc91199813346728a39fdd4c66975aa1d7"
+    },
+    "youth1": {
+      "path": "media/youth1.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "c9294cbae963d578f6e1749f65768793277a0dcc1576b08a89473973b8a579dc"
+    },
+    "youth2": {
+      "path": "media/youth2.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "8bba911e5fc2bb8710c13647adf10b9742ed9178833d9d6f40b59199228063a3"
+    },
+    "women": {
+      "path": "media/women.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "65bbf8c85a4474a3c9404eca1a7c9347b24936323942993681cc02e900d3537c"
+    },
+    "youth3": {
+      "path": "media/youth3.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "e00113fc30d40f713fc54bd53890ed16343c2a5327f743616ed2d2f1e951a4c2"
+    },
+    "pglfuture": {
+      "path": "media/pglfuture.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "65f99d2ef337ebe02b411066248788e525181b3b71bc5bccb64bff85377ccbf8"
+    },
+    "akhisararena": {
+      "path": "media/akhisararena.jpg",
+      "label": "Spor Toto Akhisar Stadı • 18.11.2018 (arşiv)",
+      "author": "Sakhalinio",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görseli • Yeniden boyutlandırıldı; güncel müsabaka görüntüsü değildir.",
+      "source": "https://commons.wikimedia.org/wiki/File:Spor_Toto_Akhisar_Stadyumu_20181118_(1).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Spor_Toto_Akhisar_Stadyumu_20181118_%281%29.jpg",
+      "sourceSHA256": "61cf72427ace0eda01ffba9cd0fdb12732f84f3da6a3c611066b79428822fe98",
+      "modification": "Resized, framed, no invented action",
+      "sha256": "8996eb7b7c25ab33e5f442fe6a212dd0b63958d03896cd5c730af4273630dd8e"
+    }
+  }
 }

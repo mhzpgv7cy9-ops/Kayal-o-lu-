@@ -1,0 +1,15 @@
+{
+  "id": "lig-masasi-super-20261231",
+  "title": "Lig Masası | Süper Amatör ve Profesyonelliğe Geçiş Ligi | 31 Aralık 2026",
+  "actualDuration": 573.087696,
+  "durationSeconds": 573.088,
+  "frames": 17192,
+  "bytes": 27800129,
+  "sha256": "43b3fa53ad59b64802959326b82c674aa45f05994a3064c070e07a05a3529f55",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "levels": {
+    "mean_volume": -20.3,
+    "max_volume": -4.0
+  }
+}
