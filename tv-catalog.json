@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T15:21:12Z",
+  "updatedAt": "2026-12-31T15:34:01Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2771,6 +2771,51 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "38s kesin Al Ettifaq 2–1 Al Fayha maç sonucu; Garmisch yalnızca doğrulanmış Vodan atlayışı ve ilk tur; aynı özgün Münevver ses, gerçek görüntü, müzik yok; bağımsız SHA/tam decode −17.1 LUFS/−4.5dBTP.",
       "publishedAt": "2026-12-31T15:21:12Z"
+    },
+    {
+      "id": "c5899577439910fb9fa0edf18ccedbf3c7520700391d2ca6f4de928b7e00aaae",
+      "sha256": "c5899577439910fb9fa0edf18ccedbf3c7520700391d2ca6f4de928b7e00aaae",
+      "title": "Haber açılış jeneriği",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 10,
+      "bytes": 3635501,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/29d7feadc2a8afcd7ab488658e9b228f3087000c/staging/news-bumpers-20261231/KayalioglusporTV-Haber-Acilis.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/29d7feadc2a8afcd7ab488658e9b228f3087000c/staging/news-bumpers-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "10 s, özgün hareketli jenerik ve özgün müzik; tam video/ses decode, bağımsız raw SHA, 720p30 AAC stereo.",
+      "publishedAt": "2026-12-31T15:34:01Z"
+    },
+    {
+      "id": "98b97a247c5fe1d005974db4f5982df67c1af71b2d992782f95843a053bfe84c",
+      "sha256": "98b97a247c5fe1d005974db4f5982df67c1af71b2d992782f95843a053bfe84c",
+      "title": "Haber kapanış jeneriği",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 10,
+      "bytes": 3672761,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/29d7feadc2a8afcd7ab488658e9b228f3087000c/staging/news-bumpers-20261231/KayalioglusporTV-Haber-Kapanis.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/29d7feadc2a8afcd7ab488658e9b228f3087000c/staging/news-bumpers-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "10 s, özgün hareketli jenerik ve özgün müzik; tam video/ses decode, bağımsız raw SHA, 720p30 AAC stereo.",
+      "publishedAt": "2026-12-31T15:34:01Z"
+    },
+    {
+      "id": "a07fabd775c8948e220152f0ef37bb78a27b3d906caf5b7f2a6ae4b62728ba27",
+      "sha256": "a07fabd775c8948e220152f0ef37bb78a27b3d906caf5b7f2a6ae4b62728ba27",
+      "title": "Münevver Şimşek ile Ana Haber | Manisa ve Akhisar",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 720,
+      "bytes": 41832898,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/910dd9473614b2ec5167e129ee3dd14fc867025f/staging/main-local-12min-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/910dd9473614b2ec5167e129ee3dd14fc867025f/staging/main-local-12min-20261231/rights.json",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "720.000 s; önceki 742.8 s bölümün hiçbir cümlesi veya görüntüsü çıkarılmadan 1.0316667×, ses perdesi korunarak hızlandırıldı. Bağımsız raw SHA/tam decode, −18.7 LUFS/−4.0 dBTP.",
+      "publishedAt": "2026-12-31T15:34:01Z"
     }
   ],
   "retiredIds": [
@@ -2815,7 +2860,8 @@
     "aa5bac28c4147d2b1d86105e3de16f19ea8569802b793a1b9500dc2cd393f774",
     "d5b1e43e13a30f3db5c7cfb49ee8c0a4327ce6f58dcef3dccd20120c0e52b256",
     "201643a198b1d0c5807dbe055fd6efed58641d69d956be8df99b36614c32948e",
-    "de0e2cf84bdfe1bcecbb849bbbadb0095cc476f3e2db0a3ab89aa186ed20fa8d"
+    "de0e2cf84bdfe1bcecbb849bbbadb0095cc476f3e2db0a3ab89aa186ed20fa8d",
+    "7fdb4b7767defd28e8192fa05f0b40df00f0548a19c3b278acb7225399adc3eb"
   ],
   "hiddenArchiveIds": [
     "608429586d95a4244f9d0eb2b10a9b1ebffbfdf460ea5083af411155f46e3635",
