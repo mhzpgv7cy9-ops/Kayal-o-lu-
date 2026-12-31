@@ -4,6 +4,7 @@ def run(c,**kw):return subprocess.run(c,check=True,**kw)
 run(['ffmpeg','-nostdin','-v','error','-xerror','-threads','2','-i',str(p),'-map','0:v','-map','0:a','-f','null','-'])
 probe=json.loads(run(['ffprobe','-v','error','-show_streams','-show_format','-of','json',str(p)],capture_output=True,text=True).stdout)
 (q/'probe.json').write_text(json.dumps(probe,indent=2));v,a=probe['streams']
+print('Probe:',v['codec_name'],v['width'],v['height'],v['avg_frame_rate'],v['nb_frames'],v['duration'],a['duration'],flush=True)
 assert v['codec_name']=='h264' and v['width']==1280 and v['height']==720 and v['avg_frame_rate']=='30/1'
 assert a['codec_name']=='aac' and a['sample_rate']=='48000' and a['channels']==2
 duration=float(probe['format']['duration']);assert 850<duration<1800,duration
