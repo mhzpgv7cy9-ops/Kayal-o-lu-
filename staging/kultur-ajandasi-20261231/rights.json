@@ -1,0 +1,49 @@
+{
+  "purpose": "Current culture calendar 31 Dec 2026; date/time/location, actual events and archival venue photos labelled, no third-party event footage or music",
+  "programmeLicense": "CC BY-SA 4.0",
+  "sources": [
+    "https://www.akhisargozde.com/akhisar-da-aralik-ayi-kultur-ve-sanatla-dolu-gececek/26140/",
+    "https://www.akhisarhaber.net/akhisarda-aralik-ayi-kultur-ve-sanatla-dolu-gececek/20157",
+    "https://www.izmir.bel.tr/tr/Haberler/izmirliler-yeni-yila-festival-coskusuyla-girecek/60123/156",
+    "https://sanatcepte.gov.tr/etkinlik/etkinlik-detay/rustemoglu-cemalin-tuhaf-hikayesi-izmir-dt",
+    "https://www.sanatcepte.gov.tr/etkinlik/etkinlik-detay/yeni-yil-konseri-istanbul-dob",
+    "https://sanatcepte.gov.tr/etkinlik/etkinlik-detay/bencil-dev-dt",
+    "https://sanatcepte.gov.tr/etkinlik/etkinlik-detay/bocek-oteli-dt",
+    "https://www.sehzadeler.bel.tr/tr/Haberler/Detay/3896"
+  ],
+  "assets": [
+    {
+      "title": "Manisa - cityscape 6129.jpg",
+      "author": "Dosseman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Manisa_-_cityscape_6129.jpg",
+      "sha256": "4ccd5ba09e69c82ca3c3f9d56551b28ba4b48d6df95d1d46513f2bcc59d48421"
+    },
+    {
+      "title": "Lozan Gate, May 2019.jpg",
+      "author": "BSRF",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Lozan_Gate,_May_2019.jpg",
+      "sha256": "a7995b3e503f0fe5fcb8fdcc369edbe77c888bcb64fb569b624ad5fafa3df40f"
+    },
+    {
+      "title": "Atatürk Kültür Merkezi (52118328714).jpg",
+      "author": "Metro Centric",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Atatürk_Kültür_Merkezi_(52118328714).jpg",
+      "sha256": "0e986dea5f985608b9e52f1ab904fa59532917a28484e515f806b2b69840ad73"
+    }
+  ],
+  "audio": "Piper Turkish Fahrettin synthetic voice; CC0 dataset, https://huggingface.co/rhasspy/piper-voices/blob/e96841a85b3d633fbeb735addfdd73c2bdf091bb/tr/tr_TR/fahrettin/medium/MODEL_CARD; original narration, no music",
+  "qa": {
+    "duration": 127.387696,
+    "bytes": 4797904,
+    "sha256": "321cfce88bff858e933e72ab579bc5cd89db64ce8c2e39c4e3aad74bfe1aba2a",
+    "fullDecode": true,
+    "integratedLUFS": -17.1,
+    "truePeak": -5.4
+  }
+}
