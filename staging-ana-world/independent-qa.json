@@ -1,0 +1,20 @@
+{
+  "immutableCommit": "c1db21b1ecaf370a73f5c7d71bed836dda457da2",
+  "rawFetchVerified": true,
+  "fullDecodePassed": true,
+  "file": "programme.mp4",
+  "bytes": 44130515,
+  "sha256": "c22c4f0b25f4239943eda0ab9e9bfd19aa7f672f9ca5d934cababac73e6b197d",
+  "actualDuration": 1607.233333,
+  "frames": 48217,
+  "stories": 19,
+  "sourceAssetCount": 54,
+  "meanAudioDb": -20.8,
+  "maxAudioDb": 0.0,
+  "truePeakDb": 4.0,
+  "integratedLufs": -17.3,
+  "fullScaleSamples": 3,
+  "nearFullScaleSamples": 3,
+  "decodedSampleCount": 154296320,
+  "silencesOver1_7s": []
+}
