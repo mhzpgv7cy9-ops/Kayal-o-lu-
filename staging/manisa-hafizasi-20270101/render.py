@@ -64,7 +64,7 @@ def acquire(pair):
   m=re.search(r'/(\d+)px-',h)
   if m and ('upload.wikimedia.org' in h or 'thumb.wikimedia.org' in h) and int(m.group(1))<=1920:thumb.append((int(m.group(1)),h.split('?')[0]))
  thumb.sort(key=lambda pair:(pair[0]>=960,pair[0]<=1280,pair[0]),reverse=True)
- if thumb:download_url=thumb[0][1]
+ if thumb and thumb[0][0]>=600:download_url=thumb[0][1]
  else:
   # Wikimedia supplies no thumbnail for small original files; source file may be used as provided.
   download_url=url
@@ -130,7 +130,7 @@ def render(pair):
  for j,(cardfile,frames) in enumerate(zip((c0,c1,c0),durations)):
   dest=C/f'{k:02d}-{j}.mp4'
   # 0.4s fade out/in only at photo changes; no dead time. Encode frame-exact constant rate.
-  run('ffmpeg','-nostdin','-v','error','-y','-loop','1','-framerate','30','-i',str(cardfile),'-vf','format=yuv420p','-frames:v',str(frames),'-c:v','libx264','-preset','veryfast','-tune','stillimage','-profile:v','baseline','-level:v','3.1','-crf','24','-maxrate','1200k','-bufsize','2400k','-g','60','-keyint_min','60','-sc_threshold','0','-bf','0','-threads','1','-an','-movflags','+faststart',str(dest))
+  run('ffmpeg','-nostdin','-v','error','-y','-loop','1','-framerate','30','-i',str(cardfile),'-vf','format=yuv420p','-frames:v',str(frames),'-c:v','libx264','-preset','veryfast','-tune','stillimage','-profile:v','baseline','-level:v','3.1','-crf','26','-maxrate','900k','-bufsize','1800k','-g','60','-keyint_min','60','-sc_threshold','0','-bf','0','-threads','1','-an','-movflags','+faststart',str(dest))
   files.append((dest,frames))
  return k,files,N
 with cf.ThreadPoolExecutor(max_workers=3) as e: rendered=list(e.map(render,enumerate(rows,1)))
