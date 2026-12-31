@@ -1,0 +1,21 @@
+{
+  "title": "Doğada Spor | Nehirde Yolculuk ve Ekip Ritmi",
+  "part": 3,
+  "file": "dogada-spor-p3.mp4",
+  "durationSeconds": 600.0,
+  "sizeBytes": 55712804,
+  "sha256": "08a5827b38f746f62508368a80f028b2de2fdab0074827365982138ba5a7f5e8",
+  "format": "H264 1280x720 30fps AAC48k stereo",
+  "fullDecodePassed": true,
+  "frames": 18000,
+  "loudness": {
+    "integratedLUFS": -17.9,
+    "truePeakDBTP": -4.4
+  },
+  "sourceAudioUsed": false,
+  "sourceAudioRetained": false,
+  "voiceSeconds": 414.87,
+  "visualSourceSeconds": 594,
+  "creditSeconds": 6,
+  "sourceCount": 8
+}
