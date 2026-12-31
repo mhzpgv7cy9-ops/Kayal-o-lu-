@@ -1,0 +1,15 @@
+{
+  "id": "main-local-levelled-20261231",
+  "durationSeconds": 742.8,
+  "actualDuration": 742.8,
+  "frames": 22284,
+  "bytes": 18542129,
+  "sha256": "7fdb4b7767defd28e8192fa05f0b40df00f0548a19c3b278acb7225399adc3eb",
+  "fullDecodePassed": true,
+  "integratedLUFS": -18.8,
+  "truePeakDBTP": -2.1,
+  "videoBitstreamSHA256": "245a779b5cbe413fa28533aaeccdf0abc1e2ceea9b6f9e588445870f3a688dd7",
+  "videoUnchanged": true,
+  "sourceSHA256": "755d7171d57f32ca57e0644dbbbc3a84cfce6599ed753393519ef2f423a71c80",
+  "format": "1280x720 H264 30fps AAC 48k stereo 128k"
+}

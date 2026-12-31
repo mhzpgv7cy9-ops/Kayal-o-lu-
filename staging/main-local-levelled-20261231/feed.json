@@ -1,0 +1,405 @@
+{
+  "state": "FINAL_RESEARCH_VERIFIED",
+  "date": "2026-12-31",
+  "slot": "19:00",
+  "researchCutoff": "2026-12-31T17:06:00+03:00",
+  "headlines": [
+    {
+      "name": "01-open",
+      "display_title": "ANA HABER • MANİSA VE AKHİSAR",
+      "subtitle": "31 Aralık 2026 | 19.00",
+      "category": "YEREL GÜNDEM",
+      "rows": [
+        "Akhisar'ın iki genç futbolcusuna veda",
+        "Akhisar Devlet Hastanesi'nin 2026 verileri",
+        "Manisa'nın 2027 yatırım gündemi",
+        "Soma'da işçilerin ücret ve dönüş süreci"
+      ],
+      "stat": [
+        "19.00",
+        "ANA HABER",
+        "YEREL GÜNDEM"
+      ],
+      "photos": [],
+      "source": "Kayalıoğluspor TV • Haber merkezi",
+      "narration": "İyi akşamlar sayın izleyiciler. Münevver Şimşek'le Ana Haber'de sıra Manisa ve Akhisar gündeminde. Yılın son gününde spor camiamızı derinden yaralayan acı kaybı, Akhisar Devlet Hastanesi'nin yıllık hizmet tablosunu, yerel yönetimlerin açıklamalarını ve Soma'da işçilerin yeniden işe dönme sürecini ele alıyoruz. Akhisar'daki sabah depremi, Manisa'nın bu akşamki kamu hizmetleri, sosyal yaşam, eğitim ve kültür programları da gündemimizde."
+    },
+    {
+      "name": "01a-remembrance",
+      "display_title": "İKİ GENÇ FUTBOLCUYA VEDA",
+      "subtitle": "Akhisar'ın acı günü",
+      "category": "BAŞSAĞLIĞI",
+      "rows": [
+        "Muhammet Enes Akgün • 20 yaşında",
+        "Ramazan Akadar • 22 yaşında",
+        "Karabulutspor • Akhisar futbol camiası",
+        "Başımız sağ olsun"
+      ],
+      "stat": [
+        "31",
+        "ARALIK",
+        "2026"
+      ],
+      "photos": [],
+      "source": "Karabulutspor açıklaması • 31 Aralık",
+      "narration": "Akhisar futbol camiası bugün çok acı bir haberle sarsıldı. Karabulutspor'da oynayan iki genç sporcu, Muhammet Enes Akgün ve Ramazan Akadar, Denizli'nin Acıpayam ilçesindeki trafik kazasında hayatlarını kaybetti. Muhammet Enes, geçen sezon Kayalıoğluspor formasıyla mücadele etmişti. Sarı kırmızılı ailemiz, iki genç sporcunun kaybından dolayı derin üzüntü içinde. Muhammet Enes Akgün ve Ramazan Akadar'a Allah'tan rahmet; ailelerine, arkadaşlarına, Karabulutspor'a ve tüm spor camiasına başsağlığı diliyoruz. Karabulutspor'un duyurusu, kulübün iki futbolcusunu kaybettiğini doğruladı. Akhisar'da yılın son günü, sporun birleştirdiği aileler ve mahalleler için yas günü oldu."
+    },
+    {
+      "name": "01b-earthquake",
+      "display_title": "AKHİSAR'DA SABAH DEPREMİ",
+      "subtitle": "31 Aralık • AFAD verisi",
+      "category": "AKHİSAR • AFET",
+      "rows": [
+        "Sabah 08.20 • Akhisar",
+        "Büyüklük 3,6 ML",
+        "Derinlik 7 km",
+        "AFAD deprem kaydı"
+      ],
+      "stat": [
+        "3,6",
+        "ML",
+        "08.20 • Akhisar"
+      ],
+      "photos": [
+        "akhisarcenter"
+      ],
+      "source": "AFAD • 31 Aralık sabah kaydı",
+      "narration": "Akhisar yılın son gününe bir sarsıntıyla da başladı. Afet ve Acil Durum Yönetimi Başkanlığının kayıtlarına göre sabah sekizi yirmi geçe merkez üssü Akhisar olan üç tam onda altı büyüklüğünde deprem meydana geldi. Depremin derinliği yedi kilometre olarak açıklandı. Sarsıntı ilçe merkezi ve çevresinde hissedildi. Boğaziçi Üniversitesi Kandilli Rasathanesi'nin ilk ölçümü üç tam onda yedi büyüklüğündeydi. Farklı ölçüm ağlarının değerlendirmeleri arasında küçük değişiklikler olabiliyor. Bugün Akhisar'da kaydedilen deprem bilgilerini, Afet ve Acil Durum Yönetimi Başkanlığının duyurusuna dayanarak aktarıyoruz. Depreme ilişkin resmi veriler, Afet ve Acil Durum Yönetimi Başkanlığının güncel deprem listesinde yayımlanıyor."
+    },
+    {
+      "name": "02-hospital",
+      "display_title": "AKHİSAR DEVLET HASTANESİ 2026 TABLOSU",
+      "subtitle": "31 Aralık • Yıllık sağlık hizmetleri",
+      "category": "AKHİSAR • SAĞLIK",
+      "rows": [
+        "Poliklinik: 1.219.078 giriş",
+        "Acil servis: 395.048 başvuru",
+        "Yatarak tedavi: 23.545 hasta",
+        "Ameliyat: 27.399"
+      ],
+      "stat": [
+        "1.614.126",
+        "BAŞVURU",
+        "Poliklinik + acil servis"
+      ],
+      "photos": [],
+      "source": "Akhisar Mustafa Kirazoğlu Devlet Hastanesi • 31 Aralık açıklaması",
+      "narration": "Akhisar Mustafa Kirazoğlu Devlet Hastanesi, iki bin yirmi altı yılına ait hizmet verilerini kamuoyuyla paylaştı. Hem Akhisar'a hem çevre ilçelere sağlık hizmeti sunan kurumda bir milyon iki yüz on dokuz bin yetmiş sekiz poliklinik kaydı oluşturuldu. Acil servise üç yüz doksan beş bin kırk sekiz başvuru yapıldı. Bu iki kategorinin toplamı bir milyon altı yüz on dört bin yüz yirmi altı başvuruya ulaşıyor. Bu rakamlar farklı tarihlerde aynı kişinin yaptığı başvuruları da içerebilir; ayrı ayrı hasta sayısını göstermiyor. Hastanenin açıklamasında yirmi üç bin beş yüz kırk beş kişinin yatarak tedavi gördüğü, yıl boyunca yirmi yedi bin üç yüz doksan dokuz ameliyat yapıldığı belirtildi. Sağlık hizmetlerinin bir bölümü de doğrudan evlere ulaştırıldı. Evde sağlık kapsamında yedi bin yedi yüz kırk iki hizmet sunulduğu, palyatif bakım biriminde yüz beş hastanın yatarak tedavi gördüğü açıklandı. Kurumun yıllık verilerinde Toplum Ruh Sağlığı ve Rehabilitasyon Merkezindeki kayıtlı ve aktif takiplerin sayısı bin sekiz yüz yedi olarak yer aldı. Akhisar'daki sağlık altyapısı için bir diğer başlık ise yeni hastane binası. Hastanenin on altı Kasım tarihli resmi açıklamasında Kaymakam Mustafa Can ve Başhekim Hamza Bambal'ın devam eden inşaatı yerinde incelediği duyurulmuştu. Sağlık hizmetlerinin genişletilmesine yönelik yatırım da ilçenin gündemindeki başlıklardan biri."
+    },
+    {
+      "name": "02b-safety",
+      "display_title": "MANİSA'NIN YILBAŞI KAMU HİZMETLERİ",
+      "subtitle": "30 Aralık açıklaması • Bu gece için",
+      "category": "MANİSA • KAMU HİZMETİ",
+      "rows": [
+        "6.422 personel • 1.687 ekip",
+        "63 ambulans • 1.531 sağlık çalışanı",
+        "1.337 belediye çalışanı",
+        "Acil durumlarda 112"
+      ],
+      "stat": [
+        "6.422",
+        "PERSONEL",
+        "Yılbaşı görev planı"
+      ],
+      "photos": [
+        "manisacity",
+        "spilview"
+      ],
+      "source": "Manisa Valiliği açıklaması • 30 Aralık",
+      "narration": "Yeni yılın ilk saatlerine hazırlanırken, Manisa genelinde sağlık, güvenlik ve belediye hizmetlerinde görev planı açıklandı. Manisa Valiliği dün yaptığı bilgilendirmede yılbaşı için toplam altı bin dört yüz yirmi iki personel ve bin altı yüz seksen yedi ekip görevlendirildiğini duyurdu. Sağlık hizmetlerinin kesintisiz sürdürülmesi için altmış üç ambulans ve bin beş yüz otuz bir sağlık çalışanının görevli olacağı bildirildi. Belediyeler de bin üç yüz otuz yedi personelle hizmet vermek üzere hazırlandı. Ulaşım, enerji ve iletişim altyapısından sorumlu kurumlar da planlamada yer alıyor. Vali Vahdettin Özkan vatandaşlara trafik kurallarına uymaları çağrısında bulundu. Yılsonu alışverişlerinde gıda güvenliği ve tüketici hakları için denetimlerin de devam etmesi öngörülüyor. Bu gece acil bir sağlık ya da güvenlik durumunda yüz on iki acil çağrı merkezi aranabiliyor. Yola çıkacak vatandaşların ulaşım koşullarını göz önünde bulundurması ve trafik kurallarını gözetmesi özellikle önem taşıyor."
+    },
+    {
+      "name": "03-soma",
+      "display_title": "SOMA'DA İŞÇİLERİN BİRİKMİŞ ÜCRETLERİ",
+      "subtitle": "31 Aralık • Sendika açıklaması",
+      "category": "MANİSA • ÇALIŞMA HAYATI",
+      "rows": [
+        "Sendika: beklenen maaşlar hesaplara yatırıldı",
+        "4 Ocak Pazartesi sağlık muayeneleri planlandı",
+        "Ocak ayının ilk haftasında işe dönüş hedefi",
+        "Kıdem tazminatları için görüşmeler sürüyor"
+      ],
+      "stat": [
+        "4",
+        "OCAK",
+        "Sağlık muayeneleri"
+      ],
+      "photos": [],
+      "source": "TES-İŞ Soma Şubesi Başkanı Mustafa Girginler • 31 Aralık",
+      "narration": "Soma'da termik santral işçilerinin bir süredir bekledikleri maaşlarla ilgili bugün bir sendika açıklaması geldi. TES-İŞ Soma Şube Başkanı Mustafa Girginler, Ankara'da sürdürülen temasların ardından maaşların çalışanların hesaplarına yatırıldığını bildirdi. Bir sonraki aşama, işçilerin sağlık muayenelerinden geçmesi. Sendikanın verdiği bilgiye göre dört Ocak Pazartesi günü muayene süreci başlayacak; işlemlerin tamamlanmasıyla ocak ayının ilk haftasında işe dönüş hedefleniyor. Girginler ayrıca işbaşı yapıldıktan sonra üç veya dört gün içinde bir maaş tutarında ikramiye ödeneceğinin kendilerine bildirildiğini aktardı. Kıdem tazminatlarına ilişkin ayrı süreç ise ilgili bakanlıklar ve sendika yöneticileriyle devam ediyor. Soma'da çalışma hayatını yakından ilgilendiren bu gelişmede, bugünkü açıklamayla maaş ödemesinin yapıldığı belirtildi; sonraki işlemler açıklanan takvime göre yürütülecek."
+    },
+    {
+      "name": "04-dutlulu",
+      "display_title": "MANİSA'NIN 2027 YATIRIM GÜNDEMİ",
+      "subtitle": "31 Aralık • Büyükşehir Belediyesi açıklaması",
+      "category": "YEREL YÖNETİMLER",
+      "rows": [
+        "17 ilçede ulaşım ve sosyal yatırımlar",
+        "Mimar Sinan Bulvarı Köprülü Kavşağı",
+        "Gençlik merkezleri, spor alanları ve sosyal tesisler",
+        "24 Kasım bütçe toplantısı: Akhisar kavşak ihaleleri ocak planında"
+      ],
+      "stat": [
+        "17",
+        "İLÇE",
+        "2027 yatırım hedefleri"
+      ],
+      "photos": [
+        "municipality",
+        "spilview"
+      ],
+      "source": "Manisa Büyükşehir Belediyesi • 31 Aralık ve 24 Kasım",
+      "narration": "Manisa Büyükşehir Belediye Başkanı Besim Dutlulu, yılın son gününde yeni yıl için yatırım başlıklarını kamuoyuna duyurdu. Açıklamada ulaşım, gençlik merkezleri, spor alanları, sosyal tesisler ve kamu hizmet binaları öne çıktı. Başkan, merkezden kırsal mahallelere kadar on yedi ilçede yatırımları sürdürme hedefini dile getirdi. Bugünkü mesajda Mimar Sinan Bulvarı Köprülü Kavşağı'nın adı özellikle geçti. Akhisar açısından ise belediyenin yirmi dört Kasım'daki bütçe görüşmelerinde açıklanan iki proje önem taşıyor. Hüseyin Eryüksel ve Hilaliye köprülü kavşaklarına ilişkin ihalelerin iki bin yirmi yedi yılının ocak ayında yapılması planlanmıştı. Kırkağaç ve Gölmarmara için gençlik merkezleri, Kula ve Sarıgöl için otogar projeleri de önceki toplantıda açıklanan programda yer alıyordu. Bugünkü açıklamada bu yatırımlar yeni yıl hedefleri arasında yeniden vurgulandı. Projelerin uygulama ve tamamlanma takvimleri ihale ve yapım süreçleriyle belirlenecek. Kasım ayındaki yatırım programında Ahmetli'deki üst geçit, Turgutlu Irlamaz bölgesindeki ikinci etap peyzaj çalışmaları ve Laleli'de beş yüz elli kişilik sosyal tesis de yer almıştı. Bu başlıkların her biri farklı aşamalarda değerlendiriliyor. Bugün saat on beş sularında belediye başkanının kurum çalışanlarının yeni yılını kutladığı da duyuruldu. Belediye, Su ve Kanalizasyon İdaresi ve bağlı şirketlerdeki görevlileri ziyaret eden Dutlulu, yıl boyunca yapılan çalışmalar için emek verenlere teşekkür etti."
+    },
+    {
+      "name": "05-akhisar-park",
+      "display_title": "AKHİSAR'DA MAHALLE HİZMETLERİ",
+      "subtitle": "31 Aralık • Reşatbey Mahallesi",
+      "category": "AKHİSAR • KENT YAŞAMI",
+      "rows": [
+        "Taziye evi genişletme çalışmaları sürüyor",
+        "Akhisar Erzurumlular Derneği katkısı",
+        "Nene Hatun Parkı yenilendi",
+        "Belediye başkanı mahallede inceleme yaptı"
+      ],
+      "stat": [
+        "2",
+        "HİZMET",
+        "Mahalleye yönelik"
+      ],
+      "photos": [
+        "akhisarnew",
+        "akhisarcenter"
+      ],
+      "source": "Akhisar Belediyesi açıklaması • Akhisar Press, 31 Aralık 09.49",
+      "narration": "Akhisar'ın Reşatbey Mahallesi'nde iki belediye hizmeti gündemde. Belediye Başkanı Ekrem Kayserili, genişletme çalışması süren mahalle taziye evini ziyaret ederek yapılan çalışmaları yerinde inceledi. Projede Akhisar Erzurumlular Derneği de katkı sağlıyor. Başkanın daha sonra uğradığı Nene Hatun Parkı'nda ise yenileme çalışmaları tamamlandı. Park ziyaretinde mahalle sakinleriyle görüşen Kayserili, yerel ihtiyaçları değerlendirdi. Belediye açıklamasında mahallelerde dayanışma ve iş birliği temelinde hizmetlerin sürdürülmesi vurgulandı. Taziye evinin genişletilmesi hâlen devam eden bir çalışma; parkın yenilenmesi ise tamamlanmış olarak duyuruldu."
+    },
+    {
+      "name": "05b-maski",
+      "display_title": "ÜÇPINAR'DA KANALİZASYON HATLARI",
+      "subtitle": "31 Aralık • Yunusemre",
+      "category": "MANİSA • ALTYAPI",
+      "rows": [
+        "4 ayrı noktada altyapı çalışması",
+        "Nişli Sokak'a yeni kanalizasyon hattı",
+        "Eski hatların bir bölümü yenilendi",
+        "Mahalle muhtarı çalışmaları değerlendirdi"
+      ],
+      "stat": [
+        "4",
+        "NOKTA",
+        "Yunusemre Üçpınar"
+      ],
+      "photos": [
+        "manisacity"
+      ],
+      "source": "MASKİ ve Büyükşehir açıklaması • İHA 31 Aralık",
+      "narration": "Manisa Su ve Kanalizasyon İdaresinin Yunusemre ilçesine bağlı Üçpınar Mahallesi'nde yürüttüğü çalışmalar da bugün açıklandı. Mahallede dört ayrı noktada altyapıya müdahale edildi. Nişli Sokak'ta daha önce bulunmayan kanalizasyon hattı oluşturuldu. Tıkanma ve koku şikayetlerinin yoğunlaştığı bazı mevcut bağlantılarda yenileme yapıldı. Mahalle Muhtarı Levent Ay, daha önce içme suyu hattının da döşendiğini, yeni hattın bölgedeki ihtiyacı karşıladığını anlattı. Çalışmaların gerçekleştirildiği noktalarda eski bağlantıların yenilenmesiyle ilgili mahalle sakinleri de deneyimlerini paylaştı. Su ve Kanalizasyon İdaresinin teknik hizmetler birimi, ihtiyaçların tespiti doğrultusunda benzer çalışmaların süreceğini belirtti."
+    },
+    {
+      "name": "06-denetim",
+      "display_title": "ŞEHZADELER'DE YILIN SON GÜNÜ DENETİM",
+      "subtitle": "31 Aralık • Tüketici ve gıda denetimleri",
+      "category": "MANİSA • KAMU HİZMETLERİ",
+      "rows": [
+        "Market, restoran ve kuruyemişçiler denetlendi",
+        "Fiyat etiketi ve raf-kasa fiyat uyumu",
+        "Son tüketim tarihi, hijyen ve ruhsat",
+        "Belediye: denetimler sürecek"
+      ],
+      "stat": [
+        "31",
+        "ARALIK",
+        "Yıl sonu denetimleri"
+      ],
+      "photos": [
+        "manisacity"
+      ],
+      "source": "Şehzadeler Belediyesi açıklaması • İHA 12.51",
+      "narration": "Şehzadeler Belediyesi zabıta ekipleri de yılın son alışveriş gününde denetimlerini sürdürdü. İlçe genelinde marketler, restoranlar, hediyelik eşya ve kuruyemiş satan işletmeler kontrol edildi. Denetimlerde ürünlerin son tüketim tarihleri, fiyat etiketi bulunup bulunmadığı, raf ile kasadaki fiyatların uyumu, işletmelerin hijyen şartları ve ruhsatları incelendi. Ekipler iş yeri sahiplerine ilgili yükümlülükleri hatırlattı. Şehzadeler Belediye Başkanı Hakan Şimşek, vatandaşların alışveriş sırasında güvenilir ürünlere ve uygun hijyen koşullarına erişebilmesi için denetimlerin devam edeceğini açıkladı."
+    },
+    {
+      "name": "07-access",
+      "display_title": "MANİSA'DA ÜCRETSİZ ERİŞİLEBİLİR ULAŞIM",
+      "subtitle": "30 Aralık resmi duyuru • 31 Aralık yerel haber",
+      "category": "MANİSA • SOSYAL HİZMETLER",
+      "rows": [
+        "2 özel donanımlı engelli nakil aracı",
+        "Randevuyla evden alım, il merkezine ulaşım",
+        "Hastane, SGK ve nüfus müdürlüğü gibi kurumlar",
+        "Belediyenin internet sitesi üzerinden randevu"
+      ],
+      "stat": [
+        "2",
+        "NAKİL ARACI",
+        "Ücretsiz ulaşım"
+      ],
+      "photos": [
+        "municipality"
+      ],
+      "source": "Manisa Büyükşehir Belediyesi • 30 Aralık 16.28 / 31 Aralık İHA",
+      "narration": "Manisa Büyükşehir Belediyesi'nin engelli vatandaşlara sunduğu ücretsiz ulaşım desteği de bugün yerel haberlerde yeniden gündeme geldi. Belediyenin dün yaptığı resmi duyuruda, Sağlık ve Sosyal Hizmetler Dairesi bünyesinde iki engelli nakil aracının hizmet verdiği açıklandı. Randevuyla çalışan sistemde vatandaşların evlerinden alınarak il merkezindeki hastanelere ve Sosyal Güvenlik Kurumu ile nüfus müdürlüğü gibi kamu kurumlarına götürülmesi, işlemlerinin ardından yeniden evlerine bırakılması öngörülüyor. Araçlar erişim ihtiyacı olan vatandaşların kullanımına uygun şekilde düzenlenmiş. Hizmete ihtiyaç duyanlar belediyenin internet sitesi üzerinden randevu oluşturabiliyor. Bu uygulama, özellikle kamu kurumlarına ulaşımda güçlük yaşayan vatandaşlar için belediyenin sosyal hizmet başlıklarından biri. Bu taşıma hizmetinin niteliği, standart toplu taşıma uygulamasından farklı. Erişime ihtiyaç duyan vatandaşın yerinden alınması, randevuya ulaştırılması ve dönüşünün planlanması esasına dayanıyor. Belediye, bu hizmetten yararlanmak isteyen vatandaşların randevu oluşturması gerektiğini belirtiyor."
+    },
+    {
+      "name": "07a-education",
+      "display_title": "MANİSA'DA İLÇELER ARASI EĞİTİM TOPLANTISI",
+      "subtitle": "31 Aralık • Akhisar İlçe Milli Eğitim Müdürü de katıldı",
+      "category": "MANİSA • EĞİTİM",
+      "rows": [
+        "İl Milli Eğitim Müdürü Mehmet Uğurelli başkanlık etti",
+        "Akhisar İlçe Milli Eğitim Müdürü Mükremin Karasu katıldı",
+        "Okul güvenliği ve ortak sınav süreçleri ele alındı",
+        "Manisa Öğretmenevi • İlçeler arası koordinasyon"
+      ],
+      "stat": [
+        "17",
+        "İLÇE",
+        "Eğitim koordinasyonu"
+      ],
+      "photos": [],
+      "source": "İlçe Milli Eğitim müdürleri toplantısı • Akhisar Press 11.21",
+      "narration": "Eğitim gündeminden de bir haber var. Manisa İl Milli Eğitim Müdürü Mehmet Uğurelli'nin başkanlığında ilçe milli eğitim müdürlerinin katıldığı bir koordinasyon ve değerlendirme toplantısı yapıldı. Manisa Öğretmenevi'nde gerçekleştirilen toplantıda Akhisar İlçe Milli Eğitim Müdürü Mükremin Karasu da yer aldı. Görüşmede il genelindeki eğitim öğretim faaliyetlerinin yanı sıra okullarda güvenlik ve ortak sınavların uygulanmasına ilişkin süreçler değerlendirildi. İlçelerin kendi çalışmalarına ilişkin mevcut durum ve koordinasyon başlıkları da ele alındı. Toplantı, iki bin yirmi altı yılının son gününde yerel basının eğitim gündemine yansıdı."
+    },
+    {
+      "name": "07b-salihli",
+      "display_title": "SALİHLİ'DE BAĞIMLILIKLA MÜCADELE",
+      "subtitle": "31 Aralık • İlçe koordinasyon toplantısı",
+      "category": "MANİSA • TOPLUM SAĞLIĞI",
+      "rows": [
+        "Kaymakam Ali Güldoğan başkanlık etti",
+        "Gençler için önleme ve bilinçlendirme",
+        "Risk gruplarına yönelik rehberlik",
+        "Kurumlar arası koordinasyon"
+      ],
+      "stat": [
+        "2026",
+        "YIL SONU",
+        "İlçe koordinasyonu"
+      ],
+      "photos": [],
+      "source": "Salihli Kaymakamlığı toplantı haberi • İHA 31 Aralık",
+      "narration": "Salihli'de yılın son bağımlılıkla mücadele koordinasyon toplantısı düzenlendi. Kaymakam Ali Güldoğan'ın başkanlık ettiği toplantıda, gençlerin madde ve davranışsal bağımlılıklardan korunmasına yönelik çalışmalar ele alındı. İlçedeki ilgili kamu kurumlarının temsilcileri, sahadaki ihtiyaçları, eğitim ve farkındalık çalışmalarını ve risk altındaki gruplara sunulacak rehberlik hizmetlerini değerlendirdi. Toplantıda yeni dönemde planlanan saha faaliyetleri de görüşüldü. Kaymakam Güldoğan, mücadelenin yalnızca bir kurumun değil toplumun bütün kesimlerinin ortak sorumluluğu olduğuna dikkat çekti. Valilik tarafından hazırlanan bağımlılığı önleme rehberi de toplantıda değerlendirildi. Böylece yeni yılın hazırlıkları kapsamında Salihli'nin eğitim ve sosyal hizmet birimlerinin ortak çalışma başlıkları değerlendirildi."
+    },
+    {
+      "name": "08-nature",
+      "display_title": "SPİL'İN YILKI ATLARI KARAÇAY'DA",
+      "subtitle": "31 Aralık sabahı • Yunusemre",
+      "category": "MANİSA • DOĞA",
+      "rows": [
+        "Güzelyurt Mahallesi • Karaçay Yürüyüş Alanı",
+        "Spil Dağı'ndan kent merkezine inen yılkı atları",
+        "Sabah sisinde yürüyüş yapanların ilgisini çekti",
+        "Doğal yaşama saygı"
+      ],
+      "stat": [
+        "SPİL",
+        "YILKI ATLARI",
+        "Doğa gündemi"
+      ],
+      "photos": [
+        "spilhorse",
+        "spilview"
+      ],
+      "source": "İHA • 31 Aralık 11.48",
+      "narration": "Manisa'nın doğa gündeminde yılın son sabahı ilgi çekici bir karşılaşma yaşandı. Yunusemre ilçesinin Güzelyurt Mahallesi'nde, Karaçay Yürüyüş Alanı'nda yürüyen vatandaşlar sisler içinde yılkı atlarını gördü. Spil Dağı'nın eteklerinden zaman zaman şehir merkezine kadar inen atlar, Manisa'nın doğayla kurduğu bağın simgelerinden biri olarak biliniyor. Sabah yürüyüşü sırasında atları fark eden çevre sakinleri, bu manzarayı ilgiyle izlediklerini anlattı. Spil'in doğal dokusu ve bu atların kentle yan yana yaşamı, Manisa'nın doğa gündeminde önemli bir yer tutuyor. Kent yaşamının hemen yanı başındaki bu doğal güzellik, bölgede yaşayan bütün canlıların yaşam alanlarına saygı göstermenin önemini de hatırlatıyor."
+    },
+    {
+      "name": "08b-culture",
+      "display_title": "YILIN SON AKŞAMI KÜLTÜR BULUŞMALARI",
+      "subtitle": "31 Aralık • Önceden duyurulan program",
+      "category": "AKHİSAR VE MANİSA • KÜLTÜR",
+      "rows": [
+        "Akhisar • Bülent Ciğeroğlu Kültür Salonu",
+        "Manisa • Ferdi Zeyrek Millet Çarşısı",
+        "20.00 • Duyurulan başlangıç",
+        "Akhisar • El Emeği Yeni Yıl Pazarı 23.00'e dek"
+      ],
+      "stat": [
+        "20.00",
+        "PROGRAM",
+        "Akhisar ve Manisa"
+      ],
+      "photos": [
+        "akhisarcenter",
+        "manisacity"
+      ],
+      "source": "Organizatör duyuruları • 27 ve 29 Aralık; belediye kültür takvimi",
+      "narration": "Yılın son akşamının kültür ve toplumsal etkinlik takviminde Akhisar ile Manisa'da iki anma programı yer alıyor. Anadolu Gençlik Derneği ve Millî Gençlik Vakfı tarafından düzenleneceği önceden açıklanan Mekke'nin Fethi ve Kudüs Gecesi, Akhisar'da Bülent Ciğeroğlu Kültür Salonu'nda yapılacak. Programın başlangıcı saat yirmi olarak duyuruldu. Bir diğer benzer program ise Manisa'da Ferdi Zeyrek Millet Çarşısı'nda aynı saatte planlandı. Düzenleyicilerin açıklamalarında konuşmalar ve çeşitli sahne etkinlikleri yer alıyor. Akhisar Belediyesi'nin aralık kültür takviminde ise belediye hizmet binası önündeki El Emeği Yeni Yıl Pazarı'nın son günü bugün. Önceden ilan edilen takvime göre pazar saat yirmi üçe kadar açık. Keçe ve iğne oyası sergisinin de bugün saat on sekizde sona ermesi öngörülmüştü. Bu etkinlikler Akhisar'ın yıl sonu kültür takviminde sanat ve el emeği üretimini bir araya getiren başlıklar arasında yer alıyor."
+    },
+    {
+      "name": "99-close",
+      "display_title": "MANİSA VE AKHİSAR • 31 ARALIK",
+      "subtitle": "19.00 Ana Haber • Yerel bölüm sonu",
+      "category": "ANA HABER",
+      "rows": [
+        "Yerel haberler",
+        "Akhisar ve Manisa gündemi"
+      ],
+      "stat": [
+        "19.00",
+        "ANA HABER",
+        "Kayalıoğluspor TV"
+      ],
+      "photos": [],
+      "source": "Kayalıoğluspor TV • Haber merkezi",
+      "narration": "Manisa ve Akhisar'dan bu akşamlık yerel haberlerimiz bu kadar. Kaybettiğimiz iki genç futbolcumuzu bir kez daha saygıyla anıyoruz. Ana Haber, günün diğer gelişmeleriyle devam ediyor."
+    }
+  ],
+  "photos": {
+    "municipality": {
+      "file": "manisa-municipality.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Manisabb.jpg/1280px-Manisabb.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Manisabb.jpg",
+      "label": "MANİSA BÜYÜKŞEHİR BELEDİYESİ • 15 KASIM 2024",
+      "credit": "Horrificdetective • CC BY 4.0",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "Belediye binası arşivi."
+    },
+    "akhisarnew": {
+      "file": "akhisar-6176.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/4/40/Akhisar_General_view_6176.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Akhisar_General_view_6176.jpg",
+      "label": "AKHİSAR • 20 MART 2007",
+      "credit": "Dosseman • CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "İlçe arşivi; bugünkü belediye incelemesinin fotoğrafı değildir."
+    },
+    "akhisarcenter": {
+      "file": "akhisar-center.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/1/10/Akhisar_merkez_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Akhisar_merkez_1.jpg",
+      "label": "AKHİSAR İLÇE MERKEZİ • 2007",
+      "credit": "Citrat • CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "note": "2007'de yüklenen ilçe arşivi."
+    },
+    "manisacity": {
+      "file": "manisa-city.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Manisa_-_cityscape_6128.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Manisa_-_cityscape_6128.jpg",
+      "label": "MANİSA • 20 MART 2007",
+      "credit": "Dosseman • CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Kent arşivi; bugünkü denetim görüntüsü değildir."
+    },
+    "spilhorse": {
+      "file": "spil-horse.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Spil_yaban_atlar%C4%B1_longuner_-_panoramio.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Spil_yaban_atlar%C4%B1_longuner_-_panoramio.jpg",
+      "label": "SPİL YABAN ATLARI • 22 NİSAN 2008",
+      "credit": "longuner • CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "note": "Spil Dağı arşivi; 31 Aralık sabahındaki görüntü değildir."
+    },
+    "spilview": {
+      "file": "spil-manisa.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Spil_National_Park_and_Manisa.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Spil_National_Park_and_Manisa.jpg",
+      "label": "SPİL DAĞI'NDAN MANİSA • 24 TEMMUZ 2019",
+      "credit": "Egemenakgul • CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Spil Milli Parkı ve Manisa kent görünümü arşivi."
+    }
+  }
+}
