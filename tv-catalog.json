@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T15:34:01Z",
+  "updatedAt": "2026-12-31T15:37:03Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2332,7 +2332,7 @@
       "bytes": 85077532,
       "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c8d7412af66390858527dc2ad932e35470c8591f/staging/culture-rugs-20261231/programme.mp4",
       "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c8d7412af66390858527dc2ad932e35470c8591f/staging/culture-rugs-20261231/rights.json",
-      "license": "CC0",
+      "license": "CC0-1.0",
       "creator": "The Metropolitan Museum of Art / Kayalıoğluspor TV",
       "notes": "27 özgün Met CC0 halı fotoğrafı; Gördes ve Kula dahil; özgün Türkçe anlatım, 720p30; bağımsız SHA ve tam A/V decode doğrulandı.",
       "publishedAt": "2026-12-31T13:15:42Z"
