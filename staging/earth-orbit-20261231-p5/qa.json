@@ -1,0 +1,20 @@
+{
+  "title": "Yeryüzü Yörüngeden | Geceden gündüze",
+  "part": 5,
+  "file": "yeryuzu-yorungeden-p5.mp4",
+  "durationSeconds": 540.0,
+  "sizeBytes": 45187103,
+  "sha256": "df8af56a4ae9b5d1a557cdf53312014206f078b6751fd0bd9cc9b9beb1a765f0",
+  "format": "H264 1280x720 30fps AAC48k stereo",
+  "fullDecodePassed": true,
+  "frames": 16200,
+  "loudness": {
+    "integratedLUFS": -17.9,
+    "truePeakDBTP": -2.5
+  },
+  "sourceAudioUsed": false,
+  "sourceAudioStreams": 0,
+  "voiceSeconds": 385.11,
+  "visualSourceSeconds": 540,
+  "sourceCount": 2
+}
