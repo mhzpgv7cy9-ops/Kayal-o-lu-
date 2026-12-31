@@ -1,0 +1,18 @@
+{
+  "id": "ara-local-turkiye-20261231",
+  "title": "16.00 Ara Haber | Manisa ve Türkiye, Münevver Şimşek",
+  "researchCutoff": "2026-12-31T13:57:00+03:00",
+  "actualDuration": 701.466667,
+  "durationSeconds": 701.467,
+  "frames": 21044,
+  "bytes": 17534856,
+  "sha256": "05364c27a7f5d9849e0086212bde82e53905507fa03cfe5196c5e56037a08a8a",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo 128k",
+  "levels": {
+    "mean_volume": -20.4,
+    "max_volume": -2.1
+  },
+  "voiceParagraphs": 14,
+  "photoCount": 9
+}

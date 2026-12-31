@@ -1,0 +1,110 @@
+[
+  {
+    "key": "port1",
+    "sha256": "45d8647df281eb2ac3a5fb524201395f11f85181fc82dc3c930f1399b97106e3",
+    "file": "port-izmir-1.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Port_of_%C4%B0zmir%2C_2013_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Port_of_İzmir,_2013_01.jpg",
+    "label": "İZMİR LİMANI • 27 EYLÜL 2013",
+    "credit": "SusaTom • CC0",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Liman arşivi; bugünkü dış ticaret verisinin çekimi değil.",
+    "changes": "Unmodified photographic content, displayed proportionally within video with visible attribution and distinct archive date; no event recording implied."
+  },
+  {
+    "key": "port2",
+    "sha256": "c358c92350d0368dce0c1c92ae12e2dba657c28d9e23bac4861262e6d0259654",
+    "file": "port-izmir-2.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/9/92/Port_of_%C4%B0zmir%2C_2013_03.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Port_of_İzmir,_2013_03.jpg",
+    "label": "İZMİR LİMANI • 27 EYLÜL 2013",
+    "credit": "SusaTom • CC0",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "İzmir yük limanı arşiv görüntüsü.",
+    "changes": "Unmodified photographic content, displayed proportionally within video with visible attribution and distinct archive date; no event recording implied."
+  },
+  {
+    "key": "aed",
+    "sha256": "74868a28b03a273c3b5fdbe0253087d297bfa11a24a868e53f8aa61c463b145d",
+    "file": "aed.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/4/43/Saver_One_AED.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Saver_One_AED.jpg",
+    "label": "OTOMATİK DIŞ DEFİBRİLATÖR • 25 ŞUBAT 2015",
+    "credit": "Anatoliy Smaga • CC BY-SA 4.0",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Cihaz örneği; yeni düzenleme belirli bir markayı zorunlu kılmıyor.",
+    "changes": "Unmodified photographic content, displayed proportionally within video with visible attribution and distinct archive date; no event recording implied."
+  },
+  {
+    "key": "factory",
+    "sha256": "7664e3bc886d4b588872dabaaf4afb1c74b268a8f63f0fae17d140b357bed7a1",
+    "file": "manisa-factory.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Vestel_City_Manisa.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Vestel_City_Manisa.jpg",
+    "label": "MANİSA SANAYİSİ • 8 NİSAN 2015",
+    "credit": "Teun1988 • CC BY-SA 4.0",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Vestel üretim alanı arşivi; işletmenin yeni yönetmeliğe uyumuna dair tespit değildir.",
+    "changes": "Unmodified photographic content, displayed proportionally within video with visible attribution and distinct archive date; no event recording implied."
+  },
+  {
+    "key": "municipality",
+    "sha256": "14cc4723dc31e0e3e261b366566a15f618e7ae5273885e237420275451252415",
+    "file": "manisa-municipality.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Manisabb.jpg/1280px-Manisabb.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Manisabb.jpg",
+    "label": "MANİSA BÜYÜKŞEHİR BELEDİYESİ • 15 KASIM 2024",
+    "credit": "Horrificdetective • CC BY 4.0",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "Belediye binası arşivi.",
+    "changes": "Unmodified photographic content, displayed proportionally within video with visible attribution and distinct archive date; no event recording implied."
+  },
+  {
+    "key": "akhisar",
+    "sha256": "27cdbd15fc9661ae3736f6076011edc4fc99581105e4c736be83ac1ef77b0507",
+    "file": "akhisar-street.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Akhisar_General_view_6174.jpg/960px-Akhisar_General_view_6174.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Akhisar_General_view_6174.jpg",
+    "label": "AKHİSAR SOKAKLARI • 20 MART 2007",
+    "credit": "Dosseman • CC BY-SA 4.0",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "İlçenin arşiv görünümü; bugünkü pazar veya olay görüntüsü değildir.",
+    "changes": "Unmodified photographic content, displayed proportionally within video with visible attribution and distinct archive date; no event recording implied."
+  },
+  {
+    "key": "olive",
+    "sha256": "e6d001976ade53e14a652da7924b31e8244dd351733d51a503682b1a6a8ef2c3",
+    "file": "olive-grove.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Pelitk%C3%B6yde_bir_zeytinlik%2C_T%C3%BCrkiye.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Pelitköyde_bir_zeytinlik,_Türkiye.jpg",
+    "label": "PELİTKÖY, BALIKESİR • ZEYTİNLİK • 2010 ARŞİVİ",
+    "credit": "Ollios • CC BY 3.0",
+    "license": "https://creativecommons.org/licenses/by/3.0/",
+    "note": "Ege zeytin tarımı arşivi; yeni kredi/destek başvurusu veya Kayalıoğlu çekimi değildir.",
+    "changes": "Unmodified photographic content, displayed proportionally within video with visible attribution and distinct archive date; no event recording implied."
+  },
+  {
+    "key": "tbmm",
+    "sha256": "49664e925eec51d2c84f0945cfffdbdbc44b8691666a9edd61854ed867d1b1f4",
+    "file": "tbmm.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/TBMM_meclis_binas%C4%B1_1.jpg/1280px-TBMM_meclis_binas%C4%B1_1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:TBMM_meclis_binası_1.jpg",
+    "label": "TÜRKİYE BÜYÜK MİLLET MECLİSİ • 2023",
+    "credit": "Modern primat • CC BY-SA 4.0",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Meclis binası arşiv görüntüsü; kanunun kabul edildiği oturum görüntüsü değil.",
+    "changes": "Unmodified photographic content, displayed proportionally within video with visible attribution and distinct archive date; no event recording implied."
+  },
+  {
+    "key": "saygun",
+    "sha256": "ba4d4e94a4bba29d29015ad8393dc46362ae8a3ec1526d0956e7e419bdc476b9",
+    "file": "saygun-arts-center.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Ahmet_Adnan_Saygun_Art_Center_in_Izmir.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ahmet_Adnan_Saygun_Art_Center_in_Izmir.jpg",
+    "label": "AHMED ADNAN SAYGUN SANAT MERKEZİ • 19 OCAK 2008",
+    "credit": "Ender Yıldırım (Enderender)",
+    "license": "PD, author release",
+    "note": "Sanat merkezi arşiv fotoğrafı; bugünkü çocuk atölyesi görüntüsü değildir.",
+    "changes": "Unmodified photographic content, displayed proportionally within video with visible attribution and distinct archive date; no event recording implied."
+  }
+]
