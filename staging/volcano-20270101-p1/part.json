@@ -1,0 +1,256 @@
+{
+  "title": "Yerkürenin Ateşi | Kīlauea: oluşum ve gözlem",
+  "part": 1,
+  "duration": 360,
+  "output": "yer-kurenin-atesi-p1.mp4",
+  "clips": [
+    [
+      "v15",
+      3,
+      50
+    ],
+    [
+      "v17",
+      1,
+      70
+    ],
+    [
+      "v01",
+      1,
+      85
+    ],
+    [
+      "v04",
+      2,
+      90
+    ],
+    [
+      "v05",
+      5,
+      65
+    ]
+  ],
+  "facts": [
+    "https://www.usgs.gov/volcanoes/kilauea",
+    "https://www.usgs.gov/volcanoes/kilauea/science/geology-and-history-kilauea",
+    "https://www.usgs.gov/geology-and-ecology-of-national-parks/geology-hawaii-volcanoes-national-park",
+    "https://www.usgs.gov/observatories/hvo/science/monitoring",
+    "https://www.nps.gov/havo/learn/nature/kilauea.htm",
+    "https://www.nps.gov/locations/hawaii/pronunciation-of-place-names.htm"
+  ],
+  "assets": [
+    {
+      "id": "v15",
+      "file": "v15.mp4",
+      "url": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/video/multimediaFile-1803.mp4",
+      "date": "2017-11-15",
+      "declaredSeconds": 58,
+      "label": "Kraterin 2017 havadan görünümü, kaynak 2x hızda",
+      "page": "https://www.usgs.gov/media/videos/helicopter-overflight-kilauea-crater",
+      "license": "Public Domain (USGS source page)",
+      "credit": "USGS Hawaiian Volcano Observatory",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 960,
+            "height": 540,
+            "avg_frame_rate": "30000/1001",
+            "duration": "57.824433",
+            "nb_frames": "1733"
+          }
+        ],
+        "format": {
+          "duration": "57.824433",
+          "size": "31624456"
+        }
+      },
+      "videoOnly": true,
+      "start": 3,
+      "seconds": 50,
+      "sizeBytes": 31624456,
+      "sourceDuration": 57.824433,
+      "speedLabel": "HIZLANDIRILMIŞ ARŞİV"
+    },
+    {
+      "id": "v17",
+      "file": "v17.mp4",
+      "url": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/video/GH010061_1%20%281%29.mp4",
+      "date": "2021-01-12",
+      "declaredSeconds": 73,
+      "label": "2021 Ocak kraterde lav gölü ve aktif yarık",
+      "page": "https://www.usgs.gov/media/videos/kilauea-summit-eruption-overflight-jan-12-2021",
+      "license": "Public Domain (USGS source page)",
+      "credit": "USGS Hawaiian Volcano Observatory",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "avg_frame_rate": "30000/1001",
+            "duration": "72.639233",
+            "nb_frames": "2177"
+          }
+        ],
+        "format": {
+          "duration": "72.639233",
+          "size": "73484646"
+        }
+      },
+      "videoOnly": true,
+      "start": 1,
+      "seconds": 70,
+      "sizeBytes": 73484646,
+      "sourceDuration": 72.639233,
+      "speedLabel": "GERÇEK ARŞİV KAYDI"
+    },
+    {
+      "id": "v01",
+      "file": "v01.mp4",
+      "url": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/multimediaFile-3817.mp4",
+      "date": "2023-03-10",
+      "declaredSeconds": 88,
+      "label": "Püskürmenin durduğu krater, gaz çıkışları",
+      "page": "https://www.usgs.gov/media/videos/march-10-2023-kilauea-overflight-video-halemaumau",
+      "license": "Public Domain (USGS source page)",
+      "credit": "USGS Hawaiian Volcano Observatory",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "avg_frame_rate": "30000/1001",
+            "duration": "88.121367",
+            "nb_frames": "2641"
+          }
+        ],
+        "format": {
+          "duration": "88.121367",
+          "size": "91283612"
+        }
+      },
+      "videoOnly": true,
+      "start": 1,
+      "seconds": 85,
+      "sizeBytes": 91283612,
+      "sourceDuration": 88.121367,
+      "speedLabel": "GERÇEK ARŞİV KAYDI"
+    },
+    {
+      "id": "v04",
+      "file": "v04.mp4",
+      "url": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/TLC_0450%20%281%29.mp4",
+      "date": "2023-06-07–09",
+      "declaredSeconds": 95,
+      "label": "İlk üç günün hızlandırılmış kamera görüntüsü",
+      "page": "https://www.usgs.gov/media/videos/timelapse-halemaumau-eruption-kilauea-volcano-june-7-9-2023",
+      "license": "Public Domain (USGS source page)",
+      "credit": "USGS Hawaiian Volcano Observatory",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "avg_frame_rate": "30/1",
+            "duration": "94.500000",
+            "nb_frames": "2835"
+          }
+        ],
+        "format": {
+          "duration": "94.500000",
+          "size": "104484081"
+        }
+      },
+      "videoOnly": true,
+      "start": 2,
+      "seconds": 90,
+      "sizeBytes": 104484081,
+      "sourceDuration": 94.5,
+      "speedLabel": "HIZLANDIRILMIŞ ARŞİV"
+    },
+    {
+      "id": "v05",
+      "file": "v05.mp4",
+      "url": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/multimediaFile-3918.mp4",
+      "date": "2023-06-16",
+      "declaredSeconds": 91,
+      "label": "Güneybatı krater duvarındaki aktif kaynak ve lav akışı",
+      "page": "https://www.usgs.gov/media/videos/june-16-2023-video-kilauea-summit-overflight",
+      "license": "Public Domain (USGS source page)",
+      "credit": "USGS Hawaiian Volcano Observatory",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "avg_frame_rate": "30000/1001",
+            "duration": "91.091000",
+            "nb_frames": "2730"
+          }
+        ],
+        "format": {
+          "duration": "91.091000",
+          "size": "95039278"
+        }
+      },
+      "videoOnly": true,
+      "start": 5,
+      "seconds": 65,
+      "sizeBytes": 95039278,
+      "sourceDuration": 91.091,
+      "speedLabel": "GERÇEK ARŞİV KAYDI"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "p1s1",
+      "title": "Yerkürenin ateşi",
+      "narration": "Hawaii adalarının büyük adasında yer alan Kilauea, yerkürenin içindeki süreçleri incelemek için dünyadaki önemli doğal gözlem alanlarından biridir. Bu belgeselimizde Amerikan Jeoloji Araştırmaları Kurumu’nun, Hawaii Volkan Gözlemevi tarafından kaydedilmiş gerçek arşiv görüntülerine eşlik edeceğiz. Ekrandaki tarihler farklı yılları gösteriyor; bunlar bugüne ait canlı bir püskürme bildirimi değildir. İlk görüntülerde, iki bin on yedi yılında havadan kaydedilen zirve kraterini izliyoruz. Volkanın geniş ve yumuşak eğimli yapısı, ona kalkan volkan denilmesinin nedenlerinden biridir. Uzun zaman boyunca yüzeye ulaşan bazalt bileşimli lavların üst üste birikmesi, Hawaii adalarının büyük volkanik yapılarını biçimlendirmiştir."
+    },
+    {
+      "name": "p1s2",
+      "title": "Magma ve lav",
+      "narration": "Yeryüzünün altında bulunan, erimiş kayaçların ve çeşitli gazların oluşturduğu karışıma magma denir. Bu malzeme yüzeye ulaştığında lav adını alır. Magmanın içeriği, sıcaklığı ve taşıdığı gazlar, püskürmelerin nasıl gerçekleşeceğini etkileyen unsurlardır. Kilauea’da bazalt bileşimli lavlar yaygındır. Ekrandaki Ocak iki bin yirmi bir kaydı, zirvedeki Halemaumau kraterinde bir lav gölünün ve etkin bir yarığın havadan görünümünü yansıtıyor. Sıcak lavın bir bölümü açıkta akarken, daha önce soğuyarak katılaşan lav krater yüzeyinde koyu renkli kabuklar oluşturuyor. Bu görüntü, bir volkanın yüzeyinin ne kadar kısa süre içinde değişebileceğini ve kayacın nasıl oluştuğunu gözlemleme fırsatı sunuyor."
+    },
+    {
+      "name": "p1s3",
+      "title": "Sessizlik her şeyin bittiği anlamına gelmez",
+      "narration": "Yanardağlar her zaman yüzeyde gözle görülür lav üretmez. On Mart iki bin yirmi üç tarihinde yapılan helikopter gözleminde Kilauea zirvesindeki püskürme durmuştu. Krater tabanında etkin gaz çıkışları bulunmasına rağmen, yüzeyde açıkta akan lav gözlenmemişti. Böyle bir görüntü, lav akışının kesilmesinin gözlem çalışmalarını gereksiz kılmadığını hatırlatır. Yeraltındaki magma hareketleri kamerada doğrudan görülemez. Bilim insanları bu nedenle sismik ölçümler, yer yüzeyindeki şekil değişimleri ve volkanik gazlar gibi başka verileri de takip eder. Birden fazla ölçüm türünün bir araya gelmesi, yer altında neler yaşandığını değerlendirebilmek için önemlidir. Yalnızca bir krater fotoğrafından kesin bir sonraki püskürme zamanı çıkarılamaz."
+    },
+    {
+      "name": "p1s4",
+      "title": "Yeniden başlayan etkinlik",
+      "narration": "Bir volkanın etkinliği zaman içinde artabilir veya azalabilir. Mart ayındaki sakin görünümün ardından aynı yılın haziran ayında zirve kraterinde yeniden püskürme başladı. Yedi, sekiz ve dokuz Haziran iki bin yirmi üç günlerinde alınan ardışık kamera görüntüleri, bu olayın ilk günlerini zaman içinde hızlandırılmış olarak gösteriyor. İlk aşamada geniş alanlarda lav etkinliği görülmüş, püskürme daha kararlı bir hale geldikçe açıkta etkin olan lav alanı daralmıştı. Kamera dizileri, jeologların değişimin ne zaman ve nasıl gerçekleştiğini geriye dönük olarak karşılaştırmalarına yardımcı olur. Görüntünün hızlandırılmış olması, gerçek hareketin çok daha kısa zamanda gerçekleştiği anlamına gelmez. Tarih ve kayıt biçimi bu nedenle ekranda belirtiliyor."
+    },
+    {
+      "name": "p1s5",
+      "title": "Soğuyan yüzey ve akan lav",
+      "narration": "Sıcak lav yüzeye ulaştığında çevresindeki havaya ve temas ettiği daha soğuk kayalara enerji aktarır. Dış yüzey soğuyarak katı bir kabuk oluşturabilirken, bu kabuğun altında daha sıcak malzeme hareket etmeye devam edebilir. Bu nedenle bir lav gölünde görülen koyu parçaların hepsinin derinlere kadar katılaştığını varsaymak doğru değildir. Yüzeydeki kırılmalar ve kızıl renkli bölgeler, yeni sıcak lavın açığa çıktığı alanları gösterebilir. Volkan gözlemlerinde hem lavın görünüşü hem de ısıl ölçümler, farklı bilgileri bir araya getirir. Ekranda izlediğimiz görsel kayıtlar, püskürmenin değişkenliğini anlamamıza yardımcı olurken, güvenli bölgelerden yapılan ölçümlerin önemini de gösteriyor."
+    },
+    {
+      "name": "p1s6",
+      "title": "Bilim ve kültürel saygı",
+      "narration": "On altı Haziran iki bin yirmi üç tarihli havadan görüntüde zirve kraterinin güneybatı tarafındaki etkin kaynak ve krater tabanına yayılan lav görülüyor. Bu görüntüler özel izinlerle ve uzman ekiplerce yapılan gözlem çalışmalarının ürünüdür; ziyaretçiler için bir yaklaşma tavsiyesi değildir. Volkanik gazlar ve sıcak malzemeler ciddi tehlikeler oluşturabilir. Kilauea aynı zamanda Hawaii’nin yerli halkı için özel kültürel anlamlar taşır. Yerel geleneklerde Halemaumau krateri, yaratıcı volkanik güçle ilişkilendirilen Pele’nin evi olarak anılır. Bu nedenle jeolojik süreçleri araştırırken bölgenin kültürüne ve koruma kurallarına da saygı göstermek gerekir. Belgeselimizin devamında farklı püskürme evrelerinin görüntüleriyle bu gözlemlerin nasıl sürdürüldüğünü ele alacağız."
+    }
+  ],
+  "rightsURL": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+}
