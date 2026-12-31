@@ -1,0 +1,18 @@
+{
+  "id": "culture-iznik-20261231",
+  "title": "İznik Çinisinin İzinde",
+  "durationSeconds": 1179.4,
+  "frames": 35382,
+  "bytes": 69610762,
+  "sha256": "33749af02d94c07dcee21b84073cba9457009c5d644405786f425c22460761bc",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "levels": {
+    "mean_volume": -20.3,
+    "max_volume": 0.0
+  },
+  "integratedLufs": -16.7,
+  "authenticCC0Artworks": 26,
+  "passages": 66,
+  "noMusic": true
+}
