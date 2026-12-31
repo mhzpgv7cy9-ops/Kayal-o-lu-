@@ -1,0 +1,18 @@
+{
+  "id": "morning-worldsport-20261231",
+  "title": "Günaydın Özmacırlar | 2026 Dünya Sporunda 2026",
+  "actualDuration": 1119.854362,
+  "durationSeconds": 1119.854,
+  "frames": 33595,
+  "bytes": 51943082,
+  "sha256": "84c07a8974bbce5e708825cbe2af47926863668df356d8a0b7b187d0175b18ff",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "levels": {
+    "mean_volume": -22.0,
+    "max_volume": -4.6
+  },
+  "dialogueTurns": 44,
+  "originalDataGraphics": 24,
+  "musicAdded": false
+}
