@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2026-12-31T13:04:02Z",
+  "updatedAt": "2026-12-31T13:05:24Z",
   "days": [
     {
       "date": "2026-12-30",
@@ -112,7 +112,8 @@
             "da8576427c6f9a21f9c4fa66a08c1329ff3be100e0e01b35c9160d9ebd217c50",
             "0d8df8964a1867609f46a0fc9f5d35c9ffd70fde3d803cc3320c3d1007a8ab2a",
             "9653582c7055c1eeeb5736a23cd6233433cce67cd15de7c6f55d6cfc1a8ec943",
-            "237da832e73dd0c60d35df0cf5e451c845554ff67b9fd1f160c1b31b1350cd3e"
+            "237da832e73dd0c60d35df0cf5e451c845554ff67b9fd1f160c1b31b1350cd3e",
+            "9ac7936d4a675217da88022a35d1698236311775b7b032f83af43c7da1bc763e"
           ]
         },
         "variety": {
@@ -139,7 +140,11 @@
           "items": [
             "5615541035bbad390b59ca6ad5ae048d71e28a8a1a699af5daf7c02d3ade4d1a",
             "49b28242577943275f6fe9811a45c3614fef93339c6f60ee2012cd596cf69758",
-            "e5da38c64b96eba93fc01da90fc3f7c63f3957dfd339157e42009e6c9a2b86fd"
+            "e5da38c64b96eba93fc01da90fc3f7c63f3957dfd339157e42009e6c9a2b86fd",
+            "3863159033ee68b2a375a1f9f827e9813fefe46878426f95f99d69176679611e",
+            "fd1309bfbd0561eb106547c18c33a8d1dcc84973da8419d0aa746fd0791a47e1",
+            "d7713a19bdfec381da01acdd412f578cdf1d76766d6df0d2c05716e89bf98c4b",
+            "7b982aa8c958fcd076923f7ef8a71769636b66f2246823fe4c0c3aaed017491e"
           ]
         },
         "night": {

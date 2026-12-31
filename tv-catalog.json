@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T13:04:02Z",
+  "updatedAt": "2026-12-31T13:05:24Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2186,6 +2186,81 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "Özgün amatör futbol eğitimi, gerçek lisanslı arşiv fotoğrafları, -16.8 LUFS.",
       "publishedAt": "2026-12-31T13:04:02Z"
+    },
+    {
+      "id": "3863159033ee68b2a375a1f9f827e9813fefe46878426f95f99d69176679611e",
+      "sha256": "3863159033ee68b2a375a1f9f827e9813fefe46878426f95f99d69176679611e",
+      "title": "Max Linder | Dostça Anlaşma (1912) 1/2",
+      "type": "feature",
+      "date": "2026-12-31",
+      "durationSeconds": 516,
+      "bytes": 69720345,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2f71a8ff2805d6a4f71e1dc4c9a28f959a2f3e0c/staging/maxlinder-20261231/output/dostca-anlasma-1912-1.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2f71a8ff2805d6a4f71e1dc4c9a28f959a2f3e0c/staging/maxlinder-20261231/output/qa-rights.json",
+      "license": "Public Domain",
+      "creator": "Max Linder; Kayalıoğluspor TV Türkçe ara yazı ve özgün müzik",
+      "notes": "Kamu malı özgün sessiz film, tüm sahneler mevcut, Türkçe ara yazılar ve yeni yerel özgün müzik. 720p30 AAC; bağımsız SHA ve tam decode başarılı.",
+      "publishedAt": "2026-12-31T13:05:24Z"
+    },
+    {
+      "id": "fd1309bfbd0561eb106547c18c33a8d1dcc84973da8419d0aa746fd0791a47e1",
+      "sha256": "fd1309bfbd0561eb106547c18c33a8d1dcc84973da8419d0aa746fd0791a47e1",
+      "title": "Max Linder | Dostça Anlaşma (1912) 2/2",
+      "type": "feature",
+      "date": "2026-12-31",
+      "durationSeconds": 519,
+      "bytes": 68986665,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2f71a8ff2805d6a4f71e1dc4c9a28f959a2f3e0c/staging/maxlinder-20261231/output/dostca-anlasma-1912-2.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2f71a8ff2805d6a4f71e1dc4c9a28f959a2f3e0c/staging/maxlinder-20261231/output/qa-rights.json",
+      "license": "Public Domain",
+      "creator": "Max Linder; Kayalıoğluspor TV Türkçe ara yazı ve özgün müzik",
+      "notes": "Kamu malı özgün sessiz film, tüm sahneler mevcut, Türkçe ara yazılar ve yeni yerel özgün müzik. 720p30 AAC; bağımsız SHA ve tam decode başarılı.",
+      "publishedAt": "2026-12-31T13:05:24Z"
+    },
+    {
+      "id": "d7713a19bdfec381da01acdd412f578cdf1d76766d6df0d2c05716e89bf98c4b",
+      "sha256": "d7713a19bdfec381da01acdd412f578cdf1d76766d6df0d2c05716e89bf98c4b",
+      "title": "Max Linder | Max’in Sinemadaki İlk Adımları (1910)",
+      "type": "feature",
+      "date": "2026-12-31",
+      "durationSeconds": 448,
+      "bytes": 60128135,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2f71a8ff2805d6a4f71e1dc4c9a28f959a2f3e0c/staging/maxlinder-20261231/output/max-sinemada-ilk-adimlar-1910.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2f71a8ff2805d6a4f71e1dc4c9a28f959a2f3e0c/staging/maxlinder-20261231/output/qa-rights.json",
+      "license": "Public Domain",
+      "creator": "Max Linder; Kayalıoğluspor TV Türkçe ara yazı ve özgün müzik",
+      "notes": "Kamu malı özgün sessiz film, tüm sahneler mevcut, Türkçe ara yazılar ve yeni yerel özgün müzik. 720p30 AAC; bağımsız SHA ve tam decode başarılı.",
+      "publishedAt": "2026-12-31T13:05:24Z"
+    },
+    {
+      "id": "7b982aa8c958fcd076923f7ef8a71769636b66f2246823fe4c0c3aaed017491e",
+      "sha256": "7b982aa8c958fcd076923f7ef8a71769636b66f2246823fe4c0c3aaed017491e",
+      "title": "Max Linder | Huzursuz Bir Gece (1911)",
+      "type": "feature",
+      "date": "2026-12-31",
+      "durationSeconds": 406,
+      "bytes": 52016547,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2f71a8ff2805d6a4f71e1dc4c9a28f959a2f3e0c/staging/maxlinder-20261231/output/huzursuz-bir-gece-1911.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2f71a8ff2805d6a4f71e1dc4c9a28f959a2f3e0c/staging/maxlinder-20261231/output/qa-rights.json",
+      "license": "Public Domain",
+      "creator": "Max Linder; Kayalıoğluspor TV Türkçe ara yazı ve özgün müzik",
+      "notes": "Kamu malı özgün sessiz film, tüm sahneler mevcut, Türkçe ara yazılar ve yeni yerel özgün müzik. 720p30 AAC; bağımsız SHA ve tam decode başarılı.",
+      "publishedAt": "2026-12-31T13:05:24Z"
+    },
+    {
+      "id": "9ac7936d4a675217da88022a35d1698236311775b7b032f83af43c7da1bc763e",
+      "sha256": "9ac7936d4a675217da88022a35d1698236311775b7b032f83af43c7da1bc763e",
+      "title": "Amatör Kulübün Okulu | 3. Bölüm: Maç analizinin sade bilimi",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 571,
+      "bytes": 25424648,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/a630630c37e0822df338e0775dd4abefdd9efe59/staging/club-school-20261231/part-3/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/a630630c37e0822df338e0775dd4abefdd9efe59/staging/club-school-20261231/part-3/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Özgün iki sunuculu futbol eğitimi, gerçek lisanslı fotoğraflar, -16.7 LUFS.",
+      "publishedAt": "2026-12-31T13:05:24Z"
     }
   ],
   "retiredIds": [
