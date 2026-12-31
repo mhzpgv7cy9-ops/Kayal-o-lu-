@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T20:18:27Z",
+  "updatedAt": "2026-12-31T20:34:22Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -3146,6 +3146,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "Manual-only, after midnight countdown; not included in schedule or fallback. Original user-approved announcement and official crest, silent AAC.",
       "publishedAt": "2026-12-31T20:18:27Z"
+    },
+    {
+      "id": "d59191d2c266c8950a1bdcf78907712ce0684a0dcf323c836203f6287badc18f",
+      "sha256": "d59191d2c266c8950a1bdcf78907712ce0684a0dcf323c836203f6287badc18f",
+      "title": "Kayalıoğluspor Panorama | 2026 Yıl Sonu Özel",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 1125,
+      "bytes": 79560137,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e6bc14aabe56f79a0418de90c437ff33fb5f7e65/staging/panorama-20261231-final/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e6bc14aabe56f79a0418de90c437ff33fb5f7e65/staging/panorama-20261231-final/rights.json",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Fresh edited compilation of verified club archive, match highlights, year-end commentary, 31 Dec league desk excerpt and new titles. Full remote A/V decode passed. Operator prioritised on explicit request tonight; do not re-air after tonight.",
+      "publishedAt": "2026-12-31T20:34:22Z"
     }
   ],
   "retiredIds": [
