@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T05:14:36+03:00",
+  "updatedAt": "2026-12-31T02:24:01Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -1751,6 +1751,21 @@
       "license": "Public Domain",
       "notes": "ABD kamu malı olarak kayıtlı 1929 film; otomatik Türkçe dublaj ve altyazı. Yapay ses, karakter ayrımı ve çeviri kusurları olabilir; ülkesel haklar kaynak kaydındadır.",
       "publishedAt": "2026-12-31T05:14:36+03:00"
+    },
+    {
+      "id": "0ab3a9e3d4b13cb5194e1fd1f2ba8e945e7ed7bebd6ec94762efcf07b035edbd",
+      "sha256": "0ab3a9e3d4b13cb5194e1fd1f2ba8e945e7ed7bebd6ec94762efcf07b035edbd",
+      "title": "08.00 • Günaydın Özmacırlar | Manisa ve Akhisar spor dosyası",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 865,
+      "bytes": 42844086,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/5d3f2674532f053eeca6153c386f69eb83931757/staging/morning-manisa-brans-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/5d3f2674532f053eeca6153c386f69eb83931757/staging/morning-manisa-brans-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV • Selin Kaya / Ozan Ege (yapay zekâ)",
+      "notes": "31 Aralık 05.15 TSİ, futbol dışı yerel spor başarıları ve doğrulanmış Ocak 2027 takvimi. 35 özgün sunucu dönüşü, 11 özgün veri grafiği; tam A/V ve uzak SHA doğrulandı.",
+      "publishedAt": "2026-12-31T02:24:01Z"
     }
   ],
   "retiredIds": [
