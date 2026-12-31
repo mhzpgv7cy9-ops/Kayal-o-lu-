@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T02:24:44Z",
+  "updatedAt": "2026-12-31T02:57:16Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -1781,6 +1781,21 @@
       "creator": "Kayalıoğluspor TV • Selin Kaya / Ozan Ege (yapay zekâ)",
       "notes": "31 Aralık tarihli özgün yılbaşı kültür ve yaşam rehberi: resmî açıklanmış 2027 takvimi, 32 karşılıklı sunucu dönüşü, 7 hakları doğrulanmış gerçek arşiv görseli ve 8 özgün tarih kartı. Ses/görüntü ve SHA doğrulandı.",
       "publishedAt": "2026-12-31T02:24:44Z"
+    },
+    {
+      "id": "420c60df15cd100769ce136fb844a3a7fd9453f82af1ac7630d4c9fd0de47550",
+      "sha256": "420c60df15cd100769ce136fb844a3a7fd9453f82af1ac7630d4c9fd0de47550",
+      "title": "08.00 • Günaydın Özmacırlar | Dünya sporunda 2026",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 1018,
+      "bytes": 44259292,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/43316f84d8cd5ef532d182a2b64df1a88ea6853a/staging/morning-worldsport-short-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/43316f84d8cd5ef532d182a2b64df1a88ea6853a/staging/morning-worldsport-short-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV • Selin Kaya / Ozan Ege (yapay zekâ)",
+      "notes": "31 Aralık tarihli özgün Formula 1, MotoGP, tenis, bisiklet ve ragbi yıl sonu analizi ve doğrulanmış 2027 takvimi. 40 özgün sunucu dönüşü, 22 özgün sonuç kartı. 2 saatlik slota uygun, doğal konuşma temposu ve son hava bölümü korunuyor. Tam A/V ve uzak SHA kontrol edildi.",
+      "publishedAt": "2026-12-31T02:57:16Z"
     }
   ],
   "retiredIds": [
