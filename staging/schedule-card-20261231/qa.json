@@ -1,0 +1,60 @@
+{
+  "title": "31 Aralık 2026 | Bugünün yayın akışı",
+  "file": "yayin-akisi-20261231.mp4",
+  "durationSeconds": 120,
+  "sizeBytes": 4684942,
+  "sha256": "76faeefa91bd8e41b8ff2170c0980a472da9a6abb5dc5eada601f1a09258c9dc",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "audio": "silent AAC; no music or narration",
+  "frames": 3600,
+  "programs": [
+    [
+      "14.00",
+      "Spor Panorama",
+      ""
+    ],
+    [
+      "15.00",
+      "Kültür Sanat",
+      ""
+    ],
+    [
+      "16.00",
+      "Ara Haber",
+      ""
+    ],
+    [
+      "17.00",
+      "Taktik Tahtası",
+      ""
+    ],
+    [
+      "18.00",
+      "Tribünlerin Hikâyesi",
+      ""
+    ],
+    [
+      "19.00",
+      "Münevver Şimşek’le",
+      "Ana Haber"
+    ],
+    [
+      "20.00",
+      "Lig Masası",
+      ""
+    ],
+    [
+      "21.00",
+      "Apollo 11",
+      "Ay’a Yolculuk"
+    ],
+    [
+      "22.00",
+      "Gece Sineması",
+      "Mary Dugan Davası"
+    ]
+  ],
+  "timezone": "Europe/Istanbul / UTC+03:00",
+  "role": "Reusable schedule filler for 31 Dec only, not a live/on-air status claim"
+}
