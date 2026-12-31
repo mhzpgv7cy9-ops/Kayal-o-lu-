@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T11:00:40Z",
+  "updatedAt": "2026-12-31T11:06:42Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2051,6 +2051,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "Karabulutspor'un iki futbolcusu; özgün Türkçe kadın sesi, siyah başsağlığı grafiği; müzik ve harici görsel yok.",
       "publishedAt": "2026-12-31T11:00:40Z"
+    },
+    {
+      "id": "05364c27a7f5d9849e0086212bde82e53905507fa03cfe5196c5e56037a08a8a",
+      "sha256": "05364c27a7f5d9849e0086212bde82e53905507fa03cfe5196c5e56037a08a8a",
+      "title": "16.00 Ara Haber | Manisa ve Türkiye, Münevver Şimşek",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 702,
+      "bytes": 17534856,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/acb0f3ab7289df26fe514133f46016787832cf3b/staging/ara-local-turkiye-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/acb0f3ab7289df26fe514133f46016787832cf3b/staging/ara-local-turkiye-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "14 özgün Türkçe haber bölümü, 9 izinli arşiv fotoğrafı; Karabulutspor başsağlığı ilk haber. Ses -16.8 LUFS/-1.9dBTP.",
+      "publishedAt": "2026-12-31T11:06:42Z"
     }
   ],
   "retiredIds": [
