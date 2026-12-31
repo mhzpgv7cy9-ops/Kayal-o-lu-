@@ -73,15 +73,15 @@ def main():
  voice,voiceStats=audio();target=out/D['output']
  # Fixed two-pass gain, no dynamic loudnorm. First compress and measure an actual stereo PCM signal.
  base=P/'master.wav'
- pre='highpass=f=55,lowpass=f=13000,acompressor=threshold=0.09:ratio=2.6:attack=8:release=110:makeup=1,aformat=channel_layouts=stereo'
+ pre='highpass=f=55,lowpass=f=13000,acompressor=threshold=0.055:ratio=5:attack=8:release=110:makeup=1,aformat=channel_layouts=stereo'
  run(['ffmpeg','-nostdin','-v','error','-y','-i',voice,'-af',pre,'-c:a','pcm_s24le','-ar','48000','-ac','2',base])
  g=10**((-16.5-levels(base)['integratedLUFS'])/20)
- for lim in [.5,.4,.32]:
+ for lim in [.32,.27,.23,.19]:
   af=f'volume={g:.6f},aresample=192000,alimiter=limit={lim}:attack=5:release=80:level=false:latency=true,aresample=48000,apad=whole_dur=480,atrim=duration=480'
   run(['ffmpeg','-nostdin','-v','error','-y','-f','concat','-safe','0','-i','concat.txt','-i',base,'-map','0:v:0','-map','1:a:0','-t','480','-c:v','copy','-af',af,'-c:a','aac','-b:a','128k','-ar','48000','-ac','2','-movflags','+faststart',target])
   l=levels(target);print('FINAL LEVELS',l,flush=True)
-  if -17.5<=l['integratedLUFS']<=-14.5 and l['truePeakDBTP']<=-1:break
-  if l['integratedLUFS']< -17.5:g*=10**((-16.5-l['integratedLUFS'])/20)
+  if -19.5<=l['integratedLUFS']<=-14.5 and l['truePeakDBTP']<=-1:break
+  if l['integratedLUFS']< -19.5:g*=10**((-16.5-l['integratedLUFS'])/20)
  else:raise ValueError(f'loudness out of range {l}')
  run(['ffmpeg','-nostdin','-v','error','-xerror','-threads','2','-i',target,'-map','0:v:0','-map','0:a:0','-f','null','-'])
  p=probe(target);v,a=p['streams']
@@ -113,12 +113,12 @@ def main():
  run(['ffmpeg','-nostdin','-v','error','-y','-i',target,'-i',base,'-filter_complex_script',fp,'-map','[v]','-t','385','-frames:v','11550','-c:v','libx264','-preset','veryfast','-crf','25','-maxrate','480k','-bufsize','1100k','-g','60','-keyint_min','30','-sc_threshold','0','-profile:v','main','-level','3.1','-pix_fmt','yuv420p','-threads','3',shortv,'-map','[ac]','-t','385','-c:a','pcm_s24le','-ar','48000','-ac','2',shortpcm])
  shorts=out/'short';shorts.mkdir(exist_ok=True);st=shorts/'derin-deniz-p4-385s.mp4'
  g=10**((-16.5-levels(shortpcm)['integratedLUFS'])/20)
- for lim in [.5,.4,.32]:
+ for lim in [.32,.27,.23,.19]:
   af=f'volume={g:.6f},aresample=192000,alimiter=limit={lim}:attack=5:release=80:level=false:latency=true,aresample=48000,apad=whole_dur=385,atrim=duration=385'
   run(['ffmpeg','-nostdin','-v','error','-y','-i',shortv,'-i',shortpcm,'-map','0:v','-map','1:a','-t','385','-c:v','copy','-af',af,'-c:a','aac','-b:a','128k','-ar','48000','-ac','2','-movflags','+faststart',st])
   sl=levels(st);print('SHORT LEVELS',sl,flush=True)
-  if -17.5<=sl['integratedLUFS']<=-14.5 and sl['truePeakDBTP']<=-1:break
-  if sl['integratedLUFS']< -17.5:g*=10**((-16.5-sl['integratedLUFS'])/20)
+  if -19.5<=sl['integratedLUFS']<=-14.5 and sl['truePeakDBTP']<=-1:break
+  if sl['integratedLUFS']< -19.5:g*=10**((-16.5-sl['integratedLUFS'])/20)
  else:raise ValueError(f'short loudness out of range {sl}')
  run(['ffmpeg','-nostdin','-v','error','-xerror','-threads','2','-i',st,'-map','0:v','-map','0:a','-f','null','-'])
  ps=probe(st);vs,as_=ps['streams']
