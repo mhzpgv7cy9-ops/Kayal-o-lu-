@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T08:17:59Z",
+  "updatedAt": "2026-12-31T08:26:51Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -1886,6 +1886,21 @@
       "creator": "Kayalıoğluspor TV • Derya Akın / Kerem Yalçın",
       "notes": "31 Aralık 2026 saat 11.08 TSİ itibarıyla doğrulanmış futbol, basketbol ve diğer spor haberleri; özgün Türkçe iki sunucu anlatımı ve lisansları belirtilen gerçek görseller. Gerçek süre 10:29. Kaynak ve lisans kaydı ekte.",
       "publishedAt": "2026-12-31T08:17:59Z"
+    },
+    {
+      "id": "fe7e74e23649adaf24f6685f4c93da420caeb95d18a5484bfa5445d9ae3cb756",
+      "sha256": "fe7e74e23649adaf24f6685f4c93da420caeb95d18a5484bfa5445d9ae3cb756",
+      "title": "12.00 • Münevver Şimşek ile Öğle Haberleri",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 493,
+      "bytes": 11679721,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/6eef66f778c033926a914943b46b27f567c0edcf/staging/noon-local-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/6eef66f778c033926a914943b46b27f567c0edcf/staging/noon-local-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV • Münevver Şimşek (yapay zekâ)",
+      "notes": "31 Aralık sabahının doğrulanmış Akhisar, Manisa, tarım ve kamu hizmetleri haberleri. AFAD 08.20 ML3.6 verileri; özgün anlatım, lisanslı tarihli görseller ve özgün stüdyo grafikleri. Gerçek süre 8:12.",
+      "publishedAt": "2026-12-31T08:26:51Z"
     }
   ],
   "retiredIds": [
