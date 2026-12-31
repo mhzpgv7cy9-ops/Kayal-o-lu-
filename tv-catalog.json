@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T15:20:58Z",
+  "updatedAt": "2026-12-31T15:21:12Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2756,6 +2756,21 @@
       "creator": "USGS Hawaiian Volcano Observatory / Kayalıoğluspor TV",
       "notes": "Genuine USGS public-domain video-only original clips and same-event PD stills (source title cards removed), original Turkish narration, no music, independent SHA/full A/V decode and visual QA.",
       "publishedAt": "2026-12-31T15:20:58Z"
+    },
+    {
+      "id": "f56735a128fd33f9c15e674c4b02894f99bb4e3fdaba65931b8329b9bbe9363c",
+      "sha256": "f56735a128fd33f9c15e674c4b02894f99bb4e3fdaba65931b8329b9bbe9363c",
+      "title": "Ana Haber | Spor son gelişmeler • 18.17 TSİ",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 38,
+      "bytes": 1315341,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/048694585a641c085a4dcff22c1591c6fcc2fb3a/staging/ana-sport-final-update-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/048694585a641c085a4dcff22c1591c6fcc2fb3a/staging/ana-sport-final-update-20261231/rights.json",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "38s kesin Al Ettifaq 2–1 Al Fayha maç sonucu; Garmisch yalnızca doğrulanmış Vodan atlayışı ve ilk tur; aynı özgün Münevver ses, gerçek görüntü, müzik yok; bağımsız SHA/tam decode −17.1 LUFS/−4.5dBTP.",
+      "publishedAt": "2026-12-31T15:21:12Z"
     }
   ],
   "retiredIds": [
@@ -2799,7 +2814,8 @@
     "25b6af272d4af2766a77aee277f070bef9d4dfab904d944deca2fe76a7a46b09",
     "aa5bac28c4147d2b1d86105e3de16f19ea8569802b793a1b9500dc2cd393f774",
     "d5b1e43e13a30f3db5c7cfb49ee8c0a4327ce6f58dcef3dccd20120c0e52b256",
-    "201643a198b1d0c5807dbe055fd6efed58641d69d956be8df99b36614c32948e"
+    "201643a198b1d0c5807dbe055fd6efed58641d69d956be8df99b36614c32948e",
+    "de0e2cf84bdfe1bcecbb849bbbadb0095cc476f3e2db0a3ab89aa186ed20fa8d"
   ],
   "hiddenArchiveIds": [
     "608429586d95a4244f9d0eb2b10a9b1ebffbfdf460ea5083af411155f46e3635",
