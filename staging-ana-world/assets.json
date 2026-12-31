@@ -310,5 +310,86 @@
       "CC BY-SA 4.0"
     ],
     "note": "Sektörel arşiv; güncel fiyat göstergesi değildir."
+  },
+  {
+    "id": "sybiha",
+    "name": "Andrii Sybiha in 2025 (cropped).jpg",
+    "label": "Ukrayna Dışişleri Bakanı Andriy Sibiha • 5 Şubat 2025",
+    "allowed": [
+      "CC BY 4.0"
+    ],
+    "note": "Resmî portre arşivi, bugünkü röportaj görüntüsü değildir."
+  },
+  {
+    "id": "sybiha-antalya",
+    "name": "Andrii Sybiha Foreign Minister of Ukraine meets United States Secretary of State Marco Rubio in Antalya, Turkey on May 14, 2025.jpg",
+    "label": "Andriy Sibiha, Antalya diplomasi görüşmesi • 14 Mayıs 2025",
+    "allowed": [
+      "Public domain"
+    ],
+    "note": "ABD Dışişleri Bakanlığının arşiv fotoğrafı."
+  },
+  {
+    "id": "zelensky",
+    "name": "Volodymyr Zelenskyy 2022.jpg",
+    "label": "Volodimir Zelenskiy, Kiev • 15 Haziran 2022",
+    "allowed": [
+      "CC BY 4.0"
+    ],
+    "note": "Ukrayna Cumhurbaşkanlığının arşiv fotoğrafı."
+  },
+  {
+    "id": "ist-airport",
+    "name": "Interior of Istanbul Airport 30.jpg",
+    "label": "İstanbul Havalimanı terminali • 2025",
+    "allowed": [
+      "CC BY 4.0"
+    ],
+    "note": "Terminalin 2025 tarihli arşiv görüntüsü."
+  },
+  {
+    "id": "ist-airport2",
+    "name": "Interior of Istanbul Airport 07.jpg",
+    "label": "İstanbul Havalimanı yolcu alanı • 2025",
+    "allowed": [
+      "CC BY 4.0"
+    ],
+    "note": "Yıl sonu yolcu sayısı gerçek veri kartındadır."
+  },
+  {
+    "id": "sabiha",
+    "name": "İstanbul Sabiha Gökçen Uluslararası Havalimanı.jpg",
+    "label": "Sabiha Gökçen Havalimanı • 2024",
+    "allowed": [
+      "CC BY-SA 4.0"
+    ],
+    "note": "Arşiv havaalanı fotoğrafı."
+  },
+  {
+    "id": "belek",
+    "name": "Antalya - 2005-July - IMG 3096.JPG",
+    "label": "Belek'te turizm tesisi sahili • Temmuz 2005",
+    "allowed": [
+      "CC BY 4.0"
+    ],
+    "note": "Turizm bölgesi arşivi."
+  },
+  {
+    "id": "uludag",
+    "name": "Ski resort Uludag.jpg",
+    "label": "Uludağ kış turizmi • 2021",
+    "allowed": [
+      "CC BY-SA 4.0"
+    ],
+    "note": "Kayak merkezi arşiv fotoğrafı."
+  },
+  {
+    "id": "antalya",
+    "name": "Konyaaltı Plajı 2025.jpg",
+    "label": "Antalya Konyaaltı • 2025",
+    "allowed": [
+      "CC0"
+    ],
+    "note": "Turizm bölgesi arşiv fotoğrafı."
   }
 ]
