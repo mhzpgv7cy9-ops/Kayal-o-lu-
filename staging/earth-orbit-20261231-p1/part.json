@@ -1,0 +1,111 @@
+{
+  "part": 1,
+  "title": "Yeryüzü Yörüngeden | Yörüngeden bakış",
+  "output": "yeryuzu-yorungeden-p1.mp4",
+  "assets": [
+    {
+      "id": "s09",
+      "file": "ISS074-E-646929-656927-20260526-Both.mp4",
+      "category": "both",
+      "declaredFrames": 9999,
+      "url": "https://eol.jsc.nasa.gov/BeyondThePhotography/CrewEarthObservationsVideos/AutomaticallyGenerated/ISS074-E-646929-656927-20260526-Both.mp4",
+      "sha256": "3128271230ab60b40e1e9c866f0eb72b10244685a83c7bd2858e4c9a8b3ff876",
+      "sizeBytes": 150770874,
+      "durationSeconds": 399.96,
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 854,
+        "avg_frame_rate": "25/1",
+        "duration": "399.960000",
+        "nb_frames": "9999",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "audioStreams": 0,
+      "start": 20,
+      "seconds": 300
+    },
+    {
+      "id": "s10",
+      "file": "ISS074-E-656928-666827-20260530-Both.mp4",
+      "category": "both",
+      "declaredFrames": 9900,
+      "url": "https://eol.jsc.nasa.gov/BeyondThePhotography/CrewEarthObservationsVideos/AutomaticallyGenerated/ISS074-E-656928-666827-20260530-Both.mp4",
+      "sha256": "922e31ffa4c6df21f9f0dc327a3b36ea42873fa15ce78ea9837d784d2bed336b",
+      "sizeBytes": 117057523,
+      "durationSeconds": 396,
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 854,
+        "avg_frame_rate": "25/1",
+        "duration": "396.000000",
+        "nb_frames": "9900",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "audioStreams": 0,
+      "start": 40,
+      "seconds": 240
+    }
+  ],
+  "blocks": [
+    {
+      "name": "p1s01",
+      "title": "Yeryüzüne bakmanın bir başka yolu",
+      "narration": "Bazen yaşadığımız Dünya’yı yalnızca bulunduğumuz yerden tanırız. Oysa birkaç yüz kilometre yükseldiğimizde şehirler, dağlar, denizler ve atmosfer bambaşka bir ölçekte karşımıza çıkar. Yeryüzü Yörüngeden belgeselimizin ilk bölümünde, Uluslararası Uzay İstasyonu’nda çekilen gerçek fotoğrafların ardışık olarak birleştirildiği görüntüler eşliğinde bu bakış açısını keşfediyoruz. Ekrana gelen kayıtlar iki bin yirmi altı yılına ait. Kamera görüntüsünün akışı, fotoğrafların hızlandırılmış sunumundan oluşuyor; canlı yayın değil. Görüntülerin tarihini ve arşiv kaynağını ekranda göreceksiniz. Şimdi bir an için günlük hayatın hızından uzaklaşalım. Yeryüzünün renklerini ve dokularını, uzayın sessizliğinden izleyelim."
+    },
+    {
+      "name": "p1s02",
+      "title": "Yörüngede kalmak",
+      "narration": "Uluslararası Uzay İstasyonu, Dünya’nın çevresinde dönen bir araştırma laboratuvarı. Yaklaşık dört yüz kilometre yükseklikte bulunur; yörünge yüksekliği zaman zaman değişir. Yerçekimi burada ortadan kalkmış değildir. İstasyon, Dünya’nın çekimine doğru sürekli düşerken yatay hareketi sayesinde yüzeye ulaşmaz ve yörüngede kalır. Astronotlar da istasyonla birlikte serbest düşüş halindedir. Bu nedenle ağırlıksızmış gibi hareket ederler. Yeryüzüne bakan kameralar, bu sürekli hareket boyunca manzarayı peş peşe yakalayabilir. Bir coğrafi bölge birkaç dakika içinde görüş alanına girip çıkabilir. Görüntüleri izlerken gördüğümüz hareketin yalnızca Dünya’nın kendi eksenindeki dönüşü olmadığını, istasyonun çok daha hızlı ilerleyişini de yansıttığını hatırlayalım."
+    },
+    {
+      "name": "p1s03",
+      "title": "Bir günde on altı tur",
+      "narration": "İstasyon Dünya çevresindeki bir turunu yaklaşık doksan dakikada tamamlar. Bir Dünya gününde kabaca on altı kez yörüngesini dolaşır. Ancak her turda aynı yerin üzerine gelmez. Çünkü istasyon kendi yörüngesinde ilerlerken Dünya da kendi ekseni etrafında dönmeye devam eder. Bu iki hareket, yeryüzündeki izlerin birbirinden kaymasına neden olur. Farklı geçişlerde aynı coğrafyanın değişik aydınlatma koşulları altında görülmesi mümkündür. Bunun bilimsel açıdan değeri büyüktür. Araştırmacılar değişik gün ve saatlerde çekilen görüntüleri karşılaştırarak, tek bir görüntüde gözden kaçabilecek değişimleri inceleyebilirler. Bir yörünge kaydı bize hem hareketin güzelliğini hem de zamanın ölçülebilirliğini gösterir."
+    },
+    {
+      "name": "p1s04",
+      "title": "Yörüngenin eğimi",
+      "narration": "İstasyonun yörüngesi, Dünya’nın ekvator düzlemine yaklaşık elli bir virgül altı derece eğimlidir. Bu, istasyonun doğrudan üzerinde geçtiği güzergâhın kuzey ve güney kutuplarına kadar uzanmadığı anlamına gelir. Bununla birlikte kameralar eğik açıyla bakabildiği için yeryüzünde daha geniş bir bölge görüş alanına girebilir. Fotoğraflarda görülen alanı hesaplamak için yalnızca istasyonun tam altındaki konumu bilmek yeterli değildir. Objektifin yönü, görüş açısı ve kayıt zamanı da önem taşır. Astronotların çektiği görüntüler bu nedenle ayrı ayrı tanımlanır ve arşivlenir. Bilimsel bir görüntünün öyküsü, yalnızca güzel bir kareyle değil, ona eşlik eden bilgilerle tamamlanır."
+    },
+    {
+      "name": "p1s05",
+      "title": "Pencereden bilim",
+      "narration": "Astronotların Dünya’yı fotoğraflaması yalnızca yolculuk anısı değildir. Uluslararası Uzay İstasyonu, yerdeki araştırmacıların izlemek istedikleri bazı doğal süreçleri gözlemlemek için farklı bir görüş noktası sağlar. Kameranın merceği ve bakış yönü değiştirilebilir. Bu esneklik, standart yörüngeye bağlı otomatik uydulardan farklı imkânlar sunar. Bir olayın gerçekleştiği sırada uygun bir geçiş yakalanırsa, geniş alanı ya da ayrıntılı bir bölgeyi kayıt altına almak mümkün olabilir. Elbette bulutluluk, ışık koşulları ve zamanlama her çekimi etkiler. Bu görüntülerin asıl değeri, diğer ölçümlerle birlikte kullanıldığında ortaya çıkar. Gözlem yapmak, ardından gözlemi sınamak bilimin temel adımlarındandır."
+    },
+    {
+      "name": "p1s06",
+      "title": "Fotoğraf ve zaman",
+      "narration": "İzlediğimiz görüntüler bir kamera tarafından art arda çekilen çok sayıda fotoğrafın video biçiminde bir araya getirilmesiyle oluşuyor. Bu teknik, uzun süren hareketi daha kısa bir süre içinde görmemizi sağlar. Örneğin yeryüzünün görüş alanından geçişi, gündüz ile gece arasındaki değişim ya da bulutların oluşturduğu geniş desenler daha anlaşılır hale gelir. Ancak hızlandırılmış görüntüdeki hareketi gerçek zamana çevirmek için fotoğrafların hangi aralıklarla çekildiğini bilmek gerekir. Ekrandaki hız üzerinden doğrudan bir rüzgâr veya aracın sürati hesaplanamaz. Bu ayrım bize bilimsel görselleştirmenin önemli bir kuralını hatırlatır: Görüntünün nasıl oluşturulduğunu bilmeden kesin bir ölçüm yapmış sayılmayız."
+    },
+    {
+      "name": "p1s07",
+      "title": "Işığın taşıdığı bilgi",
+      "narration": "Dünya’nın gündüz görüntülerinde gördüğümüz ışığın büyük bölümü Güneş’ten gelir. Işık yüzeye, suya, bitkilere ve bulutlara ulaştığında, bunların bir kısmı tarafından yansıtılır ve bir kısmı soğurulur. Kameraya gelen yansımalar renk ve parlaklık olarak kaydedilir. Deniz, bulut ve kara arasındaki farklar yalnızca maddenin türünden değil, kamera ile Güneş arasındaki geometriden de etkilenir. Bu nedenle bir görüntüyü yorumlarken ışığın geldiği yönü ve bakış açısını hesaba katmak gerekir. Bilimsel uydular farklı dalga boylarında ölçümler yaparak, insan gözünün sıradan bir fotoğrafta göremediği bazı özellikleri de araştırır. Güzel görüntünün arkasında fizik vardır."
+    },
+    {
+      "name": "p1s08",
+      "title": "Ölçek ve ayrıntı",
+      "narration": "Uzaktan bakmak her zaman daha az bilgi görmek anlamına gelmez. Bazen bir olgunun bütününü anlayabilmek için aradaki mesafeyi artırmak gerekir. Yerdeyken bir dağın yamacını, bir nehrin kıvrımını ya da bir bulut kümesini görürüz. Yörüngeden ise bu öğelerin çevrelerindeki diğer yapılarla ilişkisini anlamak kolaylaşabilir. Öte yandan her kameranın çözünürlük sınırı vardır. Yeryüzündeki çok küçük ayrıntılar bu geniş görüntülerde seçilemeyebilir. Araştırmacılar bu yüzden farklı çözünürlükteki verileri, yer ölçümleri ve haritalarla bir araya getirirler. Bir görüntünün ölçeğini bilmek, ondan hangi sonucu çıkarabileceğimizi doğru değerlendirmemizi sağlar. Dünya’yı bir bütünüyle görmek ile tek tek parçalarını incelemek birbirini tamamlar."
+    },
+    {
+      "name": "p1s09",
+      "title": "Bir sonraki bakış",
+      "narration": "Yeryüzünün uzaydan gözlemlenmesi, bilimin yanı sıra gündelik hayatla da yakından ilişkilidir. Hava tahmininden tarım alanlarına, su kaynaklarından yerleşimlerin gelişimine kadar pek çok konuda geniş ölçekli gözlemler kullanılır. Bunlar bir anda bütün sorulara cevap veren sihirli görüntüler değildir. Veriyi sınıflandırmak, farklı tarihlerle kıyaslamak ve yerde yapılan ölçümlerle doğrulamak gerekir. Ekrandaki gerçek arşiv kayıtları bize bu araştırma alanının başlangıç noktasını gösteriyor: yaşadığımız gezegene dikkatle bakmak. Belgeselimizin sonraki bölümünde atmosferi, bulutları ve suyun Dünya üzerindeki büyük yolculuğunu ele alacağız. Şimdi yeryüzünün sessiz akışına bir süre daha eşlik edelim."
+    }
+  ],
+  "factSources": [
+    "https://eol.jsc.nasa.gov/Tools/orbitTutorial.htm",
+    "https://www.nasa.gov/reference/international-space-station/",
+    "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+    "https://eol.jsc.nasa.gov/FAQ/",
+    "https://science.nasa.gov/earth/earth-observatory/watching-the-world-go-by/"
+  ]
+}
