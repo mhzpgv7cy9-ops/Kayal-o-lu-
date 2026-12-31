@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T00:11:26Z",
+  "updatedAt": "2026-12-31T01:02:45Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -1347,6 +1347,51 @@
       "creator": "Kayalıoğluspor TV; Herbert Ponting kamu malı arşivi",
       "notes": "Özgün Türkçe anlatım ve kamu malı Herbert Ponting arşivi; temiz merkez görüntü, 65 tarihî ara yazı kaldırıldı. Ses aynen korundu; tam A/V decode ve SHA doğrulandı.",
       "publishedAt": "2026-12-31T00:11:26Z"
+    },
+    {
+      "id": "2ce05738d972ff3403ff59409b733de5e8f5daf1b17a814758803c76ce21c4d2",
+      "sha256": "2ce05738d972ff3403ff59409b733de5e8f5daf1b17a814758803c76ce21c4d2",
+      "title": "13.00 • Sporun Görsel Hafızası | Oslo Frogner 1927",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 349,
+      "bytes": 65119640,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ed696505f057aca9a4a8329b79e5102c0c35d7ee/staging/sportsdoc-clean-20261231/part-03/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ed696505f057aca9a4a8329b79e5102c0c35d7ee/staging/sportsdoc-clean-20261231/part-03/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV; hakları doğrulanmış tarihî spor arşivleri",
+      "notes": "Temiz tam ekran sürümü; özgün anlatım ve ses paketleri korunmuştur. Görüntüde dekoratif yazılar ve ara başlıklar kaldırılmıştır; gerekli lisans atıfları korunur. Bağımsız tam çözümleme, uzak SHA ve boyut doğrulaması yapılmıştır.",
+      "publishedAt": "2026-12-31T01:02:45Z"
+    },
+    {
+      "id": "099db36df84d42306adb0857b2d447b5d41bd55e1b9fb40a37d6dd0ff70a0d8f",
+      "sha256": "099db36df84d42306adb0857b2d447b5d41bd55e1b9fb40a37d6dd0ff70a0d8f",
+      "title": "13.00 • Kış Sporunun Hafızası | Kızak yarışı, 1920’ler",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 355,
+      "bytes": 57056561,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ed696505f057aca9a4a8329b79e5102c0c35d7ee/staging/sportsdoc-clean-20261231/part-04/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ed696505f057aca9a4a8329b79e5102c0c35d7ee/staging/sportsdoc-clean-20261231/part-04/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV; Norveç Millî Kütüphanesi tarihî film arşivi",
+      "notes": "Temiz tam ekran sürümü; özgün anlatım ve ses paketleri korunmuştur. Görüntüde dekoratif yazılar ve ara başlıklar kaldırılmıştır; gerekli lisans atıfları korunur. Bağımsız tam çözümleme, uzak SHA ve boyut doğrulaması yapılmıştır.",
+      "publishedAt": "2026-12-31T01:02:45Z"
+    },
+    {
+      "id": "6f20f5ca503f25c50268f5589e857b813ddea23c40d38624111112493ff66b17",
+      "sha256": "6f20f5ca503f25c50268f5589e857b813ddea23c40d38624111112493ff66b17",
+      "title": "13.00 • Kış Sporunun Hafızası | Holmenkollen kayak, 1921",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 365,
+      "bytes": 63115676,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ed696505f057aca9a4a8329b79e5102c0c35d7ee/staging/sportsdoc-clean-20261231/part-05/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ed696505f057aca9a4a8329b79e5102c0c35d7ee/staging/sportsdoc-clean-20261231/part-05/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV; Norveç Millî Kütüphanesi tarihî film arşivi",
+      "notes": "Temiz tam ekran sürümü; özgün anlatım ve ses paketleri korunmuştur. Görüntüde dekoratif yazılar ve ara başlıklar kaldırılmıştır; gerekli lisans atıfları korunur. Bağımsız tam çözümleme, uzak SHA ve boyut doğrulaması yapılmıştır.",
+      "publishedAt": "2026-12-31T01:02:45Z"
     }
   ],
   "retiredIds": [
@@ -1379,7 +1424,10 @@
     "620f5845d4de68554649525ae709960d38394061cc8321d8a3ac2912c5e1813d",
     "c3394f129125fde8630312c5ccd94d94d080d332da20bf025c706dcbed6a483a",
     "0ae8f40e31b156b2bfdedf3f4d31f00d531aa6778d8fead73b126b49e38b6738",
-    "59b854a6d73e307e195bbb36b64c858c97e4cec545b09c30504eecd2db74b91f"
+    "59b854a6d73e307e195bbb36b64c858c97e4cec545b09c30504eecd2db74b91f",
+    "76615613524ecbb7f9d64ed6359e2ada9c9483a3e78e0a441287e6acdbe1c1ff",
+    "c7b86f1fb397ab582362bf8b922b44ec9a636cadc420de785cdcc509b84efa57",
+    "9e4e437cf6966887686f3822c2f3095a9ed4be3badb0202656bbc53297908cd1"
   ],
   "hiddenArchiveIds": [
     "608429586d95a4244f9d0eb2b10a9b1ebffbfdf460ea5083af411155f46e3635",
