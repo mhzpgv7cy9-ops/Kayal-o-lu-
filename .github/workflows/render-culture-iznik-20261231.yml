@@ -60,7 +60,7 @@ jobs:
           unzip -q recovery.zip 'ema/*'
           if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
           bash ema/restore.sh
-      - name: Render original culture and arts programme
+      - name: Render original culture and arts programme with exact frame clock
         shell: bash
         run: |
           set -euo pipefail
