@@ -66,7 +66,7 @@ Bu halıda küçük sekizgenleri ve aralarındaki bağlayıcı geometrik şeritl
 
 ## 06-holbayn-2
 
-Kırmızı zeminde düzenli aralıklarla yerleştirilmiş sekizgen motiflerin merkezlerinde yıldız biçimleri görüyoruz. Her bir sekizgen başka bir sekizgenle benzer ölçüye sahip. Buna karşın renklerin farklılaşması, tek biçimli bir tekrarın içinde yeni görsel ilişkiler kurulmasına izin veriyor.
+Büyük sekizgenlerin içinde yıldız biçimleri yer alabiliyor. Bir yıldızın ortasında başka bir küçük geometrik şekil bulunduğunda gözümüz birbirini çevreleyen katmanları takip ediyor. Renklerin farklılaşması, belirgin bir geometrik düzenin içinde daha küçük ölçeklerde görsel ilişkiler kurulmasına izin veriyor.
 
 ## 06-holbayn-3
 
@@ -162,11 +162,11 @@ Seccade, Anadolu'daki dokuma geleneğinin önemli biçimlerinden biridir. Pek ç
 
 ## 14-seccade-2
 
-Orta Anadolu'da Mücür'e atfedilen örnekte basamaklar halinde yükselen kemerin geometrik karakteri dikkat çekiyor. Küçük renkli bölümlerin farklı tonlarla doldurulması, halının yüzeyini adeta mozaik gibi canlı gösteriyor. Dokuma tekniği, düz köşeli geçişleri zarif biçimde takip etmeye olanak tanımış.
+Ladik'e atfedilen bu örnekte yan yana duran üç kemerin geometrik karakterine bakalım. İnce çift sütunlar, kemerlerin altında küçük alanlar oluşturuyor. Kırmızı ve mavi tonların yanında sarı, yeşil ve açık renklerin kullanıldığı düzen, farklı desen öğelerini birbirinden ayırıyor.
 
 ## 14-seccade-3
 
-Milas seccadesinde ise kemer baklava biçimine yaklaşan bir düzenle farklılaşıyor. Ustanın kullandığı daha yumuşak ve birbirinden ayrılan renk alanları, aynı ibadet halısı düşüncesinin çok farklı yüzeylerde somutlaşabildiğini gösteriyor. Bölgesel beğeni, dokumanın süsleme düzenini ve renk seçimini şekillendiriyor.
+Kula'ya atfedilen kırmızı zeminli seccade örneğinde ise renk düzeni başka bir görünüm kazanıyor. Seccadenin temel biçimi ve boyutu, halının üretildiği yöreye göre farklılaşabiliyor. Bölgesel beğeni, dokumanın süsleme düzenini ve renk seçimini şekillendiren önemli etkenlerden biridir.
 
 ## 15-ladik-1
 
@@ -210,7 +210,7 @@ Küçük boyutlu halılar bazen köylerdeki ve kasabalardaki atölye ya da aile 
 
 ## 18-koyler-2
 
-Bu madalyonlu köy halısında eski dönemlerin geniş geometrik biçimleri, yeni bir renk ve kompozisyon düzeni içinde karşımıza çıkıyor. Köşelere yerleştirilen biçimler ve ortadaki büyük alan arasındaki ilişkiye dikkat edelim. Birkaç güçlü motif bütün yüzeyi tanımlamak için yeterli olabiliyor.
+Dört yapraklı yıldız madalyonu bulunan bu küçük halıda geometrik biçimler ile ince bitkisel öğeler yan yana geliyor. Geniş kenar şeridi ve ortadaki büyük motif arasındaki ilişkiye dikkat edelim. Birkaç güçlü biçim, bütün yüzeyi tanımlamak için yeterli olabiliyor.
 
 ## 18-koyler-3
 
