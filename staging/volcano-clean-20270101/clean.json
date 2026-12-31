@@ -1,0 +1,378 @@
+{
+  "photos": [
+    {
+      "id": "p1a",
+      "date": "2017-11-15/16",
+      "credit": "USGS HVO",
+      "page": "https://www.usgs.gov/media/images/views-kilauea-caldera",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/vhp_img5674.jpg",
+      "license": "Public Domain",
+      "bytes": 979001,
+      "sha256": "dd0a105f4c0bd098f89375c8d3a0351635b83db308b77615fb60c38e9eca2fb4",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "JPEG"
+    },
+    {
+      "id": "p1b",
+      "date": "2021-01-12",
+      "credit": "M. Zoeller",
+      "page": "https://www.usgs.gov/media/images/aerial-view-halemaumau-lava-lake-january-12-2021",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/multimediaFile-3014.jpg",
+      "license": "Public Domain",
+      "bytes": 6936071,
+      "sha256": "32c09b0d7f34cd81dc2a1a1a8279b5226d4c681c17bb8b5d5bf231bb9f89d1f0",
+      "dimensions": [
+        5184,
+        3456
+      ],
+      "format": "JPEG"
+    },
+    {
+      "id": "p1c",
+      "date": "2023-03-10",
+      "credit": "D. Downs",
+      "page": "https://www.usgs.gov/media/images/march-10-2023-view-crater-floor-island-halemaumau-kilauea-summit",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/multimediaFile-3805.jpg",
+      "license": "Public Domain",
+      "bytes": 2658002,
+      "sha256": "2de3f05d4f321d7f89e74883e79f98e473f3f5e1b13efe82fda7d370f6f7d9f5",
+      "dimensions": [
+        4032,
+        3024
+      ],
+      "format": "JPEG"
+    },
+    {
+      "id": "p1d",
+      "date": "2023-06-07",
+      "credit": "USGS HVO",
+      "page": "https://www.usgs.gov/media/images/kilauea-summit-eruption-halemaumau-june-7-2023-6",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/IMG_2023-06-07_05-45-43_2.jpeg",
+      "license": "Public Domain",
+      "bytes": 2472267,
+      "sha256": "7209e10a122fcb71420eb7a0c4d6e3456eeed5227bd827f47c87d343a3e473a5",
+      "dimensions": [
+        4032,
+        3024
+      ],
+      "format": "JPEG"
+    },
+    {
+      "id": "p1e",
+      "date": "2023-06-16",
+      "credit": "N. Deligne",
+      "page": "https://www.usgs.gov/media/images/june-16-2023-summit-eruption-kilauea",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/multimediaFile-3923.jpg",
+      "license": "Public Domain",
+      "bytes": 8100662,
+      "sha256": "a2a0a19ac544fd19d55c0048d31121a2bd9992632b183cde6bb4ad47b29bd670",
+      "dimensions": [
+        5184,
+        3456
+      ],
+      "format": "JPEG"
+    },
+    {
+      "id": "p2a",
+      "date": "2023-09-11",
+      "credit": "M. Patrick",
+      "page": "https://www.usgs.gov/media/images/kilauea-summit-eruption-overflight-september-11-2023",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/MicrosoftTeams-image%20%2887%29.png",
+      "license": "Public Domain",
+      "bytes": 2184480,
+      "sha256": "78b8f8ec373b2c8ffd4203e514497d883a4535063ca275639879864c103ea470",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "format": "JPEG"
+    },
+    {
+      "id": "p2b",
+      "date": "2023-09-15",
+      "credit": "M. Patrick",
+      "page": "https://www.usgs.gov/media/images/september-15-2023-kilauea-summit-eruption-slowing",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/MicrosoftTeams-image%20%28119%29.png",
+      "license": "Public Domain",
+      "bytes": 1281775,
+      "sha256": "e3bae75129e562aab9771550292fba67845eb647ab7067c57314fdab837ae042",
+      "dimensions": [
+        2776,
+        2082
+      ],
+      "format": "JPEG"
+    },
+    {
+      "id": "p2c",
+      "date": "2025-02-04",
+      "credit": "M. Patrick",
+      "page": "https://www.usgs.gov/media/images/february-4-2025-overview-kilauea-summit-eruption-episode-8-0",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/multimediaFile-4261.jpg",
+      "license": "Public Domain",
+      "bytes": 1810534,
+      "sha256": "8d4e061c7cfdeb5f30af96f08d3da362bd8daff26963ba277ecada15f7f81656",
+      "dimensions": [
+        2776,
+        2082
+      ],
+      "format": "JPEG"
+    },
+    {
+      "id": "p2d",
+      "date": "2025-03-26",
+      "credit": "H. Winslow",
+      "page": "https://www.usgs.gov/media/images/march-26-2025-kilauea-episode-15-lava-fountains",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/multimediaFile-4346.jpg",
+      "license": "Public Domain",
+      "bytes": 425409,
+      "sha256": "e5e95369dcb6cf5f90c8db342135787e79fb7f6f03fda5c4a07321df26ce5fe7",
+      "dimensions": [
+        2592,
+        1728
+      ],
+      "format": "JPEG"
+    },
+    {
+      "id": "p2e",
+      "date": "2025-04-01",
+      "credit": "D. Downs",
+      "page": "https://www.usgs.gov/media/images/april-1-2025-episode-16-lava-fountain-halemaumau-kilauea",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/multimediaFile-4350.jpg",
+      "license": "Public Domain",
+      "bytes": 11544146,
+      "sha256": "b254703a75c901c44a3619ac02d48f67d27804a85c92e4356265c755e470cc0e",
+      "dimensions": [
+        6000,
+        4000
+      ],
+      "format": "MPO"
+    },
+    {
+      "id": "p2f",
+      "date": "2025-06-04/05",
+      "credit": "USGS HVO",
+      "page": "https://www.usgs.gov/media/images/june-5-2025-episode-24-lava-fountaining-kilauea-summit",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/previewImage-4418.png",
+      "license": "Public Domain",
+      "bytes": 1912738,
+      "sha256": "a75ff42cf5817aecd90843a61f9b89d2575d7b75547202945af9e1628dafc65f",
+      "dimensions": [
+        2048,
+        1440
+      ],
+      "format": "PNG"
+    },
+    {
+      "id": "p1c2",
+      "date": "2023-03-10",
+      "credit": "J. Schmith",
+      "page": "https://www.usgs.gov/media/images/march-10-2023-view-western-vent-complex-halemaumau",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/multimediaFile-3809.jpg",
+      "license": "Public Domain",
+      "bytes": 2425945,
+      "sha256": "e0bfef5f4370561a5bed329c011b2bd8be15353d42dc6dc841af55a322ca7e36",
+      "dimensions": [
+        5184,
+        3888
+      ],
+      "format": "JPEG"
+    },
+    {
+      "id": "p1d2",
+      "date": "2023-06-07",
+      "credit": "USGS HVO",
+      "page": "https://www.usgs.gov/media/images/aerial-view-kilauea-summit-eruption-halemaumau-june-7-2023",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/IMG_2023-06-07_06-54-33%20%281%29_0.jpeg",
+      "license": "Public Domain",
+      "bytes": 3595587,
+      "sha256": "efa02c277f8dc17d864fc669a96d51e7792dbd0262a31e646c21389cca5cfd91",
+      "dimensions": [
+        4032,
+        3024
+      ],
+      "format": "JPEG"
+    },
+    {
+      "id": "p1e2",
+      "date": "2023-06-16",
+      "credit": "N. Deligne",
+      "page": "https://www.usgs.gov/media/images/june-16-2023-view-halemaumau-crater-floor-and-eruptive-vent",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/multimediaFile-3926.jpg",
+      "license": "Public Domain",
+      "bytes": 7834706,
+      "sha256": "35625cd2250d5f04f6d395843c2f6db419a3ea5cb166052952b5a739c280a882",
+      "dimensions": [
+        5184,
+        3456
+      ],
+      "format": "JPEG"
+    },
+    {
+      "id": "p2a2",
+      "date": "2023-09-11",
+      "credit": "J. Schmith",
+      "page": "https://www.usgs.gov/media/images/kilauea-summit-eruption-september-11-2023-0",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/kilauea17_0.png",
+      "license": "Public Domain",
+      "bytes": 428442,
+      "sha256": "584c9f21b6b7dbaa0c6ce933b228825c966bac372626679bdafc6d1123b7bbc3",
+      "dimensions": [
+        2200,
+        1650
+      ],
+      "format": "JPEG"
+    },
+    {
+      "id": "p2g",
+      "date": "2026-02-15",
+      "credit": "M. Patrick",
+      "page": "https://www.usgs.gov/media/images/february-15-2026-kilauea-lava-flows-fed-fountains-during-episode-42",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/multimediaFile-4580.jpg",
+      "license": "Public Domain",
+      "bytes": 5721968,
+      "sha256": "3e625d5cd000848d2424a75c8633e1fe9e68594eb70b74035fbe21a825101227",
+      "dimensions": [
+        4240,
+        2832
+      ],
+      "format": "MPO"
+    }
+  ],
+  "episodes": [
+    {
+      "part": 1,
+      "qa": {
+        "title": "Yerkürenin Ateşi | Kīlauea: oluşum ve gözlem",
+        "part": 1,
+        "file": "yer-kurenin-atesi-p1.mp4",
+        "durationSeconds": 360,
+        "sizeBytes": 29721315,
+        "sha256": "b751713723a97946938b8eec9cc4aeed304ec24744b83537235c1dbc010b29f4",
+        "format": "H264 1280x720 30fps AAC48k stereo",
+        "fullDecodePassed": true,
+        "frames": 10800,
+        "loudness": {
+          "integratedLUFS": -17.8,
+          "truePeakDBTP": -6
+        },
+        "sourceAudioUsed": false,
+        "sourceAudioStreams": 0,
+        "voiceSeconds": 256.45,
+        "visualSourceSeconds": 360,
+        "sourceCount": 5
+      },
+      "base": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/fb9f35ff768ee23a43ec67cf44216c95e2d29029/staging/volcano-20270101-p1",
+      "replacements": [
+        [
+          0,
+          8,
+          "p1a"
+        ],
+        [
+          50,
+          66,
+          "p1b"
+        ],
+        [
+          115,
+          126,
+          "p1c"
+        ],
+        [
+          126,
+          137,
+          "p1c2"
+        ],
+        [
+          200,
+          211,
+          "p1d"
+        ],
+        [
+          211,
+          221,
+          "p1d2"
+        ],
+        [
+          291,
+          300,
+          "p1e"
+        ],
+        [
+          300,
+          308,
+          "p1e2"
+        ]
+      ]
+    },
+    {
+      "part": 2,
+      "qa": {
+        "title": "Yerkürenin Ateşi | Kīlauea: değişen krater",
+        "part": 2,
+        "file": "yer-kurenin-atesi-p2.mp4",
+        "durationSeconds": 540,
+        "sizeBytes": 43713210,
+        "sha256": "c7e4bdd9936b3ff2dee027ea11eae6fd78b0598ace53fd4186f7f860b630208b",
+        "format": "H264 1280x720 30fps AAC48k stereo",
+        "fullDecodePassed": true,
+        "frames": 16200,
+        "loudness": {
+          "integratedLUFS": -17.8,
+          "truePeakDBTP": -2.8
+        },
+        "sourceAudioUsed": false,
+        "sourceAudioStreams": 0,
+        "voiceSeconds": 342.57,
+        "visualSourceSeconds": 540,
+        "sourceCount": 11
+      },
+      "base": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/8fee5b2725c76c6df9e49fcb122ebd3c66fa24ba/staging/volcano-20270101-p2",
+      "replacements": [
+        [
+          56,
+          65,
+          "p2a"
+        ],
+        [
+          65,
+          75,
+          "p2a2"
+        ],
+        [
+          115,
+          133,
+          "p2b"
+        ],
+        [
+          189,
+          198,
+          "p2c"
+        ],
+        [
+          235,
+          245,
+          "p2d"
+        ],
+        [
+          312,
+          321,
+          "p2e"
+        ],
+        [
+          375,
+          385,
+          "p2f"
+        ],
+        [
+          417,
+          423,
+          "p2g"
+        ]
+      ]
+    }
+  ]
+}
