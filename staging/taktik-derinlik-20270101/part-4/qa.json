@@ -1,0 +1,35 @@
+{
+  "part": 4,
+  "title": "Bire bir savunmada denge ve yön",
+  "seconds": 597.5,
+  "frames": 17925,
+  "sourceSpeechSeconds": 508.9,
+  "atempo": 0.8589029535864978,
+  "sceneSeconds": [
+    50.0,
+    48.9,
+    50.3,
+    49.4,
+    52.5,
+    48.8,
+    50.7,
+    49.0,
+    52.8,
+    46.4,
+    47.1,
+    51.6
+  ],
+  "bytes": 19608095,
+  "sha256": "2155c5cff0f6d6081e4cbe45311aeb9aa9214153982aa4fe422899267111862a",
+  "fullDecode": "PASS",
+  "voice": "EMA Turkish synthetic female, same voice throughout, offline",
+  "video": "720p30 H264 baseline AAC48k stereo",
+  "sources": [
+    "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/zonal-defending/zonal-defending-1.php",
+    "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/zonal-defending/from-principles-to-practice-using-a-progressive-methodology.php"
+  ],
+  "integratedLUFS": -16.6,
+  "truePeakDbTP": -3.5,
+  "actualDuration": 597.5,
+  "fullDecodePassed": true
+}

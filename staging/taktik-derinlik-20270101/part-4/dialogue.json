@@ -1,0 +1,76 @@
+{
+  "headlines": [
+    {
+      "name": "01",
+      "heading": "Savunmanın ilk görevi",
+      "kind": "duel",
+      "narration": "Bir futbolcu rakibiyle karşı karşıya kaldığında her zaman hemen topu kazanmak zorunda değildir. Savunmanın ilk görevi tehlikeli alanı korumak ve rakibin en iyi seçeneğini zorlaştırmaktır. Bugünkü taktik tahtasında bir futbolcunun yaklaşma mesafesini, vücut yönünü ve takım arkadaşıyla kurduğu ilişkiyi inceleyeceğiz. Tahtada kırmızı futbolcu topu sağ koridorda taşıyor. Sarı savunmacı onu görür görmez tam hızla üzerine atılırsa rakip yön değiştirip boşalan alana geçebilir. Kontrollü yaklaşırsa rakibin hızını azaltıp arkadaşlarına yetişme zamanı kazandırabilir. Topu kazanmadan da iyi savunma yapılabilir. Bazen rakibi kaleden uzaklaştırmak veya onu daha az tehlikeli bir pasa zorlamak, pozisyonun en değerli sonucudur."
+    },
+    {
+      "name": "02",
+      "heading": "Mesafeyi ayarlamak",
+      "kind": "duel",
+      "narration": "Savunmacının rakibe ilk yaklaşma hızını ele alalım. Top henüz pasörün ayağındayken alıcıya yakınlaşmak için zaman vardır. Pas rakibe ulaştığında bu yaklaşma kontrollü bir duruşa dönüşmelidir. Tahtadaki örnekte sarı oyuncu son birkaç adımını küçük ve dengeli yapıyor. Rakip topu sağa gösterip sola almak istese de savunmacı vücudunu yeniden yönlendirebiliyor. Çok uzakta kaldığında rakibe düşünmek için fazla zaman verir; çok yakına dengesiz girdiğinde ise bir hareketle geçilebilir. İdeal mesafe rakibin hızı, top kontrolü, bulunduğu alan ve arkadaki destekle değişir. Antrenmanda bunu bir metre kuralı olarak öğretmek yerine, oyuncuya hangi mesafede henüz tepki verebildiğini gözlemleme imkânı vermek gerekir."
+    },
+    {
+      "name": "03",
+      "heading": "Vücut yönü ve tehlikeli taraf",
+      "kind": "duel",
+      "narration": "Savunmacı sahadaki en tehlikeli yolu belirler. Kendi kalesinin merkezine açılan koridor ile çizgiye doğru uzanan koridor her zaman aynı riskte olmayabilir. Sarı savunmacı gövdesini, rakibin merkeze gitmesini zorlaştıracak biçimde konumlandırıyor. Bunu yaparken yan tarafı tamamen açmıyor, çünkü rakip o yönden de ciddi bir fırsat bulabilir. Arkasında destek futbolcusu varsa rakibi o yardıma doğru yönlendirmesi başka bir seçenek. Bu yüzden her pozisyonda çizgiye gönder şeklinde katı bir kural koymak doğru olmayabilir. Savunmacı, takımın planını ve destek oyuncusunun konumunu bilerek karar verir. İyi savunma, rakibe hiçbir seçenek bırakmak değil; rakibin seçeneklerinden daha az tehlikeli olanına doğru oyunu yönlendirmektir."
+    },
+    {
+      "name": "04",
+      "heading": "Rakibin ilk dokunuşunu okumak",
+      "kind": "receive",
+      "narration": "Bire bir mücadelede müdahale zamanını doğru seçmek çok önemlidir. Rakip topu ayağına yakın tutuyor ve dengeli duruyorsa acele müdahale tehlikeli olabilir. Eğer ilk dokunuşu gereğinden fazla açıldıysa, savunmacının topa ulaşma fırsatı artabilir. Tahtadaki ilk örnekte kırmızı oyuncu kontrolü sağlıyor. Sarı futbolcu biraz mesafe bırakıp bekliyor. İkinci örnekte kırmızı oyuncunun topu uzağa gidiyor. Sarı futbolcu topa ulaşabileceğini görüp kontrollü hareket ediyor. Bu arada oyun kurallarına uygun kalmak, rakibin güvenliğini gözetmek gerekir. Hedef rakibi düşürmek değil, topu kazanmak ya da hücumu yavaşlatmaktır. Savunmacının sabırlı kalması, müdahale fırsatını kaçırması değil, doğru fırsatı beklemesi anlamına gelir."
+    },
+    {
+      "name": "05",
+      "heading": "Sırtı kaleye dönük rakip",
+      "kind": "cover",
+      "narration": "Rakip oyuncu topu sırtı kaleye dönük aldığında savunmacının davranışı değişebilir. Tahtada kırmızı forvet gelen pası kontrol ediyor, yüzünü kaleye çevirmek istiyor. Sarı stoper kontrollü biçimde yakın durup onun dönmesini zorlaştırıyor. Fakat arkasındaki topu görmek için bütün ağırlığını rakibin bir tarafına verirse, forvet ters tarafa dönerek avantaj sağlayabilir. Stoper takım arkadaşlarının konumunu da bilmelidir. Diğer bir oyuncu rakibin devam pasını karşılayabiliyorsa stoperin sabırla konumunu koruması daha anlamlı olabilir. Forvet topu arkadaşına geri bırakırsa tehlike hemen bitmez; savunmacılar yeni pas hattını gözetler. Bu örnekte başarı, mutlaka topu söküp almak değil, forvetin rahatça dönmesini engellemek ve takımın birlikte kalmasına zaman vermektir."
+    },
+    {
+      "name": "06",
+      "heading": "İlk savunmacı ve ikinci savunmacı",
+      "kind": "cover",
+      "narration": "Bire bir mücadeleyi takım savunmasından ayırmak mümkün değildir. İlk sarı savunmacı topa sahip rakibe yaklaşırken ikinci sarı oyuncu onun arkasındaki tehlikeli alanı kapatıyor. Bu destek oyuncusu ne kadar yakın olmalı? İlk savunmacının geçilmesi ihtimalinde müdahale edebilecek, ancak diğer rakibe gereksiz boşluk bırakmayacak bir yer aramalı. İki oyuncu aynı anda topa koştuğunda rakip tek pasla ikisini birden oyundan çıkarabilir. Tahtadaki ikinci örnekte biri rakibi yavaşlatıyor, diğeri geçiş yoluna konumlanıyor. Bu sayede ilk futbolcu müdahale etmek için telaşlanmıyor. Arkadaşının desteğini bildiğinde savunma kararını daha sakin ve dengeli verebilir. Takım savunması bu küçük görev paylaşımından başlar."
+    },
+    {
+      "name": "07",
+      "heading": "Gerçek mücadele fotoğrafı",
+      "kind": "photo",
+      "narration": "Ekrandaki gerçek futbol fotoğrafı iki oyuncunun mücadele içinde olduğu bir arşiv karesi. Fotoğrafın tek bir anından kimin hangi hareketi önce yaptığını veya müdahalenin sonucunu söyleyemeyiz. Fakat bu kare, savunmada dengenin ve topa olan mesafenin önemini düşünmek için iyi bir başlangıçtır. Futbolcunun ayakları, vücut yönü ve bakışı karar anında birbirini tamamlar. Tahtadaki çizimler ise bu hareketleri yavaşlatarak farklı ihtimalleri karşılaştırmamıza yarıyor. İzlediğimiz bir maçın video kaydında da tek bir kareye dayanarak oyuncuya suç yüklemek yerine, pozisyonun öncesini ve sonrasını görmek gerekir. Rakibin yön değiştirmesinden önce savunmacının nerede olduğu, müdahaleyi nasıl açıkladığı konusunda daha fazla bilgi verebilir."
+    },
+    {
+      "name": "08",
+      "heading": "İki kapılı bire bir",
+      "kind": "exercise",
+      "narration": "Pratik bir çalışma için küçük bir alanın son çizgisine iki ayrı geçiş kapısı oluşturabiliriz. Bir hücumcu topu bu kapılardan birinden geçirmeye çalışır, bir savunmacı ise onu yavaşlatıp tehlikeli alanı korur. Her iki kapıya da gidilebildiği için savunmacı tek bir hareketi ezberleyemez. İlk aşamada hücum ve savunma kontrollü tempoda başlar. Sonra hücumcuya yön değiştirme özgürlüğü, savunmacıya da uygun anda topa müdahale imkânı verilir. Antrenör topu kazanmayı tek başarı ölçütü yapmaz. Hücumcu geçiş kapısına ulaşana kadar geçen süre, savunmacının dengesini koruma davranışı ve kurallara uygun müdahale de gözlemlenir. Çalışmanın alanı ve temposu futbolcuların fiziksel seviyesine ve güvenliğine göre ayarlanmalıdır."
+    },
+    {
+      "name": "09",
+      "heading": "Yardım oyuncusuyla ilerleme",
+      "kind": "exercise",
+      "narration": "Bir sonraki aşamada iki hücumcuya karşı iki savunmacı oynuyoruz. Hücumculardan biri topu taşırken diğeri farklı konuma geçebiliyor. İlk savunmacı rakibe yaklaşır; ikinci savunmacı hem destek hem pas hattı sorumluluğunu değerlendirir. Her iki futbolcu da topun değişen konumuna göre görevini yeniden belirler. Pas diğer rakibe gidince önceki destek oyuncusu ilk savunmacı haline gelebilir. Bu durum, oyuncuların aynı görevde durmalarını değil, oyuna göre görev değiştirmelerini sağlar. Antrenör oyunu her seferinde durdurmak yerine birkaç tekrarı gözlemleyip oyunculara kendi çözümlerini anlatma fırsatı verir. Özellikle iki futbolcunun birbirine yaptığı kısa uyarılar değerlidir. Daha sonra takımdaki diğer oyuncularla birlikte bu iletişimin aynı anlamı taşımasını sağlayabiliriz."
+    },
+    {
+      "name": "10",
+      "heading": "Gereksiz müdahale riski",
+      "kind": "duel",
+      "narration": "Bir savunmacı topa müdahale edeceğinde koşulları değerlendirmelidir. Rakibin bacağını değil topu hedeflemek ve oyun kurallarına uygun davranmak zorundadır. Tahtada kırmızı futbolcu topu içeri alırken sarı savunmacı geriden yetişiyor. Savunmacı yeterli mesafede ve dengeli değilse rakibi yavaşlatmak daha anlamlı olabilir. Ceza alanı çevresinde gereksiz sert müdahalenin sonucu yalnızca top kaybı değildir. Rakip bir serbest vuruş ya da penaltı fırsatı bulabilir. Antrenör oyuncuların güvenli, kontrollü biçimde müdahale etmelerini sağlamalı, gerektiğinde çalışmayı durdurmalıdır. Amaç futbolcuları fiziksel tehlikeye itmek değil, sahadaki riski kurallar içinde azaltmayı öğretmektir."
+    },
+    {
+      "name": "11",
+      "heading": "Bir pasla görev değişir",
+      "kind": "cover",
+      "narration": "Rakip yanındaki arkadaşına pas verdiğinde savunmacının kararı da değişebilir. İlk sarı futbolcu top taşıyana yaklaşmıştı. Pas diğer kırmızı oyuncuya gidince onun arkadaşının yeni top sahibine yönelmesi daha uygun olabilir. İlk savunmacı eski rakibine koşmayı sürdürürse merkezde bir açıklık doğabilir. Sarı futbolcular birbirlerine kısa uyarılar verip görevlerini paylaşır. Bu değişim her durumda zorunlu değildir; bazı takım planları daha yakın takip gerektirebilir. Önemli olan oyuncuların aynı anda iki farklı plan uygulamamasıdır. Pasın yönü değiştikçe baskı, destek ve güvenlik sorumlulukları yeniden değerlendirilir. Bire bir savunmayı da bu ortak kararların içinden okumak gerekir."
+    },
+    {
+      "name": "12",
+      "heading": "Bire birde başarı ölçütü",
+      "kind": "review",
+      "narration": "Bir maç izlerken savunmacının kaç kez top kazandığını saymak yararlı olabilir. Ama sadece o sayıya bakarsak bazı değerli savunma anlarını görmeyebiliriz. Bir futbolcu rakibi çizgide yavaşlatıp takımının yerleşmesini sağladı mı? Güvenli olmayan müdahaleden kaçındı mı? Rakip topu tekrar geriye oynamak zorunda kaldı mı? Arkasındaki arkadaşına uygun destek açısı bıraktı mı? Bunlar da birer savunma davranışıdır. Bire bir mücadele, yalnızca fiziksel üstünlüğün ölçülmesi değildir. Oyunun yönünü okumak, dengeyi korumak, zamanı yönetmek ve arkadaşlarınla bağlantıda kalmak çok önemlidir. Bir sonraki maçta top savunmacının değil rakibinin ayağındayken bu davranışları takip edin. Topa dokunmadan pozisyonun değerini düşüren futbolcuları fark edebilirsiniz."
+    }
+  ]
+}
