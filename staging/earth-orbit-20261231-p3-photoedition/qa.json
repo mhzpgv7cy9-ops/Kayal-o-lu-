@@ -1,0 +1,24 @@
+{
+  "title": "Yeryüzü Yörüngeden | Karalar ve sular",
+  "part": 3,
+  "file": "yeryuzu-yorungeden-p3-yeryuzu-fotograflari.mp4",
+  "durationSeconds": 540,
+  "sizeBytes": 53474144,
+  "sha256": "2a4438e7e33b33c2530cd066d178cda250ea29f97e08a48441239146b1e8e1da",
+  "format": "H264 1280x720 30fps AAC48k stereo",
+  "fullDecodePassed": true,
+  "frames": 16200,
+  "loudness": {
+    "integratedLUFS": -17.8,
+    "truePeakDBTP": -1.9
+  },
+  "sourceAudioUsed": false,
+  "sourceAudioStreams": 0,
+  "voiceSeconds": 389.77,
+  "visualSourceSeconds": 420,
+  "sourceCount": 9,
+  "audioPacketHash": "SHA256=8bc402a3804cdc239aa2b045bea551d2ea1e82a5609921e6bb448b9a4e1beb92",
+  "sourceAudioPacketHash": "SHA256=8bc402a3804cdc239aa2b045bea551d2ea1e82a5609921e6bb448b9a4e1beb92",
+  "edition": "Illustrated archive photographs; five distinct 24-second historical photographs matched to educational narration; original audio untouched",
+  "archivalPhotoSeconds": 120
+}

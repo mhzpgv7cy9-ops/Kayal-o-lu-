@@ -1,0 +1,313 @@
+{
+  "license": "NASA public-domain raw astronaut photo sequence footage; official NASA EOL conditions permit reproduction and distribution with source acknowledgment, no implied endorsement.",
+  "rightsURL": "https://eol.jsc.nasa.gov/FAQ/",
+  "nasaPolicyURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "credit": "Video courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
+  "sourceCatalog": "https://eol.jsc.nasa.gov/BeyondThePhotography/CrewEarthObservationsVideos/AutomaticallyGenerated/AutomaticallyGeneratedVideos.pl?year=latest",
+  "creditOnScreen": true,
+  "assets": [
+    {
+      "id": "s04",
+      "file": "ISS075-E-198379-202048-20260928-Day.mp4",
+      "category": "day",
+      "declaredFrames": 3670,
+      "url": "https://eol.jsc.nasa.gov/BeyondThePhotography/CrewEarthObservationsVideos/AutomaticallyGenerated/ISS075-E-198379-202048-20260928-Day.mp4",
+      "sha256": "f6030b104eab9364ee1a652a31e187a3d98aa3a7623f5ad667b6dbe70dbd30b7",
+      "sizeBytes": 64276881,
+      "durationSeconds": 146.8,
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 854,
+        "avg_frame_rate": "25/1",
+        "duration": "146.800000",
+        "nb_frames": "3670",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "audioStreams": 0,
+      "start": 5,
+      "seconds": 135
+    },
+    {
+      "id": "s05",
+      "file": "ISS075-E-81420-85033-20260822-Day.mp4",
+      "category": "day",
+      "declaredFrames": 3614,
+      "url": "https://eol.jsc.nasa.gov/BeyondThePhotography/CrewEarthObservationsVideos/AutomaticallyGenerated/ISS075-E-81420-85033-20260822-Day.mp4",
+      "sha256": "a734da76ce0412a01859ef9a2a29be11f9c52d2d9be1dfdc95b269e9762af198",
+      "sizeBytes": 77780853,
+      "durationSeconds": 144.56,
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 854,
+        "avg_frame_rate": "25/1",
+        "duration": "144.560000",
+        "nb_frames": "3614",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "audioStreams": 0,
+      "start": 5,
+      "seconds": 135
+    },
+    {
+      "id": "s07",
+      "file": "ISS074-E-818607-821908-20260714-Day.mp4",
+      "category": "day",
+      "declaredFrames": 3302,
+      "url": "https://eol.jsc.nasa.gov/BeyondThePhotography/CrewEarthObservationsVideos/AutomaticallyGenerated/ISS074-E-818607-821908-20260714-Day.mp4",
+      "sha256": "c7e3eb55f3e96f4e301191abeb516244051053ac034827111a809a9bbd94c0f8",
+      "sizeBytes": 41884031,
+      "durationSeconds": 132.08,
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 854,
+        "avg_frame_rate": "25/1",
+        "duration": "132.080000",
+        "nb_frames": "3302",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "audioStreams": 0,
+      "start": 3,
+      "seconds": 125
+    },
+    {
+      "id": "s11",
+      "file": "ISS074-E-624635-633540-20260526-Both.mp4",
+      "category": "both",
+      "declaredFrames": 8906,
+      "url": "https://eol.jsc.nasa.gov/BeyondThePhotography/CrewEarthObservationsVideos/AutomaticallyGenerated/ISS074-E-624635-633540-20260526-Both.mp4",
+      "sha256": "e2b9e1e796fc72c8acea741efa585b9a753297c51a70806d59980d1c84b1f81c",
+      "sizeBytes": 146270260,
+      "durationSeconds": 356.24,
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 854,
+        "avg_frame_rate": "25/1",
+        "duration": "356.240000",
+        "nb_frames": "8906",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "audioStreams": 0,
+      "start": 15,
+      "seconds": 145
+    }
+  ],
+  "factSources": [
+    "https://www.usgs.gov/landsat-missions/landsat-satellite-missions",
+    "https://www.usgs.gov/faqs/what-are-best-landsat-spectral-bands-use-my-research",
+    "https://science.nasa.gov/earth/earth-observatory/the-water-cycle/",
+    "https://eol.jsc.nasa.gov/FAQ/",
+    "https://svs.gsfc.nasa.gov/11761",
+    "https://science.nasa.gov/earth/earth-observatory/meandering-mississippi-river-147001/",
+    "https://science.nasa.gov/earth/earth-observatory/winter-transforms-the-mississippi-river-delta-154838/",
+    "https://science.nasa.gov/earth/earth-observatory/long-shadows-of-mongolian-mountains-152861/",
+    "https://science.nasa.gov/earth/earth-observatory/agricultural-fields-wadi-as-sirhan-basin-saudi-arabia-77300/",
+    "https://science.nasa.gov/earth/earth-observatory/azmir-turkey-50832/"
+  ],
+  "audio": "Entirely original Turkish educational narrative; offline EMA single female synthetic voice, no music; all verified source files have no audio streams. NASA did not author or endorse the narration.",
+  "sequence": [
+    {
+      "name": "p3s01",
+      "title": "Karalar ve mavi sınırlar",
+      "narration": "Yeryüzü Yörüngeden belgeselimizin üçüncü bölümüne hoş geldiniz. Bu bölümde iki bin yirmi altı yılına ait farklı gündüz yörünge gözlemleri eşliğinde, karalar ile denizler arasındaki doğal ilişkileri ve yüzeyin zamanla değişimini ele alacağız. Dünya’nın yüzeyi geniş okyanuslara, kıtalara, adalara, dağlara ve su yollarına ayrılır. Ancak bunların hiçbiri bütünüyle birbirinden kopuk değildir. Hava ve su döngüleri karaları denizlere bağlar; su aynı zamanda kayaları, toprağı ve kıyıları biçimlendirir. Uzaydan bakıldığında bu süreçlerin geniş alanlarda bıraktığı izleri görebiliriz. Görüntüler birer arşiv kaydıdır; görülen bölgenin kesin sınırlarını yalnızca görsel benzerlik üzerinden belirlemeyeceğiz."
+    },
+    {
+      "name": "p3s02",
+      "title": "Akarsuların işi",
+      "narration": "Yeryüzündeki su, eğim doğrultusunda akarak küçük derelerden büyük nehirlere ulaşabilir. Akarsu taşıdığı ince parçacıkları uygun koşullarda bırakır; kimi bölgelerdeki kaya ve toprağı aşındırır. Bu süreçler binlerce yıl boyunca vadilerin, ovaların ve nehir yataklarının şekillenmesine katkıda bulunur. Nehrin denize ulaştığı yerlerde taşınan malzemenin birikimi, uygun koşullarda delta oluşumuna yol açabilir. Dalga hareketleri, akıntılar ve insan faaliyetleri ise bu birikimleri yeniden değiştirebilir. Bir coğrafyanın uzaydan farklı tarihlerde görüntülenmesi, nehir kıvrımlarındaki ve su yüzeyindeki değişimleri incelemeye yardımcı olabilir. Bu değişimlerin nedeni hakkında karar vermek içinse diğer çevresel bilgilerle ve saha çalışmalarıyla desteklenmiş araştırmalar gerekir."
+    },
+    {
+      "name": "p3s03",
+      "title": "Kıyının hareketi",
+      "narration": "Kıyı çizgisi haritadaki sabit bir çizgi gibi görünse de doğada sürekli bir etkileşimin sonucudur. Dalga hareketi, akıntı ve gelgitler kıyıdaki kum ve başka malzemeleri taşıyabilir. Nehirler denize yeni malzeme getirirken, bazı bölgeler aşınır, bazı bölgeler genişler. Rüzgâr ve fırtınalar kısa süreli büyük değişikliklere yol açabilir. Kıyılardaki yaşam alanları da bu değişimlerden etkilenir. Uzay gözlemlerinin kıyılar açısından yararı, geniş alanları benzer bir bakış açısıyla zaman içinde inceleme olanağıdır. Buna rağmen su seviyesinin yükselmesi, gelgit ve dalgaların etkisiyle farklı saatlerde çekilmiş görüntülerin dikkatle karşılaştırılması gerekir. Her görünen değişiklik kalıcı bir kıyı değişimi olmayabilir."
+    },
+    {
+      "name": "p3s04",
+      "title": "Yükseltiler ve gölgeler",
+      "narration": "Dağlar ve platolar, Dünya’nın jeolojik geçmişinin şekillendirdiği önemli yüzey biçimleridir. Yağmur, buz, akarsular ve rüzgâr gibi süreçler bu yapıları yavaşça değiştirir. Yeryüzünün uzaydan doğal renklerle görüntülenmesinde, yükseltilerin belirginliğini artıran etkenlerden biri gölgedir. Güneş ufka yaklaştığında yüksek bir yapı daha uzun gölge oluşturabilir. Güneş yüksek olduğundaysa gölgeler kısalır. Bu farklılıklar, aynı bölgenin iki fotoğrafta farklı görünmesine yol açabilir. Araştırmacılar yeryüzünün yüksekliğini daha kesin ölçmek için çeşitli haritalama ve algılama teknikleri kullanırlar. Tek başına kameranın gördüğü gölge, doğru açı ve ölçek bilgisi olmadan her yapının yüksekliğini kesin olarak söylemez."
+    },
+    {
+      "name": "p3s05",
+      "title": "Tarımın desenleri",
+      "narration": "Yeryüzündeki doğal biçimlerin yanında insanların oluşturduğu düzenler de geniş ölçekli fotoğraflarda görülebilir. Tarlalar kimi bölgelerde birbirlerini düzenli çizgilerle takip eder, kimi yerlerde doğal eğime ve arazinin biçimine uyum sağlar. Sulama, toprak yapısı ve ekilen bitkiler, arazinin zaman içindeki görünüşünü değiştirebilir. Ancak gözle görülen renkler üzerinden tek başına hangi ürünün yetiştiğini veya ne kadar su kullanıldığını belirlemek güvenilir değildir. Tarımsal araştırmalar, çeşitli dalga boylarındaki uydu verilerini, hava bilgilerini ve yerdeki gözlemleri birlikte değerlendirir. Bu sayede bitkilerin gelişimi ve su ihtiyacı hakkında daha ayrıntılı bilgiler elde edilebilir. Geniş bakış açısı ile yerel bilgi birbirini tamamlar."
+    },
+    {
+      "name": "p3s06",
+      "title": "Görünenin ötesinde",
+      "narration": "İnsan gözü, elektromanyetik ışınımın yalnızca görünür ışık dediğimiz bölümünü algılar. Dünya’yı incelemek üzere tasarlanan bazı uydular ise bu sınırın dışında kalan dalga boylarını da ölçer. Örneğin yakın kızılötesi bölgede sağlıklı bitkilerin yansıma özellikleri, su yüzeyinin özelliklerinden belirgin biçimde farklı olabilir. Isıl kızılötesi ölçümler, yüzeyden yayılan enerjiyle ilişkili bilgiler sağlar. Bu ölçümler bazen renkli görseller halinde sunulur; seçilen renkler bilimsel bir özelliği vurgulamak için atanmış olabilir. Böyle bir haritanın doğal renkli bir fotoğrafla aynı şey olmadığını hatırlamak gerekir. Bizim izlediğimiz arşiv kayıtları gerçek fotoğraf dizileridir; diğer ölçümlerle birlikte araştırılabilecek coğrafi bağlam sunarlar."
+    },
+    {
+      "name": "p3s07",
+      "title": "Yıllara yayılan gözlemler",
+      "narration": "Bin dokuz yüz yetmiş iki yılında başlayan Landsat uydu gözlem programı, yeryüzünün değişimini uzun süreli olarak inceleme olanağı sağlamıştır. Amerikan uzay ajansı Nasa ve Amerikan Jeoloji Araştırmaları Kurumu tarafından yürütülen bu program, karaların uzaydan düzenli olarak gözlemlenmesine dayanır. Aynı bölgenin farklı yıllardaki verilerini karşılaştırmak, yerleşimin genişlemesi, yüzey sularındaki değişimler veya doğal bitki örtüsündeki dönüşümler gibi soruları araştırmaya yardımcı olabilir. Burada izlediğimiz görüntüler Landsat kaydı değil, uzay istasyonunda çekilmiş fotoğraflardır. İki gözlem yaklaşımı farklı araçlar kullanır. Ama temel düşünce aynıdır: Dünya’nın yüzeyini anlamak için farklı tarihlerde ve farklı yöntemlerle elde edilmiş güvenilir bilgiler çok değerlidir."
+    },
+    {
+      "name": "p3s08",
+      "title": "İnsan ve doğal çevre",
+      "narration": "Bir kentin, bir yolun, bir tarlanın ya da bir su rezervuarının uzaktan görülmesi, insan faaliyetleri ile doğal çevre arasındaki ilişkileri düşündürür. Şehirlerin büyümesi, tarım arazilerinin kullanımı ve suya erişim gibi konular, yerel insanların kararlarıyla ilgilidir. Uzay gözlemleri bu süreçlerin geniş ölçekte nasıl bir araya geldiğini anlamaya yardımcı olabilir. Ancak bir fotoğraf insan yaşamının bütün ayrıntılarını göstermez. Ekonomik koşullar, toplumsal ihtiyaçlar ve yerel deneyimler gibi bilgiler de gerekir. Bu nedenle Dünya’yı uzaydan incelemenin amacı insanların yerine uzaktan karar vermek değil, onların yaşadığı çevre hakkında daha kapsamlı ve güvenilir bir anlayış geliştirmektir. Veriyi doğru yorumlamak, onu elde etmek kadar önemlidir."
+    },
+    {
+      "name": "p3s09",
+      "title": "Bir gezegenin izleri",
+      "narration": "Dünya’nın görüntülerinde kalıcı gibi görünen birçok özellik, çok farklı zaman ölçeklerinde değişir. Bir bulut birkaç dakika içinde dağılabilir; bir tarla mevsimle farklılaşabilir; bir kıyı yıllar boyunca hareket edebilir. Daha büyük jeolojik yapılar ise çok daha uzun süreçlerin ürünüdür. Bu nedenle uzaydan bakmak bize yalnızca mesafe değil, zaman hakkında da düşünme fırsatı verir. Geçmişte çekilmiş bir kayıt, gelecekteki gözlemler için değerli bir karşılaştırma noktası olabilir. Yeryüzü Yörüngeden belgeselimizin bir sonraki bölümünde, Güneş battığında gezegenin görünüşünün nasıl değiştiğini, şehir ışıklarını ve karanlığın içindeki doğal ışık olaylarını ele alacağız. Şimdilik gündüz arşivinin gerçek görüntüleriyle baş başa kalalım."
+    }
+  ],
+  "voiceStats": [
+    {
+      "name": "p3s01",
+      "seconds": 41.01,
+      "tempo": 1,
+      "originalVoiceSha256": "7e475edb6d492e1afd2b311473fabd50cdd9bc5aa0d51ac01df80ba7aa0ce819"
+    },
+    {
+      "name": "p3s02",
+      "seconds": 45.46,
+      "tempo": 1,
+      "originalVoiceSha256": "9c9951f407e8f4dca402fd23679b80dbe6c19be8cf21b92666969344a868448c"
+    },
+    {
+      "name": "p3s03",
+      "seconds": 42.17,
+      "tempo": 1,
+      "originalVoiceSha256": "0069c0ffbb9543ce4bac57ca82f7610566cc208c7d9af4d577da2b02281008ab"
+    },
+    {
+      "name": "p3s04",
+      "seconds": 42.58,
+      "tempo": 1,
+      "originalVoiceSha256": "e7c3e58ea17d0159dcce18729a91c4430db4d70d54a7300247296aa05316dffe"
+    },
+    {
+      "name": "p3s05",
+      "seconds": 43.17,
+      "tempo": 1,
+      "originalVoiceSha256": "4408c8e31ac5ca70e4347c203d73222337b57a23e59c0f96211ed9a9037821bf"
+    },
+    {
+      "name": "p3s06",
+      "seconds": 43.7,
+      "tempo": 1,
+      "originalVoiceSha256": "208585e98b9f177103e04b9e96c87df7e94117ae3919bc6c9342b44459971ed3"
+    },
+    {
+      "name": "p3s07",
+      "seconds": 45.32,
+      "tempo": 1,
+      "originalVoiceSha256": "6a06053f86eb40b4c55d441b6a4622ea225185b35e5e08dfcf9ecdf3a5bfd943"
+    },
+    {
+      "name": "p3s08",
+      "seconds": 43.88,
+      "tempo": 1,
+      "originalVoiceSha256": "ff095988df7802494a25f681aa8d6f2e1e325198fef76ac5af8e61ef7be05f01"
+    },
+    {
+      "name": "p3s09",
+      "seconds": 42.48,
+      "tempo": 1,
+      "originalVoiceSha256": "0e1b9f63589b65699bca6583f6f1c5736f992125b0ce5d56ed146b9610ba4bd4"
+    }
+  ],
+  "visualTreatment": "420 seconds of original unmodified 2026 photo-time-lapse motion footage, plus five distinct 24-second unannotated NASA original archival photographs (120 seconds total) dated and labelled. Original narration and timing preserved exactly, entire source frame proportionally fitted.",
+  "originalEdition": {
+    "sha256": "201643a198b1d0c5807dbe055fd6efed58641d69d956be8df99b36614c32948e",
+    "commit": "15252ea4ca1bccb93e56fe6ec57063af782e7046"
+  },
+  "archivalPhotos": [
+    {
+      "id": "river",
+      "mission": "ISS062",
+      "frame": "121160",
+      "capture": "2020-04-02",
+      "label": "Mississippi Nehri · ABD",
+      "start": 76,
+      "seconds": 24,
+      "sourcePage": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS062&roll=E&frame=121160",
+      "factPage": "https://science.nasa.gov/earth/earth-observatory/meandering-mississippi-river-147001/",
+      "url": "https://eol.jsc.nasa.gov/DatabaseImages/ESC/large/ISS062/ISS062-E-121160.JPG",
+      "width": 5568,
+      "height": 3712,
+      "sha256": "8e3e6fe61b6dc6446683db15d40cc8c5b30f1070f5317968e33dfb9df725b048",
+      "sizeBytes": 3844117
+    },
+    {
+      "id": "delta",
+      "mission": "ISS072",
+      "frame": "575684",
+      "capture": "2025-01-24",
+      "label": "Mississippi Deltası · ABD",
+      "start": 138,
+      "seconds": 24,
+      "sourcePage": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS072&roll=E&frame=575684",
+      "factPage": "https://science.nasa.gov/earth/earth-observatory/winter-transforms-the-mississippi-river-delta-154838/",
+      "url": "https://eol.jsc.nasa.gov/DatabaseImages/ESC/large/ISS072/ISS072-E-575684.JPG",
+      "width": 8256,
+      "height": 5504,
+      "sha256": "70785af575e0030cef0dc67cf9bc82ea8a2adf00956d98c715b597565453465a",
+      "sizeBytes": 10533079
+    },
+    {
+      "id": "mountains",
+      "mission": "ISS070",
+      "frame": "80527",
+      "capture": "2024-01-25",
+      "label": "Gobi Altay Dağları · Moğolistan",
+      "start": 196,
+      "seconds": 24,
+      "sourcePage": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS070&roll=E&frame=80527",
+      "factPage": "https://science.nasa.gov/earth/earth-observatory/long-shadows-of-mongolian-mountains-152861/",
+      "url": "https://eol.jsc.nasa.gov/DatabaseImages/ESC/large/ISS070/ISS070-E-80527.JPG",
+      "width": 5568,
+      "height": 3712,
+      "sha256": "9c829e58916f9fa896379243e6accfda514b763744c9bf01977b7fb8ff7246d9",
+      "sizeBytes": 2867922
+    },
+    {
+      "id": "farms",
+      "mission": "ISS030",
+      "frame": "90918",
+      "capture": "2012-02-21",
+      "label": "Vadi Es-Sirhan tarım alanları · Suudi Arabistan",
+      "start": 254,
+      "seconds": 24,
+      "sourcePage": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS030&roll=E&frame=90918",
+      "factPage": "https://science.nasa.gov/earth/earth-observatory/agricultural-fields-wadi-as-sirhan-basin-saudi-arabia-77300/",
+      "url": "https://eol.jsc.nasa.gov/DatabaseImages/ESC/large/ISS030/ISS030-E-90918.JPG",
+      "width": 4288,
+      "height": 2848,
+      "sha256": "298bceb1b4cd1ea0c69c5d10f4ccd4b71559832082e4fcbfe974dfee425fb10a",
+      "sizeBytes": 1101657
+    },
+    {
+      "id": "izmir",
+      "mission": "ISS027",
+      "frame": "33889",
+      "capture": "2011-05-16",
+      "label": "İzmir Körfezi ve kent dokusu · Türkiye",
+      "start": 436,
+      "seconds": 24,
+      "sourcePage": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS027&roll=E&frame=33889",
+      "factPage": "https://science.nasa.gov/earth/earth-observatory/azmir-turkey-50832/",
+      "url": "https://eol.jsc.nasa.gov/DatabaseImages/ESC/large/ISS027/ISS027-E-33889.JPG",
+      "width": 4288,
+      "height": 2929,
+      "sha256": "06cbac337f6fd65efefe75cc4dfc14c495a26701f456b2f69d0852e235b5a545",
+      "sizeBytes": 1506642
+    }
+  ]
+}
