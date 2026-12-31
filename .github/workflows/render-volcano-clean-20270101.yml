@@ -1,0 +1,42 @@
+name: Kilauea clean documentary edit (isolated)
+on:
+  push:
+    branches: ['staging/volcano-clean-20270101']
+    paths: ['.github/workflows/render-volcano-clean-20270101.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    if: github.ref == 'refs/heads/staging/volcano-clean-20270101'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/volcano-clean-20270101
+          fetch-depth: 1
+          sparse-checkout: |
+            staging/volcano-clean-20270101
+      - name: Clean original USGS video with verified archival stills; preserve voice packets
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$GITHUB_WORKSPACE/staging/volcano-clean-20270101"
+          work="$RUNNER_TEMP/volcano-clean"
+          mkdir -p "$work"
+          cp "$root/clean.py" "$root/clean.json" "$work/"
+          cd "$work"
+          echo '11ca54569d0538606853e18d198d04ef74bce47ef07beb0dc6a6327469d8bfda  clean.py' | sha256sum -c -
+          echo 'd684abb915207dd86159b1efbebb62a5f9f83d1f04d7ef0519ac51124df2452d  clean.json' | sha256sum -c -
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq; sudo apt-get install -y ffmpeg fonts-dejavu-core; fi
+          python3 -c 'from PIL import Image' || python3 -m pip install --disable-pip-version-check pillow
+          python3 clean.py
+          (cd out/p1; sha256sum -c manifest.sha256)
+          (cd out/p2; sha256sum -c manifest.sha256)
+          cp -R out/p1 out/p2 "$root/"
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add 'staging/volcano-clean-20270101'
+          git commit -m "Verified clean original documentary, remove black title and logo cards, preserve narration"
+          git push origin HEAD:refs/heads/staging/volcano-clean-20270101
