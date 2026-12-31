@@ -1,0 +1,11 @@
+{
+  "targetSeconds": 1155.0,
+  "originalVoiceSeconds": 1012.49,
+  "tempo": 0.8968024800708592,
+  "actualVoiceSeconds": 1128.6989583333334,
+  "pauseRangeFrames": [
+    9,
+    10
+  ],
+  "creditSeconds": 6.0
+}

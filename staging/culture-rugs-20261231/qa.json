@@ -1,0 +1,27 @@
+{
+  "id": "culture-anatolian-carpets-20261231",
+  "title": "İlmek İlmek Anadolu: Halıların Dili",
+  "durationSeconds": 1155.0,
+  "frames": 34650,
+  "bytes": 85077532,
+  "sha256": "9871d7f7608ae04376f3b7f317d4163779e2e1e5cb0c6db4c06e4ebb743e087d",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "integratedLufs": -18.1,
+  "truePeakDbfs": -1.7,
+  "authenticCC0Artworks": 27,
+  "distinctImageHashes": 27,
+  "passages": 60,
+  "timing": {
+    "targetSeconds": 1155.0,
+    "originalVoiceSeconds": 1012.49,
+    "tempo": 0.8968024800708592,
+    "actualVoiceSeconds": 1128.6989583333334,
+    "pauseRangeFrames": [
+      9,
+      10
+    ],
+    "creditSeconds": 6.0
+  },
+  "noMusic": true
+}

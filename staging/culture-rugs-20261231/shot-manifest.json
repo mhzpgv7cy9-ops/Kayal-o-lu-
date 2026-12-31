@@ -1,0 +1,486 @@
+[
+  {
+    "name": "01-ilmek-1",
+    "imageId": 445364,
+    "frames": 541,
+    "retimedSeconds": 17.716,
+    "sourceSeconds": 15.89,
+    "pauseFrames": 9
+  },
+  {
+    "name": "01-ilmek-2",
+    "imageId": 458739,
+    "frames": 554,
+    "retimedSeconds": 18.117,
+    "sourceSeconds": 16.25,
+    "pauseFrames": 10
+  },
+  {
+    "name": "01-ilmek-3",
+    "imageId": 455276,
+    "frames": 628,
+    "retimedSeconds": 20.579,
+    "sourceSeconds": 18.46,
+    "pauseFrames": 10
+  },
+  {
+    "name": "02-cozgu-atki-1",
+    "imageId": 452621,
+    "frames": 499,
+    "retimedSeconds": 16.325,
+    "sourceSeconds": 14.65,
+    "pauseFrames": 9
+  },
+  {
+    "name": "02-cozgu-atki-2",
+    "imageId": 453317,
+    "frames": 570,
+    "retimedSeconds": 18.653,
+    "sourceSeconds": 16.73,
+    "pauseFrames": 10
+  },
+  {
+    "name": "02-cozgu-atki-3",
+    "imageId": 455276,
+    "frames": 573,
+    "retimedSeconds": 18.74,
+    "sourceSeconds": 16.81,
+    "pauseFrames": 10
+  },
+  {
+    "name": "03-dugumler-1",
+    "imageId": 456970,
+    "frames": 548,
+    "retimedSeconds": 17.949,
+    "sourceSeconds": 16.1,
+    "pauseFrames": 9
+  },
+  {
+    "name": "03-dugumler-2",
+    "imageId": 452581,
+    "frames": 566,
+    "retimedSeconds": 18.517,
+    "sourceSeconds": 16.61,
+    "pauseFrames": 10
+  },
+  {
+    "name": "03-dugumler-3",
+    "imageId": 452553,
+    "frames": 559,
+    "retimedSeconds": 18.294,
+    "sourceSeconds": 16.41,
+    "pauseFrames": 10
+  },
+  {
+    "name": "04-ilk-ornekler-1",
+    "imageId": 452621,
+    "frames": 585,
+    "retimedSeconds": 19.196,
+    "sourceSeconds": 17.22,
+    "pauseFrames": 9
+  },
+  {
+    "name": "04-ilk-ornekler-2",
+    "imageId": 448133,
+    "frames": 566,
+    "retimedSeconds": 18.525,
+    "sourceSeconds": 16.62,
+    "pauseFrames": 10
+  },
+  {
+    "name": "04-ilk-ornekler-3",
+    "imageId": 453317,
+    "frames": 601,
+    "retimedSeconds": 19.688,
+    "sourceSeconds": 17.66,
+    "pauseFrames": 10
+  },
+  {
+    "name": "05-resim-hali-1",
+    "imageId": 453317,
+    "frames": 586,
+    "retimedSeconds": 19.232,
+    "sourceSeconds": 17.25,
+    "pauseFrames": 9
+  },
+  {
+    "name": "05-resim-hali-2",
+    "imageId": 456970,
+    "frames": 582,
+    "retimedSeconds": 19.064,
+    "sourceSeconds": 17.1,
+    "pauseFrames": 10
+  },
+  {
+    "name": "05-resim-hali-3",
+    "imageId": 445297,
+    "frames": 522,
+    "retimedSeconds": 17.044,
+    "sourceSeconds": 15.29,
+    "pauseFrames": 10
+  },
+  {
+    "name": "06-holbayn-1",
+    "imageId": 456970,
+    "frames": 574,
+    "retimedSeconds": 18.83,
+    "sourceSeconds": 16.89,
+    "pauseFrames": 9
+  },
+  {
+    "name": "06-holbayn-2",
+    "imageId": 452581,
+    "frames": 582,
+    "retimedSeconds": 19.064,
+    "sourceSeconds": 17.1,
+    "pauseFrames": 10
+  },
+  {
+    "name": "06-holbayn-3",
+    "imageId": 452581,
+    "frames": 484,
+    "retimedSeconds": 15.797,
+    "sourceSeconds": 14.17,
+    "pauseFrames": 10
+  },
+  {
+    "name": "07-lotto-1",
+    "imageId": 445297,
+    "frames": 606,
+    "retimedSeconds": 19.867,
+    "sourceSeconds": 17.82,
+    "pauseFrames": 9
+  },
+  {
+    "name": "07-lotto-2",
+    "imageId": 447571,
+    "frames": 615,
+    "retimedSeconds": 20.134,
+    "sourceSeconds": 18.06,
+    "pauseFrames": 10
+  },
+  {
+    "name": "07-lotto-3",
+    "imageId": 447570,
+    "frames": 545,
+    "retimedSeconds": 17.816,
+    "sourceSeconds": 15.98,
+    "pauseFrames": 10
+  },
+  {
+    "name": "08-usak-1",
+    "imageId": 445364,
+    "frames": 550,
+    "retimedSeconds": 18.026,
+    "sourceSeconds": 16.17,
+    "pauseFrames": 9
+  },
+  {
+    "name": "08-usak-2",
+    "imageId": 451471,
+    "frames": 568,
+    "retimedSeconds": 18.573,
+    "sourceSeconds": 16.66,
+    "pauseFrames": 10
+  },
+  {
+    "name": "08-usak-3",
+    "imageId": 447568,
+    "frames": 522,
+    "retimedSeconds": 17.045,
+    "sourceSeconds": 15.29,
+    "pauseFrames": 10
+  },
+  {
+    "name": "09-madalyon-1",
+    "imageId": 445311,
+    "frames": 552,
+    "retimedSeconds": 18.083,
+    "sourceSeconds": 16.22,
+    "pauseFrames": 9
+  },
+  {
+    "name": "09-madalyon-2",
+    "imageId": 452369,
+    "frames": 651,
+    "retimedSeconds": 21.34,
+    "sourceSeconds": 19.14,
+    "pauseFrames": 10
+  },
+  {
+    "name": "09-madalyon-3",
+    "imageId": 452375,
+    "frames": 609,
+    "retimedSeconds": 19.956,
+    "sourceSeconds": 17.9,
+    "pauseFrames": 10
+  },
+  {
+    "name": "10-beyaz-zemin-1",
+    "imageId": 451722,
+    "frames": 516,
+    "retimedSeconds": 16.867,
+    "sourceSeconds": 15.13,
+    "pauseFrames": 9
+  },
+  {
+    "name": "10-beyaz-zemin-2",
+    "imageId": 451722,
+    "frames": 587,
+    "retimedSeconds": 19.231,
+    "sourceSeconds": 17.25,
+    "pauseFrames": 10
+  },
+  {
+    "name": "10-beyaz-zemin-3",
+    "imageId": 453237,
+    "frames": 607,
+    "retimedSeconds": 19.868,
+    "sourceSeconds": 17.82,
+    "pauseFrames": 10
+  },
+  {
+    "name": "11-bellini-1",
+    "imageId": 447567,
+    "frames": 611,
+    "retimedSeconds": 20.045,
+    "sourceSeconds": 17.98,
+    "pauseFrames": 9
+  },
+  {
+    "name": "11-bellini-2",
+    "imageId": 447548,
+    "frames": 608,
+    "retimedSeconds": 19.9,
+    "sourceSeconds": 17.85,
+    "pauseFrames": 10
+  },
+  {
+    "name": "11-bellini-3",
+    "imageId": 447567,
+    "frames": 615,
+    "retimedSeconds": 20.134,
+    "sourceSeconds": 18.06,
+    "pauseFrames": 10
+  },
+  {
+    "name": "12-avrupa-1",
+    "imageId": 447548,
+    "frames": 593,
+    "retimedSeconds": 19.463,
+    "sourceSeconds": 17.46,
+    "pauseFrames": 9
+  },
+  {
+    "name": "12-avrupa-2",
+    "imageId": 451471,
+    "frames": 617,
+    "retimedSeconds": 20.221,
+    "sourceSeconds": 18.14,
+    "pauseFrames": 10
+  },
+  {
+    "name": "12-avrupa-3",
+    "imageId": 447570,
+    "frames": 637,
+    "retimedSeconds": 20.893,
+    "sourceSeconds": 18.74,
+    "pauseFrames": 10
+  },
+  {
+    "name": "13-saray-1",
+    "imageId": 452553,
+    "frames": 580,
+    "retimedSeconds": 19.008,
+    "sourceSeconds": 17.05,
+    "pauseFrames": 9
+  },
+  {
+    "name": "13-saray-2",
+    "imageId": 447509,
+    "frames": 578,
+    "retimedSeconds": 18.918,
+    "sourceSeconds": 16.97,
+    "pauseFrames": 10
+  },
+  {
+    "name": "13-saray-3",
+    "imageId": 452369,
+    "frames": 593,
+    "retimedSeconds": 19.422,
+    "sourceSeconds": 17.42,
+    "pauseFrames": 10
+  },
+  {
+    "name": "14-seccade-1",
+    "imageId": 452570,
+    "frames": 577,
+    "retimedSeconds": 18.92,
+    "sourceSeconds": 16.98,
+    "pauseFrames": 9
+  },
+  {
+    "name": "14-seccade-2",
+    "imageId": 447520,
+    "frames": 533,
+    "retimedSeconds": 17.402,
+    "sourceSeconds": 15.61,
+    "pauseFrames": 10
+  },
+  {
+    "name": "14-seccade-3",
+    "imageId": 447541,
+    "frames": 552,
+    "retimedSeconds": 18.039,
+    "sourceSeconds": 16.18,
+    "pauseFrames": 10
+  },
+  {
+    "name": "15-ladik-1",
+    "imageId": 452570,
+    "frames": 608,
+    "retimedSeconds": 19.953,
+    "sourceSeconds": 17.9,
+    "pauseFrames": 9
+  },
+  {
+    "name": "15-ladik-2",
+    "imageId": 447520,
+    "frames": 578,
+    "retimedSeconds": 18.922,
+    "sourceSeconds": 16.98,
+    "pauseFrames": 10
+  },
+  {
+    "name": "15-ladik-3",
+    "imageId": 447509,
+    "frames": 580,
+    "retimedSeconds": 18.976,
+    "sourceSeconds": 17.02,
+    "pauseFrames": 10
+  },
+  {
+    "name": "16-gordes-1",
+    "imageId": 458739,
+    "frames": 580,
+    "retimedSeconds": 19.02,
+    "sourceSeconds": 17.06,
+    "pauseFrames": 9
+  },
+  {
+    "name": "16-gordes-2",
+    "imageId": 458739,
+    "frames": 561,
+    "retimedSeconds": 18.338,
+    "sourceSeconds": 16.45,
+    "pauseFrames": 10
+  },
+  {
+    "name": "16-gordes-3",
+    "imageId": 451690,
+    "frames": 506,
+    "retimedSeconds": 16.501,
+    "sourceSeconds": 14.81,
+    "pauseFrames": 10
+  },
+  {
+    "name": "17-kula-1",
+    "imageId": 447541,
+    "frames": 546,
+    "retimedSeconds": 17.899,
+    "sourceSeconds": 16.06,
+    "pauseFrames": 9
+  },
+  {
+    "name": "17-kula-2",
+    "imageId": 447541,
+    "frames": 628,
+    "retimedSeconds": 20.578,
+    "sourceSeconds": 18.46,
+    "pauseFrames": 10
+  },
+  {
+    "name": "17-kula-3",
+    "imageId": 447548,
+    "frames": 587,
+    "retimedSeconds": 19.227,
+    "sourceSeconds": 17.25,
+    "pauseFrames": 10
+  },
+  {
+    "name": "18-koyler-1",
+    "imageId": 447573,
+    "frames": 594,
+    "retimedSeconds": 19.497,
+    "sourceSeconds": 17.49,
+    "pauseFrames": 9
+  },
+  {
+    "name": "18-koyler-2",
+    "imageId": 447573,
+    "frames": 500,
+    "retimedSeconds": 16.332,
+    "sourceSeconds": 14.65,
+    "pauseFrames": 10
+  },
+  {
+    "name": "18-koyler-3",
+    "imageId": 452581,
+    "frames": 610,
+    "retimedSeconds": 19.999,
+    "sourceSeconds": 17.94,
+    "pauseFrames": 10
+  },
+  {
+    "name": "19-kilim-1",
+    "imageId": 455276,
+    "frames": 561,
+    "retimedSeconds": 18.384,
+    "sourceSeconds": 16.49,
+    "pauseFrames": 9
+  },
+  {
+    "name": "19-kilim-2",
+    "imageId": 455276,
+    "frames": 580,
+    "retimedSeconds": 18.975,
+    "sourceSeconds": 17.02,
+    "pauseFrames": 10
+  },
+  {
+    "name": "19-kilim-3",
+    "imageId": 451690,
+    "frames": 581,
+    "retimedSeconds": 19.015,
+    "sourceSeconds": 17.06,
+    "pauseFrames": 10
+  },
+  {
+    "name": "20-miras-1",
+    "imageId": 445364,
+    "frames": 560,
+    "retimedSeconds": 18.338,
+    "sourceSeconds": 16.45,
+    "pauseFrames": 9
+  },
+  {
+    "name": "20-miras-2",
+    "imageId": 458739,
+    "frames": 544,
+    "retimedSeconds": 17.797,
+    "sourceSeconds": 15.97,
+    "pauseFrames": 10
+  },
+  {
+    "name": "20-miras-3",
+    "imageId": 447541,
+    "frames": 624,
+    "retimedSeconds": 20.447,
+    "sourceSeconds": 18.34,
+    "pauseFrames": 10
+  },
+  {
+    "name": "closing-credit",
+    "frames": 180
+  }
+]
