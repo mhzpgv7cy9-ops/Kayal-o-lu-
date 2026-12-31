@@ -1,0 +1,117 @@
+{
+  "part": 3,
+  "title": "Derin Deniz | Keşif robotu ve okyanus çukuru",
+  "output": "derin-deniz-p3.mp4",
+  "assets": [
+    {
+      "file": "06.mp4",
+      "dive": "10",
+      "dateTR": "9 Kasım 2021",
+      "sourceFilename": "EX2107_VID_20211109T171459Z_ROVHD_Low.mp4",
+      "url": "https://data.nodc.noaa.gov/oer/video/EX2107/Video/EX2107_DIVE10_20211109/Compressed/EX2107_VID_20211109T171459Z_ROVHD_Low.mp4",
+      "sizeBytes": 68510135,
+      "sha256": "5f412b7d6e0336e122505c96a5b826cf28eca752035fd28863116d11d0ec776c",
+      "durationSeconds": 300.074667,
+      "startSeconds": 20,
+      "endSeconds": 260,
+      "creator": "NOAA Ocean Exploration, Windows to the Deep 2021",
+      "license": "Public domain, expedition-specific official permission"
+    },
+    {
+      "file": "06b.mp4",
+      "dive": "08",
+      "dateTR": "5 Kasım 2021",
+      "sourceFilename": "EX2107_VID_20211105T162000Z_ROVHD_Low.mp4",
+      "url": "https://data.nodc.noaa.gov/oer/video/EX2107/Video/EX2107_DIVE08_20211105/Compressed/EX2107_VID_20211105T162000Z_ROVHD_Low.mp4",
+      "sizeBytes": 68803150,
+      "sha256": "f93e7c22dfb6a43a625873117bd38746337aca314272f0fe3f2712def1ed189e",
+      "durationSeconds": 299.989333,
+      "startSeconds": 20,
+      "endSeconds": 260,
+      "creator": "NOAA Ocean Exploration, Windows to the Deep 2021",
+      "license": "Public domain, expedition-specific official permission"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "s05a",
+      "title": "Araştırma robotunun yakınından",
+      "narration": "Derin Deniz belgeselimizin üçüncü bölümünde, okyanus keşfini mümkün kılan araçlar ve araştırma yöntemleri üzerinde duruyoruz. Dokuz Kasım iki bin yirmi birde yapılan onuncu dalışta, Florida'nın batısındaki derin deniz yamacında bulunan bir saha araştırıldı. Kamera, deniz tabanının kayalık bölümlerini ve zaman zaman araştırma aracının parçalarını gösteriyor. Böyle bir robotun görevi, karanlık ve ulaşılması güç alanlarda dikkatli biçimde ilerlemek ve çevreyi kayda almaktır. Gemi üzerindeki kumanda ekibi, kameranın sağladığı görüntülerle aracın bulunduğu çevreyi izler. Okyanusun büyük bir bölümü insan gözünün doğrudan ulaşamayacağı derinliktedir. Bu yüzden robotlu keşif araçları, bilimsel araştırmalar için son derece değerlidir. Görüntüler, dalış sırasında yapılan gerçek gözlemleri hiçbir canlandırma katmadan bugüne taşıyor.",
+      "slot": 0,
+      "sourceFile": "06.mp4",
+      "sourceTimeStart": 20,
+      "sourceTimeEnd": 80
+    },
+    {
+      "name": "s05b",
+      "title": "Kayalık bir ortamda gözlem",
+      "narration": "Kameranın önündeki kayalık yüzeyler, derin denizdeki yaşam alanlarının jeolojik yapıyla ilişkisini düşünmemizi sağlıyor. Bir deniz tabanının bazı bölümlerinde tortular birikirken diğerlerinde sert kayalar açığa çıkabilir. Bu yüzeylerin uygun olanlarına farklı canlılar tutunur. Böylece çevresel koşullar, jeoloji ve canlıların dağılımı birlikte değerlendirilir. Araştırma aracının yaklaşması sırasında ışıkla aydınlanan küçük ayrıntılar, bilim ekibinin karar vermesine yardımcı olur. Araç üzerindeki mekanizmalar, bilimsel amaçlar doğrultusunda kontrollü çalışmalar yapabilmek için kullanılan ekipmanların bir parçasıdır. Görüntünün kenarında bunların görünmesi, izlediğimiz sahnenin bir akvaryumdan değil, suyun altında çalışan gerçek bir araştırma sisteminden kaydedildiğini hatırlatıyor. Her dalış, bulunduğu çevre hakkında bilgi toplamak üzere önceden hazırlanmış bilimsel bir planın parçasıdır.",
+      "slot": 1,
+      "sourceFile": "06.mp4",
+      "sourceTimeStart": 80,
+      "sourceTimeEnd": 140
+    },
+    {
+      "name": "s05c",
+      "title": "Nadir bir kalamar karşılaşması",
+      "narration": "İzlediğimiz onuncu dalışın bilimsel açıdan en ilginç olaylarından biri, çok nadir görülen bir büyük yüzgeçli kalamarın araştırma kameralarına yakalanmasıydı. Bu kayıt, aynı gün yapılan dalışın başka bir bölümünde gerçekleşti. Büyük yüzgeçli kalamarların çok uzun kolları ve uzantıları, onları sıra dışı görünümlü deniz canlıları arasına sokar. Bilim insanları bu uzantıların besin yakalamaya yardımcı olabileceğini düşünüyorlar; ancak yaşamlarının bazı yönleri hâlâ araştırılıyor. Böyle bir canlıyla karşılaşmak, okyanusun derinlikleri konusunda öğrenilecek ne kadar çok şey bulunduğunu gösterir. Araştırma kameraları, insanların nadiren gözlemleyebildikleri organizmaların doğal ortamlarında nasıl göründüğünü kayda alabilir. Nadir gözlemlerin araştırmacılar arasında paylaşılması, ilgili hayvanların davranışları hakkında zaman içinde daha fazla bilgi edinilmesine yardımcı olur.",
+      "slot": 2,
+      "sourceFile": "06.mp4",
+      "sourceTimeStart": 140,
+      "sourceTimeEnd": 200
+    },
+    {
+      "name": "s05d",
+      "title": "Keşif verilerini paylaşmak",
+      "narration": "Bir araştırma ekibinin yaptığı gözlem, veriler açıkça paylaşıldığında başka bilim insanlarının çalışmalarını da zenginleştirebilir. Bu seferdeki görüntüler ve diğer ölçümler, ilgili kamu kurumunun arşivlerinde araştırmacılara sunuluyor. Görüntünün kaydedildiği zaman ve dalış, araştırmacıların hangi çevrede hangi gözlemlerin yapıldığını anlamasını kolaylaştırır. Ayrıca deniz tabanında görülen kayaların, canlıların ve akıntıların ayrıntıları, birlikte değerlendirildiğinde daha geniş bir bilimsel resim ortaya çıkar. Böylece aynı görüntü bir biyolog için başka, bir jeolog için başka soruların yanıtlanmasına yardımcı olabilir. Derin deniz keşfi, teknolojinin farklı bilim alanlarını buluşturduğu önemli araştırmalardan biridir. Şimdi yeniden başka bir dalışın kayıtlarına geçeceğiz. Bu kez araştırma gemisinin bilim ekibi, daha önce haritalarında fark ettiği sıra dışı bir deniz tabanı çukurunun çevresinde çalışıyor.",
+      "slot": 3,
+      "sourceFile": "06.mp4",
+      "sourceTimeStart": 200,
+      "sourceTimeEnd": 260
+    },
+    {
+      "name": "s06a",
+      "title": "Okyanusun dibinde bir çukur",
+      "narration": "Beş Kasım iki bin yirmi bir tarihinde gerçekleştirilen sekizinci dalışta, Blake platosunun doğu kenarına yakın bir çukur araştırıldı. Deniz tabanının haritasında çevredeki düzlüklere göre yaklaşık altmış metre derine uzanan bir çöküntü görülmüştü. Bilim ekibi, buraya çukur anlamına gelen özel bir alan adı vermişti. Bu ortamın nasıl oluştuğu henüz kesin olarak bilinmiyordu. Araştırmacılar çukurun dibine ve çevresindeki yamaçlara ilişkin görüntüler kaydetti. Burada gördüğümüz kayalık ve tortullu yüzeyler, araştırma alanının fiziksel yapısı hakkında düşünmemizi sağlıyor. Deniz tabanının haritalanması, önceden fark edilmemiş bu tür oluşumların bulunabilmesine yardımcı olur. Haritanın gösterdiği bir ayrıntı, bilim insanlarını doğrudan gözlem yapmaya yönlendirebilir. Böylece okyanusun altında yeni bir araştırma konusu ortaya çıkar.",
+      "slot": 4,
+      "sourceFile": "06b.mp4",
+      "sourceTimeStart": 20,
+      "sourceTimeEnd": 80
+    },
+    {
+      "name": "s06b",
+      "title": "Çukurun nasıl oluştuğu",
+      "narration": "Bilim insanları için bir oluşumun haritasını çıkarmakla onun nasıl meydana geldiğini anlamak ayrı aşamalardır. Çukur alanının jeolojik geçmişini araştırmak için kaya ve tortu örnekleri toplanabilir, çevresindeki başka bölgelerin özellikleri karşılaştırılabilir. Bu dalıştan elde edilen görüntüler, deniz tabanının farklı yüzeylerinin gözlemlenmesini sağladı. Işıkların aydınlattığı duvarlara ve kayaların görünümüne dikkat edebiliriz. Bilimsel incelemeler, bir oluşumun geçmişini anlamak için yalnızca tek bir açıklamaya bağlanmadan farklı olasılıkları değerlendirir. Elde edilen örnekler incelendiğinde ve başka araştırmaların verileriyle karşılaştırıldığında yeni bilgiler ortaya çıkabilir. Derin deniz jeolojisinin birçok ayrıntısı hâlâ keşfedilmeyi bekliyor. Bu nedenle böylesine farklı bir yerin bulunması, uzun vadeli bilimsel araştırmalar için değerli bir fırsat oluşturabilir.",
+      "slot": 5,
+      "sourceFile": "06b.mp4",
+      "sourceTimeStart": 80,
+      "sourceTimeEnd": 140
+    },
+    {
+      "name": "s06c",
+      "title": "Deniz tabanındaki futbol topu",
+      "narration": "Bu sekizinci dalışın çok sıra dışı bir gözlemi, çukurun dibinde bir futbol topunun bulunmasıydı. Bilim ekibi yaklaşık bin iki yüz on üç metre derinlikte, kumlu bir yüzey ve çevresindeki kayaların arasında bir futbol topu kaydetmişti. Bu gözlem, dalışın başka bir anına ait. İnsanların karada kullandığı sıradan eşyaların denizlerin derin bölgelerine kadar ulaşabilmesi, deniz kirliliğinin boyutları hakkında düşündürücü bir örnek. Bir eşyanın tam olarak ne zaman ve nasıl buraya ulaştığını bu görüntüden kesin olarak söyleyemeyiz. Ancak derin denizlerde bulunan insan kaynaklı atıklar, okyanusların korunması konusundaki çalışmaların önemini gösteriyor. Deniz tabanında yaşamın yanı sıra insan etkinliğinin izlerine de rastlanabiliyor. Bu nedenle araştırma görüntüleri çevresel sorunların belgelenmesini de sağlayabilir.",
+      "slot": 6,
+      "sourceFile": "06b.mp4",
+      "sourceTimeStart": 140,
+      "sourceTimeEnd": 200
+    },
+    {
+      "name": "s06d",
+      "title": "Derin denizleri korumak",
+      "narration": "İnsanların günlük yaşamında tükettiği malzemeler, kimi zaman su ortamlarına karışarak uzun süre çevrede kalabilir. Denizlerin korunması hakkında araştırma yapılırken, yalnızca yüzeyde gözle görülen çöpler değil, derin bölgelerde bulunan atıklar da dikkate alınmalıdır. Okyanusların altında yaşayan canlıların yerleştiği alanlar, birçok farklı fiziksel ve biyolojik etkenle şekillenir. Bu alanların nasıl işlediğini anlamak, onları korumaya yönelik doğru kararların verilebilmesi açısından önemlidir. Deniz tabanının görüntülenmesi ve haritalanması, insan faaliyetlerinin etkilerinin araştırılmasına da yardımcı olabilir. Bilim insanları bu keşifleri kayıt altına aldıkça okyanuslar hakkındaki bilgimiz genişliyor. Üçüncü bölümümüz burada sona eriyor. Son bölümde, canlıların zaman içinde inşa ettiği büyük mercan tepelerinin ve onların üzerindeki zengin yaşamın gerçek görüntüleriyle yolculuğumuzu tamamlayacağız.",
+      "slot": 7,
+      "sourceFile": "06b.mp4",
+      "sourceTimeStart": 200,
+      "sourceTimeEnd": 260
+    }
+  ],
+  "factSources": [
+    "https://oceanexplorer.noaa.gov/expedition/ex2107/",
+    "https://oceanexplorer.noaa.gov/expedition-feature/okeanos-ex2107-features-summary/",
+    "https://oceanexplorer.noaa.gov/technology/subs-deep-discoverer/",
+    "https://oceanexplorer.noaa.gov/expedition-feature/okeanos-ex2107-features-bigfin-squid/",
+    "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2107-gallery-media-dive08-hole-at-the-bottom-of-the-sea/",
+    "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2107-gallery-media-dive08-soccer-ball/"
+  ]
+}
