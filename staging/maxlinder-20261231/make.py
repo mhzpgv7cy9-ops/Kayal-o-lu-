@@ -24,15 +24,15 @@ def write_ass(f,subs):
 def render(name,out,start,end,subs):
  # Proper source scene dimensions and same-scene side fill; no stretch or crop
  # of central original film. Frame boundaries quantized at 30Hz.
- dur=end-start
+ dur=end-start; output_dur=math.ceil(dur-1e-5)
  ass=W/(out+'.ass');write_ass(ass,[(max(0,a-start),min(dur,b-start),st,t) for a,b,st,t in subs if a<end and b>start])
  filtergraph=(
- "[0:v]fps=30,setsar=1,split[fg0][bg0];"
+ f"[0:v]fps=30,trim=duration={dur:.6f},setpts=PTS-STARTPTS,setsar=1,split[fg0][bg0];"
  "[bg0]scale=320:180:force_original_aspect_ratio=increase,crop=320:180,boxblur=12:2,scale=1280:720,setsar=1[bg];"
  "[fg0]scale=1280:720:force_original_aspect_ratio=decrease:force_divisible_by=2,setsar=1[fg];"
- f"[bg][fg]overlay=(W-w)/2:(H-h)/2,subtitles='{ass.name}',format=yuv420p[v]")
+ f"[bg][fg]overlay=(W-w)/2:(H-h)/2,subtitles='{ass.name}',tpad=stop_mode=clone:stop_duration=1,format=yuv420p[v]")
  cmd=['ffmpeg','-nostdin','-hide_banner','-v','warning','-y','-threads','2','-ss',f'{start:.6f}','-i',name+'.webm','-ss',f'{start:.6f}','-i',name+'-original-score.wav',
- '-filter_complex_threads','1','-filter_complex',filtergraph,'-map','[v]','-map','1:a:0','-t',f'{dur:.6f}','-c:v','libx264','-preset','veryfast','-profile:v','baseline','-level:v','3.1','-threads','2','-crf','23','-maxrate','950k','-bufsize','1900k','-g','60','-keyint_min','60','-sc_threshold','0','-bf','0','-pix_fmt','yuv420p','-r','30','-c:a','aac','-b:a','128k','-ar','48000','-ac','2','-af','volume=27dB,alimiter=limit=0.80:level=false,apad','-movflags','+faststart','output/'+out+'.mp4']
+ '-filter_complex_threads','1','-filter_complex',filtergraph,'-map','[v]','-map','1:a:0','-t',f'{output_dur:.6f}','-c:v','libx264','-preset','veryfast','-profile:v','baseline','-level:v','3.1','-threads','2','-crf','23','-maxrate','950k','-bufsize','1900k','-g','60','-keyint_min','60','-sc_threshold','0','-bf','0','-pix_fmt','yuv420p','-r','30','-c:a','aac','-b:a','128k','-ar','48000','-ac','2','-af',f'atrim=duration={dur:.6f},volume=27dB,alimiter=limit=0.80:level=false,apad','-movflags','+faststart','output/'+out+'.mp4']
  log=open(out+'.encode.log','w');sp.check_call(cmd,stdout=log,stderr=log);log.close();print(out,'rendered',dur,flush=True)
 d=json.loads(Path('source-ledger.json').read_text())
 credit=r'Max Linder • Kamu malı / Wikimedia Commons\NÖzgün müzik: Kayalıoğluspor TV yapımı'
