@@ -1,0 +1,190 @@
+{
+  "programme": "Günaydın Özmacırlar | Manisa ve Akhisar spor dosyası",
+  "date": "2026-12-31",
+  "intendedSlot": "08.00–10.00 TSİ",
+  "asOf": "2026-12-31 05.15 TSİ",
+  "kind": "Özgün Türkçe iki sunucu sohbeti, tarihli yerel spor dosyası",
+  "originalScript": "35 özgün karşılıklı konuşma: Manisa/Akhisar futbol dışı spor başarıları ve doğrulanmış Ocak 2027 takvimi. Planlar sonuç değildir; yaş kategorileri, madalya ve tekil sporcu sayısı ayrıdır. Özel veri ve söylenti yok.",
+  "visuals": "Onaylı kurgusal sunucular, kulübün TV logosu, 11 özgün bilgi grafiği. Kurum sayfalarının tasarımı, sporcu fotoğrafları, yayın görüntüleri ve üçüncü taraf logoları çoğaltılmadı.",
+  "audio": "EMA Lightning Apache-2.0 yerel model ve önceki onaylı iki ayrı tını. Yapay zekâ sunucuları ibaresi ekranda. Gerçek insan kimliği veya sesi taklit edilmez; aynı sentez motorunun iki kurgusal ses rengi kullanılır. Rhubarb v1.14.0 phonetic viseme animation, MIT. Müzik yok; yalnızca özgün sözlü anlatım.",
+  "sources": [
+    {
+      "url": "https://manisa.gsb.gov.tr/HaberDetaylari/1/303324/manisali-sporculardan-dag-bisikleti-turkiye-sampiyonasinda-15-madalya.aspx",
+      "date": "2026-09-29",
+      "use": "Akhisar Türkiye şampiyonası final etabı: 15 madalya, kısa parkur yaş kategorileri."
+    },
+    {
+      "url": "https://manisa.gsb.gov.tr/",
+      "date": "2026-11-21",
+      "use": "Oryantiring 41 il, 1300 sporcu, 8 madalya; il müdürlüğü ana sayfasında tarihli haber."
+    },
+    {
+      "url": "https://manisa.gsb.gov.tr/HaberDetaylari/1/305625/manisali-oryantiring-sporcularindan-turkiye-sampiyonasinda-8-madalya.aspx",
+      "date": "2026-11-21",
+      "use": "Oryantiring detay haberinin resmî bağlantısı; aynı veriler ana sayfadan doğrulandı."
+    },
+    {
+      "url": "https://manisa.gsb.gov.tr/HaberDetaylari/1/304898/il-muduru-ozturkten-avrupa-sampiyonu-nurbade-bubere-odul.aspx",
+      "date": "2026-10-21",
+      "use": "Nurbade Büber, kadın bireysel kumite 61 kg altın, takım bronz."
+    },
+    {
+      "url": "https://manisa.gsb.gov.tr/",
+      "date": "2026-10-31",
+      "use": "Ali Atmaca anma turnuvası, 16 il, yaklaşık 300 sporcu; ana sayfa."
+    },
+    {
+      "url": "https://manisa.gsb.gov.tr/HaberDetaylari/1/305105/ali-atmacanin-hatirasi-manisada-300-sporcunun-katildigi-judo-turnuvasiyla-yasatildi.aspx",
+      "date": "2026-10-31",
+      "use": "Judo resmî detay haber bağlantısı, bilgiler ana sayfadan doğrulandı."
+    },
+    {
+      "url": "https://manisa.gsb.gov.tr/HaberDetaylari/1/303621/manisada-sporun-enleri-odullendirildi.aspx",
+      "date": "2026-10-10",
+      "use": "Sekiz antrenör ödülü, seçili altı futbol dışı isim."
+    },
+    {
+      "url": "https://manisa.gsb.gov.tr/HaberDetaylari/1/305138/manisada-okul-sporlari-sezonu-basladi-hedef-60-bin-ogrenci.aspx",
+      "date": "2026-11-02",
+      "use": "17 ilçe, 62 branş, hedef 60.000 öğrenci; gerçekleşen katılım olarak sunulmaz."
+    },
+    {
+      "url": "https://www.akhisar.bel.tr/haber/akhisar-belediyesi-2026-yili-mart-ayi-meclis-toplantisi-gerceklestirildi",
+      "date": "2026-03",
+      "use": "Akhisar kadın voleybol takımı 1. Lig yükselişi."
+    },
+    {
+      "url": "https://tvf.org.tr/icerik/arabica-coffee-house-kadinlar-1-liginde-2026-27-sezonu-fiksturu-cekildi",
+      "date": "2026-08-10",
+      "use": "Akhisar 1. Lig A grubu, 2. devre 3 Ocak–28 Mart."
+    },
+    {
+      "url": "https://manisa.gsb.gov.tr/Public/Edit/images/IM/59/2026-2027%20Okul%20Sporlar%C4%B1%20T%C3%BCm%C3%BC/Linkler/g%C3%BCre%C5%9F/K%C3%9C%C3%87%C3%9CK%20E%20SERB-GRE%202026%20DUYURU%20METN%C4%B0.pdf",
+      "date": "2026-12",
+      "use": "18 ve 19 Ocak küçük erkekler güreşi, salon ve saatler."
+    },
+    {
+      "url": "https://manisa.gsb.gov.tr/Sayfalar/1489/450/Fikst%C3%BCr.aspx",
+      "date": "2026-12-30",
+      "use": "Okul sporları programı ve günlük kontrol uyarısı."
+    },
+    {
+      "url": "https://yerel-haberler.haberturk.com/manisa-haberleri/manisa-buyuksehir-belediyespor-yen-donemde-13-bransta-egitim-verecek-119566737",
+      "date": "2026-12-30",
+      "use": "İHA: 13 branş, kayıt ve ders başlangıç tarihleri."
+    },
+    {
+      "url": "https://www.manisameydangazetesi.com.tr/manisada-2027-spor-okullari-icin-kayitlar-basladi-13-bransta-egitim-verilecek/112109",
+      "date": "2026-12-30",
+      "use": "Spor okulları takviminin yerel ikinci kaynağı."
+    }
+  ],
+  "renderAssets": {
+    "hostRigSha256": "2a0534a7b1627d399fa09f6fd94740770dc97c4924b00f7b89e7efae0241a6d9",
+    "userApprovedHostPackage": "libfile_52b96c1a25c88191b95bc207c183261c",
+    "clubMarkSha256": "707ac8b5148bf006a84ef2f35215036cf790194154a39c841e466c9e5edbd0d8",
+    "modelRepository": "https://huggingface.co/canberkkkkkk/ema-lightning",
+    "rhubarb": "https://github.com/DanielSWolf/rhubarb-lip-sync/releases/tag/v1.14.0"
+  },
+  "media": {
+    "bike": {
+      "path": "media/bike.jpg",
+      "label": "31 Aralık 2026 | Resmî veri",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Toplam madalya sayısı, tekil sporcu sayısı değildir.",
+      "source": "https://manisa.gsb.gov.tr/HaberDetaylari/1/303324/manisali-sporculardan-dag-bisikleti-turkiye-sampiyonasinda-15-madalya.aspx",
+      "sha256": "45987088861d9611c63c618f4f7cf8606c1a3ebffa51d0b1de94d42565ad9796"
+    },
+    "bike-age": {
+      "path": "media/bike-age.jpg",
+      "label": "31 Aralık 2026 | Resmî veri",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Kısa parkur sonuçları; arazi yarışı ayrı kategoridir.",
+      "source": "https://manisa.gsb.gov.tr/HaberDetaylari/1/303324/manisali-sporculardan-dag-bisikleti-turkiye-sampiyonasinda-15-madalya.aspx",
+      "sha256": "bef6b1609bddc4d264e06fdda2bbb5abec76846e905e05c012ae0c755fa91c15"
+    },
+    "orient": {
+      "path": "media/orient.jpg",
+      "label": "31 Aralık 2026 | Resmî veri",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Resmî haber toplam madalyaları açıklar.",
+      "source": "https://manisa.gsb.gov.tr/HaberDetaylari/1/305625/manisali-oryantiring-sporcularindan-turkiye-sampiyonasinda-8-madalya.aspx",
+      "sha256": "2fa30f31cbdb29a63d51ca963977005b7998b5d8628bc6cbb2a71a133a76e9fa"
+    },
+    "karate": {
+      "path": "media/karate.jpg",
+      "label": "31 Aralık 2026 | Resmî veri",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Bireysel ve takım dereceleri ayrı müsabakalara aittir.",
+      "source": "https://manisa.gsb.gov.tr/HaberDetaylari/1/304898/il-muduru-ozturkten-avrupa-sampiyonu-nurbade-bubere-odul.aspx",
+      "sha256": "679884a878615d168b00cf9ffb26ef4f6825c445dfdab0e9882032510e707323"
+    },
+    "judo": {
+      "path": "media/judo.jpg",
+      "label": "31 Aralık 2026 | Resmî veri",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Duyuruda katılım bilgisi yer alıyor; derece sıralaması verilmedi.",
+      "source": "https://manisa.gsb.gov.tr/HaberDetaylari/1/305105/ali-atmacanin-hatirasi-manisada-300-sporcunun-katildigi-judo-turnuvasiyla-yasatildi.aspx",
+      "sha256": "5b868a691e787702a0596220238e5012df829d503f6badb0bece443d27fc1cc3"
+    },
+    "coaches": {
+      "path": "media/coaches.jpg",
+      "label": "31 Aralık 2026 | Resmî veri",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Sekiz ödül arasından seçili altı antrenör.",
+      "source": "https://manisa.gsb.gov.tr/HaberDetaylari/1/303621/manisada-sporun-enleri-odullendirildi.aspx",
+      "sha256": "4f706651a3c677676802adfa1a962fc6befab2f7575a202bec1a590c49edaad6"
+    },
+    "volley": {
+      "path": "media/volley.jpg",
+      "label": "31 Aralık 2026 | Resmî veri",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Federasyon sezon fikstürü; bireysel maç saatleri ayrıca ilan edilir.",
+      "source": "https://tvf.org.tr/icerik/arabica-coffee-house-kadinlar-1-liginde-2026-27-sezonu-fiksturu-cekildi",
+      "sha256": "6c9f745f72b3ac1954d37310d147011b4ca3a38ba2f091fad08ca6e002174c12"
+    },
+    "school": {
+      "path": "media/school.jpg",
+      "label": "31 Aralık 2026 | Resmî veri",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "60.000 gerçekleşmiş katılım değil, sezon hedefidir.",
+      "source": "https://manisa.gsb.gov.tr/HaberDetaylari/1/305138/manisada-okul-sporlari-sezonu-basladi-hedef-60-bin-ogrenci.aspx",
+      "sha256": "85ed8144589bf50f027aaa7f4be97e16d357ed67cdc59b76b639b57a25fe5774"
+    },
+    "wrestling": {
+      "path": "media/wrestling.jpg",
+      "label": "31 Aralık 2026 | Resmî veri",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Güncel takvim kontrol edilmeli. Müsabakalar henüz yapılmadı.",
+      "source": "https://manisa.gsb.gov.tr/Public/Edit/images/IM/59/2026-2027%20Okul%20Sporlar%C4%B1%20T%C3%BCm%C3%BC/Linkler/g%C3%BCre%C5%9F/K%C3%9C%C3%87%C3%9CK%20E%20SERB-GRE%202026%20DUYURU%20METN%C4%B0.pdf",
+      "sha256": "bea437e753f75dd8c0368bef3b7ce007a2722eb25503e3cd8f97cb00d3b64556"
+    },
+    "courses": {
+      "path": "media/courses.jpg",
+      "label": "31 Aralık 2026 | Resmî veri",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Kontenjan ve ücret bilgisi güncel kulüp ilanından doğrulanmalı.",
+      "source": "https://yerel-haberler.haberturk.com/manisa-haberleri/manisa-buyuksehir-belediyespor-yen-donemde-13-bransta-egitim-verecek-119566737",
+      "sha256": "d9f4ff7c54e4d2c629b91ebe3a919726a9fcb810dadf6f1785563f89ffbe81ea"
+    },
+    "calendar": {
+      "path": "media/calendar.jpg",
+      "label": "31 Aralık 2026 | Resmî veri",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün bilgi grafiği",
+      "note": "Farklı organizasyonlar; tarihler program değişikliklerine tabidir.",
+      "source": "https://manisa.gsb.gov.tr/",
+      "sha256": "69dfc41814ef1ae604f7e5bff7f6b4a7d4fe616f7bf1dc12258a82b4dfc199b9"
+    }
+  }
+}

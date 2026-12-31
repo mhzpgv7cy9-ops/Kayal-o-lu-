@@ -1,0 +1,200 @@
+{
+  "headlines": [
+    {
+      "name": "01-f",
+      "display": "Akhisar ve Manisa spor dosyası",
+      "narration": "Günaydın Özmacırlar. Yılın son gününde bu kez futbol dışındaki yerel sporları konuşacağız. Akhisar'da bisiklet, voleybol; Manisa'da oryantiring, karate, judo ve okul sporları. Sonbaharda yayımlanan resmi sonuçları geriye dönük değerlendireceğiz, ardından ocak ayının kesinleşmiş programlarına bakacağız. Yeni bir madalya haberi gibi sunmayacağız; her başarıyı kendi tarihiyle hatırlayacağız. Ozan, sence yerel sporun hafızasını tutmak için nereden başlamalıyız?"
+    },
+    {
+      "name": "02-m",
+      "display": "Akhisar • farklı branşlar",
+      "narration": "Bence önce yarışın kendisini tanımak gerekiyor, Selin. Çünkü bir kupanın ya da madalyanın arkasında nasıl bir emek olduğunu, o branşın yapısını bilmeden anlayamayız. Maç sonucunu ezbere söylemek kolay. Adı daha az duyulan dallarda ise yarışın nerede gerçekleştiğini, sporcuların hangi yaş ve kategoride yarıştığını bilmek de önemli. Akhisar'ın dağ bisikleti başarısı bunun çok güzel bir örneği."
+    },
+    {
+      "name": "03-f",
+      "display": "Dağ bisikleti • 15 madalya",
+      "narration": "İl Gençlik ve Spor Müdürlüğünün yirmi dokuz Eylül tarihli açıklamasına göre Akhisar'da Yeşilay Dağ Bisikleti Türkiye Şampiyonası final etabı gerçekleştirildi. Manisalı sporcuların toplam madalya sayısı on beş. Bunların üçü altın, sekizi gümüş, dördü bronz. Bu tablo, Akhisar'ın ev sahipliğini ve il sporcularının farklı kategorilerde aldığı dereceleri birlikte gösteriyor. Kısa parkur ve arazi yarışında ayrı madalyalar var.",
+      "media": "bike"
+    },
+    {
+      "name": "04-m",
+      "display": "Dağ bisikleti • kategori ayrımı",
+      "narration": "On beş madalya deyince on beş ayrı sporcu gibi düşünmemek lazım. Aynı sporcu birden fazla yarışta derece alabiliyor. Kısa parkur ile arazi yarışının sonuçları ayrı değerlendiriliyor. Kısa parkurda kararlar hızlı verilirken, daha uzun arazi yarışında tempoyu yönetmek ön plana çıkabiliyor. Yarış sırasında parkurun yapısı, zemin ve çıkışlar da önemli. Böylece yalnızca kimin kazandığı değil, başarının türü anlaşılır.",
+      "media": "bike"
+    },
+    {
+      "name": "05-f",
+      "display": "Dağ bisikleti • U11–U15",
+      "narration": "Kısa parkur sonuçlarında on bir yaş altı kızlarda Manisa birincilik, ikincilik ve üçüncülük aldı. Aynı yaşın erkekler kategorisinde bir ikincilik var. On üç yaş altında kızlarda ve erkeklerde birer gümüş madalya; on beş yaş altı kızlarda bir altın ve bir bronz, erkeklerde de bir bronz geldi. Arazi yarışında ise aynı yaş gruplarından sporcular yeniden dereceye girdi.",
+      "media": "bike-age"
+    },
+    {
+      "name": "06-m",
+      "display": "Dağ bisikleti • gelişim",
+      "narration": "Bu yaşlarda önemli olan yalnızca üçüncülükten birinciliğe çıkmak değil. Sporcunun farklı parkurlarda kendi temposunu tanıması, bisiklet üzerinde kontrol kazanması ve düzenli biçimde antrenman yapması da gelişimin göstergesi. Yarışa katılan çocukların kendi aralarında rekabet etmesi güzel, fakat yaş gruplarını birbirine karşı kıyaslamamak gerekir. Bir parkurun kısa olması da onun kolay olduğu anlamına gelmiyor, Selin."
+    },
+    {
+      "name": "07-f",
+      "display": "Dağ bisikleti • izleme kültürü",
+      "narration": "Kesinlikle. Taraftar olarak kendimizi de geliştirebiliriz. Bir yarış izlerken yalnızca son düzlüğe bakmak yerine sporcunun parkurda nerede zaman kazandığını, dönüşlerde nasıl bir çizgi izlediğini ve gruba ne zaman yaklaştığını gözlemleyebiliriz. Bunun için özel bir iddiaya gerek yok; resmi yarış sonuçlarını ve kategori bilgilerini bilmek yeterli. Tabii sporculara ait özel bilgileri değil, kamuya açıklanmış sonuçları konuşuyoruz."
+    },
+    {
+      "name": "08-m",
+      "display": "Oryantiring • Tokat",
+      "narration": "Şimdi harita ve yön bulma gerektiren bir spor dalına geçelim. İl müdürlüğünün yirmi bir Kasım tarihli haberinde Tokat'ta yapılan Türkiye Oryantiring Şampiyonası birinci kademe yarışmalarına kırk bir ilden bin üç yüz sporcunun katıldığı bildirildi. Manisa burada iki altın, üç gümüş ve üç bronz olmak üzere sekiz madalya aldı. Bu da açık arazi sporlarının farklı becerileri birleştiren güzel bir örneği.",
+      "media": "orient"
+    },
+    {
+      "name": "09-f",
+      "display": "Oryantiring • 8 madalya",
+      "narration": "Oryantiringi ilk defa duyanlar için kısaca anlatalım. Sporcular bir haritaya ve parkurun belirlediği kontrol noktalarına göre ilerler. Dolayısıyla yalnızca hızlı koşmak yetmiyor; yönünü doğru seçebilmek de önemli. Bir kontrol noktasına yanlış taraftan yaklaşmak, daha hızlı olan bir sporcunun zaman kaybetmesine yol açabilir. Tokat'taki resmi sonuçlar Manisa'nın toplam derecesini veriyor; burada açıklanmayan bireysel sıralamaları biz doldurmayacağız.",
+      "media": "orient"
+    },
+    {
+      "name": "10-m",
+      "display": "Oryantiring • karar ve tempo",
+      "narration": "Ben bu branşın heyecanını tam da burada buluyorum. Bazen daha kısa görünen rota, arazide ilerlemesi daha zor bir rota olabilir. Sporcu haritayı okurken hem çevresini hem zamana karşı yarıştığını düşünür. Bir seyirci olarak koşu hızının tek başına her şeyi açıklamadığını öğrenmek ilginç. Sen de haritaya bakarken yanlış sokağa saparsan yarışta biraz zaman kaybedebilirsin, Selin."
+    },
+    {
+      "name": "11-f",
+      "display": "Oryantiring • doğru bilgi",
+      "narration": "Ben önce haritayı doğru yönde tutmayı öğrenmeliyim, Ozan. Şaka bir yana, yeni bir branşa ilgi duyan kişi yarış ve eğitim arasındaki farkı da bilmeli. Türkiye şampiyonası bir yarışmadır. Başlangıç eğitimi almak ise başka bir aşama; kulüplerin ve il müdürlüklerinin duyurularından uygun program aranabilir. Her yarışa herkesin kayıt olabileceğini düşünmemek gerekiyor. Yaş ve lisans koşulları branşa göre değişir."
+    },
+    {
+      "name": "12-m",
+      "display": "Karate • Avrupa şampiyonluğu",
+      "narration": "Sırada Manisa'dan bir Avrupa şampiyonluğu var. Yirmi bir Ekim tarihli il müdürlüğü haberinde Nurbade Büber'in Arnavutluk'ta gerçekleştirilen Üniversiteler Avrupa Karate Şampiyonası'nda kadınlar bireysel kumite altmış bir kilogram kategorisinde altın madalya kazandığı bildirildi. Takım müsabakalarında da bronz madalya var. Başarının ardından il müdürü tarafından ödüllendirildi. Kişisel ve takım derecelerini birbirinden ayırarak bu başarıyı kayda geçiriyoruz.",
+      "media": "karate"
+    },
+    {
+      "name": "13-f",
+      "display": "Karate • bireysel ve takım",
+      "narration": "İki tür dereceyi aynı cümlede belirtmek önemli. Bireysel kumite kategorisindeki Avrupa şampiyonluğu, takım müsabakalarındaki bronzdan farklı bir yarışmanın sonucudur. Karatenin diğer müsabaka biçimlerini karıştırmamak gerekir. Kumite, rakiple karşılaşılan yarışma dalı. Burada sporcu kurallara uygun teknik, zamanlama ve mesafe kontrolüyle yarışır. Hangi karşılaşmada kaç puan aldığı gibi ayrıntılar bu kaynakta yok; onları uydurmuyoruz.",
+      "media": "karate"
+    },
+    {
+      "name": "14-m",
+      "display": "Karate • öğrenci sporcular",
+      "narration": "Üniversiteler düzeyinde elde edilen başarı ayrıca değerli. Eğitim hayatını sürdürürken spor hazırlığını da planlamak gerekiyor. Antrenman düzeniyle derslerin zamanını dengelemek, başlı başına bir organizasyon işi. Bunun nasıl yürütüldüğüne ilişkin kişisel bir hikaye icat edemeyiz, ama üniversite sporunun sporculara farklı bir yarışma alanı sunduğunu söyleyebiliriz. Manisa'da bu başarıyı genç izleyicilere anlatmak da güzel bir görev."
+    },
+    {
+      "name": "15-f",
+      "display": "Judo • Ali Atmaca anısına",
+      "narration": "Ekim ayının sonunda Manisa'da bir anma turnuvası gerçekleştirildi. İl müdürlüğünün otuz bir Ekim tarihli duyurusu, milli judocu ve antrenör Ali Atmaca anısına iller arası judo turnuvasını aktarıyor. On altı ilden yaklaşık üç yüz sporcu katıldı. Bu, yalnızca madalya sıralamasından oluşan bir haber değil; spor camiasının hafızasını canlı tutmak için düzenlenen bir etkinlik. Kazananlara ait doğrulanmamış liste sunmayacağız.",
+      "media": "judo"
+    },
+    {
+      "name": "16-m",
+      "display": "Judo • spor hafızası",
+      "narration": "Judoda sporcular kendi yarışma kategorileri içinde karşılaşırlar. İzleyen birinin bunu bilmesi, müsabakayı anlamasını kolaylaştırır. Bir anma turnuvasının başka bir işlevi daha var, farklı illerden sporcuların aynı organizasyonda buluşması. Ekim ayındaki etkinliğin katılımcı sayısı resmi haberden geliyor. Aynı spor salonunda bir araya gelen bütün sporcuların sonuçları açıklanmamışsa, toplam katılımın üstüne bir başarı hanesi eklemiyoruz.",
+      "media": "judo"
+    },
+    {
+      "name": "17-f",
+      "display": "Antrenörler • 2026",
+      "narration": "Yıl içinde antrenörlerin emeği de hatırlandı. İl müdürlüğünün on Ekim tarihli Sporun Enleri haberinde sekiz antrenörün ödüllendirildiği açıklandı. Futbol dışındaki dallardan judo, bisiklet, atletizm, badminton ve bocce bu listede yer alıyor. Özlem Akın Ayaz, Saniye Sezer Gürsesliler, Rümeysa Daloğlu, Bingül Laçin, İsmet Özel ve Fehmi Yaman ödüllendirilen antrenörlerden. Başarı, tek bir spor dalının tekelinde değil.",
+      "media": "coaches"
+    },
+    {
+      "name": "18-m",
+      "display": "Antrenörler • emek ve devamlılık",
+      "narration": "Bir antrenörün emeğini yalnızca final gününde fark etmek kolay oluyor. Oysa antrenmanın bir rutini vardır. Sporcunun yaşına uygun çalışma, teknik gelişimi gözlemlemek ve yarışa hazırlanmak günlük süreçlerdir. Bir sporcunun ilk derecesinden sonra da bu süreç devam eder. Bu nedenle ödül haberini madalya haberlerinden ayrı ele almak gerekiyor. Kurumun açıklamasında yer alan isimleri kendi branşlarıyla doğru eşleştirmek de önemli."
+    },
+    {
+      "name": "19-f",
+      "display": "Akhisar voleybolu • 1. Lig",
+      "narration": "Akhisar'ın kadın voleybolunda bu yıl yaşadığı gelişme de yerel spor hafızasında önemli bir yer tutuyor. Belediyenin Mart ayındaki meclis toplantısı duyurusunda kadın voleybol takımının ligini kazanarak birinci lige yükseldiği aktarıldı. Türkiye Voleybol Federasyonu ise on Ağustos'ta çekilen yeni sezon fikstüründe Akhisar Belediyespor'u Kadınlar Birinci Ligi A grubunda gösterdi. Bunlar birbirini tamamlayan iki farklı resmi kayıt.",
+      "media": "volley"
+    },
+    {
+      "name": "20-m",
+      "display": "Akhisar voleybolu • yeni lig",
+      "narration": "Yeni bir lige yükselmek, aynı hedefe yeniden sıfırdan hazırlanmayı gerektiriyor. Farklı rakiplerle ve başka bir sezon programıyla karşılaşıyorsunuz. Üstelik voleybolda bir maçın sonucu kadar setlerin dağılımı da izleyiciye ipucu verebilir. Sezon fikstürünü konuşurken mevcut puan sıralamasını doğrulamadan rakam söylemeyeceğiz. Buradaki somut gelişme, Akhisar'ın birinci ligde yer alması ve federasyonun açıkladığı ikinci devre takvimi.",
+      "media": "volley"
+    },
+    {
+      "name": "21-f",
+      "display": "Voleybol • 3 Ocak–28 Mart",
+      "narration": "Federasyonun sezon duyurusuna göre kadınlar birinci liginin ilk devresi üç Ekim'de başlayıp on dokuz Aralık'ta sona erdi. İkinci devre üç Ocak ile yirmi sekiz Mart arasında düzenlenecek. Akhisar Belediyespor'un A grubunda yer aldığını tekrar hatırlatalım. Her karşılaşmanın kesin günü, salonu ve saati için maç programındaki güncellemeleri takip etmek gerekiyor. Takvimdeki devre başlangıcı, belirli bir maçın başlama saati değildir.",
+      "media": "volley"
+    },
+    {
+      "name": "22-m",
+      "display": "Voleybol • salon tribünü",
+      "narration": "Salonda izlenen bir maçın havası da başka oluyor. Servisler, karşılamalar ve uzun ralliler, futbol seyircisinin alıştığından farklı bir ritimde ilerliyor. Bir takımın yeni ligdeki yolculuğunu takip etmek için sadece sonuca değil, oynanan setlere de bakılabilir. Ancak bu, doğrulanmış maç verisi olmadan teknik değerlendirme yapmak anlamına gelmez. Bugünkü dosyamızda kesin olan lig ve program bilgilerinde kalıyoruz."
+    },
+    {
+      "name": "23-f",
+      "display": "Okul sporları • 60 bin hedef",
+      "narration": "Manisa'nın okul sporları sezonu iki Kasım tarihli resmi açıklamayla duyuruldu. Atatürk Spor Salonu'nda sezon açılışı yapıldı. İl genelinde on yedi ilçede altmış iki branşı kapsayan programda hedef altmış bin öğrencinin katılımı. Bu sayı gerçekleşmiş toplam olarak değil, sezon için açıklanmış hedef olarak verildi. Judo, voleybol, dart, kros ve tekvando açılış kapsamında yer alan dallar arasında.",
+      "media": "school"
+    },
+    {
+      "name": "24-m",
+      "display": "Okul sporları • 17 ilçe",
+      "narration": "Hedef ile sonuç ayrımı burada özellikle önemli. Altmış bin öğrenciye ulaşılması hedefleniyor, fakat sezon bitmeden kesin toplam olarak bunu yazmak doğru olmaz. Farklı yaş gruplarından öğrenciler kendi kategorilerinde yarışacak. Uygun aşamalarda başarılı olan okullar grup, yarı final ve Türkiye finallerine ilerleyebiliyor. Dolayısıyla yerel düzeyde başlayan bir takvim, ulusal organizasyonlara uzanan bir spor yolculuğunun da parçası.",
+      "media": "school"
+    },
+    {
+      "name": "25-f",
+      "display": "Okul sporları • farklı branşlar",
+      "narration": "Bazen bir okulun spor başarısı görünür olduğunda herkes aynı branşa yöneliyor. Oysa okul sporları programının çeşitliliği, öğrencinin ilgi alanını keşfetmesi açısından önemli. Kros ile voleybolun, judo ile başka bir takım sporunun günlük çalışma biçimleri aynı değil. Bu fark, öğrencilerin farklı beceriler geliştirmesine imkan sunuyor. Okul yönetimi ve spor öğretmenlerinin duyuruları, katılım şartlarını öğrenmek için doğru başlangıç noktası olabilir."
+    },
+    {
+      "name": "26-m",
+      "display": "Ocak • okul güreşi",
+      "narration": "Şimdi ocak ayının kesinleşmiş bir okul sporları takvimine geçiyoruz. Küçük erkekler grekoromen güreş müsabakaları on sekiz Ocak iki bin yirmi yedi günü Muradiye Spor Salonu güreş salonunda yapılacak şekilde ilan edildi. Teknik toplantı saat dokuz kırk beşte, tartı on ile on kırk beş arasında, müsabakalar on bir otuzda başlayacak. Program, İl Müdürlüğünün okul sporları duyuru metninden geliyor.",
+      "media": "wrestling"
+    },
+    {
+      "name": "27-f",
+      "display": "Ocak • 18 ve 19 Ocak",
+      "narration": "Ertesi gün, on dokuz Ocak'ta küçük erkekler serbest güreş müsabakası aynı salonda ve aynı saat düzeniyle planlandı. Grekoromen ile serbest güreş aynı sporun iki farklı yarışma biçimi. Her birinin ayrı günü var. Bu nedenle aileler ve görevliler hangi kategorinin hangi gün yapılacağını dikkatle kontrol etmeli. Takvimi duyurduğumuz tarih itibarıyla bunlar planlanan yarışmalar; henüz sonuçları yok.",
+      "media": "wrestling"
+    },
+    {
+      "name": "28-m",
+      "display": "Okul güreşi • program kontrolü",
+      "narration": "Resmi okul sporları sayfası otuz Aralık'ta güncellenmiş durumda ve programların günlük takibini öneriyor. Bir yarışa gidilecekse son ilanı kontrol etmek, salon ve saati yeniden doğrulamak gerekiyor. Burada verdiğimiz tarihli dosya, bugün bildiğimiz programı gösteriyor. Ayrıca teknik toplantı ve tartı saati, seyircinin müsabaka izleyeceği saatten farklı. İkisini karıştırmamak, özellikle ilk kez katılan aileler için yararlı olabilir."
+    },
+    {
+      "name": "29-f",
+      "display": "Ocak • Manisa spor okulları",
+      "narration": "Manisa Büyükşehir Belediyespor'un yeni dönem spor okullarına ilişkin otuz Aralık tarihli İhlas Haber Ajansı haberinde de kayıtların yirmi dokuz Aralık'ta başladığı bildirildi. On üç branşta eğitim planlanıyor. İlk hafta içi dersleri dört Ocak'ta başlayacak. Hafta sonu grupları için kayıtlar beş Ocak'tan itibaren, dersler ise dokuz Ocak'ta başlıyor. Bu tarihler kurs programı; şampiyona veya müsabaka sonuçları değil.",
+      "media": "courses"
+    },
+    {
+      "name": "30-m",
+      "display": "Spor okulları • 13 branş",
+      "narration": "Programda tenis, masa tenisi, karate, tekvando, yüzme, cimnastik, hentbol ve voleybol gibi farklı dallar bulunuyor. Bu listede her branşın kendi tesis ve saat düzeni olabilir. Haber, kayıt için branş afişlerindeki karekodlara yönlendiriyor. Kontenjan, ücret ve kişisel başvuru şartları konusunda burada doğrulanmamış bir vaat vermeyeceğiz. Katılmak isteyenlerin güncel duyuruyu okuyup bilgi alması doğru olur.",
+      "media": "courses"
+    },
+    {
+      "name": "31-f",
+      "display": "Ocak • takvim özeti",
+      "narration": "O halde yıl başındaki dört tarih başlığını yan yana koyalım. Üç Ocak: Kadınlar Birinci Ligi ikinci devre başlangıcı. Dört Ocak: Büyükşehir Belediyespor hafta içi spor okulu dersleri. Beş Ocak: hafta sonu grubu kayıtlarının başlangıcı, dokuz Ocak: hafta sonu derslerinin başlangıcı. On sekiz ve on dokuz Ocak: Muradiye'de okul güreşi. Her tarih farklı bir organizasyona ait.",
+      "media": "calendar"
+    },
+    {
+      "name": "32-m",
+      "display": "Ocak • yarış ve eğitim farkı",
+      "narration": "Güzel bir özet oldu. Bir tarafta lig karşılaşmaları, bir tarafta okul müsabakaları, diğer tarafta eğitim programları. Her birinde izlemek, yarışmak veya kayıt yaptırmak farklı koşullara bağlı. Bu nedenle programı tek bir kayıt listesi gibi okumamalıyız. Lig maçları için federasyonun fikstürü, okul güreşi için il müdürlüğünün ilanı ve kurslar için kulübün duyurusu esas alınmalı.",
+      "media": "calendar"
+    },
+    {
+      "name": "33-f",
+      "display": "Yerel spor • izleyicinin rolü",
+      "narration": "Sporu bir mahalle kültürü olarak düşünürken bu farkı anlamak güzel. Herkesten her branşı teknik olarak bilmesini bekleyemeyiz. Ancak bir sonucun hangi kategoride geldiğini öğrenmek, yarışma tarihini doğru takip etmek ve emeği takdir etmek mümkün. Bir çocuğun ya da genç sporcunun derecesiyle ilgilenirken, kişisel hayatını veya açıklanmayan bilgilerini merak konusu yapmak da gerekmez. Kamuya açıklanan spor başarıları yeterli."
+    },
+    {
+      "name": "34-m",
+      "display": "Yerel spor • yıl sonu dosyası",
+      "narration": "Bugün Akhisar'daki dağ bisikleti finalinden Tokat'taki oryantiring derecelerine, Avrupa karate şampiyonluğundan Manisa'daki judo turnuvasına kadar farklı spor dallarını konuştuk. Kadın voleybolunun lig yükselişini ve okul sporlarının yeni sezon hedefini de hatırladık. Ocak takvimi için doğrulanmış başlıklara yer verdik. Yeni yıl boyunca bu sonuçları kendi tarihleriyle takip etmek, yerel sporun gelişimini anlamamızı sağlayacak."
+    },
+    {
+      "name": "35-f",
+      "display": "Yerel spor • kapanış",
+      "narration": "Evet Ozan, bugün hiçbir branşın başarısını birbirinin yerine koymadan, aynı spor kenti içinde yerlerini hatırladık. On beş bisiklet madalyası ile sekiz oryantiring madalyasının ayrı yarışmalarda geldiğini, altmış bin öğrencinin okul sporları için bir hedef olduğunu unutmayalım. Kayalıoğluspor TV ekranlarında Günaydın Özmacırlar devam ediyor. Manisa'nın farklı spor dallarına emek veren sporculara ve antrenörlere yeni sezonda başarılar diliyoruz."
+    }
+  ]
+}

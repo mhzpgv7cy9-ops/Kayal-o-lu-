@@ -1,0 +1,15 @@
+{
+  "id": "morning-manisa-brans-20261231",
+  "title": "Günaydın Özmacırlar | Manisa ve Akhisar spor dosyası",
+  "actualDuration": 864.854362,
+  "durationSeconds": 864.854,
+  "frames": 25945,
+  "bytes": 42844086,
+  "sha256": "0ab3a9e3d4b13cb5194e1fd1f2ba8e945e7ed7bebd6ec94762efcf07b035edbd",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "levels": {
+    "mean_volume": -22.0,
+    "max_volume": -4.5
+  }
+}
