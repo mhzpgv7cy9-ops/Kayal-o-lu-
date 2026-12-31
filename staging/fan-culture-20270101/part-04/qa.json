@@ -1,0 +1,22 @@
+{
+  "title": "Düdüğün Etrafında: Adil Oyun",
+  "chapter": 4,
+  "durationSeconds": 597.5,
+  "targetSeconds": 597.5,
+  "frames": 17925,
+  "bytes": 58230209,
+  "sha256": "1ee7a2d59069d4aea3631faed2dc69f639a0cde4c9f1fe9c184eec7edd090cb4",
+  "format": "1280x720 H264 30fps AAC48k stereo",
+  "integratedLufs": -15.6,
+  "truePeakDbfs": -6.1,
+  "fullDecodePassed": true,
+  "distinctLicensedAssets": 14,
+  "distinctPhotos": 13,
+  "videoSeconds": 18.0,
+  "noMusic": true,
+  "sourceAudioUsed": false,
+  "speechPitchPreservingTempo": 0.9216972697982024,
+  "words": 1169,
+  "scenes": 13,
+  "noFiller": true
+}
