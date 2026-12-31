@@ -1,0 +1,18 @@
+{
+  "id": "ana-sport-20261231",
+  "title": "19.00 Ana Haber | Spor, Münevver Şimşek",
+  "researchCutoff": "2026-12-31 17.32 TSİ",
+  "actualDuration": 878.466667,
+  "durationSeconds": 878.467,
+  "frames": 26354,
+  "bytes": 21298789,
+  "sha256": "e344852ee12e9eb2cf0d9e687181d7b3feeab5b06d80b2215859fa3e6c20793c",
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30fps AAC 48k stereo 128k",
+  "levels": {
+    "mean_volume": -20.6,
+    "max_volume": -2.2
+  },
+  "voiceParagraphs": 17,
+  "photoCount": 12
+}
