@@ -1,0 +1,90 @@
+[
+  {
+    "male": 93,
+    "female": 72,
+    "fast": 37,
+    "empty": 0,
+    "durationSeconds": 900,
+    "bytes": 82763179,
+    "sha256": "ff9ebe88129b6b388d6c1d9f1e9ca311f30c27e68c231fc7de5a906effcc0226",
+    "file": "part-00.mp4",
+    "originalId": "effbfd859812288aec8e1f3c1e603a8491814b3c3d13320b4b3ac7f388649096"
+  },
+  {
+    "male": 165,
+    "female": 120,
+    "fast": 85,
+    "empty": 0,
+    "durationSeconds": 900,
+    "bytes": 82741230,
+    "sha256": "f5aa51845c4986cbf247a257149ff911235243ad6d2ad4351afe629fce29f9b3",
+    "file": "part-01.mp4",
+    "originalId": "dfd02b3cdc76626fe257ed41b4ec0ee9ea863d76569d464630ec8996898f6796"
+  },
+  {
+    "male": 107,
+    "female": 126,
+    "fast": 48,
+    "empty": 0,
+    "durationSeconds": 900,
+    "bytes": 82692348,
+    "sha256": "677ec644a5cc7ebb5cd4b0dd4b0506d18e736844ce94dd864164ece41966d949",
+    "file": "part-02.mp4",
+    "originalId": "65c385a390fa32636404ae828bd7d8bcfeb80399939c2d6aa667961d3421937f"
+  },
+  {
+    "male": 119,
+    "female": 95,
+    "fast": 62,
+    "empty": 0,
+    "durationSeconds": 900,
+    "bytes": 82689708,
+    "sha256": "994c0fdd054b13385002875ccb7fe834abfd8aae87889b886da5eb71290ee946",
+    "file": "part-03.mp4",
+    "originalId": "1acbce6ef225b8d1d1c68d3c1b1604088099d9e90964c1f873067b1a4fa8c272"
+  },
+  {
+    "male": 125,
+    "female": 158,
+    "fast": 71,
+    "empty": 0,
+    "durationSeconds": 900,
+    "bytes": 82739527,
+    "sha256": "626ef6d3c4b296efa89b9c5de5d91b5391e0f6901b7367d72a3fdce735db996d",
+    "file": "part-04.mp4",
+    "originalId": "56c953cb850af41f2f671ff6ce32405790953a24906273008c10e33f54b34fff"
+  },
+  {
+    "male": 98,
+    "female": 281,
+    "fast": 137,
+    "empty": 0,
+    "durationSeconds": 900,
+    "bytes": 82742638,
+    "sha256": "9bfcd7ab013812825e0cfe0d44dbeee69796f1f31df73de728e9edb7ab59775e",
+    "file": "part-05.mp4",
+    "originalId": "d53bd70ff6857bd8af498ded8d3de910b396efb02e669a383373dc5cd941290b"
+  },
+  {
+    "male": 102,
+    "female": 166,
+    "fast": 61,
+    "empty": 0,
+    "durationSeconds": 900,
+    "bytes": 82715946,
+    "sha256": "8a087b0f93bdd119e3a6941739314dc63112ee1fbfeab8695a581fce334a92d1",
+    "file": "part-06.mp4",
+    "originalId": "200b8d5927eb8fc8217e3d2afd77112d9d1ea5746328a72fd46a6decb4bdea06"
+  },
+  {
+    "male": 44,
+    "female": 66,
+    "fast": 28,
+    "empty": 0,
+    "durationSeconds": 520,
+    "bytes": 47829523,
+    "sha256": "f13ea1ae5bc7950873811c3343cb991326b9693041f6dee9829f6728c4fcd792",
+    "file": "part-07.mp4",
+    "originalId": "57bffc26caaedd8d5e26b79b71f95f523f6ea6e7e01f2e75c96968a9370103a0"
+  }
+]
