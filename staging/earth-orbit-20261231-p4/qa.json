@@ -1,0 +1,20 @@
+{
+  "title": "Yeryüzü Yörüngeden | Gece yaşayan dünya",
+  "part": 4,
+  "file": "yeryuzu-yorungeden-p4.mp4",
+  "durationSeconds": 540.0,
+  "sizeBytes": 42200684,
+  "sha256": "56c5ce65f06651aca2eeb448b36da2e25ef9bc90605a711868f0864f3e9a1654",
+  "format": "H264 1280x720 30fps AAC48k stereo",
+  "fullDecodePassed": true,
+  "frames": 16200,
+  "loudness": {
+    "integratedLUFS": -17.8,
+    "truePeakDBTP": -5.6
+  },
+  "sourceAudioUsed": false,
+  "sourceAudioStreams": 0,
+  "voiceSeconds": 390.14,
+  "visualSourceSeconds": 540,
+  "sourceCount": 4
+}
