@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T13:07:46Z",
+  "checkedAt": "2026-12-31T14:08:01Z",
   "headlines": [
     {
       "source": "Karabulutspor / Akhisar Haber / beIN SPORTS",
@@ -9,6 +9,22 @@
       "category": "SON DAKİKA • AKHİSAR",
       "title": "Akhisar futbol camiası yasta",
       "body": "Denizli Acıpayam’daki trafik kazasında Muhammet Enes Akgün ve Ramazan Akadar hayatlarını kaybetti. Akgün geçen sezon Kayalıoğluspor formasını giymişti. Ailelerine ve spor camiamıza başsağlığı diliyoruz."
+    },
+    {
+      "source": "ESPN • devre arası",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231",
+      "publishedAt": "2026-12-31T17:07:00+03:00",
+      "category": "SUUDİ • İLK YARI",
+      "title": "Al Ettifaq 1-0 Al Fayha (devre arası)",
+      "body": "17.07 TSİ kontrolünde ilk yarı sona ermişti. Jordan Larsson 3. dakikada Al Ettifaq'ı öne geçirdi. Bu skor maç sonucu değildir."
+    },
+    {
+      "source": "FIS • resmî eleme raporu",
+      "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/a0412854-ff7d-499e-ab1b-23bd13c4f905.pdf",
+      "publishedAt": "2026-12-31T15:45:00+03:00",
+      "category": "KAYAKLA ATLAMA",
+      "title": "Nika Prevc, Garmisch elemelerinde lider",
+      "body": "Kadınlar büyük tepe elemesinde Sloven sporcu 131,5 metrelik atlayışıyla 129,6 puan aldı. Abigail Strate 127,7; Zeng Ping 127,6 puanla takip etti."
     },
     {
       "source": "AA / İstanbul Başakşehir",
@@ -27,12 +43,28 @@
       "body": "Fenerbahçe Tarfin'in Belçikalı oyuncusu, sözleşmesindeki Project B kapsamında üç ay ayrılacak; kulüp sezonun son bölümünde İstanbul’a döneceğini açıkladı."
     },
     {
+      "source": "PAOK BC / Sporx",
+      "url": "https://www.paokbc.gr/en/news/team/3936-omer-yurtseven-joins-paok-until-2029",
+      "publishedAt": "2026-12-31T14:47:00+03:00",
+      "category": "BASKETBOL • TRANSFER",
+      "title": "Ömer Faruk Yurtseven 2029’a kadar PAOK’ta",
+      "body": "PAOK, milli pivotla 2028–29 sezonu sonuna kadar sözleşme imzalandığını duyurdu. Cedi Osman ile yeniden aynı takımda buluştu."
+    },
+    {
       "source": "AkhisarPress / Fatih Tunç",
       "url": "https://www.akhisarpress.com/akhisar-seyh-isa-anadolu-lisesi-2026ya-kupayla-veda-etti",
       "publishedAt": "2026-12-31T14:22:00+03:00",
       "category": "AKHİSAR • MASA TENİSİ",
       "title": "Şeyh İsa Anadolu Lisesi Manisa üçüncüsü",
       "body": "Akhisar temsilcisi, 23 okulun katıldığı il turnuvasında Salihli Bilim Ovası’nı üçüncülük maçında 3–2 mağlup ederek kupa kazandı."
+    },
+    {
+      "source": "ESPN • A-League",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard?dates=20261231",
+      "publishedAt": "2026-12-31T10:02:09Z",
+      "category": "AVUSTRALYA • MAÇ SONU",
+      "title": "Central Coast Mariners 2-5 Melbourne City",
+      "body": "City’nin golleri Cascante 14, Rahmani 41, Ballah 54, Caputo 72 ve Mabil 77. dakikalarda; Mariners'ta Lavale 62, Ortiz 84. dakikalarda gol attı."
     },
     {
       "source": "AA / TBF",
@@ -59,36 +91,12 @@
       "body": "Galatasaray–Konyaspor 4 Ocak saat 20.30’da Adana’da, Trabzonspor–Fenerbahçe 5 Ocak 20.30’da İzmir’de karşılaşacak. Adana stadının saha ve çevre düzenlemesi sürüyor."
     },
     {
-      "source": "ESPN • A-League",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard?dates=20261231",
-      "publishedAt": "2026-12-31T10:02:09Z",
-      "category": "AVUSTRALYA • MAÇ SONU",
-      "title": "Central Coast Mariners 2-5 Melbourne City",
-      "body": "City’nin golleri Cascante 14, Rahmani 41, Ballah 54, Caputo 72 ve Mabil 77. dakikalarda; Mariners'ta Lavale 62, Ortiz 84. dakikalarda gol attı."
-    },
-    {
-      "source": "A-Leagues • resmî",
-      "url": "https://aleagues.com.au/news/super-sub-scores-nye-winner-as-city-title-defence-kicks-into-gear/",
-      "publishedAt": "2026-12-31T10:55:22+03:00",
-      "category": "AVUSTRALYA • KADIN",
-      "title": "Central Coast Mariners 0-1 Melbourne City",
-      "body": "Kelli McGroarty 71. dakikada galibiyet golünü attı. City 3. sıraya yükseldi, Mariners 5. sıraya geriledi."
-    },
-    {
       "source": "Habertürk",
       "url": "https://www.haberturk.com/spor/2026-yili-fenerbahce-icin-boyle-gecti-aziz-yildirim-geri-dondu-18-yil-sonra-sampiyonlar-ligi-ne-katilim-saglandi-3939148",
       "publishedAt": "2026-12-31T11:32:00+03:00",
       "category": "TÜRKİYE • FUTBOL",
       "title": "Fenerbahçe’nin 2026 bilançosu",
       "body": "Sarı-lacivertliler 56 resmî maçta 31 galibiyet, 15 beraberlik ve 10 yenilgi aldı. Ocak ayında Galatasaray’ı yenerek Süper Kupa'yı kazandı."
-    },
-    {
-      "source": "Anadolu Ajansı",
-      "url": "https://m.aa.com.tr/tr/spor/cristiano-ronaldo-yeni-yila-1000-gol-hedefinden-8-gol-uzakta-giriyor/4176560",
-      "publishedAt": "2026-12-31T11:04:24+03:00",
-      "category": "DÜNYA • FUTBOL",
-      "title": "Ronaldo 1.000 gol hedefine 8 gol uzaklıkta",
-      "body": "Cristiano Ronaldo’nun resmî maçlardaki kariyer toplamı 992: kulüplerinde 846, Portekiz Millî Takımı’nda 146 gol."
     },
     {
       "source": "NBA / ESPN",
@@ -113,6 +121,22 @@
       "category": "NBA • MAÇ SONU",
       "title": "Phoenix ve New York galip",
       "body": "Phoenix Suns 123-117 Philadelphia 76ers; New York Knicks 115-111 Utah Jazz. 31 Aralık sabahı kesinleşen NBA maç sonuçları."
+    },
+    {
+      "source": "Anadolu Ajansı",
+      "url": "https://m.aa.com.tr/tr/spor/cristiano-ronaldo-yeni-yila-1000-gol-hedefinden-8-gol-uzakta-giriyor/4176560",
+      "publishedAt": "2026-12-31T11:04:24+03:00",
+      "category": "DÜNYA • FUTBOL",
+      "title": "Ronaldo 1.000 gol hedefine 8 gol uzaklıkta",
+      "body": "Cristiano Ronaldo’nun resmî maçlardaki kariyer toplamı 992: kulüplerinde 846, Portekiz Millî Takımı’nda 146 gol."
+    },
+    {
+      "source": "A-Leagues • resmî",
+      "url": "https://aleagues.com.au/news/super-sub-scores-nye-winner-as-city-title-defence-kicks-into-gear/",
+      "publishedAt": "2026-12-31T10:55:22+03:00",
+      "category": "AVUSTRALYA • KADIN",
+      "title": "Central Coast Mariners 0-1 Melbourne City",
+      "body": "Kelli McGroarty 71. dakikada galibiyet golünü attı. City 3. sıraya yükseldi, Mariners 5. sıraya geriledi."
     },
     {
       "source": "Anadolu Ajansı",
@@ -161,14 +185,6 @@
       "category": "NBA • MAÇ SONU",
       "title": "Detroit Pistons 115-97 New Orleans Pelicans",
       "body": "Detroit üçüncü galibiyetini üst üste aldı. Isaiah Joe 20 sayı, Jalen Duren 12 sayı ve 11 ribaund üretti. New Orleans üst üste 9. yenilgisini aldı."
-    },
-    {
-      "source": "Associated Press / NBA",
-      "url": "https://apnews.com/article/6fed55c3b6d68a7814954e55d24c2fbf",
-      "publishedAt": "2026-12-31T02:02:46Z",
-      "category": "NBA • YAYIN",
-      "title": "Spurs-Knicks Noel karşılaşmasına 7 milyon izleyici",
-      "body": "NBA'in Noel günü San Antonio Spurs–New York Knicks maçını ortalama 7 milyon kişi izledi; öğle saatindeki NBA yayını rekor kırdı. Beş Noel maçı ortalama 5,2 milyon izleyiciye ulaştı."
     }
   ]
 }
