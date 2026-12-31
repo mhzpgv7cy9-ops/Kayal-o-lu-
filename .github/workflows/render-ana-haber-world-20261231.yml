@@ -1,0 +1,79 @@
+name: Assemble 19.00 Ana Haber, isolated staging
+on:
+  push:
+    branches: ['staging/ana-haber-world-20261231']
+    paths: ['staging-ana-world/feed-draft.json','.github/workflows/render-ana-haber-world-20261231.yml']
+permissions:
+  contents: write
+concurrency:
+  group: ana-haber-world-20261231
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.ref == 'refs/heads/staging/ana-haber-world-20261231'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 70
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: staging/ana-haber-world-20261231
+        fetch-depth: 1
+        sparse-checkout: staging-ana-world
+    - name: Verify free V4 newsroom assets, synthesize original same-voice narration and render
+      shell: bash
+      run: |
+        set -euo pipefail
+        root="$GITHUB_WORKSPACE/staging-ana-world"
+        work="$RUNNER_TEMP/ana-world"
+        mkdir -p "$work"
+        cd "$work"
+        curl -fsSL --retry 3 --max-time 180 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2e517e0b4e62659a26eb3caf7eda3fc51e3c6615/staging/noon-local-20261231/source.zip' -o approval.zip
+        echo 'cc748ec9616c07a1dca25555fd2d33a4d5b1b8ffd21e97a2ac78ae62f23b896c  approval.zip' | sha256sum -c -
+        unzip -q approval.zip
+        rm -f night-news/media/* night-news/wav/*
+        cp "$root/"{feed-draft.json,assets.json,fetch_assets.py,render_main.py} night-news/
+        echo '98ca0c6617b6d58c82449055001a24535bc96e05adc0f7f5e4936fe252636f87  night-presenter/closed.png' | sha256sum -c -
+        echo '1a3cf62853ac3287910298c449cda089800723f907a0a09272393e16703fcdc3  night-presenter/open.png' | sha256sum -c -
+        echo '2ac4deb66abd5fc2648aa6b73096ef6a4327bcadd2c5eadbcaede18eb5984a58  night-presenter/round.png' | sha256sum -c -
+        echo 'e46724ea6de1d62cdaf8bb7d78e7fec706abdab498b2878a8259432d9c90749c  night-presenter/blink.png' | sha256sum -c -
+        mkdir -p night-presenter/rhubarb
+        (
+          cd night-presenter/rhubarb
+          curl -fsSL --retry 3 --max-time 180 'https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip' -o rhubarb.zip
+          echo 'a9a9074862cff47b2d59b8bf399a678a3b0b74f9452ad6ad94cb292913dd8667  rhubarb.zip' | sha256sum -c -
+          unzip -q rhubarb.zip
+          echo 'd9aefa0627f843cd306333cc761368c4750ceddfa43236f0e607fa074249390c  Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb' | sha256sum -c -
+          chmod +x Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb
+        ) & rhpid=$!
+        (python3 -m venv renderenv && renderenv/bin/python -m pip install --disable-pip-version-check 'numpy==2.3.5' 'Pillow==12.0.0' 'scipy==1.16.3' 'opencv-python-headless==4.10.0.84') & renpid=$!
+        if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+        fi
+        bash ema/restore.sh
+        wait "$renpid"
+        export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+        renderenv/bin/python night-news/fetch_assets.py
+        renderenv/bin/python night-news/render_main.py --prepare
+        EMA_THREADS=2 ema/venv/bin/python ema/render.py --feed night-news/feed.json --out night-news/wav --seed 18 --speed .96 --skip-existing | tee voice.log
+        wait "$rhpid"
+        renderenv/bin/python night-news/render_main.py
+        cp night-news/out/ana-haber-dunya-turkiye-20261231-1900.mp4 "$root/programme.mp4"
+        cp night-news/out/{qa.json,rights.json,manifest.sha256,probe.json,audio-levels.txt,qa-contact-*.jpg} "$root/"
+        cp night-news/{metin.md,feed-verified.json,asset-lock.json} voice.log "$root/"
+        (cd "$root"; sha256sum -c manifest.sha256)
+        python3 - "$root" <<'PY'
+        import pathlib,json,sys
+        p=pathlib.Path(sys.argv[1]); data=json.loads((p/'qa.json').read_text())
+        assert data['fullDecodePassed'] and data['stories']>=9 and data['assetCount']>=15
+        assert data['anchorSegments']==data['stories']+2 and data['bodySegments']==data['stories']
+        assert 900<data['actualDuration']<1800
+        assert data['bytes']<100_000_000
+        assert max(data['silencesOver1_7s'] or [0])<10
+        PY
+        cd "$GITHUB_WORKSPACE"
+        git config user.name 'github-actions[bot]'
+        git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+        git add staging-ana-world/
+        git commit -m 'Verified 31 December 19.00 original main news MP4 and source rights'
+        git push origin HEAD:refs/heads/staging/ana-haber-world-20261231
