@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T02:06:37Z",
+  "updatedAt": "2026-12-31T02:08:17Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -785,36 +785,6 @@
       "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4203b02fd2096e83eca9ffb06b38b3959e369e2f/staging/winter-sport-20261231-1300/part-02/programme.mp4",
       "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4203b02fd2096e83eca9ffb06b38b3959e369e2f/staging/winter-sport-20261231-1300/part-02/rights.json",
       "license": "Club-owned",
-      "creator": "Kayalıoğluspor TV; Norveç Millî Kütüphanesi tarihî film arşivi",
-      "notes": "Gerçek hakları doğrulanmış tarihî kış sporu görüntüleri, özgün Türkçe anlatım ve özgün düşük seviyeli fon. Kaynak/CC BY atıfları görüntüde ve haklar belgesinde. Tam çözümleme ve uzak SHA doğrulandı.",
-      "publishedAt": "2026-12-30T19:19:37.189Z"
-    },
-    {
-      "id": "647b6738343d66326be97577d95b76e3327be95f4c120108dd06bbc197a18922",
-      "sha256": "647b6738343d66326be97577d95b76e3327be95f4c120108dd06bbc197a18922",
-      "title": "13.00 • Kış Sporunun Hafızası | Sonja Henie ve Arne Lie, 1925",
-      "type": "programme",
-      "date": "2026-12-31",
-      "durationSeconds": 208,
-      "bytes": 32727850,
-      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4203b02fd2096e83eca9ffb06b38b3959e369e2f/staging/winter-sport-20261231-1300/part-03/programme.mp4",
-      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4203b02fd2096e83eca9ffb06b38b3959e369e2f/staging/winter-sport-20261231-1300/part-03/rights.json",
-      "license": "Club-owned",
-      "creator": "Kayalıoğluspor TV; Norveç Millî Kütüphanesi tarihî film arşivi",
-      "notes": "Gerçek hakları doğrulanmış tarihî kış sporu görüntüleri, özgün Türkçe anlatım ve özgün düşük seviyeli fon. Kaynak/CC BY atıfları görüntüde ve haklar belgesinde. Tam çözümleme ve uzak SHA doğrulandı.",
-      "publishedAt": "2026-12-30T19:19:37.189Z"
-    },
-    {
-      "id": "7d78e571d76f3674f2d527d61e977ac663fc80bdf195aa914a1ad85979512842",
-      "sha256": "7d78e571d76f3674f2d527d61e977ac663fc80bdf195aa914a1ad85979512842",
-      "title": "13.00 • Kış Sporunun Hafızası | Kongsberg kayak, 1927",
-      "type": "programme",
-      "date": "2026-12-31",
-      "durationSeconds": 231,
-      "bytes": 35893002,
-      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4203b02fd2096e83eca9ffb06b38b3959e369e2f/staging/winter-sport-20261231-1300/part-04/programme.mp4",
-      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/4203b02fd2096e83eca9ffb06b38b3959e369e2f/staging/winter-sport-20261231-1300/part-04/rights.json",
-      "license": "CC-BY-4.0",
       "creator": "Kayalıoğluspor TV; Norveç Millî Kütüphanesi tarihî film arşivi",
       "notes": "Gerçek hakları doğrulanmış tarihî kış sporu görüntüleri, özgün Türkçe anlatım ve özgün düşük seviyeli fon. Kaynak/CC BY atıfları görüntüde ve haklar belgesinde. Tam çözümleme ve uzak SHA doğrulandı.",
       "publishedAt": "2026-12-30T19:19:37.189Z"
@@ -1609,6 +1579,51 @@
       "creator": "Kayalıoğluspor TV • Selin Kaya / Ozan Ege (yapay zekâ)",
       "notes": "31 Aralık tarihli özgün Akhisar kültür ve spor mirası dosyası, 28 konuşma, 10 gerçek arşiv fotoğrafı ve lisans kaydı. İlgili tarihsel bağlam. Tam ses/görüntü çözümleme ve uzak SHA doğrulandı.",
       "publishedAt": "2026-12-31T02:06:37Z"
+    },
+    {
+      "id": "1d26a573fe9e08f26e0ca9215a8f1b6ae53997c427fa6f7ce783150ef2167740",
+      "sha256": "1d26a573fe9e08f26e0ca9215a8f1b6ae53997c427fa6f7ce783150ef2167740",
+      "title": "08.00 • Günaydın Özmacırlar | Manisa amatör futbolu: sekiz grup",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 551,
+      "bytes": 27365179,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7549d194112f084ccbb24b8a5ae33757ce126f26/staging/morning-manisa-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7549d194112f084ccbb24b8a5ae33757ce126f26/staging/morning-manisa-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV • Selin Kaya / Ozan Ege (yapay zekâ)",
+      "notes": "31 Aralık tarihiyle sekiz diğer Manisa ASKF grubunun yıl sonu değerlendirmesi, 20 özgün sunucu konuşması, 9 özgün veri grafiği. 3 Ocak güncel fikstürü; tam A/V ve uzak SHA doğrulandı.",
+      "publishedAt": "2026-12-31T02:08:17Z"
+    },
+    {
+      "id": "10f6238533aefa9737fb3d14e0323b40a55e6fb24a6c24a94b52a2d3367dd433",
+      "sha256": "10f6238533aefa9737fb3d14e0323b40a55e6fb24a6c24a94b52a2d3367dd433",
+      "title": "13.00 • Kış Sporunun Hafızası | Sonja Henie ve Arne Lie, 1925",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 208,
+      "bytes": 37653418,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ed696505f057aca9a4a8329b79e5102c0c35d7ee/staging/sportsdoc-clean-20261231/part-06/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ed696505f057aca9a4a8329b79e5102c0c35d7ee/staging/sportsdoc-clean-20261231/part-06/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV; Norveç Millî Kütüphanesi tarihî film arşivi",
+      "notes": "Temiz tam ekran sürümü; özgün anlatım ve ses paketleri korunmuştur. Dekoratif yazılar ve ara başlıklar kaldırılmış; gerekli lisans atıfları ayrı kapanışta korunmuştur. Tam çözümleme, uzak SHA ve boyut doğrulandı.",
+      "publishedAt": "2026-12-31T02:08:17Z"
+    },
+    {
+      "id": "016ded2be6c0b135aba4daff37a454fe2522a1f96a88a4e27a56637bdb86ab4d",
+      "sha256": "016ded2be6c0b135aba4daff37a454fe2522a1f96a88a4e27a56637bdb86ab4d",
+      "title": "13.00 • Kış Sporunun Hafızası | Kongsberg kayak, 1927",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 231,
+      "bytes": 41713815,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ed696505f057aca9a4a8329b79e5102c0c35d7ee/staging/sportsdoc-clean-20261231/part-07/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ed696505f057aca9a4a8329b79e5102c0c35d7ee/staging/sportsdoc-clean-20261231/part-07/rights.json",
+      "license": "CC-BY-4.0",
+      "creator": "Kayalıoğluspor TV; Norveç Millî Kütüphanesi tarihî film arşivi",
+      "notes": "Temiz tam ekran sürümü; özgün anlatım ve ses paketleri korunmuştur. Dekoratif yazılar ve ara başlıklar kaldırılmış; gerekli lisans atıfları ayrı kapanışta korunmuştur. Tam çözümleme, uzak SHA ve boyut doğrulandı.",
+      "publishedAt": "2026-12-31T02:08:17Z"
     }
   ],
   "retiredIds": [
@@ -1644,7 +1659,9 @@
     "59b854a6d73e307e195bbb36b64c858c97e4cec545b09c30504eecd2db74b91f",
     "76615613524ecbb7f9d64ed6359e2ada9c9483a3e78e0a441287e6acdbe1c1ff",
     "c7b86f1fb397ab582362bf8b922b44ec9a636cadc420de785cdcc509b84efa57",
-    "9e4e437cf6966887686f3822c2f3095a9ed4be3badb0202656bbc53297908cd1"
+    "9e4e437cf6966887686f3822c2f3095a9ed4be3badb0202656bbc53297908cd1",
+    "647b6738343d66326be97577d95b76e3327be95f4c120108dd06bbc197a18922",
+    "7d78e571d76f3674f2d527d61e977ac663fc80bdf195aa914a1ad85979512842"
   ],
   "hiddenArchiveIds": [
     "608429586d95a4244f9d0eb2b10a9b1ebffbfdf460ea5083af411155f46e3635",
@@ -1663,6 +1680,8 @@
     "3b0f8ca22f0858aeb17ff7bae1933e4da15ce5babb68c0ad0dd4215b13948387",
     "3b70a026395d776c0717e8078909b245a5384d890912710eeae8f5ccef77f97a",
     "5676b1854476a3b0e3f47f516d73de5300f5193df2c714f5e001b720b32c6a44",
-    "303773c97314ed3de0f176b1b1bbf73315fad663eb8ed8ed604206ac1e814e64"
+    "303773c97314ed3de0f176b1b1bbf73315fad663eb8ed8ed604206ac1e814e64",
+    "647b6738343d66326be97577d95b76e3327be95f4c120108dd06bbc197a18922",
+    "7d78e571d76f3674f2d527d61e977ac663fc80bdf195aa914a1ad85979512842"
   ]
 }
