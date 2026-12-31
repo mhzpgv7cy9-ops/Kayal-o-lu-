@@ -1,0 +1,22 @@
+{
+  "title": "Renkler, Ritüeller ve Birlikte Destek",
+  "chapter": 2,
+  "durationSeconds": 597.5,
+  "targetSeconds": 597.5,
+  "frames": 17925,
+  "bytes": 57563132,
+  "sha256": "58c7309359080e76748ef84c180ad647a60364e2175f27bf015c814a0eaefcba",
+  "format": "1280x720 H264 30fps AAC48k stereo",
+  "integratedLufs": -15.6,
+  "truePeakDbfs": -1.4,
+  "fullDecodePassed": true,
+  "distinctLicensedAssets": 13,
+  "distinctPhotos": 13,
+  "videoSeconds": 0.0,
+  "noMusic": true,
+  "sourceAudioUsed": false,
+  "speechPitchPreservingTempo": 0.8904835340003392,
+  "words": 1151,
+  "scenes": 13,
+  "noFiller": true
+}
