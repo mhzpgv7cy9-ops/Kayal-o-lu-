@@ -1,0 +1,20 @@
+{
+  "title": "Yeryüzü Yörüngeden | Bulutların dili",
+  "part": 2,
+  "file": "yeryuzu-yorungeden-p2.mp4",
+  "durationSeconds": 540.0,
+  "sizeBytes": 50592438,
+  "sha256": "3bc0b36fde505edd4e5d51ae1196585a3c80526289375d7642e5429e809abc3e",
+  "format": "H264 1280x720 30fps AAC48k stereo",
+  "fullDecodePassed": true,
+  "frames": 16200,
+  "loudness": {
+    "integratedLUFS": -17.8,
+    "truePeakDBTP": -3.8
+  },
+  "sourceAudioUsed": false,
+  "sourceAudioStreams": 0,
+  "voiceSeconds": 377.82,
+  "visualSourceSeconds": 540,
+  "sourceCount": 4
+}
