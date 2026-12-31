@@ -127,7 +127,7 @@ def main():
  assert as_['codec_name']=='aac' and as_['sample_rate']=='48000' and as_['channels']==2
  q=dict(meta,file=st.name,sizeBytes=st.stat().st_size,sha256=sha(st),durationSeconds=float(ps['format']['duration']),frames=11550,loudness=sl,voiceSeconds=round(sum(voiceStats[i]['seconds'] for i in slots),2),visualSourceSeconds=385,edition='385 second condensed',retainedSlots=slots,retainedFrames=lengths)
  rr=dict(rights,edition='385 second condensed; one optional standalone subchapter omitted and quiet footage tails trimmed, no speech shortened',sequence=[D['blocks'][i] for i in slots],voiceStats=[voiceStats[i] for i in slots],retainedFrames=lengths)
- (shorts/'qa.json').write_text(json.dumps(q,ensure_ascii=False,indent=2)+'\\n');(shorts/'rights.json').write_text(json.dumps(rr,ensure_ascii=False,indent=2)+'\\n');(shorts/'manifest.sha256').write_text(q['sha256']+'  '+st.name+'\\n')
+ (shorts/'qa.json').write_text(json.dumps(q,ensure_ascii=False,indent=2)+'\n');(shorts/'rights.json').write_text(json.dumps(rr,ensure_ascii=False,indent=2)+'\n');(shorts/'manifest.sha256').write_text(q['sha256']+'  '+st.name+'\n')
  print('SHORT QA PASS',json.dumps(q,ensure_ascii=False),flush=True)
  print('OCEAN QA PASS',json.dumps(meta,ensure_ascii=False),flush=True)
 if __name__=='__main__':main()
