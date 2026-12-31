@@ -14,7 +14,7 @@ def download(u,timeout=45,attempts=3):
  raise RuntimeError(u)
 def fetch(id):
  api=f'https://collectionapi.metmuseum.org/public/collection/v1/objects/{id}'
- j=json.loads(download(api,attempts=5));assert j['isPublicDomain'] and j['primaryImage'] and j['objectID']==id
+ j=json.loads(download(api,attempts=5));assert j['isPublicDomain'] and j['primaryImage'] and j['objectID']==id,(id,j.get('isPublicDomain'),bool(j.get('primaryImage')))
  if id in names:assert j['title']==names[id],(id,j['title'])
  (p/f'metadata/{id}.json').write_text(json.dumps(j,ensure_ascii=False))
  for u in [j['primaryImage'],j['primaryImageSmall']]:
