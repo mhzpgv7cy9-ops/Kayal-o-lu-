@@ -1,0 +1,60 @@
+name: Max Linder public-domain silent comedy masters
+on:
+  push:
+    branches: [staging/maxlinder-20261231]
+    paths: ['.github/workflows/stage-maxlinder-20261231.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/maxlinder-20261231
+          sparse-checkout: |
+            staging/maxlinder-20261231
+            .github/workflows
+      - name: Install free local tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg libfluidsynth3 timgm6mb-soundfont python3-numpy fonts-dejavu-core
+      - name: Retrieve hash-pinned public-domain video-only sources
+        working-directory: staging/maxlinder-20261231
+        run: |
+          /usr/bin/python3 - <<'PY'
+          import hashlib,json,subprocess as sp
+          from pathlib import Path
+          source=json.loads(Path("source-ledger.json").read_text())
+          for name,x in source.items():
+            p=Path(name+".webm")
+            sp.check_call(["curl","-fsSL","--retry","2","--max-time","600","--max-filesize","120000000","-A","Kayaliogluspor TV educational media","-o",str(p),x["url"]])
+            assert hashlib.sha256(p.read_bytes()).hexdigest()==x["sha256"] and p.stat().st_size==x["bytes"]
+            probe=json.loads(sp.check_output(["ffprobe","-v","error","-show_entries","stream=codec_type","-of","json",str(p)]))
+            assert [s["codec_type"] for s in probe["streams"]]==["video"]
+          PY
+      - name: Compose original accompaniment and render
+        working-directory: staging/maxlinder-20261231
+        run: |
+          mkdir -p output
+          /usr/bin/python3 score.py
+          /usr/bin/python3 make.py debuts &
+          A=$!
+          /usr/bin/python3 make.py nuit &
+          B=$!
+          /usr/bin/python3 make.py entente &
+          C=$!
+          wait "$A"
+          wait "$B"
+          wait "$C"
+      - name: Complete decode and rights manifest
+        working-directory: staging/maxlinder-20261231
+        run: /usr/bin/python3 qa.py
+      - name: Publish only immutable staging outputs
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add staging/maxlinder-20261231/output/*.mp4 staging/maxlinder-20261231/output/qa-rights.json
+          git commit -m 'Stage four complete public-domain Max Linder film masters'
+          git push origin HEAD:refs/heads/staging/maxlinder-20261231
