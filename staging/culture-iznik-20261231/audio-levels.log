@@ -15,17 +15,17 @@ Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'programme.mp4':
     minor_version   : 512
     compatible_brands: isomiso2avc1mp41
     encoder         : Lavf60.16.100
-  Duration: 00:19:39.40, start: 0.000000, bitrate: 472 kb/s
+  Duration: 00:19:39.40, start: 0.000000, bitrate: 503 kb/s
   Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720 [SAR 1:1 DAR 16:9], 340 kb/s, 30 fps, 30 tbr, 90k tbn (default)
     Metadata:
       handler_name    : VideoHandler
       vendor_id       : [0][0][0][0]
       encoder         : Lavc60.31.102 libx264
-  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 122 kb/s (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 153 kb/s (default)
     Metadata:
       handler_name    : SoundHandler
       vendor_id       : [0][0][0][0]
-[Parsed_volumedetect_0 @ 0x55b0979e5980] n_samples: 0
+[Parsed_volumedetect_0 @ 0x55617cf1db80] n_samples: 0
 Stream mapping:
   Stream #0:1 -> #0:0 (aac (native) -> pcm_s16le (native))
 Output #0, null, to 'pipe:':
@@ -40,20 +40,22 @@ Output #0, null, to 'pipe:':
       vendor_id       : [0][0][0][0]
       encoder         : Lavc60.31.102 pcm_s16le
 size=       0kB time=00:00:00.00 bitrate=N/A speed=   0x    
-size=N/A time=00:03:02.22 bitrate=N/A speed= 364x    
-size=N/A time=00:06:02.88 bitrate=N/A speed= 363x    
-size=N/A time=00:08:59.98 bitrate=N/A speed= 360x    
-size=N/A time=00:12:02.88 bitrate=N/A speed= 361x    
-size=N/A time=00:15:08.39 bitrate=N/A speed= 363x    
-size=N/A time=00:18:07.53 bitrate=N/A speed= 362x    
-[out#0/null @ 0x55b097500480] video:0kB audio:221140kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
-size=N/A time=00:19:39.39 bitrate=N/A speed= 364x    
-[Parsed_volumedetect_0 @ 0x55b097734800] n_samples: 113223680
-[Parsed_volumedetect_0 @ 0x55b097734800] mean_volume: -20.3 dB
-[Parsed_volumedetect_0 @ 0x55b097734800] max_volume: 0.0 dB
-[Parsed_volumedetect_0 @ 0x55b097734800] histogram_0db: 7
-[Parsed_volumedetect_0 @ 0x55b097734800] histogram_1db: 1
-[Parsed_volumedetect_0 @ 0x55b097734800] histogram_2db: 8
-[Parsed_volumedetect_0 @ 0x55b097734800] histogram_3db: 298
-[Parsed_volumedetect_0 @ 0x55b097734800] histogram_4db: 44138
-[Parsed_volumedetect_0 @ 0x55b097734800] histogram_5db: 95197
+size=N/A time=00:03:12.89 bitrate=N/A speed= 386x    
+size=N/A time=00:06:26.68 bitrate=N/A speed= 387x    
+size=N/A time=00:09:44.68 bitrate=N/A speed= 390x    
+size=N/A time=00:13:02.14 bitrate=N/A speed= 391x    
+size=N/A time=00:16:19.37 bitrate=N/A speed= 392x    
+size=N/A time=00:19:37.94 bitrate=N/A speed= 393x    
+[out#0/null @ 0x55617ca38480] video:0kB audio:221140kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+size=N/A time=00:19:39.39 bitrate=N/A speed= 393x    
+[Parsed_volumedetect_0 @ 0x55617cc6c800] n_samples: 113223680
+[Parsed_volumedetect_0 @ 0x55617cc6c800] mean_volume: -18.2 dB
+[Parsed_volumedetect_0 @ 0x55617cc6c800] max_volume: -1.9 dB
+[Parsed_volumedetect_0 @ 0x55617cc6c800] histogram_1db: 1
+[Parsed_volumedetect_0 @ 0x55617cc6c800] histogram_2db: 2
+[Parsed_volumedetect_0 @ 0x55617cc6c800] histogram_3db: 2
+[Parsed_volumedetect_0 @ 0x55617cc6c800] histogram_4db: 4
+[Parsed_volumedetect_0 @ 0x55617cc6c800] histogram_5db: 12
+[Parsed_volumedetect_0 @ 0x55617cc6c800] histogram_6db: 30
+[Parsed_volumedetect_0 @ 0x55617cc6c800] histogram_7db: 325
+[Parsed_volumedetect_0 @ 0x55617cc6c800] histogram_8db: 499309

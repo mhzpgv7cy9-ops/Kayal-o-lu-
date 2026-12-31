@@ -1,0 +1,332 @@
+[
+  {
+    "id": "01-bir-eser-1",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "01-bir-eser-2",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "01-bir-eser-3",
+    "rmsDb": -18.2,
+    "peakDb": -8.4
+  },
+  {
+    "id": "02-yer-ve-zaman-1",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "02-yer-ve-zaman-2",
+    "rmsDb": -18.07,
+    "peakDb": -8.4
+  },
+  {
+    "id": "02-yer-ve-zaman-3",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "03-porselen-diyalog-1",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "03-porselen-diyalog-2",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "03-porselen-diyalog-3",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "04-govde-1",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "04-govde-2",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "04-govde-3",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "05-desen-taslak-1",
+    "rmsDb": -18.17,
+    "peakDb": -8.4
+  },
+  {
+    "id": "05-desen-taslak-2",
+    "rmsDb": -18.04,
+    "peakDb": -8.4
+  },
+  {
+    "id": "05-desen-taslak-3",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "06-cini-atolyesi-1",
+    "rmsDb": -18.05,
+    "peakDb": -8.4
+  },
+  {
+    "id": "06-cini-atolyesi-2",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "06-cini-atolyesi-3",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "07-mavi-1",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "07-mavi-2",
+    "rmsDb": -18.04,
+    "peakDb": -8.4
+  },
+  {
+    "id": "07-mavi-3",
+    "rmsDb": -18.1,
+    "peakDb": -8.4
+  },
+  {
+    "id": "08-kirmizi-1",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "08-kirmizi-2",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "08-kirmizi-3",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "09-saz-1",
+    "rmsDb": -18.33,
+    "peakDb": -8.4
+  },
+  {
+    "id": "09-saz-2",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "09-saz-3",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "10-cicek-1",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "10-cicek-2",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "10-cicek-3",
+    "rmsDb": -18.19,
+    "peakDb": -8.4
+  },
+  {
+    "id": "11-kus-1",
+    "rmsDb": -18.05,
+    "peakDb": -8.4
+  },
+  {
+    "id": "11-kus-2",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "11-kus-3",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "12-cintamani-1",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "12-cintamani-2",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "12-cintamani-3",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "13-kenar-1",
+    "rmsDb": -18.19,
+    "peakDb": -8.4
+  },
+  {
+    "id": "13-kenar-2",
+    "rmsDb": -18.03,
+    "peakDb": -8.4
+  },
+  {
+    "id": "13-kenar-3",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "14-form-1",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "14-form-2",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "14-form-3",
+    "rmsDb": -18.13,
+    "peakDb": -8.4
+  },
+  {
+    "id": "15-kandil-1",
+    "rmsDb": -18.03,
+    "peakDb": -8.4
+  },
+  {
+    "id": "15-kandil-2",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "15-kandil-3",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "16-mimari-1",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "16-mimari-2",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "16-mimari-3",
+    "rmsDb": -18.14,
+    "peakDb": -8.4
+  },
+  {
+    "id": "17-saray-1",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "17-saray-2",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "17-saray-3",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "18-birlestirme-1",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "18-birlestirme-2",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "18-birlestirme-3",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "19-17-yuzyil-1",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "19-17-yuzyil-2",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "19-17-yuzyil-3",
+    "rmsDb": -18.13,
+    "peakDb": -8.4
+  },
+  {
+    "id": "20-kutahya-1",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "20-kutahya-2",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "20-kutahya-3",
+    "rmsDb": -18.04,
+    "peakDb": -8.4
+  },
+  {
+    "id": "21-yasayan-miras-1",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "21-yasayan-miras-2",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "21-yasayan-miras-3",
+    "rmsDb": -18.02,
+    "peakDb": -8.4
+  },
+  {
+    "id": "22-kapanis-1",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "22-kapanis-2",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  },
+  {
+    "id": "22-kapanis-3",
+    "rmsDb": -18.0,
+    "peakDb": -8.4
+  }
+]

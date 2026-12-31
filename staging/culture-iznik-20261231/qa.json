@@ -3,16 +3,20 @@
   "title": "İznik Çinisinin İzinde",
   "durationSeconds": 1179.4,
   "frames": 35382,
-  "bytes": 69610762,
-  "sha256": "33749af02d94c07dcee21b84073cba9457009c5d644405786f425c22460761bc",
+  "bytes": 74186906,
+  "sha256": "71aaa89dd2b32053b4e1908b9cdd72e6b61b4e9e06594e19d5c231e86dc479e1",
   "fullDecodePassed": true,
   "format": "1280x720 H264 30fps AAC 48k stereo",
   "levels": {
-    "mean_volume": -20.3,
-    "max_volume": 0.0
+    "mean_volume": -18.2,
+    "max_volume": -1.9
   },
-  "integratedLufs": -16.7,
+  "integratedLufs": -15.0,
   "authenticCC0Artworks": 26,
   "passages": 66,
-  "noMusic": true
+  "noMusic": true,
+  "truePeakDbfs": -1.1,
+  "videoPacketSha256": "SHA256=09764222aea4611dd1aa5ad41aa43dbb0ee89e31dafd8ebe81ca1ff5cec070f3",
+  "videoUnchanged": true,
+  "audioMasteredFromSource": true
 }
