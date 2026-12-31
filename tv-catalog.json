@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T19:15:34.882Z",
+  "updatedAt": "2026-12-31T19:18:12.683Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -3116,6 +3116,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "597.5s original Turkish narrated archive documentary. CC BY/CC0/PD sources individually credited in footage and rights ledger, no source audio or music. Full raw decode and hash verified by production.",
       "publishedAt": "2026-12-31T19:15:34.882Z"
+    },
+    {
+      "id": "50765301533b46e8ea3fde753858e7e0ff7ff5b33adfab10e4d42158dd332131",
+      "sha256": "50765301533b46e8ea3fde753858e7e0ff7ff5b33adfab10e4d42158dd332131",
+      "title": "22.00 · Münevver Şimşek’le Gece Haberleri | 31 Aralık — Erzurum ve günün gelişmeleri",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 432,
+      "bytes": 22170645,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/71ef11b13c9d588ed1d21e0e15bd8594e3c47062/staging/gece22-v7-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/71ef11b13c9d588ed1d21e0e15bd8594e3c47062/staging/gece22-v7-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "431.9s fresh dated news, V7 three camera studio, original Turkish audio; seven relevant authenticated source images including user-supplied memorial, factual studio cards where event footage permission unavailable. 22.08 live NBA snapshot clearly time-labelled; no music. Immutable raw hash and full render decode verified.",
+      "publishedAt": "2026-12-31T19:18:12.683Z"
     }
   ],
   "retiredIds": [
