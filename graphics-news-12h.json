@@ -1,7 +1,23 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T21:05:31Z",
+  "checkedAt": "2026-12-31T22:09:59Z",
   "headlines": [
+    {
+      "source": "Türkiye Futbol Federasyonu",
+      "url": "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
+      "publishedAt": "2027-01-01T00:00:00+03:00",
+      "category": "TÜRKİYE • FUTBOL",
+      "title": "Ara transfer dönemi açıldı",
+      "body": "2026–27 sezonunun ikinci transfer ve tescil dönemi 1 Ocak itibarıyla başladı. TFF’nin ilan ettiği takvime göre 5 Şubat 2027’de sona erecek."
+    },
+    {
+      "source": "NBA canlı maç verisi",
+      "url": "https://www.nba.com/games?date=2026-12-31",
+      "publishedAt": "2026-12-31T22:09:59Z",
+      "category": "NBA • CANLI SKOR",
+      "title": "NBA'de dört karşılaşma sürüyor",
+      "body": "01.09 TSİ anlık skor kontrolü: Orlando 115–87 Indiana, Atlanta 114–103 Milwaukee, Cleveland 121–103 LA Clippers, Minnesota 53–52 Denver. Sonuçlar henüz kesinleşmiş olarak gösterilmiyor."
+    },
     {
       "source": "Erzurum Cumhuriyet Başsavcılığı / AA / DHA",
       "url": "https://mobile.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-26-kisi-yaralandi/4176367",
@@ -11,28 +27,12 @@
       "body": "Diyarbakır’dan Tiflis’e giden otobüsün şarampole devrilmesi sonucu 23 kişi hayatını kaybetti, 26 kişi yaralandı. Cumhuriyet Başsavcılığı soruşturma başlattı."
     },
     {
-      "source": "Karabulutspor / Akhisar Haber / beIN SPORTS",
-      "url": "https://www.akhisarhaber.net/denizlide-feci-kaza-iki-akhisarli-genci-hayattan-kopardi/20584",
-      "publishedAt": "2026-12-31T12:06:00+03:00",
-      "category": "SON DAKİKA • AKHİSAR",
-      "title": "Akhisar futbol camiası yasta",
-      "body": "Denizli Acıpayam’daki trafik kazasında Muhammet Enes Akgün ve Ramazan Akadar hayatlarını kaybetti. Akgün geçen sezon Kayalıoğluspor formasını giymişti. Ailelerine ve spor camiamıza başsağlığı diliyoruz."
-    },
-    {
       "source": "NBA maç sonucu",
       "url": "https://www.nba.com/game/sas-vs-cha-0022600477",
       "publishedAt": "2026-12-31T21:05:31Z",
       "category": "NBA • MAÇ SONU",
       "title": "San Antonio Spurs 115-93 Charlotte Hornets",
       "body": "31 Aralık 2026 karşılaşmasında San Antonio Spurs, Charlotte deplasmanında 115–93 kazandı ve galibiyet serisini 7 maça çıkardı."
-    },
-    {
-      "source": "NBA canlı maç verisi",
-      "url": "https://www.nba.com/games?date=2026-12-31",
-      "publishedAt": "2026-12-31T21:05:31Z",
-      "category": "NBA • CANLI SKOR",
-      "title": "NBA'de gece maçları devam ediyor",
-      "body": "00.05 TSİ kontrolü: Orlando 61–46 Indiana, Atlanta 56–46 Milwaukee, Cleveland 65–63 LA Clippers. Bunlar anlık skorlar, maç sonucu değil."
     },
     {
       "source": "ESPN • kesin maç sonucu",
@@ -97,14 +97,6 @@
       "category": "BASKETBOL • TRANSFER",
       "title": "Ömer Faruk Yurtseven 2029’a kadar PAOK’ta",
       "body": "PAOK, milli pivotla 2028–29 sezonu sonuna kadar sözleşme imzalandığını duyurdu. Cedi Osman ile yeniden aynı takımda buluştu."
-    },
-    {
-      "source": "ESPN • A-League",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/scoreboard?dates=20261231",
-      "publishedAt": "2026-12-31T10:02:09Z",
-      "category": "AVUSTRALYA • MAÇ SONU",
-      "title": "Central Coast Mariners 2-5 Melbourne City",
-      "body": "City’nin golleri Cascante 14, Rahmani 41, Ballah 54, Caputo 72 ve Mabil 77. dakikalarda; Mariners'ta Lavale 62, Ortiz 84. dakikalarda gol attı."
     },
     {
       "source": "AkhisarPress / Fatih Tunç",
