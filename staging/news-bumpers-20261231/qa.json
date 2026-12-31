@@ -1,0 +1,22 @@
+[
+  {
+    "file": "KayalioglusporTV-Haber-Acilis.mp4",
+    "sizeBytes": 3635501,
+    "sha256": "c5899577439910fb9fa0edf18ccedbf3c7520700391d2ca6f4de928b7e00aaae",
+    "durationSeconds": 10,
+    "videoFrames": 300,
+    "video": "H.264 Constrained Baseline 1280x720 30fps",
+    "audio": "AAC LC 48000Hz stereo",
+    "fullDecodePassed": true
+  },
+  {
+    "file": "KayalioglusporTV-Haber-Kapanis.mp4",
+    "sizeBytes": 3672761,
+    "sha256": "98b97a247c5fe1d005974db4f5982df67c1af71b2d992782f95843a053bfe84c",
+    "durationSeconds": 10,
+    "videoFrames": 300,
+    "video": "H.264 Constrained Baseline 1280x720 30fps",
+    "audio": "AAC LC 48000Hz stereo",
+    "fullDecodePassed": true
+  }
+]
