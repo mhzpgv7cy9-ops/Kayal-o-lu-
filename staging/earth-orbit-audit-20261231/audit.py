@@ -17,6 +17,9 @@ def audit(x):
  meta=dict(x,sha256=h,sizeBytes=f.stat().st_size,durationSeconds=dur,video=v,audioStreams=0)
  f.unlink(); print('SOURCE VERIFIED',json.dumps(meta),flush=True)
  return meta
-with concurrent.futures.ThreadPoolExecutor(max_workers=3) as e: results=list(e.map(audit,D))
+def tryone(x):
+ try:return audit(x)
+ except Exception as e:print('SOURCE REJECTED',x['id'],repr(e),flush=True);return None
+with concurrent.futures.ThreadPoolExecutor(max_workers=3) as e: results=[x for x in e.map(tryone,D) if x is not None]
 (out/'assets-verified.json').write_text(json.dumps(results,indent=2)+'\n')
 print('TOTAL SOURCE SEC',sum(x['durationSeconds'] for x in results))
