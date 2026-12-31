@@ -1,0 +1,170 @@
+{
+  "sport": {
+    "path": "media/sport.png",
+    "label": "Dünya sporunda 2026",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "f1drivers": {
+    "path": "media/f1drivers.png",
+    "label": "Formula 1 | Pilotlar",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "f1team": {
+    "path": "media/f1team.png",
+    "label": "Formula 1 | Takımlar",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "f1final": {
+    "path": "media/f1final.png",
+    "label": "Abu Dabi Grand Prix",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "f1return": {
+    "path": "media/f1return.png",
+    "label": "Max Verstappen",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "f1calendar": {
+    "path": "media/f1calendar.png",
+    "label": "Formula 1 | 2027",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "f1turkey": {
+    "path": "media/f1turkey.png",
+    "label": "Türkiye Grand Prix",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "motocrown": {
+    "path": "media/motocrown.png",
+    "label": "MotoGP | Marc Márquez",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "motoreturn": {
+    "path": "media/motoreturn.png",
+    "label": "Marc Márquez",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "motoval": {
+    "path": "media/motoval.png",
+    "label": "Valensiya | MotoGP",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "motocal": {
+    "path": "media/motocal.png",
+    "label": "MotoGP | 2027",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "wta1": {
+    "path": "media/wta1.png",
+    "label": "Elena Rybakina",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "wtatop": {
+    "path": "media/wtatop.png",
+    "label": "Kadınlar tenisi",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "wtafinal": {
+    "path": "media/wtafinal.png",
+    "label": "Mirra Andreeva",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "wtadoubles": {
+    "path": "media/wtadoubles.png",
+    "label": "Kateřina Siniaková",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "aocal": {
+    "path": "media/aocal.png",
+    "label": "Australian Open 2027",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "tour": {
+    "path": "media/tour.png",
+    "label": "Tadej Pogačar",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "tourjerseys": {
+    "path": "media/tourjerseys.png",
+    "label": "Tour de France | Mayolar",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "uciitt": {
+    "path": "media/uciitt.png",
+    "label": "Dünya Yol Bisikleti Şampiyonası",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "uciroad": {
+    "path": "media/uciroad.png",
+    "label": "Montréal | Elit yol yarışları",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "tourcal": {
+    "path": "media/tourcal.png",
+    "label": "Tour de France | 2027",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "ucical": {
+    "path": "media/ucical.png",
+    "label": "Dünya Bisiklet Şampiyonaları",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "rugby": {
+    "path": "media/rugby.png",
+    "label": "Erkekler ragbi | Dünya sıralaması",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  },
+  "rwc": {
+    "path": "media/rwc.png",
+    "label": "Ragbi Dünya Kupası 2027",
+    "author": "Kayalıoğluspor TV",
+    "license": "Original data graphic; factual information only",
+    "note": "Not event footage or a screenshot of any official broadcast."
+  }
+}

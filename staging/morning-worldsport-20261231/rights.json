@@ -1,0 +1,378 @@
+{
+  "programme": "GÜNAYDIN ÖZMACIRLAR | DÜNYA SPORUNDA 2026",
+  "format": "44 original alternating fictional host dialogue turns; original 24 data cards; no event photography or broadcaster footage; no music or additional ident.",
+  "sourceCutoff": "2026-12-31",
+  "facts": {
+    "f1d": "https://www.formula1.com/en/results/2026/drivers",
+    "f1t": "https://www.formula1.com/en/results/2026/team",
+    "f1f": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result",
+    "f1r": "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK",
+    "f1p": "https://www.formula1.com/en/latest/article/power-rankings-who-did-our-judges-rate-as-the-best-driver-of-2026.2WwUH8w58veCle7IYChIuM",
+    "f1c": "https://www.formula1.com/en/racing/2027",
+    "f1s": "https://corp.formula1.com/2027-calendar-announced-with-10-sprint-events/",
+    "m1": "https://www.motogp.com/en/news/2026/11/22/bezzecchi-wins-in-portugal-as-marc-marquez-finishes-p8-to-clinch-his-8th-motogp-title/1186076",
+    "m2": "https://www.motogp.com/en/news/2026/11/23/marc-marquez-stats-from-a-history-making-2026-season/1184719",
+    "m3": "https://www.motogp.com/en/news/2026/08/28/fernandez-menangi-gp-valencia-marc-marquez-akhiri-kiprah-motogp-dengan-podium/1268368",
+    "m4": "https://www.motogp.com/en/news/2026/01/16/1062014",
+    "wta": "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more",
+    "wta2": "https://www.wtatennis.com/news/4609878/rankings-watch-andreeva-ends-year-at-no-2-andreescu-continues-resurgence",
+    "ao": "https://ausopen.com/articles/news/australian-open-2027-dates-announced",
+    "ao2": "https://ausopen.com/articles/news/australian-summer-tennis-calendar-locked-2027",
+    "ao3": "https://ausopen.com/schedule",
+    "tour": "https://www.letour.fr/en/news/2026/van-der-poel-and-pogacar-illuminate-paris/1356643",
+    "tour2": "https://www.letour.fr/en/rankings?hasCookies=false&hasIframeResizer=true&isWebview=true",
+    "ucitt": "https://www.uci.org/article/2026-uci-road-world-championships-opening-day-powered-by-reusser-and-evenepoel/2Js0tpqYB9BNm0KwTEJede",
+    "ucim": "https://www.uci.org/article/2026-uci-road-world-championships-mcnulty-caps-off-memorable-montreal-week/2KpLkDUvxDo9fDXPeYyEbs",
+    "uciw": "https://www.uci.org/article/2026-uci-road-world-championships-vollering-takes-her-rainbow/41KpnHPtUQfZkn4NOf9pTv",
+    "tourcal": "https://www.letour.fr/en/news/2026/news-detail/1333023",
+    "tourroute": "https://www.letour.fr/en/parcours-general",
+    "ucical": "https://www.uci.org/event-hub/2027-uci-cycling-world-championships/3eK8O5bGa5sfvNlGaTPCb3?tab=about-the-event0",
+    "rugby": "https://www.world.rugby/news/1050209/world-rugby-mens-rankings-2026-climbers-and-fallers",
+    "rugby2": "https://www.world.rugby/news/1049949/triumphant-france-go-top-of-world-rugby-mens-rankings-for-second-time-in-history?lang=es",
+    "rwc": "https://www.rugbyworldcup.com/en/news/976797/about-mens-rugby-world-cup-2027",
+    "rwc2": "https://www.rugbyworldcup.com/en/news/1020949/mens-rugby-world-cup-2027-schedule-revealed-with-first-tickets-available-from-18-february"
+  },
+  "graphics": {
+    "sport": {
+      "title": "Dünya sporunda 2026",
+      "subtitle": "Yıl sonu dosyası • 31 Aralık 2026",
+      "rows": [
+        "Formula 1 ve MotoGP",
+        "Kadınlar tenisi",
+        "Yol bisikleti",
+        "Ragbi ve 2027 takvimi"
+      ],
+      "attribution": "Kayalıoğluspor TV",
+      "sources": [
+        "https://www.formula1.com/en/results/2026/drivers",
+        "https://www.motogp.com/en/news/2026/11/22/bezzecchi-wins-in-portugal-as-marc-marquez-finishes-p8-to-clinch-his-8th-motogp-title/1186076",
+        "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more",
+        "https://www.letour.fr/en/news/2026/van-der-poel-and-pogacar-illuminate-paris/1356643",
+        "https://www.world.rugby/news/1050209/world-rugby-mens-rankings-2026-climbers-and-fallers"
+      ]
+    },
+    "f1drivers": {
+      "title": "Formula 1 | Pilotlar",
+      "subtitle": "2026 sezonu • Final sıralaması",
+      "rows": [
+        "1. Kimi Antonelli • 442 puan",
+        "2. Max Verstappen • 341 puan",
+        "3. George Russell • 294 puan",
+        "4. Lando Norris • 284 | 5. Lewis Hamilton • 283"
+      ],
+      "attribution": "Formula 1",
+      "sources": [
+        "https://www.formula1.com/en/results/2026/drivers"
+      ]
+    },
+    "f1team": {
+      "title": "Formula 1 | Takımlar",
+      "subtitle": "2026 sezonu • Final sıralaması",
+      "rows": [
+        "1. Mercedes • 736 puan",
+        "2. Ferrari • 545 puan",
+        "3. Red Bull Racing • 485 puan",
+        "4. McLaren • 484 puan"
+      ],
+      "attribution": "Formula 1",
+      "sources": [
+        "https://www.formula1.com/en/results/2026/team"
+      ]
+    },
+    "f1final": {
+      "title": "Abu Dabi Grand Prix",
+      "subtitle": "6 Aralık 2026 • 58 tur",
+      "rows": [
+        "1. Max Verstappen",
+        "2. Oscar Piastri • +1,672 sn",
+        "3. Kimi Antonelli • +2,315 sn",
+        "Kazanan süre: 1:27:36,635"
+      ],
+      "attribution": "Formula 1",
+      "sources": [
+        "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+      ]
+    },
+    "f1return": {
+      "title": "Max Verstappen",
+      "subtitle": "2026 • Sezonun ikinci yarısı",
+      "rows": [
+        "232 PUAN",
+        "5 GALİBİYET",
+        "Son 11 yarışta 10 podyum",
+        "Sezon sonu: 341 puan | 2."
+      ],
+      "attribution": "Formula 1",
+      "sources": [
+        "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK",
+        "https://www.formula1.com/en/latest/article/power-rankings-who-did-our-judges-rate-as-the-best-driver-of-2026.2WwUH8w58veCle7IYChIuM",
+        "https://www.formula1.com/en/results/2026/drivers"
+      ]
+    },
+    "f1calendar": {
+      "title": "Formula 1 | 2027",
+      "subtitle": "Açıklanan sezon başlangıcı",
+      "rows": [
+        "24–27 Şubat • Bahreyn testleri",
+        "12–14 Mart • Bahreyn",
+        "19–21 Mart • Suudi Arabistan",
+        "24 yarış • 10 sprint hafta sonu"
+      ],
+      "attribution": "Formula 1",
+      "sources": [
+        "https://www.formula1.com/en/racing/2027",
+        "https://corp.formula1.com/2027-calendar-announced-with-10-sprint-events/"
+      ]
+    },
+    "f1turkey": {
+      "title": "Türkiye Grand Prix",
+      "subtitle": "2027 • Resmî takvim",
+      "rows": [
+        "1–3 EKİM",
+        "17. YARIŞ",
+        "Sezon finali 10–12 Aralık • Abu Dabi"
+      ],
+      "attribution": "Formula 1",
+      "sources": [
+        "https://www.formula1.com/en/racing/2027"
+      ]
+    },
+    "motocrown": {
+      "title": "MotoGP | Marc Márquez",
+      "subtitle": "2026 • Dünya şampiyonu",
+      "rows": [
+        "8. MotoGP ŞAMPİYONLUĞU",
+        "Portekiz: 8. sıra • unvan garantilendi",
+        "Giacomo Agostini'nin rekoruna ortak"
+      ],
+      "attribution": "MotoGP",
+      "sources": [
+        "https://www.motogp.com/en/news/2026/11/22/bezzecchi-wins-in-portugal-as-marc-marquez-finishes-p8-to-clinch-his-8th-motogp-title/1186076",
+        "https://www.motogp.com/en/news/2026/11/23/marc-marquez-stats-from-a-history-making-2026-season/1184719"
+      ]
+    },
+    "motoreturn": {
+      "title": "Marc Márquez",
+      "subtitle": "2026 • Sezonun dönüşü",
+      "rows": [
+        "102 PUANLIK AÇIĞI KAPATTI",
+        "Dönüşün ardından 13 yarışta 7 galibiyet",
+        "Honda ile 6, Ducati ile 2 şampiyonluk"
+      ],
+      "attribution": "MotoGP",
+      "sources": [
+        "https://www.motogp.com/en/news/2026/11/23/marc-marquez-stats-from-a-history-making-2026-season/1184719"
+      ]
+    },
+    "motoval": {
+      "title": "Valensiya | MotoGP",
+      "subtitle": "2026 sezon finali",
+      "rows": [
+        "1. Raul Fernandez",
+        "2. Marc Márquez",
+        "3. Pedro Acosta",
+        "Üreticiler şampiyonu: Aprilia"
+      ],
+      "attribution": "MotoGP",
+      "sources": [
+        "https://www.motogp.com/en/news/2026/08/28/fernandez-menangi-gp-valencia-marc-marquez-akhiri-kiprah-motogp-dengan-podium/1268368"
+      ]
+    },
+    "motocal": {
+      "title": "MotoGP | 2027",
+      "subtitle": "Açıklanan sezon finali",
+      "rows": [
+        "26–28 KASIM",
+        "Valensiya • Ricardo Tormo Pisti"
+      ],
+      "attribution": "MotoGP",
+      "sources": [
+        "https://www.motogp.com/en/news/2026/01/16/1062014"
+      ]
+    },
+    "wta1": {
+      "title": "Elena Rybakina",
+      "subtitle": "2026 • Kadınlar dünya 1 numarası",
+      "rows": [
+        "Australian Open ve US Open şampiyonu",
+        "4 tekler kupası",
+        "54 galibiyet • 14 mağlubiyet",
+        "Kazakistan adına tarihi yıl sonu zirvesi"
+      ],
+      "attribution": "WTA",
+      "sources": [
+        "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more"
+      ]
+    },
+    "wtatop": {
+      "title": "Kadınlar tenisi",
+      "subtitle": "2026 • Yıl sonu ilk üç",
+      "rows": [
+        "1. Elena Rybakina",
+        "2. Mirra Andreeva",
+        "3. Aryna Sabalenka"
+      ],
+      "attribution": "WTA",
+      "sources": [
+        "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more"
+      ]
+    },
+    "wtafinal": {
+      "title": "Mirra Andreeva",
+      "subtitle": "2026 • Indian Wells sezon finali",
+      "rows": [
+        "ŞAMPİYON",
+        "19 yaş • Set kaybetmedi",
+        "26 oyun kaybetti",
+        "Roland Garros şampiyonu"
+      ],
+      "attribution": "WTA",
+      "sources": [
+        "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more",
+        "https://www.wtatennis.com/news/4609878/rankings-watch-andreeva-ends-year-at-no-2-andreescu-continues-resurgence"
+      ]
+    },
+    "wtadoubles": {
+      "title": "Kateřina Siniaková",
+      "subtitle": "2026 • Çiftler şampiyonluğu",
+      "rows": [
+        "6 kez yıl sonu dünya 1 numarası",
+        "2026: 8 çiftler kupası",
+        "Kariyer: 40 kupa"
+      ],
+      "attribution": "WTA",
+      "sources": [
+        "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more"
+      ]
+    },
+    "aocal": {
+      "title": "Australian Open 2027",
+      "subtitle": "Açıklanan takvim • Melbourne",
+      "rows": [
+        "1 Ocak • United Cup",
+        "10–31 Ocak • Australian Open",
+        "17 Ocak • Ana tablo başlangıcı"
+      ],
+      "attribution": "Tennis Australia",
+      "sources": [
+        "https://ausopen.com/articles/news/australian-open-2027-dates-announced",
+        "https://ausopen.com/articles/news/australian-summer-tennis-calendar-locked-2027",
+        "https://ausopen.com/schedule"
+      ]
+    },
+    "tour": {
+      "title": "Tadej Pogačar",
+      "subtitle": "2026 • Tour de France",
+      "rows": [
+        "5. GENEL KLASMAN ŞAMPİYONLUĞU",
+        "2020 | 2021 | 2024 | 2025 | 2026",
+        "4–26 Temmuz • Barselona → Paris"
+      ],
+      "attribution": "Tour de France",
+      "sources": [
+        "https://www.letour.fr/en/news/2026/van-der-poel-and-pogacar-illuminate-paris/1356643",
+        "https://www.letour.fr/en/rankings?hasCookies=false&hasIframeResizer=true&isWebview=true"
+      ]
+    },
+    "tourjerseys": {
+      "title": "Tour de France | Mayolar",
+      "subtitle": "2026 • Klasman şampiyonları",
+      "rows": [
+        "Sarı • Tadej Pogačar",
+        "Yeşil • Mads Pedersen",
+        "Beyaz • Isaac del Toro"
+      ],
+      "attribution": "Tour de France",
+      "sources": [
+        "https://www.letour.fr/en/news/2026/van-der-poel-and-pogacar-illuminate-paris/1356643"
+      ]
+    },
+    "uciitt": {
+      "title": "Dünya Yol Bisikleti Şampiyonası",
+      "subtitle": "Montréal • 20–27 Eylül 2026",
+      "rows": [
+        "Bireysel zamana karşı • 39,2 km",
+        "Kadınlar: Marlen Reusser",
+        "Erkekler: Remco Evenepoel"
+      ],
+      "attribution": "UCI",
+      "sources": [
+        "https://www.uci.org/article/2026-uci-road-world-championships-opening-day-powered-by-reusser-and-evenepoel/2Js0tpqYB9BNm0KwTEJede"
+      ]
+    },
+    "uciroad": {
+      "title": "Montréal | Elit yol yarışları",
+      "subtitle": "2026 • Dünya şampiyonları",
+      "rows": [
+        "Erkekler: Brandon McNulty",
+        "273,4 km | Son 33 km tek başına",
+        "Kadınlar: Demi Vollering"
+      ],
+      "attribution": "UCI",
+      "sources": [
+        "https://www.uci.org/article/2026-uci-road-world-championships-mcnulty-caps-off-memorable-montreal-week/2KpLkDUvxDo9fDXPeYyEbs",
+        "https://www.uci.org/article/2026-uci-road-world-championships-vollering-takes-her-rainbow/41KpnHPtUQfZkn4NOf9pTv"
+      ]
+    },
+    "tourcal": {
+      "title": "Tour de France | 2027",
+      "subtitle": "2–25 Temmuz • Açıklanan rota",
+      "rows": [
+        "2–4 Temmuz • Britanya başlangıcı",
+        "İskoçya → İngiltere → Galler",
+        "1. etap Edinburgh → Carlisle",
+        "25 Temmuz • Paris finali"
+      ],
+      "attribution": "Tour de France",
+      "sources": [
+        "https://www.letour.fr/en/news/2026/news-detail/1333023",
+        "https://www.letour.fr/en/parcours-general"
+      ]
+    },
+    "ucical": {
+      "title": "Dünya Bisiklet Şampiyonaları",
+      "subtitle": "2027 | Haute-Savoie Mont-Blanc",
+      "rows": [
+        "24 AĞUSTOS – 5 EYLÜL",
+        "20 dünya şampiyonası",
+        "Yol • Pist • Dağ bisikleti • BMX ve diğerleri"
+      ],
+      "attribution": "UCI",
+      "sources": [
+        "https://www.uci.org/event-hub/2027-uci-cycling-world-championships/3eK8O5bGa5sfvNlGaTPCb3?tab=about-the-event0"
+      ]
+    },
+    "rugby": {
+      "title": "Erkekler ragbi | Dünya sıralaması",
+      "subtitle": "2026 • Yıl sonu",
+      "rows": [
+        "1. Fransa | 2. İrlanda",
+        "3. Yeni Zelanda | 4. Güney Afrika",
+        "5. İngiltere",
+        "Uluslar Şampiyonası finali: FRA 40–34 RSA"
+      ],
+      "attribution": "World Rugby",
+      "sources": [
+        "https://www.world.rugby/news/1050209/world-rugby-mens-rankings-2026-climbers-and-fallers",
+        "https://www.world.rugby/news/1049949/triumphant-france-go-top-of-world-rugby-mens-rankings-for-second-time-in-history?lang=es"
+      ]
+    },
+    "rwc": {
+      "title": "Ragbi Dünya Kupası 2027",
+      "subtitle": "Avustralya • 1 Ekim–13 Kasım",
+      "rows": [
+        "24 takım • 6 grup • 4 takım",
+        "İlk 2 + en iyi 4 üçüncü → son 16",
+        "Açılış: Avustralya – Hong Kong Çin",
+        "13 Kasım • Sydney finali"
+      ],
+      "attribution": "World Rugby",
+      "sources": [
+        "https://www.rugbyworldcup.com/en/news/976797/about-mens-rugby-world-cup-2027",
+        "https://www.rugbyworldcup.com/en/news/1020949/mens-rugby-world-cup-2027-schedule-revealed-with-first-tickets-available-from-18-february"
+      ]
+    }
+  },
+  "studioRigSha256": "2a0534a7b1627d399fa09f6fd94740770dc97c4924b00f7b89e7efae0241a6d9",
+  "clubLogoSha256": "707ac8b5148bf006a84ef2f35215036cf790194154a39c841e466c9e5edbd0d8"
+}

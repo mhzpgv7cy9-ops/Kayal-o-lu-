@@ -1,0 +1,268 @@
+{
+  "headlines": [
+    {
+      "name": "01-f",
+      "display": "Dünya sporunda yılın hikâyeleri",
+      "narration": "Günaydın Özmacırlar. İki bin yirmi altının son gününde dünya sporunun dört büyük dosyasına geçiyoruz. Formula Bir ve Moto Ci Pi pistlerinden tenis kortlarına, bisikletin uzun yollarından ragbinin takım oyununa uzanacağız. Bugün sadece kupa kazananları saymayacağız. Şampiyonluk ile bir yarışın sonucu arasındaki farkı, sporun taktiklerini ve yeni yıl takvimini de ele alacağız. Ben Selin Kaya.",
+      "media": "sport"
+    },
+    {
+      "name": "02-m",
+      "display": "Dört branş, bir sezon",
+      "narration": "Ben Ozan Ege. Selin, bir takvim yılına sığan rekabeti düşündüğümüzde hep aynı şeyi görüyoruz: tek bir harika performans muhteşem olabilir ama bütün bir sezonu taşıyacak istikrar farklı bir mesele. Bu dosyada rakamları konuşurken onların bize ne anlattığını da sorgulayalım. Spor izlerken sadece sonucu değil, oyunun neden öyle geliştiğini anlamak keyfi gerçekten artırıyor. Önce otomobil yarışlarıyla başlayalım.",
+      "media": "sport"
+    },
+    {
+      "name": "03-f",
+      "display": "Formula 1 | Pilotlar sıralaması",
+      "narration": "Formula Bir sezonunun en üst sırasındaki isim Kimi Antonelli. Mercedes pilotu sezonu dört yüz kırk iki puanla kapattı. Maks Verstappen üç yüz kırk bir puanla ikinci, Corc Rasıl iki yüz doksan dört puanla üçüncü oldu. Lando Noris dördüncü, Luis Hemiltın beşinci, Şarl Lö Kler ise altıncı sırada. Bu tablo yalnızca sayılar değil, bütün sezon boyunca biriken emeğin sonucu.",
+      "media": "f1drivers"
+    },
+    {
+      "name": "04-m",
+      "display": "Şampiyonluk ve istikrar",
+      "narration": "Antonelli ile Verstappen arasındaki fark tam yüz bir puan. Bu farkı anlamak için bir hafta sonuna değil, uzun bir yarış dizisine bakmak gerekiyor. Bir pilot çok hızlı olsa bile puan alamadığı hafta sonları toplamda büyük fark doğurabilir. Bir de aracın performansını, sıralama turunu, yarış içindeki stratejiyi ve güvenilirliği birbirinden ayırmak gerekir. Başarı kabaca bu parçaların birlikte çalışmasıyla oluşuyor.",
+      "media": "f1drivers"
+    },
+    {
+      "name": "05-f",
+      "display": "Formula 1 | Takımlar sıralaması",
+      "narration": "Takımlar klasmanında Mercedes yedi yüz otuz altı puanla zirvede. Ferrari beş yüz kırk beş puanla ikinci sırayı aldı. Üçüncülük için ise çok daha sıkı bir tablo var. Red Bul Reysing dört yüz seksen beş, Maklaren dört yüz seksen dört puanla sezonu tamamladı. Yalnızca bir puan fark. İki pilotlu takım yapısında her bir yarışçının katkısı, özellikle böyle bir tabloda belirleyici hale geliyor.",
+      "media": "f1team"
+    },
+    {
+      "name": "06-m",
+      "display": "Takım yarışında bir puan",
+      "narration": "Bir puanın önemini düşünelim. Takım şampiyonasında araçlardan birinin aldığı küçük bir sonuç bile sezon sonuna ulaşınca büyük bir anlam kazanabilir. Bir takım yalnızca ön sıradaki pilotuna güvenemez. İkinci otomobilin trafiği yönetmesi, yarışları tamamlaması ve istikrarlı puan toplaması çok değerlidir. Bir yarışta kahramanlık beklemek yerine uzun vadeli bir plan yapmak, bana kalırsa gerçek takım anlayışının en iyi göstergelerinden biri.",
+      "media": "f1team"
+    },
+    {
+      "name": "07-f",
+      "display": "Abu Dabi | 6 Aralık 2026",
+      "narration": "Sezonun kapanışı Abu Dabi'de yapıldı. Elli sekiz turluk mücadelede Verstappen birinci, Oskar Piyastri ikinci, Antonelli üçüncü sırayı aldı. Birincinin yarışı bir saat yirmi yedi dakika otuz altı saniyenin biraz üzerinde tamamladığını görüyoruz. Piyastri bir saniyeden biraz fazla farkla gerideydi. Yılın şampiyonu ile son yarışın galibinin farklı kişiler olması, spordaki iki ayrı başarı ölçeğini çok güzel ortaya koyuyor.",
+      "media": "f1final"
+    },
+    {
+      "name": "08-m",
+      "display": "Yarış günü ile sezon bütünü",
+      "narration": "Tam da bu yüzden televizyonda bir yarış izlerken iki ayrı tabloyu aynı anda takip etmeyi seviyorum. Birincisi o günkü mücadele, ikincisi şampiyona puanları. Favori pilotunuz bir yarışta kazanmayabilir, hatta podyum dışına düşebilir; yine de sezonun en başarılı pilotu olabilir. Tersinden bakarsak, şampiyonluk şansı kalmayan pilotun da bir yarış galibiyeti için bütün gücüyle mücadele etmesi son derece anlamlı.",
+      "media": "f1final"
+    },
+    {
+      "name": "09-f",
+      "display": "Verstappen | İkinci yarı",
+      "narration": "Red Bul'un yıl sonu değerlendirmesine göre Verstappen sezonun ikinci bölümünde iki yüz otuz iki puan topladı. Son on bir yarışın onunda podyuma çıktı ve bu dönemde beş galibiyet elde etti. Buna rağmen genel sıralamada ikinci oldu. Bu da yılın başlangıcında kaybedilen puanların, sonbaharda çok güçlü bir performans gösterilse bile her zaman geri kazanılamayacağını anlatan iyi bir örnek.",
+      "media": "f1return"
+    },
+    {
+      "name": "10-m",
+      "display": "Sezonun ikinci yarısı",
+      "narration": "Sporun seyir zevki biraz da buradan geliyor Selin. Bir takımın sezon ortasında sorunlarına çözüm bulması, bir pilotun yeni şartlara uyum sağlaması mücadeleyi yeniden şekillendirebilir. Ama toplam puan tablosunda geçmişi silmek mümkün değil. Bazen en hızlı kapanışı yapan, şampiyon olamıyor. Takımları değerlendirirken yılın başındaki performans ile sonundaki performansı da ayrı ayrı karşılaştırmak gerekiyor. Böylece sadece sonuç yerine gelişim eğrisini görebiliyoruz.",
+      "media": "f1return"
+    },
+    {
+      "name": "11-f",
+      "display": "Formula 1 | 2027 takvimi",
+      "narration": "Yeni sezon için ilk önemli tarihler de belli. Bahreyn'de sezon öncesi testler yirmi dört ile yirmi yedi Şubat arasında yapılacak. İlk yarış on iki ile on dört Mart yine Bahreyn'de. Ardından Suudi Arabistan, Avustralya ve Japonya yarışları geliyor. Yirmi dört yarışlık takvimde on yarış hafta sonunda sprint formatı yer alacak. Bu da seyircilere farklı yarış hafta sonu ritimleri sunacak.",
+      "media": "f1calendar"
+    },
+    {
+      "name": "12-m",
+      "display": "Türkiye Grand Prix | 1–3 Ekim 2027",
+      "narration": "Türkiye'deki motor sporları sevenleri özellikle ilgilendiren tarih, bir ile üç Ekim. Türkiye Grand Pri, açıklanan Formula Bir takviminde on yedinci yarış olarak yer alıyor. Takvimde Portekiz de var ve sezon on ile on iki Aralık arasında Abu Dabi'de kapanacak. Yeni yılın önemli spor tarihleri arasına İstanbul yarışının hafta sonunu not etmek isteyenler şimdiden bu tarih aralığını işaretleyebilir.",
+      "media": "f1turkey"
+    },
+    {
+      "name": "13-f",
+      "display": "MotoGP | Marc Márquez",
+      "narration": "Şimdi iki tekerleğe geçiyoruz. Moto Ci Pi'de iki bin yirmi altı sezonunun şampiyonu Mark Markez oldu. Portekiz yarışında sekizinci sırada finiş yapması şampiyonluk için yeterliydi. Böylece kariyerindeki sekizinci Moto Ci Pi dünya şampiyonluğuna ulaşarak Cakomo Agostini'nin bu kategorideki rekoruna ortak oldu. Şampiyonluğu bir yarışta sekizinci olarak garantilemek, puan hesabının önemini bir kez daha gösteriyor.",
+      "media": "motocrown"
+    },
+    {
+      "name": "14-m",
+      "display": "Risk ve puan hesabı",
+      "narration": "Bir yarışçı şampiyonluğu garantileyebileceği durumdayken her zaman birincilik uğruna aynı riski almak zorunda değildir. Bütün yılın emeği söz konusu olduğunda sağ salim finiş görmek bazen en akılcı hedef olabilir. Risk yönetimi, izleyicinin dışarıdan gördüğü hız kadar önemlidir. Tabii bunu bir yarışçının zihnini okuyormuş gibi anlatamayız. Sonuçlardan konuşuyoruz: Portekiz'de sekizincilik Markez'e şampiyonluğu getirdi.",
+      "media": "motocrown"
+    },
+    {
+      "name": "15-f",
+      "display": "Marc Márquez | Geri dönüş",
+      "narration": "Moto Ci Pi'nin sezon istatistiklerinde Markez'in yüz iki puanlık bir açığı kapatarak şampiyonluğa ulaştığı belirtiliyor. Mugello'ya döndükten sonraki dönemde, takip eden on üç yarışın yedisini kazandı. Ayrıca iki farklı üreticiyle birden fazla Moto Ci Pi şampiyonluğu kazanan ikinci isim oldu. Bu kariyer tablosu yalnızca hızın değil, değişen koşullara uyum sağlama becerisinin de ne kadar önemli olduğunu düşündürüyor.",
+      "media": "motoreturn"
+    },
+    {
+      "name": "16-m",
+      "display": "Teknoloji ve sürücü uyumu",
+      "narration": "Motosiklet yarışlarında da makineyi kullanma biçiminiz çok önemli. Bir yarış motosikletinin tepkileri değiştiğinde pilotun frenleme, çizgi seçimi ve hızlanma hissini yeniden ayarlaması gerekir. Fakat bütün bunların üreticiye, yarış şartlarına ve sürücüye göre değiştiğini unutmayalım. Bizi etkileyen şey, farklı motosikletlerle uzun kariyeri boyunca başarı sağlayabilen sporcuların uyum becerisi. Yüksek hız sporlarında güvenlik ve kontrollü çalışma her şeyden önce gelir.",
+      "media": "motoreturn"
+    },
+    {
+      "name": "17-f",
+      "display": "Valensiya | Sezon finali",
+      "narration": "Valensiya'daki son yarışta Raul Fernandez birinci, Mark Markez ikinci, Pedro Akosta üçüncü oldu. Marco Bezzekki ise sezonu Markez'in kırk puan gerisinde ikinci sırada tamamladı. Üreticiler şampiyonluğunu Aprilia aldı. Formula Bir'deki gibi burada da sürücü ve üretici sonuçlarının farklılaşabildiğini görüyoruz. Bir üreticinin motosikletleri başarılı olurken başka bir üreticinin sürücüsü bireysel kupayı kazanabiliyor. Bu iki sonuç birbirini geçersiz kılmıyor.",
+      "media": "motoval"
+    },
+    {
+      "name": "18-m",
+      "display": "MotoGP | 2027 sezonu finali",
+      "narration": "Moto Ci Pi yönetimi iki bin yirmi yedi sezonunun finalini de Valensiya'da, yirmi altı ile yirmi sekiz Kasım arasında planladı. Motor sporları takvimlerini takip eden izleyiciler için birkaç ay sonra başlayacak yeni sezonun son tarihini bilmek de ilginç. Sezon boyunca beklenmedik değişimler yaşanabileceği için, elbette yarışlardan önce güncel resmi takvime yeniden bakmak en doğrusu. Şimdi biraz da kortlara inelim.",
+      "media": "motocal"
+    },
+    {
+      "name": "19-f",
+      "display": "Kadınlar tenisi | Elena Rybakina",
+      "narration": "Kadınlar tenisinde yılı dünya bir numarası olarak Elena Rıbakina tamamladı. Kazakistan'ı temsil eden tenisçi Avustralya Açık ve Amerika Açık olmak üzere iki büyük turnuvada şampiyonluğa ulaştı. Stuttgart ve Ningbo'da kazandığı turnuvalarla yıl içindeki tekler şampiyonluk sayısı dörde çıktı. Elli dört maç kazanıp on dört maç kaybetti. Kazakistan adına kadın veya erkek tenisinde yıl sonu bir numara unvanına ulaşan ilk sporcu oldu.",
+      "media": "wta1"
+    },
+    {
+      "name": "20-m",
+      "display": "İki büyük turnuva, uzun sezon",
+      "narration": "Teniste dört şampiyonluk sayısı tek başına bütün hikâyeyi anlatmıyor. Hangi seviyedeki organizasyonlarda oynandığı, rakiplerin kalitesi, alınan sıralama puanlarının niteliği önemli. Rıbakina'nın iki Grand Slam kupası yılın belirleyici sonuçları arasında. Üstelik yıl boyunca farklı rakipler ve koşullarla karşılaşmak gerekiyor. Bir tenisçinin performansını anlamak için kısa bir galibiyet serisinin ötesine bakıp sezon boyunca birbirini izleyen turnuvalara odaklanmayı daha anlamlı buluyorum.",
+      "media": "wta1"
+    },
+    {
+      "name": "21-f",
+      "display": "Kadınlar tenisi | Yıl sonu sıralaması",
+      "narration": "On dokuz yaşındaki Mira Andreyeva yılı dünya iki numarası olarak bitirdi. Adelaide, Linz, Roland Garo ve Indian Wells'teki sezon finalinde şampiyonluk yaşadı. Beş yıl önceki bir sıralamayla değil, yalnızca geçen yıl sonundaki dokuzunculuğuyla karşılaştırdığımızda bile altı sıra ilerlediğini görüyoruz. Üçüncü sırada Arina Sabalenka yer alıyor. Yıl sonu tablosundaki değişimler kadınlar tenisinde rekabetin çok canlı kaldığını gösteriyor.",
+      "media": "wtatop"
+    },
+    {
+      "name": "22-m",
+      "display": "Yükselen yeni kuşak",
+      "narration": "Genç oyuncular hakkındaki değerlendirmelerde acele etmemek gerekiyor. Bir tenisçinin çok erken yaşta büyük başarı elde etmesi geleceğe dair heyecan uyandırıyor ama onun önünde daha uzun bir yol var. Farklı kortlarda oynamak, arka arkaya gelen maçları yönetmek ve yoğun takvim sırasında dinlenmek önemli. Bazen genç bir oyuncu güçlü bir turnuvadan sonra birkaç hafta zorlanabilir. Bu, kazanmayı öğrenirken yaşanan doğal bir değişkenlik olarak görülebilir.",
+      "media": "wtatop"
+    },
+    {
+      "name": "23-f",
+      "display": "WTA Finalleri | Indian Wells",
+      "narration": "Andreyeva'nın sezon finali performansı ayrıca konuşulmaya değer. Indian Wells'te düzenlenen organizasyonda set kaybetmeden kupayı kazandı. On yedi yaşındaki Maria Şarapova'nın iki bin dört yılındaki zaferinden bu yana bu sezon finalinin en genç şampiyonu oldu. Sadece yirmi altı oyun kaybetti. Birkaç farklı rakibe karşı art arda müsabakalar oynayıp bu kadar az oyun vermek, turnuva boyunca sergilenen yoğunlaşmayı sayılarla anlatıyor.",
+      "media": "wtafinal"
+    },
+    {
+      "name": "24-m",
+      "display": "Set, oyun ve maç",
+      "narration": "Tenis takip etmeye yeni başlayanlar için küçük bir ayrım yapalım. Oyun, set ve maç farklı basamaklar. Oyuncular puanlar kazanarak oyunları, oyunları kazanarak setleri, gerekli set sayısına ulaşarak maçları kazanıyor. Dolayısıyla set kaybetmeden turnuva kazanmak, hiç zor an yaşamadığınız anlamına gelmez. Rakip sizi oyun içinde epey zorlayabilir. Ancak kritik anları iyi yöneterek sonuçta setleri kaybetmeyebilirsiniz. Seyirci için güzel bir takip ölçüsü bu.",
+      "media": "wtafinal"
+    },
+    {
+      "name": "25-f",
+      "display": "Çiftler | Kateřina Siniaková",
+      "narration": "Çiftler dalında Çek tenisçi Katerina Siniyakova bir ilke imza attı. Yıl sonu dünya bir numaralığını altıncı kez elde etti. Bu sayıyla Martina Navratilova'nın beş kez yıl sonu zirvesinde kalma rekorunu geçti. Bu sezon sekiz çiftler şampiyonluğu kazandı ve kariyerindeki toplam kupa sayısını kırka çıkardı. Bunların arasında Roland Garo, Amerika Açık ve Indian Wells sezon finali de bulunuyor.",
+      "media": "wtadoubles"
+    },
+    {
+      "name": "26-m",
+      "display": "Çiftler oyununun değeri",
+      "narration": "Tekler maçı izlerken bir sporcunun alanı neredeyse tek başına savunmasını görürüz. Çiftlerdeyse eşleşme ve iletişim çok daha fazla öne çıkar. File önündeki hareket, partnerin arkasındaki boşluğu kapatma ve servis karşılamada doğru pozisyon alma birlikte planlanır. İki iyi tenisçiyi yan yana koymak kendiliğinden kusursuz bir takım yaratmaz. Uzun süre zirvede kalan çiftler oyuncusunun bu ortak çalışma becerisi de başarının önemli taraflarından biri.",
+      "media": "wtadoubles"
+    },
+    {
+      "name": "27-f",
+      "display": "Australian Open | 10–31 Ocak 2027",
+      "narration": "Yeni tenis sezonunda ilk büyük organizasyon için Melbourne'e bakacağız. Avustralya Açık on ile otuz bir Ocak arasında yapılacak. Ana tablo karşılaşmaları on yedi Ocak'ta başlayacak. Organizasyonun açıklamasına göre yeni yılın ilk günü Perth ve Sydney'deki United Cup ile Avustralya tenis yazı açılıyor. Bu tarihlerde Avustralya'da yaz mevsimi yaşanıyor. Türkiye'de kış sabahlarında tenis izlemek isteyenler için güzel bir takvim.",
+      "media": "aocal"
+    },
+    {
+      "name": "28-m",
+      "display": "Takvimde yılın ilk günleri",
+      "narration": "Avustralya ile Türkiye arasındaki saat farkını da unutmamak gerek. Melbourne'ün Ocak ayındaki yerel saati Türkiye'den sekiz saat ileride. Bu nedenle orada akşam oynanan bir karşılaşma burada gündüz saatlerine denk gelebilir. Kesin maç saatleri açıklandığında yayın planına bakarız. Şimdiden saatlerce maç izleme sözü vermeyeyim ama sabah programında erken karşılaşmaların sonuçlarını birlikte değerlendirebiliriz. Şimdi raketi bırakıp pedal çevirelim Selin.",
+      "media": "aocal"
+    },
+    {
+      "name": "29-f",
+      "display": "Tour de France | Tadej Pogačar",
+      "narration": "Bisiklette iki bin yirmi altının en dikkat çekici sonuçlarından biri Tadej Pogaçar'ın Fransa Turu'ndaki beşinci genel klasman şampiyonluğu. Önceki zaferleri iki bin yirmi, iki bin yirmi bir, iki bin yirmi dört ve iki bin yirmi beş yıllarında gelmişti. Bu unvanla beş kez kazanan efsanevi sporcuların seviyesine ulaştı. Yarış dört Temmuz'da Barselona'dan başladı, yirmi altı Temmuz'da Paris'te tamamlandı.",
+      "media": "tour"
+    },
+    {
+      "name": "30-m",
+      "display": "Bir etap ile genel klasman",
+      "narration": "Fransa Turu'nda günlük etap galibi ile genel klasman lideri farklı olabilir. Etaplar boyunca sporcuların toplam sürelerine bakılır ve genel klasmanda en düşük toplam süreye sahip olan sporcu öne çıkar. Pogaçar'ın beşinci şampiyonluğunu anlamak için yalnızca Paris'teki son finişe bakmak yetmiyor. Üç hafta boyunca dağları, düzlükleri, zamana karşı etapları ve toparlanma ihtiyacını birlikte düşünmeliyiz. Bu spor dalında sabır da hız kadar belirleyici.",
+      "media": "tour"
+    },
+    {
+      "name": "31-f",
+      "display": "Fransa Turu | Formanın anlamı",
+      "narration": "Yılın Fransa Turu'nda yeşil mayoyu Danimarkalı Mads Pedersen aldı. Genel klasmanda üçüncü olan Meksikalı Ayzak Del Toro ise genç sporcu klasmanının beyaz mayosunu kazandı. Tur boyunca farklı formaların farklı hedeflere karşılık geldiğini görüyoruz. Sarı mayo genel klasman, yeşil mayo puan klasmanı, beyaz mayo gençler klasmanı için. Her takımın yarışı kendi hedeflerine göre değerlendirebilmesi bu organizasyonun ilginç yanlarından.",
+      "media": "tourjerseys"
+    },
+    {
+      "name": "32-m",
+      "display": "Peloton ve takım stratejisi",
+      "narration": "Uzun bir etapta bazen bir grup sporcu ana topluluktan ayrılarak önde gider. Bu kaçışın başarılı olması için arkadaki grubun hızı, yolun profili ve ön taraftaki iş birliği önemli. Düz etaplarda çok hızlı finiş yapabilen uzmanlar dağ etaplarında aynı üstünlüğü kurmak zorunda değil. Dolayısıyla formalar farklı yeteneklerin görünür olmasını sağlıyor. Bir bisiklet yarışını sadece tek bir şampiyonun hikâyesinden ibaret düşünmemek gerekir.",
+      "media": "tourjerseys"
+    },
+    {
+      "name": "33-f",
+      "display": "Yol bisikleti | Dünya Şampiyonası",
+      "narration": "Kanada'nın Montréal kentinde yirmi ile yirmi yedi Eylül arasında gerçekleştirilen yol bisikleti dünya şampiyonasına bakalım. Bireysel zamana karşı yarışlarda kadınlarda İsviçreli Marlen Royser, erkeklerde Belçikalı Remko Evenepul gökkuşağı mayosunu kazandı. İki kategoride de otuz dokuz kilometre iki yüz metrelik aynı parkur kullanıldı. Royser, doğum gününde şampiyonluğunu korurken Evenepul erkekler yarışında unvanını sürdürdü. Bu iki başarı aynı disiplinin farklı yarışları.",
+      "media": "uciitt"
+    },
+    {
+      "name": "34-m",
+      "display": "Zamana karşı yarış",
+      "narration": "Zamana karşı yarışta sporcular büyük grup içinde omuz omuza ilerlemekten çok, kronometreye karşı kendi performanslarını ortaya koyuyor. Hangi bölümde ne kadar güç kullanacağınızı planlamanız gerekiyor. Yokuşta ve düzlükte aynı hız beklenemeyeceğine göre her bölümün ritmi farklı. Aerodinamik, sürüş pozisyonu ve doğru tempo hedefi önemli. İyi bir yarış için ilk kilometrede bütün enerjinizi tüketmemek gerekiyor. Genel yol yarışından ayrılan yönlerinden biri bu.",
+      "media": "uciitt"
+    },
+    {
+      "name": "35-f",
+      "display": "Montréal | Elit yol yarışları",
+      "narration": "Erkekler elit yol yarışında Amerikalı Brandon Meknalti altın madalyaya ulaştı. Yarış mesafesi iki yüz yetmiş üç kilometre dört yüz metreydi. Son otuz üç kilometreyi tek başına önde geçti. Kadınlar elit yol yarışını ise Hollandalı Demi Vollering kazandı. Bu onun ilk dünya yol yarışı şampiyonluğuydu. Böylece etap yarışlarının yanı sıra bir günlük dünya şampiyonasında da güçlü bir başarı elde etmiş oldu.",
+      "media": "uciroad"
+    },
+    {
+      "name": "36-m",
+      "display": "Tek günlük yarışların farkı",
+      "narration": "Bir günlük dünya şampiyonası çok farklı bir rekabet ortamı sunuyor. Etap yarışında bir gün kaybedilen sınırlı süre sonraki günlerde telafi edilebilir. Dünya şampiyonasında ise finişe vardığınızda organizasyonun o yarışı bitmiş oluyor. Takımların kararları bu yüzden farklı olabilir. Kaçışa katılmak, rakibini takip etmek veya son bölüm için enerjini korumak birer taktik tercih. Bir gün boyunca yapılan seçimlerin sonucu gökkuşağı mayosunu belirleyebilir.",
+      "media": "uciroad"
+    },
+    {
+      "name": "37-f",
+      "display": "Fransa Turu | 2027 rotası",
+      "narration": "Fransa Turu'nun gelecek yılki başlangıcı üç ülkeyi kapsayacak. İki ile dört Temmuz arasında İskoçya, İngiltere ve Galler'de üç etap düzenlenecek. İlk etap Edinburgh'dan başlıyor ve Carlisle'da bitiyor. Üç günlük Britanya başlangıcının sonunda Cardiff'e ulaşılacak. Daha sonra yarış Fransa'ya geçecek. Yüz on dördüncü Fransa Turu'nun finali yirmi beş Temmuz'da Paris'te planlanıyor. Bisiklet tutkunları için yeni sezonun yaz takvimi de böyle.",
+      "media": "tourcal"
+    },
+    {
+      "name": "38-m",
+      "display": "Dünya Bisiklet Şampiyonası | 2027",
+      "narration": "Ağustos sonunda da çok geniş kapsamlı bir bisiklet organizasyonu bizi bekliyor. Fransa'daki Ot Savua Mon Blan bölgesi yirmi dört Ağustos ile beş Eylül arasında dünya bisiklet şampiyonalarına ev sahipliği yapacak. Yalnızca yol bisikleti değil, pist, dağ bisikleti, bisiklet krosunun farklı türleri ve başka disiplinler de programda. Bu çeşitlilik önemli çünkü aynı sporun farklı yüzlerini bir araya getiriyor. Şimdi son dosyamız ragbi.",
+      "media": "ucical"
+    },
+    {
+      "name": "39-f",
+      "display": "Ragbi | Fransa'nın yılı",
+      "narration": "Dünya Ragbi Birliği'nin erkekler yıl sonu klasmanında Fransa ilk sıraya yükseldi. Yıla beşinci sırada başlayan Fransa, Altı Ulus Turnuvası'nı ve yeni Uluslar Şampiyonası'nı kazandı. Güney Afrika'yı Uluslar Şampiyonası finalinde kırka otuz dört mağlup etti. Yıl sonu sıralamasında İrlanda ikinci, Yeni Zelanda üçüncü, Güney Afrika dördüncü ve İngiltere beşinci sırada. Bu tablo özellikle yeni yılın dünya kupası öncesinde önemli.",
+      "media": "rugby"
+    },
+    {
+      "name": "40-m",
+      "display": "Takım oyunu ve kararlar",
+      "narration": "Ragbide topa sahip olmak tek başına yeterli değil. Alan kazanma, doğru anda pas verme ve takım halinde savunma yapabilme gerekiyor. Temas içeren bir spor olduğu için teknik, fiziksel hazırlık ve güvenli oyun alışkanlıkları çok önemli. Bir takım çok güçlü oyunculara sahip olsa bile onları ortak plana yerleştirmek ayrı bir beceri. Sezon sonu sıralaması, farklı ülkelere karşı oynanan müsabakaların toplam performansına bakmamızı sağlıyor.",
+      "media": "rugby"
+    },
+    {
+      "name": "41-f",
+      "display": "Ragbi Dünya Kupası | Avustralya 2027",
+      "narration": "İki bin yirmi yedi erkekler ragbi dünya kupası bir Ekim ile on üç Kasım arasında Avustralya'da oynanacak. Katılımcı sayısı yirmiden yirmi dörde çıkarıldı. Altı grupta dört takım mücadele edecek ve ardından son on altı turu oynanacak. Kupanın açılış karşılaşmasında Avustralya ile Hong Kong Çin, Perth kentinde karşı karşıya gelecek. Final ise on üç Kasım'da Sydney'de düzenlenecek.",
+      "media": "rwc"
+    },
+    {
+      "name": "42-m",
+      "display": "Yeni turnuva formatı",
+      "narration": "Takım sayısının artması iki açıdan ilginç. Daha çok ülke dünya kupasında kendisini gösterme fırsatı buluyor ve son on altı turu sayesinde eleme bölümüne yeni bir basamak ekleniyor. Dünya kupası takipçileri için grupların matematiği de değişiyor. Altı grubun ilk iki sırasındaki takımların yanında en iyi dört üçüncü de tur atlayacak. Bir maçın önemi artık yalnız kendi grubunuzdaki iki rakibe göre değil, diğer grupların sonuçlarına göre de değişebilir.",
+      "media": "rwc"
+    },
+    {
+      "name": "43-f",
+      "display": "2027'ye doğru | Kapanış",
+      "narration": "Dünya sporunda iki bin yirmi altı yılına böylesine geniş bir pencereden baktık. Otomobil ve motosiklette şampiyonluk mücadeleleri, kortlarda yeni kuşağın yükselişi, bisiklette uzun yolun sabrı ve ragbide takım olabilmenin önemi. Yeni yılın ilk haftasında tenis, baharda motor sporları, yazın bisiklet, sonbaharda ragbi dünya kupası var. Tarihler değişirse güncel organizasyon takvimlerini yeniden kontrol edeceğiz. Spor dolu bir yıl dileğiyle ben Selin Kaya.",
+      "media": "sport"
+    },
+    {
+      "name": "44-m",
+      "display": "Günaydın Özmacırlar | Dünya sporları",
+      "narration": "Ben de Ozan Ege. Birbirinden farklı sporların ortak paydasını sanırım bugün bulduk. Disiplin, devamlılık, ekip çalışması ve doğru zamanda doğru karar. Bunlar sadece şampiyonların hikâyeleri değil, sporu seven herkesin kendi hayatında da değer verebileceği alışkanlıklar. Kayalıoğluspor TV'de yeni yılda farklı spor dallarını da gündeme taşımaya devam edeceğiz. İzlediğiniz için teşekkür ediyoruz. Günaydın Özmacırlar programında sıradaki bölümle yeniden birlikte olacağız.",
+      "media": "sport"
+    }
+  ]
+}
