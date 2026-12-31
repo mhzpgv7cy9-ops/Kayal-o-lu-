@@ -13,8 +13,10 @@ def number(x):
  if x is None:return None
  q=decimal.Decimal(str(x)).quantize(decimal.Decimal('0.1'))
  if q==q.to_integral():return words_int(int(q))
- a,b=str(abs(q)).split('.');return ('eksi ' if q<0 else '')+words_int(int(a))+' virgül '+units[int(b)]
-def timed(t):return 'saat '+words_int(t.hour)+((' '+words_int(t.minute)) if t.minute else '')
+ a,b=str(abs(q)).split('.');pref='eksi ' if q<0 else ''
+ if b=='5':return pref+(words_int(int(a))+' buçuk' if int(a)>0 else 'yarım')
+ return pref+words_int(int(a))+' tam onda '+units[int(b)]
+def timed(t):return 'saat '+words_int(t.hour)+((' sıfır '+words_int(t.minute)) if 0<t.minute<10 else (' '+words_int(t.minute)) if t.minute else '')
 def dated(t):return words_int(t.day)+' '+months[t.month-1]
 def climatic(x):
  if x['condition'] and x['low'] is not None and x['high'] is not None:return x['condition'].lower()+', '+number(x['low'])+' ile '+number(x['high'])+' derece arası'
