@@ -1,0 +1,22 @@
+{
+  "description": "48-second narrated memorial, updated with supplied Karabulutspor condolence photo and supplied actual Kayalıoğluspor–Sazobaspor match archive. Source clip muted; original Turkish news narration retained. No music or crash imagery; no transformed likenesses.",
+  "assets": [
+    "Karabulutspor public condolence announcement, photo supplied by club broadcaster Yekta Şatır",
+    "IMG_7980.mp4: user-supplied Kayalıoğluspor–Sazobaspor match footage, muted; not represented as footage of the goal",
+    "Kayalıoğluspor monochrome crest supplied previously"
+  ],
+  "facts": [
+    "https://www.akhisarhaber.net/denizlide-feci-kaza-iki-akhisarli-genci-hayattan-kopardi/20584",
+    "https://www.birgun.net/haber/denizli-de-2-genc-futbolcu-trafik-kazasinda-hayatini-kaybetti-755080",
+    "https://beinsports.com.tr/haber/kayaliogluspor-2-golle-3-puani-aldi"
+  ],
+  "qa": {
+    "durationSeconds": 48,
+    "bytes": 3131586,
+    "sha256": "cad74d90d470a02375c8046e65d4711b4b3542b14898a98926771acf9bad9cf3",
+    "format": "1280×720 H264 30fps AAC stereo 48k",
+    "fullDecode": true,
+    "integratedLUFS": -17.4,
+    "peakDBTP": -6
+  }
+}
