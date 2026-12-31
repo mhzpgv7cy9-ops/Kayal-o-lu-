@@ -28,6 +28,10 @@ jobs:
           base64 -d "$GITHUB_WORKSPACE/staging/apollo11-20261231/input.b64" > voice-pack.zip
           echo 'e4c8d49a3644b322cd0c5905d18af1d75f16369e20b32e760164106853f81e1b  voice-pack.zip' | sha256sum -c -
           unzip -q voice-pack.zip 'ema/*'
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg fonts-dejavu-core
+          fi
           bash ema/restore.sh
           cat > narration.txt <<'EOF'
           Son dakika. Manisa amatör futbol camiası iki genç oyuncusunu kaybetmenin üzüntüsünü yaşıyor. Karabulutspor'un A takımında forma giyen yirmi yaşındaki Muhammet Enes Akgün ile yirmi iki yaşındaki Ramazan Akadar, Denizli'nin Acıpayam ilçesinde geçirdikleri trafik kazasında hayatlarını kaybetti. Karabulutspor, iki futbolcusunun vefatını duyurdu. Muhammet Enes Akgün, geçen sezon Kayalıoğluspor forması da giymişti. On iki Aralık iki bin yirmi beş tarihli haber kaydına göre, Kayalıoğluspor'un Sazobaspor karşısındaki iki sıfırlık galibiyetinde yetmiş beşinci dakikada gol atmıştı. Kayalıoğluspor teve olarak iki genç futbolcumuza Allah'tan rahmet; ailelerine, yakınlarına, Karabulutspor camiasına ve tüm amatör futbol ailesine başsağlığı diliyoruz.
