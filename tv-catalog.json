@@ -2321,6 +2321,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "545.8s yayın kurgusu; özgün iki sunucu, ses tonu korundu; -16.8 LUFS, -3.3 dBTP; bağımsız SHA ve tam decode doğrulandı.",
       "publishedAt": "2026-12-31T13:13:15Z"
+    },
+    {
+      "id": "9871d7f7608ae04376f3b7f317d4163779e2e1e5cb0c6db4c06e4ebb743e087d",
+      "sha256": "9871d7f7608ae04376f3b7f317d4163779e2e1e5cb0c6db4c06e4ebb743e087d",
+      "title": "İlmek İlmek Anadolu: Halıların Dili",
+      "type": "documentary",
+      "date": "2026-12-31",
+      "durationSeconds": 1155,
+      "bytes": 85077532,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c8d7412af66390858527dc2ad932e35470c8591f/staging/culture-rugs-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c8d7412af66390858527dc2ad932e35470c8591f/staging/culture-rugs-20261231/rights.json",
+      "license": "CC0",
+      "creator": "The Metropolitan Museum of Art / Kayalıoğluspor TV",
+      "notes": "27 özgün Met CC0 halı fotoğrafı; Gördes ve Kula dahil; özgün Türkçe anlatım, 720p30; bağımsız SHA ve tam A/V decode doğrulandı.",
+      "publishedAt": "2026-12-31T13:15:42Z"
     }
   ],
   "retiredIds": [
