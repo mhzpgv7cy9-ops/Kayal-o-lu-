@@ -7,21 +7,21 @@
       "name": "01-wide",
       "shot": "c",
       "lowerThird": "STÜDYO SES DENEMESİ",
-      "narration": "Merhaba, ben Münevver Şimşek. Kayalıoğluspor Televizyonu'nun yeni stüdyosuna hoş geldiniz.",
+      "narration": "Merhaba, ben Münevver Şimşek. Kayalıoğlu Spor Televizyonu'na hoş geldiniz.",
       "pauseAfterMs": 350
     },
     {
       "name": "02-front",
       "shot": "a",
       "lowerThird": "MANİSA VE AKHİSAR",
-      "narration": "Akhisar ve Manisa'dan gelişmeleri, kültür sanat dünyasını ve spor gündemini birlikte takip edeceğiz.",
+      "narration": "Manisa ile Akhisar'daki gelişmeleri, kültür ve sanat dünyasını, spor gündemini birlikte takip edeceğiz.",
       "pauseAfterMs": 390
     },
     {
       "name": "03-side",
       "shot": "b",
       "lowerThird": "FUTBOL • TFF  |  BASKETBOL • NBA",
-      "narration": "Futbolda te fe fe'nin, basketbolda en bi ey'nin açıklamalarını aktaracağız. Takımların haberlerini de ayrıntılarıyla değerlendireceğiz.",
+      "narration": "Futbolda te fe fe'nin, basketbolda en bi ey'nin açıklamalarını aktaracağız. Takımların haberlerini ayrıntılarıyla değerlendireceğiz.",
       "pauseAfterMs": 370
     },
     {
