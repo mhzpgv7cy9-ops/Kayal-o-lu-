@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T11:20:39Z",
+  "updatedAt": "2026-12-31T12:09:54Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2096,6 +2096,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "23 özgün sunucu konuşması, 8 hakları doğrulanmış arşiv görseli, sonuçlar ve güncel spor gelişmeleri. -16.7 LUFS.",
       "publishedAt": "2026-12-31T11:20:39Z"
+    },
+    {
+      "id": "cad74d90d470a02375c8046e65d4711b4b3542b14898a98926771acf9bad9cf3",
+      "sha256": "cad74d90d470a02375c8046e65d4711b4b3542b14898a98926771acf9bad9cf3",
+      "title": "SON DAKİKA | Akhisar futbol camiası yasta — görselli anma",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 48,
+      "bytes": 3131586,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/6489148f48646cceda71dbed7e9e68b3e78b7cc4/staging/anma-karabulut-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/6489148f48646cceda71dbed7e9e68b3e78b7cc4/staging/anma-karabulut-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Kullanıcı tarafından sağlanan Karabulutspor taziye fotoğrafları ve gerçek Kayalıoğluspor–Sazobaspor maç arşivi; mevcut haber seslendirmesi; görüntülerin özgünlüğü korunmuştur. Müzik yok.",
+      "publishedAt": "2026-12-31T12:09:54Z"
     }
   ],
   "retiredIds": [
@@ -2137,7 +2152,8 @@
     "959453d6152123acb4566e373ad1a15d4b3d5ce214186cca5c965428973c85a5",
     "d8eec577fabf133d61e6802b1de5adc6e60f5f007af3dc8aa115b5de5c3c3625",
     "25b6af272d4af2766a77aee277f070bef9d4dfab904d944deca2fe76a7a46b09",
-    "aa5bac28c4147d2b1d86105e3de16f19ea8569802b793a1b9500dc2cd393f774"
+    "aa5bac28c4147d2b1d86105e3de16f19ea8569802b793a1b9500dc2cd393f774",
+    "d5b1e43e13a30f3db5c7cfb49ee8c0a4327ce6f58dcef3dccd20120c0e52b256"
   ],
   "hiddenArchiveIds": [
     "608429586d95a4244f9d0eb2b10a9b1ebffbfdf460ea5083af411155f46e3635",

@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T11:06:42Z",
+  "checkedAt": "2026-12-31T12:09:54Z",
   "headlines": [
     {
-      "source": "Karabulutspor duyurusu / Akhisar Haber / beIN SPORTS arşivi",
+      "source": "Karabulutspor / Akhisar Haber / beIN SPORTS",
       "url": "https://www.akhisarhaber.net/denizlide-feci-kaza-iki-akhisarli-genci-hayattan-kopardi/20584",
       "publishedAt": "2026-12-31T12:06:00+03:00",
       "category": "SON DAKİKA • AKHİSAR",
@@ -121,22 +121,6 @@
       "category": "NBA • YAYIN",
       "title": "Spurs-Knicks Noel karşılaşmasına 7 milyon izleyici",
       "body": "NBA'in Noel günü San Antonio Spurs–New York Knicks maçını ortalama 7 milyon kişi izledi; öğle saatindeki NBA yayını rekor kırdı. Beş Noel maçı ortalama 5,2 milyon izleyiciye ulaştı."
-    },
-    {
-      "source": "PDC / Sky Sports",
-      "url": "https://www.skysports.com/darts/news/13628630/world-darts-championship-luke-humphries-cruises-through-to-quarter-finals-as-ryan-joyce-holds-off-epic-dave-chisnall-comeback",
-      "publishedAt": "2026-12-31T03:09:00+03:00",
-      "category": "DÜNYA DART",
-      "title": "Ross Smith ve Luke Humphries çeyrek finalde",
-      "body": "Ross Smith, Stephen Bunting'i 4-2; Luke Humphries, Jermaine Wattimena'yı 4-1 yendi. Smith ilk dünya çeyrek finaline yükseldi; rakibi Gary Anderson, Humphries'in rakibi Andrew Gilding."
-    },
-    {
-      "source": "PDC / Sky Sports",
-      "url": "https://www.skysports.com/darts/news/13628630/world-darts-championship-luke-humphries-cruises-through-to-quarter-finals-as-ryan-joyce-holds-off-epic-dave-chisnall-comeback",
-      "publishedAt": "2026-12-31T03:09:00+03:00",
-      "category": "DÜNYA DART",
-      "title": "Ryan Joyce, Dave Chisnall'ı 4-3 yenerek son sekizde",
-      "body": "Joyce 3-0 öne geçti; Chisnall eşitledi. Son sette kazanan Joyce, 1 Ocak'ta Alan Soutar ile karşılaşacak. Diğer eşleşme Luke Littler–Rob Cross. 31 Aralık'ta maç oynanmayacak."
     }
   ]
 }
