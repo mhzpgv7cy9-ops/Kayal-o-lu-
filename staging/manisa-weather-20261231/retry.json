@@ -1,0 +1,4 @@
+{
+  "retry": 1,
+  "reason": "EMA punctuation guard rejected spoken decimal separator; natural Turkish tam onda/bucuk now; preserve official 14:04 source exactly."
+}
