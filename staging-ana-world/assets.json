@@ -445,5 +445,23 @@
       "CC BY-SA 4.0"
     ],
     "note": "Önceki etkinlikten arşiv fotoğrafı."
+  },
+  {
+    "id": "eu-ankara",
+    "name": "T.C. Avrupa Birliği Bakanlığı.jpg",
+    "label": "Ankara'daki eski Avrupa Birliği Bakanlığı binası • 2017",
+    "allowed": [
+      "CC0"
+    ],
+    "note": "Kurumsal arşiv fotoğrafı."
+  },
+  {
+    "id": "eu-hansen",
+    "name": "Visit of Christophe Hansen, to Türkiye (P-070844-00-12).jpg",
+    "label": "AB Komisyon Üyesi Christophe Hansen'in Ankara ziyareti • 2026",
+    "allowed": [
+      "CC BY 4.0"
+    ],
+    "note": "Önceki Türkiye–AB temasına ait arşiv fotoğrafı; onay imzası görüntüsü değildir."
   }
 ]
