@@ -1,0 +1,95 @@
+name: January Taktik Tahtasi part 2 measured audio master (isolated staging)
+on:
+  push:
+    branches: ['staging/taktik-derinlik-20270101']
+    paths: ['.github/workflows/render-taktik-derinlik-part2-master-20270101.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    if: github.ref == 'refs/heads/staging/taktik-derinlik-20270101'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        part: [2]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/taktik-derinlik-20270101
+          fetch-depth: 1
+          sparse-checkout: staging/taktik-derinlik-20270101
+      - name: Render and verify one original tactics module
+        shell: bash
+        run: |
+          set -euo pipefail
+          i=${{ matrix.part }}
+          root="$GITHUB_WORKSPACE/staging/taktik-derinlik-20270101"
+          work="$RUNNER_TEMP/tactics-jan1"
+          mkdir -p "$work"
+          cd "$work"
+          curl -fsSL --retry 3 --max-time 180 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2882a82079e67ca8e51da1dcfdf6a62debcb4bd8/staging/noon-sport-20261231/input.zip' -o ema-input.zip
+          echo '4826dafab0e40acf0296694b408e83c568b9d38ff8bb5f83ba245b3c1c24a158  ema-input.zip' | sha256sum -c -
+          unzip -q ema-input.zip 'ema/*'
+          base64 -d "$root/input.zip.b64" > programme-input.zip
+          echo 'bd2d752b7d1a81632d3279699510f1f2a5df60087d2f223892ceeed97e551a41  programme-input.zip' | sha256sum -c -
+          unzip -q programme-input.zip
+          sed -i 's/En önemli nokta,/En önemli ayrıntı,/g' local/parts/2.txt
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then sudo apt-get update -qq; sudo apt-get install -y ffmpeg; fi
+          bash ema/restore.sh
+          python3 -m venv renderenv
+          renderenv/bin/python -m pip install --disable-pip-version-check 'Pillow==12.0.0'
+          renderenv/bin/python local/render.py "$i" --prepare
+          EMA_THREADS=3 ema/venv/bin/python ema/render.py --feed "local/work/part-$i/dialogue.json" --out "local/work/part-$i/voices" --speed .94 --seed 73 --skip-existing > tts.log
+          tail -n 1 tts.log
+          renderenv/bin/python local/render.py "$i"
+          final="local/work/part-$i/programme.mp4"
+          # Audio-only measured mastering: no voice text/video change.
+          cp "$final" "$work/unmastered.mp4"
+          passed=0
+          for setting in '0.40,1.0' '0.32,1.5' '0.24,2.7' '0.20,4.0'; do
+            ceiling="${setting%,*}"; gain="${setting#*,}"
+            ffmpeg -nostdin -v error -y -i "$work/unmastered.mp4" -map 0:v -map 0:a -c:v copy -af "volume=${gain}dB,asoftclip=type=tanh:threshold=${ceiling}:oversample=4,alimiter=limit=${ceiling}:level=false:latency=true,aresample=48000" -c:a aac -b:a 192k -ar 48000 -ac 2 -t 597.5 -movflags +faststart "$final"
+            ffmpeg -nostdin -hide_banner -v info -xerror -threads 2 -i "$final" -map 0:v -map 0:a -af ebur128=peak=true -f null - 2> master-ebur.log
+            if python3 - <<'PY'
+          import re,pathlib
+          t=pathlib.Path('master-ebur.log').read_text().split('Summary:')[-1];i=float(re.search(r'I:\s+(-?[0-9.]+) LUFS',t).group(1));p=float(re.search(r'Peak:\s+(-?[0-9.]+) dBFS',t).group(1));print('Measured remaster',i,p,flush=True);assert -19<=i<=-14 and p<=-1
+          PY
+            then passed=1; break; fi
+          done
+          test "$passed" = 1
+          python3 - "$final" <<'PY'
+          import pathlib,hashlib,json,sys
+          p=pathlib.Path(sys.argv[1]);q=p.parent/'qa.json';x=json.loads(q.read_text());x.update({'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'audioMaster':'Measured audio-only soft-knee/true-peak guarded mastering; 192kbps AAC; unchanged original narration and video'});q.write_text(json.dumps(x,ensure_ascii=False,indent=2))
+          PY
+          ffmpeg -nostdin -hide_banner -v info -xerror -threads 2 -i "$final" -map 0:v -map 0:a -af ebur128=peak=true -f null - 2> ebur.log
+          part="$root/part-$i"; mkdir -p "$part"
+          cp "$final" "$part/programme.mp4"
+          cp "local/work/part-$i/"{qa.json,rights.json,dialogue.json,preview-01.jpg,preview-07.jpg,preview-12.jpg} "$part/"
+          ffprobe -v error -show_streams -show_format -of json "$final" > "$part/probe.json"
+          python3 - "$part" <<'PY'
+          import pathlib,json,re,sys,hashlib
+          p=pathlib.Path(sys.argv[1]);q=json.loads((p/'qa.json').read_text());f=json.loads((p/'probe.json').read_text());v,a=f['streams']
+          assert v['codec_name']=='h264' and v['profile']=='Constrained Baseline' and v['width']==1280 and v['height']==720 and v['avg_frame_rate']=='30/1'
+          assert a['codec_name']=='aac' and a['sample_rate']=='48000' and a['channels']==2
+          assert int(v['nb_frames'])==17925 and abs(float(f['format']['duration'])-597.5)<.1 and abs(float(v['duration'])-float(a['duration']))<.10
+          log=pathlib.Path('ebur.log').read_text().split('Summary:')[-1];loud=float(re.search(r'I:\s+(-?[0-9.]+) LUFS',log).group(1));peak=float(re.search(r'Peak:\s+(-?[0-9.]+) dBFS',log).group(1));print('Final mix loudness, peak',loud,peak,flush=True);assert -19<=loud<=-14 and peak<=-1
+          m=p/'programme.mp4';assert m.stat().st_size<95000000 and hashlib.sha256(m.read_bytes()).hexdigest()==q['sha256']
+          q.update({'integratedLUFS':loud,'truePeakDbTP':peak,'actualDuration':float(f['format']['duration']),'fullDecodePassed':True})
+          (p/'qa.json').write_text(json.dumps(q,ensure_ascii=False,indent=2));(p/'manifest.sha256').write_text(q['sha256']+'  programme.mp4\n')
+          print('TACTICS_QA_PASS',json.dumps(q,ensure_ascii=False),flush=True)
+          PY
+          (cd "$part"; sha256sum -c manifest.sha256)
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "staging/taktik-derinlik-20270101/part-$i"
+          git commit -m "Verified January Taktik Tahtasi part $i"
+          for attempt in 1 2 3 4 5 6; do
+            if git push origin HEAD:refs/heads/staging/taktik-derinlik-20270101; then echo "TACTICS_COMMITTED_PART $i $(git rev-parse HEAD)"; exit 0; fi
+            git fetch origin staging/taktik-derinlik-20270101 --depth=15
+            git rebase FETCH_HEAD
+            sleep $((attempt * 2))
+          done
+          exit 1
