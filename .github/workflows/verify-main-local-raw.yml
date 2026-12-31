@@ -1,0 +1,30 @@
+name: Independently verify published 19.00 local bulletin bytes
+on:
+  push:
+    branches: ['staging/main-local-raw-verify-20261231']
+    paths: ['.github/workflows/verify-main-local-raw.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Download final immutable asset and validate
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
+          curl -fsSL --retry 2 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/a3e4a8e0e869025e1a46768c599b72af82cc230e/staging/main-local-20261231/programme.mp4' -o final.mp4
+          test "$(wc -c < final.mp4)" = 18393649
+          echo '755d7171d57f32ca57e0644dbbbc3a84cfce6599ed753393519ef2f423a71c80  final.mp4' | sha256sum -c -
+          ffmpeg -nostdin -v info -threads 2 -xerror -i final.mp4 -map 0:v -map 0:a -af ebur128=peak=true -f null - 2> qa.log
+          tail -n 16 qa.log
+          ffprobe -v error -show_streams -show_format -of json final.mp4 > probe.json
+          python3 - <<'PY'
+          import json,re
+          p=json.load(open('probe.json'));v,a=p['streams'];assert v['codec_name']=='h264' and v['width']==1280 and v['height']==720 and v['avg_frame_rate']=='30/1' and int(v['nb_frames'])==22284 and a['codec_name']=='aac' and a['sample_rate']=='48000' and a['channels']==2
+          assert abs(float(p['format']['duration'])-742.8)<.05
+          s=open('qa.log').read().rsplit('Summary:',1)[-1];l=float(re.search(r'I:\s+(-?[\d.]+) LUFS',s).group(1));t=float(re.search(r'Peak:\s+(-?[\d.]+) dBFS',s).group(1));assert -19.2<l<-15 and t<=-1
+          print('FINAL RAW VERIFIED',{'bytes':18393649,'duration':742.8,'frames':22284,'lufs':l,'truePeak':t,'sha256':'755d7171d57f32ca57e0644dbbbc3a84cfce6599ed753393519ef2f423a71c80'})
+          PY
