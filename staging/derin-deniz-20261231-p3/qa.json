@@ -1,0 +1,19 @@
+{
+  "title": "Derin Deniz | Keşif robotu ve okyanus çukuru",
+  "part": 3,
+  "file": "derin-deniz-p3.mp4",
+  "durationSeconds": 480.0,
+  "sizeBytes": 34335304,
+  "sha256": "8fbe2a367e14ba9b9518aa4abc82a4e39bbbe1992ccdd0e4bf4d81bac5434aeb",
+  "format": "H264 1280x720 30fps AAC 48k stereo",
+  "fullDecodePassed": true,
+  "frames": 14400,
+  "loudness": {
+    "integratedLUFS": -16.5,
+    "truePeakDBTP": -2.7
+  },
+  "sourceAudioUsed": false,
+  "voiceSeconds": 404.29,
+  "visualSourceSeconds": 480,
+  "sourceCount": 2
+}
