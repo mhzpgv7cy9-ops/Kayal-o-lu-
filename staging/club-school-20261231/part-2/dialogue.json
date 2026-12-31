@@ -1,0 +1,118 @@
+{
+  "headlines": [
+    {
+      "name": "01-f",
+      "display": "MAÇ SAHADAN ÖNCE BAŞLAR",
+      "narration": "Her hafta forma giyen oyuncuları görüyoruz ama o maç gününün hazırlanması için çalışan insanları çoğu zaman fark etmiyoruz. Sahaya erişim, ulaşım, saha malzemesi, oyuncu listesi ve iletişim gibi onlarca küçük görevin aynı zamanda tamamlanması gerekiyor. Bu bölümde bir amatör kulübün maç gününü nasıl düzenli hale getirebileceğine bakalım. Anlatacağımız örnekler bir kulübün gerçek maç raporu değil, mahalle takımlarına uyarlanabilecek kurgusal bir organizasyon planı. Yerel ligin resmi talimat ve görevlendirmeleri her zaman esas alınır.",
+      "media": "playersref"
+    },
+    {
+      "name": "02-m",
+      "display": "BIR HAFTA ÖNCEDEN",
+      "narration": "Maçın yeri ve saati resmi fikstürden kontrol edilmeli. Son dakika bir değişiklik olabileceği için eski ekran görüntüsüne güvenmek yerine resmi duyuru yeniden okunur. Ulaşım gereken deplasmanlarda seyahat planı oluşturulur. Bir görevli oyunculara buluşma saati ve yeri hakkında tek bir güncel bilgi verir. Farklı gruplarda birbirinden farklı saatler dolaşıyorsa karışıklık olur. Bilgi değiştiğinde eski duyuruya bakıp yanlış yere gelen oyuncuların önüne geçmek için değişiklik açıkça belirtilir.",
+      "media": "card-2-2"
+    },
+    {
+      "name": "03-f",
+      "display": "GÖREVLER PAYLAŞILMALI",
+      "narration": "Küçük bir kulüpte yönetici bazen malzemeci, yayıncı ve ulaşım sorumlusu olarak aynı anda çalışıyor. Bu sürdürülebilir görünmeyebilir. Görevleri görünür hale getirmek önemli bir başlangıçtır. Örneğin forma ve ekipmandan bir kişi, kadro ve evraktan başka bir kişi, iletişimden üçüncü bir kişi sorumlu olur. Her görev için kimin yedek olacağı belirlenir. Görev sahibi maça gelemiyorsa iş durmaz. Görev listesi isim, teslim zamanı ve kontrol edilecek sonuçla birlikte hazırlanabilir.",
+      "media": "card-2-3"
+    },
+    {
+      "name": "04-m",
+      "display": "SAHAYA GELIŞ",
+      "narration": "Sahaya vardığınızda takım çantasının mevcut olması tek başına yeterli değildir. Gerekli malzemelerin hazırlanmasıyla saha ve soyunma alanının durumu kontrol edilir. Görevli kişiler hakem ve rakip takımla ilgili resmi süreçleri ligin talimatlarına uygun yürütür. Takımın ihtiyaçları için izinli alanlar kullanılır. Özellikle deplasmanda ev sahibi kulübün saha düzenine saygı gösterilmesi, gereksiz tartışmaları azaltır. Saha güvenliğiyle ilgili bir eksiklik fark edildiğinde görevli organizasyon yetkilisine iletilir.",
+      "media": "goal"
+    },
+    {
+      "name": "05-f",
+      "display": "KADRO VE FORMA KONTROLÜ",
+      "narration": "Oyuncuların listesiyle forma numaralarının eşleşmesi hem maç organizasyonu hem yayıncı açısından önemlidir. Yedek oyuncuların ve başlangıç kadrosunun hangi sırada yazılacağı ilgili lig düzenine göre belirlenir. Yayın ekibi, resmi maç kadrosu netleşmeden tahminle bir oyuncunun adını ekrana getirmemelidir. Forma karışıklığına karşı maçtan önce yedek renk veya ilgili resmi çözüm hazırlanabilir. Belgelerdeki kişisel bilgiler kamuya açık yayın ekranına taşınmaz. Yayıncı yalnızca yayınlanmasına izin verilen spor bilgisini kullanır.",
+      "media": "card-2-5"
+    },
+    {
+      "name": "06-m",
+      "display": "RAKIP IÇIN DE DÜZENLI ORTAM",
+      "narration": "Bir saha maç gününde yalnızca ev sahibi takımın alanı değildir. Rakip takım, maç görevlileri ve seyirciler de aynı organizasyonun parçasıdır. Karşılaşma ne kadar önemli olursa olsun, güvenli ve saygılı iletişim bütün taraflar için geçerli olmalı. Kulüp görevlisi rakibin sahaya gelişindeki rutin ihtiyaçları organizasyon yetkilileriyle koordine edebilir. Taraftarın sesini yükseltmesi ile kişisel hakaret aynı şey değildir. Rakibe ve hakeme saygı, rekabetin heyecanına zarar vermez. Kulübün itibarı, zor anlarda nasıl davrandığıyla da oluşur.",
+      "media": "playersref"
+    },
+    {
+      "name": "07-f",
+      "display": "HAKEMIN ROLÜ",
+      "narration": "Futbol kurallarının uygulanmasından sorumlu hakemin kararlarına saygı, sadece maç iyi giderken değil zor anlarda da gösterilmeli. Oyuncular karar konusunda itirazlarını topluca bağırarak değil, yarışmanın geçerli kuralları ve hakemin izin verdiği iletişim çerçevesi içinde dile getirmelidir. Takım kaptanının burada yapıcı bir rolü olabilir. Bir görüntünün yayında görülmesi, yayın ekibinin maç hakeminin yetkisini devraldığı anlamına gelmez. Hakemlerin ve organizasyonun yetkili prosedürlerine uyulur. Tartışmayı kişisel suçlamaya çevirmemek önemlidir.",
+      "media": "referees"
+    },
+    {
+      "name": "08-m",
+      "display": "KAMERA VE GÖREV BÖLÜMÜ",
+      "narration": "Mahalle futbolunda bir kişi hem kamerayı tutup hem skoru güncelleyip hem maçı anlatmaya çalışabilir. İşler karışınca önce işlevleri sadeleştirelim. Kamera sorumlusu görüntüyü takip eder. Reji görevlisi resmi skoru, onaylı kadroyu ve ekrana giren grafikleri kontrol eder. Maç anlatıcısı izlediği olayı aktarır. İnternet veya enerji kesintisinde ne yapılacağı önceden belirlenir. İşlerin tek kişiye kaldığı günlerde daha az grafik kullanmak, yanlış bilgi ve kontrol hatasından iyidir.",
+      "media": "cambridge"
+    },
+    {
+      "name": "09-f",
+      "display": "SKOR VE KRONOMETRE",
+      "narration": "Bir gol görüntüsü kamera önünde gerçekleştiğinde reji görevlisi önce hakemin kararını beklemelidir. Gol iptal edilirse skor düzeltilir ve anlatıcı kısa bir açıklama verir. Yayındaki sayaç saha hakeminin resmi zamanının yerine geçmez. Uzatma süresi açıklanınca resmi bildirime göre ekrana alınır. Maç bittikten sonra skor saha görevlisinin teyidiyle güncellenir. Resmi sonuç ile yayındaki geçici grafik arasında fark çıkarsa arşivde de doğru bilgiyle düzeltme yapılır. Yayın grafiğinin güzel olması kadar güvenilir olması da değerlidir.",
+      "media": "card-2-9"
+    },
+    {
+      "name": "10-m",
+      "display": "DEVRE ARASI PLANI",
+      "narration": "Devre arası sahadaki teknik ekibin çalışma süresidir. Yayıncı bu arada röportaj yapmak için oyuncuların hazırlanmasını engellememeli. Kameranın dışındaki yetkili görev alanlarından izin almadan görüntü alınmaz. Eğer skor tablosu ve fikstür gösterilecekse veriler güncel olmalı. Sponsorlar ekranda gösterilecekse yayıncının ve platformun ilgili kuralları izlenir. Maç başladığında reji tekrar sade ve okunabilir oyun görüntüsüne dönmelidir. Seyirciyi sürekli görsel yükle karşı karşıya bırakmadan, gerçekten ihtiyaç duyduğu bilgiyi sunmak mümkün.",
+      "media": "card-2-10"
+    },
+    {
+      "name": "11-f",
+      "display": "MAÇ SONRASI IŞLEMLER",
+      "narration": "Son düdükten sonra görev bitmiş sayılmaz. Önce sonuç ve önemli olaylar doğrulanır. Kullanılan malzemeler sayılır ve geri alınır. Yayın dosyası yetkili saklama alanına aktarılır. Kişisel bilgiler içeren evrak ve arşiv görüntüleri herkese açık konuma konmaz. Teknik ekip gerekli günlük notlarını alır. Kulüp görevlileri bir sonraki maçın lojistik eksiklerini kaydeder. Eğer bir sorun yaşandıysa o anda kimin suçlu olduğunu aramak yerine işin tekrar nasıl güvenilir yapılacağına odaklanmak daha verimli olabilir.",
+      "media": "card-2-11"
+    },
+    {
+      "name": "12-m",
+      "display": "SAHA ZIYARETINDE NOT ALMAK",
+      "narration": "Yeni bir sahaya deplasmana gidecek takım için beraberinde taşınacak küçük bir bilgi listesi hazırlanabilir. Tesisin resmi adresi, ulaşım planı, buluşma saati, izinli soyunma alanı ve organizasyon sorumlusunun resmi iletişim kanalı yeterli olabilir. İlgili kişilerin kişisel numaralarını herkese açık duyurularda paylaşmak uygun değildir. Bir önceki ziyarette yaşanan ulaşım karışıklığının nedeni not edilir. Sonraki deplasmanda aynı sorun önceden kontrol edilir. Kısa operasyon notları, bir kulübün işleri her seferinde baştan çözmesini önler.",
+      "media": "card-2-12"
+    },
+    {
+      "name": "13-f",
+      "display": "ÇANTA LISTESI",
+      "narration": "Maç çantasının içine ne koyulacağı kulübün ve yarışmanın koşullarına göre değişebilir. Ancak kullanılan formalar, yedek ekipman, izinli maç evrakları, gerekli saha malzemeleri gibi kategoriler önceden kontrol edilebilir. Kişisel ihtiyaçları oyuncular kendi sorumluluklarıyla hazırlayabilir. Malzeme sorumlusu işaretlenebilir bir liste kullanır ve teslim anında sayım yapar. Yolda eksik fark edilmesi yerine kulüpten ayrılmadan önce kontrol etmek daha kolaydır. Çanta listesi her hafta aynı kalmak zorunda değil; yeni koşullara göre düzenlenir.",
+      "media": "goal"
+    },
+    {
+      "name": "14-m",
+      "display": "ÖN YAYIN PROVASI",
+      "narration": "Yayın yapacak ekip maç öncesinde herkese açık canlı yayın başlatmadan bir deneme görüntüsü oluşturabilir. Skorun doğru biçimde değiştiği, saat ve takım adlarının yerinde olduğu, ses düzeyi ve kameranın çalıştığı kontrol edilir. Yayında kullanılacak kamera ve mikrofonun kontrolü kendi sorumlusundadır. Eğer ekipman arızalıysa maçın görüntü akışını etkilemeden alternatif yöntem planlanır. Test sırasında kişilerin izni olmadan özel görüntüler yayımlanmaz. Maç başladığında ekibin hangi görevle ilgileneceği önceden bilinir.",
+      "media": "card-2-14"
+    },
+    {
+      "name": "15-f",
+      "display": "SORUMLU YAYIN ARASI",
+      "narration": "Yayın problemlerini çözen kişi sahada teknik ekibin görevini üstlenmemeli. Örneğin skor verisi gelmediğinde antrenörün yanına gidip takımı rahatsız etmek yerine yetkili maç görevlisinin teyidini bekleyebilir. Bağlantı kesintisinde izleyiciye kısa ve doğru bir açıklama yapılabilir. Yaşanan sorunu çözmeye çalışırken yayınlanmaması gereken görüntüler ekrana düşmemelidir. Bir ekibin en önemli kalite göstergelerinden biri, kusursuz çalışmayan bir anda da sakin ve güvenilir biçimde yönetilebilmesidir.",
+      "media": "card-2-15"
+    },
+    {
+      "name": "16-m",
+      "display": "TAKIM MISAFIRLIĞI",
+      "narration": "Maç günü kulüp görevlilerinin davranışları, rakip oyuncular ve misafir seyircilerin deneyimini etkiler. Bir yönlendirme gerektiğinde görevli kişi doğru alanı gösterir. Seyirciler böylece saha içi görev alanlarına girmeden kendi izleme alanlarında kalabilir. Organizasyon yetkilileri olumsuz bir durumla karşılaştığında ilgili güvenlik prosedürlerine göre hareket eder. Bütün bunlar futbolun sportif rekabetini azaltmaz. Takımlar sahada kazanmak ister, ancak maç sona erdiğinde aynı toplumun parçası olmaya devam eder. Bu anlayış uzun vadede amatör futbolu güçlendirir.",
+      "media": "referees"
+    },
+    {
+      "name": "17-f",
+      "display": "YAYIN ÖNCESI INSAN VE EKIPMAN GÜVENLIĞI",
+      "narration": "Bir telefon, tripod veya uzun kablo kullanırken saha kenarındaki geçiş alanının açık olması gerekir. Kamera ekipmanı oyuncuların veya görevlilerin oyun alanına müdahale etmemeli. Yerleşim için izin alınmalı, ilgili tesis kural ve görevli yönlendirmelerine uyulmalı. Ekipmanın güvenli kullanımı yayın görüntüsünden önce gelir. Dar bir alana çok sayıda kişi ve ekipman yığmak yerine düzeni sadeleştirme seçeneği vardır. Bu mümkün değilse başka bir güvenli izleme yeri bulunabilir. Seyirciye daha iyi görüntü vermek için güvenliği riske atmak doğru değildir.",
+      "media": "card-2-17"
+    },
+    {
+      "name": "18-m",
+      "display": "BIR HATANIN DÜZELTILMESI",
+      "narration": "Maçtan sonra yayın grafiğinde bir oyuncunun adının yanlış yazıldığı fark edildi diyelim. Önce doğru bilgi resmi ve güvenilir kaynaktan kontrol edilir. Mümkün olan yerde kayıt başlığı veya açıklaması güncellenir. Yayında yapılan hatayı büyütmeden kısa bir düzeltme geçilebilir. Ardından reji ekibi neden yanlış isim seçildiğini inceler. Eski kadro listesi mi kullanılmış, yoksa numara eşleşmesi kontrol edilmemiş mi? Bir sonraki maç için tek bir kontrol adımı eklemek, aynı yanlışın tekrarlanmasını azaltabilir.",
+      "media": "card-2-18"
+    },
+    {
+      "name": "19-f",
+      "display": "MAÇ GÜNÜ ÖRNEK ÇIZELGESI",
+      "narration": "Kurgusal bir maçta başlangıç saati on dört olarak ilan edildi diyelim. Yönetim, saha ve ulaşım koşullarına göre buluşma zamanını belirler. Malzeme sorumlusu önceden listesine bakar. Kadro görevlisi gerekli evrakı tamamlar. Yayıncı resmi kadro netleşince grafiği kontrol eder. Bütün görevler bittiğinde oyun zamanı gelir. Son düdükle birlikte sonuç doğrulanır ve kayıt kapatılır. Bu basit organizasyon, pahalı teknoloji gerektirmez. Belirli bir görevin sonunda neyin tamamlanmış sayılacağını herkesin bilmesi yeterlidir.",
+      "media": "card-2-19"
+    }
+  ]
+}
