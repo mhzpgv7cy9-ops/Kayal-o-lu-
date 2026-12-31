@@ -1,0 +1,52 @@
+name: Fit local 19.00 bulletin for separate bumpers
+on:
+  push:
+    branches: ['staging/main-local-12min-20261231']
+    paths: ['.github/workflows/fit-main-local-12min.yml']
+permissions:
+  contents: write
+jobs:
+  fit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/main-local-12min-20261231
+          fetch-depth: 1
+          sparse-checkout: staging/main-local-12min-20261231
+      - name: Pitch-preserving proportionate retime with all content retained
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
+          mkdir -p "staging/main-local-12min-20261231"
+          cd "staging/main-local-12min-20261231"
+          url='https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ced9cc504568696b5364ff215fbde4c6915e884f/staging/main-local-levelled-20261231'
+          curl -fsSL --retry 2 "$url/programme.mp4" -o "$RUNNER_TEMP/orig.mp4"
+          echo '7fdb4b7767defd28e8192fa05f0b40df00f0548a19c3b278acb7225399adc3eb  '"$RUNNER_TEMP/orig.mp4" | sha256sum -c -
+          test "$(wc -c < "$RUNNER_TEMP/orig.mp4")" = 18542129
+          for f in feed.json sources.json rights.json script.txt media-rights.json; do curl -fsSL --retry 2 "$url/$f" -o "$f"; done
+          ffmpeg -nostdin -v error -y -i "$RUNNER_TEMP/orig.mp4" -map 0:v -map 0:a -vf 'setpts=PTS*720/742.8,fps=30,tpad=stop_mode=clone:stop_duration=0.1' -af 'atempo=1.031666666666667,volume=0.2dB,alimiter=limit=0.68:level=false:latency=true,apad=pad_dur=0.1' -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p -g 60 -bf 0 -threads 3 -c:a aac -ar 48000 -ac 2 -b:a 128k -frames:v 21600 -t 720 -movflags +faststart programme.mp4
+          ffmpeg -nostdin -v info -xerror -i programme.mp4 -map 0:v -map 0:a -af ebur128=peak=true -f null - 2> audio-qa.log
+          ffprobe -v error -show_streams -show_format -of json programme.mp4 > probe.json
+          python3 - <<'PY'
+          import json,pathlib,hashlib,re
+          p=pathlib.Path('programme.mp4');d=json.loads(pathlib.Path('probe.json').read_text());v,a=d['streams'];dur=float(d['format']['duration'])
+          assert v['width']==1280 and v['height']==720 and v['codec_name']=='h264' and a['codec_name']=='aac' and a['sample_rate']=='48000' and a['channels']==2
+          assert v['avg_frame_rate']=='30/1' and int(v['nb_frames'])==21600 and abs(dur-720)<.0001 and abs(float(v['duration'])-720)<.0001 and abs(float(a['duration'])-720)<.04
+          log=pathlib.Path('audio-qa.log').read_text().rsplit('Summary:',1)[-1]
+          lufs=float(re.search(r'I:\s+(-?[\d.]+) LUFS',log).group(1));peak=float(re.search(r'Peak:\s+(-?[\d.]+) dBFS',log).group(1))
+          assert -19<=lufs<=-15 and peak<=-2.0,(lufs,peak)
+          h=hashlib.sha256(p.read_bytes()).hexdigest()
+          meta={'id':'main-local-12min-20261231','title':'19.00 Ana Haber | Manisa ve Akhisar, Münevver Şimşek','durationSeconds':dur,'actualDuration':dur,'frames':21600,'bytes':p.stat().st_size,'sha256':h,'fullDecodePassed':True,'integratedLUFS':lufs,'truePeakDBTP':peak,'sourceSHA256':'7fdb4b7767defd28e8192fa05f0b40df00f0548a19c3b278acb7225399adc3eb','originalSeconds':742.8,'pitchPreservingSpeed':742.8/720,'editorialChanges':'None; entire source uniformly retimed without story cuts; source and rights copied intact','format':'1280x720 H264 30fps AAC 48k stereo 128k'}
+          pathlib.Path('qa.json').write_text(json.dumps(meta,indent=2,ensure_ascii=False));pathlib.Path('manifest.sha256').write_text(h+'  programme.mp4\n');print(meta)
+          PY
+          tail -n 16 audio-qa.log > audio-summary.txt
+          rm audio-qa.log
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add 'staging/main-local-12min-20261231/'
+          git commit -m 'Exact 720 seconds for local 19.00 news, pitch-preserved full programme'
+          git push origin HEAD:refs/heads/staging/main-local-12min-20261231
