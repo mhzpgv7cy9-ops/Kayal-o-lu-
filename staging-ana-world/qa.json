@@ -1,0 +1,18 @@
+{
+  "id": "ana-haber-world-turkiye-20261231-1900",
+  "title": "Münevver Şimşek ile Ana Haber | Türkiye, Dünya, Ekonomi, Kültür Sanat",
+  "actualDuration": 1607.233333,
+  "bytes": 44130515,
+  "sha256": "c22c4f0b25f4239943eda0ab9e9bfd19aa7f672f9ca5d934cababac73e6b197d",
+  "frames": 48217,
+  "fullDecodePassed": true,
+  "format": "1280x720 H264 30 fps AAC 48 kHz stereo 128 kb/s",
+  "meanAudioDb": -20.8,
+  "maxAudioDb": 0.0,
+  "silencesOver1_7s": [],
+  "preparedAt": "2026-12-31T16:32:00+03:00",
+  "stories": 19,
+  "assetCount": 54,
+  "anchorSegments": 21,
+  "bodySegments": 19
+}
