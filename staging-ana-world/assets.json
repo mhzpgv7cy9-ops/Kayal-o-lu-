@@ -349,12 +349,12 @@
   },
   {
     "id": "ist-airport2",
-    "name": "Interior of Istanbul Airport 07.jpg",
-    "label": "İstanbul Havalimanı yolcu alanı • 2025",
+    "name": "Istanbul Airport inside.jpg",
+    "label": "İstanbul Havalimanı ana iç mekân • 2019",
     "allowed": [
-      "CC BY 4.0"
+      "CC BY-SA 4.0"
     ],
-    "note": "Yıl sonu yolcu sayısı gerçek veri kartındadır."
+    "note": "Terminalin arşiv fotoğrafı; bugünkü hareketlilik görüntüsü değildir."
   },
   {
     "id": "sabiha",
