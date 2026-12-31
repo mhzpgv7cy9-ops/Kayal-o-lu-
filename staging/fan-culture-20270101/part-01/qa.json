@@ -1,0 +1,22 @@
+{
+  "title": "Tribünün Hafızası",
+  "chapter": 1,
+  "durationSeconds": 597.5,
+  "targetSeconds": 597.5,
+  "frames": 17925,
+  "bytes": 64603572,
+  "sha256": "d4ba26afe0192ab0041257f0dc596551ff9f28e0041b88b9c766596c1732fba3",
+  "format": "1280x720 H264 30fps AAC48k stereo",
+  "integratedLufs": -15.6,
+  "truePeakDbfs": -5.4,
+  "fullDecodePassed": true,
+  "distinctLicensedAssets": 13,
+  "distinctPhotos": 11,
+  "videoSeconds": 36.0,
+  "noMusic": true,
+  "sourceAudioUsed": false,
+  "speechPitchPreservingTempo": 0.9216802781075123,
+  "words": 1196,
+  "scenes": 13,
+  "noFiller": true
+}
