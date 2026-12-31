@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T08:39:23Z",
+  "updatedAt": "2026-12-31T09:07:18Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -1976,6 +1976,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "Futbolun mahallelerle buluşması; özgün Türkçe anlatım, gerçek kamu malı/CC0 arşiv görüntüleri ve özgün seslendirme. Müzik ve kaynak sesleri kullanılmadı; lisanslar kaynak kaydında.",
       "publishedAt": "2026-12-31T08:39:23Z"
+    },
+    {
+      "id": "71aaa89dd2b32053b4e1908b9cdd72e6b61b4e9e06594e19d5c231e86dc479e1",
+      "sha256": "71aaa89dd2b32053b4e1908b9cdd72e6b61b4e9e06594e19d5c231e86dc479e1",
+      "title": "15.00 • Kültür Sanat | İznik Çinisinin İzinde",
+      "type": "programme",
+      "date": "2026-12-31",
+      "durationSeconds": 1180,
+      "bytes": 74186906,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9a511e177868add22659c5b1d00d9aa198237a40/staging/culture-iznik-20261231/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9a511e177868add22659c5b1d00d9aa198237a40/staging/culture-iznik-20261231/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV • Metropolitan Museum of Art CC0 görseller",
+      "notes": "66 özgün Türkçe anlatım pasajı, 26 gerçek kamu malı/CC0 eser fotoğrafı. Sadece ayrı kaynak kredisi, dekoratif yazı/müzik yok. 720p30, -15 LUFS ve -1.1 dBTP, tam A/V ve bağımsız uzak SHA doğrulandı.",
+      "publishedAt": "2026-12-31T09:07:18Z"
     }
   ],
   "retiredIds": [

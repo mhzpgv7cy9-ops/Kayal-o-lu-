@@ -1,15 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T08:11:22Z",
+  "checkedAt": "2026-12-31T09:07:02Z",
   "headlines": [
-    {
-      "source": "AFAD",
-      "url": "https://deprem.afad.gov.tr/event-detail/604602",
-      "publishedAt": "2026-12-31T08:20:15+03:00",
-      "category": "MANİSA • AKHİSAR",
-      "title": "Akhisar’da 3,6 büyüklüğünde deprem",
-      "body": "AFAD, 31 Aralık saat 08.20’de Akhisar merkezli 3,6 (ML) büyüklüğünde, 7 km derinlikte sarsıntı kaydetti."
-    },
     {
       "source": "NBA / ESPN",
       "url": "https://www.nba.com/game/hou-vs-gsw-0022600476?watch=",
@@ -33,6 +25,46 @@
       "category": "NBA • MAÇ SONU",
       "title": "Phoenix ve New York galip",
       "body": "Phoenix Suns 123-117 Philadelphia 76ers; New York Knicks 115-111 Utah Jazz. 31 Aralık sabahı kesinleşen NBA maç sonuçları."
+    },
+    {
+      "source": "Anadolu Ajansı",
+      "url": "https://h.aa.com.tr/tr/spor/turkiye-triatlonda-olimpiyat-madalyasina-odaklandi/4176519",
+      "publishedAt": "2026-12-31T10:38:00+03:00",
+      "category": "TÜRKİYE • TRİATLON",
+      "title": "Triatlonda olimpiyat kotası ve madalya hedefi",
+      "body": "Federasyon Başkanı Bayram Yalçınkaya 2028 Los Angeles'a kadın ve erkek sporcu göndermeyi, 2032'de karma bayrakta madalya hedeflediklerini açıkladı."
+    },
+    {
+      "source": "TFF / Anadolu Ajansı",
+      "url": "https://aa.com.tr/tr/spor/futbolda-ara-transfer-donemi-yarin-baslayacak/4176515",
+      "publishedAt": "2026-12-31T10:37:00+03:00",
+      "category": "TÜRKİYE • FUTBOL",
+      "title": "Profesyonel futbolda ara transfer yarın başlıyor",
+      "body": "TFF'nin ilan ettiği ikinci transfer ve tescil dönemi 1 Ocak–5 Şubat 2027. Amatör futbol için ayrı takvim 4 Ocak–26 Mart."
+    },
+    {
+      "source": "AFAD",
+      "url": "https://deprem.afad.gov.tr/event-detail/604602",
+      "publishedAt": "2026-12-31T08:20:15+03:00",
+      "category": "MANİSA • AKHİSAR",
+      "title": "Akhisar’da 3,6 büyüklüğünde deprem",
+      "body": "AFAD, 31 Aralık saat 08.20’de Akhisar merkezli 3,6 (ML) büyüklüğünde, 7 km derinlikte sarsıntı kaydetti."
+    },
+    {
+      "source": "Manisa ASKF • 19. hafta bülteni",
+      "url": "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2",
+      "publishedAt": "2026-12-31T07:43:00+03:00",
+      "category": "MANİSA • 1. AMATÖR",
+      "title": "3 Ocak Turgutlu grubunda 3 maç",
+      "body": "13.00 Çatalköprü–Ege Spor (Atatepe); 14.00 Ahmetli Bld.–Turgutlu Futbol SK (Ahmetli); 15.30 Turgutlu Avşar–Kasaba Spor (Atatepe)."
+    },
+    {
+      "source": "Manisa ASKF • 19. hafta bülteni",
+      "url": "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2",
+      "publishedAt": "2026-12-31T07:43:00+03:00",
+      "category": "MANİSA • ALTYAPI",
+      "title": "2 Ocak Kovalık'ta U16 ve U17 Gelişim Ligleri",
+      "body": "Akhisar Belediyespor–Uşakspor AŞ, U16'da 11.00, U17'de 13.00. 3 Ocak saat 14.30 Soma Zafer Spor–Telsiz Spor, Kadınlar 1. Lig maçı Soma Atatürk'te."
     },
     {
       "source": "ESPN / Reuters",
@@ -145,14 +177,6 @@
       "source": "A Spor / Anadolu Ajansı",
       "url": "https://www.aspor.com.tr/basketbol/2026/12/30/besiktas-fuzulden-son-saniyede-muthis-geri-donus-bayern-munihi-deplasmanda-devirdi",
       "publishedAt": "2026-12-31T00:19:00+03:00"
-    },
-    {
-      "source": "FIDE resmî final raporu",
-      "body": "18 yaşındaki millî büyükusta Ediz Gürel, İstanbul'da dünya yıldırım satranç finalinde Magnus Carlsen'e 2,5–0,5 yenilerek gümüş madalya aldı. Carlsen 10. dünya yıldırım şampiyonluğunu kazandı.",
-      "title": "Ediz Gürel dünya ikincisi oldu",
-      "publishedAt": "2026-12-31T00:05:00+03:00",
-      "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/",
-      "category": "SON DAKİKA • SATRANÇ"
     }
   ]
 }
