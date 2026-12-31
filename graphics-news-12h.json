@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T14:08:01Z",
+  "checkedAt": "2026-12-31T14:33:29Z",
   "headlines": [
     {
       "source": "Karabulutspor / Akhisar Haber / beIN SPORTS",
@@ -11,20 +11,20 @@
       "body": "Denizli Acıpayam’daki trafik kazasında Muhammet Enes Akgün ve Ramazan Akadar hayatlarını kaybetti. Akgün geçen sezon Kayalıoğluspor formasını giymişti. Ailelerine ve spor camiamıza başsağlığı diliyoruz."
     },
     {
-      "source": "ESPN • devre arası",
+      "source": "ESPN • maç içi skor",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231",
-      "publishedAt": "2026-12-31T17:07:00+03:00",
-      "category": "SUUDİ • İLK YARI",
-      "title": "Al Ettifaq 1-0 Al Fayha (devre arası)",
-      "body": "17.07 TSİ kontrolünde ilk yarı sona ermişti. Jordan Larsson 3. dakikada Al Ettifaq'ı öne geçirdi. Bu skor maç sonucu değildir."
+      "publishedAt": "2026-12-31T17:32:00+03:00",
+      "category": "SUUDİ • MAÇ İÇİ",
+      "title": "Al Ettifaq 2-0 Al Fayha (63. dakika)",
+      "body": "17.32 TSİ'de Suudi Ligi maçı devam ediyordu. Jordan Larsson 3., Moussa Dembélé 56. dakikada gol attı. Maç sonucu değil."
     },
     {
-      "source": "FIS • resmî eleme raporu",
-      "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/a0412854-ff7d-499e-ab1b-23bd13c4f905.pdf",
-      "publishedAt": "2026-12-31T15:45:00+03:00",
+      "source": "FIS • 1. tur raporu",
+      "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/12055681-fcc7-45a7-8af5-debaac4dca30.pdf",
+      "publishedAt": "2026-12-31T17:04:00+03:00",
       "category": "KAYAKLA ATLAMA",
-      "title": "Nika Prevc, Garmisch elemelerinde lider",
-      "body": "Kadınlar büyük tepe elemesinde Sloven sporcu 131,5 metrelik atlayışıyla 129,6 puan aldı. Abigail Strate 127,7; Zeng Ping 127,6 puanla takip etti."
+      "title": "Garmisch: Nika Prevc ilk turu lider bitirdi",
+      "body": "Kadınlar büyük tepe ana yarışının ilk turunda Prevc 140,5; Anna Odine Strøm 136,2; Joséphine Pagnier 136,0 puan aldı. Final ayrı tur."
     },
     {
       "source": "AA / İstanbul Başakşehir",
