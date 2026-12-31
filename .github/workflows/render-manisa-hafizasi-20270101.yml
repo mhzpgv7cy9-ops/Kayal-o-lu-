@@ -19,7 +19,7 @@ jobs:
           ref: staging/manisa-hafizasi-20270101
           fetch-depth: 1
           sparse-checkout: staging/manisa-hafizasi-20270101
-      - name: Render and check genuine heritage photography with original narration
+      - name: Render remaining episodes with explicit archival photographer credits
         shell: bash
         run: |
           set -euo pipefail
