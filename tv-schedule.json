@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2026-12-31T17:44:37.485Z",
+  "updatedAt": "2026-12-31T19:15:34.882Z",
   "days": [
     {
       "date": "2026-12-30",
@@ -238,6 +238,17 @@
             "8a1cf20ef847a3171bbbc3c4cac15117980ed15f51892827cfba2d5bfe178a9b",
             "06cce51bbb28ad7499519c956dee51fbe899be7e7b9cf0148c76903f8dd8d0c2",
             "242597413ae0d12fe5849a6e408bc989ccbf381650246ef8b3870032f5061513"
+          ]
+        },
+        "variety": {
+          "programId": "2027-01-01-variety",
+          "items": [
+            "d4ba26afe0192ab0041257f0dc596551ff9f28e0041b88b9c766596c1732fba3",
+            "58c7309359080e76748ef84c180ad647a60364e2175f27bf015c814a0eaefcba",
+            "be06e10384db46d2c77749fbd4941ec059b495ad3a2a86c550b595b4f80b76ee",
+            "1ee7a2d59069d4aea3631faed2dc69f639a0cde4c9f1fe9c184eec7edd090cb4",
+            "3255757a72f2a27f1402f057508933d68a06f0945188b8e13d95b664814a3017",
+            "afc4dc76b45df7181cb752a3bbfe60521853732edee80fcaf056029675915661"
           ]
         }
       }
