@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T17:33:21.573Z",
+  "updatedAt": "2026-12-31T17:35:23.626Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2891,6 +2891,66 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "600s actual National Park Service public-domain B-roll; original Turkish narration, no source audio/music; separate credit end card, verified raw bytes SHA + full decode.",
       "publishedAt": "2026-12-31T17:33:21.573Z"
+    },
+    {
+      "id": "2656baf61f5af594a8ccfc47c4fda7506e966b6f5bf0585d04e9ea1594f9fc1a",
+      "sha256": "2656baf61f5af594a8ccfc47c4fda7506e966b6f5bf0585d04e9ea1594f9fc1a",
+      "title": "Yılbaşı Özel · 2027 Coşkulu Geri Sayım (ARA)",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 17,
+      "bytes": 2647547,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/66d350ff3b21b07d4d4443d661d0f506c6d69a51/staging/newyear-countdown-crowd-2027/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/66d350ff3b21b07d4d4443d661d0f506c6d69a51/staging/newyear-countdown-crowd-2027/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Final coşkulu crowd revision; four native Turkish voices 10→1, clear greeting, original cheering and applause; exact17s H264 no B/AAC, full raw SHA/decode passed. Manual only; not in regular schedule.",
+      "publishedAt": "2026-12-31T17:35:23.626Z"
+    },
+    {
+      "id": "7160b65edec3b081240b0187245f891273f3b28a5e3bce8ae95f54ea8b92e739",
+      "sha256": "7160b65edec3b081240b0187245f891273f3b28a5e3bce8ae95f54ea8b92e739",
+      "title": "Taktik Tahtası 5/6 · Ceza alanında topsuz koşular",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 598,
+      "bytes": 20780119,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7df1764f21f1fda71b5d43894e0e28a8122eff87/staging/taktik-derinlik-20270101/part-5/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7df1764f21f1fda71b5d43894e0e28a8122eff87/staging/taktik-derinlik-20270101/part-5/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "597.500s original narrated tactical animation and actual CC0 training photo; independent remote SHA/full A/V decode passed; no music.",
+      "publishedAt": "2026-12-31T17:35:23.626Z"
+    },
+    {
+      "id": "abc08aa91abd5a110179eb18e225d8aaec1291eb49f28f6a16fe90486545f274",
+      "sha256": "abc08aa91abd5a110179eb18e225d8aaec1291eb49f28f6a16fe90486545f274",
+      "title": "Taktik Tahtası 6/6 · Şut seçimi ve ikinci top",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 598,
+      "bytes": 19387712,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ad20207ed90512d0c9d69c10a539f95ed9d1f6a0/staging/taktik-derinlik-20270101/part-6/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ad20207ed90512d0c9d69c10a539f95ed9d1f6a0/staging/taktik-derinlik-20270101/part-6/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "597.500s original narrated tactical animation and actual CC0 training photo; independent remote SHA/full A/V decode passed; no music.",
+      "publishedAt": "2026-12-31T17:35:23.626Z"
+    },
+    {
+      "id": "08a5827b38f746f62508368a80f028b2de2fdab0074827365982138ba5a7f5e8",
+      "sha256": "08a5827b38f746f62508368a80f028b2de2fdab0074827365982138ba5a7f5e8",
+      "title": "Doğada Spor 3/6 · Nehirde Yolculuk ve Ekip Ritmi",
+      "type": "documentary",
+      "date": "2027-01-01",
+      "durationSeconds": 600,
+      "bytes": 55712804,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ed26ca25c8f794d3f0cafa3a87d2f4b44814c1b1/staging/outdoor-sports-20270101-p3/dogada-spor-p3.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ed26ca25c8f794d3f0cafa3a87d2f4b44814c1b1/staging/outdoor-sports-20270101-p3/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "600s verified authentic NPS public-domain B-roll and original narration; old source audio removed, separate credits; full raw SHA and A/V decode.",
+      "publishedAt": "2026-12-31T17:35:23.626Z"
     }
   ],
   "retiredIds": [
@@ -2936,7 +2996,8 @@
     "d5b1e43e13a30f3db5c7cfb49ee8c0a4327ce6f58dcef3dccd20120c0e52b256",
     "201643a198b1d0c5807dbe055fd6efed58641d69d956be8df99b36614c32948e",
     "de0e2cf84bdfe1bcecbb849bbbadb0095cc476f3e2db0a3ab89aa186ed20fa8d",
-    "7fdb4b7767defd28e8192fa05f0b40df00f0548a19c3b278acb7225399adc3eb"
+    "7fdb4b7767defd28e8192fa05f0b40df00f0548a19c3b278acb7225399adc3eb",
+    "b81f3b95f11a6b70d3fc4311f0e21819708fba46002abd9340caade8a8e35c9b"
   ],
   "hiddenArchiveIds": [
     "608429586d95a4244f9d0eb2b10a9b1ebffbfdf460ea5083af411155f46e3635",
@@ -2961,6 +3022,7 @@
     "959453d6152123acb4566e373ad1a15d4b3d5ce214186cca5c965428973c85a5",
     "d8eec577fabf133d61e6802b1de5adc6e60f5f007af3dc8aa115b5de5c3c3625",
     "25b6af272d4af2766a77aee277f070bef9d4dfab904d944deca2fe76a7a46b09",
-    "aa5bac28c4147d2b1d86105e3de16f19ea8569802b793a1b9500dc2cd393f774"
+    "aa5bac28c4147d2b1d86105e3de16f19ea8569802b793a1b9500dc2cd393f774",
+    "b81f3b95f11a6b70d3fc4311f0e21819708fba46002abd9340caade8a8e35c9b"
   ]
 }
