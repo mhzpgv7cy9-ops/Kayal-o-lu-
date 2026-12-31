@@ -1,7 +1,39 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T03:01:55Z",
+  "checkedAt": "2026-12-31T08:11:22Z",
   "headlines": [
+    {
+      "source": "AFAD",
+      "url": "https://deprem.afad.gov.tr/event-detail/604602",
+      "publishedAt": "2026-12-31T08:20:15+03:00",
+      "category": "MANİSA • AKHİSAR",
+      "title": "Akhisar’da 3,6 büyüklüğünde deprem",
+      "body": "AFAD, 31 Aralık saat 08.20’de Akhisar merkezli 3,6 (ML) büyüklüğünde, 7 km derinlikte sarsıntı kaydetti."
+    },
+    {
+      "source": "NBA / ESPN",
+      "url": "https://www.nba.com/game/hou-vs-gsw-0022600476?watch=",
+      "publishedAt": "2026-12-31T08:11:22Z",
+      "category": "NBA • MAÇ SONU",
+      "title": "Golden State 106-105 Houston",
+      "body": "Alperen Şengün 17 sayı, 10 ribaund ve 9 asistle triple-double’a yaklaştı. Warriors, Houston karşısında 1 sayı farkla kazandı."
+    },
+    {
+      "source": "ESPN sonuç ekranı",
+      "url": "https://www.espn.com/nba/scoreboard/_/date/20261230",
+      "publishedAt": "2026-12-31T08:11:22Z",
+      "category": "NBA • MAÇ SONU",
+      "title": "Boston ve Toronto galip",
+      "body": "Boston Celtics, Chicago Bulls’u 115-100; Toronto Raptors, Washington Wizards’ı 113-100 yendi. Toronto’da RJ Barrett 35 sayı kaydetti."
+    },
+    {
+      "source": "ESPN sonuç ekranı",
+      "url": "https://www.espn.com/nba/scoreboard/_/date/20261230",
+      "publishedAt": "2026-12-31T08:11:22Z",
+      "category": "NBA • MAÇ SONU",
+      "title": "Phoenix ve New York galip",
+      "body": "Phoenix Suns 123-117 Philadelphia 76ers; New York Knicks 115-111 Utah Jazz. 31 Aralık sabahı kesinleşen NBA maç sonuçları."
+    },
     {
       "source": "ESPN / Reuters",
       "url": "https://www.reuters.com/sports/basketball/jalen-duren-pistons-hand-pelicans-9th-straight-loss--flm-2026-12-31/",
@@ -121,62 +153,6 @@
       "publishedAt": "2026-12-31T00:05:00+03:00",
       "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/",
       "category": "SON DAKİKA • SATRANÇ"
-    },
-    {
-      "title": "TOFAŞ 105-66 Slask Wroclaw",
-      "body": "Bursa ekibi EuroCup C Grubu'nda 12. haftayı 39 sayı farkla kazandı. 9. galibiyetini aldı; Gabe Brown 17 sayıyla oynadı.",
-      "category": "BASKETBOL • EUROCUP",
-      "source": "TOFAŞ Spor Kulübü",
-      "url": "https://tofasspor.com/haber-3759-eurocup_12_hafta_tofas_bursa_105_66_slask_wroclaw",
-      "publishedAt": "2026-12-30T23:04:00+03:00"
-    },
-    {
-      "title": "Anadolu Efes 101-75 Barcelona",
-      "body": "Efes EuroLeague 20. haftasında ilk yarıyı 58-33 önde kapattı ve 26 sayı farkla kazandı. Barcelona'ya karşı ikili averajı da elde etti.",
-      "category": "BASKETBOL • EUROLEAGUE",
-      "source": "Anadolu Efes Spor Kulübü",
-      "url": "https://anadoluefessk.org/tr/news/nIbjfst8D5wfW3AVfEGxEw%3D%3D",
-      "publishedAt": "2026-12-30T22:35:00+03:00"
-    },
-    {
-      "publishedAt": "2026-12-30T20:30:43+03:00",
-      "url": "https://s2.chess-results.com/tnr1576577.aspx?SNode=S0&art=2&lan=1",
-      "title": "Zhu Jiner dünya yıldırım satranç şampiyonu",
-      "category": "SATRANÇ KADINLAR",
-      "source": "FIDE resmî sonuçları",
-      "body": "Çinli büyükusta Zhu Jiner, İstanbul’daki kadınlar finalinde Bodhana Sivanandan karşısında 4 oyun üzerinden 3–1 kazandı. İlk ve üçüncü oyunlar berabere, ikinci ve dördüncü oyunlar Zhu’nun galibiyetiyle tamamlandı."
-    },
-    {
-      "source": "Anadolu Ajansı / Ajansspor",
-      "category": "SÜPER LİG",
-      "title": "Gençlerbirliği Morten Bjørlo'yu kadrosuna kattı",
-      "body": "Başkent ekibi, 31 yaşındaki Norveçli orta saha oyuncusuyla 1 yılı opsiyonlu 2,5 yıllık sözleşme imzaladı. Bjørlo, Tromsø'de sezonun ilk yarısında 14 maçta 3 gol kaydetti.",
-      "publishedAt": "2026-12-30T20:10:00+03:00",
-      "url": "https://www.aa.com.tr/tr/spor/genclerbirliginden-orta-sahaya-transfer/4176134"
-    },
-    {
-      "publishedAt": "2026-12-30T20:03:56+03:00",
-      "url": "https://kktc.app/basketbol/mac/botas-k-emlak-konut-k-521867",
-      "title": "Emlak Konut, BOTAŞ deplasmanından galibiyetle döndü",
-      "category": "KADIN BASKETBOL",
-      "source": "KKTC App / Shensuan Sports canlı skor",
-      "body": "Halkbank Kadınlar Basketbol Süper Ligi'nin 13. haftasında Emlak Konut, BOTAŞ'ı 74-62 yendi. Ankara'daki karşılaşmanın devresini 37-31 önde bitiren konuk ekip, son periyodu 22-13 kazanarak farkı açtı."
-    },
-    {
-      "body": "İskoç dartçı Gary Anderson, Londra'da Kuzey İrlandalı Daryl Gurney'i 4-0 mağlup etti. Üç ok ortalaması 100,82 olan eski iki dünya şampiyonu, son sekiz sporcu arasına adını yazdırdı.",
-      "source": "Flashscore canlı haber / Calendarts",
-      "category": "DÜNYA DART",
-      "url": "https://www.flashscoreusa.com/news/pdc-world-darts-championship-day-seventeen-live-updates-december-30/pOYZmiEj/",
-      "publishedAt": "2026-12-30T19:32:00+03:00",
-      "title": "Gary Anderson, set vermeden dünya şampiyonasında çeyrek finalde"
-    },
-    {
-      "source": "DPA / Flashscore canlı haber",
-      "title": "Andrew Gilding, dünya şampiyonasında çeyrek finale çıktı",
-      "category": "DÜNYA DART",
-      "body": "Londra'da İngiliz dartçı Andrew Gilding, Alman Martin Schindler'i 4-3 mağlup etti. Kariyerinde ilk kez Dünya Şampiyonası çeyrek finaline yükselen Gilding, son seti üç oyunda kazandı.",
-      "url": "https://www.welt.de/article6b352e6a05caf6f0d9126340",
-      "publishedAt": "2026-12-30T19:16:42+03:00"
     }
   ]
 }

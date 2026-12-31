@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2026-12-31T03:02:34Z",
+  "updatedAt": "2026-12-31T08:11:22Z",
   "days": [
     {
       "date": "2026-12-30",
@@ -54,16 +54,15 @@
           "programId": "2026-12-31-sportsdoc",
           "items": [
             "f2125d69efeb880264edb6a87b32239eab3a9260f500c6dd2c27768d5e3c7a0d",
-            "b6cdf2dc90612264f3da93e8ab9fbe1e78cbf2f0cb841a9c85edf1bdc785cabf",
             "2ce05738d972ff3403ff59409b733de5e8f5daf1b17a814758803c76ce21c4d2",
             "099db36df84d42306adb0857b2d447b5d41bd55e1b9fb40a37d6dd0ff70a0d8f",
             "6f20f5ca503f25c50268f5589e857b813ddea23c40d38624111112493ff66b17",
             "10f6238533aefa9737fb3d14e0323b40a55e6fb24a6c24a94b52a2d3367dd433",
             "016ded2be6c0b135aba4daff37a454fe2522a1f96a88a4e27a56637bdb86ab4d",
-            "959453d6152123acb4566e373ad1a15d4b3d5ce214186cca5c965428973c85a5",
-            "d8eec577fabf133d61e6802b1de5adc6e60f5f007af3dc8aa115b5de5c3c3625",
-            "25b6af272d4af2766a77aee277f070bef9d4dfab904d944deca2fe76a7a46b09",
-            "aa5bac28c4147d2b1d86105e3de16f19ea8569802b793a1b9500dc2cd393f774"
+            "ce5350e826e9b2cb8a42a8b3437c96414ee4f45c50724b321c9f12fa1ea49cdc",
+            "59d428a7f32c6d1c921e924b48589c1df22c0723fb196608ee5f7d85a07e4d7a",
+            "9e3e6ac550e49769b82710943518497d3cbc6bbb5bbe34a22e8b1c20eb439016",
+            "fbb3bce633076677d744a555bc44b409d9839f6f63211e590ae34616477ac4a3"
           ]
         },
         "panorama": {
@@ -102,7 +101,11 @@
         },
         "variety": {
           "programId": "2026-12-31-variety",
-          "items": []
+          "items": [
+            "b6cdf2dc90612264f3da93e8ab9fbe1e78cbf2f0cb841a9c85edf1bdc785cabf",
+            "641237b3946a04cca8b55622976b83e605678c2d96313c20eb65f47365464462",
+            "59deefca57af3c589c2e0dfe3f5f2b8598eb8b79f8569e249e469e622134d58f"
+          ]
         },
         "main": {
           "programId": "2026-12-31-main",
