@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2026-12-31T12:09:54Z",
+  "updatedAt": "2026-12-31T12:24:40Z",
   "days": [
     {
       "date": "2026-12-30",
@@ -88,6 +88,7 @@
         "brief": {
           "programId": "2026-12-31-brief",
           "items": [
+            "bdce750872765fa4e514fb1aecbe6c46e57896ef687c975c3ca11eeed5f78f52",
             "05364c27a7f5d9849e0086212bde82e53905507fa03cfe5196c5e56037a08a8a",
             "9a6b79a7f25e2d18d94dc5194bf6703f1e983e6d582f7b6f26e9e7930dcfb3e7",
             "6dfe42d1030052b00d710c047a776371a709f7153209efdac12061ab1893123a"
