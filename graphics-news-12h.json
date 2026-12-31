@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T12:10:53Z",
+  "checkedAt": "2026-12-31T13:07:46Z",
   "headlines": [
     {
       "source": "Karabulutspor / Akhisar Haber / beIN SPORTS",
@@ -9,6 +9,46 @@
       "category": "SON DAKİKA • AKHİSAR",
       "title": "Akhisar futbol camiası yasta",
       "body": "Denizli Acıpayam’daki trafik kazasında Muhammet Enes Akgün ve Ramazan Akadar hayatlarını kaybetti. Akgün geçen sezon Kayalıoğluspor formasını giymişti. Ailelerine ve spor camiamıza başsağlığı diliyoruz."
+    },
+    {
+      "source": "AA / İstanbul Başakşehir",
+      "url": "https://m.aa.com.tr/tr/spor/istanbul-basaksehire-yeni-isim-sponsoru-/4177025",
+      "publishedAt": "2026-12-31T15:20:22+03:00",
+      "category": "TÜRKİYE • FUTBOL",
+      "title": "Başakşehir’in yeni isim sponsoru YKT Filo",
+      "body": "Kulüp, sezon sonuna dek Süper Lig ve Türkiye Kupası'nda YKT Filo Başakşehir adıyla mücadele edeceğini açıkladı."
+    },
+    {
+      "source": "AA / Fenerbahçe",
+      "url": "https://m.aa.com.tr/tr/spor/fenerbahceli-basketbolcu-emma-meesseman-uc-ay-abdde-oynayacak/4177020",
+      "publishedAt": "2026-12-31T15:19:23+03:00",
+      "category": "TÜRKİYE • BASKETBOL",
+      "title": "Emma Meesseman üç ay ABD’de oynayacak",
+      "body": "Fenerbahçe Tarfin'in Belçikalı oyuncusu, sözleşmesindeki Project B kapsamında üç ay ayrılacak; kulüp sezonun son bölümünde İstanbul’a döneceğini açıkladı."
+    },
+    {
+      "source": "AkhisarPress / Fatih Tunç",
+      "url": "https://www.akhisarpress.com/akhisar-seyh-isa-anadolu-lisesi-2026ya-kupayla-veda-etti",
+      "publishedAt": "2026-12-31T14:22:00+03:00",
+      "category": "AKHİSAR • MASA TENİSİ",
+      "title": "Şeyh İsa Anadolu Lisesi Manisa üçüncüsü",
+      "body": "Akhisar temsilcisi, 23 okulun katıldığı il turnuvasında Salihli Bilim Ovası’nı üçüncülük maçında 3–2 mağlup ederek kupa kazandı."
+    },
+    {
+      "source": "AA / TBF",
+      "url": "https://m.aa.com.tr/tr/spor/basketbol-super-liginde-14-haftanin-perdesi-yarin-acilacak/4176678",
+      "publishedAt": "2026-12-31T11:46:43+03:00",
+      "category": "TÜRKİYE • BASKETBOL",
+      "title": "Basketbol Süper Ligi 14. hafta yarın başlıyor",
+      "body": "1 Ocak 19.00 Körfez Basket–Bordo Bandırma. 2 Ocak 15.30 Fenerbahçe–Galatasaray derbisi; 3 Ocak 15.30 Anadolu Efes–Karşıyaka."
+    },
+    {
+      "source": "AA / Kocaelispor",
+      "url": "https://m.aa.com.tr/tr/spor/kocaelispor-muharrem-cinan-ile-yollarini-ayirdi/4176665",
+      "publishedAt": "2026-12-31T11:39:52+03:00",
+      "category": "TÜRKİYE • FUTBOL",
+      "title": "Kocaelispor, Muharrem Cinan ile yollarını ayırdı",
+      "body": "Kulüp, 28 yaşındaki sol bekin sözleşmesinin karşılıklı anlaşmayla feshedildiğini duyurdu."
     },
     {
       "source": "AA / TFF",
@@ -30,7 +70,7 @@
       "source": "A-Leagues • resmî",
       "url": "https://aleagues.com.au/news/super-sub-scores-nye-winner-as-city-title-defence-kicks-into-gear/",
       "publishedAt": "2026-12-31T10:55:22+03:00",
-      "category": "AVUSTRALYA • KADIN FUTBOLU",
+      "category": "AVUSTRALYA • KADIN",
       "title": "Central Coast Mariners 0-1 Melbourne City",
       "body": "Kelli McGroarty 71. dakikada galibiyet golünü attı. City 3. sıraya yükseldi, Mariners 5. sıraya geriledi."
     },

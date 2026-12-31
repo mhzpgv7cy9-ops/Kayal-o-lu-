@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T13:05:24Z",
+  "updatedAt": "2026-12-31T13:07:46Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -2261,6 +2261,51 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "Özgün iki sunuculu futbol eğitimi, gerçek lisanslı fotoğraflar, -16.7 LUFS.",
       "publishedAt": "2026-12-31T13:05:24Z"
+    },
+    {
+      "id": "50b5fac4663a29562ebad0691a8ac959494075b5fe1ba6a3c2e70d200f32e1e4",
+      "sha256": "50b5fac4663a29562ebad0691a8ac959494075b5fe1ba6a3c2e70d200f32e1e4",
+      "title": "Derin Deniz | Mercanlar ve Florida yamacı • 1/4",
+      "type": "documentary",
+      "date": "2026-12-31",
+      "durationSeconds": 480,
+      "bytes": 34615621,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/69290b623de26a83c3633c50bb118b946d482a7f/staging/derin-deniz-20261231-p1/derin-deniz-p1.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/69290b623de26a83c3633c50bb118b946d482a7f/staging/derin-deniz-20261231-p1/rights.json",
+      "license": "Public Domain",
+      "creator": "NOAA Ocean Exploration / Kayalıoğluspor TV",
+      "notes": "Gerçek NOAA ROV görüntüleri, özgün Türkçe seslendirme, kaynak sesi yok; bağımsız tam decode ve SHA doğrulandı.",
+      "publishedAt": "2026-12-31T13:07:46Z"
+    },
+    {
+      "id": "0f34fee1c9cb8caa01d49d899fdad6206decba5dce9a8c553b6bdcc325de7f47",
+      "sha256": "0f34fee1c9cb8caa01d49d899fdad6206decba5dce9a8c553b6bdcc325de7f47",
+      "title": "Derin Deniz | Tepeler ve üç bin metrenin altı • 2/4",
+      "type": "documentary",
+      "date": "2026-12-31",
+      "durationSeconds": 480,
+      "bytes": 35633969,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f04dafce541141aeae29157ee39a833536259669/staging/derin-deniz-20261231-p2/derin-deniz-p2.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f04dafce541141aeae29157ee39a833536259669/staging/derin-deniz-20261231-p2/rights.json",
+      "license": "Public Domain",
+      "creator": "NOAA Ocean Exploration / Kayalıoğluspor TV",
+      "notes": "Gerçek NOAA ROV görüntüleri, özgün Türkçe seslendirme, kaynak sesi yok; bağımsız tam decode ve SHA doğrulandı.",
+      "publishedAt": "2026-12-31T13:07:46Z"
+    },
+    {
+      "id": "8fbe2a367e14ba9b9518aa4abc82a4e39bbbe1992ccdd0e4bf4d81bac5434aeb",
+      "sha256": "8fbe2a367e14ba9b9518aa4abc82a4e39bbbe1992ccdd0e4bf4d81bac5434aeb",
+      "title": "Derin Deniz | Keşif robotu ve okyanus çukuru • 3/4",
+      "type": "documentary",
+      "date": "2026-12-31",
+      "durationSeconds": 480,
+      "bytes": 34335304,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9de0b1c580a47cdb0559cca9dc2ef4c36d2f58d6/staging/derin-deniz-20261231-p3/derin-deniz-p3.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9de0b1c580a47cdb0559cca9dc2ef4c36d2f58d6/staging/derin-deniz-20261231-p3/rights.json",
+      "license": "Public Domain",
+      "creator": "NOAA Ocean Exploration / Kayalıoğluspor TV",
+      "notes": "Gerçek NOAA ROV görüntüleri, özgün Türkçe seslendirme, kaynak sesi yok; bağımsız tam decode ve SHA doğrulandı.",
+      "publishedAt": "2026-12-31T13:07:46Z"
     }
   ],
   "retiredIds": [
