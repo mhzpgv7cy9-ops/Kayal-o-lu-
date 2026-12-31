@@ -1,0 +1,74 @@
+[
+  {
+    "key": "municipality",
+    "sha256": "14cc4723dc31e0e3e261b366566a15f618e7ae5273885e237420275451252415",
+    "file": "manisa-municipality.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Manisabb.jpg/1280px-Manisabb.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Manisabb.jpg",
+    "label": "MANİSA BÜYÜKŞEHİR BELEDİYESİ • 15 KASIM 2024",
+    "credit": "Horrificdetective • CC BY 4.0",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "Belediye binası arşivi.",
+    "changes": "Unmodified photographic content, displayed proportionally within video with visible attribution and distinct archive date; no event recording implied."
+  },
+  {
+    "key": "akhisarnew",
+    "sha256": "522f635eba1cea02ec6621690081402caa2324cc9d293002bf50ae96e4743837",
+    "file": "akhisar-6176.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/4/40/Akhisar_General_view_6176.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Akhisar_General_view_6176.jpg",
+    "label": "AKHİSAR • 20 MART 2007",
+    "credit": "Dosseman • CC BY-SA 4.0",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "İlçe arşivi; bugünkü belediye incelemesinin fotoğrafı değildir.",
+    "changes": "Unmodified photographic content, displayed proportionally within video with visible attribution and distinct archive date; no event recording implied."
+  },
+  {
+    "key": "akhisarcenter",
+    "sha256": "de88f13d518145cc8f27ca6172bda7f958091fd9a0f07294c989c90f21b05fa8",
+    "file": "akhisar-center.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/1/10/Akhisar_merkez_1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Akhisar_merkez_1.jpg",
+    "label": "AKHİSAR İLÇE MERKEZİ • 2007",
+    "credit": "Citrat • CC BY-SA 3.0",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "note": "2007'de yüklenen ilçe arşivi.",
+    "changes": "Unmodified photographic content, displayed proportionally within video with visible attribution and distinct archive date; no event recording implied."
+  },
+  {
+    "key": "manisacity",
+    "sha256": "be4d65b8e0c6d7489c5c8dbebfde640950503aee747d4940415ae526df3c0d0d",
+    "file": "manisa-city.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Manisa_-_cityscape_6128.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Manisa_-_cityscape_6128.jpg",
+    "label": "MANİSA • 20 MART 2007",
+    "credit": "Dosseman • CC BY-SA 4.0",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Kent arşivi; bugünkü denetim görüntüsü değildir.",
+    "changes": "Unmodified photographic content, displayed proportionally within video with visible attribution and distinct archive date; no event recording implied."
+  },
+  {
+    "key": "spilhorse",
+    "sha256": "7609f267e0d5bbb36b70aa76e254ad1795a995579662b01311818891b8a7c6cf",
+    "file": "spil-horse.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Spil_yaban_atlar%C4%B1_longuner_-_panoramio.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Spil_yaban_atlar%C4%B1_longuner_-_panoramio.jpg",
+    "label": "SPİL YABAN ATLARI • 22 NİSAN 2008",
+    "credit": "longuner • CC BY-SA 3.0",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "note": "Spil Dağı arşivi; 31 Aralık sabahındaki görüntü değildir.",
+    "changes": "Unmodified photographic content, displayed proportionally within video with visible attribution and distinct archive date; no event recording implied."
+  },
+  {
+    "key": "spilview",
+    "sha256": "692b120701b73d2a41d6eced36c3c70ee877a89f1dd246c87a702e62b071d8fc",
+    "file": "spil-manisa.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Spil_National_Park_and_Manisa.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Spil_National_Park_and_Manisa.jpg",
+    "label": "SPİL DAĞI'NDAN MANİSA • 24 TEMMUZ 2019",
+    "credit": "Egemenakgul • CC BY-SA 4.0",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Spil Milli Parkı ve Manisa kent görünümü arşivi.",
+    "changes": "Unmodified photographic content, displayed proportionally within video with visible attribution and distinct archive date; no event recording implied."
+  }
+]

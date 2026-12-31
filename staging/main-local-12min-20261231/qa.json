@@ -1,0 +1,17 @@
+{
+  "id": "main-local-12min-20261231",
+  "title": "19.00 Ana Haber | Manisa ve Akhisar, Münevver Şimşek",
+  "durationSeconds": 720.0,
+  "actualDuration": 720.0,
+  "frames": 21600,
+  "bytes": 41832898,
+  "sha256": "a07fabd775c8948e220152f0ef37bb78a27b3d906caf5b7f2a6ae4b62728ba27",
+  "fullDecodePassed": true,
+  "integratedLUFS": -18.7,
+  "truePeakDBTP": -4.0,
+  "sourceSHA256": "7fdb4b7767defd28e8192fa05f0b40df00f0548a19c3b278acb7225399adc3eb",
+  "originalSeconds": 742.8,
+  "pitchPreservingSpeed": 1.0316666666666665,
+  "editorialChanges": "None; entire source uniformly retimed without story cuts; source and rights copied intact",
+  "format": "1280x720 H264 30fps AAC 48k stereo 128k"
+}
