@@ -1,0 +1,74 @@
+{
+  "state": "DRAFT_ONLY",
+  "researchCutoff": "2026-12-31T15:17:00+03:00",
+  "source_map": {
+    "01a-remembrance": {
+      "urls": [
+        "https://www.akhisarhaber.net/denizlide-feci-kaza-iki-akhisarli-genci-hayattan-kopardi/20584",
+        "https://www.ilkhaber-gazetesi.com/polis-asayis/denizli-de-feci-kaza-iki-genc-futbolcu-hayatini-kaybetti-477399",
+        "https://beinsports.com.tr/haber/kayaliogluspor-2-golle-3-puani-aldi"
+      ],
+      "note": "Club spelling from user and historical report. No speculative accident detail or funeral details."
+    },
+    "02-hospital": {
+      "urls": [
+        "https://www.akhisarpress.com/akhisar-devlet-hastanesinde-16-milyonu-askin-basvuru-iste-2026-karnesi"
+      ],
+      "note": "12:58 direct hospital report relayed; totals 1,219,078+395,048=1,614,126 encounter counts. Recheck website/hospital official post."
+    },
+    "03-soma": {
+      "urls": [
+        "https://yerel-haberler.haberturk.com/manisa-haberleri/soma-termik-santrali-iscilerinin-maaslari-yatti-isbasi-tarihi-belli-oldu-119567390",
+        "https://www.mersinhaber.com/haber-soma-termik-santrali-iscilerinin-maaslari-yatti-isbasi-tarihi-belli-oldu-manisa/882716"
+      ],
+      "note": "31 Dec direct union statements. Payment is reported by union. Future process not actual; no claim tazminat paid."
+    },
+    "04-dutlulu": {
+      "urls": [
+        "https://www.manisa.bel.tr/Haberler/46551_baskan-dutlulu-2027-manisa-icin-proje-yili-olacak.aspx",
+        "https://www.manisa.bel.tr/t7_buyuksehir-belediye-meclisi.aspx?sayfa=haber&sid=46461",
+        "https://www.nhaberizmir.com/besim-dutlulu-2027-yili-manisada-proje-ve-yatirim-yili-olacak"
+      ],
+      "note": "31 Dec official 12:08; 24 Nov budget context. Use official Hüseyin Eryüksel spelling; plans, not completion."
+    },
+    "05-akhisar-park": {
+      "urls": [
+        "https://www.akhisarpress.com/akhisarda-taziye-evi-genisletiliyor-nene-hatun-parki-yenilendi"
+      ],
+      "note": "31 Dec 09:49 reports municipal release; distinguish completed park from ongoing taziye house."
+    },
+    "06-denetim": {
+      "urls": [
+        "https://tvkayseri.com.tr/haber/63892/sehzadeler-de-yilbasi-oncesi-zabita-ekipleri-sahaya-indi",
+        "https://kent44.tr/haber/sehzadeler-de-yilbasi-oncesi-zabita-ekipleri-sahaya-indi-ef6b08de9a"
+      ],
+      "note": "31 Dec 12:51 source IHA; actual inspection, no violation or fine figures."
+    },
+    "07-access": {
+      "urls": [
+        "https://www.manisa.bel.tr/Haberler/46550_manisa-buyuksehirden-engelli-bireylere-kapidan-kap.aspx",
+        "https://yerel-haberler.haberturk.com/manisa-haberleri/manisada-engelli-bireylere-ucretsiz-kapidan-kapiya-ulasim-destegi-119567422"
+      ],
+      "note": "Official 30 Dec 16:28, republished 31 Dec 11:11. Do not imply service newly launched today or coverage everywhere."
+    },
+    "08-nature": {
+      "urls": [
+        "https://yerel-haberler.haberturk.com/manisa-haberleri/manisada-sis-perdesinin-ardindan-yilki-atlari-cikti-manisa-kent-merkezinde-sisler-icinde-119567515"
+      ],
+      "note": "31 Dec 11:48; rights-cleared actual Spil archive never today's photo."
+    },
+    "07a-education": {
+      "urls": [
+        "https://www.akhisarpress.com/akhisar-ilce-milli-egitim-muduru-karasu-manisada-egitim-zirvesine-katildi"
+      ],
+      "note": "Akhisar Press 31 Dec 11:21; direct meeting report, exact meeting date not asserted. Confirm official education release if accessible."
+    }
+  },
+  "refresh": [
+    "https://www.akhisarpress.com/sondakika-haberleri",
+    "https://yerel-haberler.haberturk.com/Manisa-haberleri",
+    "https://www.manisa.bel.tr/Haberler.aspx",
+    "https://www.sehzadeler.bel.tr/tr/Haberler/Index",
+    "https://www.akhisarhaber.net/"
+  ]
+}

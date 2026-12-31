@@ -1,0 +1,1 @@
+Intentionally DRAFT ONLY. Refresh at 17:30–18:00 TSİ; do not activate workflow until final researched feed, source and rights ledger. Isolated staging; never touch active catalogue or live.
