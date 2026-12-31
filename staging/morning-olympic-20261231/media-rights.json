@@ -1,0 +1,258 @@
+{
+  "winter": {
+    "path": "media/winter.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: TMOK",
+    "sources": [
+      "https://api.olimpiyat.org.tr/upload/1774337281_milano_cortina_2026_toplu_yarsma_sonuclar.pdf"
+    ]
+  },
+  "shorttrack": {
+    "path": "media/shorttrack.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: TMOK",
+    "sources": [
+      "https://api.olimpiyat.org.tr/upload/1774337281_milano_cortina_2026_toplu_yarsma_sonuclar.pdf"
+    ]
+  },
+  "jump": {
+    "path": "media/jump.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: TMOK",
+    "sources": [
+      "https://api.olimpiyat.org.tr/upload/1774337281_milano_cortina_2026_toplu_yarsma_sonuclar.pdf"
+    ]
+  },
+  "alpine": {
+    "path": "media/alpine.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: TMOK",
+    "sources": [
+      "https://api.olimpiyat.org.tr/upload/1774337281_milano_cortina_2026_toplu_yarsma_sonuclar.pdf"
+    ]
+  },
+  "ski": {
+    "path": "media/ski.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: TMOK",
+    "sources": [
+      "https://api.olimpiyat.org.tr/upload/1774337281_milano_cortina_2026_toplu_yarsma_sonuclar.pdf"
+    ]
+  },
+  "parawinter": {
+    "path": "media/parawinter.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: Uluslararası Paralimpik Komite",
+    "sources": [
+      "https://www.paralympic.org/milano-cortina-2026-paralympic-winter-games/results/participants"
+    ]
+  },
+  "parapool": {
+    "path": "media/parapool.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: World Para Swimming",
+    "sources": [
+      "https://www.paralympic.org/news/swimming-kocaeli-2026-european-championships-day-six-review",
+      "https://www.tmpk.org.tr/kocaeli-2026/kocaeli-2026da-tarihi-final-turkiye-avrupa-altincisi/"
+    ]
+  },
+  "defne": {
+    "path": "media/defne.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: World Para Swimming",
+    "sources": [
+      "https://www.paralympic.org/news/swimming-kocaeli-2026-european-championships-day-six-review",
+      "https://www.tmpk.org.tr/kocaeli-2026/kocaeli-2026da-tarihi-final-turkiye-avrupa-altincisi/"
+    ]
+  },
+  "yaraman": {
+    "path": "media/yaraman.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: World Para Swimming",
+    "sources": [
+      "https://www.paralympic.org/news/swimming-kocaeli-2026-european-championships-day-six-review",
+      "https://www.tmpk.org.tr/kocaeli-2026/kocaeli-2026da-tarihi-final-turkiye-avrupa-altincisi/"
+    ]
+  },
+  "sevilay": {
+    "path": "media/sevilay.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: World Para Swimming",
+    "sources": [
+      "https://www.paralympic.org/news/swimming-kocaeli-2026-european-championships-day-two-review",
+      "https://www.paralympic.org/news/swimming-kocaeli-2026-european-championships-day-three-gold-barlaam-kratochvil"
+    ]
+  },
+  "pararchery": {
+    "path": "media/pararchery.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: World Archery",
+    "sources": [
+      "https://www.worldarchery.sport/news/202411/isabel-fernandez-jimenez-wins-maiden-major-w1-2026-european-championships"
+    ]
+  },
+  "paradoubles": {
+    "path": "media/paradoubles.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: World Archery • IANSEO",
+    "sources": [
+      "https://extranet.worldarchery.sport/documents/index.php/?doc=7702"
+    ]
+  },
+  "paratable": {
+    "path": "media/paratable.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: ITTF",
+    "sources": [
+      "https://www.ittf.com/2026/11/19/shocks-comebacks-and-first-time-champions-as-history-making-ittf-world-para-championships-2026-close-in-pattaya/"
+    ]
+  },
+  "tableduo": {
+    "path": "media/tableduo.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: ITTF",
+    "sources": [
+      "https://www.ittf.com/2026/11/15/home-hero-rungroj-thainiyom-wins-two-world-titles-as-doubles-champions-crowned-in-pattaya/"
+    ]
+  },
+  "power": {
+    "path": "media/power.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: World Para Powerlifting",
+    "sources": [
+      "https://www.paralympic.org/news/records-tumble-europe-s-strongest-shine-tbilisi"
+    ]
+  },
+  "sakci": {
+    "path": "media/sakci.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: World Aquatics",
+    "sources": [
+      "https://www.worldaquatics.com/news/4621804/32-world-records-in-six-days-what-we-learnt-in-beijing",
+      "https://www.worldaquatics.com/videos/4619878/a-last-night-to-remember-about-last-night-world-aquatics-swimming-championships-25m"
+    ]
+  },
+  "swimdiff": {
+    "path": "media/swimdiff.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: World Aquatics",
+    "sources": [
+      "https://www.worldaquatics.com/news/4621804/32-world-records-in-six-days-what-we-learnt-in-beijing"
+    ]
+  },
+  "gazoz": {
+    "path": "media/gazoz.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: World Archery",
+    "sources": [
+      "https://www.worldarchery.sport/news/202539/gazoz-beats-nespoli-again-win-madrid-2026-world-cup-gold"
+    ]
+  },
+  "madrid": {
+    "path": "media/madrid.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: World Archery",
+    "sources": [
+      "https://www.worldarchery.sport/news/202539/gazoz-beats-nespoli-again-win-madrid-2026-world-cup-gold"
+    ]
+  },
+  "saltillo": {
+    "path": "media/saltillo.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: World Archery",
+    "sources": [
+      "https://www.worldarchery.sport/news/202618/dhiraj-bommadevara-fights-back-become-indias-second-world-cup-champion"
+    ]
+  },
+  "weight": {
+    "path": "media/weight.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: IWF",
+    "sources": [
+      "https://iwf.sport/2026/10/28/ningbo-day-2-prk-celebrates-as-usa-is-denied-first-mens-world-champion-since-1969-in-dramatic-finale/"
+    ]
+  },
+  "weightdiff": {
+    "path": "media/weightdiff.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: IWF",
+    "sources": [
+      "https://iwf.sport/2026/10/28/ningbo-day-2-prk-celebrates-as-usa-is-denied-first-mens-world-champion-since-1969-in-dramatic-finale/"
+    ]
+  },
+  "judo": {
+    "path": "media/judo.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: IJF",
+    "sources": [
+      "https://ijf.org/news/78-kg-gulenay-surprised-the-whole-field",
+      "https://ijf.org/news/100-kg-tataroglu-claims-heavyweight-gold-and-rafikov-delights-the-home-crowd"
+    ]
+  },
+  "taranto": {
+    "path": "media/taranto.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: TMOK",
+    "sources": [
+      "https://olimpiyat.org.tr/Haber-Detay/taranto-2026-akdeniz-oyunlari-kapanis-toreni-ile-sona-erdi-team-turkiye-oyunlari-41i-altin-111-madalya-ile-tamamladi/12081"
+    ]
+  },
+  "badminton": {
+    "path": "media/badminton.png",
+    "label": "2026 YIL SONU SONUÇLARI",
+    "author": "Kayalıoğluspor TV",
+    "license": "Özgün grafik",
+    "note": "Veri: TMOK",
+    "sources": [
+      "https://olimpiyat.org.tr/Haber-Detay/taranto-2026-akdeniz-oyunlari-kapanis-toreni-ile-sona-erdi-team-turkiye-oyunlari-41i-altin-111-madalya-ile-tamamladi/12081"
+    ]
+  }
+}

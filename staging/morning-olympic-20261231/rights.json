@@ -1,0 +1,364 @@
+{
+  "programme": "Günaydın Özmacırlar | 2026 Olimpik ve Paralimpik Spor Dosyası",
+  "format": "32 original alternating fictional presenter dialogue turns; retrospective, not live feed/news. Original data graphics based on independently checked official result records. No event photography, video or protected broadcast feed used. Existing studio rig and club TV logo are user-approved; existing EMA synthetic speech/lipsync workflow. No music or opening ident added to this separate module.",
+  "sourceCutoff": "2026-12-31 04:50 TSİ",
+  "edition": "year-end review of selected results; not exhaustive national medal census.",
+  "facts": {
+    "winter": "https://api.olimpiyat.org.tr/upload/1774337281_milano_cortina_2026_toplu_yarsma_sonuclar.pdf",
+    "parawinter": "https://www.paralympic.org/milano-cortina-2026-paralympic-winter-games/results/participants",
+    "parapool": "https://www.paralympic.org/news/swimming-kocaeli-2026-european-championships-day-six-review",
+    "sevilay1": "https://www.paralympic.org/news/swimming-kocaeli-2026-european-championships-day-two-review",
+    "sevilay2": "https://www.paralympic.org/news/swimming-kocaeli-2026-european-championships-day-three-gold-barlaam-kratochvil",
+    "pararchery": "https://www.worldarchery.sport/news/202411/isabel-fernandez-jimenez-wins-maiden-major-w1-2026-european-championships",
+    "paradoubles": "https://extranet.worldarchery.sport/documents/index.php/?doc=7702",
+    "paratable": "https://www.ittf.com/2026/11/19/shocks-comebacks-and-first-time-champions-as-history-making-ittf-world-para-championships-2026-close-in-pattaya/",
+    "tableduo": "https://www.ittf.com/2026/11/15/home-hero-rungroj-thainiyom-wins-two-world-titles-as-doubles-champions-crowned-in-pattaya/",
+    "power": "https://www.paralympic.org/news/records-tumble-europe-s-strongest-shine-tbilisi",
+    "sakci": "https://www.worldaquatics.com/news/4621804/32-world-records-in-six-days-what-we-learnt-in-beijing",
+    "sakciFirst": "https://www.worldaquatics.com/videos/4619878/a-last-night-to-remember-about-last-night-world-aquatics-swimming-championships-25m",
+    "gazoz": "https://www.worldarchery.sport/news/202539/gazoz-beats-nespoli-again-win-madrid-2026-world-cup-gold",
+    "saltillo": "https://www.worldarchery.sport/news/202618/dhiraj-bommadevara-fights-back-become-indias-second-world-cup-champion",
+    "weight": "https://iwf.sport/2026/10/28/ningbo-day-2-prk-celebrates-as-usa-is-denied-first-mens-world-champion-since-1969-in-dramatic-finale/",
+    "judo1": "https://ijf.org/news/78-kg-gulenay-surprised-the-whole-field",
+    "judo2": "https://ijf.org/news/100-kg-tataroglu-claims-heavyweight-gold-and-rafikov-delights-the-home-crowd",
+    "taranto": "https://olimpiyat.org.tr/Haber-Detay/taranto-2026-akdeniz-oyunlari-kapanis-toreni-ile-sona-erdi-team-turkiye-oyunlari-41i-altin-111-madalya-ile-tamamladi/12081",
+    "summit": "https://olimpiyat.org.tr/Haber-Detay/team-turkiye-olimpik-sporcular-zirvesi-gloria-sports-arenada-tamamlandi/12127",
+    "tmpkKocaeli": "https://www.tmpk.org.tr/kocaeli-2026/kocaeli-2026da-tarihi-final-turkiye-avrupa-altincisi/"
+  },
+  "graphics": {
+    "winter": {
+      "title": "Kış Olimpiyat Oyunları",
+      "subtitle": "6–22 Şubat 2026 | Milano Cortina",
+      "rows": [
+        "8 SPORCU",
+        "4 DİSİPLİN",
+        "Alp disiplini • Kayakla atlama",
+        "Kayaklı koşu • Kısa kulvar"
+      ],
+      "attribution": "TMOK",
+      "sources": [
+        "https://api.olimpiyat.org.tr/upload/1774337281_milano_cortina_2026_toplu_yarsma_sonuclar.pdf"
+      ]
+    },
+    "shorttrack": {
+      "title": "Denis Örs",
+      "subtitle": "Kısa kulvar • Erkekler 500 m",
+      "rows": [
+        "Eleme: 44,651 sn",
+        "Çeyrek final: 41,532 sn",
+        "Genel sıralama: 18."
+      ],
+      "attribution": "TMOK",
+      "sources": [
+        "https://api.olimpiyat.org.tr/upload/1774337281_milano_cortina_2026_toplu_yarsma_sonuclar.pdf"
+      ]
+    },
+    "jump": {
+      "title": "Kayakla atlama",
+      "subtitle": "Milano Cortina • Büyük tepe ve takım",
+      "rows": [
+        "Fatih Arda İpcioğlu: 127,5 m | 37.",
+        "Muhammed Ali Bedir: 110 m | 48.",
+        "Süper takım: 202,7 puan | 15."
+      ],
+      "attribution": "TMOK",
+      "sources": [
+        "https://api.olimpiyat.org.tr/upload/1774337281_milano_cortina_2026_toplu_yarsma_sonuclar.pdf"
+      ]
+    },
+    "alpine": {
+      "title": "Alp disiplini",
+      "subtitle": "Thomas Kaan Önol Lang • Büyük slalom",
+      "rows": [
+        "İlk iniş: 1:25,67",
+        "İkinci iniş: 1:18,83",
+        "Toplam: 2:44,50 | 49.",
+        "Ada Hasırcı • Slalom: tamamlayamadı"
+      ],
+      "attribution": "TMOK",
+      "sources": [
+        "https://api.olimpiyat.org.tr/upload/1774337281_milano_cortina_2026_toplu_yarsma_sonuclar.pdf"
+      ]
+    },
+    "ski": {
+      "title": "Kayaklı koşu",
+      "subtitle": "10 km serbest",
+      "rows": [
+        "İrem Dursun: 31:26,8 | 103.",
+        "Abdullah Yılmaz: 27:08,3 | 100.",
+        "Abdullah Yılmaz klasik sprint: 80."
+      ],
+      "attribution": "TMOK",
+      "sources": [
+        "https://api.olimpiyat.org.tr/upload/1774337281_milano_cortina_2026_toplu_yarsma_sonuclar.pdf"
+      ]
+    },
+    "parawinter": {
+      "title": "Kış Paralimpik Oyunları",
+      "subtitle": "6–15 Mart 2026 | Milano Cortina",
+      "rows": [
+        "55 ULUSAL KOMİTE",
+        "6 SPOR DALI",
+        "79 MADALYA YARIŞMASI",
+        "Türkiye katılımcı listesinde yer almadı"
+      ],
+      "attribution": "Uluslararası Paralimpik Komite",
+      "sources": [
+        "https://www.paralympic.org/milano-cortina-2026-paralympic-winter-games/results/participants"
+      ]
+    },
+    "parapool": {
+      "title": "Kocaeli • Avrupa Para Yüzme",
+      "subtitle": "7–12 Eylül 2026 | Gebze",
+      "rows": [
+        "9 ALTIN",
+        "7 GÜMÜŞ",
+        "Türkiye: genel sıralamada 6."
+      ],
+      "attribution": "World Para Swimming",
+      "sources": [
+        "https://www.paralympic.org/news/swimming-kocaeli-2026-european-championships-day-six-review",
+        "https://www.tmpk.org.tr/kocaeli-2026/kocaeli-2026da-tarihi-final-turkiye-avrupa-altincisi/"
+      ]
+    },
+    "defne": {
+      "title": "Defne Kurt",
+      "subtitle": "Kocaeli 2026 Avrupa Para Yüzme",
+      "rows": [
+        "5 YARIŞ • 5 ALTIN",
+        "100 m serbest S10: 59,37 sn",
+        "12 Eylül 2026"
+      ],
+      "attribution": "World Para Swimming",
+      "sources": [
+        "https://www.paralympic.org/news/swimming-kocaeli-2026-european-championships-day-six-review",
+        "https://www.tmpk.org.tr/kocaeli-2026/kocaeli-2026da-tarihi-final-turkiye-avrupa-altincisi/"
+      ]
+    },
+    "yaraman": {
+      "title": "Turgut Aslan Yaraman",
+      "subtitle": "Kocaeli 2026 Avrupa Para Yüzme",
+      "rows": [
+        "2 ALTIN • 3 GÜMÜŞ",
+        "200 m bireysel karışık SM8",
+        "12 Eylül: ALTIN"
+      ],
+      "attribution": "World Para Swimming",
+      "sources": [
+        "https://www.paralympic.org/news/swimming-kocaeli-2026-european-championships-day-six-review",
+        "https://www.tmpk.org.tr/kocaeli-2026/kocaeli-2026da-tarihi-final-turkiye-avrupa-altincisi/"
+      ]
+    },
+    "sevilay": {
+      "title": "Sevilay Öztürk • Esra Yüce",
+      "subtitle": "Kocaeli 2026",
+      "rows": [
+        "50 m sırtüstü S5: ALTIN / GÜMÜŞ",
+        "Sevilay Öztürk: 44,05 sn",
+        "50 m kelebek S5: ALTIN / GÜMÜŞ"
+      ],
+      "attribution": "World Para Swimming",
+      "sources": [
+        "https://www.paralympic.org/news/swimming-kocaeli-2026-european-championships-day-two-review",
+        "https://www.paralympic.org/news/swimming-kocaeli-2026-european-championships-day-three-gold-barlaam-kratochvil"
+      ]
+    },
+    "pararchery": {
+      "title": "Öznur Cüre Girdi",
+      "subtitle": "Avrupa Para Okçuluk | Roma 2026",
+      "rows": [
+        "KADINLAR MAKARALI YAY",
+        "AVRUPA ŞAMPİYONU",
+        "2024 • 2026"
+      ],
+      "attribution": "World Archery",
+      "sources": [
+        "https://www.worldarchery.sport/news/202411/isabel-fernandez-jimenez-wins-maiden-major-w1-2026-european-championships"
+      ]
+    },
+    "paradoubles": {
+      "title": "Merve Nur Eroğlu • Yağmur Şengül",
+      "subtitle": "Roma 2026 Avrupa Para Okçuluk",
+      "rows": [
+        "KADINLAR KLASİK YAY ÇİFTLER",
+        "ALTIN MADALYA"
+      ],
+      "attribution": "World Archery • IANSEO",
+      "sources": [
+        "https://extranet.worldarchery.sport/documents/index.php/?doc=7702"
+      ]
+    },
+    "paratable": {
+      "title": "Pattaya 2026 | Dünya Para Masa Tenisi",
+      "subtitle": "13–19 Kasım 2026",
+      "rows": [
+        "Ebru Acer • Kadınlar sınıf 11: ALTIN",
+        "Abdullah Öztürk • Erkekler sınıf 4–5: ALTIN"
+      ],
+      "attribution": "ITTF",
+      "sources": [
+        "https://www.ittf.com/2026/11/19/shocks-comebacks-and-first-time-champions-as-history-making-ittf-world-para-championships-2026-close-in-pattaya/"
+      ]
+    },
+    "tableduo": {
+      "title": "Ebru Acer • Sümeyra Türk",
+      "subtitle": "Pattaya 2026 Dünya Para Masa Tenisi",
+      "rows": [
+        "KADIN ÇİFTLER SINIF 22",
+        "DÜNYA ŞAMPİYONU"
+      ],
+      "attribution": "ITTF",
+      "sources": [
+        "https://www.ittf.com/2026/11/15/home-hero-rungroj-thainiyom-wins-two-world-titles-as-doubles-champions-crowned-in-pattaya/"
+      ]
+    },
+    "power": {
+      "title": "Tiflis 2026 | Avrupa Para Halter",
+      "subtitle": "Mart 2026",
+      "rows": [
+        "6 ALTIN • 10 TOPLAM MADALYA",
+        "Türkiye: 2. sıra",
+        "Nazmiye Muslu • Özlem Becerikli Kurt",
+        "Besra Duman • Sibel Çam: ALTIN"
+      ],
+      "attribution": "World Para Powerlifting",
+      "sources": [
+        "https://www.paralympic.org/news/records-tumble-europe-s-strongest-shine-tbilisi"
+      ]
+    },
+    "sakci": {
+      "title": "Emre Sakçı",
+      "subtitle": "Pekin • Dünya Yüzme (25 m)",
+      "rows": [
+        "6 ARALIK 2026",
+        "50 m kurbağalama: 25,14 sn",
+        "DÜNYA ŞAMPİYONU"
+      ],
+      "attribution": "World Aquatics",
+      "sources": [
+        "https://www.worldaquatics.com/news/4621804/32-world-records-in-six-days-what-we-learnt-in-beijing",
+        "https://www.worldaquatics.com/videos/4619878/a-last-night-to-remember-about-last-night-world-aquatics-swimming-championships-25m"
+      ]
+    },
+    "swimdiff": {
+      "title": "50 m kurbağalama",
+      "subtitle": "Pekin 2026 | Final",
+      "rows": [
+        "25,14 sn • ALTIN",
+        "0,06 sn GALİBİYET FARKI",
+        "Emre Sakçı"
+      ],
+      "attribution": "World Aquatics",
+      "sources": [
+        "https://www.worldaquatics.com/news/4621804/32-world-records-in-six-days-what-we-learnt-in-beijing"
+      ]
+    },
+    "gazoz": {
+      "title": "Mete Gazoz | 2026 Dünya Kupası",
+      "subtitle": "Klasik yay erkekler",
+      "rows": [
+        "Puebla: BRONZ",
+        "Şanghay: GÜMÜŞ",
+        "Madrid: ALTIN"
+      ],
+      "attribution": "World Archery",
+      "sources": [
+        "https://www.worldarchery.sport/news/202539/gazoz-beats-nespoli-again-win-madrid-2026-world-cup-gold"
+      ]
+    },
+    "madrid": {
+      "title": "Madrid | Dünya Kupası etabı",
+      "subtitle": "12 Temmuz 2026",
+      "rows": [
+        "Mete Gazoz  6–0  Mauro Nespoli",
+        "Erkekler: ALTIN",
+        "Elif Berra Gökkır: GÜMÜŞ"
+      ],
+      "attribution": "World Archery",
+      "sources": [
+        "https://www.worldarchery.sport/news/202539/gazoz-beats-nespoli-again-win-madrid-2026-world-cup-gold"
+      ]
+    },
+    "saltillo": {
+      "title": "Saltillo | Dünya Kupası sezon finali",
+      "subtitle": "13 Eylül 2026",
+      "rows": [
+        "Mete Gazoz: 3. • BRONZ",
+        "Berkim Tümer: 8.",
+        "Dhiraj Bommadevara: ŞAMPİYON"
+      ],
+      "attribution": "World Archery",
+      "sources": [
+        "https://www.worldarchery.sport/news/202618/dhiraj-bommadevara-fights-back-become-indias-second-world-cup-champion"
+      ]
+    },
+    "weight": {
+      "title": "Muhammed Furkan Özbek",
+      "subtitle": "Ningbo | Dünya Halter Şampiyonası 65 kg",
+      "rows": [
+        "Koparma: 147 kg",
+        "Silkme: 183 kg",
+        "Toplam: 330 kg | GÜMÜŞ"
+      ],
+      "attribution": "IWF",
+      "sources": [
+        "https://iwf.sport/2026/10/28/ningbo-day-2-prk-celebrates-as-usa-is-denied-first-mens-world-champion-since-1969-in-dramatic-finale/"
+      ]
+    },
+    "weightdiff": {
+      "title": "65 kg | Dünya Halter Sonuçları",
+      "subtitle": "28 Ekim 2026 • Ningbo",
+      "rows": [
+        "Pak Myong Jin: 331 kg • ALTIN",
+        "Muhammed Furkan Özbek: 330 kg • GÜMÜŞ",
+        "Hampton Morris: 328 kg • BRONZ"
+      ],
+      "attribution": "IWF",
+      "sources": [
+        "https://iwf.sport/2026/10/28/ningbo-day-2-prk-celebrates-as-usa-is-denied-first-mens-world-champion-since-1969-in-dramatic-finale/"
+      ]
+    },
+    "judo": {
+      "title": "Taşkent | Gençler Dünya Judo",
+      "subtitle": "Kasım 2026",
+      "rows": [
+        "Tuana Gülenay • -78 kg: ALTIN",
+        "İbrahim Tataroğlu • +100 kg: ALTIN",
+        "İKİ DÜNYA GENÇLER ŞAMPİYONLUĞU"
+      ],
+      "attribution": "IJF",
+      "sources": [
+        "https://ijf.org/news/78-kg-gulenay-surprised-the-whole-field",
+        "https://ijf.org/news/100-kg-tataroglu-claims-heavyweight-gold-and-rafikov-delights-the-home-crowd"
+      ]
+    },
+    "taranto": {
+      "title": "Taranto 2026 | Akdeniz Oyunları",
+      "subtitle": "Türkiye genel madalya tablosu",
+      "rows": [
+        "41 ALTIN • 28 GÜMÜŞ • 42 BRONZ",
+        "111 TOPLAM MADALYA",
+        "Genel sıralama: 2."
+      ],
+      "attribution": "TMOK",
+      "sources": [
+        "https://olimpiyat.org.tr/Haber-Detay/taranto-2026-akdeniz-oyunlari-kapanis-toreni-ile-sona-erdi-team-turkiye-oyunlari-41i-altin-111-madalya-ile-tamamladi/12081"
+      ]
+    },
+    "badminton": {
+      "title": "Neslihan Arın",
+      "subtitle": "Akdeniz Oyunları • Kadınlar tekler badminton",
+      "rows": [
+        "2013 • 2018 • 2022 • 2026",
+        "DÖRT FARKLI OYUNDA ALTIN",
+        "Bu başarıyı elde eden ilk Türk sporcu"
+      ],
+      "attribution": "TMOK",
+      "sources": [
+        "https://olimpiyat.org.tr/Haber-Detay/taranto-2026-akdeniz-oyunlari-kapanis-toreni-ile-sona-erdi-team-turkiye-oyunlari-41i-altin-111-madalya-ile-tamamladi/12081"
+      ]
+    }
+  },
+  "studioRigSha256": "2a0534a7b1627d399fa09f6fd94740770dc97c4924b00f7b89e7efae0241a6d9",
+  "clubLogoSha256": "707ac8b5148bf006a84ef2f35215036cf790194154a39c841e466c9e5edbd0d8"
+}
