@@ -1,0 +1,66 @@
+[
+  {
+    "file": "part-00.mp4",
+    "durationSeconds": 900,
+    "bytes": 75616987,
+    "sha256": "f2e5190eea1080bc233c15f6cea1a1be9c2a284311b47cc39e8cfe23ce2de154",
+    "originalId": "effbfd859812288aec8e1f3c1e603a8491814b3c3d13320b4b3ac7f388649096",
+    "cues": 165
+  },
+  {
+    "file": "part-01.mp4",
+    "durationSeconds": 900,
+    "bytes": 75615150,
+    "sha256": "b090f424f45a1a0f311a2b2a7714631a5aba977ef77efd155858d1f0f15f6bd6",
+    "originalId": "dfd02b3cdc76626fe257ed41b4ec0ee9ea863d76569d464630ec8996898f6796",
+    "cues": 285
+  },
+  {
+    "file": "part-02.mp4",
+    "durationSeconds": 900,
+    "bytes": 75549349,
+    "sha256": "bbf530d17f51e3bfc3a7e9b2a5e8636de1f32f5741ef8caa61127dd215d8fdd4",
+    "originalId": "65c385a390fa32636404ae828bd7d8bcfeb80399939c2d6aa667961d3421937f",
+    "cues": 233
+  },
+  {
+    "file": "part-03.mp4",
+    "durationSeconds": 900,
+    "bytes": 75570735,
+    "sha256": "2d83a7d036cb08bf9a349de256dee4315b03f66d593ad7c4006b977d4b8e1847",
+    "originalId": "1acbce6ef225b8d1d1c68d3c1b1604088099d9e90964c1f873067b1a4fa8c272",
+    "cues": 214
+  },
+  {
+    "file": "part-04.mp4",
+    "durationSeconds": 900,
+    "bytes": 75616310,
+    "sha256": "a4ac7e7fdee77c07f370ab04adf2e127d48c4530a60696830d6ba9cd8c3d60bf",
+    "originalId": "56c953cb850af41f2f671ff6ce32405790953a24906273008c10e33f54b34fff",
+    "cues": 283
+  },
+  {
+    "file": "part-05.mp4",
+    "durationSeconds": 900,
+    "bytes": 75628227,
+    "sha256": "4c213194bdc43f557fc6ce032308a58771aced3f76293a3dff486995c80e89b0",
+    "originalId": "d53bd70ff6857bd8af498ded8d3de910b396efb02e669a383373dc5cd941290b",
+    "cues": 379
+  },
+  {
+    "file": "part-06.mp4",
+    "durationSeconds": 900,
+    "bytes": 75602797,
+    "sha256": "e121ad80d6a00beb0fe21e4ea6f58feecb8613552b453070e4b0734ec89f6e0d",
+    "originalId": "200b8d5927eb8fc8217e3d2afd77112d9d1ea5746328a72fd46a6decb4bdea06",
+    "cues": 268
+  },
+  {
+    "file": "part-07.mp4",
+    "durationSeconds": 520,
+    "bytes": 43719126,
+    "sha256": "8571244695f25c75662bb9b26ac7e32ea8ea1d82a294668a6bdfcdb83b00057a",
+    "originalId": "57bffc26caaedd8d5e26b79b71f95f523f6ea6e7e01f2e75c96968a9370103a0",
+    "cues": 110
+  }
+]
