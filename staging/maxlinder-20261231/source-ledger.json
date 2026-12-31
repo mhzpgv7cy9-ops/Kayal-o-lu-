@@ -1,0 +1,38 @@
+{
+  "entente": {
+    "file": "Entente_cordiale_(1912).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Entente_cordiale_%281912%29.webm",
+    "title_page": "https://commons.wikimedia.org/wiki/File:Entente_cordiale_%281912%29.webm",
+    "sha256": "8b40a9bb81daae6b425e39f3a6102b55f378b439d7e88ee86d5551822165e274",
+    "bytes": 107023777,
+    "duration": "1034.700000",
+    "streams": [
+      "video"
+    ],
+    "license": "Public Domain"
+  },
+  "debuts": {
+    "file": "Les_D\u00e9buts_de_Max_au_cin\u00e9ma_(1910).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Les_D%C3%A9buts_de_Max_au_cin%C3%A9ma_%281910%29.webm",
+    "title_page": "https://commons.wikimedia.org/wiki/File:Les_D%C3%A9buts_de_Max_au_cin%C3%A9ma_%281910%29.webm",
+    "sha256": "33d86637655e6d1986aa3394fc820b60f48952dd89c3e4dda75f4a4ed76a43ae",
+    "bytes": 51602742,
+    "duration": "447.614000",
+    "streams": [
+      "video"
+    ],
+    "license": "Public Domain"
+  },
+  "nuit": {
+    "file": "Une_Nuit_Agit\u00e9e_(1911).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Une_Nuit_Agit%C3%A9e_%281911%29.webm",
+    "title_page": "https://commons.wikimedia.org/wiki/File:Une_Nuit_Agit%C3%A9e_%281911%29.webm",
+    "sha256": "14d56521d42f532e3b58f5f8687ff8a56c3fc78a269c696456ea5f16cd33f359",
+    "bytes": 11805921,
+    "duration": "405.917000",
+    "streams": [
+      "video"
+    ],
+    "license": "Public Domain"
+  }
+}
