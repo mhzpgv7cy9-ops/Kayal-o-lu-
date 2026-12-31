@@ -90,3 +90,5 @@ jobs:
           git add "staging/lig-masasi-amator-20261231"
           git commit -m "Verified original 20.00 Lig Masasi amator (isolated)"
           git push origin HEAD:refs/heads/staging/lig-masasi-amator-20261231
+
+# Rerender revised natural Turkish phrasing.
