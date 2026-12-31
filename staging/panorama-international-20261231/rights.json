@@ -19,5 +19,131 @@
     "https://competitors.dakar.com/en/calendar",
     "https://www.nhl.com/events/nhl-winter-classic/",
     "https://www.nhl.com/news/topic/winter-classic/2027-nhl-winter-classic-will-be-milestone-moment-for-utah-mammoth"
-  ]
+  ],
+  "media": {
+    "tennis": {
+      "path": "media/tennis.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "d2e3a9c14b2bc1549823f70f166d893f85ed293657f0f850ec3611a38772e7c8"
+    },
+    "dartsresults": {
+      "path": "media/dartsresults.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "c8cc3c35c11206dee208733e0ee15d1b83c465c95183236b0037ff1eded99d93"
+    },
+    "dartsqf": {
+      "path": "media/dartsqf.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "7bfec490efde77c394dbd1061f46285d71749975791dce9eb365474da2a6f7d2"
+    },
+    "skiresults": {
+      "path": "media/skiresults.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "95b8bdea8d336dfb1e77e24079f142adc12ca995ebb31f04a32eb0229c6ba6b3"
+    },
+    "skischedule": {
+      "path": "media/skischedule.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "cc28d25840700fe14e7c9bea5706c263d19afe20d894f1d8de9319e1b0f5ca35"
+    },
+    "cricket": {
+      "path": "media/cricket.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "cfe92fbb5e04508149f80f07735d5d73192a5c20ed18438456ec305c1c8f901e"
+    },
+    "dakar": {
+      "path": "media/dakar.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "b1f150984e57fbdfa26553090ea771ced6f97571037587ab867e279ef2e8f193"
+    },
+    "nhl": {
+      "path": "media/nhl.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Doğrulanmış sonuç ve program verileri; özgün görsel düzen.",
+      "sha256": "02eeae80ef262251206e3e3ac9b39d76ffbf1789cab8c2f0def107b4cd295005"
+    },
+    "musetti": {
+      "path": "media/tennis.jpg",
+      "label": "31 Aralık 2026 • Özgün bilgi grafiği",
+      "author": "Kayalıoğluspor TV",
+      "license": "Özgün grafik",
+      "note": "Özgün bilgi grafiği; arşiv fotoğrafı kullanılmadı.",
+      "sha256": "d2e3a9c14b2bc1549823f70f166d893f85ed293657f0f850ec3611a38772e7c8"
+    },
+    "alexandra": {
+      "path": "media/alexandra.jpg",
+      "label": "Alexandra Palace, Londra, 11 Ekim 2009",
+      "author": "John Bointon",
+      "license": "CC BY 2.0",
+      "note": "Arşiv görseli • Yeniden boyutlandırıldı; güncel müsabaka görüntüsü değildir.",
+      "source": "https://commons.wikimedia.org/wiki/File:Alexandra_Palace_from_air_2009.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "sourceImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Alexandra_Palace_from_air_2009.jpg/1280px-Alexandra_Palace_from_air_2009.jpg",
+      "sourceSHA256": "d0e710e47e0611faed72eb0f7b03f8a3db0f5798bce863aeff5eb28cc64dbb71",
+      "modification": "Resized, framed, no invented action",
+      "sha256": "09ab43cb1bbf9ce5da57acfca86ad549efb753fa13a6a41097756245873cd933"
+    },
+    "garmisch": {
+      "path": "media/garmisch.jpg",
+      "label": "Olympiaschanze, Garmisch, 8 Haziran 2023",
+      "author": "Flocci Nivis",
+      "license": "CC BY 4.0",
+      "note": "Arşiv görseli • Yeniden boyutlandırıldı; güncel müsabaka görüntüsü değildir.",
+      "source": "https://commons.wikimedia.org/wiki/File:20230608_Olympiaschanze_Garmisch-Partenkirchen.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/20230608_Olympiaschanze_Garmisch-Partenkirchen.jpg/1280px-20230608_Olympiaschanze_Garmisch-Partenkirchen.jpg",
+      "sourceSHA256": "e307d3cca39b2ab5dc8ef14b80873d21c37161352c9bbe3e40cfd22d9da38e8b",
+      "modification": "Resized, framed, no invented action",
+      "sha256": "8df5979be006d5f725973b8fd232f790374ac6fe4057bcb153fd419c6799c453"
+    },
+    "mcg": {
+      "path": "media/mcg.jpg",
+      "label": "Melbourne Cricket Ground, 26 Mayıs 2019 (AFL)",
+      "author": "John Seb Barber",
+      "license": "CC BY 2.0",
+      "note": "Arşiv görseli • Yeniden boyutlandırıldı; güncel müsabaka görüntüsü değildir.",
+      "source": "https://commons.wikimedia.org/wiki/File:Melbourne_vs._Greater_Western_Sydney_2019-05-26,_MCG_view_(5)_(51196101211).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "sourceImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Melbourne_vs._Greater_Western_Sydney_2019-05-26,_MCG_view_(5)_(51196101211).jpg",
+      "sourceSHA256": "b0e04413c2cb65a9e7089ba2051e7a47e4c55cc18993653194159d44561047d1",
+      "modification": "Resized, framed, no invented action",
+      "sha256": "a0f9b54387f91ba6d2053680018d5b427c1f2bbdb86d107bc7dbc7f8480845d5"
+    },
+    "utah": {
+      "path": "media/utah.jpg",
+      "label": "Rice-Eccles Stadı, 29 Ekim 2016 (Amerikan futbolu)",
+      "author": "Byarin",
+      "license": "CC0 1.0",
+      "note": "Arşiv görseli • Yeniden boyutlandırıldı; güncel müsabaka görüntüsü değildir.",
+      "source": "https://commons.wikimedia.org/wiki/File:Rice_Eccles_Stadium,_Salt_Lake_City,_Utah.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Rice_Eccles_Stadium,_Salt_Lake_City,_Utah.jpg/1280px-Rice_Eccles_Stadium,_Salt_Lake_City,_Utah.jpg",
+      "sourceSHA256": "6e617255bc05ca566518886282e6fc728aa8c95148f1f1048b811bfab5e2ad7e",
+      "modification": "Resized, framed, no invented action",
+      "sha256": "52958198f312a81db356277ec5cbfde2a5685a4990d6d7f609f8695efb1bef34"
+    }
+  }
 }
