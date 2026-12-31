@@ -1,0 +1,15 @@
+{
+  "id": "mary-dugan-review-levelled-20261231",
+  "durationSeconds": 376.0,
+  "actualDuration": 376.0,
+  "frames": 11280,
+  "bytes": 16859916,
+  "sha256": "7d20dd43408bb2dd4516bf51aa97ce7831ee842c3311b37e1800434d79043d99",
+  "fullDecodePassed": true,
+  "integratedLUFS": -18.3,
+  "truePeakDBTP": -2.1,
+  "videoBitstreamSHA256": "4a76ac8a61c021e4940da33b9264fd581e5b2552d24056fe41ca3ab673b4874f",
+  "videoUnchanged": true,
+  "sourceSHA256": "4c3f836f4da53640eb92c7b40a7c65ee7f9fcd4eba597a6be5f098cbb746fdad",
+  "format": "1280x720 H264 30fps AAC 48k stereo 128k"
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "key": "filmo",
+    "sha256": "7bd7e4170fde952cb7439609eb7ab1a32a0571bd3143e28140085028654df10d",
+    "file": "filmo.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Filmo75Camera.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Filmo75Camera.jpg",
+    "label": "FILMO 75 • 1928'DE ÜRETİME GİREN 16 MM KAMERA",
+    "credit": "John Kratz • Fotoğraf 2008 • CC BY-SA 2.0",
+    "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "note": "Dönemin kamera teknolojisi örneği; Mary Dugan filminin çekim kamerası değildir.",
+    "changes": "Unmodified photographic content, displayed proportionally within video with visible attribution and distinct archive date; no event recording implied."
+  },
+  {
+    "key": "pathe",
+    "sha256": "b68b008e19b93290925acf2471124a5b7b10258d28d5db92ae16c4ce0aa658dd",
+    "file": "pathe.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/9/98/Pathe_Projector_Ouarzazate.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Pathe_Projector_Ouarzazate.jpg",
+    "label": "PATHÉ BABY • 1920'LERİN SESSİZ FİLM PROJEKTÖRÜ",
+    "credit": "Bjørn Christian Tørrissen • Fotoğraf 2011 • CC BY-SA 3.0",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "note": "Ouarzazate Sinema Müzesi; döneme ait cihaz, filmden kare değildir.",
+    "changes": "Unmodified photographic content, displayed proportionally within video with visible attribution and distinct archive date; no event recording implied."
+  },
+  {
+    "key": "reel",
+    "sha256": "ee9403c118b105138256c8b0828c5c0e2aa367c14b5a2203c0f7b013cb56547a",
+    "file": "film-reel.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Movie-918655_1920.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Movie-918655_1920.jpg",
+    "label": "SİNEMA FİLMİ VE MAKARALAR • 2015",
+    "credit": "Free-Photos / 9089 images • CC0",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Sinema teknolojisi görseli; özgün film kopyası değildir.",
+    "changes": "Unmodified photographic content, displayed proportionally within video with visible attribution and distinct archive date; no event recording implied."
+  },
+  {
+    "key": "projector",
+    "sha256": "953fe607204f31494a2a928bcff85563b428a081ea554b41079ecd543c9512e2",
+    "file": "projector.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Proiettore_cinematografico_elettrico%2C_per_pellicole_35mm_-_Museo_scienza_tecnologia_Milano_14619.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Proiettore_cinematografico_elettrico,_per_pellicole_35mm_-_Museo_scienza_tecnologia_Milano_14619.jpg",
+    "label": "35 MM ELEKTRİKLİ SİNEMA PROJEKTÖRÜ • 1920",
+    "credit": "Museoscienza.org • Milano Bilim ve Teknoloji Müzesi • CC BY-SA 4.0",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Koleksiyon fotoğrafı; Mary Dugan filminin gösterim cihazı değildir.",
+    "changes": "Unmodified photographic content, displayed proportionally within video with visible attribution and distinct archive date; no event recording implied."
+  }
+]
