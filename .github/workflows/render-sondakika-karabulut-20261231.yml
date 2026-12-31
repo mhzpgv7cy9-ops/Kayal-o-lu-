@@ -1,0 +1,75 @@
+name: Urgent Karabulutspor condolence bulletin (isolated staging)
+on:
+  push:
+    branches: ['staging/sondakika-karabulut-20261231']
+    paths: ['.github/workflows/render-sondakika-karabulut-20261231.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    if: github.ref == 'refs/heads/staging/sondakika-karabulut-20261231'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging/sondakika-karabulut-20261231
+          fetch-depth: 1
+          sparse-checkout: |
+            staging/apollo11-20261231
+            staging/sondakika-karabulut-20261231
+      - name: Make respectful factual bulletin
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$GITHUB_WORKSPACE/staging/sondakika-karabulut-20261231"
+          mkdir -p "$root" "$RUNNER_TEMP/karabulut"
+          cd "$RUNNER_TEMP/karabulut"
+          base64 -d "$GITHUB_WORKSPACE/staging/apollo11-20261231/input.b64" > voice-pack.zip
+          echo 'e4c8d49a3644b322cd0c5905d18af1d75f16369e20b32e760164106853f81e1b  voice-pack.zip' | sha256sum -c -
+          unzip -q voice-pack.zip 'ema/*'
+          bash ema/restore.sh
+          cat > narration.txt <<'EOF'
+          Son dakika. Manisa amatör futbol camiası iki genç oyuncusunu kaybetmenin üzüntüsünü yaşıyor. Karabulutspor'un A takımında forma giyen yirmi yaşındaki Muhammet Enes Akgün ile yirmi iki yaşındaki Ramazan Akadar, Denizli'nin Acıpayam ilçesinde geçirdikleri trafik kazasında hayatlarını kaybetti. Karabulutspor, iki futbolcusunun vefatını duyurdu. Muhammet Enes Akgün, geçen sezon Kayalıoğluspor forması da giymişti. On iki Aralık iki bin yirmi beş tarihli haber kaydına göre, Kayalıoğluspor'un Sazobaspor karşısındaki iki sıfırlık galibiyetinde yetmiş beşinci dakikada gol atmıştı. Kayalıoğluspor teve olarak iki genç futbolcumuza Allah'tan rahmet; ailelerine, yakınlarına, Karabulutspor camiasına ve tüm amatör futbol ailesine başsağlığı diliyoruz.
+          EOF
+          EMA_THREADS=3 ema/venv/bin/python ema/render.py --texts narration.txt --out voice --speed .93 --seed 117 > narration-qa.jsonl
+          python3 - <<'PY'
+          import json,math,pathlib,wave
+          with wave.open('voice/narration.wav','rb') as w: sec=w.getnframes()/w.getframerate()
+          d=max(45,math.ceil(sec+3));assert d<=65,(sec,d)
+          pathlib.Path('seconds').write_text(str(d))
+          for n,t in {'top':'KAYALIOĞLUSPOR TV  |  SON DAKİKA', 'date':'31 ARALIK 2026','head':'MANİSA AMATÖR FUTBOLU YASTA','name1':'Muhammet Enes Akgün','age1':'20 yaşında','name2':'Ramazan Akadar','age2':'22 yaşında','condolence':'Başımız sağ olsun','detail':'Ailelerine, yakınlarına ve Karabulutspor camiasına başsağlığı dileriz.'}.items():pathlib.Path(n+'.txt').write_text(t)
+          PY
+          sec=$(cat seconds)
+          F=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf
+          B=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf
+          vf="drawbox=x=0:y=0:w=iw:h=65:color=0x202126:t=fill,drawbox=x=0:y=65:w=iw:h=2:color=0xa6a6a6:t=fill,drawtext=fontfile=$B:textfile=top.txt:fontsize=27:fontcolor=white:x=38:y=18,drawtext=fontfile=$F:textfile=date.txt:fontsize=23:fontcolor=0xd0d0d0:x=w-tw-40:y=21,drawtext=fontfile=$B:textfile=head.txt:fontsize=37:fontcolor=white:x=(w-tw)/2:y=118,drawbox=x=380:y=184:w=520:h=2:color=0x8f8f94:t=fill,drawtext=fontfile=$B:textfile=name1.txt:fontsize=47:fontcolor=white:x=(w-tw)/2:y=221,drawtext=fontfile=$F:textfile=age1.txt:fontsize=24:fontcolor=0xbcbcc0:x=(w-tw)/2:y=278,drawtext=fontfile=$B:textfile=name2.txt:fontsize=47:fontcolor=white:x=(w-tw)/2:y=350,drawtext=fontfile=$F:textfile=age2.txt:fontsize=24:fontcolor=0xbcbcc0:x=(w-tw)/2:y=408,drawtext=fontfile=$B:textfile=condolence.txt:fontsize=39:fontcolor=white:x=(w-tw)/2:y=518,drawtext=fontfile=$F:textfile=detail.txt:fontsize=23:fontcolor=0xcfcfd1:x=(w-tw)/2:y=580,format=yuv420p"
+          ffmpeg -nostdin -hide_banner -loglevel error -y -f lavfi -i 'color=c=0x101114:s=1280x720:r=30' -i voice/narration.wav -map 0:v -map 1:a -t "$sec" -vf "$vf" -af "highpass=f=55,lowpass=f=13000,loudnorm=I=-16:TP=-3:LRA=7,aresample=192000,alimiter=limit=0.65:attack=5:release=80:level=false:latency=true,aresample=48000,adelay=650:all=1,apad=whole_dur=$sec,atrim=duration=$sec,aformat=sample_rates=48000:channel_layouts=stereo" -c:v libx264 -preset veryfast -crf 22 -g 60 -pix_fmt yuv420p -c:a aac -ar 48000 -ac 2 -b:a 128k -threads 2 -movflags +faststart "$root/sondakika-karabulut.mp4"
+          ffmpeg -nostdin -v error -xerror -threads 2 -i "$root/sondakika-karabulut.mp4" -map 0:v -map 0:a -f null -
+          ffmpeg -nostdin -hide_banner -nostats -i "$root/sondakika-karabulut.mp4" -map 0:a -af ebur128=peak=true -f null - 2> loudness.log
+          python3 - "$root" <<'PY'
+          import json,sys,pathlib,hashlib,re,subprocess
+          q=pathlib.Path(sys.argv[1]);p=q/'sondakika-karabulut.mp4'
+          d=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-show_format','-of','json',str(p)]));v,a=d['streams']
+          assert v['width']==1280 and v['height']==720 and v['codec_name']=='h264' and v['avg_frame_rate']=='30/1'
+          assert a['codec_name']=='aac' and a['sample_rate']=='48000' and a['channels']==2
+          dur=float(d['format']['duration']);assert 45<=dur<=65 and p.stat().st_size<6240000
+          t=pathlib.Path('loudness.log').read_text();t=t[t.rfind('Summary:'):]
+          l=float(re.search(r'^\s*I:\s*(-?\d+\.\d+) LUFS',t,re.M).group(1));tp=float(re.search(r'^\s*Peak:\s*(-?\d+\.\d+) dBFS',t,re.M).group(1))
+          assert -18<=l<=-14 and tp<=-1.0,(l,tp)
+          h=hashlib.sha256(p.read_bytes()).hexdigest()
+          meta={'title':'Son Dakika | Manisa amatör futbolu yasta','file':p.name,'durationSeconds':dur,'sizeBytes':p.stat().st_size,'sha256':h,'fullDecodePassed':True,'format':'1280x720 H264 30fps AAC 48k stereo','integratedLUFS':l,'truePeakDBTP':tp,'frames':int(v['nb_frames']),'sourceAudioUsed':False}
+          rights={'graphics':'Original plain condolence typography. No identifiable player images, crash imagery, generated likenesses, sponsor overlays or external assets.','narration':'Original Turkish text, offline EMA single female synthetic voice; no music.','sources':['https://www.akhisarhaber.net/denizlide-feci-kaza-iki-akhisarli-genci-hayattan-kopardi/20584','https://www.ilkhaber-gazetesi.com/polis-asayis/denizli-de-feci-kaza-iki-genc-futbolcu-hayatini-kaybetti-477399','https://habermetrik.com/haber/evt_f69d0bda87039db3','https://beinsports.com.tr/haber/kayaliogluspor-2-golle-3-puani-aldi'],'constraints':'Names confirmed in club announcement; no accident specifics, speculation, or graphic detail.'}
+          (q/'qa.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2)+'\n')
+          (q/'rights.json').write_text(json.dumps(rights,ensure_ascii=False,indent=2)+'\n')
+          (q/'manifest.sha256').write_text(h+'  '+p.name+'\n')
+          print('URGENT QA PASS',json.dumps(meta,ensure_ascii=False))
+          PY
+          cp narration.txt narration-qa.jsonl "$root/"
+          (cd "$root"; sha256sum -c manifest.sha256)
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add staging/sondakika-karabulut-20261231
+          git commit -m "Verified solemn Karabulutspor breaking news bulletin"
+          git push origin HEAD:refs/heads/staging/sondakika-karabulut-20261231
