@@ -418,5 +418,32 @@
       "CC BY 4.0"
     ],
     "note": "Küresel deniz taşımacılığı örneği; Hürmüz'deki güncel olay görüntüsü değildir."
+  },
+  {
+    "id": "erdogan",
+    "name": "Recep Tayyip Erdoğan 2025 (cropped).jpg",
+    "label": "Cumhurbaşkanı Recep Tayyip Erdoğan • 2025",
+    "allowed": [
+      "CC BY 4.0"
+    ],
+    "note": "Birleşik Krallık Dışişleri Bakanlığı arşiv fotoğrafı."
+  },
+  {
+    "id": "ozel",
+    "name": "Özgür Özel, 29 Mart 2026 05 (cropped).jpg",
+    "label": "Özgür Özel, Kuşadası • 29 Mart 2026",
+    "allowed": [
+      "CC BY-SA 4.0"
+    ],
+    "note": "Önceki etkinlikte çekilmiş arşiv fotoğrafı."
+  },
+  {
+    "id": "dervisoglu",
+    "name": "Müsavat Dervisoglu konusma.jpg",
+    "label": "Müsavat Dervişoğlu • 27 Ekim 2024",
+    "allowed": [
+      "CC BY-SA 4.0"
+    ],
+    "note": "Önceki etkinlikten arşiv fotoğrafı."
   }
 ]
