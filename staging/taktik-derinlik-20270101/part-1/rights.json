@@ -1,0 +1,25 @@
+{
+  "programme": "Pas öncesi tarama ve ilk dokunuş",
+  "date": "2027-01-01",
+  "editorialSources": [
+    "https://www.fifatrainingcentre.com/en/game/individual-qualities/world-class-skills/aitana-bonmati-the-art-of-scanning.php",
+    "https://www.fifatrainingcentre.com/en/practice/elite-sessions/in-possession/directing-the-ball-with-the-first-touch.php",
+    "https://www.fifatrainingcentre.com/en/environment/science-explained/high-performance/play/karl-aksum-scanning.php"
+  ],
+  "photo": {
+    "key": "scan",
+    "file": "2014 12 19 Somali Football-11 (16143508621).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2014_12_19_Somali_Football-11_(16143508621).jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/1/14/2014_12_19_Somali_Football-11_%2816143508621%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "author": "AMISOM Public Information",
+    "description": "English: Harry Gentle, a Nigerian professional soccer player with Somali Heegan Football Club controls a ball during training at Lido Beach in the Abdiaziz district of the capital Mogadishu on December 18, 2014. Sports in Somalia is recovering attracting foreign players as a result of the relative peace and progress witnessed in the country. AMISOM Photo / Ilyas Ahmed",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceSha256": "3221b94fe9e44977056b6aaf25669bff111eea8c1427ea1d443ac1e219bb19cf",
+    "jpgSha256": "c42141c5602da6fbe44a98430e98168fbcbd2f1ddaa6ede2b57afdb2dd7e4d60",
+    "note": "Gerçek arşiv fotoğrafı; taktik animasyonları temsilidir. Fotoğrafın kendisi kırpılmadan ölçeklendi."
+  },
+  "visuals": "Original tactical animation; schematic position examples, not actual matches.",
+  "audio": "Original Turkish text, EMA offline synthetic speech; no music or third-party recordings.",
+  "license": "Club-owned programme; one CC0 archive image."
+}

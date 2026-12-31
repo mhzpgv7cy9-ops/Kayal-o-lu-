@@ -1,0 +1,36 @@
+{
+  "part": 1,
+  "title": "Pas öncesi tarama ve ilk dokunuş",
+  "seconds": 597.5,
+  "frames": 17925,
+  "sourceSpeechSeconds": 491.42,
+  "atempo": 0.8294008438818565,
+  "sceneSeconds": [
+    50.9,
+    49.2,
+    48.4,
+    49.6,
+    50.7,
+    48.5,
+    53.1,
+    52.4,
+    53.2,
+    44.5,
+    45.8,
+    51.2
+  ],
+  "bytes": 19887018,
+  "sha256": "3ea18aa3d0dc310be0f5c069d3e9266874daf5b73280126422fe0b3cd9f98da0",
+  "fullDecode": "PASS",
+  "voice": "EMA Turkish synthetic female, same voice throughout, offline",
+  "video": "720p30 H264 baseline AAC48k stereo",
+  "sources": [
+    "https://www.fifatrainingcentre.com/en/game/individual-qualities/world-class-skills/aitana-bonmati-the-art-of-scanning.php",
+    "https://www.fifatrainingcentre.com/en/practice/elite-sessions/in-possession/directing-the-ball-with-the-first-touch.php",
+    "https://www.fifatrainingcentre.com/en/environment/science-explained/high-performance/play/karl-aksum-scanning.php"
+  ],
+  "integratedLUFS": -16.7,
+  "truePeakDbTP": -2.5,
+  "actualDuration": 597.5,
+  "fullDecodePassed": true
+}
