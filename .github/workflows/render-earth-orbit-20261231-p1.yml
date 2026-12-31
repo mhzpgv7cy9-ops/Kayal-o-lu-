@@ -28,7 +28,7 @@ jobs:
           cp "$root/render.py" "$root/part.json" "$work/"
           cd "$work"
           echo 'a931758a807a7c060f6aaddb6a26114777eccb40177eb69ef4d8bef833572f20  render.py' | sha256sum -c -
-          echo 'e47af017a929bea0dcfec6cac1584f99c396a8d2cdd4e400f163a2881195e313  part.json' | sha256sum -c -
+          echo '0a86ac39992b6caa1294b2fe7079053b116afadc7c258e679225ef651c22983e  part.json' | sha256sum -c -
           base64 -d "$GITHUB_WORKSPACE/staging/apollo11-20261231/input.b64" > voice-pack.zip
           echo 'e4c8d49a3644b322cd0c5905d18af1d75f16369e20b32e760164106853f81e1b  voice-pack.zip' | sha256sum -c -
           unzip -q voice-pack.zip 'ema/*'
