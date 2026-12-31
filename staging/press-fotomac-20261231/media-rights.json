@@ -1,0 +1,23 @@
+{
+  "richarlison": {
+    "path": "media/richarlison.jpg",
+    "label": "Brezilya • 10 Temmuz 2019",
+    "author": "ALES / Tati Beling",
+    "license": "CC BY 2.0",
+    "note": "creativecommons.org/licenses/by/2.0/ • Wikimedia Commons • Fotoğraf oranı korunmuştur."
+  },
+  "stadium": {
+    "path": "media/stadium.jpg",
+    "label": "Şenol Güneş Stadı • 18 Mart 2017",
+    "author": "Myrat",
+    "license": "CC BY-SA 4.0",
+    "note": "creativecommons.org/licenses/by-sa/4.0/ • Wikimedia Commons • Fotoğraf oranı korunmuştur."
+  },
+  "istanbulpark": {
+    "path": "media/istanbulpark.jpg",
+    "label": "İstanbul Park • 14 Ocak 2022",
+    "author": "Carotisque",
+    "license": "CC BY-SA 4.0",
+    "note": "creativecommons.org/licenses/by-sa/4.0/ • Wikimedia Commons • Fotoğraf oranı korunmuştur."
+  }
+}
