@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T18:05:00.000Z",
+  "checkedAt": "2026-12-31T19:05:00.000Z",
   "headlines": [
     {
       "source": "Karabulutspor / Akhisar Haber / beIN SPORTS",
@@ -19,12 +19,20 @@
       "body": "Al Hazem, Acolatse (33′), Pululu (60′ penaltı) ve Sayoud (88′) golleriyle kazandı. Al Kholood’un golü Coba da Costa’dan 70′ penaltıyla geldi."
     },
     {
-      "source": "ESPN • 21.05 TSİ",
+      "source": "ESPN • 22.05 TSİ",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231",
-      "publishedAt": "2026-12-31T21:05:00+03:00",
+      "publishedAt": "2026-12-31T22:05:00+03:00",
       "category": "SUUDİ • CANLI SKOR",
-      "title": "Al Ittihad 1-0 Al Taawoun (DEVRE ARASI)",
-      "body": "Youssef En-Nesyri 29. dakikada Al Ittihad’ı öne geçirdi. 21.05 TSİ kontrolünde ilk yarı 1-0 tamamlandı."
+      "title": "Al Ittihad 2-2 Al Taawoun (90+8′)",
+      "body": "Al Ittihad: En-Nesyri 29′, Sharahili 88′. Al Taawoun: Hamdallah 57′, Al Aqel 90+3′. 22.05 TSİ kontrolünde uzatmalar sürüyor."
+    },
+    {
+      "source": "ESPN • 22.05 TSİ",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
+      "publishedAt": "2026-12-31T22:05:00+03:00",
+      "category": "NBA • CANLI SKOR",
+      "title": "Charlotte Hornets 47-42 San Antonio Spurs",
+      "body": "22.05 TSİ kontrolünde 2. çeyreğin bitimine 5 dakika 12 saniye var. Charlotte 5 sayı önde."
     },
     {
       "source": "Skispringen / Eurosport • kesin sonuç",
