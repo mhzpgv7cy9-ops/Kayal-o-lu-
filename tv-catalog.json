@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T14:40:51Z",
+  "updatedAt": "2027-01-01T14:48:22Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5130,6 +5130,36 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "1 Ocak fikstür özeti; gerçek stadyum arşiv fotoğraflarına ARŞİV etiketi eklendi. SHA, tam A/V decode, ses ve görsel QA tamam.",
       "publishedAt": "2027-01-01T14:40:51Z"
+    },
+    {
+      "id": "fe22255ea953e6c717703f25258690af4e06ccb22def663f403183dc0550ea40",
+      "sha256": "fe22255ea953e6c717703f25258690af4e06ccb22def663f403183dc0550ea40",
+      "title": "19.00 | Münevver Şimşek'le Ana Haber • Akşam spor gündemi",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 294,
+      "bytes": 16868402,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2e47a723475763ada9f37d40686964f40d8c2ee7/staging/main-latesport-20270101/section14/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2e47a723475763ada9f37d40686964f40d8c2ee7/staging/main-latesport-20270101/section14/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Kasımpaşa, Manisa salon sporları, Joyce kesin sonucu, United Cup tamamlanan tekler, kış sporları. Arşiv ve temsilî görseller etiketlendi. SHA, tam A/V decode, ses ve görsel QA tamam.",
+      "publishedAt": "2027-01-01T14:48:22Z"
+    },
+    {
+      "id": "91f375782717dfa350ab435e5bc46e5d22091f42072f3637031993629dabe1e1",
+      "sha256": "91f375782717dfa350ab435e5bc46e5d22091f42072f3637031993629dabe1e1",
+      "title": "22.00 | Gece Bülteni • Türkiye futbol gündemi ve ocak takvimi",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 392,
+      "bytes": 21670797,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/52d5a3ee297c0f8a5f1377defe9bce504534dc88/staging/night-domestic-20270101/section06/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/52d5a3ee297c0f8a5f1377defe9bce504534dc88/staging/night-domestic-20270101/section06/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Günün doğrulanmış spor haberleri, ocak kupa/lig programı ve mali limitleri; gerçek arşiv fotoğrafları ARŞİV etiketiyle. SHA, tam A/V decode, ses ve görsel QA tamam.",
+      "publishedAt": "2027-01-01T14:48:22Z"
     }
   ],
   "retiredIds": [
