@@ -1,0 +1,218 @@
+[
+  {
+    "name": "01-f",
+    "topic": "YILIN İLK SABAHI",
+    "title": "2027’ye dünyanın farklı yerlerinden merhaba",
+    "bullets": [
+      "Pasifik’ten Amerika’ya",
+      "Yeni yılın ilk saatleri",
+      "Akhisar’da yeni yılın ilk sabahı"
+    ],
+    "narration": "Yeni yılın ilk sabahına hoş geldiniz Özmacırlar. Dün gece mahallemizde saatler on ikiyi gösterdiğinde iki bin yirmi yediye adım attık. Ama dünyanın her yerinde yeni yıl aynı anda başlamıyor. Pasifikteki adalardan Yeni Zelandaya, Avustralyadan Avrupaya ve Amerikaya kadar yeni yılın yolculuğunu birlikte takip edelim. Sonra yeni yıl boyunca gökyüzünde bizi bekleyen güzel bir olayı konuşacağız."
+  },
+  {
+    "name": "02-m",
+    "topic": "PASİFİK",
+    "title": "Kiribati ilk karşılayanlardan",
+    "bullets": [
+      "Kiritimati Adası • UTC+14",
+      "31 Aralık • 13.00 TSİ",
+      "Uluslararası tarih çizgisi"
+    ],
+    "narration": "İlk durağımız Pasifik Okyanusundaki Kiribati. Kiritimati Adası ve bulunduğu zaman dilimi, yeni yılı dünyada en erken karşılayan yerleşim alanlarından biri. Türkiye saatiyle dün öğleden sonra saat birde orada gece yarısı olmuştu. Bu zaman farkının nedeni, dünyanın kendi ekseni etrafındaki dönüşü ve ülkelerin kullandıkları yerel saat düzenleri."
+  },
+  {
+    "name": "03-f",
+    "topic": "YENİ ZELANDA",
+    "title": "Auckland’da Sky Tower ışıkları",
+    "bullets": [
+      "Auckland • 14.00 TSİ",
+      "328 m Sky Tower",
+      "2023 kutlaması • Arşiv"
+    ],
+    "narration": "Kiribatinin ardından Yeni Zelanda, iki bin yirmi yediye adım atan ülkelerden biri oldu. Auckland kentinde gece yarısında Sky Tavır çevresinde havai fişek gösterisi gerçekleşti. Üç yüz yirmi sekiz metre yüksekliğindeki kule, yeni yıl görüntülerinin simgelerinden biri. Ekrandaki gerçek fotoğraf, aynı şehirde iki bin yirmi üç yılına girişte çekilmiş bir arşiv görüntüsü.",
+    "photo": "auckland"
+  },
+  {
+    "name": "04-m",
+    "topic": "AVUSTRALYA",
+    "title": "Sydney Limanı’nda yeni yıl",
+    "bullets": [
+      "Sydney • 16.00 TSİ",
+      "Harbour Bridge ve Opera Binası",
+      "2011–12 yılbaşı • Arşiv"
+    ],
+    "narration": "Sydneyde de yılbaşı kutlamalarına şehrin ünlü limanı ev sahipliği yaptı. Türkiye saatiyle dün öğleden sonra dörtte Sydneyde takvim bir Ocak oldu. Liman köprüsü ve opera binasının çevresindeki renkli gösteri, dünya çapında çok sayıda kişi tarafından takip ediliyor. Bu arşiv fotoğrafında Sydney limanındaki iki bin on birden iki bin on ikiye geçiş kutlamasını görüyoruz.",
+    "photo": "sydney"
+  },
+  {
+    "name": "05-f",
+    "topic": "ASYA",
+    "title": "Japonya ve Güney Kore",
+    "bullets": [
+      "Tokyo • 18.00 TSİ",
+      "Seul • 18.00 TSİ",
+      "Farklı kutlama gelenekleri"
+    ],
+    "narration": "Japonya ve Güney Korede Türkiye saatiyle dün akşam altıda yeni yıl başladı. Tokyoda yeni yıl ışıklarıyla şehir manzarası öne çıkarken, Kyotoda bir Budist tapınağında geleneksel çan töreni düzenlendi. Güney Korenin başkenti Seulde de geleneksel çan töreniyle takvim değişimi kutlandı. Ülkelerin yeni yıla merhaba deme biçimleri, kendi kültürel geleneklerini yansıtıyor."
+  },
+  {
+    "name": "06-m",
+    "topic": "TÜRKİYE",
+    "title": "Saat 00.00’da 2027",
+    "bullets": [
+      "Kayalıoğlu • 00.00 TSİ",
+      "Türkiye • UTC+3",
+      "Yeni yılın ilk günü: Cuma"
+    ],
+    "narration": "Türkiye de gece yarısında yeni yıla girdi. Kayalıoğlumuzun ve Manisamızın dört bir yanında yeni bir takvim yılına başlamanın heyecanı vardı. Bugün bir Ocak cuma. Yeni bir yılı karşılamak, hepimiz için geride bıraktığımız zamanı düşünmek ve önümüzdeki aylar için yeni hedefler belirlemek anlamına gelebiliyor. Biz de Kayalıoğlu Spor ailesinin bütün üyelerine sağlık ve başarı diliyoruz."
+  },
+  {
+    "name": "07-f",
+    "topic": "AVRUPA",
+    "title": "Paris, Berlin ve Londra",
+    "bullets": [
+      "Orta Avrupa • 02.00 TSİ",
+      "Londra • 03.00 TSİ",
+      "Londra 2016 • Arşiv fotoğrafı"
+    ],
+    "narration": "Pariste ve Berlinde yerel gece yarısı Türkiye saatiyle sabaha karşı ikide geldi. Bir saat sonra Londra yeni yılı karşıladı. Londrada Temz Nehri çevresinde havai fişeklerle kutlama yapıldı. Big Benin çan sesleri ve London Ay dönme dolabı, şehrin yeni yıl geleneğinin önemli simgeleri. Ekrandaki fotoğraf iki bin on altı yılına girişte Londrada çekilmiş.",
+    "photo": "london"
+  },
+  {
+    "name": "08-m",
+    "topic": "AMERİKA",
+    "title": "New York: Türkiye saatiyle 08.00",
+    "bullets": [
+      "Times Square • 08.00 TSİ",
+      "2027 rakamları ve yılbaşı topu",
+      "2024 • Arşiv"
+    ],
+    "narration": "New Yorkta yeni yıl Türkiye saatiyle bir Ocak sabah sekizde karşılanıyor. Times Skuer meydanının geleneksel yılbaşı etkinliğinde, yüksek bir noktadan indirilen ışıklı top ve yeni yılın rakamları önemli bir yer tutuyor. Organizasyonun açıklanan iki bin yirmi yedi programında yine gece yarısı konfeti gösterisi bulunuyor. Bu gerçek fotoğraf, yılbaşı topunun iki bin yirmi dörtteki görünümü.",
+    "photo": "ny"
+  },
+  {
+    "name": "09-f",
+    "topic": "SAAT DİLİMLERİ",
+    "title": "Dünyanın farklı saatleri",
+    "bullets": [
+      "Kiritimati → Auckland → Sydney",
+      "İstanbul → Londra → New York",
+      "Hawaii • 13.00 TSİ"
+    ],
+    "narration": "Takvimde bir günün değişmesi dünya çapında uzun bir yolculuk gibi. Türkiye saatiyle dün öğleden sonra birde Kiritimatide başlayan yeni yıl, Hawaiide bugün öğleden sonra birde başlayacak. Aynı takvim gününü karşılamak için iki farklı yerde bir günü bulan zaman farkı oluşabiliyor. İnternet sayesinde şimdi bu kutlamaları uzaktan takip etmek, başka ülkelerdeki insanlarla aynı heyecanı paylaşmak mümkün."
+  },
+  {
+    "name": "10-m",
+    "topic": "BİLİM VE GÖKYÜZÜ",
+    "title": "2027’nin tutulma takvimi",
+    "bullets": [
+      "6 Şubat • halkalı Güneş tutulması",
+      "2 Ağustos • tam Güneş tutulması",
+      "Akhisar’da 2 Ağustos parçalı görülecek"
+    ],
+    "narration": "Yeni yılın sadece spor ve kültür takvimi değil, gökyüzü takvimi de ilginç. NASA’nın yayımladığı tutulma takvimine göre altı Şubatta halkalı, iki Ağustosta ise tam Güneş tutulması gerçekleşecek. Özellikle iki Ağustostaki tutulma bizim için de önemli çünkü Akhisar ve Manisada Güneşin bir kısmının Ay tarafından örtüldüğü parçalı tutulma izlenebilecek."
+  },
+  {
+    "name": "11-f",
+    "topic": "GÖKYÜZÜ",
+    "title": "Güneş tutulması nasıl gerçekleşir?",
+    "bullets": [
+      "Ay • Dünya ile Güneş arasına girer",
+      "Gölge Dünya yüzeyine düşer",
+      "Görülen tür konuma göre değişir"
+    ],
+    "narration": "Güneş tutulması sırasında Ay, Dünya ile Güneş arasına gelir ve bir gölge meydana getirir. Bu gölgenin merkezinde bulunan gözlemciler bazı tutulmalarda Güneşin tamamının örtüldüğünü görür. Gölgenin dış kısmındaki bölgelerde ise Güneşin yalnız bir bölümü örtülür. Her tutulma dünyanın her yerinden aynı şekilde görünmez; Akhisarda izleyebileceğimiz olay da bunun bir örneği.",
+    "photo": "total"
+  },
+  {
+    "name": "12-m",
+    "topic": "6 ŞUBAT 2027",
+    "title": "Halkalı Güneş tutulması",
+    "bullets": [
+      "Güney Amerika ve Afrika’dan gözlem",
+      "Ay’ın görünür çapı daha küçük",
+      "Güneş’in kenarı halka biçiminde"
+    ],
+    "narration": "Altı Şubat tutulması halkalı türden. Bu tür olaylarda Ay, Güneşi tam olarak kapatamayacak kadar küçük görünür ve Güneşin dış kenarı aydınlık bir halka halinde kalır. NASA takviminde Şubat tutulmasının Güney Amerikanın bazı kesimleri ve Afrikanın batısındaki bazı alanlardan halkalı olarak gözlemlenebileceği belirtiliyor. Bu olay gökyüzünün geometrisinin güzel bir örneği."
+  },
+  {
+    "name": "13-f",
+    "topic": "2 AĞUSTOS 2027",
+    "title": "Dünyada tam tutulma kuşağı",
+    "bullets": [
+      "Güney İspanya • Kuzey Afrika",
+      "Mısır • Suudi Arabistan • Yemen",
+      "Türkiye’de parçalı tutulma"
+    ],
+    "narration": "İki Ağustos Güneş tutulmasında tam tutulma kuşağı, İspanyanın güneyinden başlayarak Kuzey Afrikadaki birçok ülke üzerinden Orta Doğuya doğru ilerleyecek. Mısır da tam tutulmanın görülebileceği ülkeler arasında. Türkiye bu tam tutulma kuşağında bulunmuyor. Ancak gökyüzü açık olduğu takdirde ülkemizin birçok bölgesinde parçalı tutulma gözlemlenebilecek. Gördüğümüz arşiv resmi iki bin yirmi dört tutulmasından.",
+    "photo": "partial"
+  },
+  {
+    "name": "14-m",
+    "topic": "AKHİSAR • 2 AĞUSTOS",
+    "title": "Gökyüzü ajandamıza not edelim",
+    "bullets": [
+      "11.24 • başlangıç",
+      "12.39 • en büyük örtülme",
+      "13.53 • bitiş"
+    ],
+    "narration": "Akhisar için hesaplanan yerel saatlere bakalım. İki Ağustos pazartesi günü tutulmanın yaklaşık on bir yirmi dörtte başlaması, on iki otuz dokuzda en büyük örtülmeye ulaşması ve on üç elli üçte bitmesi bekleniyor. Bu saatler astronomik hesaplamalar; gökyüzünün o gün gözleme uygun olup olmadığı hava koşullarına bağlı. Bu nedenle zamanı yaklaştığında hava tahminini de takip edeceğiz."
+  },
+  {
+    "name": "15-f",
+    "topic": "MANİSA • 2 AĞUSTOS",
+    "title": "Manisa merkez saatleri",
+    "bullets": [
+      "11.25 • başlangıç",
+      "12.39 • en büyük örtülme",
+      "13.54 • bitiş"
+    ],
+    "narration": "Manisa merkez için de başlangıç yaklaşık on bir yirmi beş, en büyük örtülme on iki otuz dokuz, bitiş on üç elli dört olarak hesaplanıyor. Akhisarla Manisa arasındaki küçük zaman farkı, gözlem yapılan konumların farklılığından kaynaklanıyor. Her iki yerde de olay yaklaşık iki buçuk saat sürecek. Tam değil, parçalı Güneş tutulması görülecek."
+  },
+  {
+    "name": "16-m",
+    "topic": "GÜVENLİ GÖZLEM",
+    "title": "Güneş’e çıplak gözle bakmayın",
+    "bullets": [
+      "Parçalı tutulmada sürekli özel koruma",
+      "Güneş gözlüğü yeterli değildir",
+      "ISO 12312-2 uyumlu gözlem filtresi"
+    ],
+    "narration": "Bu noktada çok önemli bir güvenlik uyarısı var. Akhisar ve Manisadaki tutulma boyunca Güneşe çıplak gözle bakmak güvenli değil. NASA, parçalı tutulmalarda doğrudan gözlem için uygun özel Güneş tutulması gözlüğü veya gözlem filtresi kullanılmasını öneriyor. Bunların ilgili uluslararası güvenlik standardına uygun olması gerekiyor. Normal güneş gözlüğü böyle bir gözlem için yeterli değil.",
+    "photo": "glasses"
+  },
+  {
+    "name": "17-f",
+    "topic": "GÜVENLİ GÖZLEM",
+    "title": "Optik cihazlarda da koruma gerekir",
+    "bullets": [
+      "Teleskop ve dürbün için ön filtre",
+      "Sıradan tutulma gözlüğüyle optik cihaz kullanılmaz",
+      "Dolaylı gözlem de mümkün"
+    ],
+    "narration": "Teleskop veya dürbünle Güneşe bakarken de dikkatli olmak gerekiyor. NASA, doğrudan Güneş gözlemi için optik cihazın önüne uygun şekilde takılan özel Güneş filtresi olmadıkça bu cihazlarla bakılmaması gerektiğini belirtiyor. Tutulma gözlüğünü takıp filtresiz dürbünden bakmak da güvenli değil. Güvenli dolaylı gözlem yöntemleri ve uzmanlar tarafından düzenlenen etkinlikler başka seçenekler arasında."
+  },
+  {
+    "name": "18-m",
+    "topic": "2027 ASTRONOMİ",
+    "title": "Ay tutulmaları",
+    "bullets": [
+      "20–21 Şubat • yarı gölgeli",
+      "18 Temmuz • çok zayıf yarı gölgeli",
+      "16–17 Ağustos • yarı gölgeli"
+    ],
+    "narration": "NASA’nın tutulma sayfasında iki bin yirmi yedi yılında yarı gölgeli Ay tutulmaları da bulunuyor. Şubat ayının yirmisi ile yirmi biri arasındaki tutulma ve Ağustosun on altısı ile on yedisi arasındaki tutulmaya ek olarak Temmuzda çok zayıf bir yarı gölge tutulması gerçekleşecek. Ay tutulmalarında Dünya, Güneş ile Ay arasına gelir ve Dünyanın gölgesi Ay üzerine düşer. Güneş tutulmasının aksine Ay tutulmasını çıplak gözle izlemek güvenlidir."
+  },
+  {
+    "name": "19-f",
+    "topic": "GÜNAYDIN ÖZMACIRLAR",
+    "title": "Yeni yılın sürprizleri",
+    "bullets": [
+      "2027 • doğa ve bilim",
+      "2 Ağustos • Akhisar gökyüzü",
+      "Yeni gelişmelerle karşınızdayız"
+    ],
+    "narration": "Yeni yıl kutlamalarından dünyanın saat dilimlerine, oradan Ağustos ayındaki tutulma takvimine kadar kısa bir yolculuk yaptık. Her yeni yıl farklı spor karşılaşmaları, kültürel etkinlikler, bilimsel gelişmeler ve doğayla ilgili keşifler getiriyor. İki bin yirmi yedinin ilk sabahında hepinize mutlu yıllar diliyor, önümüzdeki günlerde Manisamızın ve Kayalıoğlu Sporumuzun güncel gelişmelerini takip etmeye devam ediyoruz."
+  }
+]

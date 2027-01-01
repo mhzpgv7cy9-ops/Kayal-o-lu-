@@ -1,0 +1,65 @@
+{
+  "title": "Günaydın Özmacırlar | Dünyada yeni yıl, 2027 Akhisar gökyüzü ajandası",
+  "edition": "2027-01-01",
+  "sourceFacts": [
+    "https://aapnews.aap.com.au/news/world-rings-in-2027-with-fireworks-and-celebrations",
+    "https://www.reuters.com/world/china/world-welcome-2027-with-fireworks-hopes-peace-2026-12-31/",
+    "https://www.sydneynewyearseve.com/events",
+    "https://www.london.gov.uk/events/londons-new-years-eve-2026",
+    "https://www.timessquarenyc.org/nye/nye-live",
+    "https://science.nasa.gov/moon/eclipses/",
+    "https://science.nasa.gov/eclipses/future-eclipses/",
+    "https://science.nasa.gov/eclipses/safety/",
+    "https://www.timeanddate.com/eclipse/in/@324698?iso=20270802",
+    "https://www.timeanddate.com/eclipse/in/@304825?iso=20270802"
+  ],
+  "sourceNotes": "Current dated celebrations paraphrased; past event imagery is clearly dated archive, not asserted as 2027 footage. New York milestone described at TSİ 08:00, not falsely as completed before midnight. Eclipse local timings from astronomical predictions, not weather forecast. Eye safety directly based on NASA.",
+  "photos": {
+    "auckland": {
+      "caption": "Auckland Sky Tower • 2023",
+      "credit": "Username206 • CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Auckland_NZ_New_Year_2023_Fireworks.jpg",
+      "sha256": "eb3e47c124be8c95c0a9b53d4f249b0ca6aabab87793bfa19c8b206272b2e0fe"
+    },
+    "sydney": {
+      "caption": "Sydney Limanı • 2011–12 yılbaşı",
+      "credit": "Nigel Howe • CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Fireworks_(6646871239).jpg",
+      "sha256": "06d218626d07f9f27c2f7500be03a2211cb5f3724aad6f80335cb40c83a17e31"
+    },
+    "london": {
+      "caption": "Londra • 1 Ocak 2016",
+      "credit": "Tony Hisgett • CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Start_of_the_London_New_Year_Fireworks_2016_(24133578295).jpg",
+      "sha256": "2b096819feb70aac109ef720fd30dd82ce3d67ca356972a8086e6a344eed1a32"
+    },
+    "ny": {
+      "caption": "Times Square yılbaşı topu • 2024",
+      "credit": "Scu ba • CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:One_Times_Square_New_Year%27s_Ball.jpg",
+      "sha256": "e16cf8ca67a0ef8d76e1c3a743c249e67e4357fc364788a4a5a6f47b041e72e3"
+    },
+    "total": {
+      "caption": "Dallas • 8 Nisan 2024 tam tutulma",
+      "credit": "NASA / Keegan Barber • Kamu malı",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Total_Solar_Eclipse_(NHQ202404080101).jpg",
+      "sha256": "11e8b27a377777e88d09f9ca5abae690f630b0ca47db3e847e5dbf368fdcdddb"
+    },
+    "partial": {
+      "caption": "Indianapolis • 8 Nisan 2024 parçalı tutulma",
+      "credit": "NASA / Joel Kowsky • Kamu malı",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Total_Solar_Eclipse_(NHQ202404080305).jpg",
+      "sha256": "2c62a110d054352e79a78bb2c2675f695c19b83a4888786154d4c0ff8f57ecbe"
+    },
+    "glasses": {
+      "caption": "Washington • 8 Nisan 2024 güvenli gözlem",
+      "credit": "NASA / Connie Moore • Kamu malı",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Total_Solar_Eclipse_(NHQ202404080214).jpg",
+      "sha256": "9590bd1a6cde73d64369f1fc760e9ac98d098d06402851067737ae6cfcf3a769"
+    }
+  },
+  "rights": "Original reporting and narration, licensed CC source photos and NASA government photos as separated scaled archive images with credit. No third-party music or video, no claim source-photo copyright ownership."
+}

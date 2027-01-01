@@ -1,0 +1,21 @@
+{
+  "frames": 6248,
+  "seconds": 208.26666666666668,
+  "bytes": 7063936,
+  "sha256": "7a983d8cbafef8ef9605ad3e746bcdc8dfc948e437ce4a1c16bde80d512d1ecd",
+  "decode": "PASS",
+  "turns": [
+    "11-f",
+    "12-m",
+    "13-f",
+    "14-m",
+    "15-f",
+    "16-m",
+    "17-f",
+    "18-m",
+    "19-f"
+  ],
+  "hostTurns": [
+    "19-f"
+  ]
+}
