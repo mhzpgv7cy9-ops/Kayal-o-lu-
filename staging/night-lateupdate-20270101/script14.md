@@ -2,11 +2,11 @@
 
 ## MURADİYE | EĞİTİME 1 HAFTA ARA
 
-Van'ın Muradiye ilçesinde eğitime bir hafta ara verilmesi kararlaştırıldı. İlçede yirmi ve yirmi bir Aralık tarihlerinde meydana gelen beş virgül yedi ve beş virgül dört büyüklüğündeki depremlerin ardından alınan karara göre dört Ocak Pazartesi gününden sekiz Ocak Cuma gününe kadar ilçedeki resmi ve özel eğitim kurumlarında ders yapılmayacak. Engelli, hamile veya kronik hastalığı bulunan kamu personeli ile sıfır altı yaş arasında çocuğu bulunan anneler de aynı günlerde idari izinli sayılacak. Karar Muradiye ilçe geneli için geçerli.
+Van'ın Muradiye ilçesinde eğitime bir hafta ara verilmesi kararlaştırıldı. İlçede yirmi ve yirmi bir Aralık tarihlerinde meydana gelen beş tam onda yedi ve beş tam onda dört büyüklüğündeki depremlerin ardından alınan karara göre dört Ocak Pazartesi gününden sekiz Ocak Cuma gününe kadar ilçedeki resmi ve özel eğitim kurumlarında ders yapılmayacak. Engelli, hamile veya kronik hastalığı bulunan kamu personeli ile sıfır ile altı yaş arasında çocuğu bulunan anneler de aynı günlerde idari izinli sayılacak. Karar Muradiye ilçe geneli için geçerli.
 
 ## BEYAZ ET | BAKANLIK AÇIKLAMASI
 
-Beyaz et üretimi ve arzıyla ilgili bugün yeni bir açıklama yapıldı. Tarım ve Orman Bakanlığı, bazı yetiştiricilerin üretimi durdurma girişimini değerlendirdi. Bakanlığın paylaştığı rakamlara göre ilgili birliğin üyeleri, toplam etlik kanatlı işletmelerinin yüzde yedi virgül altısını oluşturuyor. Üyelerin kayıtlı yetiştirme kapasitesinin toplam içindeki payı yüzde bir virgül bir, mevcut hayvan sayısındaki payı ise yaklaşık yüzde iki virgül altı. Aralık ayı itibarıyla ticari etlik tavuk işletmelerindeki hayvan sayısı yüz elli beş buçuk milyon olarak açıklandı.
+Beyaz et üretimi ve arzıyla ilgili bugün yeni bir açıklama yapıldı. Tarım ve Orman Bakanlığı, bazı yetiştiricilerin üretimi durdurma girişimini değerlendirdi. Bakanlığın paylaştığı rakamlara göre ilgili birliğin üyeleri, toplam etlik kanatlı işletmelerinin yüzde yedi tam onda altısını oluşturuyor. Üyelerin kayıtlı yetiştirme kapasitesinin toplam içindeki payı yüzde bir tam onda bir, mevcut hayvan sayısındaki payı ise yaklaşık yüzde iki tam onda altı. Aralık ayı itibarıyla ticari etlik tavuk işletmelerindeki hayvan sayısı yüz elli beş buçuk milyon olarak açıklandı.
 
 ## BEYAZ ET | ARZ VE FİYAT TAKİBİ
 
