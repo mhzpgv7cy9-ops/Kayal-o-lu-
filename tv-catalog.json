@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T17:04:15Z",
+  "updatedAt": "2027-01-01T17:36:06Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5475,6 +5475,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "1 Ocak 2027; genç satranç dünya sıralaması, Antalya takvimi, Barcelona yeni başantrenör ve dart çeyrek finalleri; tarihli ve lisanslı arşiv görselleri; tüm A/V doğrulandı.",
       "publishedAt": "2027-01-01T17:04:15Z"
+    },
+    {
+      "id": "6ab353363eace216ff6dc67b0278aeac3e895f1470140c24b125bbd60701fbe5",
+      "sha256": "6ab353363eace216ff6dc67b0278aeac3e895f1470140c24b125bbd60701fbe5",
+      "title": "22.00 | Gece Bülteni • Eğitim, beyaz et ve akşamın spor gelişmeleri",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 191,
+      "bytes": 12293429,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9470a8c60cc7dde5969e283005e0a1f07c4c774b/staging/night-lateupdate-20270101/section14/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9470a8c60cc7dde5969e283005e0a1f07c4c774b/staging/night-lateupdate-20270101/section14/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak 2027. Muradiye, beyaz et, İngiltere tütün düzenlemesi, tamamlanan futbol ve tenis karşılaşmaları. 8 sn gerçek CC0 temsili hareketli video, arşiv tarihli, tam A/V decode ve etiket QA.",
+      "publishedAt": "2027-01-01T17:36:06Z"
     }
   ],
   "retiredIds": [
