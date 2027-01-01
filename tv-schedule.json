@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2027-01-01T10:41:00Z",
+  "updatedAt": "2027-01-01T11:20:06Z",
   "days": [
     {
       "date": "2026-12-30",
@@ -199,6 +199,7 @@
         "culture": {
           "programId": "2027-01-01-culture",
           "items": [
+            "fd5e8db8680eed63038f91dcd320b476d722b6660d359eded1e5be9f2a811f3f",
             "17107c1b20aa76bb5ace91b75c79d844ed7cb062e6595784a99bef4b4617385e",
             "4838cab1a4d025cccf1e469be1f4c6bf562fc60c7b56cd7179685928afde973f",
             "0bdaab8cd8a9e4e5d20e4c15c8cdc1212cadf5bc4b8f2a0a3c7e6d65cf7b8c3d",
@@ -351,7 +352,10 @@
           "programId": "2027-01-01-brief",
           "items": [
             "00ab3233add771bb5c8ad533a6d55b42bac2b406150935053abd84dd44cf3620",
-            "b2d3a038b23ab2dcec33f7cc8860df06eaaf338f55053713ab25bd8ef74add5f"
+            "f1289aa654938d142cfe987a8dfc2ca67676291072119e209e454946dd32d876",
+            "b2d3a038b23ab2dcec33f7cc8860df06eaaf338f55053713ab25bd8ef74add5f",
+            "e75282d9d49fac52e2d17d4c5976a1b777c8d5e7c72b702ec573a73dec273786",
+            "31a0c3ba1622918c0d583c649684b7c9f2a128abe5117fbdad6d4dcd2f4af5cc"
           ]
         }
       }

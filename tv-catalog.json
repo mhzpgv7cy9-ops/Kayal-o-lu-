@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T10:41:00Z",
+  "updatedAt": "2027-01-01T11:20:06Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -4275,6 +4275,66 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "Özgün anlatım, lisanslı ve tarihli arşiv görselleri; tam A/V decode, SHA ve boyut doğrulandı. Müzik yok.",
       "publishedAt": "2027-01-01T10:41:00Z"
+    },
+    {
+      "id": "fd5e8db8680eed63038f91dcd320b476d722b6660d359eded1e5be9f2a811f3f",
+      "sha256": "fd5e8db8680eed63038f91dcd320b476d722b6660d359eded1e5be9f2a811f3f",
+      "title": "15.00 | Kültür Sanat Ajandası • Manisa ve İzmir Ocak etkinlikleri",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 373,
+      "bytes": 22145408,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7200d28eac9c56fb0d9b82e310df4d4f6ac912a5/staging/culture-agenda-20270101/section01/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7200d28eac9c56fb0d9b82e310df4d4f6ac912a5/staging/culture-agenda-20270101/section01/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak haber ve etkinlik verileri, özgün Münevver V7 Türkçe anlatımı, lisanslı tarihli arşiv görselleri. Tam A/V decode, SHA ve boyut doğrulandı. -17.1 LUFS, -4.8 dBTP; müzik yok.",
+      "publishedAt": "2027-01-01T11:20:06Z"
+    },
+    {
+      "id": "f1289aa654938d142cfe987a8dfc2ca67676291072119e209e454946dd32d876",
+      "sha256": "f1289aa654938d142cfe987a8dfc2ca67676291072119e209e454946dd32d876",
+      "title": "16.00 | Ara Haber • Soma, Manisa, Ege gündemi",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 208,
+      "bytes": 9543813,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/18de06e27b9600d72175595f4bd5db98a0aa90aa/staging/brief-more-20270101/section05/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/18de06e27b9600d72175595f4bd5db98a0aa90aa/staging/brief-more-20270101/section05/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak haber ve etkinlik verileri, özgün Münevver V7 Türkçe anlatımı, lisanslı tarihli arşiv görselleri. Tam A/V decode, SHA ve boyut doğrulandı. -18.2 LUFS, -5.6 dBTP; müzik yok.",
+      "publishedAt": "2027-01-01T11:20:06Z"
+    },
+    {
+      "id": "e75282d9d49fac52e2d17d4c5976a1b777c8d5e7c72b702ec573a73dec273786",
+      "sha256": "e75282d9d49fac52e2d17d4c5976a1b777c8d5e7c72b702ec573a73dec273786",
+      "title": "16.00 | Ara Haber • Ekonomi ve Yeni Yıl Düzenlemeleri",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 256,
+      "bytes": 11530931,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/cb1f651dbff027c9a541c8c7a24146cd9f34d899/staging/brief-more-20270101/section03/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/cb1f651dbff027c9a541c8c7a24146cd9f34d899/staging/brief-more-20270101/section03/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak haber ve etkinlik verileri, özgün Münevver V7 Türkçe anlatımı, lisanslı tarihli arşiv görselleri. Tam A/V decode, SHA ve boyut doğrulandı. -18.1 LUFS, -5.5 dBTP; müzik yok.",
+      "publishedAt": "2027-01-01T11:20:06Z"
+    },
+    {
+      "id": "31a0c3ba1622918c0d583c649684b7c9f2a128abe5117fbdad6d4dcd2f4af5cc",
+      "sha256": "31a0c3ba1622918c0d583c649684b7c9f2a128abe5117fbdad6d4dcd2f4af5cc",
+      "title": "16.00 | Ara Haber • Hentbol, Voleybol, Tenis ve Dart",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 301,
+      "bytes": 13625936,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/0721bb1ec581e943bf56d05120a96d79f1060a8e/staging/brief-more-20270101/section04/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/0721bb1ec581e943bf56d05120a96d79f1060a8e/staging/brief-more-20270101/section04/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak haber ve etkinlik verileri, özgün Münevver V7 Türkçe anlatımı, lisanslı tarihli arşiv görselleri. Tam A/V decode, SHA ve boyut doğrulandı. -18.2 LUFS, -5.6 dBTP; müzik yok.",
+      "publishedAt": "2027-01-01T11:20:06Z"
     }
   ],
   "retiredIds": [
