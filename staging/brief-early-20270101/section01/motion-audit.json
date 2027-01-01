@@ -1,0 +1,344 @@
+[
+  {
+    "file": "00-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 28,
+      "blinks": [
+        [
+          1.6,
+          0.17
+        ]
+      ],
+      "audioRms": 0.046854715794324875
+    }
+  },
+  {
+    "file": "00-10.mp4",
+    "frames": 381,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "00-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 15,
+      "blinks": [
+        [
+          1.6,
+          0.17
+        ]
+      ],
+      "audioRms": 0.044461801648139954
+    }
+  },
+  {
+    "file": "01-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "a",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 24,
+      "blinks": [
+        [
+          1.77,
+          0.195
+        ]
+      ],
+      "audioRms": 0.04650411382317543
+    }
+  },
+  {
+    "file": "01-10.mp4",
+    "frames": 520,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "01-11.mp4",
+    "frames": 520,
+    "audit": {
+      "visual": "photo",
+      "photo": "Manisa Kuvay\u0131 Milliye ve Cumhuriyet An\u0131t\u0131 \u2022 29.04.2024"
+    }
+  },
+  {
+    "file": "01-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "a",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 25,
+      "blinks": [
+        [
+          1.77,
+          0.195
+        ]
+      ],
+      "audioRms": 0.04318379610776901
+    }
+  },
+  {
+    "file": "02-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "b",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 25,
+      "blinks": [
+        [
+          1.9400000000000002,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.04552357271313667
+    }
+  },
+  {
+    "file": "02-10.mp4",
+    "frames": 560,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "02-11.mp4",
+    "frames": 561,
+    "audit": {
+      "visual": "photo",
+      "photo": "Manisa Kuvay\u0131 Milliye ve Cumhuriyet An\u0131t\u0131 \u2022 29.04.2024"
+    }
+  },
+  {
+    "file": "02-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "b",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 16,
+      "blinks": [
+        [
+          1.9400000000000002,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.04687900096178055
+    }
+  },
+  {
+    "file": "03-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 28,
+      "blinks": [
+        [
+          2.1100000000000003,
+          0.17
+        ]
+      ],
+      "audioRms": 0.05443377420306206
+    }
+  },
+  {
+    "file": "03-10.mp4",
+    "frames": 502,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "03-11.mp4",
+    "frames": 503,
+    "audit": {
+      "visual": "photo",
+      "photo": "\u0130zmir ESHOT otob\u00fcsleri \u2022 2025"
+    }
+  },
+  {
+    "file": "03-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 20,
+      "blinks": [
+        [
+          2.1100000000000003,
+          0.17
+        ]
+      ],
+      "audioRms": 0.04718337953090668
+    }
+  },
+  {
+    "file": "04-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "a",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 29,
+      "blinks": [
+        [
+          2.2800000000000002,
+          0.195
+        ]
+      ],
+      "audioRms": 0.0521305575966835
+    }
+  },
+  {
+    "file": "04-10.mp4",
+    "frames": 486,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "04-11.mp4",
+    "frames": 486,
+    "audit": {
+      "visual": "photo",
+      "photo": "\u0130zmir ESHOT otob\u00fcsleri \u2022 2025"
+    }
+  },
+  {
+    "file": "04-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "a",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 13,
+      "blinks": [
+        [
+          2.2800000000000002,
+          0.195
+        ]
+      ],
+      "audioRms": 0.04128829389810562
+    }
+  },
+  {
+    "file": "05-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "b",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 28,
+      "blinks": [
+        [
+          2.45,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.05256624147295952
+    }
+  },
+  {
+    "file": "05-10.mp4",
+    "frames": 439,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "05-11.mp4",
+    "frames": 439,
+    "audit": {
+      "visual": "photo",
+      "photo": "\u0130zmir ESHOT otob\u00fcsleri \u2022 2025"
+    }
+  },
+  {
+    "file": "05-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "b",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 16,
+      "blinks": [
+        [
+          2.45,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.04488998278975487
+    }
+  },
+  {
+    "file": "06-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 30,
+      "blinks": [
+        [
+          2.62,
+          0.17
+        ]
+      ],
+      "audioRms": 0.0529545396566391
+    }
+  },
+  {
+    "file": "06-10.mp4",
+    "frames": 400,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "06-11.mp4",
+    "frames": 401,
+    "audit": {
+      "visual": "photo",
+      "photo": "Akhisar Stadyumu \u2022 18.11.2018"
+    }
+  },
+  {
+    "file": "06-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 17,
+      "blinks": [
+        [
+          2.62,
+          0.17
+        ]
+      ],
+      "audioRms": 0.045637812465429306
+    }
+  }
+]

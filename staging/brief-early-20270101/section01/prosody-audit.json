@@ -1,0 +1,37 @@
+[
+  {
+    "name": "01-story",
+    "frames": 591,
+    "seconds": 19.7
+  },
+  {
+    "name": "02-story",
+    "frames": 1250,
+    "seconds": 41.666666666666664
+  },
+  {
+    "name": "03-story",
+    "frames": 1331,
+    "seconds": 44.36666666666667
+  },
+  {
+    "name": "04-story",
+    "frames": 1215,
+    "seconds": 40.5
+  },
+  {
+    "name": "05-story",
+    "frames": 1182,
+    "seconds": 39.4
+  },
+  {
+    "name": "06-story",
+    "frames": 1088,
+    "seconds": 36.266666666666666
+  },
+  {
+    "name": "07-story",
+    "frames": 1011,
+    "seconds": 33.7
+  }
+]

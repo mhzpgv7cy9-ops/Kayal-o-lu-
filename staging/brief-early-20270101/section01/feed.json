@@ -1,0 +1,171 @@
+{
+  "headlines": [
+    {
+      "name": "01-story",
+      "shot": "c",
+      "lowerThird": "ARA HABER | 1 OCAK 2027",
+      "category": "ARA HABER",
+      "subtitle": "16.00 BÜLTENİ",
+      "rows": [
+        "Manisa ve Ege",
+        "Türkiye ve dünya",
+        "Spor gündemi"
+      ],
+      "narration": "İyi günler. Ben Münevver Şimşek. Yeni yılın ilk gününde Kayalıoğluspor Televizyonu Ara Haber ile karşınızdayız. Manisa ve Ege’deki gelişmeler, önümüzdeki günlerin kamu hizmeti ve yatırım gündemi, Türkiye ve dünya haberleri ile sporun öne çıkan başlıkları sırayla ekranınıza gelecek. İlk olarak Manisa’ya dönüyoruz.",
+      "photo": [],
+      "pauseAfterMs": 410,
+      "sources": []
+    },
+    {
+      "name": "02-story",
+      "shot": "a",
+      "lowerThird": "AKHİSAR | OCAK AYINDA KAVŞAK İHALELERİ",
+      "category": "MANİSA",
+      "subtitle": "Belediyenin ilan edilen yatırım takvimi",
+      "rows": [
+        "Hüseyin Eryılmaz Köprülü Kavşağı",
+        "Hilaliye Köprülü Kavşağı",
+        "Ocak 2027 için ihale hedefi"
+      ],
+      "narration": "Akhisar’ın ulaşım gündeminde iki köprülü kavşak projesi var. Manisa Büyükşehir Belediye Meclisinde Kasım ayında görüşülen iki bin yirmi yedi yılı performans programına ilişkin açıklamada, Hüseyin Eryılmaz ve Hilaliye köprülü kavşaklarının ihalesinin Ocak ayında yapılması öngörüldü. Yeni yılın ilk günü itibarıyla girilen takvim, bu projelerin ihale aşaması açısından önem taşıyor. Açıklanan planın gerçekleşmesi, ilçedeki ulaşım altyapısının yenilenmesi sürecinde bir adım olacak. Kesin ihale günü ve yol çalışmalarına ilişkin duyurular ayrı süreçler. Akhisar’da yaşayanlar için güzergâh değişiklikleri olduğunda güncel ulaşım duyurularını takip etmek yararlı olacak.",
+      "photo": [
+        "manisa"
+      ],
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.manisa.bel.tr/t7_buyuksehir-belediye-meclisi.aspx?sayfa=haber&sid=46461"
+      ]
+    },
+    {
+      "name": "03-story",
+      "shot": "b",
+      "lowerThird": "MANİSA | İLÇELERE YÖNELİK YATIRIMLAR",
+      "category": "MANİSA",
+      "subtitle": "2027 ve 2028 hedefleri",
+      "rows": [
+        "Kula ve Sarıgöl otogarları",
+        "Kırkağaç ve Gölmarmara gençlik merkezleri",
+        "Yeni köprü yatırımları"
+      ],
+      "narration": "Manisa’nın diğer ilçelerinde de yatırım gündemi hareketli. Büyükşehir Belediye Meclisine sunulan planda Kula ve Sarıgöl otogarlarıyla birlikte Kırkağaç ve Gölmarmara gençlik merkezleri yer alıyor. Eski Devlet Hastanesi Kavşağı ve ilçelerde planlanan köprü çalışmaları da önümüzdeki dönem için belediyenin gündemine alındı. Belediye Başkanı Besim Dutlulu, yatırımların iki bin yirmi yedi ve iki bin yirmi sekiz yılları boyunca altyapıyı güçlendirmesini hedeflediklerini açıklamıştı. Gençlik merkezlerinin mahallelerde eğitim, sosyal etkinlik ve spor olanaklarına katkı sunması bekleniyor. Projelerin her birinde ihale, yapım ve hizmete açılma ayrı aşamalar; açıklanan hedefler tamamlanmış yatırımlar olarak değerlendirilmemeli.",
+      "photo": [
+        "manisa"
+      ],
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.manisa.bel.tr/t7_buyuksehir-belediye-meclisi.aspx?sayfa=haber&sid=46461"
+      ]
+    },
+    {
+      "name": "04-story",
+      "shot": "c",
+      "lowerThird": "İZMİR | ESHOT 2026 DEĞERLENDİRMESİ",
+      "category": "EGE",
+      "subtitle": "1 Ocak tarihli belediye açıklaması",
+      "rows": [
+        "144 yeni otobüs",
+        "164,3 milyon TL ekonomik katkı",
+        "630 araç 2027 hedefi"
+      ],
+      "narration": "İzmir Büyükşehir Belediyesinin bugün yayımladığı ESHOT değerlendirmesine göre, geçen yıl toplu ulaşım filosuna yüz kırk dört yeni otobüs katıldı. İşletmenin ekonomik katkısı yüz altmış dört milyon üç yüz bin lira olarak açıklandı. İki bin yirmi yedi yılı için ise altı yüz otuz yeni araçlık hedef bulunuyor. Belediyenin açıklamasında akıllı ulaşım uygulamaları, filo yenilemesi ve işletme kaynaklarının verimli kullanılması öne çıkarıldı. Yeni araç yatırımları tamamlandığında toplu taşıma filosunun yenilenmesine katkı sağlayacak. Bugünkü açıklama İzmir’in ulaşım hizmetlerinin geçen yılki performansını ve yeni yıl hedeflerini aynı çerçevede ortaya koyuyor.",
+      "photo": [
+        "eshot"
+      ],
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.izmir.bel.tr/tr/Haberler/eshot-hem-tasarruf-etti-hem-filosunu-guclendirdi/60156/156"
+      ]
+    },
+    {
+      "name": "05-story",
+      "shot": "a",
+      "lowerThird": "İZMİR | AKTARMA VE SU TASARRUFU",
+      "category": "EGE",
+      "subtitle": "ESHOT 2026 verileri",
+      "rows": [
+        "90 dakika ücretsiz aktarma",
+        "2,5 milyar TL yolcu tasarrufu",
+        "17,45 milyon litre su yeniden kullanıldı"
+      ],
+      "narration": "ESHOT’un açıkladığı diğer veriler yolcular ve çevre için dikkat çekici. Doksan dakika ücretsiz aktarma uygulaması sayesinde İzmir Büyükşehir Belediyesi yaklaşık iki buçuk milyar liralık yolcu tasarrufu hesapladı. Otobüslerin yıkama işleminde suyun yüzde yetmiş beşi yeniden kazanıldı. Geçen yıl on yedi milyon dört yüz elli bin litre su yeniden kullanılırken, bu uygulamanın iki milyon dört yüz otuz bin lira tasarruf sağladığı bildirildi. Toplu taşıma işletmelerinde araç bakımı, enerji ve su tüketimi birlikte değerlendiriliyor. Yatırım ve tasarruf kalemlerinin ayrıntıları, belediyelerin yıl sonu verilerinde takip edilebiliyor.",
+      "photo": [
+        "eshot"
+      ],
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.izmir.bel.tr/tr/Haberler/eshot-hem-tasarruf-etti-hem-filosunu-guclendirdi/60156/156"
+      ]
+    },
+    {
+      "name": "06-story",
+      "shot": "b",
+      "lowerThird": "İZMİR | TATİL GÜNÜ ULAŞIM",
+      "category": "EGE",
+      "subtitle": "1 Ocak Cuma",
+      "rows": [
+        "ESHOT: pazar günü tarifesi",
+        "İZDENİZ: hafta sonu tarifesi",
+        "Sefer saatlerini güncel tarifeden kontrol edin"
+      ],
+      "narration": "Bugün İzmir’e gidecek izleyicilerimiz için toplu taşıma tarife bilgisi de var. İzmir Büyükşehir Belediyesinin yılbaşı için yayımladığı ulaşım planına göre bir Ocak resmi tatilinde ESHOT pazar günü tarifesini uyguluyor. İZDENİZ gemilerinin bugünkü seferleri hafta sonu tarifesine göre düzenlendi. Yılbaşı gecesi uzatılan otobüs seferleri ise geceye özel uygulamaydı. Gün içinde hatların hareket saatleri ve aktarma seçenekleri, ilgili kurumların güncel tarifelerinden kontrol edilebilir. Özellikle Manisa’dan İzmir’e geçecek vatandaşların dönüş saatlerini önceden planlaması faydalı olabilir.",
+      "photo": [
+        "eshot"
+      ],
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.izmir.bel.tr/tr/Haberler/izmir-de-yilbasi-gecesi-toplu-ulasima-ek-sefer-duzenlemesi/60131/156"
+      ]
+    },
+    {
+      "name": "07-story",
+      "shot": "c",
+      "lowerThird": "MANİSA | PAZAR GÜNÜ AMATÖR FUTBOL",
+      "category": "MANİSA • SPOR",
+      "subtitle": "ASKF 19. hafta bülteni",
+      "rows": [
+        "3 Ocak 13.00 Çatalköprü–Ege Spor",
+        "14.00 Ahmetli Bld.–Turgutlu Futbol",
+        "15.30 Turgutlu Avşar–Kasaba"
+      ],
+      "narration": "Manisa Amatör Spor Kulüpleri Federasyonu tarafından yayımlanan on dokuzuncu hafta bülteninde, bu Pazar Birinci Amatör Lig’de üç karşılaşma bulunuyor. Atatepe’de saat on üçte Çatalköprü ile Ege Spor, Ahmetli’de saat on dörtte Ahmetli Belediyespor ile Turgutlu Futbol ve yeniden Atatepe’de saat on beş otuzda Turgutlu Avşar ile Kasaba karşılaşacak. Akhisar grubunda Karabulutspor ile Kayalıoğluspor maçı on Ocak saat on üçte Kovalık’ta planlanmış durumda. Maç haftasının kesin programını federasyon duyurusundan takip edeceğiz.",
+      "photo": [
+        "15"
+      ],
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    }
+  ],
+  "photos": {
+    "manisa": {
+      "file": "manisa.jpg",
+      "label": "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024",
+      "credit": "BSRF",
+      "license": "CC BY-SA 4.0",
+      "note": "Kent görüntüsü. creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuva-yi_Milliye_Monument_01.jpg",
+      "sha256": "0550a8e9b77bb255105d5cb3aa66f4df328396dc1f9ced9456798b9c4535f602"
+    },
+    "eshot": {
+      "file": "eshot.jpg",
+      "label": "İzmir ESHOT otobüsleri • 2025",
+      "credit": "Satirdan kahraman",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • resized JPEG • archive image",
+      "source": "https://commons.wikimedia.org/wiki/File%3AESHOT_Otob%C3%BCsleri.jpg",
+      "sha256": "359f360c30ab0716ac59e0fb6e82228eb7cc928a625c779d6896d490e620a6ea",
+      "originalAssetSha256": "e7154f132695f24bbeb417bf907d741574e55b81bdf934e50bfe6fc6ed11dd6e"
+    },
+    "15": {
+      "file": "photo15.jpg",
+      "label": "Akhisar Stadyumu • 18.11.2018",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Spor_Toto_Akhisar_Stadyumu_20181118_(1).jpg",
+      "credit": "Sakhalinio",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "dbd6d27b011ed20565354daf2febd9ab93c5a85e755e5539eb20f2cd0ea53eb1",
+      "originalAssetSha256": "85ea74b0d52c1646a7abed31a7a85049b119a4174490a59e6c0d9c699d0f3cde"
+    }
+  }
+}

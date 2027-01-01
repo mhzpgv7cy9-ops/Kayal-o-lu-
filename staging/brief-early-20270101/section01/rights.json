@@ -1,0 +1,80 @@
+{
+  "date": "2027-01-01",
+  "programme": "Ara Haber",
+  "section": "Manisa ve Ege",
+  "sourceAsOf": "13.15 TSİ",
+  "sources": [
+    {
+      "title": "ARA HABER | 1 OCAK 2027",
+      "urls": []
+    },
+    {
+      "title": "AKHİSAR | OCAK AYINDA KAVŞAK İHALELERİ",
+      "urls": [
+        "https://www.manisa.bel.tr/t7_buyuksehir-belediye-meclisi.aspx?sayfa=haber&sid=46461"
+      ]
+    },
+    {
+      "title": "MANİSA | İLÇELERE YÖNELİK YATIRIMLAR",
+      "urls": [
+        "https://www.manisa.bel.tr/t7_buyuksehir-belediye-meclisi.aspx?sayfa=haber&sid=46461"
+      ]
+    },
+    {
+      "title": "İZMİR | ESHOT 2026 DEĞERLENDİRMESİ",
+      "urls": [
+        "https://www.izmir.bel.tr/tr/Haberler/eshot-hem-tasarruf-etti-hem-filosunu-guclendirdi/60156/156"
+      ]
+    },
+    {
+      "title": "İZMİR | AKTARMA VE SU TASARRUFU",
+      "urls": [
+        "https://www.izmir.bel.tr/tr/Haberler/eshot-hem-tasarruf-etti-hem-filosunu-guclendirdi/60156/156"
+      ]
+    },
+    {
+      "title": "İZMİR | TATİL GÜNÜ ULAŞIM",
+      "urls": [
+        "https://www.izmir.bel.tr/tr/Haberler/izmir-de-yilbasi-gecesi-toplu-ulasima-ek-sefer-duzenlemesi/60131/156"
+      ]
+    },
+    {
+      "title": "MANİSA | PAZAR GÜNÜ AMATÖR FUTBOL",
+      "urls": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "manisa.jpg",
+      "label": "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024",
+      "credit": "BSRF",
+      "license": "CC BY-SA 4.0",
+      "note": "Kent görüntüsü. creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuva-yi_Milliye_Monument_01.jpg",
+      "sha256": "0550a8e9b77bb255105d5cb3aa66f4df328396dc1f9ced9456798b9c4535f602"
+    },
+    {
+      "file": "eshot.jpg",
+      "label": "İzmir ESHOT otobüsleri • 2025",
+      "credit": "Satirdan kahraman",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • resized JPEG • archive image",
+      "source": "https://commons.wikimedia.org/wiki/File%3AESHOT_Otob%C3%BCsleri.jpg",
+      "sha256": "359f360c30ab0716ac59e0fb6e82228eb7cc928a625c779d6896d490e620a6ea",
+      "originalAssetSha256": "e7154f132695f24bbeb417bf907d741574e55b81bdf934e50bfe6fc6ed11dd6e"
+    },
+    {
+      "file": "photo15.jpg",
+      "label": "Akhisar Stadyumu • 18.11.2018",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Spor_Toto_Akhisar_Stadyumu_20181118_(1).jpg",
+      "credit": "Sakhalinio",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "dbd6d27b011ed20565354daf2febd9ab93c5a85e755e5539eb20f2cd0ea53eb1",
+      "originalAssetSha256": "85ea74b0d52c1646a7abed31a7a85049b119a4174490a59e6c0d9c699d0f3cde"
+    }
+  ],
+  "audio": "Original script; approved Münevver V7 local synthetic voice; no music or protected video."
+}

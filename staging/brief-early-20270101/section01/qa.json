@@ -1,0 +1,22 @@
+{
+  "duration": 255.6,
+  "frames": 7668,
+  "bytes": 14081136,
+  "sha256": "00ab3233add771bb5c8ad533a6d55b42bac2b406150935053abd84dd44cf3620",
+  "lufs": -18.2,
+  "truePeakDBTP": -4.4,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Manisa Kuvay\u0131 Milliye ve Cumhuriyet An\u0131t\u0131 \u2022 29.04.2024",
+    "Manisa Kuvay\u0131 Milliye ve Cumhuriyet An\u0131t\u0131 \u2022 29.04.2024",
+    "\u0130zmir ESHOT otob\u00fcsleri \u2022 2025",
+    "\u0130zmir ESHOT otob\u00fcsleri \u2022 2025",
+    "\u0130zmir ESHOT otob\u00fcsleri \u2022 2025",
+    "Akhisar Stadyumu \u2022 18.11.2018"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}
