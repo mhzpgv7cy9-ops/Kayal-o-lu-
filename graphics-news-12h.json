@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T09:15:11Z",
+  "checkedAt": "2027-01-01T10:12:37Z",
   "headlines": [
+    {
+      "source": "United Cup resmî maç raporu",
+      "url": "https://www.unitedcup.com/en/media/news/croatia-kazakhstan-united-cup-2027-friday",
+      "publishedAt": "2027-01-01T10:12:37Z",
+      "category": "TENİS • UNITED CUP",
+      "title": "Hırvatistan, Kazakistan’ı 2–1 yendi",
+      "body": "Dino Prižmić 4–6, 6–3, 6–4; Putintseva 7–5, 6–3. Karışık çiftlerde Donna Vekić ve Mate Pavić, Kulambayeva–Şevçenko’yu 6–4, 2–6, 10–3 yendi."
+    },
     {
       "source": "ESPN NBA maç verisi • 1 Ocak program kontrolü",
       "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101",
@@ -35,14 +43,6 @@
       "body": "3 Ocak 18.00 Akhisar Gücü–Al-Ka Altın Kanatlar (Akhisar Spor Salonu). 2 Ocak 12.30 Manisa BBSK–Karşıyaka; 3 Ocak 14.00 Turgutlu Bld.–Arkas Spor."
     },
     {
-      "source": "United Cup resmî sitesi • 1 Ocak sabah maç sonucu",
-      "url": "https://www.unitedcup.com/en/media/news/croatia-kazakhstan-united-cup-2027-friday",
-      "publishedAt": "2027-01-01T07:13:25Z",
-      "category": "TENİS • TEKLER MAÇ SONU",
-      "title": "Putintseva, Vekić karşısında kazandı",
-      "body": "United Cup • 1 Ocak sabah tekler maçı: Yulia Putintseva, Donna Vekić’i 7-5, 6-3 ile mağlup etti. İki takım ilk iki tekler maçından birer galibiyet aldı."
-    },
-    {
       "source": "Manisa ASKF • planlanan fikstür kontrolü",
       "url": "https://manisaaskf.com.tr/fikstur?season=1&league=4&group=28&week=11",
       "publishedAt": "2027-01-01T07:13:25Z",
@@ -73,14 +73,6 @@
       "category": "TÜRKİYE • SÜPER KUPA FİKSTÜR",
       "title": "Süper Kupa yarı finalleri 4 ve 5 Ocak",
       "body": "4 Ocak 20.30 Galatasaray–Konyaspor Adana’da; 5 Ocak 20.30 Trabzonspor–Fenerbahçe İzmir’de. Final 9 Ocak."
-    },
-    {
-      "source": "United Cup resmî sitesi",
-      "url": "https://www.unitedcup.com/en/media/news/croatia-kazakhstan-united-cup-2027-friday",
-      "publishedAt": "2027-01-01T05:05:10Z",
-      "category": "TENİS • MAÇ SONU",
-      "title": "Dino Prižmić, Aleksandr Şevçenko'yu 2–1 yendi",
-      "body": "Perth A Grubu’nun ilk tekler karşılaşmasında 4-6, 6-3, 6-4. Prižmić ikinci sette 0-3'ten dönerek Hırvatistan'a ilk maç galibiyetini getirdi."
     },
     {
       "source": "ESPN NBA maç verisi",
