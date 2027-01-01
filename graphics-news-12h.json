@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T13:18:42Z",
+  "checkedAt": "2027-01-01T13:39:56Z",
   "headlines": [
     {
-      "source": "The Guardian canlı maç takibi • 16.18 TSİ",
+      "source": "The Guardian canlı maç takibi • 16.39 TSİ",
       "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
-      "publishedAt": "2027-01-01T13:17:47Z",
+      "publishedAt": "2027-01-01T13:39:40Z",
       "category": "DÜNYA • DART CANLI",
-      "title": "Soutar 1–1 Joyce | 16.18 TSİ",
-      "body": "Dünya Dart Şampiyonası çeyrek finalinde Alan Soutar ikinci seti 3–2 kazandı. Sonuç değil, 16.18 itibarıyla skor."
+      "title": "Soutar 1–3 Joyce | 16.39 TSİ",
+      "body": "Dünya Dart Şampiyonası çeyrek finalinde Ryan Joyce dördüncü seti 3–0 aldı. 16.39 itibarıyla set skoru 1–3; maç sürüyor."
     },
     {
       "source": "TFF • 1 Ocak tarihli açıklama",
@@ -204,3 +204,4 @@
     }
   ]
 }
+
