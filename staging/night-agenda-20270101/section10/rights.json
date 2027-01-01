@@ -1,0 +1,99 @@
+{
+  "date": "2027-01-01",
+  "title": "Gece Bülteni • 2027 Ocak dünya ajandası",
+  "photos": {
+    "braille": {
+      "file": "braille.jpg",
+      "label": "Braille yazısıyla okuma • 2010",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:IMG_0086_Braille_finger.JPG",
+      "credit": "Eddau",
+      "note": "Temsili görsel | http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "visualKind": "representative",
+      "sha256": "f847096637b0be29edb8a0cd6cc5bf3f6cea3aa68335805a757ed52771ca05f3",
+      "originalAssetSha256": "4546d8d84d32f44365de5804fe8a24ca7a3637c255e224cf4341343009fedf04"
+    },
+    "braillebook": {
+      "file": "braillebook.jpg",
+      "label": "Braille ders kitabı • 2009",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Braille_textbook.jpg",
+      "credit": "Basilio Briceño",
+      "note": "Temsili görsel | https://creativecommons.org/licenses/by/2.0",
+      "visualKind": "representative",
+      "sha256": "b62e295f440142c49c2ee706f607005c11610f4436ea89c44fef4f0749fcd7c8",
+      "originalAssetSha256": "cc748a8eca09399beffada867cd14c680d34dabfff0bd658e6779acea1f3a224"
+    },
+    "sardis": {
+      "file": "sardis.jpg",
+      "label": "Sardes Artemis Tapınağı • 2004",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sardis_Sanctuary_of_Artemis_in_2004_5427.jpg",
+      "credit": "Dosseman",
+      "note": "Arşiv gösterimi | https://creativecommons.org/licenses/by-sa/4.0",
+      "visualKind": "archive",
+      "sha256": "2b70599f56ea3d11a9840f69f11edb9f9db7026aa9790f2bc9bde0427ca57849",
+      "originalAssetSha256": "41ae7df4cf1a9d635c0bdfa2f3a9250d7e3eda8f4624c691772608e964c6697e"
+    },
+    "school": {
+      "file": "school.jpg",
+      "label": "Nesin Matematik Köyü • 2018",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg",
+      "credit": "Raicem",
+      "note": "Temsili görsel | https://creativecommons.org/licenses/by-sa/4.0",
+      "visualKind": "representative",
+      "sha256": "f85bc0fa968c53af9405b41efd8a98d1ad05918a8bb0d1895571dd9b2a6f0ef3",
+      "originalAssetSha256": "feffc88a34839edac97c1ba95002299c2d20116b7e72343dedb4dcb827674e0c"
+    },
+    "sardis2": {
+      "file": "sardis2.jpg",
+      "label": "Sardes gymnasium • 2003",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:SardisGymnasium1February2003.JPG",
+      "credit": "AtilimGunesBaydin",
+      "note": "Arşiv gösterimi | https://creativecommons.org/publicdomain/mark/1.0/",
+      "visualKind": "archive",
+      "sha256": "b68245b137e8bfc4cca561b8def08419798db746ce43ad3b7d438e2cad6c127f",
+      "originalAssetSha256": "00510eea5a2563f7d3cc8a06260491ac74d56322007a1da9a2e69dad6ffa1019"
+    },
+    "sun": {
+      "file": "sun.jpg",
+      "label": "Türkiye’de güneş enerjisi santrali • temsili",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Solar_panel_array_on_mountain_slopes_in_Turkey.jpg",
+      "credit": "Flyttblock",
+      "note": "Temsili görsel | https://creativecommons.org/licenses/by-sa/4.0",
+      "visualKind": "representative",
+      "sha256": "56ade5af7c4f3bee81e80b2f67e218662839f42e76a8ea14fa1e106ea34adecc",
+      "originalAssetSha256": "90307978424d0a529c1f5113bd54f0b62142c498f57116457ea2cd8eb2369336"
+    },
+    "wind": {
+      "file": "wind.jpg",
+      "label": "Bursa–İzmir yolu, rüzgâr türbinleri • 2013",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Wind_turbines_Turkey_2013_3.jpg",
+      "credit": "Karelj",
+      "note": "Temsili görsel | https://creativecommons.org/licenses/by-sa/3.0",
+      "visualKind": "representative",
+      "sha256": "a12ac03701dea9442858c368052172432b545493c14c57cceb17e9d0446a69b2",
+      "originalAssetSha256": "96444589a88c3b8feb7f0b5e90b6cc19fbbd593d2a7fb3cffce329e7a6af5427"
+    }
+  },
+  "facts": [
+    "https://mandates.un.org/mandate/A/RES/80/115",
+    "https://mandates.un.org/mandate/A/RES/78/260",
+    "https://whc.unesco.org/en/list/1731/",
+    "https://www.un.org/en/desa/world-braille-day-highlights-importance-accessible-information",
+    "https://mandates.un.org/mandate/A/RES/73/161",
+    "https://www.unesco.org/en/sustainable-development/education/2027-conference",
+    "https://www.unesco.org/en/articles/unesco-gathers-education-and-youth-leaders-nairobi-promote-sustainable-development-education",
+    "https://www.unesco.org/en/days/education?hub=66654",
+    "https://www.unesco.org/en/articles/unesco-action-education-highlights-2026",
+    "https://www.un.org/en/observances/clean-energy-day",
+    "https://enerji.gov.tr/haber-detay?id=32010",
+    "https://www.un.org/en/holocaust-and-united-nations-outreach-programme/page/2027",
+    "https://www.un.org/en/observances/peaceful-coexistence-day"
+  ],
+  "rights": "Original factual and contextual coverage of January official dates, prior archive photographs or representative visuals labelled. No music or unlicensed article footage."
+}
