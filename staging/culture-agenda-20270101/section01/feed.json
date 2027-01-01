@@ -1,0 +1,268 @@
+{
+  "headlines": [
+    {
+      "name": "01-story",
+      "shot": "c",
+      "lowerThird": "KÜLTÜR SANAT AJANDASI",
+      "category": "KÜLTÜR SANAT AJANDASI",
+      "subtitle": "1 Ocak 2027 • Cuma",
+      "rows": [
+        "Manisa • İzmir",
+        "Konserler, sergiler, sinema",
+        "Ocak ayı kültür takvimi"
+      ],
+      "narration": "Kayalıoğluspor Televizyonu’nda kültür ve sanat ajandamıza hoş geldiniz. Yeni yılın ilk gününde Manisa’da ve yakın çevremizde nerede ne var, hangi konserler, sergiler ve film gösterimleri sizleri bekliyor, birlikte bakalım. Ocak ayının kültür takviminde ücretsiz etkinlikler de var. Bugünkü ajandamızda önce Manisa, ardından İzmir’e geçeceğiz.",
+      "photo": [],
+      "pauseAfterMs": 420,
+      "sources": []
+    },
+    {
+      "name": "02-story",
+      "shot": "a",
+      "lowerThird": "MANİSA | TÜRK SANAT MÜZİĞİ",
+      "category": "KÜLTÜR SANAT AJANDASI",
+      "subtitle": "3 Ocak Pazar • 20.00",
+      "rows": [
+        "Ferdi Zeyrek Millet Çarşısı",
+        "Şehzadeler Belediyesi TSM Korosu",
+        "Ücretsiz konser"
+      ],
+      "narration": "Manisa’da yeni yılın ilk hafta sonuna müzikle başlamak isteyenler için Şehzadeler Belediyesinin düzenlediği konseri not edelim. Türk Sanat Müziği Korosu, üç Ocak Pazar günü akşam saat sekizde Ferdi Zeyrek Millet Çarşısı’nda dinleyicilerle buluşacak. Belediyenin açıklamasında konserin ücretsiz olduğu belirtildi. Türk sanat müziği eserlerinin yer alacağı program, yılın ilk günlerinde kentte müzikseverleri bir araya getirecek. Pazar akşamını ailesiyle ya da arkadaşlarıyla sanat etkinliğinde geçirmek isteyenler için güzel bir seçenek.",
+      "photo": [
+        "manisa"
+      ],
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.sehzadeler.bel.tr/tr/Haberler/Detay/3896"
+      ]
+    },
+    {
+      "name": "03-story",
+      "shot": "b",
+      "lowerThird": "KONSER | ÜCRETSİZ ULAŞIM",
+      "category": "KÜLTÜR SANAT AJANDASI",
+      "subtitle": "3 Ocak • 19.15 kalkışlar",
+      "rows": [
+        "Hükümet Konağı önü",
+        "Cafe Sera önü",
+        "Murat Germen İlkokulu önü"
+      ],
+      "narration": "Bu konseri takip etmek isteyen fakat ulaşım olanağı bulunmayan Manisalılar için belediye üç ayrı noktadan servis düzenliyor. Hükümet Konağı önünden, Cafe Sera önünden ve Murat Germen İlkokulu önünden araçlar saat on dokuz on beşte kalkacak. Konser saati yirmi. Program açıklanan mekânda ücretsiz gerçekleştirilecek. Bu ulaşım düzenlemesi sayesinde farklı mahallelerden gelen vatandaşların etkinliğe katılması kolaylaşacak. Servislerin kalkış yerleri ve saati için ekrandaki bilgileri not edebilirsiniz.",
+      "photo": [
+        "manisa"
+      ],
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.sehzadeler.bel.tr/tr/Haberler/Detay/3896"
+      ]
+    },
+    {
+      "name": "04-story",
+      "shot": "c",
+      "lowerThird": "ŞEHZADELER | KÜLTÜR MERKEZLERİ",
+      "category": "KÜLTÜR SANAT AJANDASI",
+      "subtitle": "Kültür portalı",
+      "rows": [
+        "Kurşunlu Han",
+        "Dokuma ve el sanatları kursları",
+        "Güncel kurs listesi kültür portalında"
+      ],
+      "narration": "Manisa’da kültür ve el sanatlarıyla ilgilenenler, Şehzadeler Belediyesinin kültür sanat portalında Kurşunlu Han ve farklı merkezlerdeki kursları inceleyebilir. Manisa bezi dokuma, kitre bebek ve modern resim gibi atölyeler portalda listeleniyor. Kursların kontenjanları ve kayıt koşulları etkinliğe göre değişebiliyor. Özellikle geleneksel dokuma ve el sanatları, kentimizin kültürel birikiminin gündelik hayatta yaşatılmasını sağlıyor. Yeni bir hobi edinmek isteyenler için yılın ilk günleri, açık kursların takvimini incelemek açısından iyi bir fırsat.",
+      "photo": [
+        "manisa"
+      ],
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://kultursanat.sehzadeler.bel.tr/"
+      ]
+    },
+    {
+      "name": "05-story",
+      "shot": "a",
+      "lowerThird": "İZMİR | SAYGUN’U ANMA PROGRAMI",
+      "category": "KÜLTÜR SANAT AJANDASI",
+      "subtitle": "6 ve 8 Ocak • 20.00",
+      "rows": [
+        "Ahmed Adnan Saygun Sanat Merkezi",
+        "6 Ocak: İzmir Oda Orkestrası",
+        "8 Ocak: İzmir Devlet Senfoni Orkestrası"
+      ],
+      "narration": "İzmir’de Ahmed Adnan Saygun Sanat Merkezi Ocak ayına iki anma konseriyle başlıyor. Altı Ocak Çarşamba akşamı saat sekizde İzmir Oda Orkestrası, Kerem Hasan yönetiminde sahne alacak; solist Elçim Özdemir. Sekiz Ocak Cuma akşamı aynı saatte İzmir Devlet Senfoni Orkestrası konseri düzenlenecek. Şef Ari Rasilainen yönetimindeki konserde piyanist İlyun Bürkev solist olarak yer alacak. Her iki etkinlik de Büyük Salon’da. Bu konserler, merkezine adını veren besteci ve müzik eğitimcisi Ahmed Adnan Saygun’un ölümünün otuz altıncı yıl dönümü dolayısıyla düzenleniyor.",
+      "photo": [
+        "aassm",
+        "statue"
+      ],
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.izmir.bel.tr/tr/Haberler/aassm-de-yeni-yilin-ilk-ayi-sanatla-dolu-gececek/60128/156"
+      ]
+    },
+    {
+      "name": "06-story",
+      "shot": "b",
+      "lowerThird": "İZMİR | YENİ YIL VE PİYANO KONSERLERİ",
+      "category": "KÜLTÜR SANAT AJANDASI",
+      "subtitle": "7 ve 9 Ocak • 20.00",
+      "rows": [
+        "7 Ocak Vienna Mozart Orchestra",
+        "9 Ocak Fazıl Say",
+        "Büyük Salon"
+      ],
+      "narration": "Yedi Ocak Perşembe günü akşam saat sekizde Viyana Mozart Orkestrası yeni yıl konseriyle İzmir’de sanatseverlerin karşısına çıkacak. Dokuz Ocak Cumartesi günü saat yirmide piyanist ve besteci Fazıl Say, iki bin yirmi yedi Beethoven Yılı konserleri kapsamında Büyük Salon’da sahne alacak. Aynı gün çocuklar için müzik kütüphanesinde saat on dörtte Aklımdan Çizgiler Geçiyor adlı yaratıcı drama atölyesi düzenlenecek. Sanat merkezinin çocuk atölyesi için kayıt bilgileri kurumun sayfasında; konserlerin bilet bilgileri ise etkinlik ilanlarında yer alıyor.",
+      "photo": [
+        "aassm",
+        "fazil"
+      ],
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.izmir.bel.tr/tr/Haberler/aassm-de-yeni-yilin-ilk-ayi-sanatla-dolu-gececek/60128/156"
+      ]
+    },
+    {
+      "name": "07-story",
+      "shot": "c",
+      "lowerThird": "İZMİR | MÜZİKAL VE KORO",
+      "category": "KÜLTÜR SANAT AJANDASI",
+      "subtitle": "10–13 Ocak",
+      "rows": [
+        "10 Ocak 20.00 Bektaşi Nefesleri",
+        "11 Ocak 20.00 Kayahan’ı Beklerken",
+        "12 Ocak 20.00 ücretsiz Klasik Türk Müziği Korosu"
+      ],
+      "narration": "Ayın ikinci haftasında Türk müziği ve sahne sanatları da programda. On Ocak Pazar günü İstanbul Anadolu Medeniyetleri Müzik Topluluğunun Bektaşi Nefesleri konseri saat yirmide, on bir Ocak Pazartesi ise Kayahan’ı Beklerken müzikali yine saat yirmide Büyük Salon’da yer alacak. On iki Ocak Salı günü İzmir Büyükşehir Belediyesi Klasik Türk Müziği Korosunun saat yirmideki konseri ücretsiz. On üç Ocak Çarşamba günü Küçük Salon’da Sezen Aksu şarkılarının yer aldığı mum ışığı konseri saat on dokuz ve yirmi birde iki seans olarak duyuruldu.",
+      "photo": [
+        "aassm"
+      ],
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.izmir.bel.tr/tr/Haberler/aassm-de-yeni-yilin-ilk-ayi-sanatla-dolu-gececek/60128/156"
+      ]
+    },
+    {
+      "name": "08-story",
+      "shot": "a",
+      "lowerThird": "İZMİR | AY BOYUNCA ÜCRETSİZ SERGİLER",
+      "category": "KÜLTÜR SANAT AJANDASI",
+      "subtitle": "5–29 Ocak • AASSM",
+      "rows": [
+        "5–15 Ocak: resim yarışması sergisi",
+        "6–29 Ocak: Merhaba",
+        "8–27 Ocak: Yıldız Şima’ya Saygı"
+      ],
+      "narration": "Sergi gezmeyi sevenler için merkezde Ocak ayı boyunca ücretsiz programlar var. Beş ile on beş Ocak arasında Türkiye Jokey Kulübünün on üçüncü resim yarışması sergisi giriş kat galerilerde açılacak. Halikarnas Balıkçısı Cevat Şakir Kabaağaçlı’nın Merhaba adlı resim sergisi altı ile yirmi dokuz Ocak arasında üst kat doğu galeride ziyaret edilebilecek. Sekiz ile yirmi yedi Ocak arasında Yıldız Şima’ya Saygı başlıklı seramik sergisi alt kat galeride. Yüzler ve Kökler Omo Vadisi fotoğraf sergisi sekiz ile yirmi dokuz Ocak, Tüketmeden fotoğraf sergisi ise on dokuz ile yirmi dokuz Ocak arasında sanatseverlerle buluşacak. Duyurulan bu sergilerin tamamı ücretsiz.",
+      "photo": [
+        "aassm"
+      ],
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.izmir.bel.tr/tr/Haberler/aassm-de-yeni-yilin-ilk-ayi-sanatla-dolu-gececek/60128/156"
+      ]
+    },
+    {
+      "name": "09-story",
+      "shot": "b",
+      "lowerThird": "YENİDEN SİNEMATEK | ELHAMRA",
+      "category": "KÜLTÜR SANAT AJANDASI",
+      "subtitle": "Ocak • Perşembeler 19.30",
+      "rows": [
+        "7 Ocak Başkanın Bütün Adamları",
+        "14 Ocak Demir Dev",
+        "21 Ocak Her Devrin Adamı",
+        "28 Ocak NAZA"
+      ],
+      "narration": "Sinemaseverlerin takvimindeki dört Perşembe akşamı da İzmir Elhamra Sahnesi’ne ayrılabilir. Yeniden Sinematek’in Vicdanın Sesi seçkisi her Perşembe saat on dokuz otuzda başlıyor. Yedi Ocak’ta Alan Jey Pakula’nın Watergate olayının gazetecilik boyutunu anlatan Başkanın Bütün Adamları filmi gösterilecek. On dört Ocak’ta Brad Bird’ün Demir Dev animasyonu, küçük bir çocuk ve dev bir robotun dostluğunu ele alıyor. Yirmi bir Ocak’ta Fred Zinnemann’ın Her Devrin Adamı filmi, tarihsel bir olay üzerinden kişisel ilkeler ve iktidar ilişkisini anlatıyor. Yirmi sekiz Ocak’ta ise NAZA adlı belgesel gösterilecek. Bunlar Elhamra Sahnesi için ilan edilen gösterim tarihleri.",
+      "photo": [
+        "elhamra"
+      ],
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.izmir.bel.tr/tr/Haberler/yeniden-sinematek-vicdanin-sesine-kulak-veriyor/60129/156"
+      ]
+    },
+    {
+      "name": "10-story",
+      "shot": "c",
+      "lowerThird": "İZMİR | GENÇLERİN YILBAŞI BULUŞMASI",
+      "category": "KÜLTÜR SANAT AJANDASI",
+      "subtitle": "1 Ocak • kültür haberi",
+      "rows": [
+        "Bornova ve Çiğli",
+        "Genç İzmir merkezleri",
+        "Müzik, oyunlar ve kültür gezileri"
+      ],
+      "narration": "İzmir’in gençlik merkezleri de yeni yıl programına renk kattı. Büyükşehir Belediyesinin bugün yaptığı açıklamada Bornova ve Çiğli’de düzenlenen buluşmalarda, konservatuvara hazırlanan gençlerin sahne aldığı, takım oyunları ve çeşitli etkinliklerin düzenlendiği belirtildi. Bornova Macera Park Gençlik Merkezinde yapılan yarışmalarda derece alan gençlerin Efes Antik Kenti, Meryem Ana Evi, Şirince ile Ödemiş, Birgi ve Gölcük rotalarını içeren kültür gezilerine katılma hakkı kazandığı duyuruldu. Yeni yılda da gençlerin sanat ve sosyal yaşama katılımını destekleyen çalışmalar sürdürülecek.",
+      "photo": [],
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.izmir.bel.tr/tr/Haberler/izmirli-gencler-yeni-yil-coskusunu-genc-izmir-de-yasadi-/60157/156"
+      ]
+    },
+    {
+      "name": "11-story",
+      "shot": "a",
+      "lowerThird": "KÜLTÜR SANAT AJANDASI",
+      "category": "KÜLTÜR SANAT AJANDASI",
+      "subtitle": "Sırada: Sinemada ne var?",
+      "rows": [
+        "3 Ocak Manisa konseri • ücretsiz",
+        "6 Ocak İzmir anma konseri",
+        "5 Ocak’tan itibaren ücretsiz sergiler"
+      ],
+      "narration": "Kültür sanat ajandamızı burada tamamlıyoruz. Manisa’da Pazar akşamı ücretsiz Türk Sanat Müziği konseri, İzmir’de yeni yılın ilk haftasındaki anma konserleri ve ücretsiz sergiler takvimimizde öne çıkan etkinlikler. Birazdan sinemada ne var bölümümüzle devam edeceğiz. Ardından Manisa’nın tarihi ve kültürel mirasına uzanan özel belgesel kuşağımız ekranlarınızda olacak. Kayalıoğluspor Televizyonu’nda yeni yılın kültür ve sanat gündemini takip etmeyi sürdüreceğiz.",
+      "photo": [],
+      "pauseAfterMs": 420,
+      "sources": []
+    }
+  ],
+  "photos": {
+    "manisa": {
+      "file": "manisa.jpg",
+      "label": "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024",
+      "credit": "BSRF",
+      "license": "CC BY-SA 4.0",
+      "note": "Kent görüntüsü. creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuva-yi_Milliye_Monument_01.jpg",
+      "sha256": "0550a8e9b77bb255105d5cb3aa66f4df328396dc1f9ced9456798b9c4535f602"
+    },
+    "aassm": {
+      "file": "aassm.jpg",
+      "label": "Ahmed Adnan Saygun Sanat Merkezi • 2009",
+      "credit": "Enderender (talk)",
+      "license": "Public domain",
+      "note": "https://creativecommons.org/publicdomain/mark/1.0/ • resized JPEG • archive image",
+      "source": "https://commons.wikimedia.org/wiki/File%3AAhmet_Adnan_Saygun_Art_Center_in_Izmir.jpg",
+      "sha256": "3bbaf676c6852189f7a650372521df4ecdac2048ed48d3f9c9315a8b3d3a7d48",
+      "originalAssetSha256": "7864d02db778dcd2e323374967eb4040eae216df4e8c065c7acdc7938a80b0c6"
+    },
+    "statue": {
+      "file": "statue.jpg",
+      "label": "Ahmed Adnan Saygun heykeli • 2017",
+      "credit": "Kingbjelica",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • resized JPEG • archive image",
+      "source": "https://commons.wikimedia.org/wiki/File%3AStatue_of_Ahmet_Adnan_Saygun_at_AASSM.jpg",
+      "sha256": "6f2d0325d7ab558056e3d0ebf7aba83015aad7eb29e8885298d2184cdffb7ddb",
+      "originalAssetSha256": "0937c74110a4d266c67a11a81bca6cc555b19aefd516265254a7237b28789617"
+    },
+    "fazil": {
+      "file": "fazil.jpg",
+      "label": "Fazıl Say • 2011",
+      "credit": "Gudrun Meyer",
+      "license": "CC BY-SA 3.0",
+      "note": "https://creativecommons.org/licenses/by-sa/3.0 • resized JPEG • archive image",
+      "source": "https://commons.wikimedia.org/wiki/File%3AFazil_Say_Bildausschnitt.JPG",
+      "sha256": "ea62bfc8458d2bc94393d29d788ea897e2c4c92476b62a4d3c03884f9735a2fb",
+      "originalAssetSha256": "9390b3b688f07a0c2dd3e0f3512b05b3018cea713de6a35cf8c837ddd5ed5c6b"
+    },
+    "elhamra": {
+      "file": "elhamra.jpg",
+      "label": "İzmir Elhamra Sahnesi • 2024",
+      "credit": "Bluetime93",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • resized JPEG • archive image",
+      "source": "https://commons.wikimedia.org/wiki/File%3AElhamra_Theater_in_%C4%B0zmir%2C_2024_1.jpg",
+      "sha256": "9444cfec08c78aa518b3a3b5bd6ebcad561600374b27e92ca911784fd994bd02",
+      "originalAssetSha256": "74bb86a2724eca34916c5e8b1e09f8f996e3c5bcb7510616b6e940ef64064098"
+    }
+  }
+}

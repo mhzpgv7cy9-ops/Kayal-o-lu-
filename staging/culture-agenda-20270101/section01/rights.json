@@ -1,0 +1,120 @@
+{
+  "date": "2027-01-01",
+  "programme": "Kültür Sanat Ajandası",
+  "sources": [
+    {
+      "title": "KÜLTÜR SANAT AJANDASI",
+      "urls": []
+    },
+    {
+      "title": "MANİSA | TÜRK SANAT MÜZİĞİ",
+      "urls": [
+        "https://www.sehzadeler.bel.tr/tr/Haberler/Detay/3896"
+      ]
+    },
+    {
+      "title": "KONSER | ÜCRETSİZ ULAŞIM",
+      "urls": [
+        "https://www.sehzadeler.bel.tr/tr/Haberler/Detay/3896"
+      ]
+    },
+    {
+      "title": "ŞEHZADELER | KÜLTÜR MERKEZLERİ",
+      "urls": [
+        "https://kultursanat.sehzadeler.bel.tr/"
+      ]
+    },
+    {
+      "title": "İZMİR | SAYGUN’U ANMA PROGRAMI",
+      "urls": [
+        "https://www.izmir.bel.tr/tr/Haberler/aassm-de-yeni-yilin-ilk-ayi-sanatla-dolu-gececek/60128/156"
+      ]
+    },
+    {
+      "title": "İZMİR | YENİ YIL VE PİYANO KONSERLERİ",
+      "urls": [
+        "https://www.izmir.bel.tr/tr/Haberler/aassm-de-yeni-yilin-ilk-ayi-sanatla-dolu-gececek/60128/156"
+      ]
+    },
+    {
+      "title": "İZMİR | MÜZİKAL VE KORO",
+      "urls": [
+        "https://www.izmir.bel.tr/tr/Haberler/aassm-de-yeni-yilin-ilk-ayi-sanatla-dolu-gececek/60128/156"
+      ]
+    },
+    {
+      "title": "İZMİR | AY BOYUNCA ÜCRETSİZ SERGİLER",
+      "urls": [
+        "https://www.izmir.bel.tr/tr/Haberler/aassm-de-yeni-yilin-ilk-ayi-sanatla-dolu-gececek/60128/156"
+      ]
+    },
+    {
+      "title": "YENİDEN SİNEMATEK | ELHAMRA",
+      "urls": [
+        "https://www.izmir.bel.tr/tr/Haberler/yeniden-sinematek-vicdanin-sesine-kulak-veriyor/60129/156"
+      ]
+    },
+    {
+      "title": "İZMİR | GENÇLERİN YILBAŞI BULUŞMASI",
+      "urls": [
+        "https://www.izmir.bel.tr/tr/Haberler/izmirli-gencler-yeni-yil-coskusunu-genc-izmir-de-yasadi-/60157/156"
+      ]
+    },
+    {
+      "title": "KÜLTÜR SANAT AJANDASI",
+      "urls": []
+    }
+  ],
+  "images": [
+    {
+      "file": "manisa.jpg",
+      "label": "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024",
+      "credit": "BSRF",
+      "license": "CC BY-SA 4.0",
+      "note": "Kent görüntüsü. creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuva-yi_Milliye_Monument_01.jpg",
+      "sha256": "0550a8e9b77bb255105d5cb3aa66f4df328396dc1f9ced9456798b9c4535f602"
+    },
+    {
+      "file": "aassm.jpg",
+      "label": "Ahmed Adnan Saygun Sanat Merkezi • 2009",
+      "credit": "Enderender (talk)",
+      "license": "Public domain",
+      "note": "https://creativecommons.org/publicdomain/mark/1.0/ • resized JPEG • archive image",
+      "source": "https://commons.wikimedia.org/wiki/File%3AAhmet_Adnan_Saygun_Art_Center_in_Izmir.jpg",
+      "sha256": "3bbaf676c6852189f7a650372521df4ecdac2048ed48d3f9c9315a8b3d3a7d48",
+      "originalAssetSha256": "7864d02db778dcd2e323374967eb4040eae216df4e8c065c7acdc7938a80b0c6"
+    },
+    {
+      "file": "statue.jpg",
+      "label": "Ahmed Adnan Saygun heykeli • 2017",
+      "credit": "Kingbjelica",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • resized JPEG • archive image",
+      "source": "https://commons.wikimedia.org/wiki/File%3AStatue_of_Ahmet_Adnan_Saygun_at_AASSM.jpg",
+      "sha256": "6f2d0325d7ab558056e3d0ebf7aba83015aad7eb29e8885298d2184cdffb7ddb",
+      "originalAssetSha256": "0937c74110a4d266c67a11a81bca6cc555b19aefd516265254a7237b28789617"
+    },
+    {
+      "file": "fazil.jpg",
+      "label": "Fazıl Say • 2011",
+      "credit": "Gudrun Meyer",
+      "license": "CC BY-SA 3.0",
+      "note": "https://creativecommons.org/licenses/by-sa/3.0 • resized JPEG • archive image",
+      "source": "https://commons.wikimedia.org/wiki/File%3AFazil_Say_Bildausschnitt.JPG",
+      "sha256": "ea62bfc8458d2bc94393d29d788ea897e2c4c92476b62a4d3c03884f9735a2fb",
+      "originalAssetSha256": "9390b3b688f07a0c2dd3e0f3512b05b3018cea713de6a35cf8c837ddd5ed5c6b"
+    },
+    {
+      "file": "elhamra.jpg",
+      "label": "İzmir Elhamra Sahnesi • 2024",
+      "credit": "Bluetime93",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • resized JPEG • archive image",
+      "source": "https://commons.wikimedia.org/wiki/File%3AElhamra_Theater_in_%C4%B0zmir%2C_2024_1.jpg",
+      "sha256": "9444cfec08c78aa518b3a3b5bd6ebcad561600374b27e92ca911784fd994bd02",
+      "originalAssetSha256": "74bb86a2724eca34916c5e8b1e09f8f996e3c5bcb7510616b6e940ef64064098"
+    }
+  ],
+  "audio": "Original spoken editorial, Münevver V7 voice; no music, film clips or trailers."
+}
