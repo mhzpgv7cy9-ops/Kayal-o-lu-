@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T15:13:21Z",
+  "checkedAt": "2027-01-01T15:34:57Z",
   "headlines": [
     {
       "source": "İHA • 1 Ocak 15.18 TSİ",
@@ -35,20 +35,20 @@
       "body": "Les Rousses: Maja Dahlqvist 4:13.34; Linn Svahn +0.15 saniye ile ikinci, Kristin Austgulen Fosnaes +0.76 ile üçüncü. Kesin sonuç."
     },
     {
-      "source": "The Guardian • 18.12 TSİ canlı güncelleme",
+      "source": "The Guardian • 18.34 TSİ canlı güncelleme",
       "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
-      "publishedAt": "2027-01-01T15:12:03Z",
+      "publishedAt": "2027-01-01T15:34:14Z",
       "category": "DÜNYA • DART CANLI",
-      "title": "Gary Anderson 1–2 Ross Smith | 18.12 TSİ",
-      "body": "Anderson üçüncü seti aldı. Dördüncü sette Smith 2–0 önde. Çeyrek final sürüyor; kesin sonuç değildir."
+      "title": "Gary Anderson 2–3 Ross Smith | 18.34 TSİ",
+      "body": "Anderson beşinci seti 3–1 leg ile kazandı. Altıncı sette Smith 2–0 önde. Çeyrek final sürüyor; kesin sonuç değildir."
     },
     {
-      "source": "United Cup resmî programı • 18.04 TSİ",
+      "source": "United Cup resmî programı • 18.34 TSİ",
       "url": "https://www.unitedcup.com/en/scores/schedule?day=9",
       "publishedAt": "2027-01-01T15:05:37Z",
       "category": "TENİS • UNITED CUP",
-      "title": "Polonya 1–1 İsviçre | 18.04 TSİ",
-      "body": "Chwalińska, Bencic’i 7–5, 6–1; Kym, Hurkacz’ı 7–6, 1–6, 6–4 yendi. Karışık çiftlerde Kubka–Zieliński ile Bencic–Paul eşleşmesi belirleyici. Henüz kesin takım sonucu yok."
+      "title": "Polonya 1–1 İsviçre | 18.34 TSİ",
+      "body": "İki tekler karşılaşması tamamlandı. Karışık çiftlerin resmî kesin sonucu henüz açıklanmadı. Chwalińska–Bencic 7–5, 6–1; Kym–Hurkacz 7–6, 1–6, 6–4."
     },
     {
       "source": "Habertürk • kulüp açıklaması, 14.10 TSİ",
@@ -171,12 +171,12 @@
       "body": "Sultanlar Ligi tablosunda Manisa BBSK 12 maçta 5 puan, Kuzeyboru 14 maçta 14 puan. Yarın Aksaray’da 13.00."
     },
     {
-      "source": "FIS resmî yarış sayfası • 18.04 TSİ",
+      "source": "FIS resmî yarış sayfası • 18.34 TSİ",
       "url": "https://www.fis-ski.com/DB/general/event-details.html?eventid=63031&seasoncode=2027&sectorcode=JP",
       "publishedAt": "2027-01-01T15:05:37Z",
       "category": "KIŞ SPORLARI • CANLI",
-      "title": "Dört Tepe | Garmisch erkekler yarışı sürüyor",
-      "body": "1 Ocak Garmisch yarışında FIS sayfası yarışın devam ettiğini gösteriyor. Kesin sıralama resmî sonuçların yayımlanmasıyla paylaşılacak."
+      "title": "Dört Tepe | Garmisch yarışında ikinci tur takvimi",
+      "body": "FIS erkekler büyük tepe ikinci turun başlangıcını 18.49 TSİ olarak gösteriyor. Yarışın kesin sıralaması henüz yayımlanmadı."
     },
     {
       "source": "Manisa Voleybol İl Temsilciliği • fikstür kontrolü",

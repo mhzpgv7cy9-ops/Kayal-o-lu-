@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T15:13:21Z",
+  "updatedAt": "2027-01-01T15:34:57Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5340,6 +5340,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "1 Ocak Alaşehir Kızılay faaliyetleri, Soma yılbaşı mesaisi, Manisa kamu hizmeti ve iki müdürlük protokolü, Kızılay 2027 hedefleri. Gerçek lisanslı temsili görüntüler etiketli, tam A/V ve görsel QA.",
       "publishedAt": "2027-01-01T15:13:21Z"
+    },
+    {
+      "id": "6d6f430431c1086192b38610273064fadd8fceec2b0de22f33e056f5f15b9163",
+      "sha256": "6d6f430431c1086192b38610273064fadd8fceec2b0de22f33e056f5f15b9163",
+      "title": "22.00 | Gece Bülteni • Ocak dünya ajandası",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 460,
+      "bytes": 28632487,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c4f16ba77772fd82b782b49df04646da193bba7e/staging/night-agenda-20270101/section10/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c4f16ba77772fd82b782b49df04646da193bba7e/staging/night-agenda-20270101/section10/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "UN 2027 uluslararası yıllar ve ocak takvimi, Sardes/Bin Tepe, Braille, UNESCO eğitim, temiz enerji ve tarihsel anma. Gerçek lisanslı arşiv ve temsili görüntüler ayrı etiketli. SHA, tam A/V ve görsel QA.",
+      "publishedAt": "2027-01-01T15:34:57Z"
     }
   ],
   "retiredIds": [
