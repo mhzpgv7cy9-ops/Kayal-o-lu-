@@ -16,7 +16,7 @@ jobs:
       fail-fast: false
       max-parallel: 3
       matrix:
-        section: ["01", "02", "03"]
+        section: ["02"]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -74,7 +74,7 @@ jobs:
           af='aformat=channel_layouts=stereo,loudnorm=I=-16:TP=-3.5:LRA=6:linear=true:measured_I='+m['input_i']+':measured_TP='+m['input_tp']+':measured_LRA='+m['input_lra']+':measured_thresh='+m['input_thresh']+':offset='+m['target_offset']
           subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i','studio/master.wav','-af',af,'-ar','48000','-ac','2','-c:a','pcm_s16le','studio/master-levelled.wav'],check=True)
           PY
-          ffmpeg -nostdin -v error -y -f concat -safe 0 -i studio/concat.txt -i studio/master-levelled.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 128k -ar 48000 -ac 2 -movflags +faststart "$root/programme.mp4"
+          ffmpeg -nostdin -v error -y -f concat -safe 0 -i studio/concat.txt -i studio/master-levelled.wav -map 0:v -map 1:a -c:v copy -af 'alimiter=limit=0.60:level=false:latency=true' -c:a aac -b:a 128k -ar 48000 -ac 2 -movflags +faststart "$root/programme.mp4"
           ffmpeg -nostdin -v info -xerror -i "$root/programme.mp4" -map 0:v -map 0:a -af ebur128=peak=true -f null - 2> "$root/audio-qa.log"
           ffprobe -v error -show_streams -show_format -of json "$root/programme.mp4" > "$root/probe.json"
           python - "$root" <<'PY'
