@@ -16,7 +16,7 @@ jobs:
       fail-fast: false
       max-parallel: 3
       matrix:
-        section: ["01", "02"]
+        section: ["02"]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -40,7 +40,7 @@ jobs:
           mkdir -p studio/wav studio/cues studio/output
           for file in camera-a-front.png camera-b-side.png camera-c-wide.png render_solo.py; do curl -fsSL --retry 3 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/0c8d24ebece79a1fbb05e6a81c02846ff08f03fe/staging/munevver-proportion-voice-v7/'"$file" -o studio/"$file"; done
           sed -i "s/Münevver Şimşek'le Ana Haber/Münevver Şimşek'le Ara Haber/g" studio/render_solo.py
-          echo "a9a5d3287b26ffc9f3a24bf15fd2684e77013ef4f0a08bcfc1b4f376d61ace97  $src/source.zip" | sha256sum -c -
+          echo "4b3d92a6f947f133764447d93dbf9e44f41828478028c3765af9aba1e63b54a2  $src/source.zip" | sha256sum -c -
           unzip -q "$src/source.zip" -d editorial
           cp editorial/render_noon.py studio/
           cp editorial/*.jpg studio/
