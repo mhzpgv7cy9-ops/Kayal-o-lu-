@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T01:53:44Z",
+  "updatedAt": "2027-01-01T02:11:07Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -3246,6 +3246,34 @@
       "license": "Club-owned",
       "notes": "16 özgün Selin/Ozan anlatımı; 3 CC0 stadyum arşiv fotoğrafı, özgün grafikler, resmi 2027 takvimi; 720p30 tam decode, -16.91 LUFS / -4.55 dBTP, müziksiz.",
       "publishedAt": "2027-01-01T01:53:44Z"
+    },
+    {
+      "id": "b7ede5276ed4f9303688273cc86f5e4e0f5541f1fbb9a5dddef8bdfba3446040",
+      "title": "Günaydın Özmacırlar | Futbol ekonomisi 1/2: Süper Lig, Manisa FK",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 253,
+      "bytes": 9620937,
+      "sha256": "b7ede5276ed4f9303688273cc86f5e4e0f5541f1fbb9a5dddef8bdfba3446040",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/b1920ea76758b0129cbc76d28302839ade96908b/staging/morning-finance-20270101/part1.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/b1920ea76758b0129cbc76d28302839ade96908b/staging/morning-finance-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "TFF resmi 31 Aralık harcama limitleri ve 1 Ocak itibarıyla geçerli FIFA hakem listesi; özgün Selin/Ozan anlatımı, gerçek arşiv fotoğrafları, CC lisansları korunur. 720p30 H264/AAC tam decode; -16.9 LUFS/-4.53 dBTP; no music.",
+      "publishedAt": "2027-01-01T02:11:07Z"
+    },
+    {
+      "id": "0856b57f5e58bb70bb1f2408e268f5c9cfedfde1292b744e7ae2f5b7cbcf0a40",
+      "title": "Günaydın Özmacırlar | Futbol ekonomisi 2/2: 1. Lig ve FIFA hakemleri",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 247,
+      "bytes": 9483548,
+      "sha256": "0856b57f5e58bb70bb1f2408e268f5c9cfedfde1292b744e7ae2f5b7cbcf0a40",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/b1920ea76758b0129cbc76d28302839ade96908b/staging/morning-finance-20270101/part2.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/b1920ea76758b0129cbc76d28302839ade96908b/staging/morning-finance-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "TFF resmi 31 Aralık harcama limitleri ve 1 Ocak itibarıyla geçerli FIFA hakem listesi; özgün Selin/Ozan anlatımı, gerçek arşiv fotoğrafları, CC lisansları korunur. 720p30 H264/AAC tam decode; -16.9 LUFS/-4.53 dBTP; no music.",
+      "publishedAt": "2027-01-01T02:11:07Z"
     }
   ],
   "retiredIds": [
