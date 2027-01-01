@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T19:05:26Z",
+  "checkedAt": "2027-01-01T20:05:48Z",
   "headlines": [
     {
       "source": "İHA • 1 Ocak 15.18 TSİ",
@@ -9,14 +9,6 @@
       "category": "MANİSA • AKHİSAR",
       "title": "Karabulutspor’un iki genç futbolcusu son yolculuğuna uğurlandı",
       "body": "Ramazan Akadar ve Muhammed Akgün, Akhisar’ın Söğütlü Mahallesi’nde cuma namazı sonrasında defnedildi. Spor camiası ve yakınları cenazede bir araya geldi."
-    },
-    {
-      "source": "Manisa ASKF • planlanan fikstür kontrolü",
-      "url": "https://manisaaskf.com.tr/fikstur?season=1&league=4&group=28&week=11",
-      "publishedAt": "2027-01-01T07:13:25Z",
-      "category": "MANİSA • AKHİSAR FİKSTÜR",
-      "title": "Kayalıoğluspor'un sıradaki maçı 10 Ocak için planlı",
-      "body": "Karabulutspor–Kayalıoğluspor: 10 Ocak Pazar 13.00 Kovalık. Kesin haftalık bülten bekleniyor."
     },
     {
       "source": "TBF resmî fikstürü • 1 Ocak kontrolü",
@@ -33,14 +25,6 @@
       "category": "MANİSA • VOLEYBOL",
       "title": "Manisa 2 Ocak’ta Kuzeyboru deplasmanında",
       "body": "Sultanlar Ligi tablosunda Manisa BBSK 12 maçta 5 puan, Kuzeyboru 14 maçta 14 puan. Yarın Aksaray’da 13.00."
-    },
-    {
-      "source": "Manisa Voleybol İl Temsilciliği • fikstür kontrolü",
-      "url": "https://manisa.voleyboliltemsilciligi.com/Misafir",
-      "publishedAt": "2027-01-01T08:04:59Z",
-      "category": "MANİSA • VOLEYBOL",
-      "title": "Akhisar Gücü pazar günü evinde",
-      "body": "3 Ocak 18.00 Akhisar Gücü–Al-Ka Altın Kanatlar (Akhisar Spor Salonu). 2 Ocak 12.30 Manisa BBSK–Karşıyaka; 3 Ocak 14.00 Turgutlu Bld.–Arkas Spor."
     },
     {
       "source": "45 Haber • 1 Ocak 16.13 TSİ",
@@ -65,6 +49,14 @@
       "url": "https://www.aa.com.tr/tr/spor/genc-milli-satranccilar-dunya-siralamasinda-1-ve-2-numaraya-yukseldi/4178176",
       "source": "AA/TSF • 18.47 TSİ",
       "publishedAt": "2027-01-01T15:47:00Z"
+    },
+    {
+      "source": "AA/Ulus • 1 Ocak 21.31 TSİ",
+      "url": "https://www.ulusgazetesi.com/haber/turkiye-sigorta-basketbol-super-ligi-31",
+      "publishedAt": "2027-01-01T18:31:00Z",
+      "category": "TÜRKİYE • BASKETBOL",
+      "title": "Körfez Basket 88–77 Bordo Bandırma | MAÇ SONU",
+      "body": "Basketbol Süper Ligi 14. hafta açılışında Körfez Basket, evinde Pizzabulls Bordo Bandırma'yı 11 sayı farkla yendi."
     },
     {
       "category": "TÜRKİYE • FUTBOL",
@@ -107,14 +99,6 @@
       "url": "https://f.aa.com.tr/tr/dunya/-fransada-eric-firtinasi-nedeniyle-400-bin-hane-elektriksiz-kaldi/4178084"
     },
     {
-      "category": "DÜNYA • SAĞLIK",
-      "title": "Birleşik Krallık'ta nesil temelli tütün satış yasağı",
-      "body": "1 Ocak 2009 ve sonrasında doğanlara tütün ürünlerinin satışı 1 Ocak 2027 itibarıyla yasaklandı.",
-      "url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
-      "source": "GOV.UK • 1 Ocak",
-      "publishedAt": "2027-01-01T15:36:00Z"
-    },
-    {
       "title": "Al Nassr 0–1 Al Hilal | MAÇ SONU",
       "body": "Riyad derbisinde Al Hilal, Mandash’ın golüyle Al Nassr’ı deplasmanda mağlup etti.",
       "category": "SUUDİ ARABİSTAN",
@@ -129,6 +113,22 @@
       "category": "DÜNYA • KAYAK",
       "title": "Gregor Deschwanden Garmisch’te kazandı",
       "body": "Dört Tepe Turnuvası erkekler 2. ayağında İsviçreli sporcu 151,5 puanla birinci. Jan Hörl 148,8 ve Marius Lindvik 147,1 puanla podyumda."
+    },
+    {
+      "source": "Sky Sports • 23.05 TSİ skor kontrolü",
+      "url": "https://www.skysports.com/football/leeds-united-vs-everton/teams/4698429843558961232",
+      "publishedAt": "2027-01-01T20:05:48Z",
+      "category": "İNGİLTERE • CANLI SKOR",
+      "title": "Leeds United 0–0 Everton | 23.05 TSİ",
+      "body": "Premier Lig 19. hafta, Elland Road. Saat 23.05 itibarıyla skor 0–0."
+    },
+    {
+      "source": "The Guardian • 1 Ocak 22.32 TSİ",
+      "url": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
+      "publishedAt": "2027-01-01T19:32:00Z",
+      "category": "İNGİLTERE • FUTBOL",
+      "title": "Burnley 4–2 Sheffield United | MAÇ SONU",
+      "body": "Championship'te Burnley devreyi 2–0 geride kapattı; ikinci yarıda 4 golle maçı kazanıp 19. sıraya yükseldi."
     },
     {
       "source": "Football Web Pages • maç sonu kontrolü",
@@ -185,14 +185,6 @@
       "category": "TÜRKİYE • VOLEYBOL",
       "title": "Fenerbahçe–Beşiktaş voleybol derbisi yarın 19.00",
       "body": "2 Ocak Cumartesi TVF Burhan Felek Vestel Voleybol Salonu. Manisa BBSK aynı gün 13.00’te Kuzeyboru deplasmanında."
-    },
-    {
-      "source": "Premier League resmî maç takvimi",
-      "url": "https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/info",
-      "publishedAt": "2027-01-01T12:04:37Z",
-      "category": "İNGİLTERE • FİKSTÜR",
-      "title": "Leeds United–Everton bugün 23.00 TSİ",
-      "body": "19. hafta karşılaşması Elland Road’da. İngiltere yerel saati 20.00."
     }
   ]
 }
