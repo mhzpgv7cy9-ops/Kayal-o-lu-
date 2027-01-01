@@ -1,0 +1,112 @@
+{
+  "headlines": [
+    {
+      "name": "00-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Lig Masası • yeni yıl özel",
+      "display": "Türkiye Süper Lig • 1 Ocak 2027",
+      "photo": null,
+      "narration": "İyi akşamlar Özmacırlar. Ben Derya Akın. Lig Masası'nın yeni yılın ilk akşamındaki bölümünde futbolun Türkiye'deki profesyonel liglerini konuşacağız. Maçlar henüz yeniden başlamadı ama son oynanan haftanın tablosu, ocak ayındaki fikstür ve transfer dönemi bize konuşacak çok malzeme veriyor. Kerem, bu akşam ilk konumuz Süper Lig'deki puan yarışının ne anlattığı. Önce son resmi tabloyu koyalım, ardından sayıların arkasında sahada hangi soruları aramamız gerektiğine bakalım."
+    },
+    {
+      "name": "01-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Zirve tablosu",
+      "display": "Galatasaray 39 • Beşiktaş 35 • Trabzonspor 34 • Amed 33",
+      "photo": 30,
+      "narration": "İyi akşamlar Derya. Türkiye Futbol Federasyonunun on altıncı hafta tablosunda Galatasaray otuz dokuz puanla lider, Beşiktaş otuz beş, Trabzonspor otuz dört, Amed Sportif Faaliyetler otuz üç puanda. Dört kulüp arasındaki altı puanlık fark çok uzun bir sezon açısından belirleyici bir sonuç değil. Liderin hemen arkasındaki üç takım ise birbirine birer puan mesafede. Bu kadar sıkışık bir tabloda bir galibiyet, bir beraberlik, hatta rakiplerin aynı haftada aldığı sonuçlar farklı bir sıralama oluşturabiliyor."
+    },
+    {
+      "name": "02-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Galatasaray'ın puan avantajı",
+      "display": "16 maç • 12 galibiyet • 3 beraberlik • 1 mağlubiyet",
+      "photo": null,
+      "narration": "Galatasaray'ın on altı maçta on iki galibiyeti, üç beraberliği ve bir yenilgisi var. Son oynadığı maçta Alanyaspor ile bir bir berabere kaldı. Bu, zirvedeki takımın bir maçta iki puan kaybettiğini gösteriyor fakat sezon boyunca sadece bir yenilgi almış olması, mağlubiyetleri sınırlı tuttuğunun da verisi. Şampiyonluk yarışında yalnızca zirve maçları konuşulmamalı. Örneğin kâğıt üzerinde favori olduğunuz bir maçta erken gol bulamazsanız rakibin savunma düzenini çözmek daha değerli hale gelir. Bir sonraki maçta Gaziantep deplasmanı var."
+    },
+    {
+      "name": "03-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Beşiktaş'ın gol verisi",
+      "display": "40 gol • 18 yenilen gol • +22 averaj",
+      "photo": 30,
+      "narration": "Beşiktaş, Galatasaray'dan dört puan geride fakat kırk golle bu tablonun üstündeki en yüksek gol sayısını yakalamış. Son haftayı Rizespor'a karşı üç sıfırlık galibiyetle kapattı. Gol üretimi ile lig puanı arasındaki fark burada ilginç. Çok gol atmak puan avantajının otomatik olarak en yüksek olacağı anlamına gelmiyor. Sezonun kalanında farklı oyun tiplerinde kazanabilme, özellikle skor avantajı oluştuğunda kontrolü sürdürebilme önem kazanıyor. Beşiktaş'ın on altı maçta üç mağlubiyeti, liderin bir mağlubiyeti var."
+    },
+    {
+      "name": "04-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Trabzonspor'un savunması",
+      "display": "16 maç • 12 yenilen gol • 34 puan",
+      "photo": null,
+      "narration": "Trabzonspor'un tablosunda gözüme çarpan veri, on iki yenilen gol. Dört üst sıra takımının içinde en düşük sayı. Fakat son haftada Kocaelispor'a evinde bir sıfır kaybetti. Bu da iyi savunma performansının tek başına galibiyeti garanti etmediğinin bir örneği. Bir karşılaşmanın son yirmi dakikasında geride olan takım için hücumdaki denge farklılaşır. Savunma hattı öne çıkarken geride bırakılan alan önem kazanır. Sezonun ikinci bölümünde Trabzonspor'un bu tür maçlarda farklı hücum çözümleri üretip üretemediğini gözlemlemek ilginç olacak."
+    },
+    {
+      "name": "05-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Amed'in lig yarışı",
+      "display": "10 galibiyet • 38 gol • 33 puan",
+      "photo": null,
+      "narration": "Amed Sportif Faaliyetler de otuz üç puanla zirvenin hemen arkasında. On galibiyet ve otuz sekiz gol, üst sıralardaki yerini sayılarla açıklıyor. Göztepe karşısındaki üç sıfırlık son maç, ara öncesindeki önemli sonuçlarından biri. Bir takımın henüz kazanamadığı gelecek maçlar üzerinden büyük hükümler vermek doğru olmaz. Ancak ilk dört içinde bulunması ve sonraki haftada Fenerbahçe deplasmanına gidecek olması, yeni yılın ilk haftalarındaki en dikkat çekici eşleşmelerden birini oluşturuyor. İki takımın maç planlarını izleyince bu puan farkının nasıl değiştiğini göreceğiz."
+    },
+    {
+      "name": "06-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Kocaelispor'un son haftası",
+      "display": "Kocaelispor 30 puan • Trabzon deplasmanı 1–0",
+      "photo": null,
+      "narration": "Beşinci sırada Kocaelispor var. On altı maçta dokuz galibiyet, üç beraberlik ve dört yenilgiyle otuz puan toplamış. Trabzon deplasmanında kazandığı son maç, üst sıra rekabetine önemli bir katkı yaptı. Kocaelispor'un attığı gol sayısı yirmi bir ve bu, zirvedeki takımların sayısından daha düşük. Yedi gol farkı ve otuz puan arasındaki ilişkiye bakınca dar skorlu maçlardan da verim alınabildiğini görüyoruz. Ocak ayındaki ilk lig maçında Kasımpaşa ile oynayacak. Her iki takımın da sıralamada birbirine yakın olması bu mücadeleyi önemli kılıyor."
+    },
+    {
+      "name": "07-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Fenerbahçe ve Kasımpaşa",
+      "display": "28 puan • 16 maç • Fenerbahçe +24, Kasımpaşa +7",
+      "photo": 17,
+      "narration": "Fenerbahçe ile Kasımpaşa'nın puanları aynı, yirmi sekiz. Son karşılaşmaları sıfır sıfır bitmişti. Fenerbahçe'nin otuz dokuz attığı gole karşı on beş yenilen golü var. Kasımpaşa ise yirmi üç kez gol atmış, on altı gol yemiş. İki takımın genel gol farklarının oldukça farklı olmasına rağmen aynı puanda buluşması ilginç bir örnek. Bir sezonu okurken sadece gol sayısını değil, galibiyet, beraberlik ve yenilgi dağılımını da görmek gerekiyor. Kasımpaşa yedi beraberlik alırken Fenerbahçe dört beraberlik almış."
+    },
+    {
+      "name": "08-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Alt sıra rekabeti",
+      "display": "Alanyaspor 14 • Samsunspor 14 • Gaziantep 9 • Eyüpspor 4",
+      "photo": null,
+      "narration": "Tablonun alt bölümünde Alanyaspor ve Samsunspor on dörder puanda, Gaziantep dokuz, Eyüpspor dört puanda. Bu kulüpler açısından iki maç üst üste kazanabilmek, puan farkını hızlı biçimde daraltabilir. Ama alt sıralardaki ekiplerin birbirleriyle oynadığı karşılaşmalar farklı bir ağırlık taşıyor. Örneğin on yedi Ocakta Eyüpspor ile Samsunspor'un karşılaşacak olması, iki takım için de doğrudan rakiple mücadele anlamına geliyor. Maçı bir tarafın kazanması halinde sadece kendi üç puanı değil, rakibin puan alamaması da farkı belirleyecek. Heyecanlı bir lig takvimi bizi bekliyor."
+    },
+    {
+      "name": "09-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "17. haftanın açılışı",
+      "display": "15 Ocak 20.00 • Gaziantep FK–Galatasaray",
+      "photo": null,
+      "narration": "Fikstürde on yedinci hafta on beş Ocak Cuma günü saat yirmide Gaziantep Futbol Kulübü ile Galatasaray'ın karşılaşmasıyla başlayacak. On altı Ocakta Çorum ile Konyaspor saat on altıda, Fenerbahçe ile Amed saat on dokuzda mücadele edecek. Ardından Pazar günü Rizespor Gençlerbirliği, Eyüpspor Samsunspor, Erzurumspor Trabzonspor ve Göztepe Beşiktaş eşleşmeleri bulunuyor. Pazartesi ise Alanyaspor Başakşehir ve Kocaelispor Kasımpaşa maçları var. Şimdilik bu takvimi not ediyoruz. Federasyon yeni program değişikliği duyurursa güncel saatleri paylaşacağız."
+    },
+    {
+      "name": "10-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Puan tablosunu okumak",
+      "display": "Eş puanlı takımlar • sezon tamamlanınca ikili değerlendirme",
+      "photo": null,
+      "narration": "Burada puan tablosunun izleyici açısından bir başka ayrıntısını konuşalım. Şu anda aynı puandaki takımların yanında gördüğümüz averaj, attıkları ve yedikleri goller arasındaki fark. Federasyonun tablosundaki açıklama, eş puanlı takımlar için aralarında oynanan tüm karşılaşmalar tamamlandıktan sonra bu müsabaka sonuçlarının dikkate alınacağını belirtiyor. Dolayısıyla bugünkü sıralama sezon sonundaki eşitlik durumunu tek başına çözmüş olmuyor. Spor takip ederken böyle küçük kuralları bilmek, fikstüre ve puan tablosuna daha doğru gözle bakmamızı sağlıyor."
+    },
+    {
+      "name": "11-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "İkinci bölüm • 1. Lig",
+      "display": "Lig Masası • Türkiye 1. Lig ve Manisa FK",
+      "photo": 31,
+      "narration": "Süper Lig'in ara sonrası takvimine yaklaşmış olduk Derya. İkinci bölümde Birinci Lig'e geçeceğiz. Bursaspor'un liderliği, Kayserispor ile Iğdır Futbol Kulübünün aynı puanda oluşu, takip eden üç takımın yakınlığı ve tabii ki Manisa Futbol Kulübünün sezonun kalanında bizi bekleyen maçları var. Bu akşam kulüplerin gelecekteki sonuçları hakkında kehanette bulunmak yerine, mevcut puan tablosu ve gerçek maç takvimi üzerinden yorum yapacağız. Kısa bir geçişin ardından, amatör liglerden önce Birinci Lig'i ayrıntılarıyla ele alalım."
+    }
+  ]
+}
