@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-01",
+  "programme": "Spor Panorama",
+  "section": "United Cup tenis",
+  "sources": [
+    "https://www.unitedcup.com/en/media/news/croatia-kazakhstan-united-cup-2027-friday",
+    "https://www.unitedcup.com/en/about/overview",
+    "https://www.unitedcup.com/en/media/news/united-cup-2027-history-draw-schedule",
+    "https://www.unitedcup.com/en/media/news/united-cup-2027-sydney-media-day-1",
+    "https://www.unitedcup.com/en/media/news/united-cup-2027-perth-media-day-1"
+  ],
+  "images": [
+    {
+      "title": "Dino Prižmić (2023 French Open) 03.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dino_Pri%C5%BEmi%C4%87_%282023_French_Open%29_03.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Dino_Pri%C5%BEmi%C4%87_%282023_French_Open%29_03.jpg/960px-Dino_Pri%C5%BEmi%C4%87_%282023_French_Open%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Hameltion",
+      "originalSha256": "66f918f69cf2db8035a6d6ebfec449c6430759e9cdad82b4a1c8394ef0f1ffb5",
+      "sha256": "8e63330742b7c017f6d386ecb6b397a098433fed4fe3c776f3ae5e3fdc1de376",
+      "archive_label": "2023 • Dino Prižmić",
+      "attribution": "Resized to 720px and re-encoded JPEG only; archive date and license credited."
+    },
+    {
+      "title": "Yulia Putintseva (53807182958).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Yulia_Putintseva_%2853807182958%29.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Yulia_Putintseva_%2853807182958%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "author": "Peter Menzel",
+      "originalSha256": "736d0cd52a554e373c7514c999de70c79e0a13b188efcd0212b245729fa9c33d",
+      "sha256": "070cb3146756ce339cd94d83fccd3b00615f4db30dd39a9c50433b2a280a2864",
+      "archive_label": "2024 • Yulia Putintseva",
+      "attribution": "Resized to 720px and re-encoded JPEG only; archive date and license credited."
+    },
+    {
+      "title": "RAC Arena, October 2018.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:RAC_Arena%2C_October_2018.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/RAC_Arena%2C_October_2018.jpg/960px-RAC_Arena%2C_October_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author": "Samuel Wiki",
+      "originalSha256": "403f04bf555c1543ad384dd499293a82e3ed54415b8a82a2b5494a7e9c488d81",
+      "sha256": "4723c523c582859045b84ecb0eaa0a155c168e3c18b10bb6b13afbe068b2d71f",
+      "archive_label": "Ekim 2018 • RAC Arena Perth",
+      "attribution": "Resized to 720px and re-encoded JPEG only; archive date and license credited."
+    }
+  ],
+  "audio": "Original Turkish dialogue Derya Akın and Kerem Yalçın, Yazgı TTS licensed; no music. Original studio and fact graphics, no protected event video."
+}

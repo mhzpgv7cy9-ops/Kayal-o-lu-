@@ -1,0 +1,58 @@
+{
+  "date": "2027-01-01",
+  "programme": "Spor Panorama",
+  "section": "NBA gece sonuçları",
+  "sources": [
+    "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
+    "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101"
+  ],
+  "images": [
+    {
+      "title": "1 alperen sengun.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:1_alperen_sengun.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/1_alperen_sengun.jpg/960px-1_alperen_sengun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Chensiyuan",
+      "sha256": "96cc0f547c4169ae3c3b8a5eb077f22a1463eebf99090e1e3f1e400cebbc82ec",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed."
+    },
+    {
+      "title": "Victor Wembanyama San Antonio Spurs 2024.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Victor_Wembanyama_San_Antonio_Spurs_2024.jpg/960px-Victor_Wembanyama_San_Antonio_Spurs_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "author": "Frenchieinportland",
+      "originalSha256": "983409807743991eddabe6f3ec780480d4ae789657b3b589773ce3a9adf447e9",
+      "sha256": "c023c52e4cd9b4f9bd22ddbf96fd6fdc2b76171d9cfee2d732064be3b48ae389",
+      "archive_label": "13 Aralık 2024 • Victor Wembanyama",
+      "attribution": "Resized to 720px and re-encoded JPEG only; archive date and license credited."
+    },
+    {
+      "title": "Luka Doncic Lakers Jarrett Allen Donovan Mitchell Cavaliers Jan 2026.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Luka_Doncic_Lakers_Jarrett_Allen_Donovan_Mitchell_Cavaliers_Jan_2026.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Luka_Doncic_Lakers_Jarrett_Allen_Donovan_Mitchell_Cavaliers_Jan_2026.jpg/960px-Luka_Doncic_Lakers_Jarrett_Allen_Donovan_Mitchell_Cavaliers_Jan_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "author": "Erik Drost",
+      "originalSha256": "19f2e21b0bc31652b301ac0328d0f8709d71157c49dea4594d90f42d4c64933f",
+      "sha256": "e9f936bcb9e8b188d499d8240a7b5f6b49d6c0f0b9cc481e820d2a0ae623d4aa",
+      "archive_label": "28 Ocak 2026 • Dončić ve Mitchell",
+      "attribution": "Resized to 720px and re-encoded JPEG only; archive date and license credited."
+    },
+    {
+      "title": "Devin Booker (51916301221).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Devin_Booker_%2851916301221%29.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Devin_Booker_%2851916301221%29.jpg/960px-Devin_Booker_%2851916301221%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "author": "Erik Drost",
+      "originalSha256": "0fffd45bf414938cfd00f250a9656fa50f341e8a6d84e7407a38eec0ce24501a",
+      "sha256": "a971edb6c49a7ccbeeca737470ef3ef285d45cb97f6ed2df9dba777f59fd6ced",
+      "archive_label": "2022 • Devin Booker",
+      "attribution": "Resized to 720px and re-encoded JPEG only; archive date and license credited."
+    }
+  ],
+  "audio": "Original Turkish dialogue Derya Akın and Kerem Yalçın, Yazgı TTS licensed; no music. Original studio and fact graphics, no protected event video."
+}
