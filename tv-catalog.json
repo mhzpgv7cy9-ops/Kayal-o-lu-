@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T15:08:59Z",
+  "updatedAt": "2027-01-01T15:13:21Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5325,6 +5325,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "Resmî MGM 18.04 TSİ veri çekimi; 17/17 ölçüm, 51/51 tahmin, 1–3 Ocak. Şehzadeler/Yunusemre ortak istasyon. Özgün seslendirme ve hareketli görsel, müzik yok; bağımsız tam A/V ve SHA doğrulandı.",
       "publishedAt": "2027-01-01T15:08:59Z"
+    },
+    {
+      "id": "1ebb980539d0dcd525d5a6cb7a18150d8c254702013ba65ec6aa3428dd7479b6",
+      "sha256": "1ebb980539d0dcd525d5a6cb7a18150d8c254702013ba65ec6aa3428dd7479b6",
+      "title": "22.00 | Gece Bülteni • Manisa dayanışma ve kamu hizmeti",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 239,
+      "bytes": 16982073,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2a866d180f0b15af55b7fe79e2b37ff1358a664b/staging/night-social-20270101/section09/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2a866d180f0b15af55b7fe79e2b37ff1358a664b/staging/night-social-20270101/section09/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak Alaşehir Kızılay faaliyetleri, Soma yılbaşı mesaisi, Manisa kamu hizmeti ve iki müdürlük protokolü, Kızılay 2027 hedefleri. Gerçek lisanslı temsili görüntüler etiketli, tam A/V ve görsel QA.",
+      "publishedAt": "2027-01-01T15:13:21Z"
     }
   ],
   "retiredIds": [
