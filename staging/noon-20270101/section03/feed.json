@@ -1,0 +1,167 @@
+{
+  "headlines": [
+    {
+      "name": "01-manisa",
+      "shot": "c",
+      "lowerThird": "MANİSA | 2027 YATIRIM GÜNDEMİ",
+      "category": "MANİSA",
+      "subtitle": "1 Ocak • yeni yıl planı",
+      "rows": [
+        "17 ilçede planlanan projeler",
+        "Ulaşım, sosyal tesis ve spor alanları",
+        "Akhisar'da kavşak yatırımları"
+      ],
+      "photo": [
+        "manisa"
+      ],
+      "narration": "Şimdi Manisa'nın gündemine dönüyoruz. Büyükşehir Belediye Başkanı Besim Dutlulu, yeni yıl mesajında iki bin yirmi yedinin kent genelinde proje ve yatırım yılı olacağını belirtti. Ulaşım, altyapı, gençlik merkezleri ve sosyal tesisler belediyenin açıkladığı öncelikler arasında. Kasım ayındaki meclis toplantısında da yeni yıl bütçesi ile performans programı kabul edilmişti. O toplantıda Akhisar'da Hüseyin Eryılmaz ve Hilaliye köprülü kavşak projelerinin ihalelerinin Ocak ayında yapılmasının planlandığı açıklanmıştı. Yeni yıl mesajı bu yatırım takvimini yeniden gündeme taşıdı. Projeler için ihale ve uygulama aşamaları önümüzdeki haftalarda takip edilecek.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://yerel-haberler.haberturk.com/manisa-haberleri/baskan-dutlulu-2027-yili-manisada-yatirim-yili-olacak-119567638",
+        "https://www.manisa.bel.tr/t7_buyuksehir-belediye-meclisi.aspx?sayfa=haber&sid=46461"
+      ]
+    },
+    {
+      "name": "02-ilceler",
+      "shot": "a",
+      "lowerThird": "MANİSA | İLÇELERDE YENİ YIL PLANLARI",
+      "category": "MANİSA",
+      "subtitle": "2027 belediye programı",
+      "rows": [
+        "Kula ve Sarıgöl otogarları",
+        "Kırkağaç ve Gölmarmara gençlik merkezleri",
+        "Şehzadeler performans salonu"
+      ],
+      "photo": [
+        "manisa"
+      ],
+      "narration": "Manisa'nın diğer ilçelerinde de yeni yıl projeleri gündemde. Büyükşehir Belediyesinin kasım ayındaki yatırım sunumunda Kula ve Sarıgöl otogarları, Kırkağaç ve Gölmarmara gençlik merkezleri, yeni köprüler ve çeşitli sosyal tesisler yer almıştı. Şehzadeler'deki fuar merkezinin yenilenerek sekiz yüz yetmiş beş kişilik bir performans salonu kazandırılması için Ocak ayı ihale takvimine işaret edilmişti. Bu yatırımların tamamlanmasıyla kültür, spor ve sosyal yaşam alanlarının genişletilmesi hedefleniyor. Planlanan proje ile tamamlanmış tesis birbirinden farklıdır; belediyenin yeni yıldaki uygulama ve ihale duyuruları önümüzdeki süreçte gündemde olacak.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.manisa.bel.tr/t7_buyuksehir-belediye-meclisi.aspx?sayfa=haber&sid=46461"
+      ]
+    },
+    {
+      "name": "03-vali",
+      "shot": "b",
+      "lowerThird": "MANİSA | VALİLİĞİN YENİ YIL MESAJI",
+      "category": "MANİSA",
+      "subtitle": "1 Ocak",
+      "rows": [
+        "Üretim ve istihdam",
+        "Eğitim ve sağlık hizmetleri",
+        "Yatırım ve iş birliği hedefleri"
+      ],
+      "photo": [
+        "manisa"
+      ],
+      "narration": "Manisa Valisi Vahdettin Özkan'ın yılbaşı mesajında da ilin ekonomik ve sosyal gelişimi ön plana çıktı. Vali, kamu hizmetlerinin etkin yürütülmesi, yatırımların artırılması, istihdam ve üretimin desteklenmesi için paydaşlarla çalışma sürdürüleceğini belirtti. Eğitimden sağlığa, vatandaşların yaşam kalitesine uzanan başlıklar yeni yılın resmi gündeminde yer alıyor. Manisa'nın sanayi, tarım ve ticaret kapasitesinin değerlendirilmesi, kentteki yerel yönetim, kamu ve sivil toplum kurumlarının birlikte çalışmasını gerektiriyor. Yılbaşı mesajları, yeni döneme ilişkin hedefleri ortaya koyarken yıl içerisinde gerçekleşen yatırımlar ayrı olarak izlenecek.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.manisamansetgazetesi.com/manisa-haberleri/vali-ozkandan-2027de-manisa-icin-kalkinma-mesaji/625654"
+      ]
+    },
+    {
+      "name": "04-spor-okullari",
+      "shot": "c",
+      "lowerThird": "MANİSA | SPOR OKULLARI KAYITLARI",
+      "category": "MANİSA • SPOR",
+      "subtitle": "4 Ocak • yeni dönem",
+      "rows": [
+        "13 farklı branş",
+        "4 farklı spor tesisi",
+        "İlk dersler 4 Ocak"
+      ],
+      "photo": [],
+      "narration": "Manisa Büyükşehir Belediyespor'un iki bin yirmi yedi spor okullarında yeni dönem kayıtları başladı. Çocuklar ve yetişkinler için tenis, masa tenisi, karate, tekvando, okçuluk, yüzme, su egzersizi, cimnastik, satranç, akıl ve zekâ oyunları, kick boks, hentbol ve voleybol eğitimleri planlanıyor. Dört farklı spor tesisinde yapılacak kursların ilk derslerinin dört Ocak Pazartesi günü başlaması öngörülüyor. Atatürk Kent Parkı'ndaki satranç ve akıl oyunları eğitimleri için altı Ocak Çarşamba tarihi açıklandı. Ailelerin çocuklarının yaş grubuna uygun tesis ve ders saatlerini kulübün kayıt biriminden öğrenmesi gerekiyor.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://yerel-haberler.haberturk.com/manisa-haberleri/manisa-buyuksehir-belediyespor-yen-donemde-13-bransta-egitim-verecek-119566737"
+      ]
+    },
+    {
+      "name": "05-kultur",
+      "shot": "a",
+      "lowerThird": "ŞEHZADELER | PAZAR GÜNÜ KONSER",
+      "category": "KÜLTÜR VE SANAT",
+      "subtitle": "3 Ocak • 20.00",
+      "rows": [
+        "Ferdi Zeyrek Millet Çarşısı",
+        "Türk sanat müziği korosu",
+        "Ücretsiz giriş"
+      ],
+      "photo": [],
+      "narration": "Kültür sanat ajandasında Şehzadeler'de yeni yılın ilk konserlerinden biri var. Şehzadeler Belediyesinin Türk sanat müziği korosu, üç Ocak Pazar günü saat yirmide Ferdi Zeyrek Millet Çarşısı'nda sahne alacak. Koro, Kültür ve Turizm Bakanlığı sanatçısı Aydın Özen yönetiminde hazırlanıyor. Belediyenin duyurusuna göre etkinlik ücretsiz olacak. Konser alanına ulaşım konusunda da vatandaşlara destek sağlanması planlandı. Koro çalışmalarının yerel sanat hayatına katkı sunması hedefleniyor. Pazar akşamı için Manisa'da kültür sanat etkinliği arayanların ajandasına ekleyebileceği bir buluşma.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.sehzadeler.bel.tr/tr/Haberler/Detay/3896"
+      ]
+    },
+    {
+      "name": "06-servis",
+      "shot": "b",
+      "lowerThird": "KONSER | ULAŞIM VE SERVİSLER",
+      "category": "KÜLTÜR VE SANAT",
+      "subtitle": "3 Ocak • 19.15",
+      "rows": [
+        "Hükümet Konağı",
+        "Cafe Sera",
+        "Murat Germen İlkokulu"
+      ],
+      "photo": [],
+      "narration": "Konserle ilgili ulaşım bilgilerini de paylaşalım. Şehzadeler Belediyesinin açıklamasında, etkinliğe katılmak isteyen ancak ulaşım olanağı sınırlı olan vatandaşlar için üç noktadan ücretsiz servis kaldırılacağı duyuruldu. Hükümet Konağı, Cafe Sera ve Murat Germen İlkokulu önünden hareketlerin saat on dokuz on beşte yapılması planlanıyor. Servislerin konser sonrasında da dönüş ulaşımını sağlaması öngörülüyor. Konser alanına gidecek vatandaşlar, herhangi bir son dakika değişikliği olup olmadığını belediyenin güncel duyurusundan takip edebilir. Etkinliğin başlangıcı saat yirmi.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.sehzadeler.bel.tr/tr/Haberler/Detay/3896",
+        "https://yerel-haberler.haberturk.com/manisa-haberleri/sehzadeler-tsm-korosundan-yeni-yilin-ilk-konseri-119565397"
+      ]
+    },
+    {
+      "name": "07-manisa-voleybol",
+      "shot": "c",
+      "lowerThird": "MANİSA BBSK | YARIN AKSARAY'DA",
+      "category": "MANİSA • VOLEYBOL",
+      "subtitle": "2 Ocak • 13.00",
+      "rows": [
+        "Kuzeyboru – Manisa BBSK",
+        "8 Ocak Beşiktaş deplasmanı",
+        "16 Ocak Muradiye'de Göztepe"
+      ],
+      "photo": [],
+      "narration": "Manisa'nın voleybol takımı için Ocak ayı maç takvimi belli. Manisa Büyükşehir Belediye Spor, yarın Kuzeyboru ile Aksaray'da karşı karşıya gelecek. Mücadelenin başlama saati on üç olarak ilan edildi. Sekiz Ocak Cuma günü ise Beşiktaş deplasmanı var. Bu karşılaşmanın saati on dokuz. On altı Ocak Cumartesi günü Manisa ekibi Göztepe'yi Muradiye'de ağırlayacak. Bu Ege karşılaşmasının başlama saati on altı olarak görünüyor. Sultanlar Ligi maçlarının kesin sonuçlarını karşılaşmalar tamamlandıkça spor haberlerimizde aktaracağız.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur"
+      ]
+    },
+    {
+      "name": "08-amator",
+      "shot": "a",
+      "lowerThird": "MANİSA | AMATÖR FUTBOL PAZAR PROGRAMI",
+      "category": "MANİSA • FUTBOL",
+      "subtitle": "3 Ocak 2027",
+      "rows": [
+        "13.00 Çatalköprü – Ege Spor",
+        "14.00 Ahmetli Bld. – Turgutlu Futbol",
+        "15.30 Turgutlu Avşar – Kasaba"
+      ],
+      "photo": [],
+      "narration": "Manisa Birinci Amatör Lig'de yeni yılın ilk hafta sonuna ilişkin haftalık bülten yayımlanmıştı. Üç Ocak Pazar günü saat on üçte Çatalköprü ile Ege Spor karşılaşacak. Saat on dörtte Ahmetli Belediyespor ile Turgutlu Futbol, Ahmetli'de mücadele edecek. Turgutlu Avşar ve Kasaba'nın karşılaşması ise saat on beş otuzda başlayacak. Akhisar grubunun ilan edilen sonraki hafta takviminde Kayalıoğlu'nun Karabulutspor ile on Ocak'ta karşılaşması yer alıyor. Tüm amatör takımlarımıza yeni yılın ilk karşılaşmalarında başarılar diliyoruz. Fikstürde değişiklik olursa resmi kulüp ve federasyon duyurularını takip ediyoruz.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    }
+  ],
+  "photos": {
+    "manisa": {
+      "file": "manisa.jpg",
+      "label": "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024",
+      "credit": "BSRF",
+      "license": "CC BY-SA 4.0",
+      "note": "Kent görüntüsü. creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuva-yi_Milliye_Monument_01.jpg",
+      "sha256": "0550a8e9b77bb255105d5cb3aa66f4df328396dc1f9ced9456798b9c4535f602"
+    }
+  }
+}

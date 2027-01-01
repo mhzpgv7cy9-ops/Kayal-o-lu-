@@ -1,0 +1,42 @@
+[
+  {
+    "name": "01-manisa",
+    "frames": 1224,
+    "seconds": 40.8
+  },
+  {
+    "name": "02-ilceler",
+    "frames": 1212,
+    "seconds": 40.4
+  },
+  {
+    "name": "03-vali",
+    "frames": 1205,
+    "seconds": 40.166666666666664
+  },
+  {
+    "name": "04-spor-okullari",
+    "frames": 1167,
+    "seconds": 38.9
+  },
+  {
+    "name": "05-kultur",
+    "frames": 1098,
+    "seconds": 36.6
+  },
+  {
+    "name": "06-servis",
+    "frames": 1092,
+    "seconds": 36.4
+  },
+  {
+    "name": "07-manisa-voleybol",
+    "frames": 1003,
+    "seconds": 33.43333333333333
+  },
+  {
+    "name": "08-amator",
+    "frames": 1160,
+    "seconds": 38.666666666666664
+  }
+]
