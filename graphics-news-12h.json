@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T17:04:15Z",
+  "checkedAt": "2027-01-01T17:33:55Z",
   "headlines": [
     {
       "source": "İHA • 1 Ocak 15.18 TSİ",
@@ -91,6 +91,30 @@
       "publishedAt": "2027-01-01T15:36:00Z"
     },
     {
+      "source": "FIS • resmî sonuç 1 Ocak 19.17 TSİ",
+      "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/82261f25-fc4b-40de-9cf9-0064d863d774.pdf",
+      "publishedAt": "2027-01-01T16:17:00Z",
+      "category": "DÜNYA • KAYAK",
+      "title": "Gregor Deschwanden Garmisch’te kazandı",
+      "body": "Dört Tepe Turnuvası erkekler 2. ayağında İsviçreli sporcu 151,5 puanla birinci. Jan Hörl 148,8 ve Marius Lindvik 147,1 puanla podyumda."
+    },
+    {
+      "source": "Football Web Pages • maç sonu kontrolü",
+      "url": "https://www.footballwebpages.co.uk/championship/fixtures-results",
+      "publishedAt": "2027-01-01T17:33:55Z",
+      "category": "İNGİLTERE • FUTBOL",
+      "title": "Championship: West Ham ve West Brom kazandı",
+      "body": "Bristol City 1–2 West Ham, West Bromwich 1–0 Stoke, Swansea 3–1 Charlton, Norwich 3–0 Lincoln, Southampton 2–1 Cardiff."
+    },
+    {
+      "source": "AA • 1 Ocak 18.15 TSİ",
+      "url": "https://www.aa.com.tr/tr/gundem/amasyada-425-konutluk-toki-projesinin-yuzde-88i-tamamlandi/4178151",
+      "publishedAt": "2027-01-01T15:15:00Z",
+      "category": "TÜRKİYE • KONUT",
+      "title": "Amasya’da 425 konutluk projede %88 ilerleme",
+      "body": "İpekköy’deki TOKİ projesinde 297 adet 2+1 ve 128 adet 3+1 konutun altyapı ve çevre düzenlemesi sonrası 2027’de teslim edilmesi planlanıyor."
+    },
+    {
       "source": "The Guardian • 1 Ocak 19.54 TSİ",
       "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
       "publishedAt": "2027-01-01T16:54:00Z",
@@ -121,22 +145,6 @@
       "category": "DÜNYA • DART SONUÇ",
       "title": "Ryan Joyce 5–1 Alan Soutar | MAÇ SONU",
       "body": "Ryan Joyce, Alan Soutar’ı 5–1 yenerek ilk kez Dünya Dart Şampiyonası yarı finaline yükseldi. Yarı finalde Ross Smith ile eşleşti."
-    },
-    {
-      "publishedAt": "2027-01-01T14:50:57Z",
-      "source": "FIS resmî sonuçları • 1 Ocak",
-      "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52112",
-      "category": "KIŞ SPORLARI • KAYAK",
-      "title": "Erkekler klasik sprintte Klæbo birinci",
-      "body": "Les Rousses: Johannes Høsflot Klæbo 3:39.48; Erik Valnes +1.83 saniye ile ikinci, Jules Chappaz +2.44 ile üçüncü. Kesin sonuç."
-    },
-    {
-      "publishedAt": "2027-01-01T14:50:57Z",
-      "source": "FIS resmî sonuçları • 1 Ocak",
-      "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52113",
-      "category": "KIŞ SPORLARI • KAYAK",
-      "title": "Kadınlar klasik sprintte Dahlqvist birinci",
-      "body": "Les Rousses: Maja Dahlqvist 4:13.34; Linn Svahn +0.15 saniye ile ikinci, Kristin Austgulen Fosnaes +0.76 ile üçüncü. Kesin sonuç."
     },
     {
       "source": "Habertürk • kulüp açıklaması, 14.10 TSİ",
@@ -185,14 +193,6 @@
       "url": "https://www.trthaber.com/haber/ekonomi/mehmet-simsek-emeklilerin-alim-gucunu-iyilestirecegiz-kazanimlar-refaha-yansiyacak-968791.html",
       "source": "AA/TRT Haber • 16.15 TSİ",
       "publishedAt": "2027-01-01T13:15:00Z"
-    },
-    {
-      "category": "TÜRKİYE • ULAŞIM",
-      "title": "Motorlu bisikletlerde zorunlu sigorta başladı",
-      "body": "50 cc ve altı benzinli motorlu bisikletler ve 4 kW’a kadar elektrikli motorlu bisikletler için zorunlu trafik sigortası uygulaması 1 Ocak’ta başladı.",
-      "url": "https://www.trthaber.com/haber/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basladi-968751.html",
-      "source": "AA/TRT Haber • 11.57 TSİ",
-      "publishedAt": "2027-01-01T08:57:00Z"
     }
   ]
 }
