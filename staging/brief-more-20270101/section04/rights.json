@@ -1,0 +1,89 @@
+{
+  "date": "2027-01-01",
+  "programme": "Ara Haber",
+  "section": "04",
+  "sourceAsOf": "14.14 TSİ",
+  "sources": [
+    {
+      "title": "HENTBOL | TÜRKİYE DÜNYA ŞAMPİYONASINA HAZIRLANIYOR",
+      "urls": [
+        "https://www.thf.org.tr/",
+        "https://www.ihf.info/competitions/men/308/30th-ihf-mens-handball-world-championship-2027-germany/263667/news/320055",
+        "https://www.ihf.info/competitions/men/308/30th-ihf-mens-handball-world-championship-2027-germany/263667/news/320477"
+      ]
+    },
+    {
+      "title": "MİLLÎ TAKIM | ÜÇ MAÇLIK İLK TUR TAKVİMİ",
+      "urls": [
+        "https://www.ihf.info/competitions/men/308/30th-ihf-mens-handball-world-championship-2027-germany/263667/news/320055",
+        "https://www.ihf.info/competitions/men/308/30th-ihf-mens-handball-world-championship-2027-germany/263667/news/320477",
+        "https://www.ihf.info/media-center/news/draw-munich-sets-stage-2027-ihf-mens-world-championship"
+      ]
+    },
+    {
+      "title": "HENTBOL | ALTYAPI MİLLÎ TAKIM KAMPLARI",
+      "urls": [
+        "https://www.thf.org.tr/"
+      ]
+    },
+    {
+      "title": "VOLEYBOL | MELISSA VARGAS’IN 2026 BAŞARISI",
+      "urls": [
+        "https://www.aa.com.tr/tr/spor/melissa-vargasin-evi-istanbul-ailesi-fenerbahce/4177759",
+        "https://www.volleyballworld.com/news/the-best-of-2026-in-volleyball-and-beach-volleyball",
+        "https://www.volleyballworld.com/volleyball/competitions/volleyball-nations-league/news/turkiye-triumph-as-vnl-champions-for-second-time-in-history"
+      ]
+    },
+    {
+      "title": "TENİS | UNITED CUP’TA HIRVATİSTAN KAZANDI",
+      "urls": [
+        "https://www.unitedcup.com/en/media/news/croatia-kazakhstan-united-cup-2027-friday",
+        "https://www.unitedcup.com/en/about/overview"
+      ]
+    },
+    {
+      "title": "TENİS | YUNANİSTAN SIDNEY’DE HAZIRLANIYOR",
+      "urls": [
+        "https://www.unitedcup.com/en/media/news/united-cup-2027-sydney-media-day-1",
+        "https://www.unitedcup.com/en/about/overview"
+      ]
+    },
+    {
+      "title": "DART | DÜNYA ŞAMPİYONASI ÇEYREK FİNALLERİ",
+      "urls": [
+        "https://www.pdc.tv/news/2026/december/30/Humphries-anderson-smith-complete-quarter-final-line-up"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "hb1.jpg",
+      "label": "Türkiye erkek hentbol millî takımı • 08.11.2026",
+      "credit": "User:Zafer",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • arşiv fotoğrafı, yeniden boyutlandırılmış",
+      "source": "https://commons.wikimedia.org/wiki/File:Turkey_men%27s_national_handball_team_20261108_(1).JPG",
+      "sha256": "a252eb812e5661d546d56ef5eb7d21df5051ff65da4f2b31b27aa4122f601ee3"
+    },
+    {
+      "file": "hb2.jpg",
+      "label": "Türkiye erkek hentbol millî takımı • 08.11.2026",
+      "credit": "User:Zafer",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • arşiv fotoğrafı, yeniden boyutlandırılmış",
+      "source": "https://commons.wikimedia.org/wiki/File:Turkey_men%27s_national_handball_team_20261108_(8).JPG",
+      "sha256": "dd22a7630b09f2ec083935c1652a1970dcce08e313a20167d1af6e4ee47ca60e"
+    },
+    {
+      "file": "littler.jpg",
+      "label": "Luke Littler • 2024",
+      "credit": "DARTS NOW",
+      "license": "CC BY 3.0",
+      "note": "https://creativecommons.org/licenses/by/3.0 • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:Luke_Littler_(3x4_cropped).png",
+      "sha256": "4f9b29c41dd6a16ead9658f86ea55424a48323aa39d741864a2e075d4bb94816",
+      "originalAssetSha256": "1c1434a28d99834f9a919b0ab792f6913fb9ce395819cf6089c1c2cf1d698a09"
+    }
+  ],
+  "audio": "Özgün haber metni, onaylı Münevver V7 yapay zekâ sesi; müzik yok."
+}
