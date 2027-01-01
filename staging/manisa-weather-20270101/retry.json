@@ -1,1 +1,1 @@
-{"reason":"MGM raw Akhisar response verified Gun0 and Gun1 identical for Jan1; accept identical duplicate timestamps, reject conflicts, validate all raw values","attempt":3,"requestedAt":"2027-01-01T07:16:52.084Z"}
+{"attempt":4,"reason":"Verified raw central station 94501 Gun0 PB, Gun1 CB on same date; official regional Manisa forecast shows PB for today. Select exact Gun0 current day, log duplicate and raw values, verify slot and date.","at":"2027-01-01T07:19:24.123Z"}

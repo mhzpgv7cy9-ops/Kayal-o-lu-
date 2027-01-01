@@ -77,7 +77,9 @@ for d,m,center_rec in centers:
     date=stamp.astimezone(TZ).date()
     code=g.get('hadiseGun'+str(i));low=clean_number(g.get('enDusukGun'+str(i)),-50,60);high=clean_number(g.get('enYuksekGun'+str(i)),-50,65)
     if low is not None and high is not None and low>high:low=high=None
-    actual[date.isoformat()]={'date':date.isoformat(),'code':code,'condition':label(code),'low':low,'high':high,'station':int(fid),'source':'MGM daily forecast','sourceValidTimestamp':stamp.isoformat()}
+    # Gun0 is the current calendar day issued by MGM. Gun1 may duplicate today with a different condition; prefer Gun0 for the current day, otherwise exact dated first matching daily slot.
+    if date.isoformat() not in actual:
+     actual[date.isoformat()]={'date':date.isoformat(),'code':code,'condition':label(code),'low':low,'high':high,'station':int(fid),'source':'MGM daily forecast','sourceValidTimestamp':stamp.isoformat(),'sourceSlot':i}
   for i in range(3):
    date=(local.date()+datetime.timedelta(days=i)).isoformat()
    rec['forecast'].append(actual.get(date,{'date':date,'code':None,'condition':None,'low':None,'high':None,'station':fid,'source':'MGM daily forecast unavailable'}))
@@ -98,7 +100,7 @@ finished=datetime.datetime.now(UTC).astimezone(TZ)
 cent={x['district']:x['centre'] for x in out}
 m1=cent['Şehzadeler'];m2=cent['Yunusemre']
 shared=bool(m1 and m2 and m1.get('gunlukTahminIstNo') is not None and m1.get('sondurumIstNo') is not None and m1.get('gunlukTahminIstNo')==m2.get('gunlukTahminIstNo') and m1.get('sondurumIstNo')==m2.get('sondurumIstNo'))
-result={'edition':edition,'retrievalStartedTSI':local.isoformat(),'retrievalFinishedTSI':finished.isoformat(),'forecastType':'MGM daily forecast by district centre, not actual measurement. Daily day validity, no claimed issuance time.','observationType':'Latest available official station actual observation, actual time from veriZamani, not current forecast. Stale if >120 min at data retrieval.','centralShared':shared,'centralSharedStation':('MGM lists both Şehzadeler and Yunusemre with the same daily forecast and observation station; explicitly disclose shared values.' if shared else 'Shared station not established in this snapshot.'),'districts':out,'sourceManifest':manifest,'regionalReference':'Secondary official MGM regional page verified separately where available; primary numerical content from district API.','unavailableCount':sum(not any(x['low'] is not None and x['high'] is not None for x in y['forecast']) for y in out)}
+result={'edition':edition,'retrievalStartedTSI':local.isoformat(),'retrievalFinishedTSI':finished.isoformat(),'forecastType':'MGM daily forecast by district centre, not actual measurement. Daily day validity; on duplicate today Gun0 is used, consistent with regional MGM Manisa first-day condition; remaining distinct dates from Gun1–Gun5. No claimed issuance time.','observationType':'Latest available official station actual observation, actual time from veriZamani, not current forecast. Stale if >120 min at data retrieval.','centralShared':shared,'centralSharedStation':('MGM lists both Şehzadeler and Yunusemre with the same daily forecast and observation station; explicitly disclose shared values.' if shared else 'Shared station not established in this snapshot.'),'districts':out,'sourceManifest':manifest,'regionalReference':'Secondary official MGM regional page verified separately where available; primary numerical content from district API.','unavailableCount':sum(not any(x['low'] is not None and x['high'] is not None for x in y['forecast']) for y in out)}
 assert len(out)==17 and [x['district'] for x in out]==D
 assert result['unavailableCount']<=17
 (P/'forecast.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
