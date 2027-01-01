@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T18:04:51Z",
+  "updatedAt": "2027-01-01T18:09:22Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5505,6 +5505,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "1 Ocak 2027: Amasya, AFAD bilançosu, İngiltere futbol sonuçları ve Garmisch. Gerçek lisanslı hareketli video ve fotoğraflar; temsili/arşiv etiketli; tam A/V ve SHA doğrulandı.",
       "publishedAt": "2027-01-01T18:04:51Z"
+    },
+    {
+      "id": "382ed74a55032a64f8163d0599b031f8c849b3bb244cd5b8d8c15800849a6249",
+      "sha256": "382ed74a55032a64f8163d0599b031f8c849b3bb244cd5b8d8c15800849a6249",
+      "title": "22.00 | Manisa hava durumu • 17 ilçe ve 3 günlük tahmin",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 257,
+      "bytes": 12834266,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2dc7f9ce3fc1076ffa30874a2f380176446c76d1/staging/manisa-weather-20270101/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2dc7f9ce3fc1076ffa30874a2f380176446c76d1/staging/manisa-weather-20270101/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "MGM resmi veri çekimi 21.06 TSİ. 17/17 güncel gözlem, 51/51 tarihli sıcaklık tahmin hücresi; dört ilçede 2 Ocak hava olayı kodu eksik, ekranda bilgi yok. Özgün animasyon ve Türkçe ses; tam A/V ve SHA doğrulandı.",
+      "publishedAt": "2027-01-01T18:09:22Z"
     }
   ],
   "retiredIds": [
