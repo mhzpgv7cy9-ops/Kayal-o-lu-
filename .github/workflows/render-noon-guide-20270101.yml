@@ -1,0 +1,93 @@
+name: 1 January noon V7 programme guide
+on:
+  push:
+    branches: ['staging/noon-guide-20270101']
+    paths: ['staging/noon-guide-20270101/source.zip','.github/workflows/render-noon-guide-20270101.yml']
+permissions:
+  contents: write
+concurrency:
+  group: noon-guide-20270101
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        section: ["09"]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          sparse-checkout: |
+            staging/noon-guide-20270101
+      - name: Fresh speech and V7 coverage
+        shell: bash
+        env:
+          SECTION: ${{ matrix.section }}
+        run: |
+          set -euo pipefail
+          src="$GITHUB_WORKSPACE/staging/noon-guide-20270101"
+          root="$src/section$SECTION"; mkdir -p "$root"
+          work="$RUNNER_TEMP/voice"
+          mkdir -p "$work"; cd "$work"
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/6eef66f778c033926a914943b46b27f567c0edcf/staging/noon-local-20261231/source.zip' -o approval.zip
+          echo 'cc748ec9616c07a1dca25555fd2d33a4d5b1b8ffd21e97a2ac78ae62f23b896c  approval.zip' | sha256sum -c -
+          unzip -q approval.zip; rm -f night-news/wav/*.wav
+          mkdir -p studio/wav studio/cues studio/output
+          for file in camera-a-front.png camera-b-side.png camera-c-wide.png render_solo.py; do curl -fsSL --retry 3 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/0c8d24ebece79a1fbb05e6a81c02846ff08f03fe/staging/munevver-proportion-voice-v7/'"$file" -o studio/"$file"; done
+          sed -i "s/Münevver Şimşek'le Ana Haber/Münevver Şimşek'le Öğle Haberleri/g" studio/render_solo.py
+          echo "13604e28d9362d82b0325e06e07a121cf52cbfd2ce27cf31fdeeec185cdc5010  $src/source.zip" | sha256sum -c -
+          unzip -q "$src/source.zip" -d editorial
+          cp editorial/render_noon.py studio/
+          cp "editorial/feed$SECTION.json" studio/feed.json
+          cp "editorial/rights$SECTION.json" "$root/rights.json"
+          cp "editorial/script$SECTION.md" "$root/script.md"
+          cp studio/feed.json "$root/feed.json"
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
+          mkdir -p rhubarb
+          (
+            cd rhubarb
+            curl -fsSL --retry 3 'https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip' -o rhubarb.zip
+            echo 'a9a9074862cff47b2d59b8bf399a678a3b0b74f9452ad6ad94cb292913dd8667  rhubarb.zip' | sha256sum -c -
+            unzip -q rhubarb.zip
+            chmod +x Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb
+          ) & rhpid=$!
+          (
+            python3 -m venv renderenv
+            renderenv/bin/python -m pip install --disable-pip-version-check 'numpy==2.3.5' 'Pillow==12.0.0' 'scipy==1.16.3' 'opencv-python-headless==4.10.0.84'
+          ) & renpid=$!
+          bash ema/restore.sh
+          EMA_THREADS=2 ema/venv/bin/python ema/render.py --feed studio/feed.json --out night-news/wav --seed 18 --speed .90 > "$root/synthesis-audit.jsonl"
+          wait "$rhpid"; wait "$renpid"
+          source renderenv/bin/activate
+          OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python studio/render_noon.py "$root"
+          # Normalise joined voice globally; avoid per-shot level discontinuities. Stereo first.
+          ffmpeg -nostdin -v info -i studio/master.wav -af 'aformat=channel_layouts=stereo,loudnorm=I=-16:TP=-3.5:LRA=6:print_format=json' -f null - 2> first-pass.log
+          python - <<'PY'
+          import json,pathlib,re,subprocess
+          log=pathlib.Path('first-pass.log').read_text();m=json.loads(re.search(r'\{\s*"input_i".*?\}',log,re.S).group(0))
+          af='aformat=channel_layouts=stereo,loudnorm=I=-16:TP=-3.5:LRA=6:linear=true:measured_I='+m['input_i']+':measured_TP='+m['input_tp']+':measured_LRA='+m['input_lra']+':measured_thresh='+m['input_thresh']+':offset='+m['target_offset']
+          subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i','studio/master.wav','-af',af,'-ar','48000','-ac','2','-c:a','pcm_s16le','studio/master-levelled.wav'],check=True)
+          PY
+          ffmpeg -nostdin -v error -y -f concat -safe 0 -i studio/concat.txt -i studio/master-levelled.wav -map 0:v -map 1:a -c:v copy -af 'alimiter=limit=0.60:level=false:latency=true,volume=-2dB' -c:a aac -b:a 128k -ar 48000 -ac 2 -movflags +faststart "$root/programme.mp4"
+          ffmpeg -nostdin -v info -xerror -i "$root/programme.mp4" -map 0:v -map 0:a -af ebur128=peak=true -f null - 2> "$root/audio-qa.log"
+          ffprobe -v error -show_streams -show_format -of json "$root/programme.mp4" > "$root/probe.json"
+          python - "$root" <<'PY'
+          import pathlib,sys,json,hashlib,re
+          r=pathlib.Path(sys.argv[1]);p=r/'programme.mp4';d=json.loads((r/'probe.json').read_text());v,a=d['streams'];audit=json.loads((r/'motion-audit.json').read_text())
+          assert v['codec_name']=='h264' and v['width']==1280 and v['height']==720 and v['avg_frame_rate']=='30/1' and a['codec_name']=='aac' and a['sample_rate']=='48000' and a['channels']==2
+          assert int(v['nb_frames'])==sum(i['frames'] for i in audit),(int(v['nb_frames']),sum(i['frames'] for i in audit))
+          s=(r/'audio-qa.log').read_text().rsplit('Summary:',1)[-1];l=float(re.search(r'I:\s+(-?[\d.]+) LUFS',s).group(1));t=float(re.search(r'Peak:\s+(-?[\d.]+) dBFS',s).group(1));assert -20<=l<=-15 and t<=-2,(l,t)
+          q={'duration':float(d['format']['duration']),'frames':int(v['nb_frames']),'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'lufs':l,'truePeakDBTP':t,'fullDecodePassed':True,'imagesUsed':[i['audit'].get('photo') for i in audit if i['audit'].get('photo')],'studioAngles':sorted(set(i['audit']['shot'] for i in audit if 'shot' in i['audit']))}
+          (r/'qa.json').write_text(json.dumps(q,indent=2)); (r/'audio-qa.log').unlink();print(q)
+          PY
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "staging/noon-guide-20270101/section$SECTION"
+          git commit -m "1 January noon section $SECTION verified"
+          git push origin "HEAD:refs/heads/staging/noon-guide-20270101-part$SECTION"
