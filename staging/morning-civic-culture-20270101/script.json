@@ -1,0 +1,164 @@
+{
+  "headlines": [
+    {
+      "name": "00-f",
+      "sex": "f",
+      "title": "Yeni yılın yurttaşlık ve kültür ajandası",
+      "display": "1 Ocak 2027 • Ekonomi, Manisa ve İzmir",
+      "host": "Selin Kaya",
+      "narration": "Yeni yıl sabahında şimdi gündelik hayatımıza dokunan başlıklara ve bölgenin kültür sanat ajandasına geçiyoruz. Türkiye'de yeni asgari ücret bugün geçerli olmaya başladı. Türkiye Büyük Millet Meclisinde kabul edilen yeni yıl bütçe kanunu da yayımlandı. Ardından pazar günü Manisa'da ücretsiz bir konser haberi var. Tarihi Kurşunlu Han'dan İzmir'in ocak konserlerine kadar yakın çevremizin sanat duraklarını birlikte gezelim Ozan."
+    },
+    {
+      "name": "01-m",
+      "sex": "m",
+      "title": "2027 asgari ücret",
+      "display": "Net 36.521,10 TL • Brüt 42.966,00 TL",
+      "host": "Ozan Ege",
+      "narration": "Yeni takvim yılının çalışma hayatındaki en önemli başlıklarından biri ücretler. Bugünden itibaren aylık net asgari ücret otuz altı bin beş yüz yirmi bir lira on kuruş. Brüt asgari ücret ise kırk iki bin dokuz yüz altmış altı lira. Çalışma ve Sosyal Güvenlik Bakanlığı, önceki döneme göre yaklaşık yüzde otuzluk artış olduğunu açıklamıştı. Bu tutarlar yeni yıl boyunca geçerli olmak üzere ilan edildi."
+    },
+    {
+      "name": "02-f",
+      "sex": "f",
+      "title": "Brüt ve net ücret arasındaki fark",
+      "display": "Brüt 42.966 TL • SGK 6.015,24 TL • İşsizlik 429,66 TL",
+      "host": "Selin Kaya",
+      "narration": "Ücret bordrosunda brüt kazanç ile ele geçen net miktar aynı değildir. Bakanlığın yayımladığı asgari ücret hesaplamasında çalışanın sosyal güvenlik primi yüzde on dört, işsizlik sigortası işçi payı yüzde bir olarak yer alıyor. Kırk iki bin dokuz yüz altmış altı liradan altı bin on beş lira yirmi dört kuruş ve dört yüz yirmi dokuz lira altmış altı kuruş çıkarılınca aylık net asgari ücret ortaya çıkıyor. Asgari ücret düzeyi için yapılan bu standart hesap, herkesin kendi bordrosunun aynı olacağı anlamına gelmez."
+    },
+    {
+      "name": "03-m",
+      "sex": "m",
+      "title": "Ücret ve satın alma gücü",
+      "display": "Nominal ücret artışı • Yaşam maliyeti",
+      "host": "Ozan Ege",
+      "narration": "Doğru Selin. Bir rakamın artması tek başına günlük yaşamda ne ölçüde iyileşme yaşandığını anlatmaz. Satın alma gücünü anlamak için kira, gıda, ulaşım, ısınma ve diğer harcamaların nasıl değiştiğini de değerlendirmek gerekir. Bir ailenin harcama dağılımı başka bir aileden farklı olabilir. Bu nedenle ücretlerin yanına hane bütçelerinin gerçek kalemlerini koymak önemli. Yeni yılın hepimize daha dengeli şartlar getirmesini dileyelim."
+    },
+    {
+      "name": "04-f",
+      "sex": "f",
+      "title": "2027 Merkezi Yönetim Bütçesi",
+      "display": "7600 sayılı Kanun • 31 Aralık 2026",
+      "host": "Selin Kaya",
+      "narration": "Gündemdeki bir diğer gelişme, iki bin yirmi yedi yılı Merkezi Yönetim Bütçe Kanunu. Yirmi bir Aralık tarihinde kabul edilen yedi bin altı yüz sayılı kanun, otuz bir Aralık tarihli Resmi Gazete'nin mükerrer sayısında yayımlandı. Kanun, merkezi yönetim kapsamındaki kamu kurumlarına verilecek ödenekleri, öngörülen gelirleri ve finansmana ilişkin esasları belirliyor. Yeni takvim yılıyla birlikte bütçenin uygulanacağı dönem de başlamış oldu."
+    },
+    {
+      "name": "05-m",
+      "sex": "m",
+      "title": "Genel bütçe ödenekleri ve gelirler",
+      "display": "Ödenek: 27,064 trilyon TL • Gelir tahmini: 23,183 trilyon TL",
+      "host": "Ozan Ege",
+      "narration": "Kanunun birinci maddesinde genel bütçe kapsamındaki kamu idareleri için yaklaşık yirmi yedi trilyon altmış dört milyar liralık ödenek bulunuyor. İkinci maddesinde genel bütçenin gelir tahmini yaklaşık yirmi üç trilyon yüz seksen üç milyar lira olarak yer alıyor. Özel bütçeli idareler ve düzenleyici denetleyici kurumlar için ayrıca ayrı ödenekler öngörülmüş. Bunlar kanundaki farklı bütçe kategorileri; birbirine karıştırmadan değerlendirmek gerekiyor."
+    },
+    {
+      "name": "06-f",
+      "sex": "f",
+      "title": "Bütçedeki kavramlar",
+      "display": "Ödenek öngörüsü • Gelir tahmini • Finansman",
+      "host": "Selin Kaya",
+      "narration": "Bütçe deyince en basit haliyle gelecek dönemin harcama ve gelir planını düşünmek lazım. Kanundaki ödenekler, bir kurumun o yıl için harcama yapabileceği sınırları ve esasları ortaya koyar. Gelir tahmini ise yıl içinde toplanması beklenen tutarlara ilişkin öngörüdür. Gerçekleşen sonuç yıl içindeki ekonomik koşullarla birlikte şekillenir. Genel bütçe ödenekleri ile tahmini genel bütçe gelirleri arasındaki farkın net borçlanma yoluyla karşılanacağı kanunun üçüncü maddesinde düzenleniyor."
+    },
+    {
+      "name": "07-m",
+      "sex": "m",
+      "title": "Yurttaşın gündelik ekonomisi",
+      "display": "Bütçe okuryazarlığı",
+      "host": "Ozan Ege",
+      "narration": "Aylık aile bütçesiyle devlet bütçesi elbette aynı yapı değil. Yine de plan ve gerçekleşme arasındaki farkı izlemek her ikisinde de önemli bir düşünme biçimi. Kamu yatırımları konuşulurken açıklanan ödenek, yapılan ihale ve fiilen tamamlanan iş farklı aşamalardır. Bir hizmet için para ayrılmış olması o işin tamamlandığı anlamına gelmez. Mahallemiz, ilçemiz ve kentimiz adına yeni yıl yatırımlarını da bu ayrımlarla takip edeceğiz."
+    },
+    {
+      "name": "08-f",
+      "sex": "f",
+      "title": "Manisa • Yeni yıl konseri",
+      "display": "3 Ocak Pazar • 20:00 • Ferdi Zeyrek Millet Çarşısı",
+      "host": "Selin Kaya",
+      "narration": "Şimdi daha neşeli bir ajanda açalım. Manisa'da Şehzadeler Belediyesi Türk Sanat Müziği korosu, üç Ocak Pazar akşamı saat yirmide Ferdi Zeyrek Millet Çarşısı'nda konser verecek. Belediye duyurusuna göre giriş ücretsiz. Şef Aydın Özen yönetiminde yaklaşık kırk kişiden oluşan koro, otuz eserden oluşan bir program hazırlıyor. Yeni yılın ilk pazar akşamı için Manisalı sanatseverlere güzel bir buluşma fırsatı."
+    },
+    {
+      "name": "09-m",
+      "sex": "m",
+      "title": "Ücretsiz konsere ulaşım",
+      "display": "3 Ocak 19:15 • 3 servis kalkış noktası",
+      "host": "Ozan Ege",
+      "narration": "Bu ücretsiz konser için bir ulaşım ayrıntısı da var. Belediye, konsere gitmek isteyenlerin kullanabilmesi için üç noktadan saat on dokuz on beşte servis kaldıracağını duyurdu. Hükümet Konağı, Kafe Sera ve Murat Germen İlkokulu önlerinden hareket edilecek. Konser sonrasında dönüş de aynı duraklarla sağlanacak. Program pazar akşamı olduğu için Manisa merkezine gitmeyi düşünenlerin saatleri not etmesinde yarar var."
+    },
+    {
+      "name": "10-f",
+      "sex": "f",
+      "title": "Kurşunlu Han • Geçmişten bugüne",
+      "display": "Şehzadeler • Hatuniye Külliyesi",
+      "host": "Selin Kaya",
+      "narration": "Manisa merkezinde sanatın bir başka adresi de Kurşunlu Han. Osmanlı döneminde Hüsnüşah Sultan tarafından Hatuniye Külliyesinin parçası olarak yaptırılan bu yapı, uzun yıllar şehrin ticaret ve günlük hayatında işlev gördü. İki katlı, avlulu bir mimariye sahip. Tarihi yapının bugün kültür ve sanat merkezi olarak değerlendirilmesi, eski bir mekânı yalnızca seyredilen bir anıt değil, yaşayan bir öğrenme ortamı haline getiriyor."
+    },
+    {
+      "name": "11-m",
+      "sex": "m",
+      "title": "Kurşunlu Han • El sanatları",
+      "display": "23 sanat dalı • 16 Kasım 2026–19 Şubat 2027 dönemi",
+      "host": "Ozan Ege",
+      "narration": "Şehzadeler Belediyesinin kültür portalında yetişkinlere yönelik yirmi üç el sanatı kursu yer alıyor. Kasım ayında başlayan bu dönemin bir bölümü on dokuz Şubata kadar devam ediyor. Yeni başvuru döneminin açık olduğu anlamına gelmiyor. Listede dokuma, çini, seramik, kaligrafi, keçe, ahşap boyama, fotoğrafçılık, geleneksel resim ve başka pek çok alan var. Bir kentin gelecek nesillere aktaracağı zanaatlar için bu tür ortamların değeri büyük."
+    },
+    {
+      "name": "12-f",
+      "sex": "f",
+      "title": "Manisa bezi",
+      "display": "Geleneksel dokuma • Kurşunlu Han",
+      "host": "Selin Kaya",
+      "narration": "Bu atölyeler arasında özellikle Manisa bezi dokuma sanatı dikkatimizi çekiyor. Manisa'nın kültür kimliğine ait bu zanaat, ipliğin dokuma tezgâhında kumaşa dönüşmesiyle ortaya çıkıyor. Belediyenin kurs tanıtımında katılımcıların geleneksel dokuma yöntemlerini uygulamalı öğrenmesi hedefleniyor. El emeğinin her aşaması, ustadan çırağa aktarılan bir hafıza demek. Böyle bir üretimle karşılaşınca bir kumaşa artık yalnızca bir eşya olarak bakmıyorsunuz."
+    },
+    {
+      "name": "13-m",
+      "sex": "m",
+      "title": "Ebru • Su ve renk",
+      "display": "UNESCO Somut Olmayan Kültürel Miras • 2014",
+      "host": "Ozan Ege",
+      "narration": "Ebru sanatı da bu kültür dünyasının bir parçası. Geleneksel bir ebru çalışmasında renkler yoğunluğu hazırlanmış sıvının yüzeyinde desen oluşturur; bu desen daha sonra kâğıda aktarılır. Sanatçının kullandığı araç, el hareketi ve renkler sonucu etkiler. Ebru, iki bin on dört yılında UNESCO'nun insanlığın somut olmayan kültürel mirası temsili listesine alındı. Desen bazen çiçeği, bazen soyut bir renk hareketini hatırlatır."
+    },
+    {
+      "name": "14-f",
+      "sex": "f",
+      "title": "Çini • Topraktan sanata",
+      "display": "UNESCO Somut Olmayan Kültürel Miras • 2016",
+      "host": "Selin Kaya",
+      "narration": "Çini ustalığına baktığımızda da üretimin farklı aşamalarını görüyoruz. Şekillendirme, desen hazırlama, boyama, sırlama ve fırınlama; her aşama ayrı bir beceri ister. Çini yapımı geleneği iki bin on altı yılında UNESCO'nun aynı temsili listesine girdi. Tarihi yapılarımızın duvarlarında, müzelerde ve gündelik kullanım eşyalarında bu zanaatın izlerini görmek mümkün. Kurşunlu Han'daki atölyelerin böyle geleneklere alan açması önemli."
+    },
+    {
+      "name": "15-m",
+      "sex": "m",
+      "title": "Tarihi merkezler ve yaşayan kültür",
+      "display": "Manisa • Geleneksel sanatların aktarımı",
+      "host": "Ozan Ege",
+      "narration": "Manisa'da eski yapılar arasında yürürken sokakların taşıdığı hikâyeleri fark etmek de başlı başına bir kültür deneyimi. Tarihi bir hanın restore edilmesi ve sanatla yeniden kullanılması farklı kuşakları bir araya getirebilir. Bir tarafta dokuma yapan bir usta, diğer tarafta kendi çizgisini keşfeden bir öğrenci. Her yaştan yurttaşın sanatla temas edebileceği alanların artması, kent yaşamını daha da zenginleştirir. Buradan komşu ilimiz İzmir'in konser ajandasına bakalım."
+    },
+    {
+      "name": "16-f",
+      "sex": "f",
+      "title": "İzmir • Saygun'u anma konseri",
+      "display": "8 Ocak Cuma 20:00 • AASSM",
+      "host": "Selin Kaya",
+      "narration": "İzmir Devlet Senfoni Orkestrasının sekiz Ocak Cuma akşamı saat yirmide Ahmed Adnan Saygun Sanat Merkezinde bir anma konseri var. Şef Ari Rasilainen yönetiminde, piyanist İlyun Bürkev'in de yer alacağı programda Bartok'un Rumen Dansları, Beethoven'ın üçüncü piyano konçertosu ve Ahmed Adnan Saygun'un dördüncü senfonisi bulunuyor. Konser, Saygun'u anma programı olarak ilan edildi. Bu akşam değil, gelecek cuma günü."
+    },
+    {
+      "name": "17-m",
+      "sex": "m",
+      "title": "İzmir • 15 Ocak konseri",
+      "display": "15 Ocak Cuma 20:00 • AASSM",
+      "host": "Ozan Ege",
+      "narration": "İzmir'deki ocak takviminde bir sonraki cuma, on beş Ocakta, yine Ahmed Adnan Saygun Sanat Merkezinde saat yirmide bir senfoni konseri var. İlan edilen programda Beethoven'ın birinci piyano konçertosu bulunuyor. Klasik müziğe yeni ilgi duyanlar da böyle konserlerin programlarını önceden inceleyebilir. Bilet durumunu organizatörün resmi sayfasından kontrol etmek, özellikle başka bir şehirden gelecekler için yararlı."
+    },
+    {
+      "name": "18-f",
+      "sex": "f",
+      "title": "İzmir • Yaylı ve nefesli sazlar",
+      "display": "22 ve 29 Ocak • 20:00 • AASSM",
+      "host": "Selin Kaya",
+      "narration": "Yirmi iki Ocak Cuma günü İzmir Devlet Senfoni Orkestrası Yaylı Sazlar Topluluğu, yirmi dokuz Ocak günü ise Nefesli Sazlar Topluluğu konseri ilan edilmiş. İki konser de saat yirmide, Ahmed Adnan Saygun Sanat Merkezinde. Yaylı sazlar programında Haydn'ın la majör keman konçertosu, nefesli sazlar programında Mozart ve Brahms eserleri de yer alıyor. Böylece ocakta dört farklı cuma akşamı için sanat ajandası oluşturmak mümkün."
+    },
+    {
+      "name": "19-m",
+      "sex": "m",
+      "title": "Hafta sonu • Manisa'da kültür",
+      "display": "3 Ocak 20:00 ücretsiz konser • Ocak boyunca sanat",
+      "host": "Ozan Ege",
+      "narration": "Selin, bugünkü kültür ajandasında Manisa'nın üç Ocak pazar günkü ücretsiz konseri ve önümüzdeki cuma günlerinden itibaren İzmir'deki senfoni takvimi vardı. Kurşunlu Han'ın devam eden el sanatları eğitimlerini de yakından tanıdık. Her hafta aynı etkinlikleri tekrarlamak yerine yeni duyurularla bu ajandayı güncelleyeceğiz. Herkesin sanatla, sporla, dayanışmayla iç içe bir yıl geçirmesi dileğiyle, Günaydın Özmacırlar devam ediyor."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "date": "2027-01-01",
+  "photos": [
+    {
+      "title": "Manisa - Kurşunlu Han 6169.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Manisa_-_Kur%C5%9Funlu_Han_6169.jpg",
+      "author": "Dosseman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "a8b32d65febd8dc2358a28caf9c4b43f4b1b883bd8eccf0bf78518293ab56be6",
+      "changes": "Resized; archival photo label and credit in original composition; underlying photo license retained."
+    },
+    {
+      "title": "Manisa - cityscape 6129.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Manisa_-_cityscape_6129.jpg",
+      "author": "Dosseman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "25b31c185c1cdff04c3d4967eb2f0657a16ccefad2033f3976ee55c586d09040",
+      "changes": "Resized; archival photo label and credit in original composition; underlying photo license retained."
+    },
+    {
+      "title": "Ahmet Adnan Saygun Art Center in Izmir.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ahmet_Adnan_Saygun_Art_Center_in_Izmir.jpg",
+      "author": "Enderender (talk)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sha256": "7864d02db778dcd2e323374967eb4040eae216df4e8c065c7acdc7938a80b0c6",
+      "changes": "Resized; archival photo label and credit in original composition; underlying photo license retained."
+    },
+    {
+      "title": "Technique de l'ebru (11).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Technique_de_l%27ebru_(11).jpg",
+      "author": "Ji-Elle",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sha256": "485a22cfeba5e7239d004cadafc161a51d04f301a76c4352b4123e47cdb9cb66",
+      "changes": "Resized; archival photo label and credit in original composition; underlying photo license retained."
+    },
+    {
+      "title": "Fatih-Parki.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Fatih-Parki.jpg",
+      "author": "Birisini",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sha256": "4641fcbe05f858953a01f7d1b5283642555c6933510b62aa6a5dcc61436aaf2d",
+      "changes": "Resized; archival photo label and credit in original composition; underlying photo license retained."
+    },
+    {
+      "title": "2024 Yılı basımı 1 Türk Lirası (TL).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Y%C4%B1l%C4%B1_bas%C4%B1m%C4%B1_1_T%C3%BCrk_Liras%C4%B1_(TL).jpg",
+      "author": "Blg61",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sha256": "c539368bce9748fa6a3f90c06ae0c43c5915f40e19fc92028b274cf21c13fbe7",
+      "changes": "Resized; archival photo label and credit in original composition; underlying photo license retained."
+    }
+  ],
+  "textSources": [
+    "https://www.csgb.gov.tr/haberler/2027-yilinda-gecerli-olacak-yeni-asgari-ucret-36-bin-521-lira-olarak-belirlendi/",
+    "https://www.csgb.gov.tr/Media/5o0gwuqm/asgari-%C3%BCcret-2027.pdf",
+    "https://www.sbb.gov.tr/wp-content/uploads/2026/12/1-2027-Yili-Merkezi-Yonetim-Butce-Kanunu.pdf",
+    "https://www.sehzadeler.bel.tr/tr/Haberler/Detay/3896",
+    "https://kultursanat.sehzadeler.bel.tr/kultur-merkezleri/detay/1-kursunlu-han",
+    "https://kultursanat.sehzadeler.bel.tr/kurslar/merkez/kursunlu-han/1",
+    "https://kultursanat.sehzadeler.bel.tr/programlar/detay/4-manisa-bezi-dokuma-kursu",
+    "https://ich.unesco.org/en/RL/traditional-turkish-art-of-ebru-00644",
+    "https://ich.unesco.org/en/RL/traditional-cini-making-01058",
+    "https://izdso.ktb.gov.tr/TR-474635/08-ocak-2027-konseri.html",
+    "https://izdso.ktb.gov.tr/TR-474636/15-ocak-2027-konseri.html",
+    "https://izdso.ktb.gov.tr/TR-474637/22-ocak-2027-konseri.html",
+    "https://izdso.ktb.gov.tr/TR-474638/29-ocak-2027-konseri.html"
+  ],
+  "script": "Original Turkish factual and explanatory dialogue, fictional AI hosts; no music, no recorded performance or protected scores/footage. Only archival CC/PD photographs separately credited. Concert programmes listed as facts."
+}
