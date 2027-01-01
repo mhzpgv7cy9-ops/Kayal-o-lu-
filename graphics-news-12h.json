@@ -1,7 +1,23 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T06:04:09Z",
+  "checkedAt": "2027-01-01T07:13:25Z",
   "headlines": [
+    {
+      "source": "United Cup resmî sitesi • 10.13 TSİ güncellemesi",
+      "url": "https://www.unitedcup.com/en/media/news/croatia-kazakhstan-united-cup-2027-friday",
+      "publishedAt": "2027-01-01T07:13:25Z",
+      "category": "TENİS • CANLI EŞLEŞME",
+      "title": "Hırvatistan 1–1 Kazakistan",
+      "body": "Yulia Putintseva, Donna Vekić'i 7-5, 6-3 yendi. Prižmić'in tekler galibiyetinin ardından eşleşme 1–1; karışık çiftler sonucu belirleyecek."
+    },
+    {
+      "source": "Manisa ASKF • planlanan fikstür kontrolü",
+      "url": "https://manisaaskf.com.tr/fikstur?season=1&league=4&group=28&week=11",
+      "publishedAt": "2027-01-01T07:13:25Z",
+      "category": "MANİSA • AKHİSAR FİKSTÜR",
+      "title": "Kayalıoğluspor'un sıradaki maçı 10 Ocak için planlı",
+      "body": "Karabulutspor–Kayalıoğluspor: 10 Ocak Pazar 13.00 Kovalık. Kesin haftalık bülten bekleniyor."
+    },
     {
       "source": "Türkiye Basketbol Federasyonu • fikstür kontrolü",
       "url": "https://www.tbf.org.tr/res/Dosya/Hakem%20G%C3%B6revlendirme%20B%C3%BClteni%202627-18.pdf",
@@ -129,22 +145,6 @@
       "category": "TÜRKİYE • FUTBOL",
       "title": "Ara transfer dönemi açıldı",
       "body": "2026–27 sezonunun ikinci transfer ve tescil dönemi 1 Ocak itibarıyla başladı. TFF’nin ilan ettiği takvime göre 5 Şubat 2027’de sona erecek."
-    },
-    {
-      "source": "ESPN • kesin maç sonucu",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231",
-      "publishedAt": "2026-12-31T22:08:00+03:00",
-      "category": "SUUDİ • MAÇ SONU",
-      "title": "Al Ittihad 2-2 Al Taawoun (MAÇ SONU)",
-      "body": "Al Ittihad: En-Nesyri 29′, Sharahili 88′. Al Taawoun: Hamdallah 57′, Al Aqel 90+3′. Karşılaşma 2-2 beraberlikle tamamlandı."
-    },
-    {
-      "source": "ESPN • kesin maç sonucu",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231",
-      "publishedAt": "2026-12-31T21:05:00+03:00",
-      "category": "SUUDİ • MAÇ SONU",
-      "title": "Al Kholood 1-3 Al Hazem (MAÇ SONU)",
-      "body": "Al Hazem, Acolatse (33′), Pululu (60′ penaltı) ve Sayoud (88′) golleriyle kazandı. Al Kholood’un golü Coba da Costa’dan 70′ penaltıyla geldi."
     }
   ]
 }
