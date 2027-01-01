@@ -3,6 +3,7 @@ on:
   push:
     branches: [staging/panorama-darts-20270101]
     paths:
+      - .github/workflows/render-panorama-darts-20270101.yml
       - staging/panorama-darts-20270101/part02.tsv
 permissions:
   contents: write
@@ -38,6 +39,8 @@ jobs:
           cp staging/panorama-darts-20270101/part02.tsv "$RUNNER_TEMP/presswork/press/part02.tsv"
           cp staging/panorama-darts-20270101/rights.json "$RUNNER_TEMP/presswork/press/rights.json"
           sed -i 's/SPORUN MANŞETLERİ/SPOR PANORAMA/g; s/1 OCAK 2027  •  DERYA/1 OCAK 2027 14.00 • DERYA/g' "$RUNNER_TEMP/presswork/press/render.py"
+          sed -i '/for label,lo,hi in /,/pieces.append/s/\blabel\b/piece_label/g' "$RUNNER_TEMP/presswork/press/render.py"
+          python -m py_compile "$RUNNER_TEMP/presswork/press/render.py"
           sed -i '/^# localized mouth region/i CAP.update({19:"3 Nisan 2025 • Luke Littler",20:"2 Mart 2016 • Gary Anderson",21:"3 Nisan 2025 • Luke Humphries",22:"3 Nisan 2025 • Rob Cross"})' "$RUNNER_TEMP/presswork/press/render.py"
           cp staging/panorama-darts-20270101/photos/* "$RUNNER_TEMP/presswork/press/photos/"
           cd "$RUNNER_TEMP/presswork/press/photos"
