@@ -1,0 +1,20 @@
+{
+  "duration": 262.4,
+  "frames": 7871,
+  "bytes": 14500713,
+  "sha256": "107fdfff843e99a6dd26766d77740bb9ddbbd9d46eb2c85ab40660a7fa3a03ee",
+  "lufs": -16.9,
+  "truePeakDBTP": -7.2,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Alperen \u015eeng\u00fcn \u2022 2023",
+    "\u00d6mer Faruk Yurtseven, T\u00fcrkiye \u2022 28.08.2026",
+    "\u00d6mer Faruk Yurtseven \u2022 2018",
+    "Emma Meesseman \u2022 29 Ekim 2025"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}

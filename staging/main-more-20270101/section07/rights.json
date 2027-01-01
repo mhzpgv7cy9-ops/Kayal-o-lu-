@@ -1,0 +1,94 @@
+{
+  "date": "2027-01-01",
+  "programme": "Münevver Şimşek’le Ana Haber",
+  "section": "07",
+  "sourceAsOf": "15.20 TSİ",
+  "sources": [
+    {
+      "title": "NBA | YENİ YILIN İLK SABAHI",
+      "urls": [
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231"
+      ]
+    },
+    {
+      "title": "NBA | OKLAHOMA VE LAKERS GALİP",
+      "urls": [
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231"
+      ]
+    },
+    {
+      "title": "NBA | DİĞER TAMAMLANAN KARŞILAŞMALAR",
+      "urls": [
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231"
+      ]
+    },
+    {
+      "title": "NBA | HOUSTON–DALLAS TAKVİMİ",
+      "urls": [
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101"
+      ]
+    },
+    {
+      "title": "TÜRKİYE | BASKETBOL SÜPER LİGİ",
+      "urls": [
+        "https://www.tbf.org.tr/res/Dosya/Hakem%20G%C3%B6revlendirme%20B%C3%BClteni%202627-18.pdf",
+        "https://www.tbf.org.tr/ligler/bbl-2026-2027/haberler"
+      ]
+    },
+    {
+      "title": "BASKETBOL | ÖMER FARUK YURTSEVEN PAOK’TA",
+      "urls": [
+        "https://www.paokbc.gr/en/news/team/3936-omer-yurtseven-joins-paok-until-2029"
+      ]
+    },
+    {
+      "title": "KADIN BASKETBOLU | EMMA MEESSEMAN",
+      "urls": [
+        "https://beinsports.com.tr/haber/resmi-aciklama-fenerbahce-tarfinin-yildizi-3-ay-abdde-oynayacak"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "press9.jpg",
+      "label": "Emma Meesseman • 29 Ekim 2025",
+      "credit": "Zafer",
+      "license": "CC BY 4.0",
+      "note": "https://creativecommons.org/licenses/by/4.0 • tarihli arşiv",
+      "source": "https://commons.wikimedia.org/wiki/File:Emma_Meesseman_11_Fenerbah%C3%A7e_WB_EuroLeague_Women_20251029.jpg",
+      "sha256": "bc844986a39d62874724ecf8c4eb310c681e27bb79137d377a55cce579074d36",
+      "originalAssetSha256": "1ee3f79ce14bba06e6f8f3dad5f45e4af488bbea747fc46280e3da0c2fb13a08"
+    },
+    {
+      "file": "photo7.jpg",
+      "label": "Alperen Şengün • 2023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1_alperen_sengun.jpg",
+      "credit": "Chensiyuan",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "cbe7e0689d00761aa85b1da324f2b847b183b4a8ea6999426b7119b2620ccd51",
+      "originalAssetSha256": "96cc0f547c4169ae3c3b8a5eb077f22a1463eebf99090e1e3f1e400cebbc82ec"
+    },
+    {
+      "file": "photo8.jpg",
+      "label": "Ömer Faruk Yurtseven, Türkiye • 28.08.2026",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%96mer_Yurtseven_77_T%C3%BCrkiye_20260828_(1).JPG",
+      "credit": "User:Zafer",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "8f319d8f36bd0a66c5c17d6fe401661a29b14a6545cbe68de551bfcc50821fa5",
+      "originalAssetSha256": "9b13b8800f1265584dfffb3a4ee34b8ad12ceed521cc0c4a18f2bdeb13ffb187"
+    },
+    {
+      "file": "photo6.jpg",
+      "label": "Ömer Faruk Yurtseven • 2018",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Omer_Yurtseven.jpg",
+      "credit": "SneakinDeacon from New River Valley, Va, United States",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/2.0",
+      "sha256": "18297ad81035903d483cd3bc8ce3abb20fdbdcab4eb4c7451797d487e1899c0f",
+      "originalAssetSha256": "f500f6f84ab7e2ff88e1cf4d3cb9c58243423a273d8a7f104dc4c5e390c65a8d"
+    }
+  ],
+  "rights": "Özgün Türkçe haber metni, lisanslı arşiv fotoğrafları ve kurumların kullanım izni verilen görselleri, yapay zekâ sunucu; müzik yok."
+}
