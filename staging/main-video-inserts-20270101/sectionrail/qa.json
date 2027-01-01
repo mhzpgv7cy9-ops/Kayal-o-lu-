@@ -1,0 +1,54 @@
+{
+  "duration": 251.0,
+  "frames": 7529,
+  "bytes": 15914445,
+  "sha256": "08e5eced339b44e213a61840628ccc86e392657a421c8b2b05c574732bd56749",
+  "lufs": -16.9,
+  "truePeakDBTP": -3.1,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Galata Köprüsü, İstanbul • Ağustos 2012",
+    "Galata Köprüsü, İstanbul • Ağustos 2012"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ],
+  "visualLabels": {
+    "TEMSİLİ GÖRSEL": [
+      [
+        645,
+        1170,
+        "Galata Köprüsü, İstanbul • Ağustos 2012"
+      ],
+      [
+        1911,
+        2440,
+        "Galata Köprüsü, İstanbul • Ağustos 2012"
+      ]
+    ]
+  },
+  "originalSHA": "4220ef513e9aaff99cc0ef835a6fee9b3ca8de15efeba4b0e319c072399ec19d",
+  "audioPreserved": true,
+  "originalAudioHash": "SHA256=d078decac7bfe96a45d8a64b26ffb9dccfc8be8e7525192400f4a2b452a826d6",
+  "videoInsert": {
+    "startFrame": 6450,
+    "endFrame": 6749,
+    "seconds": 10.0,
+    "asset": {
+      "file": "rail.mp4",
+      "visualKind": "archive",
+      "label": "Marmaray Yenikapı istasyonu • 2019 arşiv görüntüsü",
+      "source": "https://commons.wikimedia.org/wiki/File:Marmaray-Yenikap%C4%B1-station.ogv",
+      "credit": "NeeXxXoR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalAssetSha256": "df11a69dbd5cff96e4933d556b1c08a2e7cefc5ff9cec5b28eedee3f9d914534",
+      "videoSHA256": "ab4ecc9ea0325e5982734d75a670aeb6b77583626c8ae94441348759ffa34679",
+      "sourceAudioUsed": false,
+      "excerptSeconds": 10
+    },
+    "frameMotionVerified": true
+  }
+}
