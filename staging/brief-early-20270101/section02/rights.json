@@ -1,0 +1,91 @@
+{
+  "date": "2027-01-01",
+  "programme": "Ara Haber",
+  "section": "Türkiye ve dünya",
+  "sourceAsOf": "13.15 TSİ",
+  "sources": [
+    {
+      "title": "TÜRKİYE | HAVALİMANLARINDA YOLCU VERİSİ",
+      "urls": [
+        "https://www.dhmi.gov.tr/Sayfalar/Haber/yonetim-kurulu-baskani-ve-genel-mudurumuz-sayin-dr-fatih-cakmakin-yeni-yil-mesaji.aspx"
+      ]
+    },
+    {
+      "title": "EKONOMİ | ENFLASYON VERİSİ 4 OCAK",
+      "urls": [
+        "https://veriportali.tuik.gov.tr/Bulten/Index?p=Tuketici-Fiyat-Endeksi-Kasim-2026-58299"
+      ]
+    },
+    {
+      "title": "DÜNYA | LİTVANYA AB DÖNEM BAŞKANI",
+      "urls": [
+        "https://lithuanian-presidency.consilium.europa.eu/en/programme/programme-of-the-lithuanian-presidency/",
+        "https://lithuanian-presidency.consilium.europa.eu/en/presidency/presidency-of-the-council-of-the-eu/"
+      ]
+    },
+    {
+      "title": "AVRUPA | ROMANYA VE BULGARİSTAN 20 YIL",
+      "urls": [
+        "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913",
+        "https://enlargement.ec.europa.eu/news/bulgaria-and-romania-celebrate-20-years-european-union-2026-12-23_en"
+      ]
+    },
+    {
+      "title": "BİRLEŞİK KRALLIK | YENİ TÜTÜN SATIŞI KURALI",
+      "urls": [
+        "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
+        "https://www.legislation.gov.uk/ukpga/2026/18?wrap=true"
+      ]
+    },
+    {
+      "title": "DÜNYA | YENİ YILIN İLK GÜNÜ",
+      "urls": [
+        "https://www.timessquarenyc.org/nye",
+        "https://www.sydneynewyearseve.com/",
+        "https://veriportali.tuik.gov.tr/Bulten/Index?p=Tuketici-Fiyat-Endeksi-Kasim-2026-58299"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "vilnius.jpg",
+      "label": "Vilnius Katedral Meydanı • 2022",
+      "credit": "Felix Winkelnkemper",
+      "license": "CC BY 2.0",
+      "note": "https://creativecommons.org/licenses/by/2.0 • resized JPEG • archive image",
+      "source": "https://commons.wikimedia.org/wiki/File%3AVilnius_Cathedral_Square_-_2022.jpg",
+      "sha256": "26824236847ff8879c7bfc2fb7a45120f9ec099c32139c54daefd5b3b7a11046",
+      "originalAssetSha256": "11ebe2164c7711f74337f6749da530540531c16eb66a692dd1d36f4f667c1206"
+    },
+    {
+      "file": "bucharest.jpg",
+      "label": "Bükreş • 2015",
+      "credit": "Crislia",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • resized JPEG • archive image",
+      "source": "https://commons.wikimedia.org/wiki/File%3ABucharest_Bucuresti_Romania.JPG",
+      "sha256": "fc2ed818611622d2418871d71079fb98d5441106b8447369cc3e215179e6daa3",
+      "originalAssetSha256": "0f4308bf48d110eac8176eaa40a57b4f9e1db09f18e268ba4e6754402480f506"
+    },
+    {
+      "file": "westminster.jpg",
+      "label": "Londra Westminster • 2011",
+      "credit": "Eluveitie",
+      "license": "CC BY-SA 3.0",
+      "note": "https://creativecommons.org/licenses/by-sa/3.0 • resized JPEG • archive image",
+      "source": "https://commons.wikimedia.org/wiki/File%3APalace_of_Westminster%2C_London.JPG",
+      "sha256": "3c293b706285847bbdd42f8824b5399de9443752e72ee28519f1ec9fb4de731c",
+      "originalAssetSha256": "318bc1121e65081d2ef1bd6f4449863ee4b56038747b4b8ffcad0525b90fd74f"
+    },
+    {
+      "file": "sydney.jpg",
+      "label": "Sidney Limanı, 2008–2009 yılbaşı",
+      "credit": "Adam.J.W.C.",
+      "license": "CC BY 3.0",
+      "note": "Geçmiş yılın kutlama görüntüsü; 2027 gösterisi değildir. creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Sydney_new_years_2008-9.JPG",
+      "sha256": "e21e1a14c18b1f6904576f23ca11755ea4e4c59bf3f8617ea6ad39de74c1df93"
+    }
+  ],
+  "audio": "Original script; approved Münevver V7 local synthetic voice; no music or protected video."
+}

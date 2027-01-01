@@ -1,0 +1,166 @@
+{
+  "headlines": [
+    {
+      "name": "01-story",
+      "shot": "c",
+      "lowerThird": "TÜRKİYE | HAVALİMANLARINDA YOLCU VERİSİ",
+      "category": "TÜRKİYE",
+      "subtitle": "DHMİ • Ocak–Kasım 2026",
+      "rows": [
+        "234.674.455 yolcu",
+        "Direkt transit yolcular dahil",
+        "Esenboğa: 3.750 m üçüncü pist"
+      ],
+      "narration": "Türkiye’nin hava ulaşımında geçen yıla ilişkin değerlendirme yayımlandı. Devlet Hava Meydanları İşletmesi Yönetim Kurulu Başkanı ve Genel Müdürü Fatih Çakmak’ın yeni yıl mesajına göre iki bin yirmi altının Ocak ile Kasım ayları arasında Türkiye genelinde havalimanlarının ağırladığı yolcu sayısı, direkt transit yolcular da dahil, iki yüz otuz dört milyon altı yüz yetmiş dört bin dört yüz elli beş oldu. Bu veri yılın ilk on bir ayını kapsıyor. Açıklamada Ankara Esenboğa Havalimanında üç bin yedi yüz elli metre uzunluğundaki üçüncü pist, yetmiş yedi metre yüksekliğindeki yeni hava trafik kontrol kulesi ve tamamlayıcı tesislerin Ocak ayında faaliyete geçtiği de belirtildi. Yeni yılın değerlendirmesinde hava yolu altyapısının geliştirilmesi ve teknolojik yatırımlar öncelikler arasında gösterildi.",
+      "photo": [],
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.dhmi.gov.tr/Sayfalar/Haber/yonetim-kurulu-baskani-ve-genel-mudurumuz-sayin-dr-fatih-cakmakin-yeni-yil-mesaji.aspx"
+      ]
+    },
+    {
+      "name": "02-story",
+      "shot": "a",
+      "lowerThird": "EKONOMİ | ENFLASYON VERİSİ 4 OCAK",
+      "category": "EKONOMİ",
+      "subtitle": "TÜİK yayın takvimi",
+      "rows": [
+        "Kasım 2026 yıllık: %30,08",
+        "Aylık: %1,11",
+        "Sonraki bülten: 4 Ocak"
+      ],
+      "narration": "Ekonomi gündeminde gözler Pazartesi gününe çevrildi. Türkiye İstatistik Kurumu’nun Kasım ayına ait tüketici fiyat endeksi bülteninde, bir sonraki verinin dört Ocak iki bin yirmi yedi günü açıklanacağı duyuruldu. Kasım ayında yıllık tüketici enflasyonu yüzde otuzun biraz üzerinde, aylık artış ise yüzde birin biraz üzerinde olarak gerçekleşmişti. Bunlar Kasım ayının açıklanan sonuçları. Aralık verisi, iki bin yirmi altı yılının son ayındaki fiyat hareketlerini gösterecek. İstatistik bülteninde yer alan ana harcama grupları ve diğer ayrıntılar da yayımlandığında değerlendirilebilecek.",
+      "photo": [],
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://veriportali.tuik.gov.tr/Bulten/Index?p=Tuketici-Fiyat-Endeksi-Kasim-2026-58299"
+      ]
+    },
+    {
+      "name": "03-story",
+      "shot": "b",
+      "lowerThird": "DÜNYA | LİTVANYA AB DÖNEM BAŞKANI",
+      "category": "AVRUPA",
+      "subtitle": "1 Ocak – 30 Haziran 2027",
+      "rows": [
+        "İrlanda’dan Litvanya’ya",
+        "6 ay dönem başkanlığı",
+        "Genişleme, ekonomi, demokrasi, güvenlik"
+      ],
+      "narration": "Avrupa Birliği Konseyi dönem başkanlığında bugün görev değişimi yaşandı. Litvanya, İrlanda’dan devraldığı başkanlığı otuz Haziran’a kadar sürdürecek. Altı aylık döneme ilişkin programda Avrupa Birliği’nin genişlemesi, güvenlik ve dayanıklılık, ekonomik rekabetçilik, demokrasi ve sosyal politikalar öne çıkıyor. Litvanya’nın açıklanan gündeminde iki bin yirmi sekiz ile iki bin otuz dört yıllarını kapsayacak mali çerçeveye ilişkin çalışmalar, uyum politikası ve Birleşik Krallık ile Avrupa Birliği ilişkileri de bulunuyor. Konsey dönem başkanlığı, üye ülkeler arasındaki toplantıların yönetilmesi ve ortak kararlar üzerinde uzlaşma sağlanması için önemli bir görev üstleniyor.",
+      "photo": [
+        "vilnius"
+      ],
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://lithuanian-presidency.consilium.europa.eu/en/programme/programme-of-the-lithuanian-presidency/",
+        "https://lithuanian-presidency.consilium.europa.eu/en/presidency/presidency-of-the-council-of-the-eu/"
+      ]
+    },
+    {
+      "name": "04-story",
+      "shot": "c",
+      "lowerThird": "AVRUPA | ROMANYA VE BULGARİSTAN 20 YIL",
+      "category": "AVRUPA",
+      "subtitle": "1 Ocak 2007 – 1 Ocak 2027",
+      "rows": [
+        "AB üyeliğine 20. yıl",
+        "Schengen tam katılımı: 2025",
+        "Bulgaristan euroya 2026’da geçti"
+      ],
+      "narration": "Romanya ve Bulgaristan bugün Avrupa Birliği üyeliklerinin yirminci yılını kutluyor. İki ülkenin birliğe katılımı bir Ocak iki bin yedi tarihinde gerçekleşmişti. Avrupa Komisyonunun yıldönümü açıklamasında eğitim, ulaşım, ekonomik yatırımlar, araştırma ve sosyal hizmetler gibi alanlarda iş birliğinin geliştiği belirtildi. Her iki ülkenin Şengen bölgesine tam katılımı bir Ocak iki bin yirmi beş tarihinde tamamlandı. Bulgaristan ise iki bin yirmi altıda euroya geçerek ekonomik bütünleşme alanında yeni bir aşamaya ulaştı. Bugünkü yirminci yıl dönümü, Güneydoğu Avrupa’nın birliğe katılım sürecine ilişkin bir dönüm noktasını hatırlatıyor.",
+      "photo": [
+        "bucharest"
+      ],
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913",
+        "https://enlargement.ec.europa.eu/news/bulgaria-and-romania-celebrate-20-years-european-union-2026-12-23_en"
+      ]
+    },
+    {
+      "name": "05-story",
+      "shot": "a",
+      "lowerThird": "BİRLEŞİK KRALLIK | YENİ TÜTÜN SATIŞI KURALI",
+      "category": "DÜNYA • SAĞLIK",
+      "subtitle": "1 Ocak 2027’de yürürlüğe girdi",
+      "rows": [
+        "1 Ocak 2009 ve sonrasında doğanlar",
+        "Tütün ürünlerinin satışı yasak",
+        "Doğum tarihi sınırı sabit"
+      ],
+      "narration": "Birleşik Krallık’ta bugün yeni tütün satışı düzenlemesi yürürlüğe girdi. Hükümetin bir Ocak tarihli açıklamasına göre bir Ocak iki bin dokuz ve sonrasında doğan kişilere tütün ürünleri ve belirli sigara malzemelerinin satışı yasaklandı. Düzenlemenin temel özelliği, doğum tarihi sınırının sabit kalması. Böylece bu tarihte veya sonrasında doğan kişilere ilerleyen yaşlarında da yasal biçimde tütün satılmaması hedefleniyor. Yetişkinlerin söz konusu yaş grubundaki kişiler adına bu ürünleri satın alması da düzenlemede suç olarak tanımlanıyor. Sağlık politikası, gençlerin tütün kullanımına başlamasının önüne geçmeyi amaçlıyor.",
+      "photo": [
+        "westminster"
+      ],
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
+        "https://www.legislation.gov.uk/ukpga/2026/18?wrap=true"
+      ]
+    },
+    {
+      "name": "06-story",
+      "shot": "b",
+      "lowerThird": "DÜNYA | YENİ YILIN İLK GÜNÜ",
+      "category": "DÜNYA",
+      "subtitle": "1 Ocak 2027",
+      "rows": [
+        "Farklı saat dilimleri",
+        "Bugün resmî tatil",
+        "Kamu hizmetleri ve ulaşım takvimleri"
+      ],
+      "narration": "Yeni yıl kutlamaları dünyanın farklı kentlerinde saat farklarına göre gerçekleşti. Türkiye’de sabah saat sekiz olduğunda New York iki bin yirmi yediye girmişti. Avustralya’da ise yeni yıl daha önce karşılandı. Bugün birçok ülkede yılın ilk günü resmi tatil olarak yaşanıyor. Yeni yılın ilk çalışma günlerinde ekonomi ve kamu hizmetleri takvimleri yeniden hareketlenecek. Türkiye’de dört Ocak Pazartesi açıklanacak olan Aralık ayı enflasyon verisi, bu haftanın öne çıkan yayın takvimlerinden biri.",
+      "photo": [
+        "sydney"
+      ],
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.timessquarenyc.org/nye",
+        "https://www.sydneynewyearseve.com/",
+        "https://veriportali.tuik.gov.tr/Bulten/Index?p=Tuketici-Fiyat-Endeksi-Kasim-2026-58299"
+      ]
+    }
+  ],
+  "photos": {
+    "vilnius": {
+      "file": "vilnius.jpg",
+      "label": "Vilnius Katedral Meydanı • 2022",
+      "credit": "Felix Winkelnkemper",
+      "license": "CC BY 2.0",
+      "note": "https://creativecommons.org/licenses/by/2.0 • resized JPEG • archive image",
+      "source": "https://commons.wikimedia.org/wiki/File%3AVilnius_Cathedral_Square_-_2022.jpg",
+      "sha256": "26824236847ff8879c7bfc2fb7a45120f9ec099c32139c54daefd5b3b7a11046",
+      "originalAssetSha256": "11ebe2164c7711f74337f6749da530540531c16eb66a692dd1d36f4f667c1206"
+    },
+    "bucharest": {
+      "file": "bucharest.jpg",
+      "label": "Bükreş • 2015",
+      "credit": "Crislia",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • resized JPEG • archive image",
+      "source": "https://commons.wikimedia.org/wiki/File%3ABucharest_Bucuresti_Romania.JPG",
+      "sha256": "fc2ed818611622d2418871d71079fb98d5441106b8447369cc3e215179e6daa3",
+      "originalAssetSha256": "0f4308bf48d110eac8176eaa40a57b4f9e1db09f18e268ba4e6754402480f506"
+    },
+    "westminster": {
+      "file": "westminster.jpg",
+      "label": "Londra Westminster • 2011",
+      "credit": "Eluveitie",
+      "license": "CC BY-SA 3.0",
+      "note": "https://creativecommons.org/licenses/by-sa/3.0 • resized JPEG • archive image",
+      "source": "https://commons.wikimedia.org/wiki/File%3APalace_of_Westminster%2C_London.JPG",
+      "sha256": "3c293b706285847bbdd42f8824b5399de9443752e72ee28519f1ec9fb4de731c",
+      "originalAssetSha256": "318bc1121e65081d2ef1bd6f4449863ee4b56038747b4b8ffcad0525b90fd74f"
+    },
+    "sydney": {
+      "file": "sydney.jpg",
+      "label": "Sidney Limanı, 2008–2009 yılbaşı",
+      "credit": "Adam.J.W.C.",
+      "license": "CC BY 3.0",
+      "note": "Geçmiş yılın kutlama görüntüsü; 2027 gösterisi değildir. creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Sydney_new_years_2008-9.JPG",
+      "sha256": "e21e1a14c18b1f6904576f23ca11755ea4e4c59bf3f8617ea6ad39de74c1df93"
+    }
+  }
+}

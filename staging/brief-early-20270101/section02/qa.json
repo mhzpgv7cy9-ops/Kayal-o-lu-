@@ -1,0 +1,20 @@
+{
+  "duration": 235.033333,
+  "frames": 7051,
+  "bytes": 11900241,
+  "sha256": "b2d3a038b23ab2dcec33f7cc8860df06eaaf338f55053713ab25bd8ef74add5f",
+  "lufs": -18.2,
+  "truePeakDBTP": -5.4,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Vilnius Katedral Meydan\u0131 \u2022 2022",
+    "B\u00fckre\u015f \u2022 2015",
+    "Londra Westminster \u2022 2011",
+    "Sidney Liman\u0131, 2008\u20132009 y\u0131lba\u015f\u0131"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}
