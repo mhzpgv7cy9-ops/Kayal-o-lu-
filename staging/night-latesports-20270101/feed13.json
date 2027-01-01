@@ -92,8 +92,9 @@
       "source": "https://commons.wikimedia.org/wiki/File:Ya%C4%9F%C4%B1z_Kaan_Erdo%C4%9Fmu%C5%9F_at_the_46th_FIDE_Chess_Olympiad.jpg",
       "note": "Arşiv fotoğrafı; boyutlandırıldı | https://creativecommons.org/licenses/by/4.0/",
       "visualKind": "archive",
-      "sha256": "06835b67b2186fc6539baee02f2fa853b2079c96e181dfe67248d0f909c330b1",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Ya%C4%9F%C4%B1z_Kaan_Erdo%C4%9Fmu%C5%9F_at_the_46th_FIDE_Chess_Olympiad.jpg"
+      "sha256": "ec0ab1dfbb2dd48d5b33e010a7278caa5e67421edee444df8ce12c73312e3868",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Ya%C4%9F%C4%B1z_Kaan_Erdo%C4%9Fmu%C5%9F_at_the_46th_FIDE_Chess_Olympiad.jpg",
+      "originalAssetSha256": "06835b67b2186fc6539baee02f2fa853b2079c96e181dfe67248d0f909c330b1"
     },
     "ediz": {
       "file": "ediz.jpg",
@@ -103,8 +104,9 @@
       "source": "https://commons.wikimedia.org/wiki/File:Ediz_G%C3%BCrel_at_the_46th_FIDE_Chess_Olympiad_%28cropped_v2%29.jpg",
       "note": "Arşiv fotoğrafı; boyutlandırıldı | https://creativecommons.org/licenses/by/4.0/",
       "visualKind": "archive",
-      "sha256": "01bb7f3b7a503037b1c2cd269bfb38ce56d8de3836abd5947a75ccf2f2addcf1",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Ediz_G%C3%BCrel_at_the_46th_FIDE_Chess_Olympiad_%28cropped_v2%29.jpg"
+      "sha256": "3641b9ea61510392a10945e55062ac88c5c0fdb76c3b27219b82a9d96824d008",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Ediz_G%C3%BCrel_at_the_46th_FIDE_Chess_Olympiad_%28cropped_v2%29.jpg",
+      "originalAssetSha256": "01bb7f3b7a503037b1c2cd269bfb38ce56d8de3836abd5947a75ccf2f2addcf1"
     },
     "palau": {
       "file": "palau.jpg",
@@ -114,8 +116,9 @@
       "source": "https://commons.wikimedia.org/wiki/File:Eurolliga_Bar%C3%A7a-Madrid_2010.jpg",
       "note": "Arşiv fotoğrafı; boyutlandırıldı | https://creativecommons.org/licenses/by/2.0/",
       "visualKind": "archive",
-      "sha256": "7ab35544f5fc10cad521b549634c9dcd643e82893a7fb3995cf005e8fbfd0033",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Eurolliga_Bar%C3%A7a-Madrid_2010.jpg"
+      "sha256": "a883c2673135a96fd54cef18dbade66c707dda3e4940a28245857d90cdbbb69d",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Eurolliga_Bar%C3%A7a-Madrid_2010.jpg",
+      "originalAssetSha256": "7ab35544f5fc10cad521b549634c9dcd643e82893a7fb3995cf005e8fbfd0033"
     }
   }
 }

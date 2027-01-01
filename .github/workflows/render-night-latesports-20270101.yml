@@ -42,12 +42,12 @@ jobs:
           sed -i "s/ANA HABER/GECE BÜLTENİ/g; s/Ana Haber/Gece Bülteni/g" studio/render_solo.py
           mkdir -p editorial
           cp "$src"/feed13.json "$src"/rights13.json "$src"/script13.md "$src"/render_noon.py editorial/
+          cp "$src"/*.jpg.b64 editorial/
           python3 - <<'PY'
-          import json,hashlib,pathlib,urllib.request
+          import json,hashlib,pathlib,base64
           p=pathlib.Path('editorial')
           for a in json.loads((p/'feed13.json').read_text())['photos'].values():
-            req=urllib.request.Request(a['url'],headers={'User-Agent':'KayalioglusporTV editorial/1.0 (licensed archives)'})
-            data=urllib.request.urlopen(req,timeout=90).read()
+            data=base64.b64decode((p/(a['file']+'.b64')).read_text(),validate=True)
             assert hashlib.sha256(data).hexdigest()==a['sha256']
             (p/a['file']).write_bytes(data)
           PY
