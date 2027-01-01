@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T14:54:35Z",
+  "updatedAt": "2027-01-01T15:05:37Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5280,6 +5280,36 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "1 Ocak Kekova, DENEYAP, İzmir ocak kültür ajandası ve Hynek haberi. Gerçek arşiv ve temsili görseller ayrıştırıldı. SHA, tam A/V decode, ses ve görsel QA tamam.",
       "publishedAt": "2027-01-01T14:54:35Z"
+    },
+    {
+      "id": "672078df7091bfdb1eb1401af84c6b679347baafeec336dfc5807088b9afbf4f",
+      "sha256": "672078df7091bfdb1eb1401af84c6b679347baafeec336dfc5807088b9afbf4f",
+      "title": "19.00 | Münevver Şimşek'le Ana Haber • Tour de Ski kesin sonuçları",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 45,
+      "bytes": 3012528,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/3d6e2334ae9c54f77fc94653321bdd1110a28c58/staging/main-skifinal-20270101/section15/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/3d6e2334ae9c54f77fc94653321bdd1110a28c58/staging/main-skifinal-20270101/section15/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak FIS kesin erkekler ve kadınlar klasik sprint sonuçları; gerçek lisanslı sporcu arşivleri ARŞİV. Tam A/V, SHA ve görsel QA.",
+      "publishedAt": "2027-01-01T15:05:37Z"
+    },
+    {
+      "id": "9bf4f9864ecdd40c2f83bb82df554285c3bbc058d09fd8e44566c6d201077299",
+      "sha256": "9bf4f9864ecdd40c2f83bb82df554285c3bbc058d09fd8e44566c6d201077299",
+      "title": "22.00 | Gece Bülteni • Manisa, Akhisar ve Saruhanlı kent ajandası",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 314,
+      "bytes": 17736547,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/0760af712b9a4ec486f3b42658df263e39614763/staging/night-manisa-20270101/section08/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/0760af712b9a4ec486f3b42658df263e39614763/staging/night-manisa-20270101/section08/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak itibarıyla Manisa yatırımları, Akhisar iki planlanan kavşak, Saruhanlı yol, erişilebilir ulaşım, araç filosu ve 12 Ocak meclisi. Dated official sources, temsili görüntüler etiketli, tam A/V ve görsel QA.",
+      "publishedAt": "2027-01-01T15:05:37Z"
     }
   ],
   "retiredIds": [
