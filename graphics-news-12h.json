@@ -1,7 +1,31 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T01:01:25Z",
+  "checkedAt": "2027-01-01T02:02:39Z",
   "headlines": [
+    {
+      "source": "NBA canlı maç verisi",
+      "url": "https://www.nba.com/games?date=2026-12-31",
+      "publishedAt": "2027-01-01T02:02:39Z",
+      "category": "NBA • CANLI SKOR",
+      "title": "Miami Heat 44–48 Oklahoma City Thunder",
+      "body": "05:05 TSİ anlık skor: Miami 44, Oklahoma City 48. Karşılaşma devam ediyor."
+    },
+    {
+      "source": "NBA canlı maç verisi",
+      "url": "https://www.nba.com/games?date=2026-12-31",
+      "publishedAt": "2027-01-01T02:02:39Z",
+      "category": "NBA • CANLI SKOR",
+      "title": "Los Angeles Lakers 59–52 New Orleans Pelicans",
+      "body": "05:05 TSİ anlık skor: Lakers 59, Pelicans 52. Karşılaşma devam ediyor."
+    },
+    {
+      "source": "NBA maç sonucu",
+      "url": "https://www.nba.com/games?date=2026-12-31",
+      "publishedAt": "2027-01-01T02:02:39Z",
+      "category": "NBA • MAÇ SONU",
+      "title": "Brooklyn Nets 129–105 Sacramento Kings",
+      "body": "31 Aralık NBA karşılaşmasında Brooklyn Nets, Sacramento deplasmanında 129–105 kazandı."
+    },
     {
       "source": "Türkiye Futbol Federasyonu",
       "url": "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
@@ -41,14 +65,6 @@
       "category": "NBA • MAÇ SONU",
       "title": "Denver Nuggets 123–114 Minnesota Timberwolves",
       "body": "Denver, Minnesota deplasmanında 123–114 galip geldi."
-    },
-    {
-      "source": "NBA canlı maç verisi",
-      "url": "https://www.nba.com/games?date=2026-12-31",
-      "publishedAt": "2027-01-01T01:01:25Z",
-      "category": "NBA • CANLI SKOR",
-      "title": "Brooklyn 101–83 Sacramento",
-      "body": "04:01 TSİ anlık skor: Brooklyn Nets 101–83 Sacramento Kings. Maç devam ediyor."
     },
     {
       "source": "NBA maç sonucu",
