@@ -1,0 +1,24 @@
+{
+  "name": "03-hava",
+  "frames": 3848,
+  "seconds": 128.26666666666668,
+  "sha256": "34cce10890ec66c79ef15036723eb3e544c2fe4e8ac3c6aef5476341f6a815d5",
+  "bytes": 4438253,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "30/1",
+      "nb_frames": "3848"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "nb_frames": "6014"
+    }
+  ],
+  "decode": "PASS"
+}

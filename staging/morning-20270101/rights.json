@@ -1,0 +1,25 @@
+{
+ "programme":"1 Ocak 2027 Günaydın Özmacırlar — özgün sabah dosyası",
+ "date":"2027-01-01",
+ "slot":"08:00–10:00 TSİ",
+ "editorial":"30 original Turkish dialogue turns, fictional Selin Kaya and Ozan Ege, dated previous-night final results only; numbers on screen digits; no fabricated covers or video of specific events. No music.",
+ "sources":{
+  "local":"https://yerel-haberler.haberturk.com/manisa-haberleri/manisa-valisi-ozkan-yilbasi-tedbirlerini-inceledi-119567863",
+  "askf":"https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2/indir/pdf",
+  "pro_transfer":"https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
+  "amateur_transfer":"https://www.tff.org/default.aspx?ftxtID=51043&pageID=687",
+  "limits":"https://www.tff.org/default.aspx?ftxtID=52292&pageID=201",
+  "supercup":"https://www.tff.org/Default.aspx?ftxtId=52176&pageId=200",
+  "premier":"https://www.premierleague.com/en/news/4713230",
+  "volleyball":"https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53",
+  "medals":"https://gsb.gov.tr/tr/haber-detay/306570-bakan-bak-milli-sporcularimiz-2026-yilinda-7027-madalya-kazandi",
+  "nba":"https://www.nba.com/games?date=2026-12-31",
+  "weather":"ChatGPT live weather forecast tool, 1 Jan 2027 08:00/14:00 Turkish timestamps. Not MGM; district-specific forecast values, no observed condition or source mislabel. Official MGM machine feed not reachable during run."
+ },
+ "media":{
+  "hashoca":{"sha256":"8dd709c00a512c3d3a84d32879f5e552a9adf9c7574d10557166f71b81587062","source":"https://commons.wikimedia.org/wiki/File:Hashoca_Mosque,_Akhisar,_Manisa,_Türkiye_(2025).jpg","author":"Pragdon","license":"CC0 1.0","date":"2025-03-15","label":"Akhisar kent arşivi, current event not depicted"},
+  "thiatira":{"sha256":"9a1337066db233751f350e7760b4d4e1143393c954140d4052500bda592e9bfb","source":"https://commons.wikimedia.org/wiki/File:Columns_of_Thiatira.jpg","author":"Pragdon","license":"CC0 1.0","date":"2020-07-22","label":"Akhisar kent arşivi, current event not depicted"}
+ },
+ "presenters":{"source":"previous user-approved Selin/Ozan generated fictional identities; two-host recovered package libfile_52b96c1a25c88191b95bc207c183261c","voice":"EMA Lightning Apache-2.0 single synthetic base voice, user-approved Selin/Ozan pitch/formant transforms; offline; no music","rhubarb":"MIT 1.14.0"},
+ "graphics":"Original score, schedule, temperature and data cards; all depicted values are factual data. Archive images on relevant local segment only with labels."
+}

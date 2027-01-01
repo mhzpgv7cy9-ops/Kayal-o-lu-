@@ -1,0 +1,24 @@
+{
+  "name": "02-spor",
+  "frames": 7002,
+  "seconds": 233.4,
+  "sha256": "18b96bf835959308316cbad635b8197567e92dad52928efb3f6966cef27e5843",
+  "bytes": 7229053,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "30/1",
+      "nb_frames": "7002"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "nb_frames": "10942"
+    }
+  ],
+  "decode": "PASS"
+}

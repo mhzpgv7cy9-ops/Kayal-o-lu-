@@ -1,0 +1,24 @@
+{
+  "name": "01-manisa",
+  "frames": 5896,
+  "seconds": 196.53333333333333,
+  "sha256": "8f487b796e23c21bda79fe8774957e5e4c758b5b8be42137301d8b08ade4379e",
+  "bytes": 7527487,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "30/1",
+      "nb_frames": "5896"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "nb_frames": "9214"
+    }
+  ],
+  "decode": "PASS"
+}

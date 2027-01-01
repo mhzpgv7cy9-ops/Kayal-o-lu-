@@ -1,0 +1,325 @@
+[
+  {
+    "name": "01-f",
+    "topic": "Açılış",
+    "title": "Hoş geldin 2027",
+    "bullets": [
+      "1 Ocak 2027 • Cuma",
+      "Kayalıoğlu ve Manisa'ya günaydın"
+    ],
+    "narration": "Günaydın Özmacırlar! Yeni yılın ilk sabahından Kayalıoğlu'na, Akhisar'a ve ekran başındaki herkese merhaba. Ben Selin Kaya. İki bin yirmi yedinin hepimize sağlık, huzur ve güzel mücadeleler getirmesini diliyoruz. Bugün spor dünyasının yeni yıl takvimine, Manisa'nın hafta sonu maçlarına ve sabahın hava tahminlerine birlikte bakacağız.",
+    "host": true
+  },
+  {
+    "name": "02-m",
+    "topic": "Açılış",
+    "title": "Yeni yılın ilk spor sabahı",
+    "bullets": [
+      "Ozan Ege ile spor gündemi",
+      "Manisa • Türkiye • Dünya"
+    ],
+    "narration": "Ben Ozan Ege. Günaydın Selin, günaydın sevgili Özmacırlar. Dün geceyi geride bıraktık, ama futbolun takvimi hiç dinlenmiyor. Yeni yılın daha ilk gününde transfer dönemi açılıyor. Çaylarımız hazırsa önce kendi bölgemizden başlayalım. Uzak ülkelerin maçları da bekleyebilir, bizim Kovalık sahasına giden çocuklarımızın programı daha önemli.",
+    "host": true
+  },
+  {
+    "name": "03-f",
+    "topic": "Manisa",
+    "title": "Yılbaşında kamu hizmetleri",
+    "bullets": [
+      "Manisa'da yılbaşı tedbirleri",
+      "Vali Vahdettin Özkan, denetim noktalarını inceledi"
+    ],
+    "narration": "Manisa Valisi Vahdettin Özkan, dün geceki yılbaşı tedbirleri kapsamında uygulama noktalarını ziyaret etti. Emniyet müdürü Adnan Karayel ile jandarma komutanı İlhan Şen de ziyaretlere eşlik etti. Yeni yılın güven içinde başlaması için sahada çalışan kamu personeline teşekkür edildi. Yılbaşında görev yapan bütün çalışanların da yeni yılını kutluyoruz.",
+    "photo": "hashoca"
+  },
+  {
+    "name": "04-m",
+    "topic": "Manisa",
+    "title": "Hafta sonu amatör futbol",
+    "bullets": [
+      "Manisa ASKF • 19. hafta",
+      "2–6 Ocak maç takvimi"
+    ],
+    "narration": "Amatör futbola geçiyoruz. Manisa Amatör Spor Kulüpleri Federasyonunun otuz bir Aralık tarihli on dokuzuncu hafta bülteni yayımlandı. Programda hafta sonu gelişim ligi, gençler, kadınlar birinci ligi ve birinci amatör kümede karşılaşmalar var. Maç programını güncellenmiş bültenden, yaş kategorilerini ayrı tutarak okuyalım."
+  },
+  {
+    "name": "05-f",
+    "topic": "Altyapı",
+    "title": "Akhisar'da 2 Ocak futbolu",
+    "bullets": [
+      "11.00 • U16 Akhisar Belediyespor – Uşakspor",
+      "13.00 • U17 Akhisar Belediyespor – Uşakspor",
+      "Saha: Kovalık"
+    ],
+    "narration": "Yarın Kovalık'ta iki gelişim ligi karşılaşması peş peşe oynanacak. Akhisar Belediyespor ile Uşakspor önce on altı yaş altı kategorisinde saat on birde, ardından on yedi yaş altı kategorisinde saat on üçte buluşacak. Genç sporcularımıza başarılar diliyoruz."
+  },
+  {
+    "name": "06-m",
+    "topic": "Altyapı",
+    "title": "Manisa ve Salihli gelişim ligi",
+    "bullets": [
+      "2 Ocak • 11.00 U16 ve 13.00 U17",
+      "Manisa FK – Alanyaspor • Tevfik Lav",
+      "1984 Salihlispor – Buca Belediye • A. İ. Karayiğit"
+    ],
+    "narration": "Aynı gün Tevfik Lav sahasında Manisa futbol kulübünün on altı ve on yedi yaş altı takımları Alanyaspor'u ağırlayacak. Saatler on bir ve on üç olarak belirlendi. Salihli'deki programda ise bin dokuz yüz seksen dört Salihlispor ile Buca Belediye, iki yaş grubunda aynı saatlerde karşılaşacak. Altyapı maçları, gençlerin sadece sonuç değil gelişim odaklı takip edilmesi gereken karşılaşmalar."
+  },
+  {
+    "name": "07-f",
+    "topic": "Altyapı",
+    "title": "U14 play-off • Cumartesi",
+    "bullets": [
+      "13.00 • Gölmarmara – Akhisar Spor • Saruhanlı",
+      "15.00 • A. Yıldırım – Kırkağaç Spor • Kovalık",
+      "13.00 • T. Egeli – Turgutlu Futbol • Atatepe"
+    ],
+    "narration": "On dört yaş altı play off karşılaşmalarında da cumartesi günü saat on üçte Gölmarmara ile Akhisar Spor, Saruhanlı'da karşı karşıya gelecek. Saat on beşte Kovalık'ta A Yıldırım ile Kırkağaç Spor karşılaşması yer alıyor. Atatepe'de saat on üçte Te Egeli Spor ile Turgutlu Futbol sahaya çıkacak."
+  },
+  {
+    "name": "08-m",
+    "topic": "1. Amatör",
+    "title": "3 Ocak Pazar • 1. Amatör",
+    "bullets": [
+      "13.00 • Çatalköprü – Ege Spor • Atatepe",
+      "14.00 • Ahmetli Belediye – Turgutlu Futbol • Ahmetli",
+      "15.30 • Turgutlu Avşar – Kasaba Spor • Atatepe"
+    ],
+    "narration": "Pazar günü birinci amatör kategorisinde açıklanan üç karşılaşma var. Çatalköprü ile Ege Spor saat on üçte Atatepe'de. Ahmetli Belediye ile Turgutlu Futbol saat on dörtte Ahmetli'de. Turgutlu Avşar ile Kasaba Spor ise saat on beş buçukta yine Atatepe'de. Futbolseverler yola çıkmadan önce saha ve saat değişikliği olup olmadığını kontrol edebilir."
+  },
+  {
+    "name": "09-f",
+    "topic": "Kadın futbolu",
+    "title": "Soma'da kadınlar 1. lig maçı",
+    "bullets": [
+      "3 Ocak Pazar • 14.30",
+      "Soma Zafer Spor – Telsiz Spor",
+      "Atatürk sahası"
+    ],
+    "narration": "Kadın futboluna da yer verelim. Soma Zafer Spor ile Telsiz Spor, kadınlar birinci lig kategorisinde pazar günü saat on dört otuzda Atatürk sahasında karşılaşacak. Manisa'nın spor gündemi yalnızca erkek futbolundan oluşmuyor. Kadın sporcularımızın mücadelesini de aynı özenle takip edeceğiz."
+  },
+  {
+    "name": "10-m",
+    "topic": "Altyapı",
+    "title": "Pazar • U19 ve U17",
+    "bullets": [
+      "14.00 • Soma 301 Karaelmas – Akhisar 1922 U19 • Linyit",
+      "15.00 • Karabulut – Soma Spor U17 • Kovalık"
+    ],
+    "narration": "Pazar günü Akhisar bin dokuz yüz yirmi iki, on dokuz yaş altı liginde Soma üç yüz bir Karaelmas'a konuk olacak. Bültene göre maç saat on dörtte Linyit sahasında. Karabulut ile Soma Spor'un on yedi yaş altı karşılaşması ise saat on beşte Kovalık'ta yer alıyor. Küçük futbolcularımız için tribünlerde destek de fair play de bir arada olsun."
+  },
+  {
+    "name": "11-f",
+    "topic": "Türkiye futbolu",
+    "title": "Profesyonel transfer dönemi bugün açıldı",
+    "bullets": [
+      "1 Ocak – 5 Şubat 2027",
+      "TFF • 2026/27 ikinci transfer ve tescil"
+    ],
+    "narration": "Türkiye'de profesyonel futbol için önemli bir tarih bugün. Türkiye Futbol Federasyonu yönetim kurulunun açıkladığı takvimde ikinci transfer ve tescil dönemi bir Ocak'ta başlıyor, beş Şubat'ta sona eriyor. Kulüpler bu süre diliminde, talimatlara uygun olarak kadrolarında değişiklik yapabilecek."
+  },
+  {
+    "name": "12-m",
+    "topic": "Türkiye futbolu",
+    "title": "Amatör transfer dönemi ayrı",
+    "bullets": [
+      "4 Ocak – 26 Mart 2027",
+      "Profesyonel ve amatör takvim aynı değil"
+    ],
+    "narration": "Amatör futbolun takvimi farklı. Federasyonun amatör transfer dönemlerine ilişkin kararına göre ikinci dönem dört Ocak'ta başlayacak ve yirmi altı Mart'ta sona erecek. Yani bizim amatör kulüplerimiz için bugünle pazartesi arasında önemli bir ayrım var. Transfer söylentisi ile tamamlanmış tescili birbirine karıştırmayalım."
+  },
+  {
+    "name": "13-f",
+    "topic": "Türkiye futbolu",
+    "title": "Süper Lig harcama limitleri",
+    "bullets": [
+      "Galatasaray • 11,69 milyar TL",
+      "Fenerbahçe • 11,41 milyar TL",
+      "Beşiktaş • 7,04 milyar TL"
+    ],
+    "narration": "Transfer takviminden hemen önce, otuz bir Aralık'ta kulüp lisans kurulu Süper Lig takımlarının ikinci dönem harcama limitlerini açıkladı. Galatasaray'ın limiti yaklaşık on bir milyar altı yüz doksan beş milyon, Fenerbahçe'nin on bir milyar dört yüz on milyon, Beşiktaş'ın ise yedi milyar otuz dokuz milyon lira olarak belirlendi. Bunlar kulüplerin fiilen yaptığı transfer harcaması değil, açıklanan limitler."
+  },
+  {
+    "name": "14-m",
+    "topic": "Türkiye futbolu",
+    "title": "Transferde mali sürdürülebilirlik",
+    "bullets": [
+      "Trabzonspor • 4,47 milyar TL",
+      "Göztepe • 968,91 milyon TL",
+      "Açıklanan limitler fiili harcama değildir"
+    ],
+    "narration": "Trabzonspor'un limiti yaklaşık dört milyar dört yüz altmış dokuz milyon lira. Göztepe'nin limiti ise yaklaşık dokuz yüz altmış dokuz milyon lira. Her kulübün rakamı ayrı; sportif hedefler kadar mali disiplin de transfer döneminin parçası. Selin, yeni yılda önce bütçeyi doğru hesaplamak gerekiyor. Tribündeki bizler kadro listesine bakıyoruz, yöneticiler bir de mali tablolara bakıyor."
+  },
+  {
+    "name": "15-f",
+    "topic": "Süper Kupa",
+    "title": "4–5 Ocak • Kupa yarı finalleri",
+    "bullets": [
+      "4 Ocak 20.30 • Galatasaray – Konyaspor • Adana",
+      "5 Ocak 20.30 • Trabzonspor – Fenerbahçe • İzmir",
+      "Final • 9 Ocak"
+    ],
+    "narration": "Yeni yılın ilk kupa heyecanı pazartesi başlayacak. Süper Kupa yarı finalinde Galatasaray ile Konyaspor dört Ocak Pazartesi, Adana'da saat yirmi otuzda karşılaşacak. Trabzonspor ile Fenerbahçe, beş Ocak Salı günü İzmir'de aynı saatte sahaya çıkacak. Final dokuz Ocak Cumartesi gününe planlandı."
+  },
+  {
+    "name": "16-m",
+    "topic": "Premier League",
+    "title": "1 Ocak • Leeds – Everton",
+    "bullets": [
+      "23.00 TSİ",
+      "Premier League • Yeni yıl maç programı"
+    ],
+    "narration": "İngiltere'de bu akşam da futbol var. Premier Lig'in açıklanan yeni yıl programında Leeds United ile Everton, Türkiye saatiyle yirmi üçte mücadele edecek. İngiltere'de Aralık ve Ocak aylarının sıkışık takvimi, futbolun farklı bir sınavı. Birkaç gün arayla oynanan maçlarda oyuncuların toparlanması ve kadro rotasyonu önem kazanıyor."
+  },
+  {
+    "name": "17-f",
+    "topic": "Voleybol",
+    "title": "Manisa BBSK • Sultanlar Ligi",
+    "bullets": [
+      "2 Ocak 13.00",
+      "Kuzeyboru – Manisa BBSK",
+      "Aksaray Spor Salonu"
+    ],
+    "narration": "Yarın Sultanlar Ligi'nde Manisa Büyükşehir Belediyespor, Kuzeyboru deplasmanına çıkacak. Türkiye Voleybol Federasyonunun programına göre maç saat on üçte Aksaray Spor Salonu'nda oynanacak. Manisa temsilcimize yeni yılın ilk lig karşılaşmasında başarılar diliyoruz."
+  },
+  {
+    "name": "18-m",
+    "topic": "Voleybol",
+    "title": "Sultanlar Ligi • 2 Ocak",
+    "bullets": [
+      "13.00 • Türk Hava Yolları – Afyon Yüntaş",
+      "16.00 • Nilüfer Belediye – Galatasaray",
+      "19.00 • Aras Kargo – Eczacıbaşı"
+    ],
+    "narration": "Cumartesi günü kadınlar Sultanlar Ligi'nde başka önemli maçlar da oynanacak. Türk Hava Yolları ile Afyon Belediye Yüntaş saat on üçte, Nilüfer Belediyespor ile Galatasaray saat on altıda, Aras Kargo ile Eczacıbaşı saat on dokuzda karşı karşıya gelecek. Voleybolda yeni yılın ilk haftası yoğun başlayacak."
+  },
+  {
+    "name": "19-f",
+    "topic": "Olimpik spor",
+    "title": "Türkiye'nin 2026 madalya bilançosu",
+    "bullets": [
+      "7.027 toplam madalya",
+      "2.151 altın • 2.115 gümüş • 2.761 bronz",
+      "GSB • 31 Aralık 2026 duyurusu"
+    ],
+    "narration": "Sporun bütün branşlarına bakalım. Gençlik ve Spor Bakanı Osman Aşkın Bak'ın dün açıkladığı verilere göre milli sporcularımız iki bin yirmi altı boyunca uluslararası organizasyonlarda yedi bin yirmi yedi madalya kazandı. Bunların iki bin yüz elli biri altın, iki bin yüz on beşi gümüş, iki bin yedi yüz altmış biri bronz."
+  },
+  {
+    "name": "20-m",
+    "topic": "Olimpik spor",
+    "title": "Her branşa destek",
+    "bullets": [
+      "Uluslararası organizasyonlar • 2026",
+      "Antrenörler • sporcular • aileler"
+    ],
+    "narration": "Bu toplam bütün uluslararası organizasyonların madalyaları; olimpiyat madalya tablosu ile aynı şey değil. Farklı yaş kategorileri ve spor dallarında mücadele veren sporcuların yıl boyu çabası söz konusu. Bir futbol kulübünün televizyonundan diğer branşlardaki başarıları konuşmak da çok anlamlı. Spor kültürü, birden fazla dalı takip etmekle gelişiyor."
+  },
+  {
+    "name": "21-f",
+    "topic": "NBA • maç sonuçları",
+    "title": "31 Aralık gecesinden kesin sonuçlar",
+    "bullets": [
+      "San Antonio 115–93 Charlotte",
+      "Orlando 135–110 Indiana",
+      "Atlanta 128–111 Milwaukee"
+    ],
+    "narration": "Amerikan basketbolunda otuz bir Aralık tarihli karşılaşmaların tamamlanan sonuçlarına bakalım. San Antonio, Charlotte'u yüz on beşe doksan üç mağlup etti. Orlando, Indiana karşısında yüz otuz beşe yüz on kazandı. Atlanta da Milwaukee'yi yüz yirmi sekize yüz on bir geçti. Bunlar tamamlanmış maç skorları."
+  },
+  {
+    "name": "22-m",
+    "topic": "NBA • maç sonuçları",
+    "title": "Denver ve Brooklyn kazandı",
+    "bullets": [
+      "Cleveland 135–123 LA Clippers",
+      "Denver 123–114 Minnesota",
+      "Brooklyn 129–105 Sacramento"
+    ],
+    "narration": "Cleveland, Los Angeles Clippers karşısında yüz otuz beşe yüz yirmi üç galip geldi. Denver Nuggets, Minnesota deplasmanında yüz yirmi üçe yüz on dört kazandı. Brooklyn Nets de Sacramento karşısında yüz yirmi dokuza yüz beşlik galibiyet aldı. En bi ey programındaki diğer karşılaşmaların kesinleşen sonuçlarını gün içerisinde aktaracağız."
+  },
+  {
+    "name": "23-f",
+    "topic": "Hava durumu",
+    "title": "1 Ocak • Manisa'da sabah ve öğleden sonra",
+    "bullets": [
+      "08.00 ile 14.00 için saatlik tahmin",
+      "Sıcaklıklar °C; gerçekleşmiş gözlem değildir"
+    ],
+    "narration": "Şimdi hava durumuna geçelim. Manisa'nın ilçelerinde yılın ilk sabahı için tahminler yer yer sıfırın altını gösteriyor. Saat sekiz ve saat on dört için hazırlanan sıcaklık tahminlerini ilçe ilçe aktaracağız. Bunlar beklenen sıcaklıklar; gün içinde değişebilir. Sabah dışarı çıkacaklar özellikle ıslak ve gölgeli alanlarda dikkatli olsun."
+  },
+  {
+    "name": "24-m",
+    "topic": "Hava durumu",
+    "title": "Ahmetli • Akhisar • Alaşehir",
+    "bullets": [
+      "Ahmetli −4° → 11°",
+      "Akhisar 2° → 9°",
+      "Alaşehir −1° → 13°"
+    ],
+    "narration": "Ahmetli'de saat sekizde eksi dört, öğleden sonra saat on dörtte on bir derece bekleniyor. Akhisar'da sabah iki, saat on dörtte dokuz derece. Alaşehir'de sabah eksi bir, öğleden sonra on üç derece tahmin ediliyor. Bulutlu ve parçalı bulutlu saatler var."
+  },
+  {
+    "name": "25-f",
+    "topic": "Hava durumu",
+    "title": "Demirci • Gölmarmara • Gördes",
+    "bullets": [
+      "Demirci −5° → 11°",
+      "Gölmarmara 3° → 9°",
+      "Gördes 0° → 6°"
+    ],
+    "narration": "Demirci'de sabah eksi beş, öğleden sonra on bir derece öngörülüyor. Gölmarmara'da sabah üç, saat on dörtte dokuz derece. Gördes'te sabah sıfır, öğleden sonra altı derece bekleniyor. İlçeler arasında sıcaklık farkı dikkat çekiyor."
+  },
+  {
+    "name": "26-m",
+    "topic": "Hava durumu",
+    "title": "Kırkağaç • Köprübaşı • Kula",
+    "bullets": [
+      "Kırkağaç 2° → 12°",
+      "Köprübaşı −3° → 11°",
+      "Kula −3° → 9°"
+    ],
+    "narration": "Kırkağaç'ta sabah iki, saat on dörtte on iki derece. Köprübaşı'nda sabah eksi üç, öğle sonrasında on bir derece. Kula'da sabah eksi üç, öğleden sonra dokuz derece öngörülüyor. Erken saatte yola çıkacak sürücüler tedbirli davranmalı."
+  },
+  {
+    "name": "27-f",
+    "topic": "Hava durumu",
+    "title": "Salihli • Sarıgöl • Saruhanlı",
+    "bullets": [
+      "Salihli 3° → 9°",
+      "Sarıgöl −1° → 12°",
+      "Saruhanlı 5° → 14°"
+    ],
+    "narration": "Salihli'de sabah üç, saat on dörtte dokuz derece. Sarıgöl'de sabah eksi bir, öğleden sonra on iki derece. Saruhanlı'da sabah beş, saat on dörtte on dört derece tahmin ediliyor. Öğleden sonraki sıcaklıklar sabaha göre daha ılımlı."
+  },
+  {
+    "name": "28-m",
+    "topic": "Hava durumu",
+    "title": "Selendi • Soma • Şehzadeler",
+    "bullets": [
+      "Selendi −4° → 11°",
+      "Soma 4° → 13°",
+      "Şehzadeler 5° → 14°"
+    ],
+    "narration": "Selendi'de sabah eksi dört, saat on dörtte on bir derece. Soma'da sabah dört, öğleden sonra on üç derece. Şehzadeler'de sabah beş, saat on dörtte on dört derece bekleniyor. Selendi'deki sabah soğuğu gün içerisinde yerini daha ılıman havaya bırakabilir."
+  },
+  {
+    "name": "29-f",
+    "topic": "Hava durumu",
+    "title": "Turgutlu • Yunusemre",
+    "bullets": [
+      "Turgutlu 5° → 13°",
+      "Yunusemre 5° → 14°",
+      "08.00 → 14.00 TSİ"
+    ],
+    "narration": "Turgutlu'da saat sekizde beş, saat on dörtte on üç derece bekleniyor. Yunusemre'de sabah beş, öğleden sonra on dört derece tahmin ediliyor. Böylece Manisa'nın on yedi ilçesinin sabah ve öğleden sonra tahminlerini tamamlamış olduk."
+  },
+  {
+    "name": "30-m",
+    "topic": "Kapanış",
+    "title": "Günün yeni gelişmeleriyle devam",
+    "bullets": [
+      "Günaydın Özmacırlar • 1 Ocak 2027",
+      "Sağlık, huzur ve fair play"
+    ],
+    "narration": "Yeni yılın ilk spor sabahında Manisa'nın maç takvimini, transfer dönemini ve dünyadan tamamlanan basketbol maçlarını değerlendirdik. Bu sabahki birlikteliğimize katıldığınız için teşekkür ediyoruz. Gün boyunca yeni gelişmeleri takip edeceğiz. Hepinize mutlu ve sağlıklı bir yıl, bütün amatör takımlarımıza güzel futbol dolu bir sezon diliyorum.",
+    "host": true
+  }
+]
