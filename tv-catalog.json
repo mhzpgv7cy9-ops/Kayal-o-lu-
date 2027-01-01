@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T02:18:28Z",
+  "updatedAt": "2027-01-01T03:12:58Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -3330,6 +3330,62 @@
       "license": "Club-owned",
       "notes": "UNESCO ve DKMP resmi bilgileri; 4 gerçek lisanslı fotoğraf, özgün Selin/Ozan anlatımı, CC hakları korunur. 720p30 H264/AAC tam decode, yaklaşık -17 LUFS/-4.54 dBTP; müziksiz.",
       "publishedAt": "2027-01-01T02:18:28Z"
+    },
+    {
+      "id": "f3d6657282f2aeaddfaee1b28abd04275c43df6fb6fcdb39b1107ec6792e7996",
+      "title": "Günaydın Özmacırlar | Olimpiyat Hafızası 1/4: Berlin 1936–Münih 1972",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 256,
+      "bytes": 8574485,
+      "sha256": "f3d6657282f2aeaddfaee1b28abd04275c43df6fb6fcdb39b1107ec6792e7996",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/05a819f43dd598149899ade939ac97af40c30e75/staging/morning-olympic-history-20270101/part1.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/05a819f43dd598149899ade939ac97af40c30e75/staging/morning-olympic-history-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "TMOK güncel resmi tarihsel madalya kayıtları, İstanbul 2027 ve LA28 resmi duyuruları; 44 özgün Selin/Ozan konuşması, 8 gerçek lisanslı arşiv fotoğrafı (lisansları korunur). 720p30 H264/AAC tam decode, yaklaşık -16.8 LUFS/-3.78 dBTP; müziksiz.",
+      "publishedAt": "2027-01-01T03:12:58Z"
+    },
+    {
+      "id": "cc3ccc8fd2a53ee4ffb16dea4de156c64eb86f8484f72b88b499a836699de007",
+      "title": "Günaydın Özmacırlar | Olimpiyat Hafızası 2/4: Montreal–Atina ve Naim Süleymanoğlu",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 250,
+      "bytes": 8247469,
+      "sha256": "cc3ccc8fd2a53ee4ffb16dea4de156c64eb86f8484f72b88b499a836699de007",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/05a819f43dd598149899ade939ac97af40c30e75/staging/morning-olympic-history-20270101/part2.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/05a819f43dd598149899ade939ac97af40c30e75/staging/morning-olympic-history-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "TMOK güncel resmi tarihsel madalya kayıtları, İstanbul 2027 ve LA28 resmi duyuruları; 44 özgün Selin/Ozan konuşması, 8 gerçek lisanslı arşiv fotoğrafı (lisansları korunur). 720p30 H264/AAC tam decode, yaklaşık -16.8 LUFS/-4.34 dBTP; müziksiz.",
+      "publishedAt": "2027-01-01T03:12:58Z"
+    },
+    {
+      "id": "3348e385ccc4abce561864e29f2806f9e7e619cccea5e807b32830528c54afe9",
+      "title": "Günaydın Özmacırlar | Olimpiyat Hafızası 3/4: Atina, Rio, Tokyo",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 249,
+      "bytes": 8389980,
+      "sha256": "3348e385ccc4abce561864e29f2806f9e7e619cccea5e807b32830528c54afe9",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/05a819f43dd598149899ade939ac97af40c30e75/staging/morning-olympic-history-20270101/part3.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/05a819f43dd598149899ade939ac97af40c30e75/staging/morning-olympic-history-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "TMOK güncel resmi tarihsel madalya kayıtları, İstanbul 2027 ve LA28 resmi duyuruları; 44 özgün Selin/Ozan konuşması, 8 gerçek lisanslı arşiv fotoğrafı (lisansları korunur). 720p30 H264/AAC tam decode, yaklaşık -16.8 LUFS/-4.2 dBTP; müziksiz.",
+      "publishedAt": "2027-01-01T03:12:58Z"
+    },
+    {
+      "id": "7a3869905adcb5b54886a35f21fd92056457ec1f0344d1af239c72ed885e18a0",
+      "title": "Günaydın Özmacırlar | Olimpiyat Hafızası 4/4: Paris, İstanbul 2027 ve LA28",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 258,
+      "bytes": 8429904,
+      "sha256": "7a3869905adcb5b54886a35f21fd92056457ec1f0344d1af239c72ed885e18a0",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/05a819f43dd598149899ade939ac97af40c30e75/staging/morning-olympic-history-20270101/part4.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/05a819f43dd598149899ade939ac97af40c30e75/staging/morning-olympic-history-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "TMOK güncel resmi tarihsel madalya kayıtları, İstanbul 2027 ve LA28 resmi duyuruları; 44 özgün Selin/Ozan konuşması, 8 gerçek lisanslı arşiv fotoğrafı (lisansları korunur). 720p30 H264/AAC tam decode, yaklaşık -16.8 LUFS/-4.11 dBTP; müziksiz.",
+      "publishedAt": "2027-01-01T03:12:58Z"
     }
   ],
   "retiredIds": [
