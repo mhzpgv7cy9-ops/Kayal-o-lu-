@@ -1,0 +1,36 @@
+name: Label archival and representative visuals before scheduling
+on:
+  push:
+    branches: ['staging/visual-labels-20270101']
+    paths: ['staging/visual-labels-20270101/**','.github/workflows/visual-labels-20270101.yml']
+permissions:
+  contents: write
+jobs:
+  label:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        section: ['13','05']
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          sparse-checkout: |
+            staging/visual-labels-20270101
+      - name: Label only archival and representative shots
+        shell: bash
+        env:
+          SECTION: ${{ matrix.section }}
+        run: |
+          set -euo pipefail
+          dir=staging/visual-labels-20270101
+          command -v ffmpeg >/dev/null || (sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core)
+          python "$dir/label.py" "$dir/section$SECTION" "$SECTION" "$dir/config.json"
+          git config user.name "Kayaliogluspor TV"
+          git config user.email "actions@users.noreply.github.com"
+          git add "$dir/section$SECTION"
+          git commit -m "Verified visual classification for section $SECTION"
+          git push origin "HEAD:refs/heads/staging/visual-labels-20270101-part$SECTION"
