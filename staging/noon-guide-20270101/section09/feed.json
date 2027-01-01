@@ -1,0 +1,37 @@
+{
+  "headlines": [
+    {
+      "name": "01-guide",
+      "shot": "a",
+      "lowerThird": "BUGÜN KAYALIOĞLUSPOR TV",
+      "category": "YAYIN AKIŞI",
+      "subtitle": "1 Ocak Cuma • Türkiye saati",
+      "rows": [
+        "13.00 • Spor Belgeseli",
+        "14.00 • Spor Panorama",
+        "15.00 • Kültür Sanat"
+      ],
+      "photo": [],
+      "narration": "Öğle haberlerimiz devam ederken bugün Kayalıoğluspor TV ekranlarında sizi bekleyen programlara da göz atalım. Saat on üçte spor belgeseli kuşağımız var. Sporun oyun sahasının dışındaki dünyasına, farklı disiplinlerin iz bırakan hikâyelerine bakacağız. Saat on dörtte Spor Panorama'da Derya Akın ile Kerem Yalçın, İngiltere futbolunun yeni yıl takvimini ve Dünya Dart Şampiyonası'nın çeyrek final gündemini değerlendirecek. Saat on beşte ise kültür sanat kuşağımızda sinema ve kültür dünyasından farklı duraklara uğrayacağız. Sporun yanında sanat ve gündelik yaşama da yer açıyoruz.",
+      "pauseAfterMs": 410,
+      "sources": []
+    },
+    {
+      "name": "02-guide",
+      "shot": "b",
+      "lowerThird": "BUGÜN | AKŞAMA DOĞRU",
+      "category": "YAYIN AKIŞI",
+      "subtitle": "1 Ocak Cuma • Türkiye saati",
+      "rows": [
+        "16.00 • Ara Haber (planlanan)",
+        "17.00 • Taktik Tahtası",
+        "18.00 • Tribün ve Spor Kültürü"
+      ],
+      "photo": [],
+      "narration": "Saat on altıda gündemin gelişmelerini ara haber kuşağında takip etmeyi planlıyoruz. Saat on yedide Taktik Tahtası'nda futbolun saha içindeki ayrıntıları ekrana geliyor. Bir oyuncunun pas öncesi çevresini kontrol etmesinden, savunmanın birlikte hareket etmesine kadar oyuna farklı bir gözle bakacağız. Saat on sekizde Tribün ve Spor Kültürü'nde taraftarlığı ve sporun toplumsal yönünü konuşacağız. Akşam ana haber bültenimiz için de günün gelişmelerini izlemeye devam ediyoruz. Yayınımız şimdi Manisa ve Türkiye'nin spor gündemiyle sürüyor. Bültenimizin sonunda Manisa'nın on yedi ilçesi için hava tahminleri de ekranlarınızda olacak.",
+      "pauseAfterMs": 410,
+      "sources": []
+    }
+  ],
+  "photos": {}
+}
