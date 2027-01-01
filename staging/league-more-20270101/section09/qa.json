@@ -1,0 +1,29 @@
+{
+  "section": "09",
+  "turns": 12,
+  "seconds": 394.66666699999996,
+  "media": [
+    {
+      "file": "final1.mp4",
+      "bytes": 6733492,
+      "sha256": "87eb0875033e78ae9ed248854e847c9f1946f81d5646b876c8b46b5e46d1def3",
+      "seconds": 259.5,
+      "lufs": -17.8,
+      "truePeak": -5.6,
+      "decode": "PASS",
+      "video": "1280x720 H264 30fps",
+      "audio": "AAC 48k stereo"
+    },
+    {
+      "file": "final2.mp4",
+      "bytes": 3511618,
+      "sha256": "f9d6ba349b70d791354c68bac90b0923817e057d37897abc3ceb063c89e7a664",
+      "seconds": 135.166667,
+      "lufs": -17.6,
+      "truePeak": -5.5,
+      "decode": "PASS",
+      "video": "1280x720 H264 30fps",
+      "audio": "AAC 48k stereo"
+    }
+  ]
+}
