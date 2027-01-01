@@ -1,0 +1,27 @@
+name: Lightweight split cartoon episodes
+on:
+  push:
+    branches: ['staging/cartoon-light-20270101']
+    paths: ['staging/cartoon-light-20270101/render.py','.github/workflows/cartoon-light-20270101.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: staging/cartoon-light-20270101
+      - name: Reduce file sizes at 720p30, preserve each complete animation
+        run: |
+          set -euo pipefail
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
+          cd staging/cartoon-light-20270101
+          python3 render.py
+          git config user.name github-actions
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add part-*.mp4 qa.json rights.json
+          git commit -m "Verified individually playable compact 720p cartoon clips"
+          git push origin HEAD:refs/heads/staging/cartoon-light-20270101-rendered
