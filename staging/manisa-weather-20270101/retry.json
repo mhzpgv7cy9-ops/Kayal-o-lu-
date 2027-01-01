@@ -1,1 +1,1 @@
-{"attempt":4,"reason":"Verified raw central station 94501 Gun0 PB, Gun1 CB on same date; official regional Manisa forecast shows PB for today. Select exact Gun0 current day, log duplicate and raw values, verify slot and date.","at":"2027-01-01T07:19:24.123Z"}
+{"attempt":5,"reason":"Fixed literal apostrophe syntax; verified Python AST for fetch and QA; preserves current-day slot source checks","at":"2027-01-01T07:22:31.159Z"}
