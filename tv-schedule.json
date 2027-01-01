@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2027-01-01T14:17:42Z",
+  "updatedAt": "2027-01-01T14:40:51Z",
   "days": [
     {
       "date": "2026-12-30",
@@ -396,6 +396,7 @@
             "a0eefb556813f4a9b8fbd2fba090c040fb451006b370dc7bb563494b7f86ef19",
             "83faf638777639d1c5ce1159160911bc50ed7ac52cab78e96c7697aff8d10319",
             "a01e93fff21caeab8ba3ad523a7acbf6ed183d5ecc3f24a60e5eee2e3c262ede",
+            "eab256516c8174a6ea2d0233497ecfafdfb95cc98c407769f89dbcd581f6c65c",
             "ecdc52bec6d126d54decaef971b06679fa9df92b47b5d56c6858160882a45884",
             "d4f84a4f088627f7ad9aca36ba74fc47d3963a445e606a95e14869296bb35fbb",
             "34a136c93bdce6c79b74e3b00efd17078e769ad2c9322f8a7ff26d97c5d8d996",
@@ -426,7 +427,8 @@
             "41273dca68c6342ae6184fcc5897dd6489a0f4629a6141acd6dda04d3c625f86",
             "74a6f9d034df144095ca9c04af813c1f04057d514093c29f842468b7f127b234",
             "e6f835c82adc706a20d134f676075357d2af2c3dd4455840301a19ab506728f4",
-            "0886545308b8a07837c0b451b0804081dc6d449080932d4d3619553ea653afe2"
+            "0886545308b8a07837c0b451b0804081dc6d449080932d4d3619553ea653afe2",
+            "31f0ab1b22e8b6d012e26178389fef7e0c2365094cd92889a042cd0489223cb6"
           ]
         }
       }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T14:17:42Z",
+  "updatedAt": "2027-01-01T14:40:51Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5100,6 +5100,36 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "1 Ocak güncel resmî TVF/TBF fikstürü, gerçek ve tarihli lisanslı arşiv görselleri, özgün metin. Tam decode, SHA, ses ve görsel QA tamam.",
       "publishedAt": "2027-01-01T14:17:42Z"
+    },
+    {
+      "id": "eab256516c8174a6ea2d0233497ecfafdfb95cc98c407769f89dbcd581f6c65c",
+      "sha256": "eab256516c8174a6ea2d0233497ecfafdfb95cc98c407769f89dbcd581f6c65c",
+      "title": "19.00 | Münevver Şimşek'le Ana Haber • Çevre ve ulaşım",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 244,
+      "bytes": 16647902,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/b5bb8deb98de8284422dabf5eda1feea73d0da82/staging/visual-labels-20270101/section13/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/b5bb8deb98de8284422dabf5eda1feea73d0da82/staging/visual-labels-20270101/section13/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak yeni çevre, AFAD ve karayolu açıklamaları; gerçek arşiv ve temsili otoyol görseli ayrı etiketlendi. SHA, tam A/V decode, ses ve görsel QA tamam.",
+      "publishedAt": "2027-01-01T14:40:51Z"
+    },
+    {
+      "id": "31f0ab1b22e8b6d012e26178389fef7e0c2365094cd92889a042cd0489223cb6",
+      "sha256": "31f0ab1b22e8b6d012e26178389fef7e0c2365094cd92889a042cd0489223cb6",
+      "title": "22.00 | Gece Bülteni • Avrupa futbolu hafta sonu",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 399,
+      "bytes": 29417236,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/5b826d7004fd33e53a3c3af072718f275f37f473/staging/visual-labels-20270101/section05/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/5b826d7004fd33e53a3c3af072718f275f37f473/staging/visual-labels-20270101/section05/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak fikstür özeti; gerçek stadyum arşiv fotoğraflarına ARŞİV etiketi eklendi. SHA, tam A/V decode, ses ve görsel QA tamam.",
+      "publishedAt": "2027-01-01T14:40:51Z"
     }
   ],
   "retiredIds": [
