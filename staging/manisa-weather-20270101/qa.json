@@ -1,0 +1,25 @@
+{
+  "id": "weather-manisa-22:00",
+  "title": "Manisa • 17 ilçe hava tahmini",
+  "edition": {
+    "slot": "22:00",
+    "date": "2027-01-01",
+    "notBeforeTSI": "2027-01-01T21:00:00+03:00",
+    "notAfterTSI": "2027-01-01T21:45:00+03:00"
+  },
+  "retrievedTSI": "2027-01-01T21:06:49.380325+03:00",
+  "durationSeconds": 256.733,
+  "frames": 7702,
+  "bytes": 12834266,
+  "sha256": "382ed74a55032a64f8163d0599b031f8c849b3bb244cd5b8d8c15800849a6249",
+  "format": "1280x720 H264 30fps AAC 48k stereo",
+  "fullDecodePassed": true,
+  "integratedLufs": -16.5,
+  "truePeakDbfs": -8.4,
+  "validForecastDistricts": 17,
+  "forecastCellsVerified": 51,
+  "missingValues": [],
+  "freshObservations": 17,
+  "centralSharedStation": true,
+  "noMusic": true
+}
