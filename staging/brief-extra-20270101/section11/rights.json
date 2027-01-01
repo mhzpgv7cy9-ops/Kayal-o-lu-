@@ -1,0 +1,62 @@
+{
+  "date": "2027-01-01",
+  "programme": "Ara Haber",
+  "section": "11",
+  "sourceAsOf": "14.53 TSİ",
+  "sources": [
+    {
+      "title": "AVRUPA BİRLİĞİ | RUS LNG İTHALATI",
+      "urls": [
+        "https://www.consilium.europa.eu/en/policies/ending-russian-energy-imports/"
+      ]
+    },
+    {
+      "title": "AVRUPA BİRLİĞİ | GEÇİŞ TAKVİMİ",
+      "urls": [
+        "https://www.consilium.europa.eu/en/policies/ending-russian-energy-imports/"
+      ]
+    },
+    {
+      "title": "BİRLEŞİK KRALLIK | TÜTÜN SATIŞI DÜZENLEMESİ",
+      "urls": [
+        "https://www.gov.uk/guidance/selling-tobacco-herbal-smoking-products-and-cigarette-papers",
+        "https://www.legislation.gov.uk/ukpga/2026/18/section/1/2026-06-29?timeline=false"
+      ]
+    },
+    {
+      "title": "DÜNYA SAĞLIK ÖRGÜTÜ | ÇİN MERS RAPORU",
+      "urls": [
+        "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON639"
+      ]
+    },
+    {
+      "title": "DÜNYA SAĞLIK ÖRGÜTÜ | TEMASLI TAKİBİ",
+      "urls": [
+        "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON639"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "who.jpg",
+      "label": "Dünya Sağlık Örgütü merkezi • Cenevre, 2022",
+      "credit": "TMorata",
+      "license": "CC BY 4.0",
+      "note": "https://creativecommons.org/licenses/by/4.0 • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:WHO_Headquarter_in_Geneva.jpg",
+      "sha256": "2f9b33011774b5842f9b2980d6bf1aa6e0af070b22c3ee034c5b74beace4b0d5",
+      "originalAssetSha256": "e07b8ade89913a7cdfbb9f7e456a5b26908570cfa5b5a700f02710f7878fca9f"
+    },
+    {
+      "file": "west.jpg",
+      "label": "Westminster Sarayı • Temmuz 2024",
+      "credit": "Celuici",
+      "license": "CC0",
+      "note": "http://creativecommons.org/publicdomain/zero/1.0/deed.en • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_from_Lambeth_Embankment,_July_2024_02.jpg",
+      "sha256": "b25d6976e050a6d7ea848e9f2451b327da7468e876de200cf4a8cba927ede82b",
+      "originalAssetSha256": "8d5451cfc2a88220dff8b2dac81160138ba1a42a545490c91f0c73ea59957493"
+    }
+  ],
+  "rights": "Kurumun özgün Türkçe düzenlemesi; lisanslı arşiv görselleri; müzik yok."
+}

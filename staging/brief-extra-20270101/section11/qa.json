@@ -1,0 +1,19 @@
+{
+  "duration": 240.4,
+  "frames": 7211,
+  "bytes": 13114123,
+  "sha256": "09fa80d91caf09f22bc5e8e5d0ec6cf3d95e8e5bfa7b12ef124235dea3caa7e4",
+  "lufs": -16.9,
+  "truePeakDBTP": -3.3,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Westminster Saray\u0131 \u2022 Temmuz 2024",
+    "D\u00fcnya Sa\u011fl\u0131k \u00d6rg\u00fct\u00fc merkezi \u2022 Cenevre, 2022",
+    "D\u00fcnya Sa\u011fl\u0131k \u00d6rg\u00fct\u00fc merkezi \u2022 Cenevre, 2022"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}
