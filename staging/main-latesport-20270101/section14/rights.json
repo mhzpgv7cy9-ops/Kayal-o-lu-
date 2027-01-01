@@ -1,0 +1,77 @@
+{
+  "date": "2027-01-01",
+  "title": "19.00 Ana Haber • Akşam spor gündemi",
+  "photos": {
+    "dart2": {
+      "file": "dart2.jpg",
+      "label": "Dart tahtası • temsili",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dart_board.jpg",
+      "credit": "Kurt Kaiser",
+      "note": "Temsili stok fotoğraf • kırpıldı | https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "22867917fc9325424e576920600ddc0c026f7669466e637cf29d05393e2c6908",
+      "originalAssetSha256": "37255594dcf16ea5ee394e9176308aafceec799cb0949fbb7c7815d12330b9e7",
+      "visualKind": "representative"
+    },
+    "maja": {
+      "file": "maja.jpg",
+      "label": "Maja Chwalińska • 21.06.2022",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Maja_Chwali%C5%84ska_Wimbledon_2022_Qual.jpg",
+      "credit": "Peter Menzel",
+      "note": "Arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/2.0",
+      "sha256": "a43a8d6b62b2129f56bf729ca1a68f961d9d6bd5937d49483b1d066861272a26",
+      "originalAssetSha256": "6fb367f9bfed1137d6b578b6fd5b7112984b394f4e1c7ed594eb9762fcb96763",
+      "visualKind": "archive"
+    },
+    "hill": {
+      "file": "hill.jpg",
+      "label": "Garmisch Olimpik Atlama Tepesi • 16.07.2008",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Neue_Gro%C3%9Fe_Olympiaschanze.jpg",
+      "credit": "0n3 70uch",
+      "note": "Arşiv fotoğrafı | https://creativecommons.org/licenses/by/3.0",
+      "sha256": "987a1fbf92b81221494c54de06d9266399d610c3d368107d4df856b0ea4a7621",
+      "originalAssetSha256": "a4866e57b9c7f3747c78d57b5c20756d4f275d1693983d0eba69733932ff19d9",
+      "visualKind": "archive"
+    },
+    "kasma": {
+      "file": "kasma.jpg",
+      "label": "Kasımpaşa Stadyumu • 2015",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kas%C4%B1mpa%C5%9Fa_Stadyumu.jpg",
+      "credit": "Supermæn",
+      "note": "Arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/3.0",
+      "sha256": "4a12f4337e98cc5eee95c6c920f8b297c4c6ee32606ab711bb99cd0ea288f04d",
+      "originalAssetSha256": "c6d528e9077ca43f8b3f500f086a2386a723797dc836735ead502afe857ee382",
+      "visualKind": "archive"
+    },
+    "perth": {
+      "file": "perth.jpg",
+      "label": "Perth RAC Arena • 2018",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:RAC_Arena,_October_2018.jpg",
+      "credit": "Samuel Wiki",
+      "note": "Arşiv fotoğrafı | http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sha256": "988197da6bfbc2ab74a1bd28b7d4edae69c887a78810f1bb91a007db649a5892",
+      "originalAssetSha256": "403f04bf555c1543ad384dd499293a82e3ed54415b8a82a2b5494a7e9c488d81",
+      "visualKind": "archive"
+    }
+  },
+  "facts": [
+    "https://www.haberturk.com/spor/kasimpasa-da-nicky-hayen-donemi-3939414",
+    "https://www.cumhuriyet.com.tr/spor/kasimpasa-nin-yeni-hocasi-istanbul-a-geliyor-2569815",
+    "https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur",
+    "https://tbf.org.tr/ligler/kbsl-2026-2027/haber/halkbank-kadinlar-basketbol-super-ligi-nde-14-hafta-karsilasmalari-oynanacak-2026-12-31",
+    "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+    "https://www.pdc.tv/news/2026/december/30/Humphries-anderson-smith-complete-quarter-final-line-up",
+    "https://ideo.pdc.tv/tournaments/paddy-power-world-darts-championship",
+    "https://www.unitedcup.com/en/scores/schedule?day=9",
+    "https://www.unitedcup.com/en/media/news/croatia-kazakhstan-united-cup-2027-friday",
+    "https://www.unitedcup.com/en/media/news/united-cup-2027-history-draw-schedule",
+    "https://www.fis-ski.com/ski-jumping/news/2026-27/four-hills-tournament-begins-who-will-claim-the-men-s-golden-eagle-",
+    "https://assets.fis-ski.com/DB/v2/download/competition-attachment/656af301-c33c-42ec-ba1d-fe318d9ae1fc.pdf",
+    "https://www.fis-ski.com/cross-country/news/2026-27/-schumacher-relishes-tour-de-ski-challenge-it-s-more-open-this-year-"
+  ],
+  "rights": "Original narration; licensed actual archive labelled ARŞİV, generic dart boards labelled TEMSİLİ GÖRSEL. No music."
+}

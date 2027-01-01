@@ -1,0 +1,202 @@
+{
+  "headlines": [
+    {
+      "name": "late-sport-01",
+      "shot": "c",
+      "lowerThird": "KASIMPAŞA | TEKNİK DİREKTÖR GÜNDEMİ",
+      "category": "TÜRKİYE • FUTBOL",
+      "subtitle": "1 Ocak açıklaması",
+      "rows": [
+        "Nicky Hayen ile resmî görüşme",
+        "Nihai anlaşma için İstanbul görüşmesi"
+      ],
+      "narration": "Süper Lig'de günün yeni gelişmelerinden biri Kasımpaşa'da yaşandı. Kulüp, Belçikalı teknik adam Nicky Hayen ile görüşmelere başladığını duyurdu. Kasımpaşa'dan yapılan açıklamada teknik adamın nihai anlaşma için bugün İstanbul'a gelmesinin planlandığı belirtildi. Hayen, daha önce Club Brugge ile Belçika Ligi şampiyonluğu yaşadı. Son olarak Burnley'de görev yaptı. İstanbul ekibinde Alfred Schreuder'in ayrılışından sonra yeni teknik direktör arayışı sürüyordu. Görüşmelerin tamamlanmasının ardından yeni teknik adamla ilgili resmî açıklama takip edilecek. Takımın önünde ocak ayının ortasında Türkiye Kupası son on altı turu ve lig karşılaşmaları bulunuyor.",
+      "photo": [
+        "kasma"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.haberturk.com/spor/kasimpasa-da-nicky-hayen-donemi-3939414",
+        "https://www.cumhuriyet.com.tr/spor/kasimpasa-nin-yeni-hocasi-istanbul-a-geliyor-2569815"
+      ]
+    },
+    {
+      "name": "late-sport-02",
+      "shot": "b",
+      "lowerThird": "MANİSA | HAFTA SONU SALON SPORLARI",
+      "category": "MANİSA • SPOR",
+      "subtitle": "2 Ocak Cumartesi",
+      "rows": [
+        "13.00 Kuzeyboru–Manisa BBSK",
+        "17.00 Beşiktaş BOA–Turgutlu Belediyespor"
+      ],
+      "narration": "Manisa'nın hafta sonu salon sporları ajandasında iki önemli deplasman var. Kadın voleybolunda Manisa Büyükşehir Belediyespor, yarın saat on üçte Kuzeyboru ile Aksaray'da karşılaşacak. Turgutlu Belediyespor ise Halkbank Kadınlar Basketbol Süper Liginde İstanbul deplasmanına çıkacak. Turgutlu, Beşiktaş ile saat on yedide karşı karşıya gelecek. Voleybol ve basketbol takipçileri açısından iki temsilcimizin yeni yıldaki ilk karşılaşmaları aynı gün gerçekleşecek. Sultanlar Liginde yarın İstanbul'da Fenerbahçe Medicana ile Beşiktaş arasındaki derbi saat on dokuzda başlayacak. Hafta sonu maçlarının sonuçlarını ve takımlarımızın ligdeki durumlarını takip edeceğiz.",
+      "photo": [],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur",
+        "https://tbf.org.tr/ligler/kbsl-2026-2027/haber/halkbank-kadinlar-basketbol-super-ligi-nde-14-hafta-karsilasmalari-oynanacak-2026-12-31"
+      ]
+    },
+    {
+      "name": "late-sport-03",
+      "shot": "a",
+      "lowerThird": "DÜNYA DART ŞAMPİYONASI | JOYCE YARI FİNALDE",
+      "category": "DÜNYA • DART",
+      "subtitle": "1 Ocak • kesinleşen çeyrek final",
+      "rows": [
+        "Ryan Joyce 5–1 Alan Soutar",
+        "Londra • Alexandra Palace",
+        "Yarı final: 2 Ocak"
+      ],
+      "narration": "Dünya Dart Şampiyonasında bugün ilk çeyrek final karşılaşması tamamlandı. Ryan Joyce, Alan Soutar'ı beş bir mağlup ederek yarı finale yükseldi. İngiliz sporcu bir önceki turda Dave Chisnall karşısında yedi sete uzayan bir mücadelede tur atlamıştı. Soutar karşısında ise daha farklı bir sonuç aldı. Londra'daki Alexandra Palace'ta bugün toplam dört çeyrek final karşılaşmasının oynanması planlanmıştı. Çeyrek finaller en fazla dokuz set üzerinden oynanıyor ve beş set kazanan sporcu yarı finale yükseliyor. Turnuvanın yarı finalleri iki ocakta, finali ise üç ocakta gerçekleştirilecek. Bu akşamki diğer çeyrek final mücadeleleri de şampiyonluk yarışındaki son dört ismi belirleyecek.",
+      "photo": [
+        "dart2"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+        "https://www.pdc.tv/news/2026/december/30/Humphries-anderson-smith-complete-quarter-final-line-up",
+        "https://ideo.pdc.tv/tournaments/paddy-power-world-darts-championship"
+      ]
+    },
+    {
+      "name": "late-sport-04",
+      "shot": "c",
+      "lowerThird": "UNITED CUP | HIRVATİSTAN’IN GALİBİYETİ",
+      "category": "DÜNYA • TENİS",
+      "subtitle": "1 Ocak • maç sonu",
+      "rows": [
+        "Hırvatistan 2–1 Kazakistan",
+        "Dino Prižmić: 4–6, 6–3, 6–4",
+        "Vekić / Pavić: 6–4, 2–6, 10–3"
+      ],
+      "narration": "Avustralya'da yeni tenis sezonunun karma millî takım organizasyonlarından United Cup bugün başladı. Perth'te Hırvatistan ile Kazakistan karşı karşıya geldi. Dino Prižmić, Aleksandr Şevçenko'yu üç set sonunda mağlup etti. Kazak sporcu Yulia Putintseva, Donna Vekić karşısında iki set kazanarak eşitliği sağladı. Kararı veren mücadele karışık çiftler maçı oldu. Hırvat Donna Vekić ile Mate Pavić, Kazakistan'dan Zhibek Kulambayeva ile Aleksandr Şevçenko karşısında maç tie breakini on puana üç kazanarak ülkelerinin iki bir galip gelmesini sağladı. Tenis turnuvasında her ülke eşleşmesi bir kadın tekler, bir erkek tekler ve bir karışık çiftler karşılaşmasından oluşuyor.",
+      "photo": [
+        "perth"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.unitedcup.com/en/scores/schedule?day=9",
+        "https://www.unitedcup.com/en/media/news/croatia-kazakhstan-united-cup-2027-friday",
+        "https://www.unitedcup.com/en/media/news/united-cup-2027-history-draw-schedule"
+      ]
+    },
+    {
+      "name": "late-sport-05",
+      "shot": "b",
+      "lowerThird": "UNITED CUP | POLONYA VE İSVİÇRE TEKLERİ",
+      "category": "DÜNYA • TENİS",
+      "subtitle": "1 Ocak • tamamlanan tekler",
+      "rows": [
+        "Chwalińska 7–5, 6–1 Bencic",
+        "Kym 7–6, 1–6, 6–4 Hurkacz"
+      ],
+      "narration": "Perth'teki diğer eşleşmede Polonya ile İsviçre karşılaştı. Tamamlanan kadınlar tekler mücadelesinde Polonyalı Maja Chwalińska, İsviçreli Belinda Bencic'i yedi beş ve altı bir setlerle yendi. Erkekler tekler maçında İsviçreli Jerome Kym, Hubert Hurkacz karşısında üç sette galip geldi. Kym ilk seti tie break ile aldı, ikinci seti kaybetti ve son seti altı dört kazandı. İki tekler sonucunda ülkeler birer galibiyet elde etti. Polonya, geçtiğimiz yıl finalde İsviçre'yi yenerek United Cup şampiyonu olmuştu. Organizasyon on sekiz ülkenin katılımıyla Perth ve Sidney'de düzenleniyor. Yarı finaller dokuz ocakta, final ise on ocakta Sidney'de yapılacak.",
+      "photo": [
+        "maja"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.unitedcup.com/en/scores/schedule?day=9",
+        "https://www.unitedcup.com/en/media/news/united-cup-2027-history-draw-schedule"
+      ]
+    },
+    {
+      "name": "late-sport-06",
+      "shot": "a",
+      "lowerThird": "KIŞ SPORLARI | DÖRT TEPE TAKVİMİ",
+      "category": "DÜNYA • KAYAKLA ATLAMA",
+      "subtitle": "1 Ocak • Garmisch",
+      "rows": [
+        "Oberstdorf • 29 Aralık",
+        "Garmisch • 1 Ocak",
+        "Innsbruck ve Bischofshofen • sıradaki etaplar"
+      ],
+      "narration": "Kış sporlarında yeni yılın geleneksel organizasyonlarından Dört Tepe Turnuvası devam ediyor. Almanya'nın Garmisch Partenkirchen kentindeki kayakla atlama tepesi, yarışmanın yeni yıl günü yapılan ikinci ayağına ev sahipliği yapıyor. Turnuva Almanya'da Oberstdorf ve Garmisch, Avusturya'da Innsbruck ve Bischofshofen etaplarından oluşuyor. Sporcuların her etapta aldıkları puanlar genel klasmanda toplanıyor. Sezonun en önemli kayakla atlama ödüllerinden Altın Kartal, turnuvanın dört etabı sonunda sahibini buluyor. İlk etapta Norveçli Marius Lindvik birinci olmuştu. Yarışların devamında Innsbruck ve Bischofshofen'de elde edilecek dereceler genel klasmanı belirleyecek.",
+      "photo": [
+        "hill"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.fis-ski.com/ski-jumping/news/2026-27/four-hills-tournament-begins-who-will-claim-the-men-s-golden-eagle-",
+        "https://assets.fis-ski.com/DB/v2/download/competition-attachment/656af301-c33c-42ec-ba1d-fe318d9ae1fc.pdf"
+      ]
+    },
+    {
+      "name": "late-sport-07",
+      "shot": "c",
+      "lowerThird": "KIŞ SPORLARI | TOUR DE SKI",
+      "category": "DÜNYA • KAYAKLI KOŞU",
+      "subtitle": "1–10 Ocak • 8 etap",
+      "rows": [
+        "1–3 Ocak Les Rousses, Fransa",
+        "5–6 Ocak Oberstdorf, Almanya",
+        "8–10 Ocak Val di Fiemme, İtalya"
+      ],
+      "narration": "Kayaklı koşuda ise Tour de Ski'nin yirmi birinci edisyonu bugün Fransa'nın Les Rousses bölgesinde başladı. Bu sezon organizasyon on günde üç farklı ülkede sekiz etaptan oluşuyor. Fransa'da ilk gün klasik sprint, yarın yirmi kilometre klasik toplu çıkış, pazar günü ise on beş kilometre serbest takip yarışı programda. Beş ve altı ocakta sporcular Almanya'nın Oberstdorf bölgesine geçecek. Son üç etap sekiz ile on ocak arasında İtalya'nın Val di Fiemme bölgesinde yapılacak. Tour de Ski, geleneksel olarak Alpe Cermis yokuşunda tamamlanacak. Etap yarışları, sprint becerisi ile uzun mesafede dayanıklılığın bir araya geldiği zorlu bir takvim sunuyor.",
+      "photo": [],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.fis-ski.com/cross-country/news/2026-27/-schumacher-relishes-tour-de-ski-challenge-it-s-more-open-this-year-"
+      ]
+    }
+  ],
+  "photos": {
+    "dart2": {
+      "file": "dart2.jpg",
+      "label": "Dart tahtası • temsili",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dart_board.jpg",
+      "credit": "Kurt Kaiser",
+      "note": "Temsili stok fotoğraf • kırpıldı | https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "22867917fc9325424e576920600ddc0c026f7669466e637cf29d05393e2c6908",
+      "originalAssetSha256": "37255594dcf16ea5ee394e9176308aafceec799cb0949fbb7c7815d12330b9e7",
+      "visualKind": "representative"
+    },
+    "maja": {
+      "file": "maja.jpg",
+      "label": "Maja Chwalińska • 21.06.2022",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Maja_Chwali%C5%84ska_Wimbledon_2022_Qual.jpg",
+      "credit": "Peter Menzel",
+      "note": "Arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/2.0",
+      "sha256": "a43a8d6b62b2129f56bf729ca1a68f961d9d6bd5937d49483b1d066861272a26",
+      "originalAssetSha256": "6fb367f9bfed1137d6b578b6fd5b7112984b394f4e1c7ed594eb9762fcb96763",
+      "visualKind": "archive"
+    },
+    "hill": {
+      "file": "hill.jpg",
+      "label": "Garmisch Olimpik Atlama Tepesi • 16.07.2008",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Neue_Gro%C3%9Fe_Olympiaschanze.jpg",
+      "credit": "0n3 70uch",
+      "note": "Arşiv fotoğrafı | https://creativecommons.org/licenses/by/3.0",
+      "sha256": "987a1fbf92b81221494c54de06d9266399d610c3d368107d4df856b0ea4a7621",
+      "originalAssetSha256": "a4866e57b9c7f3747c78d57b5c20756d4f275d1693983d0eba69733932ff19d9",
+      "visualKind": "archive"
+    },
+    "kasma": {
+      "file": "kasma.jpg",
+      "label": "Kasımpaşa Stadyumu • 2015",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kas%C4%B1mpa%C5%9Fa_Stadyumu.jpg",
+      "credit": "Supermæn",
+      "note": "Arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/3.0",
+      "sha256": "4a12f4337e98cc5eee95c6c920f8b297c4c6ee32606ab711bb99cd0ea288f04d",
+      "originalAssetSha256": "c6d528e9077ca43f8b3f500f086a2386a723797dc836735ead502afe857ee382",
+      "visualKind": "archive"
+    },
+    "perth": {
+      "file": "perth.jpg",
+      "label": "Perth RAC Arena • 2018",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:RAC_Arena,_October_2018.jpg",
+      "credit": "Samuel Wiki",
+      "note": "Arşiv fotoğrafı | http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sha256": "988197da6bfbc2ab74a1bd28b7d4edae69c887a78810f1bb91a007db649a5892",
+      "originalAssetSha256": "403f04bf555c1543ad384dd499293a82e3ed54415b8a82a2b5494a7e9c488d81",
+      "visualKind": "archive"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "duration": 293.8,
+  "frames": 8813,
+  "bytes": 16868402,
+  "sha256": "fe22255ea953e6c717703f25258690af4e06ccb22def663f403183dc0550ea40",
+  "lufs": -17.0,
+  "truePeakDBTP": -7.4,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Kas\u0131mpa\u015fa Stadyumu \u2022 2015",
+    "Dart tahtas\u0131 \u2022 temsili",
+    "Perth RAC Arena \u2022 2018",
+    "Maja Chwali\u0144ska \u2022 21.06.2022",
+    "Garmisch Olimpik Atlama Tepesi \u2022 16.07.2008"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}
