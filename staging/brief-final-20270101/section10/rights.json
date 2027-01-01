@@ -1,0 +1,54 @@
+{
+  "date": "2027-01-01",
+  "programme": "Ara Haber",
+  "section": "10",
+  "sourceAsOf": "14.45 TSİ",
+  "sources": [
+    {
+      "title": "KADINLAR DÜNYA KUPASI | BREZİLYA",
+      "urls": [
+        "https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/articles/everything-you-need-to-know",
+        "https://inside.fifa.com/tournament-organisation/media-releases/womens-world-cup-brazil-2027-match-schedule-confirmed"
+      ]
+    },
+    {
+      "title": "KADINLAR DÜNYA KUPASI | AÇILIŞ VE FİNAL",
+      "urls": [
+        "https://inside.fifa.com/tournament-organisation/media-releases/womens-world-cup-brazil-2027-match-schedule-confirmed",
+        "https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/articles/match-schedule-unveiled"
+      ]
+    },
+    {
+      "title": "AVRUPA FUTBOLU | OCAK TAKVİMİ",
+      "urls": [
+        "https://www.uefa.com/uefanationsleague/news/02ac-225ba8d42cdc-cf6fed58f858-1000--2027-european-football-calendar-dates-for-all-uefa-competiti/",
+        "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-dates-draws-format-final-/"
+      ]
+    },
+    {
+      "title": "TÜRKİYE FUTBOLU | TRANSFER DÖNEMİ",
+      "urls": [
+        "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687"
+      ]
+    },
+    {
+      "title": "VOLEYBOL | U16 KIZ MİLLÎ TAKIMI",
+      "urls": [
+        "https://tvf.org.tr/icerik/u16-kiz-milli-takimimiz-avrupa-sampiyonasi-elemeleri-icin-ankarada-kampa-girdi"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "photo17.jpg",
+      "label": "Şükrü Saracoğlu Stadyumu • 27.10.2024",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C5%9E%C3%BCkr%C3%BC_Sara%C3%A7o%C4%9Flu_Stadyumu_27102024.jpg",
+      "credit": "Kayra",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by/4.0",
+      "sha256": "0359882f257714ab5ed559e6913d2c1349ef0228053a922cb3d149110f7e641f",
+      "originalAssetSha256": "ffe2da771eae3dcf5485c48027afcb0a7f737c22ed46b1dbae4558978c382db1"
+    }
+  ],
+  "rights": "Özgün anlatım ve yapay zekâ sunucu; tarihli lisanslı arşiv görselleri, müzik yok."
+}
