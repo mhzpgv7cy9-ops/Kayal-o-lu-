@@ -1,14 +1,30 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T04:19:27Z",
+  "checkedAt": "2027-01-01T05:03:32Z",
   "headlines": [
     {
-      "source": "ESPN NBA canlı maç verisi",
+      "source": "ESPN NBA maç verisi",
       "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
-      "publishedAt": "2027-01-01T04:19:27Z",
-      "category": "NBA • CANLI SKOR",
-      "title": "New York Knicks 88–104 Phoenix Suns",
-      "body": "07:19 TSİ, 4. çeyrek 7:40 kala Phoenix 104, New York 88."
+      "publishedAt": "2027-01-01T05:03:32Z",
+      "category": "NBA • MAÇ SONU",
+      "title": "Phoenix Suns 121–102 New York Knicks",
+      "body": "1 Ocak TSİ sabahı tamamlandı. Devin Booker 37 sayı, 9 asist; Karl-Anthony Towns 24 sayı, 20 ribaund."
+    },
+    {
+      "source": "Türkiye Voleybol Federasyonu (07.50 TSİ güncellemesi)",
+      "url": "https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur",
+      "publishedAt": "2027-01-01T04:50:00Z",
+      "category": "MANİSA • VOLEYBOL FİKSTÜR",
+      "title": "Manisa BBSK yarın Aksaray'da",
+      "body": "2 Ocak 13.00 Kuzeyboru–Manisa Büyükşehir Belediye Spor. 8 Ocak 19.00 Beşiktaş deplasmanı; 16 Ocak 16.00 Muradiye’de Göztepe."
+    },
+    {
+      "source": "Türkiye Voleybol Federasyonu (07.50 TSİ güncellemesi)",
+      "url": "https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur",
+      "publishedAt": "2027-01-01T04:50:00Z",
+      "category": "TÜRKİYE • VOLEYBOL FİKSTÜR",
+      "title": "Sultanlar Ligi 15. hafta 2–3 Ocak",
+      "body": "2 Ocak 14.00 VakıfBank–Göztepe, 19.00 Fenerbahçe–Beşiktaş; 3 Ocak 16.00 Nilüfer–Galatasaray, 19.00 Aras Kargo–Eczacıbaşı."
     },
     {
       "source": "ESPN NBA maç verisi",
@@ -35,12 +51,12 @@
       "body": "31 Aralık NBA karşılaşmasında Brooklyn Nets, Sacramento deplasmanında 129–105 kazandı."
     },
     {
-      "source": "Türkiye Futbol Federasyonu",
-      "url": "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
-      "publishedAt": "2027-01-01T00:00:00+03:00",
-      "category": "TÜRKİYE • FUTBOL",
-      "title": "Ara transfer dönemi açıldı",
-      "body": "2026–27 sezonunun ikinci transfer ve tescil dönemi 1 Ocak itibarıyla başladı. TFF’nin ilan ettiği takvime göre 5 Şubat 2027’de sona erecek."
+      "source": "NBA maç sonucu",
+      "url": "https://www.nba.com/games?date=2026-12-31",
+      "publishedAt": "2027-01-01T00:08:47Z",
+      "category": "NBA • MAÇ SONU",
+      "title": "Denver Nuggets 123–114 Minnesota Timberwolves",
+      "body": "Denver, Minnesota deplasmanında 123–114 galip geldi."
     },
     {
       "source": "NBA maç sonucu",
@@ -68,14 +84,6 @@
     },
     {
       "source": "NBA maç sonucu",
-      "url": "https://www.nba.com/games?date=2026-12-31",
-      "publishedAt": "2027-01-01T00:08:47Z",
-      "category": "NBA • MAÇ SONU",
-      "title": "Denver Nuggets 123–114 Minnesota Timberwolves",
-      "body": "Denver, Minnesota deplasmanında 123–114 galip geldi."
-    },
-    {
-      "source": "NBA maç sonucu",
       "url": "https://www.nba.com/game/sas-vs-cha-0022600477",
       "publishedAt": "2026-12-31T21:05:31Z",
       "category": "NBA • MAÇ SONU",
@@ -83,12 +91,12 @@
       "body": "31 Aralık 2026 karşılaşmasında San Antonio Spurs, Charlotte deplasmanında 115–93 kazandı ve galibiyet serisini 7 maça çıkardı."
     },
     {
-      "source": "ESPN • kesin maç sonucu",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231",
-      "publishedAt": "2026-12-31T21:05:00+03:00",
-      "category": "SUUDİ • MAÇ SONU",
-      "title": "Al Kholood 1-3 Al Hazem (MAÇ SONU)",
-      "body": "Al Hazem, Acolatse (33′), Pululu (60′ penaltı) ve Sayoud (88′) golleriyle kazandı. Al Kholood’un golü Coba da Costa’dan 70′ penaltıyla geldi."
+      "source": "Türkiye Futbol Federasyonu",
+      "url": "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
+      "publishedAt": "2027-01-01T00:00:00+03:00",
+      "category": "TÜRKİYE • FUTBOL",
+      "title": "Ara transfer dönemi açıldı",
+      "body": "2026–27 sezonunun ikinci transfer ve tescil dönemi 1 Ocak itibarıyla başladı. TFF’nin ilan ettiği takvime göre 5 Şubat 2027’de sona erecek."
     },
     {
       "source": "ESPN • kesin maç sonucu",
@@ -97,6 +105,14 @@
       "category": "SUUDİ • MAÇ SONU",
       "title": "Al Ittihad 2-2 Al Taawoun (MAÇ SONU)",
       "body": "Al Ittihad: En-Nesyri 29′, Sharahili 88′. Al Taawoun: Hamdallah 57′, Al Aqel 90+3′. Karşılaşma 2-2 beraberlikle tamamlandı."
+    },
+    {
+      "source": "ESPN • kesin maç sonucu",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231",
+      "publishedAt": "2026-12-31T21:05:00+03:00",
+      "category": "SUUDİ • MAÇ SONU",
+      "title": "Al Kholood 1-3 Al Hazem (MAÇ SONU)",
+      "body": "Al Hazem, Acolatse (33′), Pululu (60′ penaltı) ve Sayoud (88′) golleriyle kazandı. Al Kholood’un golü Coba da Costa’dan 70′ penaltıyla geldi."
     }
   ]
 }
