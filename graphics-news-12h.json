@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T16:06:35Z",
+  "checkedAt": "2027-01-01T16:09:08Z",
   "headlines": [
     {
       "source": "İHA • 1 Ocak 15.18 TSİ",
@@ -11,6 +11,46 @@
       "body": "Ramazan Akadar ve Muhammed Akgün, Akhisar’ın Söğütlü Mahallesi’nde cuma namazı sonrasında defnedildi. Spor camiası ve yakınları cenazede bir araya geldi."
     },
     {
+      "source": "Manisa ASKF • planlanan fikstür kontrolü",
+      "url": "https://manisaaskf.com.tr/fikstur?season=1&league=4&group=28&week=11",
+      "publishedAt": "2027-01-01T07:13:25Z",
+      "category": "MANİSA • AKHİSAR FİKSTÜR",
+      "title": "Kayalıoğluspor'un sıradaki maçı 10 Ocak için planlı",
+      "body": "Karabulutspor–Kayalıoğluspor: 10 Ocak Pazar 13.00 Kovalık. Kesin haftalık bülten bekleniyor."
+    },
+    {
+      "source": "Manisa ASKF • 19. hafta bülteni, fikstür kontrolü",
+      "url": "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2",
+      "publishedAt": "2027-01-01T06:04:09Z",
+      "category": "MANİSA • 1. AMATÖR",
+      "title": "3 Ocak Pazar günü 3 karşılaşma",
+      "body": "13.00 Çatalköprü–Ege Spor, 14.00 Ahmetli Belediyespor–Turgutlu Futbol, 15.30 Turgutlu Avşar–Kasaba."
+    },
+    {
+      "source": "TBF resmî fikstürü • 1 Ocak kontrolü",
+      "url": "https://tbf.org.tr/ligler/kbsl-2026-2027/haber/halkbank-kadinlar-basketbol-super-ligi-nde-14-hafta-karsilasmalari-oynanacak-2026-12-31",
+      "publishedAt": "2027-01-01T14:09:50Z",
+      "category": "MANİSA • BASKETBOL",
+      "title": "Turgutlu Belediyespor yarın Beşiktaş deplasmanında",
+      "body": "Halkbank Kadınlar Basketbol Süper Ligi 14. hafta: 2 Ocak Cumartesi 17.00, Beşiktaş BOA–Turgutlu Belediyespor."
+    },
+    {
+      "source": "TVF resmî puan tablosu • 1 Ocak kontrolü",
+      "url": "https://fikstur.tvf.org.tr/PTW/MjAyNi0yMDI3/Sw%3D%3D/U1VMVEFOTEFS/Vm9kYWZvbmUgU3VsdGFubGFyIExpZ2k%3D",
+      "publishedAt": "2027-01-01T09:15:11Z",
+      "category": "MANİSA • VOLEYBOL",
+      "title": "Manisa 2 Ocak’ta Kuzeyboru deplasmanında",
+      "body": "Sultanlar Ligi tablosunda Manisa BBSK 12 maçta 5 puan, Kuzeyboru 14 maçta 14 puan. Yarın Aksaray’da 13.00."
+    },
+    {
+      "source": "Manisa Voleybol İl Temsilciliği • fikstür kontrolü",
+      "url": "https://manisa.voleyboliltemsilciligi.com/Misafir",
+      "publishedAt": "2027-01-01T08:04:59Z",
+      "category": "MANİSA • VOLEYBOL",
+      "title": "Akhisar Gücü pazar günü evinde",
+      "body": "3 Ocak 18.00 Akhisar Gücü–Al-Ka Altın Kanatlar (Akhisar Spor Salonu). 2 Ocak 12.30 Manisa BBSK–Karşıyaka; 3 Ocak 14.00 Turgutlu Bld.–Arkas Spor."
+    },
+    {
       "category": "İNGİLTERE • CHAMPIONSHIP",
       "title": "Millwall 2–0 Wolverhampton | MAÇ SONU",
       "body": "Yeni yılın ilk Championship mücadelesinde Millwall evinde 2–0 kazandı. Maç sona erdi.",
@@ -19,7 +59,7 @@
       "publishedAt": "2027-01-01T16:06:35Z"
     },
     {
-      "category": "İNGİLTERE • CHAMPIONSHIP CANLI",
+      "category": "İNGİLTERE • CANLI SKOR",
       "title": "Championship | 19.06 TSİ skorları",
       "body": "Middlesbrough 4–0 Preston (47. dk), Swansea 3–1 Charlton (devre), Bristol City 0–1 West Ham (49. dk). Anlık skorlar, maçlar sürüyor.",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20270101",
@@ -27,12 +67,116 @@
       "publishedAt": "2027-01-01T16:06:35Z"
     },
     {
-      "category": "İNGİLTERE • CHAMPIONSHIP CANLI",
+      "category": "İNGİLTERE • CANLI SKOR",
       "title": "Championship | diğer karşılaşmalar",
       "body": "Birmingham 0–1 Portsmouth (devre), Derby 0–1 Blackburn (devre), Wrexham 0–1 Bolton (devre); Southampton 1–0 Cardiff (49. dk). Anlık skorlar.",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20270101",
       "source": "ESPN canlı maç verisi • 19.06 TSİ",
       "publishedAt": "2027-01-01T16:06:35Z"
+    },
+    {
+      "source": "The Guardian maç sonu • 18.42 TSİ",
+      "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+      "publishedAt": "2027-01-01T15:42:48Z",
+      "category": "DÜNYA • DART SONUÇ",
+      "title": "Ross Smith 5–2 Gary Anderson | MAÇ SONU",
+      "body": "Dünya Dart Şampiyonası çeyrek finalini İngiliz Ross Smith 5–2 kazandı. Yarı finalde Ryan Joyce ile karşılaşacak."
+    },
+    {
+      "source": "The Guardian maç sonu • 17.11 TSİ",
+      "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+      "publishedAt": "2027-01-01T14:11:46Z",
+      "category": "DÜNYA • DART SONUÇ",
+      "title": "Ryan Joyce 5–1 Alan Soutar | MAÇ SONU",
+      "body": "Ryan Joyce, Alan Soutar’ı 5–1 yenerek ilk kez Dünya Dart Şampiyonası yarı finaline yükseldi. Yarı finalde Ross Smith ile eşleşti."
+    },
+    {
+      "source": "United Cup resmî programı • 19.06 TSİ",
+      "url": "https://www.unitedcup.com/en/scores/schedule?day=9",
+      "publishedAt": "2027-01-01T15:05:37Z",
+      "category": "TENİS • UNITED CUP",
+      "title": "Polonya 1–1 İsviçre | 19.06 TSİ",
+      "body": "İki tekler maçı tamamlandı. Karışık çiftlerin resmî kesin sonucu henüz açıklanmadı. Chwalińska–Bencic 7–5, 6–1; Kym–Hurkacz 7–6, 1–6, 6–4."
+    },
+    {
+      "source": "FIS resmî sayfa • 19.06 TSİ",
+      "url": "https://www.fis-ski.com/DB/general/event-details.html?eventid=63031&seasoncode=2027&sectorcode=JP",
+      "publishedAt": "2027-01-01T15:05:37Z",
+      "category": "KIŞ SPORLARI • CANLI",
+      "title": "Dört Tepe | Garmisch final turu",
+      "body": "FIS sayfasında final turu başlangıç listesi yayımlandı; kesin yarış sonucu henüz yayımlanmadı."
+    },
+    {
+      "publishedAt": "2027-01-01T14:50:57Z",
+      "source": "FIS resmî sonuçları • 1 Ocak",
+      "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52112",
+      "category": "KIŞ SPORLARI • KAYAK",
+      "title": "Erkekler klasik sprintte Klæbo birinci",
+      "body": "Les Rousses: Johannes Høsflot Klæbo 3:39.48; Erik Valnes +1.83 saniye ile ikinci, Jules Chappaz +2.44 ile üçüncü. Kesin sonuç."
+    },
+    {
+      "publishedAt": "2027-01-01T14:50:57Z",
+      "source": "FIS resmî sonuçları • 1 Ocak",
+      "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52113",
+      "category": "KIŞ SPORLARI • KAYAK",
+      "title": "Kadınlar klasik sprintte Dahlqvist birinci",
+      "body": "Les Rousses: Maja Dahlqvist 4:13.34; Linn Svahn +0.15 saniye ile ikinci, Kristin Austgulen Fosnaes +0.76 ile üçüncü. Kesin sonuç."
+    },
+    {
+      "source": "Habertürk • kulüp açıklaması, 14.10 TSİ",
+      "url": "https://www.haberturk.com/spor/kasimpasa-da-nicky-hayen-donemi-3939414",
+      "publishedAt": "2027-01-01T11:10:00Z",
+      "category": "TÜRKİYE • FUTBOL",
+      "title": "Kasımpaşa, Nicky Hayen ile resmî görüşmelere başladı",
+      "body": "Kulüp, Belçikalı teknik adamla nihai anlaşma için görüşmelerin sürdüğünü açıkladı. Hayen'in bugün İstanbul'a gelmesi planlandı."
+    },
+    {
+      "source": "TFF resmî karar • 1 Ocak uygulama",
+      "url": "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
+      "publishedAt": "2027-01-01T12:04:37Z",
+      "category": "TÜRKİYE • FUTBOL",
+      "title": "Ara transfer ve tescil dönemi bugün başladı",
+      "body": "Profesyonel futbol liglerinde 1 Ocak–5 Şubat 2027 arası ikinci transfer dönemi."
+    },
+    {
+      "source": "Türkiye Futbol Federasyonu • fikstür kontrolü",
+      "url": "https://www.tff.org/default.aspx?ftxtID=52116&pageID=285",
+      "publishedAt": "2027-01-01T06:04:09Z",
+      "category": "TÜRKİYE • SÜPER KUPA",
+      "title": "Süper Kupa yarı finalleri 4 ve 5 Ocak",
+      "body": "4 Ocak 20.30 Galatasaray–Konyaspor Adana’da; 5 Ocak 20.30 Trabzonspor–Fenerbahçe İzmir’de. Final 9 Ocak."
+    },
+    {
+      "source": "Türkiye Basketbol Federasyonu • fikstür kontrolü",
+      "url": "https://www.tbf.org.tr/res/Dosya/Hakem%20G%C3%B6revlendirme%20B%C3%BClteni%202627-18.pdf",
+      "publishedAt": "2027-01-01T06:04:09Z",
+      "category": "TÜRKİYE • BASKETBOL",
+      "title": "Basketbol Süper Ligi'nde 14. hafta bugün başlıyor",
+      "body": "1 Ocak saat 19.00: Biotekno Körfez Basket–Pizzabulls Bordo Bandırma. Yarın 15.30 Fenerbahçe–Galatasaray derbisi."
+    },
+    {
+      "source": "TVF resmî fikstürü • 17.05 TSİ kontrolü",
+      "url": "https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur",
+      "publishedAt": "2027-01-01T14:05:10Z",
+      "category": "TÜRKİYE • VOLEYBOL",
+      "title": "Fenerbahçe–Beşiktaş voleybol derbisi yarın 19.00",
+      "body": "2 Ocak Cumartesi TVF Burhan Felek Vestel Voleybol Salonu. Manisa BBSK aynı gün 13.00’te Kuzeyboru deplasmanında."
+    },
+    {
+      "source": "Saudi Pro League resmî 17. hafta takvimi",
+      "url": "https://images.spl.com.sa/image/private/fl_attachment/prd/azyhwhq5kay9wqq335vy.pdf",
+      "publishedAt": "2027-01-01T12:04:37Z",
+      "category": "SUUDİ LİGİ • FİKSTÜR",
+      "title": "Riyad derbisi: Al Nassr–Al Hilal 19.30 TSİ",
+      "body": "17. hafta, Riyad Al Awwal Park. Lider Al Hilal 43, ikinci Al Nassr 40 puanda."
+    },
+    {
+      "source": "Premier League resmî maç takvimi",
+      "url": "https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/info",
+      "publishedAt": "2027-01-01T12:04:37Z",
+      "category": "İNGİLTERE • FİKSTÜR",
+      "title": "Leeds United–Everton bugün 23.00 TSİ",
+      "body": "19. hafta karşılaşması Elland Road’da. İngiltere yerel saati 20.00."
     },
     {
       "category": "TÜRKİYE • EKONOMİ",
@@ -49,230 +193,6 @@
       "url": "https://www.trthaber.com/haber/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basladi-968751.html",
       "source": "AA/TRT Haber • 11.57 TSİ",
       "publishedAt": "2027-01-01T08:57:00Z"
-    },
-    {
-      "source": "The Guardian maç sonu • 17.11 TSİ",
-      "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
-      "publishedAt": "2027-01-01T14:11:46Z",
-      "category": "DÜNYA • DART SONUÇ",
-      "title": "Ryan Joyce 5–1 Alan Soutar | MAÇ SONU",
-      "body": "Ryan Joyce, Alan Soutar’ı 5–1 yenerek ilk kez Dünya Dart Şampiyonası yarı finaline yükseldi. Yarı finalde Ross Smith ile eşleşti."
-    },
-    {
-      "publishedAt": "2027-01-01T14:50:57Z",
-      "source": "FIS resmî sonuçları • 1 Ocak",
-      "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52112",
-      "category": "KIŞ SPORLARI • TOUR DE SKI",
-      "title": "Erkekler klasik sprintte Klæbo birinci",
-      "body": "Les Rousses: Johannes Høsflot Klæbo 3:39.48; Erik Valnes +1.83 saniye ile ikinci, Jules Chappaz +2.44 ile üçüncü. Kesin sonuç."
-    },
-    {
-      "publishedAt": "2027-01-01T14:50:57Z",
-      "source": "FIS resmî sonuçları • 1 Ocak",
-      "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52113",
-      "category": "KIŞ SPORLARI • TOUR DE SKI",
-      "title": "Kadınlar klasik sprintte Dahlqvist birinci",
-      "body": "Les Rousses: Maja Dahlqvist 4:13.34; Linn Svahn +0.15 saniye ile ikinci, Kristin Austgulen Fosnaes +0.76 ile üçüncü. Kesin sonuç."
-    },
-    {
-      "source": "The Guardian maç sonu • 18.42 TSİ",
-      "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
-      "publishedAt": "2027-01-01T15:42:48Z",
-      "category": "DÜNYA • DART SONUÇ",
-      "title": "Ross Smith 5–2 Gary Anderson | MAÇ SONU",
-      "body": "Dünya Dart Şampiyonası çeyrek finalini İngiliz Ross Smith 5–2 kazandı. Yarı finalde Ryan Joyce ile karşılaşacak."
-    },
-    {
-      "source": "United Cup resmî programı • 19.06 TSİ",
-      "url": "https://www.unitedcup.com/en/scores/schedule?day=9",
-      "publishedAt": "2027-01-01T15:05:37Z",
-      "category": "TENİS • UNITED CUP",
-      "title": "Polonya 1–1 İsviçre | 19.06 TSİ",
-      "body": "İki tekler maçı tamamlandı. Karışık çiftlerin resmî kesin sonucu henüz açıklanmadı. Chwalińska–Bencic 7–5, 6–1; Kym–Hurkacz 7–6, 1–6, 6–4."
-    },
-    {
-      "source": "Habertürk • kulüp açıklaması, 14.10 TSİ",
-      "url": "https://www.haberturk.com/spor/kasimpasa-da-nicky-hayen-donemi-3939414",
-      "publishedAt": "2027-01-01T11:10:00Z",
-      "category": "TÜRKİYE • FUTBOL",
-      "title": "Kasımpaşa, Nicky Hayen ile resmî görüşmelere başladı",
-      "body": "Kulüp, Belçikalı teknik adamla nihai anlaşma için görüşmelerin sürdüğünü açıkladı. Hayen'in bugün İstanbul'a gelmesi planlandı."
-    },
-    {
-      "source": "TBF resmî fikstürü • 1 Ocak kontrolü",
-      "url": "https://tbf.org.tr/ligler/kbsl-2026-2027/haber/halkbank-kadinlar-basketbol-super-ligi-nde-14-hafta-karsilasmalari-oynanacak-2026-12-31",
-      "publishedAt": "2027-01-01T14:09:50Z",
-      "category": "MANİSA • BASKETBOL",
-      "title": "Turgutlu Belediyespor yarın Beşiktaş deplasmanında",
-      "body": "Halkbank Kadınlar Basketbol Süper Ligi 14. hafta: 2 Ocak Cumartesi 17.00, Beşiktaş BOA–Turgutlu Belediyespor."
-    },
-    {
-      "source": "TFF • 1 Ocak tarihli açıklama",
-      "url": "https://www.tff.org/default.aspx?ftxtID=52293&pageID=1269",
-      "publishedAt": "2027-01-01T12:51:35Z",
-      "category": "TÜRKİYE • FUTBOL",
-      "title": "Besnik Hasi’nin annesi vefat etti",
-      "body": "Türkiye Futbol Federasyonu, Amed Sportif Faaliyetler teknik direktörü Besnik Hasi ve ailesine başsağlığı diledi."
-    },
-    {
-      "source": "TFF • 1 Ocak tarihli yayın duyurusu",
-      "url": "https://www.tff.org/default.aspx?ftxtID=52289&pageID=286",
-      "publishedAt": "2027-01-01T12:51:35Z",
-      "category": "TÜRKİYE • FUTBOL KÜLTÜRÜ",
-      "title": "TamSaha dergisinin Ocak sayısı yayında",
-      "body": "266. sayıda EURO 2028 eleme kurası, Süper Lig ilk yarı değerlendirmesi ve futbol tercümanları üzerine dosyalar bulunuyor."
-    },
-    {
-      "source": "TFF resmî karar • 1 Ocak uygulama",
-      "url": "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
-      "publishedAt": "2027-01-01T12:04:37Z",
-      "category": "TÜRKİYE • FUTBOL",
-      "title": "Ara transfer ve tescil dönemi bugün başladı",
-      "body": "Profesyonel futbol liglerinde 1 Ocak–5 Şubat 2027 arası ikinci transfer dönemi."
-    },
-    {
-      "source": "1920 Koşusu resmî organizasyonu",
-      "url": "https://1920kosusu.com/tr/",
-      "publishedAt": "2027-01-01T12:04:37Z",
-      "category": "TÜRKİYE • ATLETİZM",
-      "title": "Ankara 1920 Koşusu kayıtları açıldı",
-      "body": "4 Nisan Pazar 10.00: 10 km yol yarışı; 1 Ocak–2 Nisan kayıt takvimi, 1.920 kişilik kontenjan."
-    },
-    {
-      "source": "Premier League resmî maç takvimi",
-      "url": "https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/info",
-      "publishedAt": "2027-01-01T12:04:37Z",
-      "category": "İNGİLTERE • FİKSTÜR",
-      "title": "Leeds United–Everton bugün 23.00 TSİ",
-      "body": "19. hafta karşılaşması Elland Road’da. İngiltere yerel saati 20.00."
-    },
-    {
-      "source": "Saudi Pro League resmî 17. hafta takvimi",
-      "url": "https://images.spl.com.sa/image/private/fl_attachment/prd/azyhwhq5kay9wqq335vy.pdf",
-      "publishedAt": "2027-01-01T12:04:37Z",
-      "category": "SUUDİ ARABİSTAN • FİKSTÜR",
-      "title": "Riyad derbisi: Al Nassr–Al Hilal 19.30 TSİ",
-      "body": "17. hafta, Riyad Al Awwal Park. Lider Al Hilal 43, ikinci Al Nassr 40 puanda."
-    },
-    {
-      "source": "PDC resmî maç programı • 1 Ocak kontrolü",
-      "url": "https://www.pdc.tv/news/2026/december/30/Humphries-anderson-smith-complete-quarter-final-line-up",
-      "publishedAt": "2027-01-01T11:16:08Z",
-      "category": "DÜNYA • DART FİKSTÜR",
-      "title": "Dart Dünya Şampiyonası çeyrek finalleri bugün",
-      "body": "15.30 TSİ: Soutar–Joyce ve Anderson–Smith; 22.00 TSİ: Humphries–Gilding ve Littler–Cross. Yarı final 2 Ocak, final 3 Ocak."
-    },
-    {
-      "source": "Türkiye Hentbol Federasyonu • 1 Ocak kontrolü",
-      "url": "https://www.thf.org.tr/",
-      "publishedAt": "2027-01-01T11:16:08Z",
-      "category": "TÜRKİYE • HENTBOL",
-      "title": "Erkek millî takımın Dünya Şampiyonası kadrosu açıklandı",
-      "body": "Türkiye ilk kez Dünya Şampiyonası’nda. C Grubu: 14 Ocak İspanya, 16 Ocak Hırvatistan, 18 Ocak Şili."
-    },
-    {
-      "source": "Anadolu Ajansı • 1 Ocak spor haberi",
-      "url": "https://www.aa.com.tr/tr/spor/melissa-vargasin-evi-istanbul-ailesi-fenerbahce/4177759",
-      "publishedAt": "2027-01-01T11:16:08Z",
-      "category": "TÜRKİYE • VOLEYBOL",
-      "title": "Melissa Vargas yeni yılda tüm kupalara odaklanıyor",
-      "body": "Volleyball World 2026 kadın oyuncu listesinde 1. sıradaki Vargas, Fenerbahçe ile her kupayı hedeflediğini anlattı."
-    },
-    {
-      "source": "United Cup resmî 1 Ocak haberi",
-      "url": "https://www.unitedcup.com/en/media/news/united-cup-2027-sydney-media-day-1",
-      "publishedAt": "2027-01-01T11:16:08Z",
-      "category": "DÜNYA • TENİS",
-      "title": "Yunanistan ekibi Sidney’de hazırlıklarını sürdürdü",
-      "body": "Maria Sakkari ve Stefanos Tsitsipas, yeni yılın ilk gününde takım arkadaşlarıyla bir araya geldi. Sidney grup müsabakaları 2 Ocak başlıyor."
-    },
-    {
-      "source": "United Cup resmî maç raporu",
-      "url": "https://www.unitedcup.com/en/media/news/croatia-kazakhstan-united-cup-2027-friday",
-      "publishedAt": "2027-01-01T10:12:37Z",
-      "category": "TENİS • UNITED CUP",
-      "title": "Hırvatistan, Kazakistan’ı 2–1 yendi",
-      "body": "Dino Prižmić 4–6, 6–3, 6–4; Putintseva 7–5, 6–3. Karışık çiftlerde Donna Vekić ve Mate Pavić, Kulambayeva–Şevçenko’yu 6–4, 2–6, 10–3 yendi."
-    },
-    {
-      "source": "ESPN NBA maç verisi • 1 Ocak program kontrolü",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101",
-      "publishedAt": "2027-01-01T09:15:11Z",
-      "category": "NBA • 2 OCAK TSİ FİKSTÜR",
-      "title": "Houston Rockets–Dallas Mavericks 04.30 TSİ",
-      "body": "2 Ocak TSİ 01.00 Washington–San Antonio; 03.30 Detroit–Orlando ve Toronto–Clippers; 04.00 Milwaukee–Philadelphia; 04.30 Houston–Dallas; 05.30 Utah–Boston."
-    },
-    {
-      "source": "TVF resmî puan tablosu • 1 Ocak kontrolü",
-      "url": "https://fikstur.tvf.org.tr/PTW/MjAyNi0yMDI3/Sw%3D%3D/U1VMVEFOTEFS/Vm9kYWZvbmUgU3VsdGFubGFyIExpZ2k%3D",
-      "publishedAt": "2027-01-01T09:15:11Z",
-      "category": "MANİSA • VOLEYBOL",
-      "title": "Manisa 2 Ocak’ta Kuzeyboru deplasmanında",
-      "body": "Sultanlar Ligi tablosunda Manisa BBSK 12 maçta 5 puan, Kuzeyboru 14 maçta 14 puan. Yarın Aksaray’da 13.00."
-    },
-    {
-      "source": "FIS resmî sayfa • 19.06 TSİ",
-      "url": "https://www.fis-ski.com/DB/general/event-details.html?eventid=63031&seasoncode=2027&sectorcode=JP",
-      "publishedAt": "2027-01-01T15:05:37Z",
-      "category": "KIŞ SPORLARI • CANLI",
-      "title": "Dört Tepe | Garmisch final turu",
-      "body": "FIS sayfasında final turu başlangıç listesi yayımlandı; kesin yarış sonucu henüz yayımlanmadı."
-    },
-    {
-      "source": "Manisa Voleybol İl Temsilciliği • fikstür kontrolü",
-      "url": "https://manisa.voleyboliltemsilciligi.com/Misafir",
-      "publishedAt": "2027-01-01T08:04:59Z",
-      "category": "MANİSA • VOLEYBOL FİKSTÜR",
-      "title": "Akhisar Gücü pazar günü evinde",
-      "body": "3 Ocak 18.00 Akhisar Gücü–Al-Ka Altın Kanatlar (Akhisar Spor Salonu). 2 Ocak 12.30 Manisa BBSK–Karşıyaka; 3 Ocak 14.00 Turgutlu Bld.–Arkas Spor."
-    },
-    {
-      "source": "Manisa ASKF • planlanan fikstür kontrolü",
-      "url": "https://manisaaskf.com.tr/fikstur?season=1&league=4&group=28&week=11",
-      "publishedAt": "2027-01-01T07:13:25Z",
-      "category": "MANİSA • AKHİSAR FİKSTÜR",
-      "title": "Kayalıoğluspor'un sıradaki maçı 10 Ocak için planlı",
-      "body": "Karabulutspor–Kayalıoğluspor: 10 Ocak Pazar 13.00 Kovalık. Kesin haftalık bülten bekleniyor."
-    },
-    {
-      "source": "Türkiye Basketbol Federasyonu • fikstür kontrolü",
-      "url": "https://www.tbf.org.tr/res/Dosya/Hakem%20G%C3%B6revlendirme%20B%C3%BClteni%202627-18.pdf",
-      "publishedAt": "2027-01-01T06:04:09Z",
-      "category": "TÜRKİYE • BASKETBOL FİKSTÜR",
-      "title": "Basketbol Süper Ligi'nde 14. hafta bugün başlıyor",
-      "body": "1 Ocak saat 19.00: Biotekno Körfez Basket–Pizzabulls Bordo Bandırma. Yarın 15.30 Fenerbahçe–Galatasaray derbisi."
-    },
-    {
-      "source": "Manisa ASKF • 19. hafta bülteni, fikstür kontrolü",
-      "url": "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2",
-      "publishedAt": "2027-01-01T06:04:09Z",
-      "category": "MANİSA • 1. AMATÖR FİKSTÜR",
-      "title": "3 Ocak Pazar günü 3 karşılaşma",
-      "body": "13.00 Çatalköprü–Ege Spor, 14.00 Ahmetli Belediyespor–Turgutlu Futbol, 15.30 Turgutlu Avşar–Kasaba."
-    },
-    {
-      "source": "Türkiye Futbol Federasyonu • fikstür kontrolü",
-      "url": "https://www.tff.org/default.aspx?ftxtID=52116&pageID=285",
-      "publishedAt": "2027-01-01T06:04:09Z",
-      "category": "TÜRKİYE • SÜPER KUPA FİKSTÜR",
-      "title": "Süper Kupa yarı finalleri 4 ve 5 Ocak",
-      "body": "4 Ocak 20.30 Galatasaray–Konyaspor Adana’da; 5 Ocak 20.30 Trabzonspor–Fenerbahçe İzmir’de. Final 9 Ocak."
-    },
-    {
-      "source": "ESPN NBA maç verisi",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
-      "publishedAt": "2027-01-01T05:03:32Z",
-      "category": "NBA • MAÇ SONU",
-      "title": "Phoenix Suns 121–102 New York Knicks",
-      "body": "1 Ocak TSİ sabahı tamamlandı. Devin Booker 37 sayı, 9 asist; Karl-Anthony Towns 24 sayı, 20 ribaund."
-    },
-    {
-      "source": "TVF resmî fikstürü • 17.05 TSİ kontrolü",
-      "url": "https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur",
-      "publishedAt": "2027-01-01T14:05:10Z",
-      "category": "TÜRKİYE • VOLEYBOL FİKSTÜR",
-      "title": "Fenerbahçe–Beşiktaş voleybol derbisi yarın 19.00",
-      "body": "2 Ocak Cumartesi TVF Burhan Felek Vestel Voleybol Salonu. Manisa BBSK aynı gün 13.00’te Kuzeyboru deplasmanında."
     }
   ]
 }
