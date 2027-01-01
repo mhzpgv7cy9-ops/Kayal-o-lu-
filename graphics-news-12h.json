@@ -1,7 +1,23 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T12:04:37Z",
+  "checkedAt": "2027-01-01T12:51:35Z",
   "headlines": [
+    {
+      "source": "TFF • 1 Ocak tarihli açıklama",
+      "url": "https://www.tff.org/default.aspx?ftxtID=52293&pageID=1269",
+      "publishedAt": "2027-01-01T12:51:35Z",
+      "category": "TÜRKİYE • FUTBOL",
+      "title": "Besnik Hasi’nin annesi vefat etti",
+      "body": "Türkiye Futbol Federasyonu, Amed Sportif Faaliyetler teknik direktörü Besnik Hasi ve ailesine başsağlığı diledi."
+    },
+    {
+      "source": "TFF • 1 Ocak tarihli yayın duyurusu",
+      "url": "https://www.tff.org/default.aspx?ftxtID=52289&pageID=286",
+      "publishedAt": "2027-01-01T12:51:35Z",
+      "category": "TÜRKİYE • FUTBOL KÜLTÜRÜ",
+      "title": "TamSaha dergisinin Ocak sayısı yayında",
+      "body": "266. sayıda EURO 2028 eleme kurası, Süper Lig ilk yarı değerlendirmesi ve futbol tercümanları üzerine dosyalar bulunuyor."
+    },
     {
       "source": "TFF resmî karar • 1 Ocak uygulama",
       "url": "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
@@ -177,14 +193,6 @@
       "category": "NBA • MAÇ SONU",
       "title": "Brooklyn Nets 129–105 Sacramento Kings",
       "body": "31 Aralık NBA karşılaşmasında Brooklyn Nets, Sacramento deplasmanında 129–105 kazandı."
-    },
-    {
-      "source": "NBA maç sonucu",
-      "url": "https://www.nba.com/games?date=2026-12-31",
-      "publishedAt": "2027-01-01T00:08:47Z",
-      "category": "NBA • MAÇ SONU",
-      "title": "Denver Nuggets 123–114 Minnesota Timberwolves",
-      "body": "Denver Minnesota deplasmanından 123–114 galibiyetle döndü. Jamal Murray 32 sayı, 8 asist; Nikola Jokić 10 ribaund."
     }
   ]
 }

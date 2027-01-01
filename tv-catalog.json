@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T12:20:39Z",
+  "updatedAt": "2027-01-01T12:51:35Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -4815,6 +4815,51 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "1 Ocak 2027 Ana Haber özgün metin, lisanslı arşiv görselleri ve olgusal kartlar. Bağımsız SHA, tam decode, ses ve görsel QA geçildi.",
       "publishedAt": "2027-01-01T12:20:39Z"
+    },
+    {
+      "id": "107fdfff843e99a6dd26766d77740bb9ddbbd9d46eb2c85ab40660a7fa3a03ee",
+      "sha256": "107fdfff843e99a6dd26766d77740bb9ddbbd9d46eb2c85ab40660a7fa3a03ee",
+      "title": "19.00 | Münevver Şimşek'le Ana Haber • Basketbol ve transferler",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 263,
+      "bytes": 14500713,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/56377f1c75ab1cab9d6bbb1ba8d3c02a246ecb71/staging/main-more-20270101/section07/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/56377f1c75ab1cab9d6bbb1ba8d3c02a246ecb71/staging/main-more-20270101/section07/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak 2027 Ana Haber. SHA, tam A/V decode, ses ve görsel QA geçti.",
+      "publishedAt": "2027-01-01T12:51:35Z"
+    },
+    {
+      "id": "db6c3d1b91c19b19c9fb4be7da91dd22bf23db009724a643aab49b2fec797e26",
+      "sha256": "db6c3d1b91c19b19c9fb4be7da91dd22bf23db009724a643aab49b2fec797e26",
+      "title": "19.00 | Münevver Şimşek'le Ana Haber • Voleybol, hentbol ve satranç",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 268,
+      "bytes": 14810145,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/eedd2d7a69d7cb066a337919b8565da1f04e0d2a/staging/main-more-20270101/section08/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/eedd2d7a69d7cb066a337919b8565da1f04e0d2a/staging/main-more-20270101/section08/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak 2027 Ana Haber. SHA, tam A/V decode, ses ve görsel QA geçti.",
+      "publishedAt": "2027-01-01T12:51:35Z"
+    },
+    {
+      "id": "38aac67601a635cae12d68a1e0b6bce64229d9abcc74e3e33912e4e58987b0f1",
+      "sha256": "38aac67601a635cae12d68a1e0b6bce64229d9abcc74e3e33912e4e58987b0f1",
+      "title": "19.00 | Münevver Şimşek'le Ana Haber • Bilim, gökyüzü ve kültür ajandası",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 234,
+      "bytes": 12128651,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/70474102a7db98e3535753719648016be134cb2b/staging/main-more-20270101/section09/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/70474102a7db98e3535753719648016be134cb2b/staging/main-more-20270101/section09/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak 2027 Ana Haber. SHA, tam A/V decode, ses ve görsel QA geçti.",
+      "publishedAt": "2027-01-01T12:51:35Z"
     }
   ],
   "retiredIds": [
