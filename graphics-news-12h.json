@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T16:34:21Z",
+  "checkedAt": "2027-01-01T17:04:15Z",
   "headlines": [
     {
       "source": "İHA • 1 Ocak 15.18 TSİ",
@@ -91,12 +91,20 @@
       "publishedAt": "2027-01-01T15:36:00Z"
     },
     {
-      "category": "İNGİLTERE • CHAMPIONSHIP",
-      "title": "Millwall 2–0 Wolverhampton | MAÇ SONU",
-      "body": "Yeni yılın ilk Championship mücadelesinde Millwall evinde 2–0 kazandı. Maç sona erdi.",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20270101",
-      "source": "ESPN maç sonu • 19.06 TSİ kontrolü",
-      "publishedAt": "2027-01-01T16:06:35Z"
+      "source": "The Guardian • 1 Ocak 19.54 TSİ",
+      "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+      "publishedAt": "2027-01-01T16:54:00Z",
+      "category": "İNGİLTERE • FUTBOL",
+      "title": "Middlesbrough 7–1 Preston | MAÇ SONU",
+      "body": "Championship lideri Middlesbrough yılın ilk maçında Preston North End karşısında farklı kazandı. Preston son golünü uzatma dakikalarında buldu."
+    },
+    {
+      "source": "United Cup • 1 Ocak sonuç kontrolü",
+      "url": "https://www.unitedcup.com/en/media/news/poland-switzerland-united-cup-2027-friday",
+      "publishedAt": "2027-01-01T17:04:15Z",
+      "category": "DÜNYA • TENİS",
+      "title": "İsviçre 2–1 Polonya | MAÇ SONU",
+      "body": "Perth’te Jerome Kym erkekler tekler maçı, Belinda Bencic ve Jakub Paul ise belirleyici karışık çiftler maçıyla İsviçre’yi galibiyete taşıdı."
     },
     {
       "source": "The Guardian maç sonu • 18.42 TSİ",
@@ -161,14 +169,6 @@
       "category": "TÜRKİYE • VOLEYBOL",
       "title": "Fenerbahçe–Beşiktaş voleybol derbisi yarın 19.00",
       "body": "2 Ocak Cumartesi TVF Burhan Felek Vestel Voleybol Salonu. Manisa BBSK aynı gün 13.00’te Kuzeyboru deplasmanında."
-    },
-    {
-      "source": "Saudi Pro League resmî 17. hafta takvimi",
-      "url": "https://images.spl.com.sa/image/private/fl_attachment/prd/azyhwhq5kay9wqq335vy.pdf",
-      "publishedAt": "2027-01-01T12:04:37Z",
-      "category": "SUUDİ LİGİ • FİKSTÜR",
-      "title": "Riyad derbisi: Al Nassr–Al Hilal 19.30 TSİ",
-      "body": "17. hafta, Riyad Al Awwal Park. Lider Al Hilal 43, ikinci Al Nassr 40 puanda."
     },
     {
       "source": "Premier League resmî maç takvimi",

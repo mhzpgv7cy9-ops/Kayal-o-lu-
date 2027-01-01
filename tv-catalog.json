@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T16:31:01Z",
+  "updatedAt": "2027-01-01T17:04:15Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5460,6 +5460,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "1 Ocak 2027. Tarımsal krediler, kırsal kalkınma ve gıda etiket düzenlemeleri; 2 gerçek CC0 temsili hareketli video etiketli, SHA, tam A/V decode, ses ve görsel QA.",
       "publishedAt": "2027-01-01T16:31:01Z"
+    },
+    {
+      "id": "af0afc46982ee251a1f6b3b4691e5945228786801f8fb74dbc73fb1ff277d37b",
+      "sha256": "af0afc46982ee251a1f6b3b4691e5945228786801f8fb74dbc73fb1ff277d37b",
+      "title": "22.00 | Gece Bülteni • Satranç, basketbol ve dart",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 131,
+      "bytes": 7449325,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9ce06a5d1c73062cfe0b45a9aee148f4ecd6add9/staging/night-latesports-20270101/section13/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9ce06a5d1c73062cfe0b45a9aee148f4ecd6add9/staging/night-latesports-20270101/section13/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak 2027; genç satranç dünya sıralaması, Antalya takvimi, Barcelona yeni başantrenör ve dart çeyrek finalleri; tarihli ve lisanslı arşiv görselleri; tüm A/V doğrulandı.",
+      "publishedAt": "2027-01-01T17:04:15Z"
     }
   ],
   "retiredIds": [
