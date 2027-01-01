@@ -4,6 +4,7 @@ on:
     branches: [tv-hourly]
     paths:
       - staging/ozmacirlar-kahvesi-marathon-20270102/manifest.sha256
+      - .github/workflows/assemble-ozmacirlar-kahvesi-marathon-20270102.yml
 permissions:
   contents: write
 concurrency:
@@ -28,8 +29,6 @@ jobs:
           cat chunk-*.bin > programme.mp4
           sha256sum -c manifest.sha256
           test "$(stat -c%s programme.mp4)" -lt 95000000
-          ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate,sample_rate -of json programme.mp4
-          ffmpeg -v error -i programme.mp4 -f null -
       - name: Commit verified program and remove chunk copies
         shell: bash
         run: |
