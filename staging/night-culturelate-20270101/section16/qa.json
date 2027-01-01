@@ -1,0 +1,19 @@
+{
+  "duration": 144.2,
+  "frames": 4325,
+  "bytes": 8822745,
+  "sha256": "ec3a8d3f2fc110bce3e167a1a6edbecec9c708d0bac46f8e804d4bced0724daf",
+  "lufs": -16.9,
+  "truePeakDBTP": -7.2,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "\u0130stanbul Sevda \u015eener Sahnesi \u2022 20 Eyl\u00fcl 2024",
+    "Venedik Malibran Tiyatrosu \u2022 7 Mart 2025",
+    "T\u00fcrkiye \u2013 Kamerun \u2022 Konya, 14 A\u011fustos 2022"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "headlines": [
+    {
+      "name": "late16-01",
+      "shot": "a",
+      "category": "MANİSA • KÜLTÜR",
+      "lowerThird": "OCAKTA ŞEHİR TİYATROSU",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "6, 8, 13, 15 Ocak • 19.00",
+        "Genetiği Değiştirilmiş Kadınlar",
+        "Uğur Mumcu Sahnesi"
+      ],
+      "narration": "Manisa Şehir Tiyatrosunun ocak ayı etkinlikleri belli oldu. Yeni yılın ilk gösterisi altı Ocak Çarşamba akşamı saat on dokuzda Uğur Mumcu Sahnesinde seyirciyle buluşacak. Genetiği Değiştirilmiş Kadınlar adlı oyun sekiz, on üç ve on beş Ocak tarihlerinde de aynı saatte sahnelenecek. Tiyatroseverler için ay boyunca birbirinden farklı gösteriler ve konserler bulunuyor. Biletler Biletinial üzerinden temin edilebilecek.",
+      "photo": [
+        "theatre"
+      ],
+      "sources": [
+        "https://www.45haber.com/manisada-ocak-ayi-sanatla-dolu-gececek-iste-etkinlik-takvimi"
+      ],
+      "pauseAfterMs": 480
+    },
+    {
+      "name": "late16-02",
+      "shot": "b",
+      "category": "MANİSA • KÜLTÜR",
+      "lowerThird": "ÇOCUKLAR İÇİN TİYATRO VE FİLM",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "Çizmeli Kedi • 9, 16, 23, 30 Ocak • 14.00",
+        "24 Ocak • 15.00 • çocuk filmi",
+        "Uğur Mumcu Sahnesi"
+      ],
+      "narration": "Aileler için de ocak ayında çeşitli seçenekler var. Dört yaş ve üzerindeki çocuklara yönelik Çizmeli Kedi oyunu dokuz, on altı, yirmi üç ve otuz Ocak Cumartesi günleri saat on dörtte oynanacak. Yirmi dört Ocak Pazar günü saat on beşte ara tatil için özel çocuk filmi gösterimi düzenlenecek. Gösteri tarihleri ve saatlerinin tamamı ekranda yer alıyor.",
+      "photo": [
+        "malibran"
+      ],
+      "sources": [
+        "https://www.45haber.com/manisada-ocak-ayi-sanatla-dolu-gececek-iste-etkinlik-takvimi"
+      ],
+      "pauseAfterMs": 480
+    },
+    {
+      "name": "late16-03",
+      "shot": "c",
+      "category": "MANİSA • KÜLTÜR",
+      "lowerThird": "OCAK KÜLTÜR AJANDASI",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "10 Ocak • 20.00 • Hastalık Hastası",
+        "17 Ocak • 20.00 • Fasıl Konseri",
+        "19 Ocak • 20.30 • Tartuffe"
+      ],
+      "narration": "Ocak ayının ikinci haftasında, on Ocak akşamı saat yirmide Hastalık Hastası sahnede olacak. Ayın on yedisinde aynı saatte fasıl konseri yapılacak. On dokuz Ocak akşamı ise Molyerin Tartüf adlı oyunu saat yirmi otuzda izleyici karşısına çıkacak. Şiddetli Geçimsizlik yirmi ve yirmi iki Ocak günlerinde, Mizojini Küller ve Hatıralar ise yirmi yedi ve yirmi dokuz Ocak günlerinde saat on dokuzda sahnelenecek. Bütün bu etkinlikler Manisa Uğur Mumcu Sahnesinde gerçekleşecek.",
+      "photo": [],
+      "sources": [
+        "https://www.45haber.com/manisada-ocak-ayi-sanatla-dolu-gececek-iste-etkinlik-takvimi"
+      ],
+      "pauseAfterMs": 480
+    },
+    {
+      "name": "late16-04",
+      "shot": "a",
+      "category": "SPOR • VOLEYBOL",
+      "lowerThird": "FİLENİN SULTANLARI | AIPS OYLAMASI",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "2026 yılı takımları oylaması: 9.",
+        "238 puan • 130 ülkeden 757 gazeteci",
+        "İspanya 1. • PSG 2. • Arjantin 3."
+      ],
+      "narration": "Sporda yılın en başarılı takımlarını belirleyen uluslararası spor basını oylamasında Türkiye A Milli Kadın Voleybol Takımı dokuzuncu sıraya yerleşti. Yüz otuz ülkeden yedi yüz elli yedi spor gazetecisinin katıldığı değerlendirmede milli takımımız iki yüz otuz sekiz puan aldı. Listenin ilk sırasında İspanya Erkek Futbol Milli Takımı, ikinci sırada Pari Sen Jermen, üçüncü sırada Arjantin Erkek Milli Takımı yer aldı. Bu sonuç voleybol sıralamasından farklı olarak bütün takım sporlarını kapsayan bir basın oylamasına ait.",
+      "photo": [
+        "team"
+      ],
+      "sources": [
+        "https://www.trthaber.com/haber/gundem/filenin-sultanlari-dunyanin-en-iyi-9-takimi-968806.html"
+      ],
+      "pauseAfterMs": 480
+    },
+    {
+      "name": "late16-05",
+      "shot": "b",
+      "category": "SPOR • VOLEYBOL",
+      "lowerThird": "TÜRKİYE | 2027 DÜNYA KUPASI",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "2026 Avrupa finali: Türkiye 3–2 İtalya",
+        "2027 Dünya Kupası • ABD ve Kanada",
+        "2028 Los Angeles olimpiyat bileti alındı"
+      ],
+      "narration": "Türk kadın voleybolunun önünde şimdi iki önemli uluslararası hedef var. Eylül ayında İstanbulda İtalyayı beş set sonunda mağlup ederek ikinci kez Avrupa şampiyonu olan milli takım, Los Encılıs iki bin yirmi sekiz olimpiyatlarına katılmayı garantilemişti. İki bin yirmi yedi Dünya Kupasına da katılacak otuz iki takım arasında Türkiye bulunuyor. Turnuva Amerika Birleşik Devletleri ve Kanadada düzenlenecek. Milli takımımız, elde ettiği Avrupa derecesinin ardından yeni yılın büyük organizasyonlarına hazırlanacak.",
+      "photo": [],
+      "sources": [
+        "https://tvf.org.tr/icerik/filenin-sultanlari-ikinci-kez-avrupa-sampiyonu",
+        "https://tvf.org.tr/icerik/filenin-sultanlari-los-angeles-2028-olimpiyat-oyunlari-bileti-aldi",
+        "https://www.volleyballworld.com/volleyball/competitions/women-world-cup/news/qualified-teams-confirmed-for-the-2027-fivb-volleyball-women-s-world-cup"
+      ],
+      "pauseAfterMs": 480
+    }
+  ],
+  "photos": {
+    "team": {
+      "file": "team.jpg",
+      "label": "Türkiye – Kamerun • Konya, 14 Ağustos 2022",
+      "credit": "Astro medya Org. Ltd. ŞTİ.",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:5._Islamic_Solidarity_Games_2021_Konya_Women_Volleyball_Team_Turkey_20220814_1.jpg",
+      "note": "Boyutlandırıldı | https://creativecommons.org/licenses/by/2.0/",
+      "visualKind": "archive",
+      "sha256": "5896ce0e4724dbd7e9d7b1b437bfb7e26d655227b93718b9f7fb7b99a13f02e8",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/5._Islamic_Solidarity_Games_2021_Konya_Women_Volleyball_Team_Turkey_20220814_1.jpg",
+      "originalAssetSha256": "25c7d391d1be231b71b4690f572137fcb77355fcbedffac7ec58dbcca45c168e"
+    },
+    "theatre": {
+      "file": "theatre.jpg",
+      "label": "İstanbul Sevda Şener Sahnesi • 20 Eylül 2024",
+      "credit": "Pragdon",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sevda_%C5%9Eener_Sahnesi.jpg",
+      "note": "Boyutlandırıldı | https://creativecommons.org/publicdomain/zero/1.0/",
+      "visualKind": "representative",
+      "sha256": "136464f36e4a8b975353fd2205f329cfcee7088c215b1021b455acb063f9ca8e",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Sevda_%C5%9Eener_Sahnesi.jpg",
+      "originalAssetSha256": "66d9d41b4a0307ba9452930c153b0c8dbcbc6de6dabb2935183b84fe0d1f1f77"
+    },
+    "malibran": {
+      "file": "malibran.jpg",
+      "label": "Venedik Malibran Tiyatrosu • 7 Mart 2025",
+      "credit": "Van Der Meulen Christofle",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Theatre_Malibran_%28Int%C3%A9rieur%29.jpg",
+      "note": "Boyutlandırıldı | https://creativecommons.org/publicdomain/zero/1.0/",
+      "visualKind": "representative",
+      "sha256": "496160e4988d430b1761a1cd381b97d3d6976ed88630ff085d27a64580355a3d",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Theatre_Malibran_%28Int%C3%A9rieur%29.jpg",
+      "originalAssetSha256": "dcf8a40792c7ec992dc18e6d087ea6461a4fd9e585f1dcbdb2fa581c8ed55233"
+    }
+  }
+}
