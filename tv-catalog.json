@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T07:37:57Z",
+  "updatedAt": "2027-01-01T08:04:59Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -3975,6 +3975,66 @@
       "creator": "Kayalıoğluspor TV • MGM verileri",
       "notes": "MGM resmî tahmin ve gözlem verileri 10:24 TSİ. 17 ilçe, 51 doğrulanmış tahmin hücresi, 17 taze gözlem; Şehzadeler/Yunusemre ortak istasyon. 720p30 H264/AAC stereo, -16.6 LUFS, tam decode ve SHA bağımsız doğrulandı. Özgün grafik ve Türkçe ses; müziksiz.",
       "publishedAt": "2027-01-01T07:37:57Z"
+    },
+    {
+      "id": "860a77b6cba6fb7c868cac8606759b5d22a9193de55d0589aa2f44b56db25818",
+      "sha256": "860a77b6cba6fb7c868cac8606759b5d22a9193de55d0589aa2f44b56db25818",
+      "title": "14.00 | Spor Panorama • Premier Lig dosyası 1/2",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 242,
+      "bytes": 6421210,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/bc8f1b1e9daa8016776f78abad6e258b0e8285ee/staging/panorama-20270101/section01/final1.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/bc8f1b1e9daa8016776f78abad6e258b0e8285ee/staging/panorama-20270101/section01/rights.json",
+      "license": "Club-owned narration/graphics; CC BY-SA 4.0 archival images credited",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Özgün Derya Akın ve Kerem Yalçın Türkçe diyalog, gerçek lisanslı arşiv fotoğrafları, müziksiz. 720p30 H264 AAC stereo, bağımsız SHA256 ve tam decode doğrulandı.",
+      "publishedAt": "2027-01-01T08:04:59Z"
+    },
+    {
+      "id": "fb2a68a398fd715831a79e230e5053df65e359575fdfff268bf62cce60ee8e1f",
+      "sha256": "fb2a68a398fd715831a79e230e5053df65e359575fdfff268bf62cce60ee8e1f",
+      "title": "14.00 | Spor Panorama • Premier Lig dosyası 2/2",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 216,
+      "bytes": 5430411,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/bc8f1b1e9daa8016776f78abad6e258b0e8285ee/staging/panorama-20270101/section01/final2.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/bc8f1b1e9daa8016776f78abad6e258b0e8285ee/staging/panorama-20270101/section01/rights.json",
+      "license": "Club-owned narration/graphics; CC BY-SA 4.0 archival images credited",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Özgün Derya Akın ve Kerem Yalçın Türkçe diyalog, gerçek lisanslı arşiv fotoğrafları, müziksiz. 720p30 H264 AAC stereo, bağımsız SHA256 ve tam decode doğrulandı.",
+      "publishedAt": "2027-01-01T08:04:59Z"
+    },
+    {
+      "id": "aa41eaeba524266e56ff5d72828b7579709516e0c9b8dc16d2e85f0a117cf730",
+      "sha256": "aa41eaeba524266e56ff5d72828b7579709516e0c9b8dc16d2e85f0a117cf730",
+      "title": "14.00 | Spor Panorama • Dünya Dart Şampiyonası 1/2",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 248,
+      "bytes": 6402410,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2f6368580ce4a3ae903bd5f4fb4aaa22049f2a68/staging/panorama-darts-20270101/section02/final1.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2f6368580ce4a3ae903bd5f4fb4aaa22049f2a68/staging/panorama-darts-20270101/section02/rights.json",
+      "license": "Club-owned narration/graphics; CC BY-SA 4.0 archival images credited",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Özgün Derya Akın ve Kerem Yalçın Türkçe diyalog, gerçek lisanslı arşiv fotoğrafları, müziksiz. 720p30 H264 AAC stereo, bağımsız SHA256 ve tam decode doğrulandı.",
+      "publishedAt": "2027-01-01T08:04:59Z"
+    },
+    {
+      "id": "0c4c359f02ada5bc03b541f2cf0eac24427cf93cf56ee16ace8d40dc712202dd",
+      "sha256": "0c4c359f02ada5bc03b541f2cf0eac24427cf93cf56ee16ace8d40dc712202dd",
+      "title": "14.00 | Spor Panorama • Dünya Dart Şampiyonası 2/2",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 173,
+      "bytes": 4414096,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2f6368580ce4a3ae903bd5f4fb4aaa22049f2a68/staging/panorama-darts-20270101/section02/final2.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2f6368580ce4a3ae903bd5f4fb4aaa22049f2a68/staging/panorama-darts-20270101/section02/rights.json",
+      "license": "Club-owned narration/graphics; CC BY-SA 4.0 archival images credited",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Özgün Derya Akın ve Kerem Yalçın Türkçe diyalog, gerçek lisanslı arşiv fotoğrafları, müziksiz. 720p30 H264 AAC stereo, bağımsız SHA256 ve tam decode doğrulandı.",
+      "publishedAt": "2027-01-01T08:04:59Z"
     }
   ],
   "retiredIds": [

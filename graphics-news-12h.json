@@ -1,14 +1,22 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T07:13:25Z",
+  "checkedAt": "2027-01-01T08:04:59Z",
   "headlines": [
     {
-      "source": "United Cup resmî sitesi • 10.13 TSİ güncellemesi",
+      "source": "Manisa Voleybol İl Temsilciliği • fikstür kontrolü",
+      "url": "https://manisa.voleyboliltemsilciligi.com/Misafir",
+      "publishedAt": "2027-01-01T08:04:59Z",
+      "category": "MANİSA • VOLEYBOL FİKSTÜR",
+      "title": "Akhisar Gücü pazar günü evinde",
+      "body": "3 Ocak 18.00 Akhisar Gücü–Al-Ka Altın Kanatlar (Akhisar Spor Salonu). 2 Ocak 12.30 Manisa BBSK–Karşıyaka; 3 Ocak 14.00 Turgutlu Bld.–Arkas Spor."
+    },
+    {
+      "source": "United Cup resmî sitesi • 1 Ocak sabah maç sonucu",
       "url": "https://www.unitedcup.com/en/media/news/croatia-kazakhstan-united-cup-2027-friday",
       "publishedAt": "2027-01-01T07:13:25Z",
-      "category": "TENİS • CANLI EŞLEŞME",
-      "title": "Hırvatistan 1–1 Kazakistan",
-      "body": "Yulia Putintseva, Donna Vekić'i 7-5, 6-3 yendi. Prižmić'in tekler galibiyetinin ardından eşleşme 1–1; karışık çiftler sonucu belirleyecek."
+      "category": "TENİS • TEKLER MAÇ SONU",
+      "title": "Putintseva, Vekić karşısında kazandı",
+      "body": "United Cup • 1 Ocak sabah tekler maçı: Yulia Putintseva, Donna Vekić’i 7-5, 6-3 ile mağlup etti. İki takım ilk iki tekler maçından birer galibiyet aldı."
     },
     {
       "source": "Manisa ASKF • planlanan fikstür kontrolü",
