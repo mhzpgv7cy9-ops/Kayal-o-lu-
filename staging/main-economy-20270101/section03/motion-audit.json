@@ -1,0 +1,254 @@
+[
+  {
+    "file": "00-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 29,
+      "blinks": [
+        [
+          1.6,
+          0.17
+        ]
+      ],
+      "audioRms": 0.053885672241449356
+    }
+  },
+  {
+    "file": "00-10.mp4",
+    "frames": 1095,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "00-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 23,
+      "blinks": [
+        [
+          1.6,
+          0.17
+        ]
+      ],
+      "audioRms": 0.05068559944629669
+    }
+  },
+  {
+    "file": "01-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "a",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 25,
+      "blinks": [
+        [
+          1.77,
+          0.195
+        ]
+      ],
+      "audioRms": 0.05024148151278496
+    }
+  },
+  {
+    "file": "01-10.mp4",
+    "frames": 1016,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "01-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "a",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 24,
+      "blinks": [
+        [
+          1.77,
+          0.195
+        ]
+      ],
+      "audioRms": 0.04117892310023308
+    }
+  },
+  {
+    "file": "02-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "b",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 30,
+      "blinks": [
+        [
+          1.9400000000000002,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.05493374541401863
+    }
+  },
+  {
+    "file": "02-10.mp4",
+    "frames": 1033,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "02-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "b",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 17,
+      "blinks": [
+        [
+          1.9400000000000002,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.046139370650053024
+    }
+  },
+  {
+    "file": "03-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 33,
+      "blinks": [
+        [
+          2.1100000000000003,
+          0.17
+        ]
+      ],
+      "audioRms": 0.052899785339832306
+    }
+  },
+  {
+    "file": "03-10.mp4",
+    "frames": 996,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "03-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 15,
+      "blinks": [
+        [
+          2.1100000000000003,
+          0.17
+        ]
+      ],
+      "audioRms": 0.042588669806718826
+    }
+  },
+  {
+    "file": "04-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "a",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 31,
+      "blinks": [
+        [
+          2.2800000000000002,
+          0.195
+        ]
+      ],
+      "audioRms": 0.04906325414776802
+    }
+  },
+  {
+    "file": "04-10.mp4",
+    "frames": 904,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "04-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "a",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 14,
+      "blinks": [
+        [
+          2.2800000000000002,
+          0.195
+        ]
+      ],
+      "audioRms": 0.04420746862888336
+    }
+  },
+  {
+    "file": "05-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "b",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 34,
+      "blinks": [
+        [
+          2.45,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.05193617194890976
+    }
+  },
+  {
+    "file": "05-10.mp4",
+    "frames": 1115,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "05-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "b",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 20,
+      "blinks": [
+        [
+          2.45,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.04397556185722351
+    }
+  }
+]

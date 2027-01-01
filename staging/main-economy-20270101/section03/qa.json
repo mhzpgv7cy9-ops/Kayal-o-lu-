@@ -1,0 +1,15 @@
+{
+  "duration": 247.3,
+  "frames": 7419,
+  "bytes": 11852785,
+  "sha256": "a01e93fff21caeab8ba3ad523a7acbf6ed183d5ecc3f24a60e5eee2e3c262ede",
+  "lufs": -17.0,
+  "truePeakDBTP": -2.6,
+  "fullDecodePassed": true,
+  "imagesUsed": [],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}
