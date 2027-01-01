@@ -39,7 +39,7 @@ jobs:
           unzip -q approval.zip; rm -f night-news/wav/*.wav
           mkdir -p studio/wav studio/cues studio/output
           for file in camera-a-front.png camera-b-side.png camera-c-wide.png render_solo.py; do curl -fsSL --retry 3 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/0c8d24ebece79a1fbb05e6a81c02846ff08f03fe/staging/munevver-proportion-voice-v7/'"$file" -o studio/"$file"; done
-          echo "1842f47a86c24594f861fddb40465b93fdef5daefa5c68b360f356dac3a3ad55  $src/source.zip" | sha256sum -c -
+          echo "65b7ee5caf31e61f5d2e0966f15f929ec34c12c56d38742457ea06c40202fca5  $src/source.zip" | sha256sum -c -
           unzip -q "$src/source.zip" -d editorial
           cp editorial/render_noon.py studio/
           cp editorial/*.jpg studio/
