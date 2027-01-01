@@ -1,7 +1,31 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T08:04:59Z",
+  "checkedAt": "2027-01-01T09:15:11Z",
   "headlines": [
+    {
+      "source": "ESPN NBA maç verisi • 1 Ocak program kontrolü",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101",
+      "publishedAt": "2027-01-01T09:15:11Z",
+      "category": "NBA • 2 OCAK TSİ FİKSTÜR",
+      "title": "Houston Rockets–Dallas Mavericks 04.30 TSİ",
+      "body": "2 Ocak TSİ 01.00 Washington–San Antonio; 03.30 Detroit–Orlando ve Toronto–Clippers; 04.00 Milwaukee–Philadelphia; 04.30 Houston–Dallas; 05.30 Utah–Boston."
+    },
+    {
+      "source": "TVF resmî puan tablosu • 1 Ocak kontrolü",
+      "url": "https://fikstur.tvf.org.tr/PTW/MjAyNi0yMDI3/Sw%3D%3D/U1VMVEFOTEFS/Vm9kYWZvbmUgU3VsdGFubGFyIExpZ2k%3D",
+      "publishedAt": "2027-01-01T09:15:11Z",
+      "category": "MANİSA • VOLEYBOL",
+      "title": "Manisa 2 Ocak’ta Kuzeyboru deplasmanında",
+      "body": "Sultanlar Ligi tablosunda Manisa BBSK 12 maçta 5 puan, Kuzeyboru 14 maçta 14 puan. Yarın Aksaray’da 13.00."
+    },
+    {
+      "source": "FIS resmî yarış programı • 1 Ocak kontrolü",
+      "url": "https://www.fis-ski.com/DB/general/event-details.html?eventid=63031&seasoncode=2027&sectorcode=JP",
+      "publishedAt": "2027-01-01T09:15:11Z",
+      "category": "KIŞ SPORLARI • BUGÜNÜN TAKVİMİ",
+      "title": "Dört Tepe erkekler etabı bugün 18.30 TSİ",
+      "body": "Garmisch-Partenkirchen’de erkekler büyük tepe yarışması 18.30 TSİ. 31 Aralık elemesinin birincisi Domen Prevc, nihai yarış bugün."
+    },
     {
       "source": "Manisa Voleybol İl Temsilciliği • fikstür kontrolü",
       "url": "https://manisa.voleyboliltemsilciligi.com/Misafir",
@@ -70,14 +94,6 @@
       "source": "Türkiye Voleybol Federasyonu (07.50 TSİ güncellemesi)",
       "url": "https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur",
       "publishedAt": "2027-01-01T04:50:00Z",
-      "category": "MANİSA • VOLEYBOL FİKSTÜR",
-      "title": "Manisa BBSK yarın Aksaray'da",
-      "body": "2 Ocak 13.00 Kuzeyboru–Manisa Büyükşehir Belediye Spor. 8 Ocak 19.00 Beşiktaş deplasmanı; 16 Ocak 16.00 Muradiye’de Göztepe."
-    },
-    {
-      "source": "Türkiye Voleybol Federasyonu (07.50 TSİ güncellemesi)",
-      "url": "https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur",
-      "publishedAt": "2027-01-01T04:50:00Z",
       "category": "TÜRKİYE • VOLEYBOL FİKSTÜR",
       "title": "Sultanlar Ligi 15. hafta 2–3 Ocak",
       "body": "2 Ocak 14.00 VakıfBank–Göztepe, 19.00 Fenerbahçe–Beşiktaş; 3 Ocak 16.00 Nilüfer–Galatasaray, 19.00 Aras Kargo–Eczacıbaşı."
@@ -88,7 +104,7 @@
       "publishedAt": "2027-01-01T04:03:15Z",
       "category": "NBA • MAÇ SONU",
       "title": "Oklahoma City Thunder 114–109 Miami Heat",
-      "body": "Oklahoma City, Miami karşısında 114–109 galip geldi."
+      "body": "Oklahoma City 114–109 Miami. Shai Gilgeous-Alexander 40 sayı, 7 asist; Giannis Antetokounmpo 27 sayı, 13 ribaund, 8 asist."
     },
     {
       "source": "ESPN NBA maç verisi",
@@ -112,7 +128,7 @@
       "publishedAt": "2027-01-01T00:08:47Z",
       "category": "NBA • MAÇ SONU",
       "title": "Denver Nuggets 123–114 Minnesota Timberwolves",
-      "body": "Denver, Minnesota deplasmanında 123–114 galip geldi."
+      "body": "Denver Minnesota deplasmanından 123–114 galibiyetle döndü. Jamal Murray 32 sayı, 8 asist; Nikola Jokić 10 ribaund."
     },
     {
       "source": "NBA maç sonucu",
@@ -136,23 +152,7 @@
       "publishedAt": "2026-12-31T23:03:57Z",
       "category": "NBA • MAÇ SONU",
       "title": "Cleveland Cavaliers 135–123 LA Clippers",
-      "body": "Cleveland, Los Angeles Clippers karşısında 135–123 galip geldi."
-    },
-    {
-      "source": "NBA maç sonucu",
-      "url": "https://www.nba.com/game/sas-vs-cha-0022600477",
-      "publishedAt": "2026-12-31T21:05:31Z",
-      "category": "NBA • MAÇ SONU",
-      "title": "San Antonio Spurs 115-93 Charlotte Hornets",
-      "body": "31 Aralık 2026 karşılaşmasında San Antonio Spurs, Charlotte deplasmanında 115–93 kazandı ve galibiyet serisini 7 maça çıkardı."
-    },
-    {
-      "source": "Türkiye Futbol Federasyonu",
-      "url": "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
-      "publishedAt": "2027-01-01T00:00:00+03:00",
-      "category": "TÜRKİYE • FUTBOL",
-      "title": "Ara transfer dönemi açıldı",
-      "body": "2026–27 sezonunun ikinci transfer ve tescil dönemi 1 Ocak itibarıyla başladı. TFF’nin ilan ettiği takvime göre 5 Şubat 2027’de sona erecek."
+      "body": "Cleveland Clippers’ı 135–123 yendi. Donovan Mitchell 42 sayı, 9 asist; Evan Mobley 10 ribaund."
     }
   ]
 }
