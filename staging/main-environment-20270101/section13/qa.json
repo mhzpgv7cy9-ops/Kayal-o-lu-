@@ -1,0 +1,24 @@
+{
+  "duration": 244.1,
+  "frames": 7323,
+  "bytes": 15122097,
+  "sha256": "f45b0cbc781de952f82d7b9c26b52045db7bc97114034f88d277a8196c661c37",
+  "lufs": -17.0,
+  "truePeakDBTP": -7.1,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Sapanca G\u00f6l\u00fc \u2022 2020",
+    "Sapanca G\u00f6l\u00fc, havadan \u2022 2012",
+    "Sapanca G\u00f6l\u00fc, havadan \u2022 2012",
+    "Sapanca G\u00f6l\u00fc \u2022 2020",
+    "Kandilli, tarih\u00ee sismograf \u2022 2018",
+    "Kandilli, tarih\u00ee sismograf \u2022 2018",
+    "T\u00fcrkiye otoyolu \u2022 ar\u015fiv",
+    "1915 \u00c7anakkale K\u00f6pr\u00fcs\u00fc \u2022 25.10.2024"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}

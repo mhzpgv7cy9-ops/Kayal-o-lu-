@@ -1,0 +1,72 @@
+{
+  "date": "2027-01-01",
+  "title": "19.00 Münevver Şimşek'le Ana Haber • Çevre ve ulaşım",
+  "photos": {
+    "sapanca": {
+      "file": "sapanca.jpg",
+      "label": "Sapanca Gölü • 2020",
+      "credit": "Antoloji",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sapanca_Lake_(2020).jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Sapanca_Lake_%282020%29.jpg/960px-Sapanca_Lake_%282020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "48649ddfefdcf1cc54ad04cac496380d34cb2b74141c3c067f409d3855230cdc",
+      "originalAssetSha256": "7fe6cd6d448277eb72c5eced387e8609a1d93ac3bb50b55d2bc76781e0677373"
+    },
+    "sapanca2": {
+      "file": "sapanca2.jpg",
+      "label": "Sapanca Gölü, havadan • 2012",
+      "credit": "Erturac",
+      "license": "CC BY-SA 3.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sapanca_Lake.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Sapanca_Lake.jpg/960px-Sapanca_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "0654d4e853d247a87ca6cd6a887a898c73d95358d8a0ba4befac735d1efc06e7",
+      "originalAssetSha256": "1a647999366cbdbcd1ef470232570f920e646729ff5bd9ed466cc236fb3f3eee"
+    },
+    "seismo": {
+      "file": "seismo.jpg",
+      "label": "Kandilli, tarihî sismograf • 2018",
+      "credit": "Ilyacadiz",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Historischer_Seismograph.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Historischer_Seismograph.jpg/960px-Historischer_Seismograph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "75d56ce2e1fab97803faa19e08189c30c542e50b0ccfa45f746680f01f1d6c9a",
+      "originalAssetSha256": "bad706948e0ecda5b1895540cb7303347d5ce5e04e11c2d24305e3669c4321eb"
+    },
+    "bridge": {
+      "file": "bridge.jpg",
+      "label": "1915 Çanakkale Köprüsü • 25.10.2024",
+      "credit": "InterEdit88",
+      "license": "CC0 1.0",
+      "note": "Arşiv görüntüsü • http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:1915_Canakkale_Bridge_20241025.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/1915_Canakkale_Bridge_20241025.jpg/960px-1915_Canakkale_Bridge_20241025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "bc284b77dd28d7f107acf5754bead8d0ba889e902d73514d2c15ea9de1f06e72",
+      "originalAssetSha256": "41e37e5867120cbbfb065753560d5131d765d9fbc41825784e9d9b42dbe99b4b"
+    },
+    "road": {
+      "file": "road.jpg",
+      "label": "Türkiye otoyolu • arşiv",
+      "credit": "Okusid",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Turkey_highway.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Turkey_highway.jpg/960px-Turkey_highway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "5f1a8a49ac385533aa674d38c7868a2f2cd060b0896447500ce26c66e13d17c5",
+      "originalAssetSha256": "fb9721e38d620795fe028cffa6702e37587e57a6fc2debd2ea143eb6dcef11e3"
+    }
+  },
+  "facts": [
+    "https://mobile.aa.com.tr/tr/gundem/sapanca-golunden-cark-deresine-su-tahliyesi-basladi/4177924",
+    "https://sakarya.bel.tr/Haber/33-ayin-ardindan-sapanca-gol-seviyesi-yeniden-32-seviyesinde/27557",
+    "https://www.aa.com.tr/tr/gundem/turkiye-ve-yakin-cevresinde-2026da-buyuklukleri-0-5-ile-5-9-arasinda-degisen-38-bin-156-deprem-kaydedildi/4177946",
+    "https://www.trthaber.com/haber/turkiye/turkiye-ve-yakin-cevresinde-2026da-38-bin-156-deprem-oldu-968781.html",
+    "https://www.afad.gov.tr/deprem-nedir",
+    "https://deprem.afad.gov.tr/last-earthquakes.html",
+    "https://www.aa.com.tr/tr/ekonomi/gecen-yil-21-tunel-ve-161-kopru-tamamlandi/4177972",
+    "https://www.trthaber.com/haber/ekonomi/2026da-21-tunel-ve-161-kopru-tamamlandi-968780.html"
+  ],
+  "rights": "All real archival photographs used with verified Commons permissions, captions and credits; original text and narration, no music"
+}
