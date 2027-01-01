@@ -1,0 +1,24 @@
+{
+  "duration": 202.2,
+  "frames": 6065,
+  "bytes": 14397469,
+  "sha256": "74a6f9d034df144095ca9c04af813c1f04057d514093c29f842468b7f127b234",
+  "lufs": -16.9,
+  "truePeakDBTP": -4.8,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Avrupa Birli\u011fi Konseyi, Br\u00fcksel \u2022 2024",
+    "Avrupa Komisyonu, Br\u00fcksel \u2022 2018",
+    "Avrupa Komisyonu, Br\u00fcksel \u2022 2018",
+    "Avrupa Birli\u011fi Konseyi, Br\u00fcksel \u2022 2024",
+    "Norve\u00e7 Melk\u00f8ya LNG terminali \u2022 2015",
+    "Avrupa Komisyonu, Br\u00fcksel \u2022 2018",
+    "General Motors tesisi, Oshawa, Kanada \u2022 ar\u015fiv",
+    "General Motors tesisi, Oshawa, Kanada \u2022 ar\u015fiv"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}

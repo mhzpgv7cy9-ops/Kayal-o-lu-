@@ -1,0 +1,158 @@
+{
+  "headlines": [
+    {
+      "name": "night02-01",
+      "shot": "c",
+      "lowerThird": "AVRUPA BİRLİĞİ | LİTVANYA BAŞKANLIĞI DEVRALDI",
+      "category": "DÜNYA • EKONOMİ VE SİYASET",
+      "subtitle": "1 Ocak–30 Haziran 2027",
+      "rows": [
+        "6 aylık dönem",
+        "27 üye ülkenin bakanları",
+        "Sıradaki dönem: Yunanistan"
+      ],
+      "narration": "Dünya gündemimize Avrupa Birliğiyle başlıyoruz. Birliğin Konsey dönem başkanlığı bugün İrlanda'dan Litvanya'ya geçti. Litvanya, otuz hazirana kadar bu görevi yürütecek. Ülke, Avrupa Birliğine katıldığı tarihten bu yana ikinci kez dönem başkanlığını üstleniyor. Bu görev, Avrupa Birliğinin bütün yönetiminin bir ülkeye devredilmesi anlamına gelmiyor. Yirmi yedi üye ülkenin bakanlarının katıldığı konsey çalışmalarına başkanlık etmek, görüşmelerin düzenini sağlamak ve farklı ülkeler arasında ortak zemin oluşturmak gibi görevler içeriyor. Litvanya'dan sonra yılın ikinci yarısında başkanlığı Yunanistan devralacak.",
+      "photo": [
+        "eu",
+        "ec"
+      ],
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://lithuanian-presidency.consilium.europa.eu/en/presidency/presidency-of-the-council-of-the-eu/",
+        "https://lithuanian-presidency.consilium.europa.eu/en/programme/trio-programme/"
+      ]
+    },
+    {
+      "name": "night02-02",
+      "shot": "b",
+      "lowerThird": "LİTVANYA | YENİ DÖNEMİN GÜNDEMİ",
+      "category": "DÜNYA • EKONOMİ VE SİYASET",
+      "subtitle": "AB'nin 6 aylık programı",
+      "rows": [
+        "Genişleme ve ortak değerler",
+        "2028–2034 mali çerçeve görüşmeleri",
+        "17 gayriresmî bakanlar toplantısı"
+      ],
+      "narration": "Litvanya'nın dönem programında ekonomi, güvenlik, demokrasi, sosyal politikalar ve Birliğin genişlemesi yer alıyor. Genişleme dosyasında aday ülkelerle yürütülen süreçler, ekonomik gündemde ise iki bin yirmi sekiz ile iki bin otuz dört yılları arasını kapsaması öngörülen yeni mali çerçeve görüşmeleri öne çıkıyor. Altı aylık programın takviminde on yedi gayriresmi bakanlar toplantısı, mayıs ayında liderler buluşması ve üç yüzden fazla diğer toplantı bulunuyor. Bu görüşmelerin her biri farklı bir politika alanına ilişkin. Vilnius'un dönemi kültür sanat etkinliklerini de kapsıyor. Brüksel ve farklı Avrupa başkentlerinde programlar planlanıyor.",
+      "photo": [
+        "ec",
+        "eu"
+      ],
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://lithuanian-presidency.consilium.europa.eu/en/presidency/presidency-of-the-council-of-the-eu/",
+        "https://lithuanian-presidency.consilium.europa.eu/en/programme/programme-of-the-lithuanian-presidency/",
+        "https://lithuanian-presidency.consilium.europa.eu/en/news/lithuania-s-goal-a-strong-and-united-european-union/"
+      ]
+    },
+    {
+      "name": "night02-03",
+      "shot": "a",
+      "lowerThird": "AVRUPA | RUS LNG’SİNE YENİ AŞAMA",
+      "category": "DÜNYA • EKONOMİ VE SİYASET",
+      "subtitle": "1 Ocak uygulama tarihi",
+      "rows": [
+        "Uzun süreli LNG sözleşmeleri",
+        "17 Haziran 2025 öncesi mevcut sözleşmeler",
+        "1 Ocak 2027 itibarıyla aşamalı yasak"
+      ],
+      "narration": "Avrupa enerji piyasasında bugün yeni bir tarih. Birliğin Rusya kaynaklı sıvılaştırılmış doğal gaz ithalatına ilişkin yaptırımlarında, on yedi haziran iki bin yirmi beşten önce yapılmış ve belirli koşulları taşıyan uzun süreli sözleşmelere verilen geçiş süresi sona erdi. Daha kısa vadeli sözleşmelerin önemli bir bölümü için kısıtlamalar geçtiğimiz nisan ayında başlamıştı. Bu düzenleme kapsamındaki bazı istisnalar ile boru hattından gelen gaz için belirlenen ayrı takvimler bulunuyor. Dolayısıyla sıvılaştırılmış doğal gaz ve boru hattı taşımacılığı birbirinden farklı aşamalarda değerlendiriliyor. Enerji arzının çeşitlendirilmesi Avrupa'nın gündeminde önemini sürdürüyor.",
+      "photo": [
+        "lng",
+        "ec"
+      ],
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://finance.ec.europa.eu/document/download/866a5445-c9b5-4aa7-91db-5465fa250826_en?filename=faqs-sanctions-russia-lng-import-ban_en.pdf",
+        "https://energy.ec.europa.eu/topics/carbon-management-and-fossil-fuels/liquefied-natural-gas_en"
+      ]
+    },
+    {
+      "name": "night02-04",
+      "shot": "c",
+      "lowerThird": "ABD–KANADA | OTOMOTİV VERGİSİ KARARI",
+      "category": "DÜNYA • EKONOMİ VE SİYASET",
+      "subtitle": "31 Aralık tarihli karar",
+      "rows": [
+        "Kanada binek araçları: %25 → %35",
+        "Ana otomotiv parçaları: %35",
+        "Uygulama: resmî bildirimden sonraki 1 hafta içinde"
+      ],
+      "narration": "Kuzey Amerika'da otomotiv ticareti yeni yılın gündemlerinden biri. Amerika Birleşik Devletleri Başkanı Donald Trump, Kanada'dan gelen binek otomobiller için gümrük vergisinin yüzde yirmi beşten yüzde otuz beşe çıkarılmasına yönelik kararı dün imzaladı. Belirli ana otomotiv parçaları da yüzde otuz beş oranında vergilendirilecek. Kuzey Amerika ticaret anlaşması uyarınca tercihli koşulları sağlayan ürünlerde, vergi Amerika Birleşik Devletleri dışındaki içeriğin değerine uygulanacak. Beyaz Saray, yeni oranların Ticaret Bakanlığının resmi bildiriminden itibaren bir hafta içinde geçerli olacağını açıkladı. Bu nedenle açıklama tarihi ile uygulama tarihini ayırmak gerekiyor.",
+      "photo": [
+        "gm"
+      ],
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+      ]
+    },
+    {
+      "name": "night02-05",
+      "shot": "b",
+      "lowerThird": "KANADA | CARNEY’DEN TEPKİ",
+      "category": "DÜNYA • EKONOMİ VE SİYASET",
+      "subtitle": "Ticaret anlaşmasına vurgu",
+      "rows": [
+        "Kanada Başbakanı Mark Carney",
+        "Kuzey Amerika otomotiv tedarik zinciri",
+        "125.000 Kanada, 800.000 Meksika, 1 milyon ABD çalışanı"
+      ],
+      "narration": "Kanada Başbakanı Mark Carney ise yeni tarife kararına tepki gösterdi. Başbakan, dün yaptığı yazılı açıklamada bu adımın Kuzey Amerika ticaret anlaşmasındaki yükümlülüklerle çeliştiğini savundu. Kanada, Amerika Birleşik Devletleri ve Meksika arasında otomotiv üretim zincirinin birbirine bağlı olduğunu vurguladı. Kanadalı başbakanın verdiği istihdam rakamlarına göre, sektörde Kanada'da yüz yirmi beş bin, Meksika'da sekiz yüz bin ve Amerika Birleşik Devletlerinde bir milyon kişi doğrudan çalışıyor. Kanada hükümeti müzakereleri sürdürme yaklaşımını koruyacağını ifade etti. Yeni yılın ilk haftalarında bu ticaret kararının uygulamasına ilişkin resmi duyurular izlenecek.",
+      "photo": [
+        "gm"
+      ],
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://www.pm.gc.ca/en/news/statements/2026/12/31/statement-prime-minister-carney-proposed-us-auto-tariffs",
+        "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+      ]
+    }
+  ],
+  "photos": {
+    "eu": {
+      "file": "eu.jpg",
+      "label": "Avrupa Birliği Konseyi, Brüksel • 2024",
+      "credit": "FrDr",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Europa_building_European_Union_Brussels_01.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Europa_building_European_Union_Brussels_01.jpg/960px-Europa_building_European_Union_Brussels_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "ad2eff0ac3e4e3e51546a5ec3177038c5c317ab6874992647f147d92fb1a2ce3",
+      "originalAssetSha256": "b74ca6c68741a4a94442a6dd9316f4f3b73008d1c93861f510ed7960f907a3df"
+    },
+    "lng": {
+      "file": "lng.jpg",
+      "label": "Norveç Melkøya LNG terminali • 2015",
+      "credit": "JoachimKohler-HB",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:LNG_Tanker_%22Gaslog_Saratoga%22,_Melk%C3%B8ya,_Norway.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/LNG_Tanker_%22Gaslog_Saratoga%22%2C_Melk%C3%B8ya%2C_Norway.jpg/960px-LNG_Tanker_%22Gaslog_Saratoga%22%2C_Melk%C3%B8ya%2C_Norway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "194dcc86b2854621012f84b198aea1651b2c8670fd2a9475f62f5dfe591c8f29",
+      "originalAssetSha256": "754294d09e73cfdb138f4f7af9ca06cec3244ed13a963d7ee8252095e16360cb"
+    },
+    "gm": {
+      "file": "gm.jpg",
+      "label": "General Motors tesisi, Oshawa, Kanada • arşiv",
+      "credit": "P199",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:GM_Oshawa.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/GM_Oshawa.jpg/960px-GM_Oshawa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "3cfebe13f7352f3a715138ede81b01c929b040e0ee43e3cedfd9b5fbf198b906",
+      "originalAssetSha256": "59feaceb9586ea130c5fac566f38c3d89486b2ebdbccff73fe57a60f9ec926d9"
+    },
+    "ec": {
+      "file": "ec.jpg",
+      "label": "Avrupa Komisyonu, Brüksel • 2018",
+      "credit": "acediscovery",
+      "license": "CC BY 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Berlaymont_EU_Building-Brussels.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Berlaymont_EU_Building-Brussels.jpg/960px-Berlaymont_EU_Building-Brussels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "4d81713aeaf2c9b649c1d086a0e1d3ba089c7c349755b236a259906dad8fa5fb",
+      "originalAssetSha256": "63e20a703ac723baba70f2a6b9a540bf7f470ea089706d6fe19016e6286cfc46"
+    }
+  }
+}
