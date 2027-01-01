@@ -1,0 +1,691 @@
+[
+  {
+    "file": "00-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 30,
+      "blinks": [
+        [
+          1.6,
+          0.17
+        ]
+      ],
+      "audioRms": 0.04909351095557213
+    }
+  },
+  {
+    "file": "00-10.mp4",
+    "frames": 379,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "00-11.mp4",
+    "frames": 380,
+    "audit": {
+      "visual": "photo",
+      "photo": "Akhisar Stadyumu \u2022 18.11.2018"
+    }
+  },
+  {
+    "file": "00-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 16,
+      "blinks": [
+        [
+          1.6,
+          0.17
+        ]
+      ],
+      "audioRms": 0.042997077107429504
+    }
+  },
+  {
+    "file": "01-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "a",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 36,
+      "blinks": [
+        [
+          1.77,
+          0.195
+        ]
+      ],
+      "audioRms": 0.053683847188949585
+    }
+  },
+  {
+    "file": "01-10.mp4",
+    "frames": 688,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "01-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "a",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 19,
+      "blinks": [
+        [
+          1.77,
+          0.195
+        ]
+      ],
+      "audioRms": 0.04484974592924118
+    }
+  },
+  {
+    "file": "02-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "b",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 32,
+      "blinks": [
+        [
+          1.9400000000000002,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.05021250620484352
+    }
+  },
+  {
+    "file": "02-10.mp4",
+    "frames": 479,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "02-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "b",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 18,
+      "blinks": [
+        [
+          1.9400000000000002,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.04532557353377342
+    }
+  },
+  {
+    "file": "03-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 37,
+      "blinks": [
+        [
+          2.1100000000000003,
+          0.17
+        ]
+      ],
+      "audioRms": 0.05791209265589714
+    }
+  },
+  {
+    "file": "03-10.mp4",
+    "frames": 724,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "03-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 18,
+      "blinks": [
+        [
+          2.1100000000000003,
+          0.17
+        ]
+      ],
+      "audioRms": 0.045450564473867416
+    }
+  },
+  {
+    "file": "04-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "a",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 32,
+      "blinks": [
+        [
+          2.2800000000000002,
+          0.195
+        ]
+      ],
+      "audioRms": 0.05119188129901886
+    }
+  },
+  {
+    "file": "04-10.mp4",
+    "frames": 498,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "04-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "a",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 13,
+      "blinks": [
+        [
+          2.2800000000000002,
+          0.195
+        ]
+      ],
+      "audioRms": 0.0463554747402668
+    }
+  },
+  {
+    "file": "05-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "b",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 38,
+      "blinks": [
+        [
+          2.45,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.05487094074487686
+    }
+  },
+  {
+    "file": "05-10.mp4",
+    "frames": 884,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "05-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "b",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 18,
+      "blinks": [
+        [
+          2.45,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.04315890371799469
+    }
+  },
+  {
+    "file": "06-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 34,
+      "blinks": [
+        [
+          2.62,
+          0.17
+        ]
+      ],
+      "audioRms": 0.049635108560323715
+    }
+  },
+  {
+    "file": "06-10.mp4",
+    "frames": 479,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "06-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 17,
+      "blinks": [
+        [
+          2.62,
+          0.17
+        ]
+      ],
+      "audioRms": 0.0491948239505291
+    }
+  },
+  {
+    "file": "07-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "a",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 36,
+      "blinks": [
+        [
+          2.79,
+          0.195
+        ]
+      ],
+      "audioRms": 0.05530327185988426
+    }
+  },
+  {
+    "file": "07-10.mp4",
+    "frames": 818,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "07-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "a",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 19,
+      "blinks": [
+        [
+          2.79,
+          0.195
+        ]
+      ],
+      "audioRms": 0.044698864221572876
+    }
+  },
+  {
+    "file": "08-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "b",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 31,
+      "blinks": [
+        [
+          2.96,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.04933154582977295
+    }
+  },
+  {
+    "file": "08-10.mp4",
+    "frames": 497,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "08-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "b",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 18,
+      "blinks": [],
+      "audioRms": 0.047967053949832916
+    }
+  },
+  {
+    "file": "09-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 36,
+      "blinks": [
+        [
+          3.13,
+          0.17
+        ]
+      ],
+      "audioRms": 0.053397856652736664
+    }
+  },
+  {
+    "file": "09-10.mp4",
+    "frames": 676,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "09-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 18,
+      "blinks": [],
+      "audioRms": 0.04709429666399956
+    }
+  },
+  {
+    "file": "10-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "a",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 35,
+      "blinks": [
+        [
+          3.3000000000000003,
+          0.195
+        ]
+      ],
+      "audioRms": 0.04831604287028313
+    }
+  },
+  {
+    "file": "10-10.mp4",
+    "frames": 498,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "10-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "a",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 15,
+      "blinks": [],
+      "audioRms": 0.04566890746355057
+    }
+  },
+  {
+    "file": "11-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "b",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 34,
+      "blinks": [
+        [
+          3.47,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.05079774186015129
+    }
+  },
+  {
+    "file": "11-10.mp4",
+    "frames": 682,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "11-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "b",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 17,
+      "blinks": [],
+      "audioRms": 0.04266631230711937
+    }
+  },
+  {
+    "file": "12-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 33,
+      "blinks": [
+        [
+          3.64,
+          0.17
+        ]
+      ],
+      "audioRms": 0.04952006787061691
+    }
+  },
+  {
+    "file": "12-10.mp4",
+    "frames": 469,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "12-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 19,
+      "blinks": [],
+      "audioRms": 0.048027586191892624
+    }
+  },
+  {
+    "file": "13-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "a",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 34,
+      "blinks": [],
+      "audioRms": 0.05276545509696007
+    }
+  },
+  {
+    "file": "13-10.mp4",
+    "frames": 866,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "13-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "a",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 19,
+      "blinks": [],
+      "audioRms": 0.04367034509778023
+    }
+  },
+  {
+    "file": "14-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "b",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 33,
+      "blinks": [],
+      "audioRms": 0.05032089352607727
+    }
+  },
+  {
+    "file": "14-10.mp4",
+    "frames": 474,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "14-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "b",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 14,
+      "blinks": [],
+      "audioRms": 0.045116886496543884
+    }
+  },
+  {
+    "file": "15-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 38,
+      "blinks": [],
+      "audioRms": 0.050350382924079895
+    }
+  },
+  {
+    "file": "15-10.mp4",
+    "frames": 876,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "15-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 19,
+      "blinks": [],
+      "audioRms": 0.04539238661527634
+    }
+  },
+  {
+    "file": "16-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "a",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 35,
+      "blinks": [],
+      "audioRms": 0.04824237897992134
+    }
+  },
+  {
+    "file": "16-10.mp4",
+    "frames": 479,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "16-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "a",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 17,
+      "blinks": [],
+      "audioRms": 0.05018484964966774
+    }
+  },
+  {
+    "file": "17-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "b",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 32,
+      "blinks": [],
+      "audioRms": 0.05313294008374214
+    }
+  },
+  {
+    "file": "17-10.mp4",
+    "frames": 669,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "17-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "b",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 14,
+      "blinks": [],
+      "audioRms": 0.04451213777065277
+    }
+  }
+]

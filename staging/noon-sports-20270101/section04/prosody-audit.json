@@ -1,0 +1,92 @@
+[
+  {
+    "name": "01-tab",
+    "frames": 969,
+    "seconds": 32.3
+  },
+  {
+    "name": "01-fix",
+    "frames": 898,
+    "seconds": 29.933333333333334
+  },
+  {
+    "name": "02-tab",
+    "frames": 689,
+    "seconds": 22.966666666666665
+  },
+  {
+    "name": "02-fix",
+    "frames": 934,
+    "seconds": 31.133333333333333
+  },
+  {
+    "name": "03-tab",
+    "frames": 708,
+    "seconds": 23.6
+  },
+  {
+    "name": "03-fix",
+    "frames": 1094,
+    "seconds": 36.46666666666667
+  },
+  {
+    "name": "04-tab",
+    "frames": 689,
+    "seconds": 22.966666666666665
+  },
+  {
+    "name": "04-fix",
+    "frames": 1028,
+    "seconds": 34.266666666666666
+  },
+  {
+    "name": "05-tab",
+    "frames": 707,
+    "seconds": 23.566666666666666
+  },
+  {
+    "name": "05-fix",
+    "frames": 886,
+    "seconds": 29.533333333333335
+  },
+  {
+    "name": "06-tab",
+    "frames": 708,
+    "seconds": 23.6
+  },
+  {
+    "name": "06-fix",
+    "frames": 892,
+    "seconds": 29.733333333333334
+  },
+  {
+    "name": "07-tab",
+    "frames": 679,
+    "seconds": 22.633333333333333
+  },
+  {
+    "name": "07-fix",
+    "frames": 1076,
+    "seconds": 35.86666666666667
+  },
+  {
+    "name": "08-tab",
+    "frames": 684,
+    "seconds": 22.8
+  },
+  {
+    "name": "08-fix",
+    "frames": 1086,
+    "seconds": 36.2
+  },
+  {
+    "name": "09-tab",
+    "frames": 689,
+    "seconds": 22.966666666666665
+  },
+  {
+    "name": "09-fix",
+    "frames": 879,
+    "seconds": 29.3
+  }
+]

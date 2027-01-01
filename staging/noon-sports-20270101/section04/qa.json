@@ -1,0 +1,17 @@
+{
+  "duration": 509.833333,
+  "frames": 15295,
+  "bytes": 25245734,
+  "sha256": "6eebe2075b8334334e4cd55e1ca5fa9f378028838a8ff1b4b1cfa7bcc3daf69e",
+  "lufs": -19.2,
+  "truePeakDBTP": -2.1,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Akhisar Stadyumu \u2022 18.11.2018"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}

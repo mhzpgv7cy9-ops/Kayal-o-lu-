@@ -1,0 +1,129 @@
+{
+  "date": "2027-01-01",
+  "programme": "Öğle Haberleri – spor",
+  "sources": [
+    {
+      "title": "BIRINCI AMATÖR | AKHISAR",
+      "urls": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "title": "BIRINCI AMATÖR | AKHISAR FİKSTÜRÜ",
+      "urls": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "title": "BIRINCI AMATÖR | ALAŞEHIR",
+      "urls": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "title": "BIRINCI AMATÖR | ALAŞEHIR FİKSTÜRÜ",
+      "urls": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "title": "BIRINCI AMATÖR | MERKEZ A",
+      "urls": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "title": "BIRINCI AMATÖR | MERKEZ A FİKSTÜRÜ",
+      "urls": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "title": "BIRINCI AMATÖR | MERKEZ B",
+      "urls": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "title": "BIRINCI AMATÖR | MERKEZ B FİKSTÜRÜ",
+      "urls": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "title": "BIRINCI AMATÖR | SALIHLI",
+      "urls": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "title": "BIRINCI AMATÖR | SALIHLI FİKSTÜRÜ",
+      "urls": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "title": "BIRINCI AMATÖR | TURGUTLU",
+      "urls": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "title": "BIRINCI AMATÖR | TURGUTLU FİKSTÜRÜ",
+      "urls": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "title": "SÜPER AMATÖR | A GRUBU",
+      "urls": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "title": "SÜPER AMATÖR | A GRUBU FİKSTÜRÜ",
+      "urls": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "title": "SÜPER AMATÖR | B GRUBU",
+      "urls": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "title": "SÜPER AMATÖR | B GRUBU FİKSTÜRÜ",
+      "urls": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "title": "SÜPER AMATÖR | C GRUBU",
+      "urls": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "title": "SÜPER AMATÖR | C GRUBU FİKSTÜRÜ",
+      "urls": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    }
+  ],
+  "visuals": {
+    "15": {
+      "file": "photo15.jpg",
+      "label": "Akhisar Stadyumu • 18.11.2018",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Spor_Toto_Akhisar_Stadyumu_20181118_(1).jpg",
+      "credit": "Sakhalinio",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "dbd6d27b011ed20565354daf2febd9ab93c5a85e755e5539eb20f2cd0ea53eb1",
+      "originalAssetSha256": "85ea74b0d52c1646a7abed31a7a85049b119a4174490a59e6c0d9c699d0f3cde"
+    }
+  },
+  "voice": "Münevver Şimşek V7 / original synthetic narration",
+  "music": "none",
+  "fixture_context": "Manisa and TFF prior officially checked tables; exact snapshot dates printed on screen, only dated fixtures and final results."
+}

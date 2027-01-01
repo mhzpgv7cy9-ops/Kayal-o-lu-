@@ -1,0 +1,355 @@
+{
+  "headlines": [
+    {
+      "name": "01-tab",
+      "shot": "c",
+      "lowerThird": "BIRINCI AMATÖR | AKHISAR",
+      "category": "MANİSA • FUTBOL",
+      "subtitle": "Son yayımlanan tablo: 27 Aralık",
+      "rows": [
+        "1. Akhisar 1922  •  22 puan / 8 maç",
+        "2. Karakurt Gençlik  •  19 puan / 9 maç",
+        "3. Kayalıoğluspor  •  18 puan / 8 maç",
+        "Tablo tarihi: 27 Aralık 2026"
+      ],
+      "photo": [
+        "15"
+      ],
+      "narration": "Manisa Birinci Amatör Lig Akhisar grubuna bakalım. Son ilan edilen yirmi yedi Aralık tarihli tabloda Akhisar bin dokuz yüz yirmi iki, sekiz maçta yirmi iki puanla ilk sırada. Karakurt Gençlik on dokuz puanla ikinci, Kayalıoğluspor ise on sekiz puanla üçüncü sırada bulunuyor. Kayalıoğluspor ile lider arasındaki fark dört puan, iki takımın da oynadığı maç sayısı sekiz. İkinci sıradaki Karakurt Gençlik ise dokuz maç oynamış görünüyor. Bu nedenle kalan maç takvimi sıralama açısından önem taşıyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "name": "01-fix",
+      "shot": "a",
+      "lowerThird": "BIRINCI AMATÖR | AKHISAR FİKSTÜRÜ",
+      "category": "MANİSA • FUTBOL",
+      "subtitle": "11. hafta",
+      "rows": [
+        "10 Ocak 13:00  •  Karabulut – Kayalıoğluspor",
+        "10 Ocak 14:00  •  Karakurt Gençlik – Gölmarmara",
+        "10 Ocak 15:00  •  Akhisar 1922 – Turgutalp Gençlik"
+      ],
+      "photo": [],
+      "narration": "Akhisar grubunda planlanan on birinci hafta karşılaşmaları şöyle. on Ocak günü saat on üç Karabulut, Kayalıoğluspor ile karşılaşacak. on Ocak günü saat on dört Karakurt Gençlik, Gölmarmara ile karşılaşacak. on Ocak günü saat on beş Akhisar bin dokuz yüz yirmi iki, Turgutalp Gençlik ile karşılaşacak. Tarihler ve saatler son ilan edilen fikstürdeki bilgilerdir. Resmî maç programı değişebildiği için karşılaşma öncesi güncel duyuruları takip etmek gerekiyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "name": "02-tab",
+      "shot": "b",
+      "lowerThird": "BIRINCI AMATÖR | ALAŞEHIR",
+      "category": "MANİSA • FUTBOL",
+      "subtitle": "Son yayımlanan tablo: 05 Aralık",
+      "rows": [
+        "1. Killik Gençlerbirliğibelediye  •  13 puan / 5 maç",
+        "2. Uluderbent  •  10 puan / 5 maç",
+        "3. Salihli Yıldırım  •  9 puan / 5 maç",
+        "Tablo tarihi: 05 Aralık 2026"
+      ],
+      "photo": [],
+      "narration": "Manisa Birinci Amatör Lig Alaşehir grubuna bakalım. Son ilan edilen beş Aralık tarihli tabloda Killik Gençlerbirliği Belediye, beş maçta on üç puanla ilk sırada. Uluderbent on puanla ikinci, Salihli Yıldırım ise dokuz puanla üçüncü sırada bulunuyor. Bu grubun elimizdeki son puan tablosu beş Aralık tarihli. Ekrandaki sıra bu tablonun durumunu gösteriyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "name": "02-fix",
+      "shot": "c",
+      "lowerThird": "BIRINCI AMATÖR | ALAŞEHIR FİKSTÜRÜ",
+      "category": "MANİSA • FUTBOL",
+      "subtitle": "7. hafta",
+      "rows": [
+        "09 Ocak 14:00  •  Tırazlar – Demirci Belediye",
+        "09 Ocak 14:00  •  Killik Gençlerbirliğibelediye – Salihli Yıldırım",
+        "09 Ocak 14:00  •  Uluderbent – Akhisar 1885"
+      ],
+      "photo": [],
+      "narration": "Alaşehir grubunda planlanan yedinci hafta karşılaşmaları şöyle. dokuz Ocak günü saat on dört Tırazlar, Demirci Belediye ile karşılaşacak. dokuz Ocak günü saat on dört Killik Gençlerbirliği Belediye, Salihli Yıldırım ile karşılaşacak. dokuz Ocak günü saat on dört Uluderbent, Akhisar bin sekiz yüz seksen beş ile karşılaşacak. Tarihler ve saatler son ilan edilen fikstürdeki bilgilerdir. Resmî maç programı değişebildiği için karşılaşma öncesi güncel duyuruları takip etmek gerekiyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "name": "03-tab",
+      "shot": "a",
+      "lowerThird": "BIRINCI AMATÖR | MERKEZ A",
+      "category": "MANİSA • FUTBOL",
+      "subtitle": "Son yayımlanan tablo: 27 Aralık",
+      "rows": [
+        "1. Bi Eksper Hacırahmanlı  •  25 puan / 10 maç",
+        "2. Laleli Spor  •  21 puan / 10 maç",
+        "3. Mütevelli Spor  •  19 puan / 10 maç",
+        "Tablo tarihi: 27 Aralık 2026"
+      ],
+      "photo": [],
+      "narration": "Manisa Birinci Amatör Lig Merkez A grubuna bakalım. Son ilan edilen yirmi yedi Aralık tarihli tabloda Bi Eksper Hacırahmanlı, on maçta yirmi beş puanla ilk sırada. Laleli Spor yirmi bir puanla ikinci, Mütevelli Spor ise on dokuz puanla üçüncü sırada bulunuyor. Puan farklarının yanında oynanan karşılaşma sayıları da sıralamanın değerlendirilmesinde önem taşıyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "name": "03-fix",
+      "shot": "b",
+      "lowerThird": "BIRINCI AMATÖR | MERKEZ A FİKSTÜRÜ",
+      "category": "MANİSA • FUTBOL",
+      "subtitle": "11. hafta",
+      "rows": [
+        "09 Ocak 13:00  •  Donatım Spor – Anadolu 45",
+        "09 Ocak 14:00  •  Mütevelli Spor – Laleli Spor",
+        "09 Ocak 14:00  •  45 Manisa Barbaros Spor – Karaağaçlı Teknik",
+        "09 Ocak 15:00  •  Selimşahlar – Bi Eksper Hacırahmanlı"
+      ],
+      "photo": [],
+      "narration": "Merkez A grubunda planlanan on birinci hafta karşılaşmaları şöyle. dokuz Ocak günü saat on üç Donatım Spor, Anadolu kırk beş ile karşılaşacak. dokuz Ocak günü saat on dört Mütevelli Spor, Laleli Spor ile karşılaşacak. dokuz Ocak günü saat on dört kırk beş Manisa Barbaros Spor, Karaağaçlı Teknik ile karşılaşacak. dokuz Ocak günü saat on beş Selimşahlar, Bi Eksper Hacırahmanlı ile karşılaşacak. Tarihler ve saatler son ilan edilen fikstürdeki bilgilerdir. Resmî maç programı değişebildiği için karşılaşma öncesi güncel duyuruları takip etmek gerekiyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "name": "04-tab",
+      "shot": "c",
+      "lowerThird": "BIRINCI AMATÖR | MERKEZ B",
+      "category": "MANİSA • FUTBOL",
+      "subtitle": "Son yayımlanan tablo: 26 Aralık",
+      "rows": [
+        "1. Yunusemre Belediye  •  30 puan / 10 maç",
+        "2. Tirkeş Spor  •  23 puan / 10 maç",
+        "3. Gümülceli Spor  •  19 puan / 10 maç",
+        "Tablo tarihi: 26 Aralık 2026"
+      ],
+      "photo": [],
+      "narration": "Manisa Birinci Amatör Lig Merkez B grubuna bakalım. Son ilan edilen yirmi altı Aralık tarihli tabloda Yunusemre Belediye, on maçta otuz puanla ilk sırada. Tirkeş Spor yirmi üç puanla ikinci, Gümülceli Spor ise on dokuz puanla üçüncü sırada bulunuyor. Puan farklarının yanında oynanan karşılaşma sayıları da sıralamanın değerlendirilmesinde önem taşıyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "name": "04-fix",
+      "shot": "a",
+      "lowerThird": "BIRINCI AMATÖR | MERKEZ B FİKSTÜRÜ",
+      "category": "MANİSA • FUTBOL",
+      "subtitle": "11. hafta",
+      "rows": [
+        "10 Ocak 14:00  •  Hamzabeyli Spor – Kayapınar Çevik",
+        "10 Ocak 14:00  •  Gümülceli Spor – D M Yıldırım",
+        "10 Ocak 14:00  •  Karaağaçlı Pomak – M.Çarşı",
+        "10 Ocak 14:00  •  Yunusemre Belediye – Tirkeş Spor"
+      ],
+      "photo": [],
+      "narration": "Merkez B grubunda planlanan on birinci hafta karşılaşmaları şöyle. on Ocak günü saat on dört Hamzabeyli Spor, Kayapınar Çevik ile karşılaşacak. on Ocak günü saat on dört Gümülceli Spor, D M Yıldırım ile karşılaşacak. on Ocak günü saat on dört Karaağaçlı Pomak, M Çarşı ile karşılaşacak. on Ocak günü saat on dört Yunusemre Belediye, Tirkeş Spor ile karşılaşacak. Tarihler ve saatler son ilan edilen fikstürdeki bilgilerdir. Resmî maç programı değişebildiği için karşılaşma öncesi güncel duyuruları takip etmek gerekiyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "name": "05-tab",
+      "shot": "b",
+      "lowerThird": "BIRINCI AMATÖR | SALIHLI",
+      "category": "MANİSA • FUTBOL",
+      "subtitle": "Son yayımlanan tablo: 26 Aralık",
+      "rows": [
+        "1. Kocaçeşme Spor  •  27 puan / 9 maç",
+        "2. 45 Salihli Spor  •  24 puan / 9 maç",
+        "3. Taytan Spor  •  15 puan / 8 maç",
+        "Tablo tarihi: 26 Aralık 2026"
+      ],
+      "photo": [],
+      "narration": "Manisa Birinci Amatör Lig Salihli grubuna bakalım. Son ilan edilen yirmi altı Aralık tarihli tabloda Kocaçeşme Spor, dokuz maçta yirmi yedi puanla ilk sırada. kırk beş Salihli Spor yirmi dört puanla ikinci, Taytan Spor ise on beş puanla üçüncü sırada bulunuyor. Puan farklarının yanında oynanan karşılaşma sayıları da sıralamanın değerlendirilmesinde önem taşıyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "name": "05-fix",
+      "shot": "c",
+      "lowerThird": "BIRINCI AMATÖR | SALIHLI FİKSTÜRÜ",
+      "category": "MANİSA • FUTBOL",
+      "subtitle": "11. hafta",
+      "rows": [
+        "10 Ocak 12:00  •  Salihli Ülkü – Taytan Spor",
+        "10 Ocak 14:00  •  S Gençlerbirliği – 45 Salihli Spor",
+        "10 Ocak 16:00  •  Poyrazdamları – Salihli Beylikli"
+      ],
+      "photo": [],
+      "narration": "Salihli grubunda planlanan on birinci hafta karşılaşmaları şöyle. on Ocak günü saat on iki Salihli Ülkü, Taytan Spor ile karşılaşacak. on Ocak günü saat on dört S Gençlerbirliği, kırk beş Salihli Spor ile karşılaşacak. on Ocak günü saat on altı Poyrazdamları, Salihli Beylikli ile karşılaşacak. Tarihler ve saatler son ilan edilen fikstürdeki bilgilerdir. Resmî maç programı değişebildiği için karşılaşma öncesi güncel duyuruları takip etmek gerekiyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "name": "06-tab",
+      "shot": "a",
+      "lowerThird": "BIRINCI AMATÖR | TURGUTLU",
+      "category": "MANİSA • FUTBOL",
+      "subtitle": "Son yayımlanan tablo: 23 Aralık",
+      "rows": [
+        "1. Ege Spor  •  27 puan / 9 maç",
+        "2. Turgutlu Futbol Spor Kulübü  •  24 puan / 9 maç",
+        "3. Ahmetli Belediye  •  19 puan / 9 maç",
+        "Tablo tarihi: 23 Aralık 2026"
+      ],
+      "photo": [],
+      "narration": "Manisa Birinci Amatör Lig Turgutlu grubuna bakalım. Son ilan edilen yirmi üç Aralık tarihli tabloda Ege Spor, dokuz maçta yirmi yedi puanla ilk sırada. Turgutlu Futbol Spor Kulübü yirmi dört puanla ikinci, Ahmetli Belediye ise on dokuz puanla üçüncü sırada bulunuyor. Puan farklarının yanında oynanan karşılaşma sayıları da sıralamanın değerlendirilmesinde önem taşıyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "name": "06-fix",
+      "shot": "b",
+      "lowerThird": "BIRINCI AMATÖR | TURGUTLU FİKSTÜRÜ",
+      "category": "MANİSA • FUTBOL",
+      "subtitle": "10. hafta",
+      "rows": [
+        "03 Ocak 13:00  •  Çatalköprü – Ege Spor",
+        "03 Ocak 14:00  •  Ahmetli Belediye – Turgutlu Futbol Spor Kulübü",
+        "03 Ocak 15:30  •  Turgutlu Avşar – Kasaba Spor"
+      ],
+      "photo": [],
+      "narration": "Turgutlu grubunda planlanan onuncu hafta karşılaşmaları şöyle. üç Ocak günü saat on üç Çatalköprü, Ege Spor ile karşılaşacak. üç Ocak günü saat on dört Ahmetli Belediye, Turgutlu Futbol Spor Kulübü ile karşılaşacak. üç Ocak günü saat on beş otuz Turgutlu Avşar, Kasaba Spor ile karşılaşacak. Tarihler ve saatler son ilan edilen fikstürdeki bilgilerdir. Resmî maç programı değişebildiği için karşılaşma öncesi güncel duyuruları takip etmek gerekiyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "name": "07-tab",
+      "shot": "c",
+      "lowerThird": "SÜPER AMATÖR | A GRUBU",
+      "category": "MANİSA • FUTBOL",
+      "subtitle": "Son yayımlanan tablo: 26 Aralık",
+      "rows": [
+        "1. Çağlak Idman Yurdu  •  16 puan / 6 maç",
+        "2. Saruhanlı Belediye  •  12 puan / 5 maç",
+        "3. Paşaköy  •  12 puan / 6 maç",
+        "Tablo tarihi: 26 Aralık 2026"
+      ],
+      "photo": [],
+      "narration": "Manisa Süper Amatör Lig A Grubu grubuna bakalım. Son ilan edilen yirmi altı Aralık tarihli tabloda Çağlak Idman Yurdu, altı maçta on altı puanla ilk sırada. Saruhanlı Belediye on iki puanla ikinci, Paşaköy ise on iki puanla üçüncü sırada bulunuyor. Puan farklarının yanında oynanan karşılaşma sayıları da sıralamanın değerlendirilmesinde önem taşıyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "name": "07-fix",
+      "shot": "a",
+      "lowerThird": "SÜPER AMATÖR | A GRUBU FİKSTÜRÜ",
+      "category": "MANİSA • FUTBOL",
+      "subtitle": "9. hafta",
+      "rows": [
+        "30 Ocak 14:00  •  Soma 301 Karaelmas – Çağlak Idman Yurdu",
+        "30 Ocak 14:00  •  S.Seyrantepe – Çınaroba Spor",
+        "30 Ocak 14:00  •  Saruhanlı Belediye – Paşaköy",
+        "30 Ocak 14:00  •  Bakır Gençlerbirliği – Acar Idman Yurdu"
+      ],
+      "photo": [],
+      "narration": "A Grubu grubunda planlanan dokuzuncu hafta karşılaşmaları şöyle. otuz Ocak günü saat on dört Soma üç yüz bir Karaelmas, Çağlak Idman Yurdu ile karşılaşacak. otuz Ocak günü saat on dört S Seyrantepe, Çınaroba Spor ile karşılaşacak. otuz Ocak günü saat on dört Saruhanlı Belediye, Paşaköy ile karşılaşacak. otuz Ocak günü saat on dört Bakır Gençlerbirliği, Acar Idman Yurdu ile karşılaşacak. Tarihler ve saatler son ilan edilen fikstürdeki bilgilerdir. Resmî maç programı değişebildiği için karşılaşma öncesi güncel duyuruları takip etmek gerekiyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "name": "08-tab",
+      "shot": "b",
+      "lowerThird": "SÜPER AMATÖR | B GRUBU",
+      "category": "MANİSA • FUTBOL",
+      "subtitle": "Son yayımlanan tablo: 27 Aralık",
+      "rows": [
+        "1. Salihli Belediye  •  13 puan / 5 maç",
+        "2. Köprübaşı Belediye  •  12 puan / 5 maç",
+        "3. Alaşehir Belediye  •  10 puan / 5 maç",
+        "Tablo tarihi: 27 Aralık 2026"
+      ],
+      "photo": [],
+      "narration": "Manisa Süper Amatör Lig B Grubu grubuna bakalım. Son ilan edilen yirmi yedi Aralık tarihli tabloda Salihli Belediye, beş maçta on üç puanla ilk sırada. Köprübaşı Belediye on iki puanla ikinci, Alaşehir Belediye ise on puanla üçüncü sırada bulunuyor. Puan farklarının yanında oynanan karşılaşma sayıları da sıralamanın değerlendirilmesinde önem taşıyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "name": "08-fix",
+      "shot": "c",
+      "lowerThird": "SÜPER AMATÖR | B GRUBU FİKSTÜRÜ",
+      "category": "MANİSA • FUTBOL",
+      "subtitle": "6. hafta",
+      "rows": [
+        "10 Ocak 14:00  •  Selendi Belediye – Köseali Spor",
+        "10 Ocak 14:00  •  1984 Salihli Spor – Sarıgöl Gençlerbirliği",
+        "10 Ocak 14:00  •  Salihli Belediye – Alaşehir Belediye",
+        "10 Ocak 14:00  •  Kula Spor – Köprübaşı Belediye"
+      ],
+      "photo": [],
+      "narration": "B Grubu grubunda planlanan altıncı hafta karşılaşmaları şöyle. on Ocak günü saat on dört Selendi Belediye, Köseali Spor ile karşılaşacak. on Ocak günü saat on dört bin dokuz yüz seksen dört Salihli Spor, Sarıgöl Gençlerbirliği ile karşılaşacak. on Ocak günü saat on dört Salihli Belediye, Alaşehir Belediye ile karşılaşacak. on Ocak günü saat on dört Kula Spor, Köprübaşı Belediye ile karşılaşacak. Tarihler ve saatler son ilan edilen fikstürdeki bilgilerdir. Resmî maç programı değişebildiği için karşılaşma öncesi güncel duyuruları takip etmek gerekiyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "name": "09-tab",
+      "shot": "a",
+      "lowerThird": "SÜPER AMATÖR | C GRUBU",
+      "category": "MANİSA • FUTBOL",
+      "subtitle": "Son yayımlanan tablo: 27 Aralık",
+      "rows": [
+        "1. Yıldız Spor 45  •  12 puan / 5 maç",
+        "2. M.Başakşehir  •  9 puan / 5 maç",
+        "3. 7 Eylül Turgutlu  •  7 puan / 4 maç",
+        "Tablo tarihi: 27 Aralık 2026"
+      ],
+      "photo": [],
+      "narration": "Manisa Süper Amatör Lig C Grubu grubuna bakalım. Son ilan edilen yirmi yedi Aralık tarihli tabloda Yıldız Spor kırk beş, beş maçta on iki puanla ilk sırada. M Başakşehir dokuz puanla ikinci, yedi Eylül Turgutlu ise yedi puanla üçüncü sırada bulunuyor. Puan farklarının yanında oynanan karşılaşma sayıları da sıralamanın değerlendirilmesinde önem taşıyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "name": "09-fix",
+      "shot": "b",
+      "lowerThird": "SÜPER AMATÖR | C GRUBU FİKSTÜRÜ",
+      "category": "MANİSA • FUTBOL",
+      "subtitle": "6. hafta",
+      "rows": [
+        "10 Ocak 14:00  •  Selvilitepe – Yıldız Spor 45",
+        "10 Ocak 14:00  •  Horozköy Spor – Çıkrıkçı Spor",
+        "10 Ocak 14:00  •  7 Eylül Turgutlu – Aral Istasyon"
+      ],
+      "photo": [],
+      "narration": "C Grubu grubunda planlanan altıncı hafta karşılaşmaları şöyle. on Ocak günü saat on dört Selvilitepe, Yıldız Spor kırk beş ile karşılaşacak. on Ocak günü saat on dört Horozköy Spor, Çıkrıkçı Spor ile karşılaşacak. on Ocak günü saat on dört yedi Eylül Turgutlu, Aral Istasyon ile karşılaşacak. Tarihler ve saatler son ilan edilen fikstürdeki bilgilerdir. Resmî maç programı değişebildiği için karşılaşma öncesi güncel duyuruları takip etmek gerekiyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    }
+  ],
+  "photos": {
+    "15": {
+      "file": "photo15.jpg",
+      "label": "Akhisar Stadyumu • 18.11.2018",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Spor_Toto_Akhisar_Stadyumu_20181118_(1).jpg",
+      "credit": "Sakhalinio",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "dbd6d27b011ed20565354daf2febd9ab93c5a85e755e5539eb20f2cd0ea53eb1",
+      "originalAssetSha256": "85ea74b0d52c1646a7abed31a7a85049b119a4174490a59e6c0d9c699d0f3cde"
+    }
+  }
+}
