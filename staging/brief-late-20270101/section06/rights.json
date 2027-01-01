@@ -1,0 +1,67 @@
+{
+  "date": "2027-01-01",
+  "programme": "Ara Haber",
+  "section": "06",
+  "sourceAsOf": "14.19 TSİ",
+  "sources": [
+    {
+      "title": "DEMİR YOLU | 294 MİLYON YOLCU",
+      "urls": [
+        "https://www.dha.com.tr/gundem/2026da-demir-yollarinda-294-milyon-yolcu-seyahat-etti-3010856",
+        "https://www.ulusgazetesi.com/haber/demir-yollarinda-2026da-yaklasik-294-milyon-yolcu-seyahat-etti"
+      ]
+    },
+    {
+      "title": "DEMİR YOLU | YÜKSEK HIZLI TREN VE KENT İÇİ HATLAR",
+      "urls": [
+        "https://www.dha.com.tr/gundem/2026da-demir-yollarinda-294-milyon-yolcu-seyahat-etti-3010856",
+        "https://ajanshaber.com.tr/haber/demir-yollarinda-2026-yilinda-294-milyon-yolcu-seyahat-etti"
+      ]
+    },
+    {
+      "title": "DIŞ TİCARET | KASIM AYI VERİLERİ",
+      "urls": [
+        "https://veriportali.tuik.gov.tr/tr/press/58245"
+      ]
+    },
+    {
+      "title": "DIŞ TİCARET | SEKTÖRLER VE İTHALAT",
+      "urls": [
+        "https://veriportali.tuik.gov.tr/tr/press/58245"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "train.jpg",
+      "label": "Ankara–İstanbul YHT, Bilecik • 2022",
+      "credit": "Kabelleger / David Gubler",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:TCDD_HT80000_Bilecik.jpg",
+      "sha256": "151f1aaf5a2e9985bbdac35849a37d8ebdf05fc422dfc5eed07e1be3114155b4",
+      "originalAssetSha256": "c1706196b87aa42ef8cf91f57772697a19b81ce69e1339ca89e4bba9a6d80ce1"
+    },
+    {
+      "file": "train2.jpg",
+      "label": "TCDD hızlı tren seti • 2016 arşiv",
+      "credit": "YHT",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:TCDD_HT80000_Siemens_Velaro.jpg",
+      "sha256": "325f64968c9d9f6eb7ab75ecffda782b70a71ccc6faf5e139804bbec92d88a45",
+      "originalAssetSha256": "d25df89ff11094c351ab4b5a3b54795399a59765152e4dbc82487bc821f91117"
+    },
+    {
+      "file": "port.jpg",
+      "label": "İzmir Limanı • 2013",
+      "credit": "SusaTom",
+      "license": "CC0",
+      "note": "http://creativecommons.org/publicdomain/zero/1.0/deed.en • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:Port_of_%C4%B0zmir,_2013_01.jpg",
+      "sha256": "e31d261c0d9cbee4edb63c7ee6a94a8a5102e790a02ba88fa12bfacde8eff920",
+      "originalAssetSha256": "3bf61a3110d592446cc27b014049b574a4cc7da0810967e0c9883da905c22e8c"
+    }
+  ],
+  "audio": "Özgün Türkçe anlatım, Münevver V7; müzik yok."
+}

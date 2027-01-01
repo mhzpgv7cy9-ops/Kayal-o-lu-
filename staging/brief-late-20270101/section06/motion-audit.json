@@ -1,0 +1,218 @@
+[
+  {
+    "file": "00-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 32,
+      "blinks": [
+        [
+          1.6,
+          0.17
+        ]
+      ],
+      "audioRms": 0.053097501397132874
+    }
+  },
+  {
+    "file": "00-10.mp4",
+    "frames": 404,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "00-11.mp4",
+    "frames": 404,
+    "audit": {
+      "visual": "photo",
+      "photo": "Ankara\u2013\u0130stanbul YHT, Bilecik \u2022 2022"
+    }
+  },
+  {
+    "file": "00-12.mp4",
+    "frames": 405,
+    "audit": {
+      "visual": "photo",
+      "photo": "TCDD h\u0131zl\u0131 tren seti \u2022 2016 ar\u015fiv"
+    }
+  },
+  {
+    "file": "00-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 16,
+      "blinks": [
+        [
+          1.6,
+          0.17
+        ]
+      ],
+      "audioRms": 0.0486176423728466
+    }
+  },
+  {
+    "file": "01-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "a",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 31,
+      "blinks": [
+        [
+          1.77,
+          0.195
+        ]
+      ],
+      "audioRms": 0.048752907663583755
+    }
+  },
+  {
+    "file": "01-10.mp4",
+    "frames": 431,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "01-11.mp4",
+    "frames": 431,
+    "audit": {
+      "visual": "photo",
+      "photo": "TCDD h\u0131zl\u0131 tren seti \u2022 2016 ar\u015fiv"
+    }
+  },
+  {
+    "file": "01-12.mp4",
+    "frames": 432,
+    "audit": {
+      "visual": "photo",
+      "photo": "Ankara\u2013\u0130stanbul YHT, Bilecik \u2022 2022"
+    }
+  },
+  {
+    "file": "01-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "a",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 18,
+      "blinks": [
+        [
+          1.77,
+          0.195
+        ]
+      ],
+      "audioRms": 0.04787544161081314
+    }
+  },
+  {
+    "file": "02-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "b",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 27,
+      "blinks": [
+        [
+          1.9400000000000002,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.05474446341395378
+    }
+  },
+  {
+    "file": "02-10.mp4",
+    "frames": 617,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "02-11.mp4",
+    "frames": 618,
+    "audit": {
+      "visual": "photo",
+      "photo": "\u0130zmir Liman\u0131 \u2022 2013"
+    }
+  },
+  {
+    "file": "02-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "b",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 21,
+      "blinks": [
+        [
+          1.9400000000000002,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.04246890917420387
+    }
+  },
+  {
+    "file": "03-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 25,
+      "blinks": [
+        [
+          2.1100000000000003,
+          0.17
+        ]
+      ],
+      "audioRms": 0.047084081918001175
+    }
+  },
+  {
+    "file": "03-10.mp4",
+    "frames": 587,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "03-11.mp4",
+    "frames": 588,
+    "audit": {
+      "visual": "photo",
+      "photo": "\u0130zmir Liman\u0131 \u2022 2013"
+    }
+  },
+  {
+    "file": "03-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 17,
+      "blinks": [
+        [
+          2.1100000000000003,
+          0.17
+        ]
+      ],
+      "audioRms": 0.04332026466727257
+    }
+  }
+]

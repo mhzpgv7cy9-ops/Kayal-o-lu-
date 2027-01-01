@@ -1,0 +1,22 @@
+{
+  "duration": 191.9,
+  "frames": 5757,
+  "bytes": 12659155,
+  "sha256": "c15a802ddbc86c749bc5d7e70db2318ce1187ca7ad9120085b54e241544e3d31",
+  "lufs": -16.9,
+  "truePeakDBTP": -7.2,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Ankara\u2013\u0130stanbul YHT, Bilecik \u2022 2022",
+    "TCDD h\u0131zl\u0131 tren seti \u2022 2016 ar\u015fiv",
+    "TCDD h\u0131zl\u0131 tren seti \u2022 2016 ar\u015fiv",
+    "Ankara\u2013\u0130stanbul YHT, Bilecik \u2022 2022",
+    "\u0130zmir Liman\u0131 \u2022 2013",
+    "\u0130zmir Liman\u0131 \u2022 2013"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "headlines": [
+    {
+      "name": "06-01",
+      "shot": "c",
+      "lowerThird": "DEMİR YOLU | 294 MİLYON YOLCU",
+      "category": "TÜRKİYE • ULAŞIM",
+      "subtitle": "1 Ocak 2027 • Ara Haber",
+      "rows": [
+        "2026 toplamı: yaklaşık 294 milyon",
+        "Kent içi hatlar: 273 milyon",
+        "Demir yoluyla yük: 26,2 milyon ton"
+      ],
+      "photo": [
+        "train",
+        "train2"
+      ],
+      "narration": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketinin onuncu kuruluş yıl dönümü dolayısıyla demir yolu taşımacılığına ilişkin geçen yılın verilerini bugün açıkladı. Yüksek hızlı tren, ana hat, bölgesel tren ve kent içi hatlarda toplam yaklaşık iki yüz doksan dört milyon yolcuya ulaşım hizmeti verildi. Bu yolculukların yaklaşık iki yüz yetmiş üç milyonunu kent içi raylı sistemler oluşturdu. Aynı dönemde demir yollarıyla yirmi altı milyon iki yüz bin ton yük taşındı. Bakanlığın açıklamasına göre yük taşımacılığı bir önceki yıla kıyasla dokuz yüz kırk bin ton artış gösterdi. Bu veriler demir yolu ulaşımının hem günlük şehir içi hayatındaki hem de ticari taşımacılıktaki yerini gösteriyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.dha.com.tr/gundem/2026da-demir-yollarinda-294-milyon-yolcu-seyahat-etti-3010856",
+        "https://www.ulusgazetesi.com/haber/demir-yollarinda-2026da-yaklasik-294-milyon-yolcu-seyahat-etti"
+      ]
+    },
+    {
+      "name": "06-02",
+      "shot": "a",
+      "lowerThird": "DEMİR YOLU | YÜKSEK HIZLI TREN VE KENT İÇİ HATLAR",
+      "category": "TÜRKİYE • ULAŞIM",
+      "subtitle": "1 Ocak 2027 • Ara Haber",
+      "rows": [
+        "Ankara–İstanbul YHT: 6,2 milyon yolcu",
+        "Marmaray: 223 milyon • Başkentray: 27 milyon",
+        "Mobil bilet: %47 • İnternet: %25"
+      ],
+      "photo": [
+        "train2",
+        "train"
+      ],
+      "narration": "Yüksek hızlı trenler arasında en yoğun hat Ankara ile İstanbul arasındaki güzergâh oldu. Bu hat geçen yıl altı milyon iki yüz bin yolcu taşıdı. İstanbul Konya Karaman hattını iki milyon yüz bin, Ankara Konya Karaman hattını bir milyon dokuz yüz bin kişi kullandı. Kent içi raylı ulaşımda Marmaray iki yüz yirmi üç milyon, Başkentray yirmi yedi milyon yolcuya hizmet verdi. Bakanlığın açıklamasında bilet satışlarının da giderek dijital ortama taşındığı belirtildi. Geçen yıl biletlerin yüzde kırk yedisi mobil uygulamadan, yüzde yirmi beşi internet sitesinden satıldı. Yüksek hızlı tren biletlerinin yüzde doksan ikisi dijital kanallardan alındı. Taşımacılık şirketinin onuncu yılı kapsamında düzenlenen Objektifteki Trenler Ulusal Fotoğraf Yarışmasının ödül töreni dört Ocakta Ankara’da planlanıyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.dha.com.tr/gundem/2026da-demir-yollarinda-294-milyon-yolcu-seyahat-etti-3010856",
+        "https://ajanshaber.com.tr/haber/demir-yollarinda-2026-yilinda-294-milyon-yolcu-seyahat-etti"
+      ]
+    },
+    {
+      "name": "06-03",
+      "shot": "b",
+      "lowerThird": "DIŞ TİCARET | KASIM AYI VERİLERİ",
+      "category": "EKONOMİ • TÜİK",
+      "subtitle": "1 Ocak 2027 • Ara Haber",
+      "rows": [
+        "İhracat: 24,565 milyar dolar",
+        "İthalat: 34,986 milyar dolar",
+        "Dış ticaret açığı: 10,421 milyar dolar"
+      ],
+      "photo": [
+        "port"
+      ],
+      "narration": "Dış ticarette yılın son gününde açıklanan Kasım verilerini de değerlendirelim. Türkiye İstatistik Kurumu ile Ticaret Bakanlığının geçici genel ticaret sistemi verilerine göre Kasım ayında ihracat yirmi dört milyar beş yüz altmış beş milyon dolara, ithalat otuz dört milyar dokuz yüz seksen altı milyon dolara ulaştı. İhracat geçen yılın aynı ayına göre yüzde dokuzdan biraz fazla, ithalat ise yaklaşık yüzde on beş arttı. İki rakam arasındaki fark on milyar dört yüz yirmi bir milyon dolarlık dış ticaret açığını gösteriyor. Ekrandaki rakamlar Kasım ayına ait. Aralık ayına ilişkin tamamlanmış yıl verisi ayrı bir bültenle açıklanacak. İhracatın bileşimi ve ithalatın hangi kalemlerden kaynaklandığı, dış ticaret tablosunun ayrıntılarını anlamak için önemli.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://veriportali.tuik.gov.tr/tr/press/58245"
+      ]
+    },
+    {
+      "name": "06-04",
+      "shot": "c",
+      "lowerThird": "DIŞ TİCARET | SEKTÖRLER VE İTHALAT",
+      "category": "EKONOMİ • TÜİK",
+      "subtitle": "1 Ocak 2027 • Ara Haber",
+      "rows": [
+        "Ocak–Kasım imalat payı: %93,7",
+        "Tarım, ormancılık, balıkçılık: %3,5",
+        "Kasım ithalatında Çin: 4,947 milyar dolar"
+      ],
+      "photo": [
+        "port"
+      ],
+      "narration": "Türkiye İstatistik Kurumunun aynı bülteninde Ocak ile Kasım arasındaki on bir aylık dönemde ihracatın ekonomik faaliyetlere göre dağılımı da yer aldı. İmalat sanayinin toplam ihracattaki payı yüzde doksan üçün üzerinde gerçekleşti. Tarım, ormancılık ve balıkçılık kalemlerinin payı yüzde üç buçuk, madencilik ve taş ocakçılığının payı yüzde iki olarak açıklandı. Kasım ithalatında en yüksek tutar yaklaşık dört milyar dokuz yüz kırk yedi milyon dolarla Çin’den gerçekleşti. Çin’i Rusya Federasyonu, Almanya, Amerika Birleşik Devletleri ve İtalya izledi. Üretimin dış pazarlarla ilişkisi açısından bu rakamlar önem taşıyor. Manisa gibi sanayi ve tarımın birlikte geliştiği şehirlerde dış ticaretin sektörlere göre dağılımı da yakından izleniyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://veriportali.tuik.gov.tr/tr/press/58245"
+      ]
+    }
+  ],
+  "photos": {
+    "train": {
+      "file": "train.jpg",
+      "label": "Ankara–İstanbul YHT, Bilecik • 2022",
+      "credit": "Kabelleger / David Gubler",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:TCDD_HT80000_Bilecik.jpg",
+      "sha256": "151f1aaf5a2e9985bbdac35849a37d8ebdf05fc422dfc5eed07e1be3114155b4",
+      "originalAssetSha256": "c1706196b87aa42ef8cf91f57772697a19b81ce69e1339ca89e4bba9a6d80ce1"
+    },
+    "train2": {
+      "file": "train2.jpg",
+      "label": "TCDD hızlı tren seti • 2016 arşiv",
+      "credit": "YHT",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:TCDD_HT80000_Siemens_Velaro.jpg",
+      "sha256": "325f64968c9d9f6eb7ab75ecffda782b70a71ccc6faf5e139804bbec92d88a45",
+      "originalAssetSha256": "d25df89ff11094c351ab4b5a3b54795399a59765152e4dbc82487bc821f91117"
+    },
+    "port": {
+      "file": "port.jpg",
+      "label": "İzmir Limanı • 2013",
+      "credit": "SusaTom",
+      "license": "CC0",
+      "note": "http://creativecommons.org/publicdomain/zero/1.0/deed.en • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:Port_of_%C4%B0zmir,_2013_01.jpg",
+      "sha256": "e31d261c0d9cbee4edb63c7ee6a94a8a5102e790a02ba88fa12bfacde8eff920",
+      "originalAssetSha256": "3bf61a3110d592446cc27b014049b574a4cc7da0810967e0c9883da905c22e8c"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+# 1 Ocak 2027 | Ara Haber
+
+DEMİR YOLU | 294 MİLYON YOLCU
+
+Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketinin onuncu kuruluş yıl dönümü dolayısıyla demir yolu taşımacılığına ilişkin geçen yılın verilerini bugün açıkladı. Yüksek hızlı tren, ana hat, bölgesel tren ve kent içi hatlarda toplam yaklaşık iki yüz doksan dört milyon yolcuya ulaşım hizmeti verildi. Bu yolculukların yaklaşık iki yüz yetmiş üç milyonunu kent içi raylı sistemler oluşturdu. Aynı dönemde demir yollarıyla yirmi altı milyon iki yüz bin ton yük taşındı. Bakanlığın açıklamasına göre yük taşımacılığı bir önceki yıla kıyasla dokuz yüz kırk bin ton artış gösterdi. Bu veriler demir yolu ulaşımının hem günlük şehir içi hayatındaki hem de ticari taşımacılıktaki yerini gösteriyor.
+
+DEMİR YOLU | YÜKSEK HIZLI TREN VE KENT İÇİ HATLAR
+
+Yüksek hızlı trenler arasında en yoğun hat Ankara ile İstanbul arasındaki güzergâh oldu. Bu hat geçen yıl altı milyon iki yüz bin yolcu taşıdı. İstanbul Konya Karaman hattını iki milyon yüz bin, Ankara Konya Karaman hattını bir milyon dokuz yüz bin kişi kullandı. Kent içi raylı ulaşımda Marmaray iki yüz yirmi üç milyon, Başkentray yirmi yedi milyon yolcuya hizmet verdi. Bakanlığın açıklamasında bilet satışlarının da giderek dijital ortama taşındığı belirtildi. Geçen yıl biletlerin yüzde kırk yedisi mobil uygulamadan, yüzde yirmi beşi internet sitesinden satıldı. Yüksek hızlı tren biletlerinin yüzde doksan ikisi dijital kanallardan alındı. Taşımacılık şirketinin onuncu yılı kapsamında düzenlenen Objektifteki Trenler Ulusal Fotoğraf Yarışmasının ödül töreni dört Ocakta Ankara’da planlanıyor.
+
+DIŞ TİCARET | KASIM AYI VERİLERİ
+
+Dış ticarette yılın son gününde açıklanan Kasım verilerini de değerlendirelim. Türkiye İstatistik Kurumu ile Ticaret Bakanlığının geçici genel ticaret sistemi verilerine göre Kasım ayında ihracat yirmi dört milyar beş yüz altmış beş milyon dolara, ithalat otuz dört milyar dokuz yüz seksen altı milyon dolara ulaştı. İhracat geçen yılın aynı ayına göre yüzde dokuzdan biraz fazla, ithalat ise yaklaşık yüzde on beş arttı. İki rakam arasındaki fark on milyar dört yüz yirmi bir milyon dolarlık dış ticaret açığını gösteriyor. Ekrandaki rakamlar Kasım ayına ait. Aralık ayına ilişkin tamamlanmış yıl verisi ayrı bir bültenle açıklanacak. İhracatın bileşimi ve ithalatın hangi kalemlerden kaynaklandığı, dış ticaret tablosunun ayrıntılarını anlamak için önemli.
+
+DIŞ TİCARET | SEKTÖRLER VE İTHALAT
+
+Türkiye İstatistik Kurumunun aynı bülteninde Ocak ile Kasım arasındaki on bir aylık dönemde ihracatın ekonomik faaliyetlere göre dağılımı da yer aldı. İmalat sanayinin toplam ihracattaki payı yüzde doksan üçün üzerinde gerçekleşti. Tarım, ormancılık ve balıkçılık kalemlerinin payı yüzde üç buçuk, madencilik ve taş ocakçılığının payı yüzde iki olarak açıklandı. Kasım ithalatında en yüksek tutar yaklaşık dört milyar dokuz yüz kırk yedi milyon dolarla Çin’den gerçekleşti. Çin’i Rusya Federasyonu, Almanya, Amerika Birleşik Devletleri ve İtalya izledi. Üretimin dış pazarlarla ilişkisi açısından bu rakamlar önem taşıyor. Manisa gibi sanayi ve tarımın birlikte geliştiği şehirlerde dış ticaretin sektörlere göre dağılımı da yakından izleniyor.
