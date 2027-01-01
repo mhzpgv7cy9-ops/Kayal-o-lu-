@@ -1,0 +1,130 @@
+{
+  "date": "2027-01-01",
+  "sources": [
+    "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+    "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
+    "https://www.nasa.gov/centers-and-facilities/johnson/artemis-ii-mission-milestones-an-image-and-video-recap/",
+    "https://www.nasa.gov/humans-in-space/artemis/",
+    "https://science.nasa.gov/blogs/lucy/2026/10/28/nasas-lucy-reaches-trojan-asteroid-region-5-years-after-launch/",
+    "https://science.nasa.gov/mission/lucy/frequently-asked-questions/",
+    "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
+    "https://science.nasa.gov/mission/europa-clipper/"
+  ],
+  "images": [
+    {
+      "title": "Artemis II fırlatma",
+      "source": "https://images.nasa.gov/details/SLS_MAF_20260401_ArtemisIILaunch_03",
+      "asset": "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_03/SLS_MAF_20260401_ArtemisIILaunch_03~large.jpg",
+      "author": "NASA/Michael DeMocker",
+      "license": "NASA U.S. Government editorial use",
+      "sha256": "d804ea14c24d9c222af198c3b1b9d079f7359f0bb3819213ca7641a2bcd3cc50"
+    },
+    {
+      "title": "Artemis II Dünya hilali",
+      "source": "https://images.nasa.gov/details/art002e014066",
+      "asset": "https://images-assets.nasa.gov/image/art002e014066/art002e014066~large.jpg",
+      "author": "NASA",
+      "license": "NASA U.S. Government editorial use",
+      "sha256": "38ae83d52ad3facd794a2781f76754105712fa11d8400c2bf80de8a3da5edbf2"
+    },
+    {
+      "title": "Artemis II dönüş",
+      "source": "https://images.nasa.gov/details/NHQ202604100060",
+      "asset": "https://images-assets.nasa.gov/image/NHQ202604100060/NHQ202604100060~large.jpg",
+      "author": "NASA/Bill Ingalls",
+      "license": "NASA U.S. Government editorial use",
+      "sha256": "a9d0f269a4045efa0eec6a0adeba46c319478348681bcc9bf242635b4e5dd5ae"
+    },
+    {
+      "title": "Artemis III yörünge gözlem eğitimi",
+      "source": "https://images.nasa.gov/details/jsc2026e419984",
+      "asset": "https://images-assets.nasa.gov/image/jsc2026e419984/jsc2026e419984~large.jpg",
+      "author": "NASA/James Blair",
+      "license": "NASA U.S. Government editorial use",
+      "sha256": "59fec27d8d33416aa08bea164eb02ae2c5011321b56e7ee9265542c8c16254f0"
+    },
+    {
+      "title": "Lucy fırlatma",
+      "source": "https://images.nasa.gov/details/NHQ202110160009",
+      "asset": "https://images-assets.nasa.gov/image/NHQ202110160009/NHQ202110160009~medium.jpg",
+      "author": "NASA/Bill Ingalls",
+      "license": "NASA U.S. Government editorial use",
+      "sha256": "0a379ed4f339cc91265b57ffe5291bb74555c4ee323af179d7c0e3bb859cf61e"
+    },
+    {
+      "title": "Artemis II Ay yakın geçiş",
+      "source": "https://images.nasa.gov/details/art002e012632",
+      "asset": "https://images-assets.nasa.gov/image/art002e012632/art002e012632~large.jpg",
+      "author": "NASA",
+      "license": "NASA U.S. Government editorial use",
+      "sha256": "a652a61bfea474ff1b2e667c91e1939cd6ed98c2288ffe1f2ceef90c29ddc117"
+    },
+    {
+      "title": "Carina Bulutsusu",
+      "source": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "asset": "https://www.nasa.gov/wp-content/uploads/2026/12/carina-crop.jpg?w=1024",
+      "author": "NASA, STScI, Caltech/IPAC",
+      "license": "NASA/Caltech-IPAC/STScI public scientific image; official STScI and JPL use policies; full credited processing contributors in rights ledger",
+      "sha256": "996517c2ae7e82d63f597fceb568a71d89246606a38b817c995a1c45caff82d7",
+      "image_processing": [
+        "Joseph DePasquale (STScI)",
+        "Alyssa Pagan (STScI)",
+        "Robert Hurt (Caltech/IPAC)",
+        "Dario Fadda (STScI)",
+        "Maxime Rizzo (NASA Goddard)"
+      ]
+    },
+    {
+      "title": "Fornax A",
+      "source": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "asset": "https://www.nasa.gov/wp-content/uploads/2026/12/fornax-a-crop.jpg?w=1024",
+      "author": "NASA, STScI, Caltech/IPAC",
+      "license": "NASA/Caltech-IPAC/STScI public scientific image; official STScI and JPL use policies; full credited processing contributors in rights ledger",
+      "sha256": "77287e49af2eb396d880d557582f71ef829f5cb053cfab21a07a47471dc7d430",
+      "image_processing": [
+        "Joseph DePasquale (STScI)",
+        "Alyssa Pagan (STScI)",
+        "Robert Hurt (Caltech/IPAC)",
+        "Dario Fadda (STScI)",
+        "Maxime Rizzo (NASA Goddard)"
+      ]
+    },
+    {
+      "title": "Abell 3128",
+      "source": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "asset": "https://www.nasa.gov/wp-content/uploads/2026/12/abell3128-crop.jpg?w=1024",
+      "author": "NASA, STScI, Caltech/IPAC",
+      "license": "NASA/Caltech-IPAC/STScI public scientific image; official STScI and JPL use policies; full credited processing contributors in rights ledger",
+      "sha256": "8c6494731287bec228b910250beb1ea21e01943a9fb77f45189ecc71ffc0fde2",
+      "image_processing": [
+        "Joseph DePasquale (STScI)",
+        "Alyssa Pagan (STScI)",
+        "Robert Hurt (Caltech/IPAC)",
+        "Dario Fadda (STScI)",
+        "Maxime Rizzo (NASA Goddard)",
+        "Vihang Mehta (Caltech/IPAC)"
+      ]
+    },
+    {
+      "title": "Orion Bulutsusu",
+      "source": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "asset": "https://www.nasa.gov/wp-content/uploads/2026/12/orion-crop.jpg?w=1024",
+      "author": "NASA, STScI, Caltech/IPAC",
+      "license": "NASA/Caltech-IPAC/STScI public scientific image; official STScI and JPL use policies; full credited processing contributors in rights ledger",
+      "sha256": "f6aab0db91355e4e767d1a94bd3448b47454f36f4dd58e85e124957f5d6f4dd8",
+      "image_processing": [
+        "Joseph DePasquale (STScI)",
+        "Alyssa Pagan (STScI)",
+        "Robert Hurt (Caltech/IPAC)",
+        "Dario Fadda (STScI)",
+        "Maxime Rizzo (NASA Goddard)"
+      ]
+    }
+  ],
+  "use_policies": [
+    "https://www.stsci.edu/copyright",
+    "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+    "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+  ],
+  "audio": "Original narration, synthetic presenters, no music. No endorsement implied."
+}

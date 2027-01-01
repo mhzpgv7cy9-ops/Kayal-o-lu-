@@ -1,0 +1,212 @@
+{
+  "headlines": [
+    {
+      "name": "00-f",
+      "sex": "f",
+      "title": "Bilim ajandası • 2027",
+      "display": "1 Ocak 2027 • Uzay araştırmaları",
+      "host": "Selin Kaya",
+      "narration": "Özmacırlar, bu sabah gökyüzündeki haberlerin içinden ilginç bir tanesiyle bilim köşemizi açıyoruz. Amerikan Uzay Ajansının Nancy Grace Roman uzay teleskobunun bilimsel gözlem programının başlangıcı iki bin yirmi yedi yılının ilk günü olarak duyuruldu. Bu yeni gözlemevinin neyi araştıracağını, geride bıraktığımız yılda Ay çevresine yapılan insanlı yolculuğu ve bu yıl beklenen yeni uzay görevlerini konuşacağız. Göreceğiniz uzay görüntüleri gerçek arşiv fotoğrafları; bugünkü canlı görüntüler değil."
+    },
+    {
+      "name": "01-m",
+      "sex": "m",
+      "title": "Roman uzay teleskobu",
+      "display": "30 Ağustos 2026 fırlatma • 1 Ocak 2027 bilim planı",
+      "host": "Ozan Ege",
+      "narration": "Roman teleskobu otuz Ağustos iki bin yirmi altıda uzaya gönderildi. Aralık ayının yedisinde ilk bilim görüntüleri açıklandı. Sekiz Aralıkta ise Güneş ve Dünya sisteminde ikinci Lagrange bölgesindeki çalışma yörüngesine ulaştı. Amerikan Uzay Ajansının aralık güncellemesine göre bir Ocak itibarıyla tam bilimsel gözlemlere başlanması öngörülüyordu. Bugün bu takvimde önemli bir gün. Uzayda yerleşmiş bir teleskobun ölçümler yapmaya başlaması, yeni bilimsel verilerin önümüzdeki yıllarda toplanacağı anlamına geliyor."
+    },
+    {
+      "name": "02-f",
+      "sex": "f",
+      "title": "Roman'ın ilk kozmik görüntüleri",
+      "display": "Carina Bulutsusu • Aralık 2026",
+      "host": "Selin Kaya",
+      "narration": "Roman'ın paylaşılan ilk görüntülerinden Carina Bulutsusu, kendi Samanyolu galaksimizde bir yıldız oluşum bölgesi. Görüntünün tam boyutu bir milyardan fazla piksele ulaşıyor. Teleskop kızılötesi dalga boylarında gözlem yapabiliyor. Böylece görünür ışığın geçişini engelleyen tozun arkasındaki yapılar incelenebiliyor. Görüntülerde aynı anda birbirinden çok farklı yaşam evrelerinde bulunan yıldızları görmek mümkün. Bir tek görüntünün içinde bile bilim insanlarının araştırabileceği çok farklı nesneler var."
+    },
+    {
+      "name": "03-m",
+      "sex": "m",
+      "title": "Kızılötesi gözlemler",
+      "display": "Yıldız oluşumu • Kozmik toz",
+      "host": "Ozan Ege",
+      "narration": "Kızılötesi ışığı insan gözüyle doğrudan göremiyoruz. Teleskoplar ise bu dalga boylarını algılayıp bilimsel veriye dönüştürebiliyor. Bazı bulutların içinde görünür ışık çok zayıflarken kızılötesi ışığın belirli dalga boyları daha rahat ilerleyebiliyor. Bu nedenle bir yıldızın doğduğu bölgede gaz ve toz bulutlarının arkasında saklı ayrıntılar incelenebiliyor. Teleskop görsellerinde kullanılan renkler de farklı ölçüm bantlarını insanın algılayabileceği biçimde göstermek için seçilebiliyor."
+    },
+    {
+      "name": "04-f",
+      "sex": "f",
+      "title": "Carina'da yıldızların yaşamı",
+      "display": "Yaklaşık 19.000 ışık yılı karelik bölge",
+      "host": "Selin Kaya",
+      "narration": "Amerikan Uzay Ajansının tanıttığı Carina görüntüsünün kapsadığı alan yaklaşık on dokuz bin ışık yılı kare. Buradaki ışık yılı bir zaman birimi değil, ışığın bir yılda katettiği mesafeyi ifade ediyor. Dolayısıyla bu fotoğraftaki genişlik, Dünya'daki kilometrelerle düşünmeye alıştığımız mesafelerden çok daha büyük. Genç yıldızlar çevrelerindeki gazı şekillendirirken başka yıldızlar yaşamlarının sonlarına yaklaşabiliyor. Böyle bir geniş alanın aynı gözlemde görülmesi, aradaki ilişkileri incelemek için önem taşıyor."
+    },
+    {
+      "name": "05-m",
+      "sex": "m",
+      "title": "Fornax A ve NGC 1317",
+      "display": "Yaklaşık 65 milyon ışık yılı uzaklık",
+      "host": "Ozan Ege",
+      "narration": "Roman'ın ilk görüntülerinden bir diğeri, Fornaks A adıyla bilinen NGC bin üç yüz on altı galaksisi ve yanındaki NGC bin üç yüz on yedi. Bu iki galaksi yaklaşık altmış beş milyon ışık yılı uzaklıkta. Fornaks A'nın çevresindeki yıldızların oluşturduğu yay ve kabuklar, geçmişte yaşanan birleşmeler hakkında ipuçları veriyor. Galaksiler birbirine yaklaşabilir, etkileşebilir ve çok uzun zaman ölçeklerinde yeniden şekillenebilir. Teleskopla gördüğümüz yapı bu uzun tarihin bir kesiti."
+    },
+    {
+      "name": "06-f",
+      "sex": "f",
+      "title": "Galaksilerin birbirini etkilemesi",
+      "display": "Fornax A • Yıldız kabukları",
+      "host": "Selin Kaya",
+      "narration": "Bir galaksi yalnızca kendi merkezinden ibaret değil. Çevresindeki daha sönük yıldızlar, gaz ve komşu galaksiler onun geçmişi hakkında da bilgiler taşıyabiliyor. Roman'ın geniş görüş alanı bu çevreyi aynı görüntü içinde incelemeye imkân sağlıyor. Farklı yöntemlerle yapılan ölçümler bir araya geldiğinde gökbilimciler daha önce gerçekleşen karşılaşmaların izlerini araştırabiliyor. Her yeni görüntü tek başına bütün cevapları vermese de yeni araştırma soruları ortaya çıkarıyor."
+    },
+    {
+      "name": "07-m",
+      "sex": "m",
+      "title": "Abell 3128 galaksi kümesi",
+      "display": "Yaklaşık 800 milyon ışık yılı",
+      "host": "Ozan Ege",
+      "narration": "Bir başka ilk görüntünün merkezinde Abell üç bin yüz yirmi sekiz adı verilen bir galaksi kümesi var. Yaklaşık sekiz yüz milyon ışık yılı uzaklığındaki bu kümede yüzlerce galaksi bulunuyor. Fotoğrafın ön planındaki bazı parlak yıldızlar bizim Samanyolu galaksimize ait. Arka planda çok sayıda daha uzak galaksi seçiliyor. Teleskopların bize sunduğu bu manzara, gökyüzünde küçük görünen bir bölgenin bile evrenin çok farklı uzaklıklarını aynı anda barındırabileceğini gösteriyor."
+    },
+    {
+      "name": "08-f",
+      "sex": "f",
+      "title": "Işığın bilgisi",
+      "display": "Spektrum ve gökbilim",
+      "host": "Selin Kaya",
+      "narration": "Abell galaksi kümesi görüntüsünde bilimsel araştırmalar için bir başka veri türü de yer alıyor. Işığın farklı dalga boylarına ayrılmasıyla elde edilen spektrum. Bir gökcisminin ışığındaki desenleri inceleyerek bileşimi ve uzaklığı hakkında bilgiler edinilebiliyor. Bir gökbilimcinin elindeki veri yalnızca güzel bir fotoğraftan ibaret değil. Yapılan ölçüm, görseli açıklayan ve farklı fiziksel süreçleri sınamaya yarayan bir veri bütününün parçası."
+    },
+    {
+      "name": "09-m",
+      "sex": "m",
+      "title": "Orion Bulutsusu",
+      "display": "8 görüş alanından birleştirilen mozaik",
+      "host": "Ozan Ege",
+      "narration": "Roman'ın Orion Bulutsusu görüntüsü sekiz ayrı görüş alanının bir araya getirilmesiyle oluşturulmuş. Orion, gökyüzünde pek çok amatör gökbilimcinin tanıdığı bir yıldız oluşum bölgesi. Yeni gözlemler, genç yıldızların çevresindeki gaz ve toz disklerini incelemek için daha ayrıntılı bir manzara sunuyor. Bu disklerin bazıları gelecekte gezegenlere dönüşebiliyor. Bugünkü yeni uzay teleskoplarının amacı, doğrudan göremediğimiz bu süreçleri farklı ölçümlerle daha iyi anlamak."
+    },
+    {
+      "name": "10-f",
+      "sex": "f",
+      "title": "Roman neyi araştıracak?",
+      "display": "Karanlık enerji • Karanlık madde • Ötegezegenler",
+      "host": "Selin Kaya",
+      "narration": "Teleskobun bilimsel hedefleri arasında evrenin genişlemesi, karanlık madde ve Güneş sistemimizin dışındaki gezegenler bulunuyor. Uzaktaki galaksilerin dağılımını ve ışıklarındaki değişimleri gözlemlemek, evrenin geçmişi ve bugününü karşılaştırmaya yardımcı oluyor. Karanlık madde doğrudan ışık yaymadığı için gökbilimciler onu özellikle kütleçekim etkileri üzerinden inceliyor. Evrenin genişleme hızının geçmişte nasıl değiştiği ise karanlık enerjiye ilişkin araştırmaların önemli bir parçası."
+    },
+    {
+      "name": "11-m",
+      "sex": "m",
+      "title": "Ötegezegenler",
+      "display": "Başka yıldızların çevresindeki dünyalar",
+      "host": "Ozan Ege",
+      "narration": "Güneş sistemimizin dışında bulunan gezegenlere ötegezegen diyoruz. Uzaktaki bir yıldız, etrafındaki gezegenden çok daha parlak olduğu için bu gezegenleri görmek kolay değil. Roman teleskobundaki koronagraf adlı araç, güçlü yıldız ışığını bastırmayı amaçlayan bir teknoloji gösterimi de yapıyor. Aralıkta ilk deneme verilerinde bu tekniğin uzayda çalışmasına yönelik sonuçlar paylaşıldı. Bu denemeler, gelecekte çok daha zayıf ışıklı gökcisimleri hakkında bilgi toplamaya yardımcı olabilir. Henüz bütün gezegenler hakkında sonuç elde edilmiş değil."
+    },
+    {
+      "name": "12-f",
+      "sex": "f",
+      "title": "Gözlem yörüngesi",
+      "display": "Güneş–Dünya Lagrange 2",
+      "host": "Selin Kaya",
+      "narration": "Roman'ın aralıkta ulaştığı çalışma bölgesine ikinci Lagrange noktası deniyor. Güneş ve Dünya'nın birlikte oluşturduğu kütleçekim ortamında bu bölge, uzay gözlemevlerinin belirli bir geometriyi koruyarak Güneş çevresinde hareket edebilmesine olanak tanıyor. Roman, tek bir noktada hareketsiz durmuyor; çevresinde bir yörüngede dolanıyor. Bu çalışma konumu, teleskobun Ay ve Dünya koşullarından uzak olarak düzenli gökyüzü gözlemleri yapmasına yardımcı olmak için seçildi."
+    },
+    {
+      "name": "13-m",
+      "sex": "m",
+      "title": "Ay yolculuğundan yeni hedeflere",
+      "display": "Artemis II • 1–10 Nisan 2026",
+      "host": "Ozan Ege",
+      "narration": "Geçtiğimiz yılın en dikkat çekici bilimsel olaylarından biri de Artemis iki göreviydi. Bir Nisan iki bin yirmi altıda dört astronot, Orion uzay aracıyla Florida'dan fırlatıldı. Rid Vayzman, Viktor Glovır, Kristina Kok ve Kanada Uzay Ajansından Ceremi Hansen yaklaşık on gün süren görevde Ay'ın çevresinden geçip Dünya'ya döndüler. İnsanların Ay'a yeniden yakınlaştığı bu yolculuk, sonraki görevlerin hazırlık aşamalarından biri."
+    },
+    {
+      "name": "14-f",
+      "sex": "f",
+      "title": "Ay'ın arkasından Dünya'ya bakış",
+      "display": "6 Nisan 2026 • 252.756 mil",
+      "host": "Selin Kaya",
+      "narration": "Artemis iki mürettebatı altı Nisan günü Ay'ın uzak tarafından geçerken Dünya'dan en uzak insanlı yolculuk rekorunu da geliştirdi. Amerikan Uzay Ajansının açıklamasına göre uzaklık iki yüz elli iki bin yedi yüz elli altı mile ulaştı. Ekrandaki Dünya hilalinin fotoğrafı da altı Nisan tarihli gerçek görev görüntüsü. Uzaklık büyüdükçe kendi gezegenimizin uzayda ne kadar küçük göründüğünü bu tür fotoğraflarda daha iyi fark edebiliyoruz."
+    },
+    {
+      "name": "15-m",
+      "sex": "m",
+      "title": "Ay yüzeyinin yakın görüntüleri",
+      "display": "Artemis II arşivi • Nisan 2026",
+      "host": "Ozan Ege",
+      "narration": "Ay'ın Dünya'dan düzenli olarak gördüğümüz yüzü ile uzak yüzü arasında farklı yüzey özellikleri var. Ay'ın kendi çevresindeki dönüşü ile Dünya çevresindeki dolanımı senkronize olduğu için genel olarak bize aynı yüzünü gösteriyor. Ancak Ay'ın arkasından geçen uzay aracı, Dünya'dan kolayca gözleyemediğimiz bölgeleri fotoğraflayabiliyor. Bu görüntüler Ay'ın jeolojik tarihini, kraterlerin dağılımını ve yüzeyin geçmişini incelemek için araştırmacılara yeni gözlem verileri sağlıyor."
+    },
+    {
+      "name": "16-f",
+      "sex": "f",
+      "title": "Artemis II • Dünya'ya dönüş",
+      "display": "10 Nisan 2026 • Pasifik Okyanusu",
+      "host": "Selin Kaya",
+      "narration": "Görevin son günü on Nisan'da Orion uzay aracı Kaliforniya açıklarında Pasifik Okyanusu'na indi. Kurtarma ekipleri dört astronotun dönüşüne destek verdi. Bu görüntü de görevin dönüşünde çekilen Amerikan Uzay Ajansı arşiv fotoğrafı. Uzaya giden bir ekibin güvenle geri dönmesi, başlı başına önemli bir görev hedefidir. Gelecekteki daha uzun yolculuklar için yaşam koşullarının ve insanlı görevlerin genel güvenliğinin sınanması büyük önem taşıyor."
+    },
+    {
+      "name": "17-m",
+      "sex": "m",
+      "title": "Artemis III",
+      "display": "2027 • Alçak Dünya yörüngesinde gösterim",
+      "host": "Ozan Ege",
+      "narration": "Bu yıl planlanan Artemis üç görevinin hedefi Ay yüzeyine inmek değil. Amerikan Uzay Ajansının yayınladığı güncel programa göre dört kişilik ekip alçak Dünya yörüngesinde gelecekteki Ay görevlerinde kullanılacak sistemlerin buluşma ve bağlantı denemelerini gerçekleştirecek. NASA'nın astronotları Rendi Breznik, Frenk Rubio ve Andre Daglıs ile Avrupa Uzay Ajansı astronotu Luka Parmitano görev ekibinde yer alıyor. Ekrandaki görüntü, geçmişte yapılan yörünge gözlem eğitiminden."
+    },
+    {
+      "name": "18-f",
+      "sex": "f",
+      "title": "Bir sonraki Ay hedefleri",
+      "display": "Artemis IV • 2028 planı",
+      "host": "Selin Kaya",
+      "narration": "Güncel programda Artemis dört görevi iki bin yirmi sekiz için insanlı Ay yüzeyi inişi olarak öngörülüyor. Artemis üç ise bu hedef için gereken bazı teknolojilerin daha önce Dünya yörüngesinde gösterilmesini amaçlıyor. Uzay görevlerinin takvimleri teknik hazırlık ve güvenlik koşullarına göre değişebiliyor. Bu sebep ile henüz yapılmamış bir görevi tamamlanmış gibi değerlendirmemek gerekiyor. Bugün elimizde olan bilgi açıklanmış plan ve geride kalan gerçek Artemis iki yolculuğu."
+    },
+    {
+      "name": "19-m",
+      "sex": "m",
+      "title": "Jüpiter'in asteroitleri",
+      "display": "Lucy • 2021 fırlatma",
+      "host": "Ozan Ege",
+      "narration": "Gelelim insan taşımayan bir başka araştırmaya. Lusi adlı uzay aracı on altı Ekim iki bin yirmi birde fırlatıldı. Uzun görevinde Jüpiter ile Güneş'in çevresinde aynı yörünge bölgesini paylaşan Trojan adı verilen asteroitleri incelemeyi amaçlıyor. Bu cisimlerin önemli bir bölümü Güneş sisteminin çok erken dönemlerine ait maddeleri koruyor olabilir. Lusi geçen ekim ayında bu araştırma bölgesine yaklaşmaya başladı. İki bin yirmi yedi yılı görevde yeni bir dönüm noktası olacak."
+    },
+    {
+      "name": "20-f",
+      "sex": "f",
+      "title": "İlk Trojan yakın geçişi",
+      "display": "Eurybates ve Queta • 11 Ağustos 2027 planı",
+      "host": "Selin Kaya",
+      "narration": "Güncel görev takviminde Lusi'nin ilk Trojan yakın geçişi on bir Ağustos iki bin yirmi yedi tarihinde Yöribeytiz adlı asteroide ve küçük uydusu Keta'ya yönelik olarak planlanıyor. Eylül ayında ise Polimele adlı asteroitin yakınından geçmesi bekleniyor. Bilim insanları bu uzak cisimlerden alınacak ölçümleri kullanarak Güneş sistemi gezegenlerinin nasıl oluştuğuna ilişkin modelleri karşılaştırmak istiyor. Bunlar gelecekte gerçekleşmesi beklenen planlı gözlemler, henüz yapılmış keşifler değil."
+    },
+    {
+      "name": "21-m",
+      "sex": "m",
+      "title": "Asteroitlerin bilimsel değeri",
+      "display": "Güneş sisteminin geçmişi",
+      "host": "Ozan Ege",
+      "narration": "Asteroitlerin bazıları, gezegenler oluşurken bir araya gelmeyen küçük kaya ve madde parçalarının kalıntıları olarak değerlendiriliyor. Bu yüzden onların yüzeylerini, biçimlerini ve fiziksel özelliklerini incelemek Güneş sisteminin erken tarihini anlamaya yardımcı olabilir. Uzay araştırmalarında bazen çok küçük bir hedef üzerinde yapılan ayrıntılı bir ölçüm, çok büyük bir sorunun yanıtına katkıda bulunabiliyor. Lusi gibi görevler uzak gökcisimlerini yakından gözleyerek bu karşılaştırmaları genişletmek için tasarlanıyor."
+    },
+    {
+      "name": "22-f",
+      "sex": "f",
+      "title": "Europa Clipper",
+      "display": "2024 fırlatma • 2030 Jüpiter sistemi hedefi",
+      "host": "Selin Kaya",
+      "narration": "Bir başka robotik görev ise Europa Klipır. On dört Ekim iki bin yirmi dörtte uzaya gönderilen araç, Jüpiter'in uydusu Europa'yı inceleme yolunda. Üç Aralık iki bin yirmi altıda Dünya'nın yakınından geçerek gezegenimizin kütleçekiminden yararlandı. Amerikan Uzay Ajansının görev güncellemesine göre araç normal çalışıyordu ve iki bin otuz yılında Jüpiter sistemine ulaşma hedefi sürüyordu. Europa'nın buzla kaplı yüzeyinin altında okyanus bulunduğuna ilişkin bilimsel kanıtlar var."
+    },
+    {
+      "name": "23-m",
+      "sex": "m",
+      "title": "Europa'da araştırılacak sorular",
+      "display": "Buzlu yüzey • Olası yaşam koşulları",
+      "host": "Ozan Ege",
+      "narration": "Europa Klipır'ın temel amacı, Europa'da buzun altında yaşamı destekleyebilecek koşulların olup olmadığını incelemek. Bu görev bir yaşam bulma veya canlı getirme görevi olarak tanımlanmıyor. Yörüngeden yapılan çok sayıda yakın geçişte yüzeyin yapısı, bileşimi ve başka özellikler araştırılacak. Bir ortamın yaşama elverişli olması ile gerçekten canlıların bulunması birbirinden farklı iki bilimsel soru. Araştırmanın değeri de bu koşulları ölçümlerle daha iyi anlayabilmekte."
+    },
+    {
+      "name": "24-f",
+      "sex": "f",
+      "title": "Bilimsel görüntülerin anlamı",
+      "display": "Gözlemler • Veriler • Araştırma",
+      "host": "Selin Kaya",
+      "narration": "Bugün uzaydan gelen gerçek arşiv görüntülerini gördük. Bazıları bir teleskobun uzun ölçümlerinden oluşturulmuş gökyüzü mozaikleri, bazıları ise astronotların yolculuk sırasında çektiği fotoğraflar. Bilimsel fotoğraflarda kimi zaman farklı filtrelerin ölçümleri bir araya getirilir. Böyle durumlarda görseldeki renkler ve ayrıntılar bilimsel yöntemle karşılık bulur. Bir görüntünün nerede, ne zaman ve nasıl üretildiğini bilmek, onu doğru yorumlamamıza yardımcı olur."
+    },
+    {
+      "name": "25-m",
+      "sex": "m",
+      "title": "2027 bilim takvimi",
+      "display": "Roman • Artemis III • Lucy",
+      "host": "Ozan Ege",
+      "narration": "Böylece yeni yılın bilim ajandasındaki üç önemli hedefi toparlayalım. Roman uzay teleskobunun tam bilimsel gözlem dönemine geçişi, Artemis üç görevinin bu yıl için öngörülen insanlı gösterimi ve Lusi'nin ağustos ayında beklenen ilk Trojan asteroidi geçişi. Güncel takvimler açıklanmış planlar üzerinden değerlendiriliyor. Uzay araştırmalarında her bir gelişmeyi doğrulandıkça takip edeceğiz. Merakını hiç kaybetmeyen bütün çocuklara ve gençlerimize güzel bir yıl dileyelim. Günaydın Özmacırlar devam ediyor."
+    }
+  ]
+}
