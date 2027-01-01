@@ -1,0 +1,33 @@
+name: Open animation shorts with original music
+on:
+  push:
+    branches: ['staging/cartoon-20270101']
+    paths: ['staging/cartoon-20270101/sources.json','.github/workflows/render-cartoon-20270101.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Verify silent source prints and render three distinct films
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/cartoon"
+          mkdir -p "$work"
+          cp staging/cartoon-20270101/{render.py,sources.json} "$work/"
+          cd "$work"
+          python3 -m venv env
+          env/bin/pip install --disable-pip-version-check 'numpy==2.3.5' 'Pillow==12.0.0'
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
+          env/bin/python render.py
+          cp programme.mp4 qa.json rights.json "$GITHUB_WORKSPACE/staging/cartoon-20270101/"
+          cd "$GITHUB_WORKSPACE"
+          git config user.name github-actions
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add staging/cartoon-20270101/{programme.mp4,qa.json,rights.json}
+          git commit -m 'Verified licensed animation block and original audio'
+          git push origin HEAD:refs/heads/staging/cartoon-20270101-rendered
