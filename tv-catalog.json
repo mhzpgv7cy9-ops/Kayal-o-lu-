@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T10:12:37Z",
+  "updatedAt": "2027-01-01T10:41:00Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -4215,6 +4215,66 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "1 Ocak verileri; özgün iki sunucu anlatımı, lisanslı arşiv görselleri ve veri kartları. Tam A/V decode ve SHA doğrulandı; müzik yok.",
       "publishedAt": "2027-01-01T10:12:37Z"
+    },
+    {
+      "id": "2e734b2967ba9affee65f92d7690d3858c0762fd68f21bc135c43f429780da3f",
+      "sha256": "2e734b2967ba9affee65f92d7690d3858c0762fd68f21bc135c43f429780da3f",
+      "title": "14.00 | Spor Panorama • United Cup kesin sonuç ve Akhisar analizi 1/2",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 254,
+      "bytes": 6647648,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/42a5082cff562f364e08b8141ada26b6129e7a2e/staging/panorama-local-20270101/section08/final1.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/42a5082cff562f364e08b8141ada26b6129e7a2e/staging/panorama-local-20270101/section08/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Özgün anlatım, lisanslı ve tarihli arşiv görselleri; tam A/V decode, SHA ve boyut doğrulandı. Müzik yok.",
+      "publishedAt": "2027-01-01T10:41:00Z"
+    },
+    {
+      "id": "498e80d6c057d398ea0083adbc7760cfd5b6a44949cf6537a1d42f2efb9f8d60",
+      "sha256": "498e80d6c057d398ea0083adbc7760cfd5b6a44949cf6537a1d42f2efb9f8d60",
+      "title": "14.00 | Spor Panorama • Manisa amatör futbol ajandası ve kapanış 2/2",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 100,
+      "bytes": 2522482,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/42a5082cff562f364e08b8141ada26b6129e7a2e/staging/panorama-local-20270101/section08/final2.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/42a5082cff562f364e08b8141ada26b6129e7a2e/staging/panorama-local-20270101/section08/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Özgün anlatım, lisanslı ve tarihli arşiv görselleri; tam A/V decode, SHA ve boyut doğrulandı. Müzik yok.",
+      "publishedAt": "2027-01-01T10:41:00Z"
+    },
+    {
+      "id": "00ab3233add771bb5c8ad533a6d55b42bac2b406150935053abd84dd44cf3620",
+      "sha256": "00ab3233add771bb5c8ad533a6d55b42bac2b406150935053abd84dd44cf3620",
+      "title": "16.00 | Ara Haber • Manisa ve Ege",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 256,
+      "bytes": 14081136,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c30373b9d7b8036ce819f0e8b982aa85695dfc34/staging/brief-early-20270101/section01/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c30373b9d7b8036ce819f0e8b982aa85695dfc34/staging/brief-early-20270101/section01/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Özgün anlatım, lisanslı ve tarihli arşiv görselleri; tam A/V decode, SHA ve boyut doğrulandı. Müzik yok.",
+      "publishedAt": "2027-01-01T10:41:00Z"
+    },
+    {
+      "id": "b2d3a038b23ab2dcec33f7cc8860df06eaaf338f55053713ab25bd8ef74add5f",
+      "sha256": "b2d3a038b23ab2dcec33f7cc8860df06eaaf338f55053713ab25bd8ef74add5f",
+      "title": "16.00 | Ara Haber • Türkiye ve dünya",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 236,
+      "bytes": 11900241,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/0ea922b204df56dba06ef8508a4ef8a7820e2325/staging/brief-early-20270101/section02/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/0ea922b204df56dba06ef8508a4ef8a7820e2325/staging/brief-early-20270101/section02/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Özgün anlatım, lisanslı ve tarihli arşiv görselleri; tam A/V decode, SHA ve boyut doğrulandı. Müzik yok.",
+      "publishedAt": "2027-01-01T10:41:00Z"
     }
   ],
   "retiredIds": [
