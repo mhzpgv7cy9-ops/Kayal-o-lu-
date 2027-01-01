@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T07:23:26Z",
+  "updatedAt": "2027-01-01T07:37:57Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -3960,6 +3960,21 @@
       "license": "Club-owned",
       "notes": "1 Ocak 10.15 TSİ doğrulanmış 11 yeni gelişme. Münevver Şimşek V7, özgün grafikler ve açıkça tarihli lisanslı Galata arşiv karesi. Kaynaklar ve zamanlar korunmuştur. 720p30 H264/AAC stereo, müziksiz, uzak dosya bağımsız boyut/SHA256/tam decode ve görsel örnek doğrulandı.",
       "publishedAt": "2027-01-01T07:23:26Z"
+    },
+    {
+      "id": "a83f0c3590ac8e91f79ff777537ff5a390addd5f7729ac9af19df48950f39c30",
+      "sha256": "a83f0c3590ac8e91f79ff777537ff5a390addd5f7729ac9af19df48950f39c30",
+      "title": "12.00 | Manisa Hava Durumu • 17 ilçe",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 237,
+      "bytes": 12018250,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/dfdaf646e6226234e0957e1e38dbfcdcd4b007b1/staging/manisa-weather-20270101/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/dfdaf646e6226234e0957e1e38dbfcdcd4b007b1/staging/manisa-weather-20270101/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV • MGM verileri",
+      "notes": "MGM resmî tahmin ve gözlem verileri 10:24 TSİ. 17 ilçe, 51 doğrulanmış tahmin hücresi, 17 taze gözlem; Şehzadeler/Yunusemre ortak istasyon. 720p30 H264/AAC stereo, -16.6 LUFS, tam decode ve SHA bağımsız doğrulandı. Özgün grafik ve Türkçe ses; müziksiz.",
+      "publishedAt": "2027-01-01T07:37:57Z"
     }
   ],
   "retiredIds": [
