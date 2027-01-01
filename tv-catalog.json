@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T06:35:02Z",
+  "updatedAt": "2027-01-01T06:51:33Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -3918,6 +3918,20 @@
       "license": "Club-owned",
       "notes": "1 Ocak 2027 özgün Türkçe haber, resmi tarihli veriler ve özgün grafikler. Münevver Şimşek V7; 720p30 H264/AAC stereo; müziksiz; tam uzak dosya SHA256, boyut, decode ve ses tepesi doğrulandı.",
       "publishedAt": "2027-01-01T06:35:02Z"
+    },
+    {
+      "id": "cf789d97b31b6fc2dbf0a59602b491ca71617344c4ac5e6ca9c16c28a94914d3",
+      "title": "Öğle Haberleri | Avrupa futbolu, basketbol, tenis ve dart",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 285,
+      "bytes": 10383219,
+      "sha256": "cf789d97b31b6fc2dbf0a59602b491ca71617344c4ac5e6ca9c16c28a94914d3",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/6f8a6cbac1ac05646723a0d85b03ff5fa37dcfee/staging/noon-global-sport-20270101/section06/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/6f8a6cbac1ac05646723a0d85b03ff5fa37dcfee/staging/noon-global-sport-20270101/section06/rights.json",
+      "license": "Club-owned",
+      "notes": "1 Ocak 2027 resmi maç takvimleri ve doğrulanmış kesin tekler sonucu. Gerçek lisanslı ve tarihli sporcu/stadyum fotoğrafları, Münevver Şimşek V7, 720p30 H264/AAC stereo; müziksiz. Kompakt aktarım ve bağımsız SHA256, tam decode doğrulandı.",
+      "publishedAt": "2027-01-01T06:51:33Z"
     }
   ],
   "retiredIds": [
