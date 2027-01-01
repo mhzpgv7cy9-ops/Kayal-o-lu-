@@ -1,0 +1,20 @@
+{
+  "duration": 130.9,
+  "frames": 3927,
+  "bytes": 7449325,
+  "sha256": "af0afc46982ee251a1f6b3b4691e5945228786801f8fb74dbc73fb1ff277d37b",
+  "lufs": -17.0,
+  "truePeakDBTP": -7.2,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Ya\u011f\u0131z Kaan Erdo\u011fmu\u015f \u2022 Eyl\u00fcl 2026",
+    "Ediz G\u00fcrel \u2022 Eyl\u00fcl 2026",
+    "Ediz G\u00fcrel \u2022 Eyl\u00fcl 2026",
+    "Palau Blaugrana \u2022 Mart 2010"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}
