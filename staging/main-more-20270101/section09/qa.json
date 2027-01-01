@@ -1,0 +1,19 @@
+{
+  "duration": 233.7,
+  "frames": 7009,
+  "bytes": 12128651,
+  "sha256": "38aac67601a635cae12d68a1e0b6bce64229d9abcc74e3e33912e4e58987b0f1",
+  "lufs": -16.9,
+  "truePeakDBTP": -5.9,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "3 Ocak g\u00f6ky\u00fcz\u00fc haritas\u0131 \u2022 NASA/JPL",
+    "Ocak 2027 Ay evreleri \u2022 NASA/JPL",
+    "23 Ocak Encke g\u00f6r\u00fcn\u00fcm\u00fc \u2022 NASA/JPL"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}

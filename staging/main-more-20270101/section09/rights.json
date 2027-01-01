@@ -1,0 +1,80 @@
+{
+  "date": "2027-01-01",
+  "programme": "Münevver Şimşek’le Ana Haber",
+  "section": "09",
+  "sourceAsOf": "15.20 TSİ",
+  "sources": [
+    {
+      "title": "OCAK GÖKYÜZÜ | VENÜS VE HİLAL",
+      "urls": [
+        "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+      ]
+    },
+    {
+      "title": "OCAK GÖKYÜZÜ | METEOR YAĞMURU",
+      "urls": [
+        "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+      ]
+    },
+    {
+      "title": "OCAK GÖKYÜZÜ | AY EVRELERİ",
+      "urls": [
+        "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+      ]
+    },
+    {
+      "title": "OCAK GÖKYÜZÜ | ENCKE KUYRUKLU YILDIZI",
+      "urls": [
+        "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+      ]
+    },
+    {
+      "title": "İZMİR | ADNAN SAYGUN ANMA KONSERLERİ",
+      "urls": [
+        "https://www.izmir.bel.tr/tr/Haberler/aassm-de-yeni-yilin-ilk-ayi-sanatla-dolu-gececek/60128/156"
+      ]
+    },
+    {
+      "title": "İZMİR | SERGİ, ATÖLYE VE KONSERLER",
+      "urls": [
+        "https://www.izmir.bel.tr/tr/Haberler/aassm-de-yeni-yilin-ilk-ayi-sanatla-dolu-gececek/60128/156"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "venus.jpg",
+      "label": "3 Ocak gökyüzü haritası • NASA/JPL",
+      "credit": "Courtesy NASA/JPL-Caltech",
+      "license": "NASA/JPL Image Use Policy",
+      "note": "https://www.jpl.nasa.gov/jpl-image-use-policy/ • editoryal kullanım",
+      "source": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/SkyChart%20-%20Jan%203.jpg?w=1920&h=1080&fit=clip",
+      "sha256": "336fde42349181fb2068f546a3678d4cb78ec56a87268506dfe52bd38930d15d",
+      "originalAssetSha256": "9ad988ef31ac07af5ce13a4082fce7848b5901a72d99dc6c511c8c7b3f131dbe"
+    },
+    {
+      "file": "moon.jpg",
+      "label": "Ocak 2027 Ay evreleri • NASA/JPL",
+      "credit": "Courtesy NASA/JPL-Caltech",
+      "license": "NASA/JPL Image Use Policy",
+      "note": "https://www.jpl.nasa.gov/jpl-image-use-policy/ • editoryal kullanım",
+      "source": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/WhatsUp_2027-01_MoonPhases_1920x1080.jpeg?w=1920&h=1080&fit=clip",
+      "sha256": "79004056200942b8a7f7048407235f51d219a91bf828737e9b0b0f3431b82bb5",
+      "originalAssetSha256": "c61ad6419ae0453d1d2bfac263ad8c2d5538413f57da40264aae1dd9b90cfc0c"
+    },
+    {
+      "file": "comet.jpg",
+      "label": "23 Ocak Encke görünümü • NASA/JPL",
+      "credit": "Courtesy NASA/JPL-Caltech",
+      "license": "NASA/JPL Image Use Policy",
+      "note": "https://www.jpl.nasa.gov/jpl-image-use-policy/ • editoryal kullanım",
+      "source": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/SkyChart%20-%20Jan%2023.jpg?w=1920&h=1080&fit=clip",
+      "sha256": "1ff1af0b1a06f2fb89ae6502189994a08418670752485636e01aed52be67c478",
+      "originalAssetSha256": "4fad546c0c9573cfab9322bf7a30e0c108fd54c78a590d3325d58bd327e99966"
+    }
+  ],
+  "rights": "Özgün Türkçe haber metni, lisanslı arşiv fotoğrafları ve kurumların kullanım izni verilen görselleri, yapay zekâ sunucu; müzik yok."
+}
