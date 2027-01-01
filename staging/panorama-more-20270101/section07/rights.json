@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-01",
+  "programme": "Spor Panorama",
+  "section": "İtalya ve İspanya futbol",
+  "sources": [
+    "https://www.legaseriea.it/serie-a/news/le-designazioni-della-17a-giornata",
+    "https://www.legaseriea.it/serie-a/news/ricomincia-la-serie-a-enilive-al-via-la-17a-giornata",
+    "https://www.legaseriea.it/serie-a/news/cagliari-genoa-inaugura-il-2027-della-serie-a-enilive",
+    "https://www.legaseriea.it/serie-a/news/roma-e-frosinone-in-cerca-di-riscatto",
+    "https://www.legaseriea.it/serie-a/news/napoli-a-parma-per-tornare-a-vincere",
+    "https://www.legaseriea.it/serie-a/news/bologna-juventus-chiude-la-17a-giornata",
+    "https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata",
+    "https://www.laliga.com/en-NG/news/laliga-disney-and-premier-sports-join-forces-to-bring-every-laliga-ea-sports-match-to-fans-in-the-uk-and-ireland",
+    "https://www.laliga.com/laliga-easports/resultados"
+  ],
+  "images": [
+    {
+      "title": "EstadioRCDE Pano.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:EstadioRCDE_Pano.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/EstadioRCDE_Pano.jpg/960px-EstadioRCDE_Pano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "author": "Elemaki",
+      "sha256": "995d8bd6f597ccb326a527a434467f890461af97cbf321abc198d14cea1a10d6",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed."
+    }
+  ],
+  "audio": "Original Turkish dialogue Derya Akın and Kerem Yalçın, Yazgı TTS licensed; no music. Original studio and fact graphics, no protected event video."
+}
