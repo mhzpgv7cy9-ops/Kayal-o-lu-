@@ -1,7 +1,39 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T10:12:37Z",
+  "checkedAt": "2027-01-01T11:16:08Z",
   "headlines": [
+    {
+      "source": "PDC resmî maç programı • 1 Ocak kontrolü",
+      "url": "https://www.pdc.tv/news/2026/december/30/Humphries-anderson-smith-complete-quarter-final-line-up",
+      "publishedAt": "2027-01-01T11:16:08Z",
+      "category": "DÜNYA • DART FİKSTÜR",
+      "title": "Dart Dünya Şampiyonası çeyrek finalleri bugün",
+      "body": "15.30 TSİ: Soutar–Joyce ve Anderson–Smith; 22.00 TSİ: Humphries–Gilding ve Littler–Cross. Yarı final 2 Ocak, final 3 Ocak."
+    },
+    {
+      "source": "Türkiye Hentbol Federasyonu • 1 Ocak kontrolü",
+      "url": "https://www.thf.org.tr/",
+      "publishedAt": "2027-01-01T11:16:08Z",
+      "category": "TÜRKİYE • HENTBOL",
+      "title": "Erkek millî takımın Dünya Şampiyonası kadrosu açıklandı",
+      "body": "Türkiye ilk kez Dünya Şampiyonası’nda. C Grubu: 14 Ocak İspanya, 16 Ocak Hırvatistan, 18 Ocak Şili."
+    },
+    {
+      "source": "Anadolu Ajansı • 1 Ocak spor haberi",
+      "url": "https://www.aa.com.tr/tr/spor/melissa-vargasin-evi-istanbul-ailesi-fenerbahce/4177759",
+      "publishedAt": "2027-01-01T11:16:08Z",
+      "category": "TÜRKİYE • VOLEYBOL",
+      "title": "Melissa Vargas yeni yılda tüm kupalara odaklanıyor",
+      "body": "Volleyball World 2026 kadın oyuncu listesinde 1. sıradaki Vargas, Fenerbahçe ile her kupayı hedeflediğini anlattı."
+    },
+    {
+      "source": "United Cup resmî 1 Ocak haberi",
+      "url": "https://www.unitedcup.com/en/media/news/united-cup-2027-sydney-media-day-1",
+      "publishedAt": "2027-01-01T11:16:08Z",
+      "category": "DÜNYA • TENİS",
+      "title": "Yunanistan ekibi Sidney’de hazırlıklarını sürdürdü",
+      "body": "Maria Sakkari ve Stefanos Tsitsipas, yeni yılın ilk gününde takım arkadaşlarıyla bir araya geldi. Sidney grup müsabakaları 2 Ocak başlıyor."
+    },
     {
       "source": "United Cup resmî maç raporu",
       "url": "https://www.unitedcup.com/en/media/news/croatia-kazakhstan-united-cup-2027-friday",
@@ -121,30 +153,6 @@
       "category": "NBA • MAÇ SONU",
       "title": "Denver Nuggets 123–114 Minnesota Timberwolves",
       "body": "Denver Minnesota deplasmanından 123–114 galibiyetle döndü. Jamal Murray 32 sayı, 8 asist; Nikola Jokić 10 ribaund."
-    },
-    {
-      "source": "NBA maç sonucu",
-      "url": "https://www.nba.com/games?date=2026-12-31",
-      "publishedAt": "2026-12-31T23:03:57Z",
-      "category": "NBA • MAÇ SONU",
-      "title": "Orlando Magic 135–110 Indiana Pacers",
-      "body": "31 Aralık NBA karşılaşmasında Orlando, Indiana deplasmanında 135–110 kazandı."
-    },
-    {
-      "source": "NBA maç sonucu",
-      "url": "https://www.nba.com/games?date=2026-12-31",
-      "publishedAt": "2026-12-31T23:03:57Z",
-      "category": "NBA • MAÇ SONU",
-      "title": "Atlanta Hawks 128–111 Milwaukee Bucks",
-      "body": "Atlanta, Milwaukee karşısında maçı 128–111 kazandı."
-    },
-    {
-      "source": "NBA maç sonucu",
-      "url": "https://www.nba.com/games?date=2026-12-31",
-      "publishedAt": "2026-12-31T23:03:57Z",
-      "category": "NBA • MAÇ SONU",
-      "title": "Cleveland Cavaliers 135–123 LA Clippers",
-      "body": "Cleveland Clippers’ı 135–123 yendi. Donovan Mitchell 42 sayı, 9 asist; Evan Mobley 10 ribaund."
     }
   ]
 }
