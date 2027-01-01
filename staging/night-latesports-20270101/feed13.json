@@ -1,0 +1,121 @@
+{
+  "headlines": [
+    {
+      "name": "sport-01",
+      "shot": "a",
+      "category": "SPOR • SATRANÇ",
+      "lowerThird": "GENÇLER DÜNYA SIRALAMASI | TÜRKİYE ZİRVEDE",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "1. Yağız Kaan Erdoğmuş • 2719 ELO",
+        "2. Ediz Gürel • 2660 ELO",
+        "İlk 100 içinde 8 Türk sporcu"
+      ],
+      "narration": "Türk satrancı yeni yıla önemli bir başarıyla girdi. Türkiye Satranç Federasyonu, Uluslararası Satranç Federasyonunun yayımladığı ocak ayı gençler sıralamasında Yağız Kaan Erdoğmuş'un iki bin yedi yüz on dokuz Elo puanıyla zirvede yer aldığını duyurdu. Ediz Gürel ise iki bin altı yüz altmış puanla ikinci sıraya çıktı. Böylece gençler dünya sıralamasının ilk iki basamağında iki Türk büyükusta bulunuyor. Listenin ilk yüzünde toplam sekiz Türk sporcu var.",
+      "photo": [
+        "yagiz",
+        "ediz"
+      ],
+      "sources": [
+        "https://www.aa.com.tr/tr/spor/genc-milli-satranccilar-dunya-siralamasinda-1-ve-2-numaraya-yukseldi/4178176"
+      ],
+      "pauseAfterMs": 480
+    },
+    {
+      "name": "sport-02",
+      "shot": "b",
+      "category": "SPOR • SATRANÇ",
+      "lowerThird": "SATRANÇ | ANTALYA TAKVİMİ",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "Ediz Gürel: 30 Aralık dünya yıldırım gümüşü",
+        "23–30 Ocak: Antalya EXPO",
+        "Başvuru sonu: 18 Ocak 20.00"
+      ],
+      "narration": "Ediz Gürel'in yeni sıralamadaki başarısı, İstanbul'daki dünya yıldırım şampiyonasında otuz Aralık'ta kazandığı gümüş madalyanın ardından geldi. Şimdi gözler genç satranççıların ulusal turnuva takvimine çevriliyor. Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası yirmi üç ile otuz Ocak arasında Antalya Expo alanında düzenlenecek. Federasyon yirmi dört kategoride üç bini aşan sporcunun katılımını öngörüyor. Bireysel çevrim içi başvurular on sekiz Ocak saat yirmiye kadar yapılabilecek. Yarışmaların on bir tur üzerinden oynanması planlanıyor.",
+      "photo": [
+        "ediz"
+      ],
+      "sources": [
+        "https://www.tsf.org.tr/haber/gm-ediz-guerel-duenya-ikincisi",
+        "https://www.tsf.org.tr/haber/2027-tuerkiye-kuecuekler-ve-yildizlar-satranc-sampiyonasi-antalya-da-duezenlenecek"
+      ],
+      "pauseAfterMs": 480
+    },
+    {
+      "name": "sport-03",
+      "shot": "c",
+      "category": "SPOR • BASKETBOL",
+      "lowerThird": "BARCELONA | YENİ BAŞANTRENÖR",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "Paolo Galbiati • 42 yaşında",
+        "Sözleşme: 30 Haziran 2029’a kadar",
+        "EuroLeague: 20 maç, 11 yenilgi"
+      ],
+      "narration": "Basketbol Avrupa Ligi ekiplerinden Barselona'da yeni bir teknik dönem başlıyor. Kulüp, kırk iki yaşındaki İtalyan çalıştırıcı Paolo Galbiati ile iki bin yirmi dokuz yılının haziran ayı sonuna kadar sözleşme imzaladı. Barselona basketbol takımının tarihindeki ilk İtalyan başantrenör olan Galbiati, daha önce Baskonia ve Trento'da görev yaptı. İtalya kupasını iki bin on sekizde Torino, iki bin yirmi beşte ise Trento ile kazandı. İspanyol ekip Avrupa Ligi'nde yirmi maçta on bir yenilgi almasının ardından teknik heyette değişikliğe gitmişti.",
+      "photo": [
+        "palau"
+      ],
+      "sources": [
+        "https://www.aa.com.tr/tr/spor/barcelonada-basantrenorluge-paolo-galbiati-getirildi/4178121",
+        "https://penyes.fcbarcelona.com/es/club/noticias/4627122/empieza-el-baraland-2026"
+      ],
+      "pauseAfterMs": 480
+    },
+    {
+      "name": "sport-04",
+      "shot": "a",
+      "category": "SPOR • DART",
+      "lowerThird": "DÜNYA DART ŞAMPİYONASI | ÇEYREK FİNAL",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "Ryan Joyce 5–1 Alan Soutar",
+        "Ross Smith 5–2 Gary Anderson",
+        "Yarı final: Joyce–Smith"
+      ],
+      "narration": "Dünya dart şampiyonasında bugün oynanan ilk iki çeyrek final karşılaşması sonuçlandı. Ryan Coys, İskoç rakibi Alan Suter'i beş bir mağlup etti. Ross Smit ise iki kez dünya şampiyonluğu yaşayan Gary Endırsın karşısında beş iki kazandı. İki İngiliz sporcu cumartesi günü yarı finalde birbirinin rakibi olacak. Londra'daki yarışmada yarı finaller iki Ocak, şampiyonun belirleneceği final ise üç Ocak tarihinde oynanacak. Çeyrek finalde beş seti alan taraf galip geliyor; yarı finalde ise altı set kazanmak gerekiyor.",
+      "photo": [],
+      "sources": [
+        "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+        "https://www.pdc.tv/news/2027/january/01/quarter-final-preview/"
+      ],
+      "pauseAfterMs": 480
+    }
+  ],
+  "photos": {
+    "yagiz": {
+      "file": "yagiz.jpg",
+      "label": "Yağız Kaan Erdoğmuş • Eylül 2026",
+      "credit": "TheBoburshokh",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ya%C4%9F%C4%B1z_Kaan_Erdo%C4%9Fmu%C5%9F_at_the_46th_FIDE_Chess_Olympiad.jpg",
+      "note": "Arşiv fotoğrafı; boyutlandırıldı | https://creativecommons.org/licenses/by/4.0/",
+      "visualKind": "archive",
+      "sha256": "06835b67b2186fc6539baee02f2fa853b2079c96e181dfe67248d0f909c330b1",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Ya%C4%9F%C4%B1z_Kaan_Erdo%C4%9Fmu%C5%9F_at_the_46th_FIDE_Chess_Olympiad.jpg"
+    },
+    "ediz": {
+      "file": "ediz.jpg",
+      "label": "Ediz Gürel • Eylül 2026",
+      "credit": "TheBoburshokh",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ediz_G%C3%BCrel_at_the_46th_FIDE_Chess_Olympiad_%28cropped_v2%29.jpg",
+      "note": "Arşiv fotoğrafı; boyutlandırıldı | https://creativecommons.org/licenses/by/4.0/",
+      "visualKind": "archive",
+      "sha256": "01bb7f3b7a503037b1c2cd269bfb38ce56d8de3836abd5947a75ccf2f2addcf1",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Ediz_G%C3%BCrel_at_the_46th_FIDE_Chess_Olympiad_%28cropped_v2%29.jpg"
+    },
+    "palau": {
+      "file": "palau.jpg",
+      "label": "Palau Blaugrana • Mart 2010",
+      "credit": "m.caimary",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eurolliga_Bar%C3%A7a-Madrid_2010.jpg",
+      "note": "Arşiv fotoğrafı; boyutlandırıldı | https://creativecommons.org/licenses/by/2.0/",
+      "visualKind": "archive",
+      "sha256": "7ab35544f5fc10cad521b549634c9dcd643e82893a7fb3995cf005e8fbfd0033",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Eurolliga_Bar%C3%A7a-Madrid_2010.jpg"
+    }
+  }
+}

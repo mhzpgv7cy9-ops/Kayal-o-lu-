@@ -1,0 +1,78 @@
+{
+  "headlines": [
+    {
+      "name": "update-01",
+      "shot": "a",
+      "category": "TÜRKİYE • EĞİTİM",
+      "lowerThird": "MURADİYE | EĞİTİME 1 HAFTA ARA",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "Van • Muradiye",
+        "4–8 Ocak: tüm resmî ve özel eğitim kurumları",
+        "Belirlenen kamu personeli idari izinli"
+      ],
+      "narration": "Van'ın Muradiye ilçesinde eğitime bir hafta ara verilmesi kararlaştırıldı. İlçede yirmi ve yirmi bir Aralık tarihlerinde meydana gelen beş virgül yedi ve beş virgül dört büyüklüğündeki depremlerin ardından alınan karara göre dört Ocak Pazartesi gününden sekiz Ocak Cuma gününe kadar ilçedeki resmi ve özel eğitim kurumlarında ders yapılmayacak. Engelli, hamile veya kronik hastalığı bulunan kamu personeli ile sıfır altı yaş arasında çocuğu bulunan anneler de aynı günlerde idari izinli sayılacak. Karar Muradiye ilçe geneli için geçerli.",
+      "photo": [],
+      "sources": [
+        "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-depremler-nedeniyle-okullar-bir-hafta-tatil-edildi/4178138"
+      ],
+      "pauseAfterMs": 480
+    },
+    {
+      "name": "update-02",
+      "shot": "b",
+      "category": "TÜRKİYE • GIDA",
+      "lowerThird": "BEYAZ ET | BAKANLIK AÇIKLAMASI",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "Birliğe üye işletmeler: %7,6",
+        "Kapasite: %1,1 • Hayvan varlığı: %2,6",
+        "Aralık: 155,5 milyon hayvan"
+      ],
+      "narration": "Beyaz et üretimi ve arzıyla ilgili bugün yeni bir açıklama yapıldı. Tarım ve Orman Bakanlığı, bazı yetiştiricilerin üretimi durdurma girişimini değerlendirdi. Bakanlığın paylaştığı rakamlara göre ilgili birliğin üyeleri, toplam etlik kanatlı işletmelerinin yüzde yedi virgül altısını oluşturuyor. Üyelerin kayıtlı yetiştirme kapasitesinin toplam içindeki payı yüzde bir virgül bir, mevcut hayvan sayısındaki payı ise yaklaşık yüzde iki virgül altı. Aralık ayı itibarıyla ticari etlik tavuk işletmelerindeki hayvan sayısı yüz elli beş buçuk milyon olarak açıklandı.",
+      "photo": [],
+      "sources": [
+        "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama/4178163"
+      ],
+      "pauseAfterMs": 480
+    },
+    {
+      "name": "update-03",
+      "shot": "c",
+      "category": "TÜRKİYE • GIDA",
+      "lowerThird": "BEYAZ ET | ARZ VE FİYAT TAKİBİ",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "Civciv girişleri ve kesim miktarı: yıllık +%1",
+        "Bakanlık: mevcut durumda daralma yok",
+        "Fiyat ve arz izleniyor"
+      ],
+      "narration": "Bakanlık, aralık döneminde civciv girişleriyle kesim miktarlarının bir önceki yılın aynı döneminden yüzde bir daha yüksek olduğunu belirtti. Mevcut katılım düzeyinin ülke genelinde beyaz et arzını aksatacak bir üretim daralmasına yol açmasının beklenmediği bildirildi. Üretimden satışa kadar sektörün izlenmesi sürdürülecek. Açıklamada ayrıca bu gelişmenin gerekçe gösterilerek haksız fiyat artışları yapılmaması için ilgili kurumlarla birlikte piyasanın takip edileceği ifade edildi.",
+      "photo": [],
+      "sources": [
+        "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama/4178163"
+      ],
+      "pauseAfterMs": 480
+    },
+    {
+      "name": "update-04",
+      "shot": "a",
+      "category": "DÜNYA • KAMU SAĞLIĞI",
+      "lowerThird": "BİRLEŞİK KRALLIK | TÜTÜN SATIŞI",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "1 Ocak 2027 itibarıyla yürürlükte",
+        "1 Ocak 2009 ve sonrası doğumlular",
+        "Tütün ve sigara kâğıdı satışına yasak"
+      ],
+      "narration": "Birleşik Krallık'ta yeni yılın ilk günü tütün satışlarıyla ilgili yeni uygulama yürürlüğe girdi. Bir Ocak iki bin dokuz ve sonrasında doğanlara sigara, diğer tütün ürünleri, bitkisel sigara ürünleri ve sigara kağıdı satılması artık yasak. Bu düzenleme doğum tarihini esas aldığı için, ilgili kişiler yetişkinliğe ulaştıklarında da satış yasağı devam edecek. On sekiz yaşını dolduran kişilerin de bu ürünleri yasak kapsamındaki biri için satın alması suç sayılıyor. Hükümetin hedefi yeni nesilleri tütün bağımlılığından korumak.",
+      "photo": [],
+      "sources": [
+        "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
+        "https://www.gov.uk/guidance/selling-tobacco-herbal-smoking-products-and-cigarette-papers"
+      ],
+      "pauseAfterMs": 480
+    }
+  ],
+  "photos": {}
+}
