@@ -1,0 +1,46 @@
+name: 1 January main bulletin rights-cleared video inserts
+on:
+  push:
+    branches: ['staging/main-video-inserts-20270101']
+    paths: ['staging/main-video-inserts-20270101/source.zip','.github/workflows/render-main-video-inserts-20270101.yml']
+permissions:
+  contents: write
+concurrency:
+  group: main-video-inserts-20270101
+  cancel-in-progress: false
+jobs:
+  patch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        section: ['basket','rail','meteor']
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          sparse-checkout: |
+            staging/main-video-inserts-20270101
+      - name: Preserve narration and exact duration; add actual licensed moving images
+        shell: bash
+        env:
+          SECTION: ${{ matrix.section }}
+        run: |
+          set -euo pipefail
+          src="$GITHUB_WORKSPACE/staging/main-video-inserts-20270101"
+          root="$src/section$SECTION"
+          mkdir -p "$root" "$RUNNER_TEMP/inputs"
+          echo 'b68dbd7720f72d955f4a0c18dcb48db12d86f240edf1d8821832a4e72e96befc  '"$src/source.zip" | sha256sum -c -
+          unzip -q "$src/source.zip" -d "$RUNNER_TEMP/inputs"
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/python" -m pip install --disable-pip-version-check Pillow==12.0.0
+          "$RUNNER_TEMP/venv/bin/python" "$RUNNER_TEMP/inputs/patch.py" "$root" "$SECTION" "$RUNNER_TEMP/inputs"
+          git config user.name "Kayaliogluspor TV"
+          git config user.email "actions@users.noreply.github.com"
+          git add "$root"
+          git commit -m "Verified main bulletin video insert $SECTION"
+          git push origin HEAD:refs/heads/staging/main-video-inserts-20270101-part"$SECTION"
