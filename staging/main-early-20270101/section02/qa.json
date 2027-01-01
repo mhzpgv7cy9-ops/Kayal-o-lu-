@@ -1,0 +1,18 @@
+{
+  "duration": 251.0,
+  "frames": 7529,
+  "bytes": 13104452,
+  "sha256": "83faf638777639d1c5ce1159160911bc50ed7ac52cab78e96c7697aff8d10319",
+  "lufs": -16.9,
+  "truePeakDBTP": -3.1,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Galata K\u00f6pr\u00fcs\u00fc, \u0130stanbul \u2022 A\u011fustos 2012",
+    "Galata K\u00f6pr\u00fcs\u00fc, \u0130stanbul \u2022 A\u011fustos 2012"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}
