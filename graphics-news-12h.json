@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T05:03:32Z",
+  "checkedAt": "2027-01-01T05:05:10Z",
   "headlines": [
+    {
+      "source": "United Cup resmî sitesi",
+      "url": "https://www.unitedcup.com/en/media/news/croatia-kazakhstan-united-cup-2027-friday",
+      "publishedAt": "2027-01-01T05:05:10Z",
+      "category": "TENİS • MAÇ SONU",
+      "title": "Dino Prižmić, Aleksandr Şevçenko'yu 2–1 yendi",
+      "body": "4-6, 6-3, 6-4. Perth A Grubu’nda Hırvatistan ilk tekler maçını kazandı; ülke eşleşmesi henüz tamamlanmadı."
+    },
     {
       "source": "ESPN NBA maç verisi",
       "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
