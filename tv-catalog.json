@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T12:51:35Z",
+  "updatedAt": "2027-01-01T13:10:13Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -4860,6 +4860,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "1 Ocak 2027 Ana Haber. SHA, tam A/V decode, ses ve görsel QA geçti.",
       "publishedAt": "2027-01-01T12:51:35Z"
+    },
+    {
+      "id": "2ca2c08c0cb460b6d96f7e0271af5bf7473c82f97fd3d5164050775449645578",
+      "sha256": "2ca2c08c0cb460b6d96f7e0271af5bf7473c82f97fd3d5164050775449645578",
+      "title": "19.00 | Münevver Şimşek'le Ana Haber • Futbol kültürü, karate ve kulüpler",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 185,
+      "bytes": 10913961,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/21917d78339c606dcb09c92230959d4e794eef08/staging/main-more2fix-20270101/section10/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/21917d78339c606dcb09c92230959d4e794eef08/staging/main-more2fix-20270101/section10/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak 2027, özgün haberler, tarihli ve lisanslı fotoğraflar, SHA/tam decode/ses/görsel QA geçti.",
+      "publishedAt": "2027-01-01T13:10:13Z"
     }
   ],
   "retiredIds": [
