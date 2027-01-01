@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T18:38:24Z",
+  "updatedAt": "2027-01-01T18:42:52Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5550,6 +5550,51 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "1 Ocak 2027. Manisa tiyatro ve çocuk gösterileri; AIPS oylaması, 2027 Dünya Kupası. Lisanslı temsili/gerçek arşiv görselleri; tam A/V ve SHA doğrulandı.",
       "publishedAt": "2027-01-01T18:38:24Z"
+    },
+    {
+      "id": "e870ced5d496ba4682bbf5f5da5789d7260cf80bf4818bc730d8bd249e410230",
+      "sha256": "e870ced5d496ba4682bbf5f5da5789d7260cf80bf4818bc730d8bd249e410230",
+      "title": "21.00 | Çizgi Film Kuşağı • Kümesten Kaçış (2021)",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 96,
+      "bytes": 7646001,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e8cc61247f43e74f66fc9b39030e46d9469ab7c5/staging/cartoon-light-20270101/part-01.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e8cc61247f43e74f66fc9b39030e46d9469ab7c5/staging/cartoon-light-20270101/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV (özgün düzenleme ve müzik)",
+      "notes": "Açık lisanslı / kamu malı film, kaynak kredileri ve özgün müzik korunmuştur. 720p30 AAC48 stereo. Hafif, ayrı dosya; tam A/V SHA doğrulandı.",
+      "publishedAt": "2027-01-01T18:42:52Z"
+    },
+    {
+      "id": "30764924ddc47ef5aa435df1ab30f8c995cf6120efb4c99d4688ae9565e4c218",
+      "sha256": "30764924ddc47ef5aa435df1ab30f8c995cf6120efb4c99d4688ae9565e4c218",
+      "title": "21.00 | Çizgi Film Kuşağı • Indigo (2016)",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 213,
+      "bytes": 15044045,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e8cc61247f43e74f66fc9b39030e46d9469ab7c5/staging/cartoon-light-20270101/part-02.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e8cc61247f43e74f66fc9b39030e46d9469ab7c5/staging/cartoon-light-20270101/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV (özgün düzenleme ve müzik)",
+      "notes": "Açık lisanslı / kamu malı film, kaynak kredileri ve özgün müzik korunmuştur. 720p30 AAC48 stereo. Hafif, ayrı dosya; tam A/V SHA doğrulandı.",
+      "publishedAt": "2027-01-01T18:42:52Z"
+    },
+    {
+      "id": "07cf72c8e7727241f3d77f46f330e9914420bfb2899064fc6f3d65a1f15ee634",
+      "sha256": "07cf72c8e7727241f3d77f46f330e9914420bfb2899064fc6f3d65a1f15ee634",
+      "title": "21.00 | Çizgi Film Kuşağı • Hayal Dünyası (1908)",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 104,
+      "bytes": 7534020,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e8cc61247f43e74f66fc9b39030e46d9469ab7c5/staging/cartoon-light-20270101/part-03.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e8cc61247f43e74f66fc9b39030e46d9469ab7c5/staging/cartoon-light-20270101/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV (özgün düzenleme ve müzik)",
+      "notes": "Açık lisanslı / kamu malı film, kaynak kredileri ve özgün müzik korunmuştur. 720p30 AAC48 stereo. Hafif, ayrı dosya; tam A/V SHA doğrulandı.",
+      "publishedAt": "2027-01-01T18:42:52Z"
     }
   ],
   "retiredIds": [
@@ -5606,7 +5651,8 @@
     "e6f835c82adc706a20d134f676075357d2af2c3dd4455840301a19ab506728f4",
     "107fdfff843e99a6dd26766d77740bb9ddbbd9d46eb2c85ab40660a7fa3a03ee",
     "38aac67601a635cae12d68a1e0b6bce64229d9abcc74e3e33912e4e58987b0f1",
-    "4220ef513e9aaff99cc0ef835a6fee9b3ca8de15efeba4b0e319c072399ec19d"
+    "4220ef513e9aaff99cc0ef835a6fee9b3ca8de15efeba4b0e319c072399ec19d",
+    "35c79bfdda7818a8945ad130fa47d26022af2460573cda01ecc564bad6fa1edd"
   ],
   "hiddenArchiveIds": [
     "608429586d95a4244f9d0eb2b10a9b1ebffbfdf460ea5083af411155f46e3635",
