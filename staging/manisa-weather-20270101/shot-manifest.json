@@ -1,0 +1,135 @@
+[
+  {
+    "name": "00-opening",
+    "frames": 511,
+    "sourceSeconds": 16.73,
+    "peakDb": -9.9,
+    "rmsDb": -19.22
+  },
+  {
+    "name": "01-district",
+    "frames": 344,
+    "sourceSeconds": 11.16,
+    "peakDb": -9.9,
+    "rmsDb": -19.79
+  },
+  {
+    "name": "02-district",
+    "frames": 346,
+    "sourceSeconds": 11.24,
+    "peakDb": -9.9,
+    "rmsDb": -19.76
+  },
+  {
+    "name": "03-district",
+    "frames": 318,
+    "sourceSeconds": 10.32,
+    "peakDb": -9.9,
+    "rmsDb": -19.72
+  },
+  {
+    "name": "04-district",
+    "frames": 385,
+    "sourceSeconds": 12.53,
+    "peakDb": -9.9,
+    "rmsDb": -19.58
+  },
+  {
+    "name": "05-district",
+    "frames": 354,
+    "sourceSeconds": 11.49,
+    "peakDb": -9.9,
+    "rmsDb": -19.61
+  },
+  {
+    "name": "06-district",
+    "frames": 374,
+    "sourceSeconds": 12.17,
+    "peakDb": -9.9,
+    "rmsDb": -19.63
+  },
+  {
+    "name": "07-district",
+    "frames": 351,
+    "sourceSeconds": 11.41,
+    "peakDb": -9.9,
+    "rmsDb": -19.74
+  },
+  {
+    "name": "08-district",
+    "frames": 348,
+    "sourceSeconds": 11.32,
+    "peakDb": -9.9,
+    "rmsDb": -19.75
+  },
+  {
+    "name": "09-district",
+    "frames": 374,
+    "sourceSeconds": 12.17,
+    "peakDb": -9.9,
+    "rmsDb": -19.77
+  },
+  {
+    "name": "10-district",
+    "frames": 346,
+    "sourceSeconds": 11.24,
+    "peakDb": -9.9,
+    "rmsDb": -19.58
+  },
+  {
+    "name": "11-district",
+    "frames": 342,
+    "sourceSeconds": 11.12,
+    "peakDb": -9.9,
+    "rmsDb": -19.78
+  },
+  {
+    "name": "12-district",
+    "frames": 352,
+    "sourceSeconds": 11.45,
+    "peakDb": -9.9,
+    "rmsDb": -19.57
+  },
+  {
+    "name": "13-district",
+    "frames": 396,
+    "sourceSeconds": 12.89,
+    "peakDb": -9.9,
+    "rmsDb": -19.54
+  },
+  {
+    "name": "14-district",
+    "frames": 340,
+    "sourceSeconds": 11.04,
+    "peakDb": -9.9,
+    "rmsDb": -19.43
+  },
+  {
+    "name": "15-district",
+    "frames": 474,
+    "sourceSeconds": 15.49,
+    "peakDb": -9.9,
+    "rmsDb": -19.65
+  },
+  {
+    "name": "16-district",
+    "frames": 320,
+    "sourceSeconds": 10.36,
+    "peakDb": -9.9,
+    "rmsDb": -19.7
+  },
+  {
+    "name": "17-district",
+    "frames": 433,
+    "sourceSeconds": 14.13,
+    "peakDb": -9.9,
+    "rmsDb": -19.61
+  },
+  {
+    "name": "18-closing",
+    "frames": 837,
+    "sourceSeconds": 27.59,
+    "peakDb": -9.9,
+    "rmsDb": -19.09
+  }
+]
