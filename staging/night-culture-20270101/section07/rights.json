@@ -1,0 +1,59 @@
+{
+  "date": "2027-01-01",
+  "title": "Gece Bülteni • Kültür bilim ve Ege ajandası",
+  "photos": {
+    "kekova": {
+      "file": "kekova.jpg",
+      "label": "Kekova Kıyıları • 2023 (batık gemi değil)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sunken_City_Ruins_in_Kekova.jpg",
+      "credit": "JamesDavidShoots",
+      "note": "Temsili stok fotoğraf | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "0d02ddb194299ef7b45ee449e6a29150060e00b55c1c10a748e28e5f2ab9dce9",
+      "originalAssetSha256": "4cae73f166c0e0495cdf30668a6d58843b57de9380b8336ae959b896cdce7dc4",
+      "visualKind": "representative"
+    },
+    "aassm": {
+      "file": "aassm.jpg",
+      "label": "Ahmed Adnan Saygun Sanat Merkezi • 2013",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ahmed_Adnan_Saygun_Arts_Center.jpg",
+      "credit": "Ilgazdoğa",
+      "note": "Arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "66bbdf0254aa03cc67c78c642dbf4b80c442799cbd801e26d04ca79c01e97084",
+      "originalAssetSha256": "5bc7f36f6d708ef81f43783c955e89af297f13ddc69e5fbddfde4f494722bae7",
+      "visualKind": "archive"
+    },
+    "robot": {
+      "file": "robot.jpg",
+      "label": "Eğitim robotu • temsili",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Robot_educativo_5.jpg",
+      "credit": "Diego Fernando Marin",
+      "note": "Temsili stok fotoğraf | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "01ceb3b0d09dfe182464b789e7b1171ea7373be5f996bf0d1007bdf2c6a38b77",
+      "originalAssetSha256": "f972cde99adda12a47c3df8bc2d9c93bd47fb6f80cd1875a6c37118af97b483e",
+      "visualKind": "representative"
+    },
+    "kekova2": {
+      "file": "kekova2.jpg",
+      "label": "Kekova kıyı kalıntıları • 2014",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kekova_-_versunkene_lykische_Stadt.JPG",
+      "credit": "Gisela s",
+      "note": "Temsili stok fotoğraf | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "34fd9286fad066fa813f32732feab5b709c91124c5432a90a0563d63a1525965",
+      "originalAssetSha256": "44ba2709a0d39218b4836a16a63c63524a2a64c719f6c0cca6c31eaabeb52c5b",
+      "visualKind": "representative"
+    }
+  },
+  "facts": [
+    "https://www.aa.com.tr/tr/kultur/kekova-batigi-bbcnin-2026nin-en-onemli-bilimsel-kesifleri-listesinde-ilk-sirada-yer-aldi/4177951",
+    "https://www.aa.com.tr/tr/kultur/muzelere-bu-yil-11-bin-300-eser-kazandirildi/4172316",
+    "https://www.deneyap.org/tr/duyurular/deneyap-kis-okulu-basliyor/",
+    "https://www.izmir.bel.tr/tr/Haberler/aassm-de-yeni-yilin-ilk-ayi-sanatla-dolu-gececek/60128/156",
+    "https://www.izmir.bel.tr/tr/Haberler/yeniden-sinematek-vicdanin-sesine-kulak-veriyor/60129/156",
+    "https://www.izmir.bel.tr/tr/Haberler/hynek-in-yeni-yuvasi-izmir-dogal-yasam-parki/60160/156"
+  ],
+  "rights": "Original summarised facts and narration. Explicit ARŞİV or TEMSİLİ GÖRSEL label on all illustrations, no protected film footage, no music."
+}

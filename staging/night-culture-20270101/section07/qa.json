@@ -1,0 +1,23 @@
+{
+  "duration": 360.7,
+  "frames": 10819,
+  "bytes": 24867593,
+  "sha256": "5d464396b4ba30dca0f1e8d6e68961e7f89dddd83014a1875889765ef71d4c90",
+  "lufs": -16.0,
+  "truePeakDBTP": -3.6,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Kekova K\u0131y\u0131lar\u0131 \u2022 2023 (bat\u0131k gemi de\u011fil)",
+    "Kekova k\u0131y\u0131 kal\u0131nt\u0131lar\u0131 \u2022 2014",
+    "Kekova K\u0131y\u0131lar\u0131 \u2022 2023 (bat\u0131k gemi de\u011fil)",
+    "E\u011fitim robotu \u2022 temsili",
+    "Ahmed Adnan Saygun Sanat Merkezi \u2022 2013",
+    "Ahmed Adnan Saygun Sanat Merkezi \u2022 2013",
+    "Ahmed Adnan Saygun Sanat Merkezi \u2022 2013"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}

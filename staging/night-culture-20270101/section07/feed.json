@@ -1,0 +1,213 @@
+{
+  "headlines": [
+    {
+      "name": "culture-night-01",
+      "shot": "c",
+      "lowerThird": "KEKOVA | TÜRKİYE’NİN ARKEOLOJİ KEŞFİ",
+      "category": "KÜLTÜR • ARKEOLOJİ",
+      "subtitle": "1 Ocak • yeni açıklama",
+      "rows": [
+        "Antalya, Kekova açıkları",
+        "Yaklaşık 4.700 yıllık batık",
+        "2026 bilim keşifleri seçkisi"
+      ],
+      "narration": "Türkiye'nin su altı arkeolojisi, yeni yılın ilk gününde uluslararası bilim gündemine yeniden geldi. Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Antalya'da Kekova Adası açıklarında bulunan gemi batığının İngiliz yayın kuruluşu BBC'nin geçen yılın önemli bilimsel keşiflerini ele alan seçkisinin başında yer aldığını duyurdu. Keşfin geçmişi yaklaşık dört bin yedi yüz yıl öncesine uzanıyor. Araştırmacılar, deniz dibinde bulunan eserlerin Erken Tunç Çağı ticaretinin anlaşılmasına katkı sağladığını belirtiyor. Ekranımızda Kekova kıyılarının önceki yıllardan görüntüsü var. Bugünkü haber, adanın kıyısında herkesçe bilinen batık şehirden farklı olarak adanın açıklarında araştırılan antik gemi kalıntılarıyla ilgili.",
+      "photo": [
+        "kekova",
+        "kekova2"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.aa.com.tr/tr/kultur/kekova-batigi-bbcnin-2026nin-en-onemli-bilimsel-kesifleri-listesinde-ilk-sirada-yer-aldi/4177951"
+      ]
+    },
+    {
+      "name": "culture-night-02",
+      "shot": "b",
+      "lowerThird": "ARKEOLOJİ | 2026 BİLANÇOSU",
+      "category": "KÜLTÜR • ARKEOLOJİ",
+      "subtitle": "Yıl sonu açıklaması",
+      "rows": [
+        "795 kazı ve araştırma",
+        "11.300 eser müzelere kazandırıldı",
+        "Geleceğe Miras Projesi"
+      ],
+      "narration": "Türkiye'de arkeoloji araştırmaları yalnızca su altında sürmüyor. Kültür ve Turizm Bakanlığının aralık ayının sonunda yayımlanan bilgilerine göre geçen yıl yedi yüz doksan beş arkeolojik kazı ve araştırma gerçekleştirildi. On bir bin üç yüz eser müzelere kazandırıldı. Geleceğe Miras Projesi, kazı çalışmalarının yıl içine yayılmasını ve kültür varlıklarının korunmasını destekleyen çalışmalar arasında. Kekova örneğinde olduğu gibi bilimsel kazı, yalnızca ortaya çıkarılan bir nesne değil, o nesnenin bulunduğu çevre ve tarihsel bağlantıları açısından da önem taşıyor. Araştırmanın sonuçları tam olarak değerlendirildikten sonra eski toplumların günlük yaşamı, ticaret yolları ve malzeme kullanımı hakkında yeni bilgiler ediniliyor.",
+      "photo": [
+        "kekova"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.aa.com.tr/tr/kultur/kekova-batigi-bbcnin-2026nin-en-onemli-bilimsel-kesifleri-listesinde-ilk-sirada-yer-aldi/4177951",
+        "https://www.aa.com.tr/tr/kultur/muzelere-bu-yil-11-bin-300-eser-kazandirildi/4172316"
+      ]
+    },
+    {
+      "name": "culture-night-03",
+      "shot": "a",
+      "lowerThird": "EĞİTİM | DENEYAP KIŞ OKULU",
+      "category": "BİLİM • EĞİTİM",
+      "subtitle": "Yarıyıl tatili programı",
+      "rows": [
+        "5. ve 6. sınıf öğrencileri",
+        "3 gün, günde 4 saat",
+        "12 saat uygulamalı eğitim"
+      ],
+      "narration": "Yarıyıl tatili için bilim ve teknolojiye ilgi duyan çocuklara yönelik yeni bir eğitim programı düzenleniyor. Deneyap Teknoloji Atölyeleri beşinci ve altıncı sınıf öğrencileri için kış okulu hazırladı. Eğitim toplam on iki saat sürecek. Üç gün boyunca her gün dört saat yüz yüze çalışma yapılacak. Programda tasarım odaklı düşünmenin temel becerileri işlenecek. Öğrencilerin bir sorunu tanımlaması, farklı çözüm yolları düşünmesi ve fikirlerini geliştirip uygulaması hedefleniyor. Kontenjan sınırlı olduğu için başvuruların ardından seçilen öğrencilere ders günleri bildirilecek. Halihazırda Deneyap eğitiminde olan veya eğitim hakkı kazanmış öğrenciler bu ayrı programa dahil olmayacak. Ayrıntılar kurumun resmî duyuru sayfasından öğrenilebiliyor.",
+      "photo": [
+        "robot"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.deneyap.org/tr/duyurular/deneyap-kis-okulu-basliyor/"
+      ]
+    },
+    {
+      "name": "culture-night-04",
+      "shot": "c",
+      "lowerThird": "İZMİR | SAYGUN’A ANMA KONSERLERİ",
+      "category": "KÜLTÜR • ETKİNLİK",
+      "subtitle": "6 ve 8 Ocak • 20.00",
+      "rows": [
+        "6 Ocak İzmir Oda Orkestrası",
+        "7 Ocak Vienna Mozart Orchestra",
+        "8 Ocak İzmir Devlet Senfoni Orkestrası"
+      ],
+      "narration": "İzmir'in ocak ayı kültür ve sanat takviminde Ahmed Adnan Saygun Sanat Merkezi önemli bir yer tutuyor. Merkezin yeni yılın ilk konseri altı ocakta saat yirmide İzmir Oda Orkestrası tarafından gerçekleştirilecek. Program, merkeze adını veren Ahmed Adnan Saygun'un anısına düzenleniyor. Yedi ocakta aynı saatte Vienna Mozart Orchestra yeni yıl konseriyle sahne alacak. Sekiz ocak cuma günü ise İzmir Devlet Senfoni Orkestrası, Saygun'u anma konserinde dinleyicilerle buluşacak. Şef Ari Rasilainen yönetimindeki sekiz ocak konserinin solisti piyanist İlyun Bürkev olacak. Bu üç etkinlik Büyük Salonda gerçekleştirilecek. Katılmak isteyenler belediyenin ve sanat merkezinin güncel etkinlik takviminden ayrıntıları kontrol edebilir.",
+      "photo": [
+        "aassm"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.izmir.bel.tr/tr/Haberler/aassm-de-yeni-yilin-ilk-ayi-sanatla-dolu-gececek/60128/156"
+      ]
+    },
+    {
+      "name": "culture-night-05",
+      "shot": "b",
+      "lowerThird": "İZMİR | OCAK KONSER VE ATÖLYELERİ",
+      "category": "KÜLTÜR • ETKİNLİK",
+      "subtitle": "9–21 Ocak",
+      "rows": [
+        "9 Ocak 14.00 çocuk drama atölyesi",
+        "9 Ocak 20.00 Fazıl Say",
+        "12 Ocak 20.00 ücretsiz koro konseri",
+        "21 Ocak 19.30 ücretsiz karikatür töreni"
+      ],
+      "narration": "Sanat merkezinin dokuz ocak cumartesi günü programında çocuklara yönelik bir yaratıcı drama atölyesi ve akşam konseri bulunuyor. Saat on dörtte Müzik Kütüphanesinde çocuklar için Aklımdan Çizgiler Geçiyor atölyesi yapılacak. Aynı akşam saat yirmide piyanist Fazıl Say, iki bin yirmi yedi Beethoven yılı konserleri kapsamında Büyük Salonda sahne alacak. On iki ocakta İzmir Büyükşehir Belediyesi Klasik Türk Müziği Korosu saat yirmide ücretsiz bir konser verecek. Yirmi bir ocakta saat on dokuz otuzda onuncu Eflatun Nuri Ulusal Karikatür Yarışmasının ödül töreni yapılacak. Bu etkinliği de sanatseverler ücretsiz izleyebilecek. Atölyelerde kayıt şartını ve konserlerde bilet koşullarını etkinlik öncesinde kontrol etmek gerekiyor.",
+      "photo": [
+        "aassm"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.izmir.bel.tr/tr/Haberler/aassm-de-yeni-yilin-ilk-ayi-sanatla-dolu-gececek/60128/156"
+      ]
+    },
+    {
+      "name": "culture-night-06",
+      "shot": "a",
+      "lowerThird": "İZMİR | ÜCRETSİZ SERGİLER",
+      "category": "KÜLTÜR • SERGİ",
+      "subtitle": "5–29 Ocak • AASSM",
+      "rows": [
+        "5–15 Ocak: TJK 13. Resim Yarışması",
+        "6–29 Ocak: Halikarnas Balıkçısı Merhaba",
+        "8–27 Ocak: Yıldız Şima seramik",
+        "8–29 Ocak: Omo Vadisi fotoğraf",
+        "19–29 Ocak: Tüketmeden fotoğraf"
+      ],
+      "narration": "İzmir'de ocak ayı boyunca ücretsiz gezilebilecek sergiler de var. Ahmed Adnan Saygun Sanat Merkezinin giriş kat galerilerinde beş ile on beş ocak arasında Türkiye Jokey Kulübünün on üçüncü resim yarışmasının sergisi düzenlenecek. Altı ocaktan yirmi dokuz ocağa kadar Halikarnas Balıkçısı Cevat Şakir Kabaağaçlı'nın Merhaba adlı resim sergisi üst kat doğu galerisinde ziyaret edilebilecek. Sekiz ocakta Yıldız Şima'ya Saygı adlı seramik sergisi ve Yüzler ve Kökler Omo Vadisi fotoğraf sergisi açılacak. On dokuz ocakta ise Tüketmeden adlı fotoğraf sergisi ziyaretçileriyle buluşacak. Belediyenin açıkladığı programa göre bu beş sergiyi gezmek için giriş ücreti ödenmeyecek.",
+      "photo": [
+        "aassm"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.izmir.bel.tr/tr/Haberler/aassm-de-yeni-yilin-ilk-ayi-sanatla-dolu-gececek/60128/156"
+      ]
+    },
+    {
+      "name": "culture-night-07",
+      "shot": "c",
+      "lowerThird": "İZMİR | YENİDEN SİNEMATEK",
+      "category": "KÜLTÜR • SİNEMA",
+      "subtitle": "Her perşembe 19.30 • Elhamra",
+      "rows": [
+        "7 Ocak Başkanın Bütün Adamları",
+        "14 Ocak Demir Dev",
+        "21 Ocak Her Devrin Adamı",
+        "28 Ocak NAZA"
+      ],
+      "narration": "Sinemaseverler için İzmir'de ocak ayının perşembe akşamlarında dört film gösterimi planlandı. Yeniden Sinematek'in Vicdanın Sesi seçkisi, Elhamra Sahnesinde saat on dokuz otuzda izleyiciyle buluşacak. Yedi ocakta Watergate soruşturmasını konu alan Başkanın Bütün Adamları, on dört ocakta dostluk ve dayanışma temasını işleyen Demir Dev, yirmi bir ocakta tarihsel bir vicdan mücadelesine odaklanan Her Devrin Adamı gösterilecek. Yirmi sekiz ocakta ise iki bin yirmi altı yapımı NAZA belgeseli programda yer alacak. Seçkide gazetecilik, ahlaki seçimler ve savaşın toplum üzerindeki etkileri gibi birbirinden farklı konular ele alınıyor. Gösterim tarihleri ve salon bilgileri İzmir Büyükşehir Belediyesinin etkinlik duyurusunda yer alıyor.",
+      "photo": [],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.izmir.bel.tr/tr/Haberler/yeniden-sinematek-vicdanin-sesine-kulak-veriyor/60129/156"
+      ]
+    },
+    {
+      "name": "culture-night-08",
+      "shot": "b",
+      "lowerThird": "İZMİR | HYNEK YENİ YUVASINDA",
+      "category": "EGE • DOĞAL YAŞAM",
+      "subtitle": "1 Ocak belediye açıklaması",
+      "rows": [
+        "14 yaşında Nubiyan zürafası",
+        "Yaklaşık 450 km yolculuk",
+        "18 dönümlük yaşam alanı",
+        "7 aylık uyum süreci"
+      ],
+      "narration": "İzmir'den günün bir başka haberi doğal yaşam parkından. Darıca'daki hayvanat bahçesinin kapanmasının ardından yeni bir yaşam alanına ihtiyaç duyan on dört yaşındaki Nubiyan zürafası Hynek, İzmir Doğal Yaşam Parkındaki uyum sürecini tamamladı. İzmir Büyükşehir Belediyesi, Çekya'nın Prag kentinde doğan hayvanın Kocaeli'den İzmir'e yaklaşık dört yüz elli kilometrelik bir yolculuk gerçekleştirdiğini açıkladı. Transfer ve uyum çalışmaları toplam on dört aylık hazırlıkla yürütüldü. Belediyenin bilgisine göre zürafa yedi aylık uyum süresinin ardından on sekiz dönümlük yaşam alanında iki diğer zürafayla birlikte bulunuyor. Hayvan taşımacılığında koşulların dikkatle planlanması, uzun yolculuk sırasındaki stresin azaltılması açısından önemli.",
+      "photo": [],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.izmir.bel.tr/tr/Haberler/hynek-in-yeni-yuvasi-izmir-dogal-yasam-parki/60160/156"
+      ]
+    }
+  ],
+  "photos": {
+    "kekova": {
+      "file": "kekova.jpg",
+      "label": "Kekova Kıyıları • 2023 (batık gemi değil)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sunken_City_Ruins_in_Kekova.jpg",
+      "credit": "JamesDavidShoots",
+      "note": "Temsili stok fotoğraf | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "0d02ddb194299ef7b45ee449e6a29150060e00b55c1c10a748e28e5f2ab9dce9",
+      "originalAssetSha256": "4cae73f166c0e0495cdf30668a6d58843b57de9380b8336ae959b896cdce7dc4",
+      "visualKind": "representative"
+    },
+    "aassm": {
+      "file": "aassm.jpg",
+      "label": "Ahmed Adnan Saygun Sanat Merkezi • 2013",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ahmed_Adnan_Saygun_Arts_Center.jpg",
+      "credit": "Ilgazdoğa",
+      "note": "Arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "66bbdf0254aa03cc67c78c642dbf4b80c442799cbd801e26d04ca79c01e97084",
+      "originalAssetSha256": "5bc7f36f6d708ef81f43783c955e89af297f13ddc69e5fbddfde4f494722bae7",
+      "visualKind": "archive"
+    },
+    "robot": {
+      "file": "robot.jpg",
+      "label": "Eğitim robotu • temsili",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Robot_educativo_5.jpg",
+      "credit": "Diego Fernando Marin",
+      "note": "Temsili stok fotoğraf | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "01ceb3b0d09dfe182464b789e7b1171ea7373be5f996bf0d1007bdf2c6a38b77",
+      "originalAssetSha256": "f972cde99adda12a47c3df8bc2d9c93bd47fb6f80cd1875a6c37118af97b483e",
+      "visualKind": "representative"
+    },
+    "kekova2": {
+      "file": "kekova2.jpg",
+      "label": "Kekova kıyı kalıntıları • 2014",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kekova_-_versunkene_lykische_Stadt.JPG",
+      "credit": "Gisela s",
+      "note": "Temsili stok fotoğraf | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "34fd9286fad066fa813f32732feab5b709c91124c5432a90a0563d63a1525965",
+      "originalAssetSha256": "44ba2709a0d39218b4836a16a63c63524a2a64c719f6c0cca6c31eaabeb52c5b",
+      "visualKind": "representative"
+    }
+  }
+}
