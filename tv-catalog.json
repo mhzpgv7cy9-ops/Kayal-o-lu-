@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T14:05:10Z",
+  "updatedAt": "2027-01-01T14:09:50Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5070,6 +5070,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "1 Ocak gece bülteni özgün metin, hakları doğrulanmış gerçek arşiv fotoğrafları. SHA, tam decode, ses ve görsel QA tamam.",
       "publishedAt": "2027-01-01T14:05:10Z"
+    },
+    {
+      "id": "a0eefb556813f4a9b8fbd2fba090c040fb451006b370dc7bb563494b7f86ef19",
+      "sha256": "a0eefb556813f4a9b8fbd2fba090c040fb451006b370dc7bb563494b7f86ef19",
+      "title": "19.00 | Münevver Şimşek'le Ana Haber • Akhisar'da son yolculuk",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 68,
+      "bytes": 3778639,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/88a6f336149fe9bec4ea9fb4b1d8aea7ec5c4430/staging/main-funeral-20270101/section12/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/88a6f336149fe9bec4ea9fb4b1d8aea7ec5c4430/staging/main-funeral-20270101/section12/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak yeni cenaze haberi, kullanıcıya ait taziye ve 2025 maç arşivi görselleri tarihli; özgün anlatım. Tam decode, SHA, ses ve görsel QA tamam.",
+      "publishedAt": "2027-01-01T14:09:50Z"
     }
   ],
   "retiredIds": [
