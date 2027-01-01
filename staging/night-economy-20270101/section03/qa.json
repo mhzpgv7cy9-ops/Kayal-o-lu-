@@ -1,0 +1,24 @@
+{
+  "duration": 266.4,
+  "frames": 7992,
+  "bytes": 17444837,
+  "sha256": "e6f835c82adc706a20d134f676075357d2af2c3dd4455840301a19ab506728f4",
+  "lufs": -17.0,
+  "truePeakDBTP": -5.2,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Ankara YHT Gar\u0131 \u2022 2018",
+    "Marmaray, Suadiye istasyonu \u2022 20.04.2025",
+    "Ankara YHT Gar\u0131 \u2022 2018",
+    "Marmaray, Suadiye istasyonu \u2022 20.04.2025",
+    "Ankara YHT Gar\u0131 \u2022 2018",
+    "Gebze do\u011fal gaz santrali \u2022 ar\u015fiv",
+    "TCMB Ankara binas\u0131 \u2022 2014",
+    "TCMB Ankara binas\u0131 \u2022 2014"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}
