@@ -1,0 +1,131 @@
+[
+  {
+    "name": "00-opening",
+    "type": "open",
+    "narration": "Öğle haberlerimizin sonunda Manisa ve ilçelerinin hava durumuna bakalım. Meteoroloji Genel Müdürlüğü verilerini bir Ocak, saat on yirmi dört itibarıyla kontrol ettik. Üç günlük tahmin ve istasyonun son ölçümü ekranda ayrı. Sıcaklık aralıkları günlük en düşük ve en yüksek değerlerdir."
+  },
+  {
+    "name": "01-district",
+    "type": "district",
+    "district": "Akhisar",
+    "districtIndex": 1,
+    "narration": "Akhisar. Bugün çok bulutlu, üç ile on dört derece arası. Yarın sağanak yağışlı, yedi ile on altı derece arası. Son ölçüm saat on yirmi üç, iki tam onda dokuz derece."
+  },
+  {
+    "name": "02-district",
+    "type": "district",
+    "district": "Ahmetli",
+    "districtIndex": 2,
+    "narration": "Ahmetli. Bugün çok bulutlu, dört ile on dört derece arası. Yarın sağanak yağışlı, yedi ile on altı derece arası. Son ölçüm saat on yirmi üç, yedi derece."
+  },
+  {
+    "name": "03-district",
+    "type": "district",
+    "district": "Alaşehir",
+    "districtIndex": 3,
+    "narration": "Alaşehir. Bugün çok bulutlu, beş ile on beş derece arası. Yarın sağanak yağışlı, sekiz ile on altı derece arası. Son ölçüm saat on yirmi üç, sekiz buçuk derece."
+  },
+  {
+    "name": "04-district",
+    "type": "district",
+    "district": "Demirci",
+    "districtIndex": 4,
+    "narration": "Demirci. Bugün çok bulutlu, dört ile on üç derece arası. Yarın sağanak yağışlı, altı ile on dört derece arası. Son ölçüm saat on yirmi üç, dokuz tam onda iki derece."
+  },
+  {
+    "name": "05-district",
+    "type": "district",
+    "district": "Gölmarmara",
+    "districtIndex": 5,
+    "narration": "Gölmarmara. Bugün çok bulutlu, dört ile on dört derece arası. Yarın sağanak yağışlı, yedi ile on beş derece arası. Son ölçüm saat on yirmi üç, beş tam onda dört derece."
+  },
+  {
+    "name": "06-district",
+    "type": "district",
+    "district": "Gördes",
+    "districtIndex": 6,
+    "narration": "Gördes. Bugün çok bulutlu, dört ile on dört derece arası. Yarın sağanak yağışlı, yedi ile on beş derece arası. Son ölçüm saat on yirmi üç, yedi tam onda iki derece."
+  },
+  {
+    "name": "07-district",
+    "type": "district",
+    "district": "Kırkağaç",
+    "districtIndex": 7,
+    "narration": "Kırkağaç. Bugün çok bulutlu, dört ile on dört derece arası. Yarın sağanak yağışlı, altı ile on beş derece arası. Son ölçüm saat on yirmi üç, beş tam onda iki derece."
+  },
+  {
+    "name": "08-district",
+    "type": "district",
+    "district": "Köprübaşı",
+    "districtIndex": 8,
+    "narration": "Köprübaşı. Bugün çok bulutlu, dört ile on dört derece arası. Yarın sağanak yağışlı, altı ile on beş derece arası. Son ölçüm saat on yirmi üç, dört tam onda dokuz derece."
+  },
+  {
+    "name": "09-district",
+    "type": "district",
+    "district": "Kula",
+    "districtIndex": 9,
+    "narration": "Kula. Bugün çok bulutlu, üç ile on dört derece arası. Yarın sağanak yağışlı, altı ile on beş derece arası. Son ölçüm saat on yirmi üç, beş tam onda bir derece."
+  },
+  {
+    "name": "10-district",
+    "type": "district",
+    "district": "Salihli",
+    "districtIndex": 10,
+    "narration": "Salihli. Bugün çok bulutlu, beş ile on beş derece arası. Yarın sağanak yağışlı, sekiz ile on altı derece arası. Son ölçüm saat on yirmi üç, sekiz tam onda üç derece."
+  },
+  {
+    "name": "11-district",
+    "type": "district",
+    "district": "Sarıgöl",
+    "districtIndex": 11,
+    "narration": "Sarıgöl. Bugün çok bulutlu, dört ile on beş derece arası. Yarın sağanak yağışlı, yedi ile on altı derece arası. Son ölçüm saat on yirmi üç, altı tam onda bir derece."
+  },
+  {
+    "name": "12-district",
+    "type": "district",
+    "district": "Saruhanlı",
+    "districtIndex": 12,
+    "narration": "Saruhanlı. Bugün çok bulutlu, üç ile on dört derece arası. Yarın sağanak yağışlı, yedi ile on altı derece arası. Son ölçüm saat on yirmi üç, yedi derece."
+  },
+  {
+    "name": "13-district",
+    "type": "district",
+    "district": "Selendi",
+    "districtIndex": 13,
+    "narration": "Selendi. Bugün çok bulutlu, dört ile on dört derece arası. Yarın sağanak yağışlı, altı ile on beş derece arası. Son ölçüm saat on yirmi üç, iki derece."
+  },
+  {
+    "name": "14-district",
+    "type": "district",
+    "district": "Soma",
+    "districtIndex": 14,
+    "narration": "Soma. Bugün çok bulutlu, dört ile on beş derece arası. Yarın sağanak yağışlı, sekiz ile on altı derece arası. Son ölçüm saat on yirmi üç, sekiz buçuk derece."
+  },
+  {
+    "name": "15-district",
+    "type": "district",
+    "district": "Şehzadeler",
+    "districtIndex": 15,
+    "narration": "Şehzadeler. Bugün parçalı bulutlu, iki ile on üç derece arası. Yarın gök gürültülü sağanak yağışlı, on ile on beş derece arası. Son ölçüm saat on yirmi üç, üç tam onda altı derece. Şehzadeler ile Yunusemre ortak Manisa merkez istasyonunu kullanıyor."
+  },
+  {
+    "name": "16-district",
+    "type": "district",
+    "district": "Turgutlu",
+    "districtIndex": 16,
+    "narration": "Turgutlu. Bugün çok bulutlu, dört ile on dört derece arası. Yarın sağanak yağışlı, yedi ile on altı derece arası. Son ölçüm saat on yirmi üç, beş tam onda yedi derece."
+  },
+  {
+    "name": "17-district",
+    "type": "district",
+    "district": "Yunusemre",
+    "districtIndex": 17,
+    "narration": "Yunusemre. Bugün parçalı bulutlu, iki ile on üç derece arası. Yarın gök gürültülü sağanak yağışlı, on ile on beş derece arası. Son ölçüm saat on yirmi üç, üç tam onda altı derece. Manisa merkez verileri Şehzadeler ile ortak."
+  },
+  {
+    "name": "18-closing",
+    "type": "end",
+    "narration": "Manisa genelinde tahminler ilçelere göre değişiklik gösterebilir. iki Ocak için veri bulunan ilçeler arasında en düşük sıcaklık altı, tahmin edilen en yüksek sıcaklık on altı derece. Yarın hava olayı tahmini bulunan on yedi ilçenin on yedi tanesinde yağışlı hava öngörülüyor. Bunlar istasyon gözlemlerinden farklı olan günlük tahminlerdir. Gün içinde değişebilecek hava koşulları ve resmi meteorolojik uyarılar için Meteoroloji Genel Müdürlüğünün duyurularını takip edebilirsiniz."
+  }
+]

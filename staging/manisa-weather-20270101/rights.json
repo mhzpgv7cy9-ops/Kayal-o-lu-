@@ -1,0 +1,23 @@
+{
+  "title": "Manisa • 17 ilçe hava tahmini 12:00",
+  "source": "T.C. Meteoroloji Genel Müdürlüğü, public district-centre daily forecast and station observation factual data",
+  "officialWebsite": "https://www.mgm.gov.tr/tahmin/il-ve-ilceler.aspx?il=Manisa",
+  "regionalWebsite": "https://izmir.mgm.gov.tr/tahmin-tum-merkezler.aspx?i=MANISA",
+  "legend": "https://www.mgm.gov.tr/site/yardim1.aspx?=Simgeler2",
+  "retrievedTSI": "2027-01-01T10:24:24.625025+03:00",
+  "dailyValidity": [
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+  ],
+  "dataRights": "Original selection and transformation of factual publicly published meteorological values. No official MGM logo, weather-icon artwork, map imagery, third-party clips or recordings reproduced; no affiliation or endorsement implied. Public source attributed on screen. No use of paid meteorological products.",
+  "method": "MGM district centre IDs verified, daily forecast dates, explicit slot and temperatures separately checked against each raw API response. When Gun0 and Gun1 share the current date, Gun0 is selected; current regional MGM Manisa condition cross-check confirms this rule; station observations labelled actual measurements with source UTC timestamp converted to Türkiye time. Missing and stale values disclosed; same station shared for Şehzadeler/Yunusemre only when verified. Retrieval time is not claimed publication time.",
+  "rawSourceManifest": "source-manifest.json",
+  "forecastSHA256": "2a5d8f3ea5bc2a9f4afa8cb92583639ce15a5a73b05d7c55d84599d76dc7aedf",
+  "sourceManifestSHA256": "c3cff7628c921b2d4e966ab8361ef688b0ea55ee82bc776cf5dc2ca442e5044a",
+  "graphic": "Original animated PIL/NumPy design, custom-drawn weather symbols",
+  "voice": "Original Turkish script via offline EMA Lightning synthetic female voice, Apache-2.0 model; deterministic source PCM gain envelope for safety",
+  "voiceModel": "https://huggingface.co/canberkkkkkk/ema-lightning",
+  "music": "none",
+  "verifiedSourceCount": 50
+}

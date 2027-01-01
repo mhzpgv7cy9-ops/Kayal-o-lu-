@@ -1,0 +1,44 @@
+{
+  "validTomorrow": 17,
+  "districtCount": 17,
+  "minTomorrow": 6,
+  "maxTomorrow": 16,
+  "lowDistricts": [
+    "Demirci",
+    "Kırkağaç",
+    "Köprübaşı",
+    "Kula",
+    "Selendi"
+  ],
+  "highDistricts": [
+    "Akhisar",
+    "Ahmetli",
+    "Alaşehir",
+    "Salihli",
+    "Sarıgöl",
+    "Saruhanlı",
+    "Soma",
+    "Turgutlu"
+  ],
+  "rainTomorrowCount": 17,
+  "rainTomorrowDistricts": [
+    "Akhisar",
+    "Ahmetli",
+    "Alaşehir",
+    "Demirci",
+    "Gölmarmara",
+    "Gördes",
+    "Kırkağaç",
+    "Köprübaşı",
+    "Kula",
+    "Salihli",
+    "Sarıgöl",
+    "Saruhanlı",
+    "Selendi",
+    "Soma",
+    "Şehzadeler",
+    "Turgutlu",
+    "Yunusemre"
+  ],
+  "conditionCount": 17
+}
