@@ -1,0 +1,22 @@
+{
+  "duration": 238.0,
+  "frames": 7139,
+  "bytes": 14445174,
+  "sha256": "ecdc52bec6d126d54decaef971b06679fa9df92b47b5d56c6858160882a45884",
+  "lufs": -16.9,
+  "truePeakDBTP": -6.1,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Catherine Pollard \u2022 Viyana, 2025",
+    "Birle\u015fmi\u015f Milletler Genel Merkezi \u2022 Eyl\u00fcl 2022",
+    "Birle\u015fmi\u015f Milletler Genel Merkezi \u2022 Eyl\u00fcl 2022",
+    "Catherine Pollard \u2022 Viyana, 2025",
+    "Birle\u015fmi\u015f Milletler Genel Merkezi \u2022 Eyl\u00fcl 2022",
+    "NASA \u2022 21 A\u011fustos 2017 tam G\u00fcne\u015f tutulmas\u0131"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}
