@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T02:13:10Z",
+  "updatedAt": "2027-01-01T02:18:28Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -3302,6 +3302,34 @@
       "license": "Club-owned",
       "notes": "31 Aralık yeni yıl gündemi ve resmi planlar; Kasım proje durumları kendi tarihiyle, hedefler hedef olarak. Özgün Selin/Ozan anlatımı, 3 hakları doğrulanmış arşiv fotoğrafı; 720p30 H264/AAC tam decode, yaklaşık -17 LUFS/-3.91 dBTP; müziksiz.",
       "publishedAt": "2027-01-01T02:13:10Z"
+    },
+    {
+      "id": "5f7456acb9d3855893c6691abbdcff695856d04500a2dbfe6ce2e72b703a051c",
+      "title": "Günaydın Özmacırlar | Doğada Manisa 1/2: Kula–Salihli Jeoparkı",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 211,
+      "bytes": 8664233,
+      "sha256": "5f7456acb9d3855893c6691abbdcff695856d04500a2dbfe6ce2e72b703a051c",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/a68998402af6e4becb2c78b60f791eda718bba80/staging/morning-nature-manisa-20270101/part1.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/a68998402af6e4becb2c78b60f791eda718bba80/staging/morning-nature-manisa-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "UNESCO ve DKMP resmi bilgileri; 4 gerçek lisanslı fotoğraf, özgün Selin/Ozan anlatımı, CC hakları korunur. 720p30 H264/AAC tam decode, yaklaşık -17 LUFS/-4.56 dBTP; müziksiz.",
+      "publishedAt": "2027-01-01T02:18:28Z"
+    },
+    {
+      "id": "03249350deaeccbbac1c15a353b61459ac38a79fe10de290cc0e32d2b5fe6e23",
+      "title": "Günaydın Özmacırlar | Doğada Manisa 2/2: Spil Dağı Milli Parkı",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 210,
+      "bytes": 8631564,
+      "sha256": "03249350deaeccbbac1c15a353b61459ac38a79fe10de290cc0e32d2b5fe6e23",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/a68998402af6e4becb2c78b60f791eda718bba80/staging/morning-nature-manisa-20270101/part2.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/a68998402af6e4becb2c78b60f791eda718bba80/staging/morning-nature-manisa-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "UNESCO ve DKMP resmi bilgileri; 4 gerçek lisanslı fotoğraf, özgün Selin/Ozan anlatımı, CC hakları korunur. 720p30 H264/AAC tam decode, yaklaşık -17 LUFS/-4.54 dBTP; müziksiz.",
+      "publishedAt": "2027-01-01T02:18:28Z"
     }
   ],
   "retiredIds": [
