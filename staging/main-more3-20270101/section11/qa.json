@@ -1,0 +1,21 @@
+{
+  "duration": 225.0,
+  "frames": 6750,
+  "bytes": 13922202,
+  "sha256": "c5c8ba9da7170c07b24a8448b20c73be0237892d14fd863de58e0092fd736e81",
+  "lufs": -17.0,
+  "truePeakDBTP": -7.3,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "NASA Earth Observatory \u2022 1 Ocak 2027 \u2022 Do\u011fadan 2027 kolaj\u0131",
+    "Hint Okyanusu siklonlar\u0131 \u2022 10 Aral\u0131k 2026",
+    "Richat Yap\u0131s\u0131 \u2022 5\u20136 Mart 2026",
+    "\u0130\u015fkodra G\u00f6l\u00fc \u2022 21 \u015eubat 2020",
+    "NASA Earth Observatory \u2022 1 Ocak 2027 \u2022 Do\u011fadan 2027 kolaj\u0131"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}

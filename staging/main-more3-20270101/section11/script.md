@@ -1,0 +1,19 @@
+# Münevver Şimşek’le Ana Haber | 1 Ocak 2027 | 19.00 | 11
+
+## EKONOMİ | TÜRKİYE–AB TİCARETİ
+Ekonomide bugün yürürlüğe giren önemli bir kararla devam ediyoruz. Türkiye ile Avrupa Birliği arasında güvenilir firmalara sağlanan gümrük kolaylıklarının karşılıklı tanınmasına ilişkin karar yeni yılın ilk günü uygulanmaya başladı. Ticaret Bakanlığının duyurduğu düzenleme, yetkilendirilmiş yükümlü statüsüne sahip firmaların sınır işlemlerini daha öngörülebilir ve etkin biçimde yürütmesini amaçlıyor. Bu statü, gümrük kurallarına uygun faaliyet gösteren, kayıt ve güvenlik standartlarını karşılayan firmalara yönelik. İhracatçılar açısından süreçlerin hızlanması, lojistik maliyetlerinin azalması ve teslimat sürelerinin daha iyi planlanması hedefleniyor. Özellikle düzenli olarak Avrupa pazarına çalışan firmalar için önemli bir gelişme.
+
+## EKONOMİ | 4 OCAK TAKVİMİ
+Yeni haftanın ekonomi takviminde gözler dört Ocak Pazartesi günü açıklanacak enflasyon verilerine çevrildi. Türkiye İstatistik Kurumu, aralık ayı tüketici fiyat endeksi sonuçlarını saat onda kamuoyuna duyuracak. Bu veri, iki bin yirmi altı yılının enflasyonunun tamamlanmasını sağlayacak. Aynı zamanda memur ve memur emeklilerinin ilk altı aylık ücret artışına ilişkin enflasyon farkının hesaplanmasında kullanılacak. Pazartesi açıklamasından önce aralık ayının gerçekleşen oranı belli değil. Yılın ilk iş günlerinde çalışanların, emeklilerin ve işletmelerin dikkatle izleyeceği başlıklardan biri bu olacak.
+
+## DÜNYA | HAVA TRAFİĞİ
+Uluslararası ulaşım gündeminde Amerika Birleşik Devletleri Federal Havacılık İdaresi, hava trafiği yönetim teknolojileri için yeni bir anlaşma duyurdu. Kurumun Air Space Intelligence şirketiyle yürüttüğü çalışma, uçuşların önceden planlanmasına, hava sahasındaki yoğunluğun daha erken belirlenmesine ve yolcu gecikmelerinin azaltılmasına odaklanıyor. Kurum, kullanılan yazılımın tavsiye ürettiğini, hava trafik kontrolörlerinin yerini almadığını vurguluyor. Açıklamaya göre ilk uygulamalar binden fazla uçuşun güzergâhının düzenlenmesine katkı sağladı. Bu projede yolcular için daha güvenilir seyahat, havayolları için ise kaynakların daha verimli kullanılması hedefleniyor.
+
+## BİLİM | UZAYDAN 2027
+Yeni yılın ilk gününü bilim dünyasında çok farklı bir görüntüyle karşılayan NASA, Dünya Gözlemevinin günün fotoğrafını yayımladı. Uydu ve astronot görüntülerindeki doğal şekiller bir araya getirilerek iki bin yirmi yedi rakamları oluşturuldu. Hint Okyanusunda geçen aralık ayında görüntülenen iki siklon, kolajın ilk rakamını meydana getiriyor. Bu görüntüler farklı yıllarda çekilmiş gerçek dünya gözlemlerinden derlendi. Kolajda şekilleri ortaya koymak için bazı görüntüler döndürülmüş ve kırpılmış. Doğanın desenlerini uzaydan görebilmek, yeni yıla bilimsel bir pencere açıyor.
+
+## BİLİM | DÜNYANIN DOĞAL DESENLERİ
+Kolajın sıfırını Kuzeybatı Afrikadaki halka biçimli Richat yapısı oluşturuyor. Diğer iki rakamı için kullanılan görüntü ise İşkodra Gölündeki tortu hareketlerinden alınmış. Karla kaplanan araziler de son rakama biçim veriyor. Bilim insanları bu tür uydu kayıtlarıyla sadece görsel desenleri değil, atmosferdeki hareketleri, su yüzeylerini ve kara örtüsündeki değişimi de inceleyebiliyor. Farklı tarihlerden elde edilen kayıtların bir araya gelmesi, gezegenimizin yıllar içinde nasıl değiştiğini göstermeye yardımcı oluyor.
+
+## BİLİM | UYDU GÖZLEMLERİ
+Yeni yılın bilim takviminde üç önemli yıldönümü de var. Mayıs ayında Aqua uydusunun fırlatılışının yirmi beşinci, temmuzda Landsat bir uydusunun fırlatılışının elli beşinci yılı dolacak. Eylül ayında ise ozon tabakasını incelten maddelerin kullanımının azaltılmasını amaçlayan Montreal Protokolü kırk yaşına ulaşacak. Uzun soluklu bilimsel gözlemler, çevre politikalarının etkisini değerlendirebilmek için değer taşıyor. Uzaydan alınan görüntüler, insanlığın ortak yaşam alanına ilişkin bilimsel bilgimizi artırmaya devam ediyor.

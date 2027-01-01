@@ -1,0 +1,92 @@
+{
+  "date": "2027-01-01",
+  "programme": "Münevver Şimşek’le Ana Haber",
+  "section": "11",
+  "sourceAsOf": "16.09 TSİ",
+  "sources": [
+    {
+      "title": "EKONOMİ | TÜRKİYE–AB TİCARETİ",
+      "urls": [
+        "https://ticaret.gov.tr/haberler/turkiye-ab-ticaretinde-yeni-donem-gumruk-islemleri-hizlanacak-maliyetler-azalacak"
+      ]
+    },
+    {
+      "title": "EKONOMİ | 4 OCAK TAKVİMİ",
+      "urls": [
+        "https://veriportali.tuik.gov.tr/api/tr/data/downloads?p=jt8l0kZf30zzbweWsMvHdO1ONA%2BKpPaDqhbTwM%2BBmQwh7fMeBb3SeR67u8i3LSH08PM60nuILusLDhvfBT9s91i4W2IGFcbm3blnIuUN%2F4GeyBBbPQ149KXM5Agevmhi&t=r",
+        "https://www.aa.com.tr/tr/ekonomi/memurun-gozu-aralik-ayi-enflasyonunda/4177778"
+      ]
+    },
+    {
+      "title": "DÜNYA | HAVA TRAFİĞİ",
+      "urls": [
+        "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart"
+      ]
+    },
+    {
+      "title": "BİLİM | UZAYDAN 2027",
+      "urls": [
+        "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/"
+      ]
+    },
+    {
+      "title": "BİLİM | DÜNYANIN DOĞAL DESENLERİ",
+      "urls": [
+        "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/"
+      ]
+    },
+    {
+      "title": "BİLİM | UYDU GÖZLEMLERİ",
+      "urls": [
+        "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/"
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "file": "numbers.jpg",
+      "label": "NASA Earth Observatory • 1 Ocak 2027 • Doğadan 2027 kolajı",
+      "credit": "NASA Earth Observatory / Lauren Dauphin (NASA, NOAA, USGS, ISS verileri)",
+      "license": "NASA editorial use",
+      "note": "NASA medya kullanım koşulları • boyutlandırıldı • NASA desteği ima edilmez",
+      "source": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+      "downloadSource": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306.jpg",
+      "sha256": "9ac08a347c9aa40c51db16ec042c9e9c9b1c3eef4fb250324e6eae295044e396",
+      "originalAssetSha256": "c41965cd5646990ffe59913453d17726b5b6c914a033b19eb2812bef87808851"
+    },
+    {
+      "file": "richat.jpg",
+      "label": "Richat Yapısı • 5–6 Mart 2026",
+      "credit": "NASA Earth Observatory / Lauren Dauphin (NASA, NOAA, USGS, ISS verileri)",
+      "license": "NASA editorial use",
+      "note": "NASA medya kullanım koşulları • boyutlandırıldı • NASA desteği ima edilmez",
+      "source": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+      "downloadSource": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/2027-and-still-counting/richatstructure_oli_20260306_lrg.jpg",
+      "sha256": "f532e46471c5380664651c9534296008e2a57de3d9ab0962e546e8ba4f30b59f",
+      "originalAssetSha256": "d1ee9a1d05d8fb1c1b6c4a4bfc7615b823c71fe6ee93bb6b66efd68269ddd975"
+    },
+    {
+      "file": "cyclones.jpg",
+      "label": "Hint Okyanusu siklonları • 10 Aralık 2026",
+      "credit": "NASA Earth Observatory / Lauren Dauphin (NASA, NOAA, USGS, ISS verileri)",
+      "license": "NASA editorial use",
+      "note": "NASA medya kullanım koşulları • boyutlandırıldı • NASA desteği ima edilmez",
+      "source": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+      "downloadSource": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/2027-and-still-counting/twincyclones_vir_20261210_lrg.jpg",
+      "sha256": "f63d784cf123a754939ec415b6b88ab0bd2e5d5e9aad06d31ebc4c051fd9e97a",
+      "originalAssetSha256": "e93a6ef944cafc51afe0c1787c729e22d48ac65f45e89e7554fd743062699089"
+    },
+    {
+      "file": "skadar.jpg",
+      "label": "İşkodra Gölü • 21 Şubat 2020",
+      "credit": "NASA Earth Observatory / Lauren Dauphin (NASA, NOAA, USGS, ISS verileri)",
+      "license": "NASA editorial use",
+      "note": "NASA medya kullanım koşulları • boyutlandırıldı • NASA desteği ima edilmez",
+      "source": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+      "downloadSource": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/146000/146780/iss062e040353_lrg.jpg",
+      "sha256": "5e486d1fdfb618286e7e5c6aa10b2c1e5bfbed052d0ee1962da08853e3c7d577",
+      "originalAssetSha256": "43fcb7ffba35d997e99892571a82e49593a3f63f0ce1f9ccb8979a6f6b0494ca"
+    }
+  ],
+  "rightsNote": "Özgün haber metni, olgusal kartlar, NASA Earth Observatory lisans koşullarına uygun tarihli gerçek görseller. NASA desteği veya reklamı ima edilmez. Müzik yok."
+}
