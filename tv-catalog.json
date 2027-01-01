@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T13:42:22Z",
+  "updatedAt": "2027-01-01T13:52:13Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5025,6 +5025,36 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "Gerçek NPS görüntüleri, ayrı izinli doğal ses kaydı ve özgün Türkçe anlatım; dekoratif yazı yok. SHA, tam A/V decode, ses ve görsel QA tamam. Doğal ses Yellowstone arşivinden; eşzamanlı Büyük Kanyon kaydı değildir.",
       "publishedAt": "2027-01-01T13:42:22Z"
+    },
+    {
+      "id": "41273dca68c6342ae6184fcc5897dd6489a0f4629a6141acd6dda04d3c625f86",
+      "sha256": "41273dca68c6342ae6184fcc5897dd6489a0f4629a6141acd6dda04d3c625f86",
+      "title": "22.00 | Münevver Şimşek'le Gece Bülteni • Manisa ve Akhisar",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 274,
+      "bytes": 15468152,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/afd60dc48ee219e4687fbcd301eacab597faee9a/staging/night-first-20270101/section01/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/afd60dc48ee219e4687fbcd301eacab597faee9a/staging/night-first-20270101/section01/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak gece bülteni için özgün metin, izinli gerçek arşiv fotoğrafları ve olgusal kartlar. SHA/tam A/V decode/ses/görsel QA tamam.",
+      "publishedAt": "2027-01-01T13:52:13Z"
+    },
+    {
+      "id": "74a6f9d034df144095ca9c04af813c1f04057d514093c29f842468b7f127b234",
+      "sha256": "74a6f9d034df144095ca9c04af813c1f04057d514093c29f842468b7f127b234",
+      "title": "22.00 | Münevver Şimşek'le Gece Bülteni • Dünya gündemi",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 202,
+      "bytes": 14397469,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7af4e49d353b48a6ced281f5e568809f4c64928f/staging/night-first-20270101/section02/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7af4e49d353b48a6ced281f5e568809f4c64928f/staging/night-first-20270101/section02/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak gece bülteni için özgün metin, izinli gerçek arşiv fotoğrafları ve olgusal kartlar. SHA/tam A/V decode/ses/görsel QA tamam.",
+      "publishedAt": "2027-01-01T13:52:13Z"
     }
   ],
   "retiredIds": [
