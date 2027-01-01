@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T23:03:57Z",
+  "checkedAt": "2027-01-01T00:08:47Z",
   "headlines": [
     {
       "source": "Türkiye Futbol Federasyonu",
@@ -35,20 +35,20 @@
       "body": "Cleveland, Los Angeles Clippers karşısında 135–123 galip geldi."
     },
     {
-      "source": "NBA canlı maç verisi",
+      "source": "NBA maç sonucu",
       "url": "https://www.nba.com/games?date=2026-12-31",
-      "publishedAt": "2026-12-31T23:03:57Z",
-      "category": "NBA • CANLI SKOR",
-      "title": "Denver 93–87 Minnesota",
-      "body": "02:03 TSİ anlık skor: Denver Nuggets 93–87 Minnesota Timberwolves. Maç devam ediyor."
+      "publishedAt": "2027-01-01T00:08:47Z",
+      "category": "NBA • MAÇ SONU",
+      "title": "Denver Nuggets 123–114 Minnesota Timberwolves",
+      "body": "Denver, Minnesota deplasmanında 123–114 galip geldi."
     },
     {
-      "source": "Erzurum Cumhuriyet Başsavcılığı / AA / DHA",
-      "url": "https://mobile.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-26-kisi-yaralandi/4176367",
-      "publishedAt": "2026-12-31T14:07:00+03:00",
-      "category": "GÜNDEM • ERZURUM",
-      "title": "Tortum’da tur otobüsü kazası: 23 can kaybı",
-      "body": "Diyarbakır’dan Tiflis’e giden otobüsün şarampole devrilmesi sonucu 23 kişi hayatını kaybetti, 26 kişi yaralandı. Cumhuriyet Başsavcılığı soruşturma başlattı."
+      "source": "NBA canlı maç verisi",
+      "url": "https://www.nba.com/games?date=2026-12-31",
+      "publishedAt": "2027-01-01T00:08:47Z",
+      "category": "NBA • CANLI SKOR",
+      "title": "Brooklyn 66–52 Sacramento",
+      "body": "03:08 TSİ anlık skor: Brooklyn Nets 66–52 Sacramento Kings. Maç devam ediyor."
     },
     {
       "source": "NBA maç sonucu",
@@ -113,22 +113,6 @@
       "category": "TÜRKİYE • BASKETBOL",
       "title": "Emma Meesseman üç ay ABD’de oynayacak",
       "body": "Fenerbahçe Tarfin'in Belçikalı oyuncusu, sözleşmesindeki Project B kapsamında üç ay ayrılacak; kulüp sezonun son bölümünde İstanbul’a döneceğini açıkladı."
-    },
-    {
-      "source": "PAOK BC / Sporx",
-      "url": "https://www.paokbc.gr/en/news/team/3936-omer-yurtseven-joins-paok-until-2029",
-      "publishedAt": "2026-12-31T14:47:00+03:00",
-      "category": "BASKETBOL • TRANSFER",
-      "title": "Ömer Faruk Yurtseven 2029’a kadar PAOK’ta",
-      "body": "PAOK, milli pivotla 2028–29 sezonu sonuna kadar sözleşme imzalandığını duyurdu. Cedi Osman ile yeniden aynı takımda buluştu."
-    },
-    {
-      "source": "AkhisarPress / Fatih Tunç",
-      "url": "https://www.akhisarpress.com/akhisar-seyh-isa-anadolu-lisesi-2026ya-kupayla-veda-etti",
-      "publishedAt": "2026-12-31T14:22:00+03:00",
-      "category": "AKHİSAR • MASA TENİSİ",
-      "title": "Şeyh İsa Anadolu Lisesi Manisa üçüncüsü",
-      "body": "Akhisar temsilcisi, 23 okulun katıldığı il turnuvasında Salihli Bilim Ovası’nı üçüncülük maçında 3–2 mağlup ederek kupa kazandı."
     }
   ]
 }
