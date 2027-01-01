@@ -1,0 +1,40 @@
+{
+  "duration": 243.7,
+  "frames": 7309,
+  "bytes": 14615254,
+  "sha256": "ffcd60aff5a7e027fc8301fd0f898fbab256ed0df621ff4d44a74fc3e91de978",
+  "lufs": -16.9,
+  "truePeakDBTP": -7.6,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Akhisar Stadyumu • 18.11.2018",
+    "Şükrü Saracoğlu Stadyumu • 27.10.2024",
+    "Şükrü Saracoğlu Stadyumu • 27.10.2024"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ],
+  "visualLabels": {
+    "TEMSİLİ GÖRSEL": [
+      [
+        681,
+        1241,
+        "Akhisar Stadyumu • 18.11.2018"
+      ],
+      [
+        5421,
+        5977,
+        "Şükrü Saracoğlu Stadyumu • 27.10.2024"
+      ],
+      [
+        6703,
+        7218,
+        "Şükrü Saracoğlu Stadyumu • 27.10.2024"
+      ]
+    ]
+  },
+  "originalSHA": "d4f84a4f088627f7ad9aca36ba74fc47d3963a445e606a95e14869296bb35fbb",
+  "audioPreserved": true
+}
