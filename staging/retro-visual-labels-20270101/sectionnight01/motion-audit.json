@@ -1,0 +1,276 @@
+[
+  {
+    "file": "00-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 28,
+      "blinks": [
+        [
+          1.6,
+          0.17
+        ]
+      ],
+      "audioRms": 0.04915204271674156
+    }
+  },
+  {
+    "file": "00-10.mp4",
+    "frames": 304,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "00-11.mp4",
+    "frames": 305,
+    "audit": {
+      "visual": "photo",
+      "photo": "Avrupa Birli\u011fi Konseyi, Br\u00fcksel \u2022 2024"
+    }
+  },
+  {
+    "file": "00-12.mp4",
+    "frames": 305,
+    "audit": {
+      "visual": "photo",
+      "photo": "Avrupa Komisyonu, Br\u00fcksel \u2022 2018"
+    }
+  },
+  {
+    "file": "00-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 22,
+      "blinks": [
+        [
+          1.6,
+          0.17
+        ]
+      ],
+      "audioRms": 0.04629066213965416
+    }
+  },
+  {
+    "file": "01-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "b",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 29,
+      "blinks": [
+        [
+          1.77,
+          0.195
+        ]
+      ],
+      "audioRms": 0.05116106569766998
+    }
+  },
+  {
+    "file": "01-10.mp4",
+    "frames": 332,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "01-11.mp4",
+    "frames": 333,
+    "audit": {
+      "visual": "photo",
+      "photo": "Avrupa Komisyonu, Br\u00fcksel \u2022 2018"
+    }
+  },
+  {
+    "file": "01-12.mp4",
+    "frames": 333,
+    "audit": {
+      "visual": "photo",
+      "photo": "Avrupa Birli\u011fi Konseyi, Br\u00fcksel \u2022 2024"
+    }
+  },
+  {
+    "file": "01-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "b",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 22,
+      "blinks": [
+        [
+          1.77,
+          0.195
+        ]
+      ],
+      "audioRms": 0.044904883950948715
+    }
+  },
+  {
+    "file": "02-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "a",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 26,
+      "blinks": [
+        [
+          1.9400000000000002,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.046625394374132156
+    }
+  },
+  {
+    "file": "02-10.mp4",
+    "frames": 344,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "02-11.mp4",
+    "frames": 345,
+    "audit": {
+      "visual": "photo",
+      "photo": "Norve\u00e7 Melk\u00f8ya LNG terminali \u2022 2015"
+    }
+  },
+  {
+    "file": "02-12.mp4",
+    "frames": 345,
+    "audit": {
+      "visual": "photo",
+      "photo": "Avrupa Komisyonu, Br\u00fcksel \u2022 2018"
+    }
+  },
+  {
+    "file": "02-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "a",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 19,
+      "blinks": [
+        [
+          1.9400000000000002,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.04022342711687088
+    }
+  },
+  {
+    "file": "03-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 29,
+      "blinks": [
+        [
+          2.1100000000000003,
+          0.17
+        ]
+      ],
+      "audioRms": 0.05611008405685425
+    }
+  },
+  {
+    "file": "03-10.mp4",
+    "frames": 517,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "03-11.mp4",
+    "frames": 518,
+    "audit": {
+      "visual": "photo",
+      "photo": "General Motors tesisi, Oshawa, Kanada \u2022 ar\u015fiv"
+    }
+  },
+  {
+    "file": "03-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 19,
+      "blinks": [
+        [
+          2.1100000000000003,
+          0.17
+        ]
+      ],
+      "audioRms": 0.04112538322806358
+    }
+  },
+  {
+    "file": "04-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "b",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 29,
+      "blinks": [
+        [
+          2.2800000000000002,
+          0.195
+        ]
+      ],
+      "audioRms": 0.05442124232649803
+    }
+  },
+  {
+    "file": "04-10.mp4",
+    "frames": 517,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "04-11.mp4",
+    "frames": 517,
+    "audit": {
+      "visual": "photo",
+      "photo": "General Motors tesisi, Oshawa, Kanada \u2022 ar\u015fiv"
+    }
+  },
+  {
+    "file": "04-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "b",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 19,
+      "blinks": [
+        [
+          2.2800000000000002,
+          0.195
+        ]
+      ],
+      "audioRms": 0.040105272084474564
+    }
+  }
+]

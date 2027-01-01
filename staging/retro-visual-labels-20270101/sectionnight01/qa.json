@@ -1,0 +1,72 @@
+{
+  "duration": 202.2,
+  "frames": 6065,
+  "bytes": 15887391,
+  "sha256": "14072e59e70520b84ada3efd5e2a3437788f8b6684525cd0600fb11212a2bcac",
+  "lufs": -16.9,
+  "truePeakDBTP": -4.8,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Avrupa Birliği Konseyi, Brüksel • 2024",
+    "Avrupa Komisyonu, Brüksel • 2018",
+    "Avrupa Komisyonu, Brüksel • 2018",
+    "Avrupa Birliği Konseyi, Brüksel • 2024",
+    "Norveç Melkøya LNG terminali • 2015",
+    "Avrupa Komisyonu, Brüksel • 2018",
+    "General Motors tesisi, Oshawa, Kanada • arşiv",
+    "General Motors tesisi, Oshawa, Kanada • arşiv"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ],
+  "visualLabels": {
+    "ARŞİV": [
+      [
+        424,
+        728,
+        "Avrupa Birliği Konseyi, Brüksel • 2024"
+      ],
+      [
+        729,
+        1033,
+        "Avrupa Komisyonu, Brüksel • 2018"
+      ],
+      [
+        1576,
+        1908,
+        "Avrupa Komisyonu, Brüksel • 2018"
+      ],
+      [
+        1909,
+        2241,
+        "Avrupa Birliği Konseyi, Brüksel • 2024"
+      ],
+      [
+        3141,
+        3485,
+        "Avrupa Komisyonu, Brüksel • 2018"
+      ]
+    ],
+    "TEMSİLİ GÖRSEL": [
+      [
+        2796,
+        3140,
+        "Norveç Melkøya LNG terminali • 2015"
+      ],
+      [
+        4213,
+        4730,
+        "General Motors tesisi, Oshawa, Kanada • arşiv"
+      ],
+      [
+        5458,
+        5974,
+        "General Motors tesisi, Oshawa, Kanada • arşiv"
+      ]
+    ]
+  },
+  "originalSHA": "74a6f9d034df144095ca9c04af813c1f04057d514093c29f842468b7f127b234",
+  "audioPreserved": true
+}
