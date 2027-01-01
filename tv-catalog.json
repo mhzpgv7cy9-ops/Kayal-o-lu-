@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T08:04:59Z",
+  "updatedAt": "2027-01-01T08:13:50Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -4035,6 +4035,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "Özgün Derya Akın ve Kerem Yalçın Türkçe diyalog, gerçek lisanslı arşiv fotoğrafları, müziksiz. 720p30 H264 AAC stereo, bağımsız SHA256 ve tam decode doğrulandı.",
       "publishedAt": "2027-01-01T08:04:59Z"
+    },
+    {
+      "id": "297a550a2d1757b1725cf876827f513641fb075cfcc835a3ca27ff9c694bb46b",
+      "sha256": "297a550a2d1757b1725cf876827f513641fb075cfcc835a3ca27ff9c694bb46b",
+      "title": "Öğle Haberleri | Salon sporları ve tenis",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 265,
+      "bytes": 11793724,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/1f9bf2299a27b9996d273645fdcfe3fb209600c0/staging/noon-late-20270101/section08/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/1f9bf2299a27b9996d273645fdcfe3fb209600c0/staging/noon-late-20270101/section08/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Münevver V7, 1 Ocak 2027, doğrulanmış yerel voleybol, basketbol ve tenis, özgün grafikler. 720p30 H264 AAC48 stereo, -18.1 LUFS, -3.3 dBTP tam decode, SHA ve görsel doğrulandı. Müziksiz.",
+      "publishedAt": "2027-01-01T08:13:50Z"
     }
   ],
   "retiredIds": [
