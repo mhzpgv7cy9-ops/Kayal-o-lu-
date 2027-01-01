@@ -1,0 +1,81 @@
+{
+  "date": "2027-01-01",
+  "photos": [
+    {
+      "title": "Zeytin hasat.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Zeytin_hasat.JPG",
+      "author": "Ollios",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sha256": "6efca115d58594b8020aac8c3f470eb56bf98323839c21766b045a234ac8abe6",
+      "changes": "Photo resized to fit original graphic; date/location archive label (no claim that generic visual depicts a particular Manisa producer); original photo license retained."
+    },
+    {
+      "title": "Olive groves in Gömeç, Balıkesir.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Olive_groves_in_G%C3%B6me%C3%A7,_Bal%C4%B1kesir.jpg",
+      "author": "Maurice Flesier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "0d44a0e7012c8a83032c83d79beaa6cd6d021e6507b3ab0d6bded339c6a54f0d",
+      "changes": "Photo resized to fit original graphic; date/location archive label (no claim that generic visual depicts a particular Manisa producer); original photo license retained."
+    },
+    {
+      "title": "Olive oil production zeytinyağı üretimi yapılan düzenek.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Olive_oil_production_zeytinya%C4%9F%C4%B1_%C3%BCretimi_yap%C4%B1lan_d%C3%BCzenek.jpg",
+      "author": "Ömerulusoy",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sha256": "745881e98e3d103f281dc868ad9d283089b1f486c20f1f9d51cc3d64c75a0c8f",
+      "changes": "Photo resized to fit original graphic; date/location archive label (no claim that generic visual depicts a particular Manisa producer); original photo license retained."
+    },
+    {
+      "title": "Kırkağaç Kavunu.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:K%C4%B1rka%C4%9Fa%C3%A7_Kavunu.jpg",
+      "author": "Doktor541",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "cc4d30d9a002ce09ebf1be9d31fddb70d65752d2243f66ed23ff0e56b6bcea3a",
+      "changes": "Photo resized to fit original graphic; date/location archive label (no claim that generic visual depicts a particular Manisa producer); original photo license retained."
+    },
+    {
+      "title": "Kirkagac Covered Marketplace Manisa.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kirkagac_Covered_Marketplace_Manisa.jpg",
+      "author": "Fatih Renkligil",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "c950a1265e88874b7adf12b6eee8741f7bed5ebf840ea016cbe1d78db5414f9c",
+      "changes": "Photo resized to fit original graphic; date/location archive label (no claim that generic visual depicts a particular Manisa producer); original photo license retained."
+    },
+    {
+      "title": "Sultanas2.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Sultanas2.JPG",
+      "author": "Vicki Nunn",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sha256": "ddc5c5a5988733c6ad788dcc314117143f68578fdcebc715eb52cff532b90144",
+      "changes": "Photo resized to fit original graphic; date/location archive label (no claim that generic visual depicts a particular Manisa producer); original photo license retained."
+    },
+    {
+      "title": "Grapes in Turkey.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Grapes_in_Turkey.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "7c36c2d280ae3d1c948e989cefad9ba1d2616371d1e2738e54b8347b3b39b005",
+      "changes": "Photo resized to fit original graphic; date/location archive label (no claim that generic visual depicts a particular Manisa producer); original photo license retained."
+    }
+  ],
+  "textSources": [
+    "https://ci.turkpatent.gov.tr/cografi-isaretler/38036",
+    "https://ci.turkpatent.gov.tr/cografi-isaretler/38037",
+    "https://ci.turkpatent.gov.tr/Files/GeographicalSigns/166.pdf",
+    "https://ci.turkpatent.gov.tr/Files/GeographicalSigns/165.pdf",
+    "https://ci.turkpatent.gov.tr/cografi-isaretler/38403",
+    "https://ci.turkpatent.gov.tr/cografi-isaretler/38404",
+    "https://ci.turkpatent.gov.tr/Files/GeographicalSigns/4c14df77-899a-4a5f-aa04-1d665bf60a12.pdf",
+    "https://ci.turkpatent.gov.tr/cografi-isaretler?cityId=45&page=1",
+    "https://ci.turkpatent.gov.tr/cografi-isaretler?cityId=45&page=2",
+    "https://manisa.tarimorman.gov.tr/Haber/921/Il-Mudurumuz-Sayin-Mehmet-Karayilan-Akhisarda-Zeytin-Hasadina-Katildi"
+  ],
+  "script": "Original Turkish factual and explanatory dialogue; fictional AI hosts; no music, no medical advice, no producer or price endorsements. Archive crop photographs are correctly identified or generic illustrations, independently licensed; accompanying graphics and speech original."
+}
