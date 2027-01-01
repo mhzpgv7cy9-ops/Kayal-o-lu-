@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T20:53:33Z",
+  "updatedAt": "2027-01-01T01:42:43Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -3176,6 +3176,48 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "Original arrangement, no external recordings. 45.8s festive instrumental; 720p30 AVC AAC. Intended only as pre-midnight interlude.",
       "publishedAt": "2026-12-31T20:53:33Z"
+    },
+    {
+      "id": "8f487b796e23c21bda79fe8774957e5e4c758b5b8be42137301d8b08ade4379e",
+      "title": "Günaydın Özmacırlar | Yeni yıl açılışı ve Manisa futbolu",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 197,
+      "bytes": 7527487,
+      "sha256": "8f487b796e23c21bda79fe8774957e5e4c758b5b8be42137301d8b08ade4379e",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/058a887bf6ddfa526b198f9fc9804a76f6139ddc/staging/morning-20270101/01-manisa.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/058a887bf6ddfa526b198f9fc9804a76f6139ddc/staging/morning-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "1 Ocak 2027 tarihli özgün ve kaynakları doğrulanmış sabah dosyası; Selin/Ozan yapay zekâ sunucular, gerçek CC0 yerel arşiv fotoğrafları ve özgün veri grafikleri. 720p30 H264/AAC tam decode.",
+      "publishedAt": "2027-01-01T01:42:43Z"
+    },
+    {
+      "id": "18b96bf835959308316cbad635b8197567e92dad52928efb3f6966cef27e5843",
+      "title": "Günaydın Özmacırlar | Transfer, kupa, voleybol ve NBA",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 234,
+      "bytes": 7229053,
+      "sha256": "18b96bf835959308316cbad635b8197567e92dad52928efb3f6966cef27e5843",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/058a887bf6ddfa526b198f9fc9804a76f6139ddc/staging/morning-20270101/02-spor.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/058a887bf6ddfa526b198f9fc9804a76f6139ddc/staging/morning-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "1 Ocak 2027 tarihli özgün ve kaynakları doğrulanmış sabah dosyası; Selin/Ozan yapay zekâ sunucular, gerçek CC0 yerel arşiv fotoğrafları ve özgün veri grafikleri. 720p30 H264/AAC tam decode.",
+      "publishedAt": "2027-01-01T01:42:43Z"
+    },
+    {
+      "id": "34cce10890ec66c79ef15036723eb3e544c2fe4e8ac3c6aef5476341f6a815d5",
+      "title": "Günaydın Özmacırlar | 17 ilçe hava durumu ve kapanış",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 129,
+      "bytes": 4438253,
+      "sha256": "34cce10890ec66c79ef15036723eb3e544c2fe4e8ac3c6aef5476341f6a815d5",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/058a887bf6ddfa526b198f9fc9804a76f6139ddc/staging/morning-20270101/03-hava.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/058a887bf6ddfa526b198f9fc9804a76f6139ddc/staging/morning-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "1 Ocak 2027 tarihli özgün ve kaynakları doğrulanmış sabah dosyası; Selin/Ozan yapay zekâ sunucular, gerçek CC0 yerel arşiv fotoğrafları ve özgün veri grafikleri. 720p30 H264/AAC tam decode.",
+      "publishedAt": "2027-01-01T01:42:43Z"
     }
   ],
   "retiredIds": [
