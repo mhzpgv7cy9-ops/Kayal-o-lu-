@@ -3,6 +3,7 @@ on:
   push:
     branches: [staging/panorama-20270101]
     paths:
+      - .github/workflows/render-panorama-20270101.yml
       - staging/panorama-20270101/part01.tsv
 permissions:
   contents: write
@@ -38,6 +39,8 @@ jobs:
           cp staging/panorama-20270101/part01.tsv "$RUNNER_TEMP/presswork/press/part01.tsv"
           cp staging/panorama-20270101/rights.json "$RUNNER_TEMP/presswork/press/rights.json"
           sed -i 's/SPORUN MANŞETLERİ/SPOR PANORAMA/g; s/1 OCAK 2027  •  DERYA/1 OCAK 2027 14.00 • DERYA/g' "$RUNNER_TEMP/presswork/press/render.py"
+          sed -i '/for label,lo,hi in /,/pieces.append/s/\blabel\b/piece_label/g' "$RUNNER_TEMP/presswork/press/render.py"
+          python -m py_compile "$RUNNER_TEMP/presswork/press/render.py"
           cd "$RUNNER_TEMP/presswork/pressvoice"
           mkdir -p model/voices
           REV=744c2a5101cc53c482fcc9a6202287b359d55017
