@@ -1,0 +1,17 @@
+{
+  "duration": 45.4,
+  "frames": 1361,
+  "bytes": 3012528,
+  "sha256": "672078df7091bfdb1eb1401af84c6b679347baafeec336dfc5807088b9afbf4f",
+  "lufs": -16.8,
+  "truePeakDBTP": -6.8,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Johannes H\u00f8sflot Kl\u00e6bo \u2022 15.02.2020",
+    "Maja Dahlqvist \u2022 2019"
+  ],
+  "studioAngles": [
+    "a",
+    "b"
+  ]
+}

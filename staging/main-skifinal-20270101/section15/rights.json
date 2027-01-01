@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-01",
+  "title": "19.00 Ana Haber • Tour de Ski kesin sonuçlar",
+  "photos": {
+    "klaebo": {
+      "file": "klaebo.jpg",
+      "label": "Johannes Høsflot Klæbo • 15.02.2020",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2020-02-15_Johannes_H%C3%B8sflot_Kl%C3%A6bo_Skitour_2020.jpg",
+      "credit": "Andreaze",
+      "note": "Arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "9833871cd7d94e87ad4fbb4da81e6c6f5a2019ece3966af2dfb98480bd52d920",
+      "originalAssetSha256": "9e789b80bdcda98bfdded53a4c2bbca5f9876f9ffbdf672be322c16281aecb18",
+      "visualKind": "archive"
+    },
+    "maja": {
+      "file": "maja.jpg",
+      "label": "Maja Dahlqvist • 2019",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:TIV2019-D207-2466_Maja_Dahlqvist.jpg",
+      "credit": "Stein Langørgen",
+      "note": "Arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "d9f718e9b115de6183575102b8294541cb80142837eb3f835f46241367d2c192",
+      "originalAssetSha256": "180233f5883f22d0b098c22b174cd988cb2df9e319eed1a8fb3e721a511304a1",
+      "visualKind": "archive"
+    }
+  },
+  "facts": [
+    "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52112",
+    "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52113"
+  ],
+  "rights": "Official FIS confirmed facts, real licensed dated archive photos with ARŞİV. Original narration no music."
+}
