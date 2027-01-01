@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T15:34:57Z",
+  "updatedAt": "2027-01-01T15:48:54Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5355,6 +5355,51 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "UN 2027 uluslararası yıllar ve ocak takvimi, Sardes/Bin Tepe, Braille, UNESCO eğitim, temiz enerji ve tarihsel anma. Gerçek lisanslı arşiv ve temsili görüntüler ayrı etiketli. SHA, tam A/V ve görsel QA.",
       "publishedAt": "2027-01-01T15:34:57Z"
+    },
+    {
+      "id": "7005bf1c379dbe0fedfcbe3b6cef162151edb4f97205441df34acd5c5bbb82ca",
+      "sha256": "7005bf1c379dbe0fedfcbe3b6cef162151edb4f97205441df34acd5c5bbb82ca",
+      "title": "19.00 | Münevver Şimşek'le Ana Haber • Basketbol ve transferler",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 263,
+      "bytes": 17654762,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/409a99dc28af377eea6510b277a5f2e9e087a34e/staging/main-video-inserts-20270101/sectionbasket/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/409a99dc28af377eea6510b277a5f2e9e087a34e/staging/main-video-inserts-20270101/sectionbasket/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak 2027 Ana Haber. SHA, tam A/V decode, ses ve görsel QA geçti. Lisanslı hareketli görüntü eklendi; özgün ses, kare sayısı ve yayın süresi korundu.",
+      "publishedAt": "2027-01-01T15:48:54Z"
+    },
+    {
+      "id": "1dd10fa2df3078147a27adbeb394dd782072568dbade2640cef610d554f0884e",
+      "sha256": "1dd10fa2df3078147a27adbeb394dd782072568dbade2640cef610d554f0884e",
+      "title": "19.00 | Münevver Şimşek'le Ana Haber • Bilim, gökyüzü ve kültür ajandası",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 234,
+      "bytes": 14214104,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/85f103c28d317f1754c194233ff9b86f3de40aee/staging/main-video-inserts-20270101/sectionmeteor/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/85f103c28d317f1754c194233ff9b86f3de40aee/staging/main-video-inserts-20270101/sectionmeteor/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak 2027 Ana Haber. SHA, tam A/V decode, ses ve görsel QA geçti. Lisanslı hareketli görüntü eklendi; özgün ses, kare sayısı ve yayın süresi korundu.",
+      "publishedAt": "2027-01-01T15:48:54Z"
+    },
+    {
+      "id": "08e5eced339b44e213a61840628ccc86e392657a421c8b2b05c574732bd56749",
+      "sha256": "08e5eced339b44e213a61840628ccc86e392657a421c8b2b05c574732bd56749",
+      "title": "19.00 | Münevver Şimşek'le Ana Haber • Türkiye gündemi",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 251,
+      "bytes": 15914445,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/df6799bdb66dae88d8dd1791aad9ffe9e214efc0/staging/main-video-inserts-20270101/sectionrail/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/df6799bdb66dae88d8dd1791aad9ffe9e214efc0/staging/main-video-inserts-20270101/sectionrail/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak 2027 Ana Haber özgün metin, lisanslı arşiv görselleri ve olgusal kartlar. Bağımsız SHA, tam decode, ses ve görsel QA geçildi. Temsili ve arşiv görüntüsü etiketleri eklendi; ses paketleri aynı, tam decode ve görsel QA doğrulandı. Lisanslı hareketli görüntü eklendi; özgün ses, kare sayısı ve yayın süresi korundu.",
+      "publishedAt": "2027-01-01T15:48:54Z"
     }
   ],
   "retiredIds": [
@@ -5408,7 +5453,10 @@
     "d4f84a4f088627f7ad9aca36ba74fc47d3963a445e606a95e14869296bb35fbb",
     "41273dca68c6342ae6184fcc5897dd6489a0f4629a6141acd6dda04d3c625f86",
     "74a6f9d034df144095ca9c04af813c1f04057d514093c29f842468b7f127b234",
-    "e6f835c82adc706a20d134f676075357d2af2c3dd4455840301a19ab506728f4"
+    "e6f835c82adc706a20d134f676075357d2af2c3dd4455840301a19ab506728f4",
+    "107fdfff843e99a6dd26766d77740bb9ddbbd9d46eb2c85ab40660a7fa3a03ee",
+    "38aac67601a635cae12d68a1e0b6bce64229d9abcc74e3e33912e4e58987b0f1",
+    "4220ef513e9aaff99cc0ef835a6fee9b3ca8de15efeba4b0e319c072399ec19d"
   ],
   "hiddenArchiveIds": [
     "608429586d95a4244f9d0eb2b10a9b1ebffbfdf460ea5083af411155f46e3635",
