@@ -1,0 +1,78 @@
+{
+  "duration": 273.9,
+  "frames": 8216,
+  "bytes": 17011668,
+  "sha256": "13bc832067ad6b7c8fd0abfdbf10a41ebd44332499b8ab0224fc19154dc82b2e",
+  "lufs": -16.9,
+  "truePeakDBTP": -6.1,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024",
+    "Karabulutspor taziye paylaşımı • 31.12.2026",
+    "Kayalıoğluspor–Sazobaspor maç arşivi • 12.12.2025",
+    "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024",
+    "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024",
+    "Akhisar Stadyumu • 18.11.2018",
+    "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024",
+    "Akhisar Stadyumu • 18.11.2018",
+    "Akhisar Stadyumu • 18.11.2018"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ],
+  "visualLabels": {
+    "TEMSİLİ GÖRSEL": [
+      [
+        456,
+        792,
+        "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024"
+      ],
+      [
+        2717,
+        3247,
+        "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024"
+      ],
+      [
+        3802,
+        4146,
+        "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024"
+      ],
+      [
+        4147,
+        4491,
+        "Akhisar Stadyumu • 18.11.2018"
+      ],
+      [
+        5161,
+        5619,
+        "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024"
+      ],
+      [
+        6376,
+        6922,
+        "Akhisar Stadyumu • 18.11.2018"
+      ],
+      [
+        7629,
+        8125,
+        "Akhisar Stadyumu • 18.11.2018"
+      ]
+    ],
+    "ARŞİV": [
+      [
+        1327,
+        1651,
+        "Karabulutspor taziye paylaşımı • 31.12.2026"
+      ],
+      [
+        1652,
+        1976,
+        "Kayalıoğluspor–Sazobaspor maç arşivi • 12.12.2025"
+      ]
+    ]
+  },
+  "originalSHA": "41273dca68c6342ae6184fcc5897dd6489a0f4629a6141acd6dda04d3c625f86",
+  "audioPreserved": true
+}

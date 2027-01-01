@@ -1,0 +1,196 @@
+{
+  "headlines": [
+    {
+      "name": "night01-01",
+      "shot": "c",
+      "lowerThird": "1 OCAK 2027 | GECE BÜLTENİ",
+      "category": "GÜNÜN ÖZETİ",
+      "subtitle": "Manisa ve Akhisar",
+      "rows": [
+        "1 Ocak 2027 • 22.00",
+        "Manisa ve Akhisar gündemi",
+        "Türkiye ve dünya haberleri",
+        "Spor, kültür ve sanat"
+      ],
+      "narration": "İyi geceler sevgili Özmacırlar. Kayalıoğluspor Televizyonunda yeni yılın ilk gününü geride bırakıyoruz. Ben Münevver Şimşek. Gece bültenimizde cuma günü yaşanan gelişmeleri, akşamın spor sonuçlarını ve hafta sonunun gündemini bir araya getiriyoruz. Önce Akhisar ve Manisa'ya dönüyoruz. Ardından Türkiye ve dünyadaki başlıklarımız, ekonomi gündemi, spor branşları ve kültür sanat ajandası var. Yeni yılın ilk gününde futbol camiamızın yaşadığı acı kayıpla başlayacağız.",
+      "photo": [
+        "manisa"
+      ],
+      "pauseAfterMs": 520,
+      "sources": [
+        "https://www.ihavideo.com.tr/Video/Detay/2051373-kazada-hayatini-kaybeden-iki-genc-futbolcu-son-yolculuklarina-ugurlandi",
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2",
+        "https://www.manisa.bel.tr/t7_buyuksehir-belediye-meclisi.aspx?sayfa=haber&sid=46461"
+      ]
+    },
+    {
+      "name": "night01-02",
+      "shot": "b",
+      "lowerThird": "AKHİSAR | İKİ GENÇ SPORCUYA VEDA",
+      "category": "MANİSA • TAZİYE",
+      "subtitle": "Söğütlü Mahallesi",
+      "rows": [
+        "Ramazan Akadar • 22",
+        "Muhammed Akgün • 20",
+        "1 Ocak • Söğütlü Mahallesi"
+      ],
+      "narration": "Bugün Akhisar'da iki genç futbolcuya veda edildi. Karabulutspor forması giyen Ramazan Akadar ve Muhammed Akgün, Denizli'nin Acıpayam ilçesinde geçirdikleri trafik kazasında hayatlarını kaybetmişti. Bugün Söğütlü Mahallesi'nde cuma namazından sonra kılınan cenaze namazıyla iki genç son yolculuklarına uğurlandı. Törende aileler, dostlar ve futbol camiasının üyeleri bir araya geldi. Geçen sezon Kayalıoğluspor'da da futbol oynayan Muhammed Akgün'ün sarı kırmızılı formayla sahaya çıktığı günlerden bir kare ekranda. Her iki genç sporcumuzu rahmetle anıyoruz. Ailelerine, Karabulutspor'a ve bütün spor camiamıza başsağlığı diliyoruz.",
+      "photo": [
+        "memorial",
+        "club-archive"
+      ],
+      "pauseAfterMs": 520,
+      "sources": [
+        "https://www.ihavideo.com.tr/Video/Detay/2051373-kazada-hayatini-kaybeden-iki-genc-futbolcu-son-yolculuklarina-ugurlandi",
+        "https://www.haberler.com/3-sayfa/denizli-de-kazada-olen-iki-genc-futbolcu-manisa-20582848-haberi/",
+        "https://beinsports.com.tr/haber/kayaliogluspor-2-golle-3-puani-aldi"
+      ]
+    },
+    {
+      "name": "night01-03",
+      "shot": "a",
+      "lowerThird": "MANİSA | 2027 YATIRIM PROGRAMI",
+      "category": "MANİSA • YEREL",
+      "subtitle": "Yeni yıl planları",
+      "rows": [
+        "Bütçe ve performans programı",
+        "Aralık–Ocak ihale hedefi: 2 milyar TL üzeri",
+        "Projeler: ulaşım, spor ve sosyal alanlar"
+      ],
+      "narration": "Yeni yılın ilk gününde Manisa'nın önündeki yatırım gündemini de değerlendirelim. Büyükşehir Belediye Meclisinde, kasım ayında görüşülen yeni bütçe ve performans programında, aralık ve ocak ayları için toplamı iki milyar liranın üzerinde ihale hedefi açıklanmıştı. Bütçe bir yıl içinde hangi hizmetlere öncelik verileceğini belirliyor. Elbette ihale hedefini bitmiş bir yatırım olarak değil, duyurulan çalışma programı olarak değerlendirmek gerekir. Ulaşımın yanı sıra ilçelerde sosyal tesisler, gençler için spor alanları ve günlük hizmetler kent gündemindeki konular. Manisa'nın on yedi ilçesinde çalışma takvimine ilişkin açıklamalar, yeni yıl boyunca belediyelerin gündeminde önemli yer tutacak.",
+      "photo": [
+        "manisa"
+      ],
+      "pauseAfterMs": 520,
+      "sources": [
+        "https://www.manisa.bel.tr/t7_buyuksehir-belediye-meclisi.aspx?sayfa=haber&sid=46461"
+      ]
+    },
+    {
+      "name": "night01-04",
+      "shot": "c",
+      "lowerThird": "MANİSA | GENÇLERİN SPORLA BULUŞMASI",
+      "category": "MANİSA • SPOR",
+      "subtitle": "Spor okulları ve altyapı",
+      "rows": [
+        "Yeni dönem: 4 Ocak",
+        "13 farklı spor branşı",
+        "4 tesis"
+      ],
+      "narration": "Manisalı aileler için hafta sonu ajandasında bir başka başlık daha var. Büyükşehir Belediyesporun yeni dönem spor okullarında on üç farklı branşta eğitim verilmesi planlanıyor. Dört ayrı tesisteki programın ilk dersleri dört ocak pazartesi günü başlayacak. Çocukların yaşına ve ilgi alanına uygun branş seçerken, kayıtla ilgili güncel koşulların doğrudan kulüpten öğrenilmesi önemli. Belediyenin daha önce düzenlediği spor zirvesinde de çocuk ve gençlerin okul hayatlarıyla sportif gelişimlerini bir arada sürdürebilmesi üzerinde durulmuştu. Şehrimizin amatör kulüplerindeki genç sporcular için altyapı, antrenörlük ve düzenli tesis erişimi uzun vadeli gelişimin parçaları.",
+      "photo": [
+        "manisa",
+        "akhisar"
+      ],
+      "pauseAfterMs": 520,
+      "sources": [
+        "https://yerel-haberler.haberturk.com/manisa-haberleri/manisa-buyuksehir-belediyespor-yen-donemde-13-bransta-egitim-verecek-119566737",
+        "https://www.manisa.bel.tr/Haberler/46473_turk-futbolunun-efsaneleri-manisali-genclerle-bulu.aspx"
+      ]
+    },
+    {
+      "name": "night01-05",
+      "shot": "b",
+      "lowerThird": "ŞEHZADELER | 3 OCAK KONSERİ",
+      "category": "MANİSA • KÜLTÜR SANAT",
+      "subtitle": "Pazar 20.00, ücretsiz",
+      "rows": [
+        "3 Ocak Pazar • 20.00",
+        "Ferdi Zeyrek Millet Çarşısı",
+        "Şef: Aydın Özen",
+        "Yaklaşık 40 kişilik koro, 30 eser"
+      ],
+      "narration": "Kültür sanat ajandasında hafta sonu Manisa'da bir konser var. Şehzadeler Belediyesinin Türk sanat müziği korosu, üç ocak pazar akşamı saat sekizde Ferdi Zeyrek Millet Çarşısı'nda sahneye çıkacak. Aydın Özen'in yönetimindeki yaklaşık kırk kişilik koronun repertuvarında otuz eser yer alıyor. Konser ücretsiz. Bu etkinlik, yılın ilk hafta sonunu müzikle geçirmek isteyenler için bir seçenek. Programın ulaşım düzenlemesi de açıklandı. Hükümet Konağı, Cafe Sera ve Murat Germen İlkokulu önlerinden saat on dokuz on beşte servis araçları kalkacak. Konser sonrasında araçlar aynı noktalara dönecek.",
+      "photo": [
+        "manisa"
+      ],
+      "pauseAfterMs": 520,
+      "sources": [
+        "https://www.sehzadeler.bel.tr/tr/Haberler/Detay/3896"
+      ]
+    },
+    {
+      "name": "night01-06",
+      "shot": "a",
+      "lowerThird": "MANİSA | PAZAR GÜNÜ AMATÖR FUTBOL",
+      "category": "MANİSA • FUTBOL",
+      "subtitle": "3 Ocak fikstürü",
+      "rows": [
+        "13.00 • Çatalköprü–Ege Spor",
+        "14.00 • Ahmetli Belediye–Turgutlu Futbol",
+        "15.30 • Turgutlu Avşar–Kasaba"
+      ],
+      "narration": "Spor gündemimize Manisa amatör futbolunun pazar günü maçlarıyla devam ediyoruz. Amatör Spor Kulüpleri Federasyonunun otuz aralık tarihli on dokuzuncu hafta bülteninde üç birinci amatör maç yer alıyor. Saat on üçte Çatalköprü ile Ege Spor, Atatepe'de karşılaşacak. Saat on dörtte Ahmetli Belediyespor, Turgutlu Futbol Spor Kulübünü evinde ağırlayacak. Saat on beş otuzda ise yine Atatepe'de Turgutlu Avşar ile Kasaba Spor sahaya çıkacak. Bu üç karşılaşma Turgutlu grubunun hafta sonu programında. Puan durumunun üst sıralarında yirmi yedi puanlı Ege Spor ve yirmi dört puanlı Turgutlu Futbol bulunuyor. Maç öncesi federasyonun yayımlayacağı olası yeni programı esas almak gerekiyor.",
+      "photo": [
+        "akhisar"
+      ],
+      "pauseAfterMs": 520,
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "name": "night01-07",
+      "shot": "c",
+      "lowerThird": "KAYALIOĞLUSPOR | LİG TAKVİMİ",
+      "category": "MANİSA • FUTBOL",
+      "subtitle": "Akhisar Grubu",
+      "rows": [
+        "27 Aralık tablosu • 8 maç, 18 puan",
+        "10 Ocak • Karabulutspor–Kayalıoğluspor",
+        "Takvim federasyon duyurusuna bağlı"
+      ],
+      "narration": "Kayalıoğluspor'un grubundaki son yayımlanan puan tablosunda ise sekiz maçta on sekiz puan bulunuyor. Akhisar grubunda Akhisar bin dokuz yüz yirmi iki, yirmi iki puanla ilk sırada. Karakurt Gençlik, dokuz karşılaşmada on dokuz puanda. Sarı kırmızılı ekibimizin fikstüründe bir sonraki karşılaşma Karabulutspor ile on ocak için planlanmıştı. İki futbolcunun vefatının ardından maç takvimine dair son karar ve olası değişiklikler, ilgili kurumun duyurularıyla kesinleşecek. Bu acı günde önceliğimiz dayanışma. Futbolun sahadaki mücadelesinden önce taşıdığı ortak değerleri unutmuyoruz. Buradan, Türkiye ve dünya gündemine geçeceğiz.",
+      "photo": [
+        "akhisar"
+      ],
+      "pauseAfterMs": 520,
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2",
+        "https://www.ihavideo.com.tr/Video/Detay/2051373-kazada-hayatini-kaybeden-iki-genc-futbolcu-son-yolculuklarina-ugurlandi"
+      ]
+    }
+  ],
+  "photos": {
+    "memorial": {
+      "file": "memorial.jpg",
+      "label": "Karabulutspor taziye paylaşımı • 31.12.2026",
+      "credit": "Karabulutspor / kullanıcı arşivi",
+      "license": "Kulüp yayın arşivi",
+      "note": "Kullanıcının sağladığı fotoğraf, önceki kulüp anma videosundan kırpılmıştır.",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/6489148f48646cceda71dbed7e9e68b3e78b7cc4/staging/anma-karabulut-20261231/programme.mp4",
+      "sha256": "40dc8e9a1431da8601c52d1c3aaeb8076005357580ed6f85743291958750e818",
+      "originalAssetSha256": "cad74d90d470a02375c8046e65d4711b4b3542b14898a98926771acf9bad9cf3"
+    },
+    "club-archive": {
+      "file": "club-archive.jpg",
+      "label": "Kayalıoğluspor–Sazobaspor maç arşivi • 12.12.2025",
+      "credit": "Kayalıoğluspor TV / kullanıcı arşivi",
+      "license": "Kulüp yayın arşivi",
+      "note": "Kullanıcıya ait maç görüntüsünden kare; gol anı değildir.",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/6489148f48646cceda71dbed7e9e68b3e78b7cc4/staging/anma-karabulut-20261231/programme.mp4",
+      "sha256": "3e72029eb61facef75126906d77f30616e92298249c2495845ad12703771880a",
+      "originalAssetSha256": "cad74d90d470a02375c8046e65d4711b4b3542b14898a98926771acf9bad9cf3"
+    },
+    "manisa": {
+      "file": "manisa.jpg",
+      "label": "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024",
+      "credit": "BSRF",
+      "license": "CC BY-SA 4.0",
+      "note": "Kent görüntüsü. creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuva-yi_Milliye_Monument_01.jpg",
+      "sha256": "9b3fed658e81175d0db160289278e02aef1b78e2fd7c03fb0258249f52d7deb9",
+      "originalAssetSha256": "0550a8e9b77bb255105d5cb3aa66f4df328396dc1f9ced9456798b9c4535f602"
+    },
+    "akhisar": {
+      "file": "photo15.jpg",
+      "label": "Akhisar Stadyumu • 18.11.2018",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Spor_Toto_Akhisar_Stadyumu_20181118_(1).jpg",
+      "credit": "Sakhalinio",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "781e7ce8c4aa3f8f372a1c204acae5d9033aef447d9d10941bdf373c6e2aadcf",
+      "originalAssetSha256": "85ea74b0d52c1646a7abed31a7a85049b119a4174490a59e6c0d9c699d0f3cde"
+    }
+  }
+}
