@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T11:47:00Z",
+  "updatedAt": "2027-01-01T11:53:06Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -4455,6 +4455,51 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "Derya Akın ve Kerem Yalçın; 1 Ocak tarihli TFF verileri, özgün iki sunuculu yorum; tam A/V decode ve SHA doğrulandı.",
       "publishedAt": "2027-01-01T11:47:00Z"
+    },
+    {
+      "id": "d31ac39d3fb55f12681e82938b143ad70688db254b4e807e6b120bc7e80f94cb",
+      "sha256": "d31ac39d3fb55f12681e82938b143ad70688db254b4e807e6b120bc7e80f94cb",
+      "title": "16.00 | Ara Haber • BM ve İstanbul gündemi",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 183,
+      "bytes": 12508071,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/b3f730853785cfdd95a8131ad14e8f1e788b4e4e/staging/brief-final-20270101/section08/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/b3f730853785cfdd95a8131ad14e8f1e788b4e4e/staging/brief-final-20270101/section08/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak özgün Münevver Şimşek anlatımı, gerçek lisanslı arşiv görselleri ve olgusal veri kartları; tam A/V decode, ses seviyesi ve SHA kontrol edildi.",
+      "publishedAt": "2027-01-01T11:53:06Z"
+    },
+    {
+      "id": "367da4462564f676d0db74704da3b369d32b65a0d9902215ce872d59425c5c2f",
+      "sha256": "367da4462564f676d0db74704da3b369d32b65a0d9902215ce872d59425c5c2f",
+      "title": "16.00 | Ara Haber • Bilim ve kültür gündemi",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 199,
+      "bytes": 12628921,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2e41ed1214a6df868bdb48d34f8dcd7093c0aef4/staging/brief-final-20270101/section09/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2e41ed1214a6df868bdb48d34f8dcd7093c0aef4/staging/brief-final-20270101/section09/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak özgün Münevver Şimşek anlatımı, gerçek lisanslı arşiv görselleri ve olgusal veri kartları; tam A/V decode, ses seviyesi ve SHA kontrol edildi.",
+      "publishedAt": "2027-01-01T11:53:06Z"
+    },
+    {
+      "id": "ffbfb1a284d7f4c91b28c0f54581a5c926c5f5ba02e90adcd1532f7bcae2ce9f",
+      "sha256": "ffbfb1a284d7f4c91b28c0f54581a5c926c5f5ba02e90adcd1532f7bcae2ce9f",
+      "title": "16.00 | Ara Haber • 2027 futbol ve voleybol takvimi",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 184,
+      "bytes": 9431335,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/6f76f9f0275fce81a7fa5508246df68faf50165d/staging/brief-final-20270101/section10/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/6f76f9f0275fce81a7fa5508246df68faf50165d/staging/brief-final-20270101/section10/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak özgün Münevver Şimşek anlatımı, gerçek lisanslı arşiv görselleri ve olgusal veri kartları; tam A/V decode, ses seviyesi ve SHA kontrol edildi.",
+      "publishedAt": "2027-01-01T11:53:06Z"
     }
   ],
   "retiredIds": [
