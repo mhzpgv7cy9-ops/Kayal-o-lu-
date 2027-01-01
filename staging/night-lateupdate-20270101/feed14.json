@@ -1,0 +1,188 @@
+{
+  "headlines": [
+    {
+      "name": "update-01",
+      "shot": "a",
+      "category": "TÜRKİYE • EĞİTİM",
+      "lowerThird": "MURADİYE | EĞİTİME 1 HAFTA ARA",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "Van • Muradiye",
+        "4–8 Ocak: tüm resmî ve özel eğitim kurumları",
+        "Belirlenen kamu personeli idari izinli"
+      ],
+      "narration": "Van'ın Muradiye ilçesinde eğitime bir hafta ara verilmesi kararlaştırıldı. İlçede yirmi ve yirmi bir Aralık tarihlerinde meydana gelen beş virgül yedi ve beş virgül dört büyüklüğündeki depremlerin ardından alınan karara göre dört Ocak Pazartesi gününden sekiz Ocak Cuma gününe kadar ilçedeki resmi ve özel eğitim kurumlarında ders yapılmayacak. Engelli, hamile veya kronik hastalığı bulunan kamu personeli ile sıfır altı yaş arasında çocuğu bulunan anneler de aynı günlerde idari izinli sayılacak. Karar Muradiye ilçe geneli için geçerli.",
+      "photo": [],
+      "sources": [
+        "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-depremler-nedeniyle-okullar-bir-hafta-tatil-edildi/4178138"
+      ],
+      "pauseAfterMs": 480
+    },
+    {
+      "name": "update-02",
+      "shot": "b",
+      "category": "TÜRKİYE • GIDA",
+      "lowerThird": "BEYAZ ET | BAKANLIK AÇIKLAMASI",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "Birliğe üye işletmeler: %7,6",
+        "Kapasite: %1,1 • Hayvan varlığı: %2,6",
+        "Aralık: 155,5 milyon hayvan"
+      ],
+      "narration": "Beyaz et üretimi ve arzıyla ilgili bugün yeni bir açıklama yapıldı. Tarım ve Orman Bakanlığı, bazı yetiştiricilerin üretimi durdurma girişimini değerlendirdi. Bakanlığın paylaştığı rakamlara göre ilgili birliğin üyeleri, toplam etlik kanatlı işletmelerinin yüzde yedi virgül altısını oluşturuyor. Üyelerin kayıtlı yetiştirme kapasitesinin toplam içindeki payı yüzde bir virgül bir, mevcut hayvan sayısındaki payı ise yaklaşık yüzde iki virgül altı. Aralık ayı itibarıyla ticari etlik tavuk işletmelerindeki hayvan sayısı yüz elli beş buçuk milyon olarak açıklandı.",
+      "photo": [
+        "broiler",
+        "farmvideo"
+      ],
+      "sources": [
+        "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama/4178163"
+      ],
+      "pauseAfterMs": 480
+    },
+    {
+      "name": "update-03",
+      "shot": "c",
+      "category": "TÜRKİYE • GIDA",
+      "lowerThird": "BEYAZ ET | ARZ VE FİYAT TAKİBİ",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "Civciv girişleri ve kesim miktarı: yıllık +%1",
+        "Bakanlık: mevcut durumda daralma yok",
+        "Fiyat ve arz izleniyor"
+      ],
+      "narration": "Bakanlık, aralık döneminde civciv girişleriyle kesim miktarlarının bir önceki yılın aynı döneminden yüzde bir daha yüksek olduğunu belirtti. Mevcut katılım düzeyinin ülke genelinde beyaz et arzını aksatacak bir üretim daralmasına yol açmasının beklenmediği bildirildi. Üretimden satışa kadar sektörün izlenmesi sürdürülecek. Açıklamada ayrıca bu gelişmenin gerekçe gösterilerek haksız fiyat artışları yapılmaması için ilgili kurumlarla birlikte piyasanın takip edileceği ifade edildi.",
+      "photo": [
+        "chicks"
+      ],
+      "sources": [
+        "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama/4178163"
+      ],
+      "pauseAfterMs": 480
+    },
+    {
+      "name": "update-04",
+      "shot": "a",
+      "category": "DÜNYA • KAMU SAĞLIĞI",
+      "lowerThird": "BİRLEŞİK KRALLIK | TÜTÜN SATIŞI",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "1 Ocak 2027 itibarıyla yürürlükte",
+        "1 Ocak 2009 ve sonrası doğumlular",
+        "Tütün ve sigara kâğıdı satışına yasak"
+      ],
+      "narration": "Birleşik Krallık'ta yeni yılın ilk günü tütün satışlarıyla ilgili yeni uygulama yürürlüğe girdi. Bir Ocak iki bin dokuz ve sonrasında doğanlara sigara, diğer tütün ürünleri, bitkisel sigara ürünleri ve sigara kağıdı satılması artık yasak. Bu düzenleme doğum tarihini esas aldığı için, ilgili kişiler yetişkinliğe ulaştıklarında da satış yasağı devam edecek. On sekiz yaşını dolduran kişilerin de bu ürünleri yasak kapsamındaki biri için satın alması suç sayılıyor. Hükümetin hedefi yeni nesilleri tütün bağımlılığından korumak.",
+      "photo": [],
+      "sources": [
+        "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
+        "https://www.gov.uk/guidance/selling-tobacco-herbal-smoking-products-and-cigarette-papers"
+      ],
+      "pauseAfterMs": 480
+    },
+    {
+      "name": "update-05",
+      "shot": "b",
+      "category": "SPOR • FUTBOL",
+      "lowerThird": "İNGİLTERE | MIDDLESBROUGH 7–1 PRESTON",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "Middlesbrough 7–1 Preston North End",
+        "İlk yarı: 4–0",
+        "Şampiyona lideri yeni yıla 3 puanla girdi"
+      ],
+      "narration": "İngiltere ikinci futbol ligi Çempiyınşip'te yeni yılın ilk gününde farklı bir sonuç çıktı. Lider Middlesbro, sahasında Prestın Nort End'i yedi bir mağlup etti. Ev sahibi devre arasına dört sıfır önde girdi. İkinci yarıdaki gollerle fark yediye yükseldi. Amario Koziye Duberi ve Eydın Morris ikişer gol kaydetti. Konuk ekip son bölümde Alfie Jones ile bir gol bulabildi. Riverside Stadı'nda alınan bu sonuç lider için yeni yılın güçlü bir başlangıcı oldu.",
+      "photo": [
+        "riverside"
+      ],
+      "sources": [
+        "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+        "https://www.footballwebpages.co.uk/highland-league/vidiprinter/highland-league/championship"
+      ],
+      "pauseAfterMs": 480
+    },
+    {
+      "name": "update-06",
+      "shot": "c",
+      "category": "SPOR • TENİS",
+      "lowerThird": "UNITED CUP | İSVİÇRE 2–1 POLONYA",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "Chwalińska 7–5, 6–1 Bencic",
+        "Kym 7–6, 1–6, 6–4 Hurkacz",
+        "Karışık çiftler: İsviçre kazandı"
+      ],
+      "narration": "Avustralya'nın Pert kentindeki Yunayıtıd Kap'ta son şampiyon Polonya, İsviçre karşısında iki bir yenildi. Polonya ilk karşılaşmada Maya Hvalinska'nın Belinda Bençiç'i iki sette mağlup etmesiyle öne geçti. Ancak Jerome Kim, Hubert Hurkaç karşısında üç set sonunda kazanıp eşitliği sağladı. Karışık çiftlerde Belinda Bençiç ve Yakup Paul ikilisi belirleyici maçı kazanarak İsviçre'ye galibiyeti getirdi. Turnuva takviminde yarı finaller dokuz Ocak, final on Ocak günü Sidney'de oynanacak.",
+      "photo": [
+        "bencic"
+      ],
+      "sources": [
+        "https://www.unitedcup.com/en/media/news/poland-switzerland-united-cup-2027-friday",
+        "https://www.unitedcup.com/en/media/news/united-cup-2027-history-draw-schedule"
+      ],
+      "pauseAfterMs": 480
+    }
+  ],
+  "photos": {
+    "broiler": {
+      "file": "broiler.jpg",
+      "label": "Etlik tavuk yetiştiriciliği • 2025",
+      "credit": "Abza1",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Broiler_Chickens.jpg",
+      "note": "Boyutlandırıldı | https://creativecommons.org/publicdomain/zero/1.0/",
+      "visualKind": "representative",
+      "sha256": "10e177642aab347f535f2f11d6eb93180fb0ff18deff98316f78276c2507dc1e",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Broiler_Chickens.jpg",
+      "originalAssetSha256": "b978d01253ec30917d82aab7ac71cffc92c9abf6a10a405279e58685e3e3f987"
+    },
+    "chicks": {
+      "file": "chicks.jpg",
+      "label": "Civciv yetiştiriciliği • 2025",
+      "credit": "Ncube01",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Poultry_farming._Chicks.jpg",
+      "note": "Boyutlandırıldı | https://creativecommons.org/publicdomain/zero/1.0/",
+      "visualKind": "representative",
+      "sha256": "81ae5651f615ef68703dd93a7c9f3547220a13a934ebad2fc305813cfce4d95e",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Poultry_farming._Chicks.jpg",
+      "originalAssetSha256": "343690ec6c6811c7cb73ce28edef1f229e7452fe7e5eee62f19168285cddb8b6"
+    },
+    "riverside": {
+      "file": "riverside.jpg",
+      "label": "Riverside Stadı • 26 Ocak 2013",
+      "credit": "John Lord",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Riverside_Stadium_Middlesbrough_2013.jpg",
+      "note": "Boyutlandırıldı | https://creativecommons.org/licenses/by/2.0/",
+      "visualKind": "archive",
+      "sha256": "d1eb27938b14480c1f8125130e06ec123a379ad03e6249bb3ca0c7511e10dea1",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Riverside_Stadium_Middlesbrough_2013.jpg",
+      "originalAssetSha256": "88cf8fe243ac1ec4bbf9da57a7315583c77fb6d46a69fd4a1e77d40ddb34a17a"
+    },
+    "bencic": {
+      "file": "bencic.jpg",
+      "label": "Belinda Bencic • Wimbledon 2023",
+      "credit": "LHC88",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:BB_Wimbledon.png",
+      "note": "Boyutlandırıldı | https://creativecommons.org/licenses/by/4.0/",
+      "visualKind": "archive",
+      "sha256": "fa15ddec2b0b6f9b4a2eca4fb7a28ac4124ef9ce12b82c25c9390803cdebcaf8",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/BB_Wimbledon.png",
+      "originalAssetSha256": "4335cdb6de507e02a2e558ec8a22198998e98f1abfc4a4ceb8ce5d0f6bcaf755"
+    },
+    "farmvideo": {
+      "file": "farm-video.jpg",
+      "label": "Etlik tavuk çiftliği • Avustralya, 2011",
+      "credit": "Anon988",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Baiada_Broiler_Farm,_SA_2011.webm",
+      "note": "8 sn kesit, ses kaldırıldı | https://creativecommons.org/publicdomain/zero/1.0/",
+      "visualKind": "representative",
+      "sha256": "8e988ffa1a0e4918cbf699a3bf180de08e1b66aaebf7d696ebc18c0a112ece2d",
+      "videoFile": "broiler-clip.mp4",
+      "videoSHA256": "ee04a74ff7810bbab309dc36cd20154151eaa8596a3995829d060bc8f5b37740",
+      "videoSeconds": 8,
+      "originalAssetSha256": "bbb9e27ca1b89f041039690686fdf956904a9cf476123154d70539655f56e0aa"
+    }
+  }
+}
