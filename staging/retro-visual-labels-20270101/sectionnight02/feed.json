@@ -1,0 +1,202 @@
+{
+  "headlines": [
+    {
+      "name": "night03-01",
+      "shot": "c",
+      "lowerThird": "DEMİR YOLLARI | 2026 YOLCU BİLANÇOSU",
+      "category": "TÜRKİYE • EKONOMİ",
+      "subtitle": "1 Ocak açıklaması",
+      "rows": [
+        "294 milyon toplam yolculuk",
+        "12 milyon üzeri hızlı tren yolcusu",
+        "6,2 milyon Ankara–İstanbul YHT"
+      ],
+      "narration": "Türkiye'de yılın ilk gününde demir yolu ulaşımının geçen yıla ilişkin bilançosu açıklandı. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, yüksek hızlı trenler, bölgesel ve ana hat seferleri ile şehir içindeki raylı sistemlerde toplam yaklaşık iki yüz doksan dört milyon yolculuk gerçekleştiğini bildirdi. Hızlı tren kullanan yolcu sayısı on iki milyonu geçti. En yoğun hızlı tren güzergâhı altı milyon iki yüz bin yolculukla Ankara ile İstanbul arasındaki hat oldu. İstanbul, Konya ve Karaman hattında iki milyon yüz bin, Ankara, Konya ve Karaman hattında ise bir milyon dokuz yüz bin yolcu kaydedildi.",
+      "photo": [
+        "yht"
+      ],
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://f.aa.com.tr/tr/ekonomi/demir-yollarinda-2026da-yaklasik-294-milyon-yolcu-seyahat-etti/4177782",
+        "https://www.dha.com.tr/gundem/2026da-demir-yollarinda-294-milyon-yolcu-seyahat-etti-3010856"
+      ]
+    },
+    {
+      "name": "night03-02",
+      "shot": "b",
+      "lowerThird": "MARMARAY VE KENT İÇİ HATLAR",
+      "category": "TÜRKİYE • EKONOMİ",
+      "subtitle": "2026 yıl sonu verileri",
+      "rows": [
+        "Marmaray: 223 milyon",
+        "Başkentray: 27 milyon",
+        "Havalimanı metrosu: 18 milyon",
+        "Sirkeci–Kazlıçeşme: 4,7 milyon"
+      ],
+      "narration": "Kentsel ulaşımda geçen yıl toplam yaklaşık iki yüz yetmiş üç milyon yolcu sayıldı. Bunun büyük bölümünü İstanbul'un iki yakasını demir yoluyla birbirine bağlayan Marmaray hattı oluşturdu. Marmaray'daki yıllık yolculuk sayısı iki yüz yirmi üç milyona ulaştı. Başkentray'da yirmi yedi milyon, Gayrettepe ile İstanbul Havalimanı ve Halkalı arasındaki metro hattında on sekiz milyon, Sirkeci ile Kazlıçeşme hattında dört milyon yedi yüz bin yolcu raporlandı. Bu rakamlar yolculuk sayısını ifade ediyor; her gün gidip gelen bir kişi birden fazla yolculuk olarak sayılıyor. Kent içi ulaşımın toplam yolcu trafiğindeki payı oldukça büyük.",
+      "photo": [
+        "marmaray"
+      ],
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://f.aa.com.tr/tr/ekonomi/demir-yollarinda-2026da-yaklasik-294-milyon-yolcu-seyahat-etti/4177782",
+        "https://www.dunya.com/ekonomi/demir-yollarinda-294-milyon-yolcu-tasindi-haberi-852842"
+      ]
+    },
+    {
+      "name": "night03-03",
+      "shot": "a",
+      "lowerThird": "DEMİR YOLU | YÜK VE DİJİTAL BİLET",
+      "category": "TÜRKİYE • EKONOMİ",
+      "subtitle": "2026 taşımacılık göstergeleri",
+      "rows": [
+        "26,2 milyon ton yük",
+        "Yıllık artış: 940 bin ton",
+        "Mobil: %47 • web: %25",
+        "Hızlı tren dijital bilet: %92"
+      ],
+      "narration": "Yük taşımacılığında da yıl sonu verileri paylaşıldı. Demir yolunda iki bin yirmi altıda yirmi altı milyon iki yüz bin ton yük taşındı. Bir önceki yıla göre artış dokuz yüz kırk bin ton oldu. Bilet satışlarında dijital kanallar önemli bir yer tutuyor. Mobil uygulama satışların yüzde kırk yedisini, internet sitesi yüzde yirmi beşini oluşturdu. Yüksek hızlı trenlerde bu iki dijital kanalın toplam payı yüzde doksan ikiye ulaştı. Bakanlığın açıklaması, şehirler arası seyahatle birlikte yük taşımacılığı ve bilet edinme alışkanlıklarındaki değişimi de ortaya koyuyor.",
+      "photo": [
+        "yht",
+        "marmaray"
+      ],
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://www.dha.com.tr/gundem/2026da-demir-yollarinda-294-milyon-yolcu-seyahat-etti-3010856",
+        "https://www.dunya.com/ekonomi/demir-yollarinda-294-milyon-yolcu-tasindi-haberi-852842"
+      ]
+    },
+    {
+      "name": "night03-04",
+      "shot": "c",
+      "lowerThird": "ANKARA | OBJEKTİFTEKİ TRENLER",
+      "category": "TÜRKİYE • EKONOMİ",
+      "subtitle": "4 Ocak ödül töreni planı",
+      "rows": [
+        "TCDD Taşımacılık 10. yıl",
+        "587 katılımcı • 1.858 fotoğraf",
+        "4 Ocak • Ankara YHT Garı"
+      ],
+      "narration": "Demir yolu gündeminin kültür sanatla kesişen bir yanı da var. TCDD Taşımacılığın onuncu kuruluş yıl dönümünde düzenlenen Objektifteki Trenler Ulusal Fotoğraf Yarışmasına beş yüz seksen yedi kişi, toplam bin sekiz yüz elli sekiz eserle katıldı. Ödül töreninin dört ocak pazartesi günü Ankara Yüksek Hızlı Tren Garında yapılması planlanıyor. Yarışma, insanların farklı şehirlerdeki demir yolu hatlarıyla olan ilişkilerini fotoğraf yoluyla anlatmasına imkân tanıyor. Bu programla birlikte yılın ilk haftasında ulaşım alanındaki kültür sanat gündemi Ankara'da da devam edecek.",
+      "photo": [
+        "yht"
+      ],
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://f.aa.com.tr/tr/ekonomi/demir-yollarinda-2026da-yaklasik-294-milyon-yolcu-seyahat-etti/4177782",
+        "https://www.dha.com.tr/gundem/2026da-demir-yollarinda-294-milyon-yolcu-seyahat-etti-3010856"
+      ]
+    },
+    {
+      "name": "night03-05",
+      "shot": "b",
+      "lowerThird": "ELEKTRİK | KASIM KAPASİTE ÖDEMELERİ",
+      "category": "TÜRKİYE • EKONOMİ",
+      "subtitle": "31 Aralık tarihli TEİAŞ listesi",
+      "rows": [
+        "17 tesis kaydı",
+        "14 pozitif ödeme • 3 sıfır ödeme",
+        "Toplam: 1.087.800.000 TL",
+        "Her pozitif kalem: 77.700.000 TL"
+      ],
+      "narration": "Enerji sektöründe Türkiye Elektrik İletim Anonim Şirketi, kasım ayı kapasite mekanizması kapsamında üretim tesislerine yapılacak ödemelerin listesini yayımladı. Listede on yedi tesis bulunuyor. Bunların on dördünde yetmiş yedi milyon yedi yüz bin liralık ödeme yer alırken üç tesis için tutar sıfır olarak gösterildi. Pozitif kalemlerin toplamı bir milyar seksen yedi milyon sekiz yüz bin liraya ulaşıyor. Listedeki tesisler doğal gaz yakıtlı santraller. Kapasite mekanizması üretim kapasitesinin sistemde kullanılabilir tutulmasına yönelik düzenlemelerden biri. Bu ödeme tutarları tüketicinin elektrik faturasında yapılan bireysel bir indirim değil, ilan edilen santral ödemeleridir.",
+      "photo": [
+        "power"
+      ],
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://www.teias.gov.tr/haberler/kapasite-mekanizmasi-2026-yili-kasim-ayi-odemesi-hakkinda",
+        "https://webim.teias.gov.tr/file/617d211c-4e47-4526-829e-60d5612b1770?download="
+      ]
+    },
+    {
+      "name": "night03-06",
+      "shot": "a",
+      "lowerThird": "MERKEZ BANKASI | 2027 TOPLANTI TAKVİMİ",
+      "category": "TÜRKİYE • EKONOMİ",
+      "subtitle": "21 Ocak ilk toplantı",
+      "rows": [
+        "21 Ocak • ilk PPK kararı",
+        "28 Ocak • toplantı özeti",
+        "11 Şubat • enflasyon raporu",
+        "2027 boyunca 8 toplantı"
+      ],
+      "narration": "Ekonominin ocak takviminde, Merkez Bankasının Para Politikası Kurulu ilk toplantısını yirmi bir ocakta yapacak. Toplantının ardından kısa değerlendirme ve karar açıklanacak. Ayrıntılı toplantı özetinin yayın tarihi yirmi sekiz ocak, yılın ilk enflasyon raporu ise on bir şubat. Merkez Bankasının açıkladığı takvime göre yıl içinde sekiz olağan kurul toplantısı planlanıyor. Faiz kararı, enflasyon görünümü ve finansman koşullarıyla ilgili değerlendirmeler ekonomi gündeminde önemli yer tutacak. Bu tarihler kesinleşmiş duyuru takvimidir; kararların içeriği toplantıdan sonra ilan edilecek.",
+      "photo": [
+        "bank"
+      ],
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Main%2BMenu/Duyurular/Takvim?gsid=0c5a6a0f-6c6e-4eff-909d-899947cd9bd6",
+        "https://www.tcmb.gov.tr/wps/wcm/connect/ea5d7e65-1943-4d8e-9178-3a1b3e1010db/2027_Para_Politikas%C4%B1_Metni.pdf?MOD=AJPERES"
+      ]
+    },
+    {
+      "name": "night03-07",
+      "shot": "c",
+      "lowerThird": "MERKEZ BANKASI | YILIN RAPOR TAKVİMİ",
+      "category": "TÜRKİYE • EKONOMİ",
+      "subtitle": "2027 ekonomik ajandası",
+      "rows": [
+        "18 Mart, 22 Nisan, 10 Haziran",
+        "22 Temmuz, 16 Eylül, 21 Ekim, 16 Aralık",
+        "13 Mayıs, 12 Ağustos, 18 Kasım raporları"
+      ],
+      "narration": "İlk toplantının ardından kurulun diğer olağan toplantıları mart, nisan, haziran, temmuz, eylül, ekim ve aralık aylarında yapılacak. Yılın ikinci enflasyon raporu on üç mayıs, üçüncü raporu on iki ağustos, dördüncü raporu on sekiz kasım için planlandı. Finansal istikrar raporlarının tarihleri dört haziran ve on aralık. Bu takvim, finans piyasaları açısından yıl içindeki önemli ekonomik değerlendirmelerin hangi günlerde yapılacağını gösteriyor. Faiz kararlarıyla birlikte bütçe, üretim, istihdam ve tüketici fiyatları gibi konular da ekonomik tablonun farklı parçaları olmaya devam edecek.",
+      "photo": [
+        "bank"
+      ],
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Main%2BMenu/Duyurular/Takvim?gsid=0c5a6a0f-6c6e-4eff-909d-899947cd9bd6",
+        "https://www.tcmb.gov.tr/wps/wcm/connect/ea5d7e65-1943-4d8e-9178-3a1b3e1010db/2027_Para_Politikas%C4%B1_Metni.pdf?MOD=AJPERES"
+      ]
+    }
+  ],
+  "photos": {
+    "yht": {
+      "file": "yht.jpg",
+      "label": "Ankara YHT Garı • 2018",
+      "credit": "NicholasNCE",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:TCDD_Ta%C5%9F%C4%B1mac%C4%B1l%C4%B1k_HT65000_at_Ankara_Tren_Gari.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/TCDD_Ta%C5%9F%C4%B1mac%C4%B1l%C4%B1k_HT65000_at_Ankara_Tren_Gari.jpg/960px-TCDD_Ta%C5%9F%C4%B1mac%C4%B1l%C4%B1k_HT65000_at_Ankara_Tren_Gari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "2da6ede2dd91641db0aa8a7ffa58d2435fe1a17132fa0c7aad90112f7b212004",
+      "originalAssetSha256": "34504571f0d57b8bec44b78e0fcb1e7153d13c7c12ae6b990dda752333e22524"
+    },
+    "marmaray": {
+      "file": "marmaray.jpg",
+      "label": "Marmaray, Suadiye istasyonu • 20.04.2025",
+      "credit": "Zach1055",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Marmaray_set_@_Suadiye,_2025.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Marmaray_set_%40_Suadiye%2C_2025.jpg/960px-Marmaray_set_%40_Suadiye%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "7930b27e18bda218e558b13cc36e6ba08627470c19eeebb17b3349b5a4a7a229",
+      "originalAssetSha256": "900d298e75c8d365c1195d8e58d80c7330c0354986daa2e51c6a8694c41773eb"
+    },
+    "bank": {
+      "file": "bank.jpg",
+      "label": "TCMB Ankara binası • 2014",
+      "credit": "Vikiçizer",
+      "license": "CC BY-SA 3.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:TC_Merkez_Bankas%C4%B1_arka_cephe.JPG",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/TC_Merkez_Bankas%C4%B1_arka_cephe.JPG/960px-TC_Merkez_Bankas%C4%B1_arka_cephe.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "e235a1b1a29ccd80b54da6800d0aea9d74eb1ee31251b73b9bf3e49897e10e06",
+      "originalAssetSha256": "ec5a06cc1c189935e4f4458ca05223a46b2a1919c549100f599cae23ed9eff69"
+    },
+    "power": {
+      "file": "power.jpg",
+      "label": "Gebze doğal gaz santrali • arşiv",
+      "credit": "Harald the Bard",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_view_from_a_natural_gas_combined_cycle_power_plant.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/A_view_from_a_natural_gas_combined_cycle_power_plant.jpg/960px-A_view_from_a_natural_gas_combined_cycle_power_plant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "127df177494807a5d5888a64143e0bc6e86355a2ae630a9f3053d01927fd716c",
+      "originalAssetSha256": "54a0d032fd7c0efe7fe2fe821ef888fe880cdd9155321e8db20fc81b753d566c"
+    }
+  }
+}

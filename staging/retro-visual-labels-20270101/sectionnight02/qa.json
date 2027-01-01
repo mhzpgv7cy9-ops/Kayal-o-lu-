@@ -1,0 +1,72 @@
+{
+  "duration": 266.4,
+  "frames": 7992,
+  "bytes": 18806790,
+  "sha256": "fa18708fc006a1375877d3803b4a6c26f9fe08ee9657bfa9232b61005c93f09d",
+  "lufs": -17.0,
+  "truePeakDBTP": -5.2,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Ankara YHT Garı • 2018",
+    "Marmaray, Suadiye istasyonu • 20.04.2025",
+    "Ankara YHT Garı • 2018",
+    "Marmaray, Suadiye istasyonu • 20.04.2025",
+    "Ankara YHT Garı • 2018",
+    "Gebze doğal gaz santrali • arşiv",
+    "TCMB Ankara binası • 2014",
+    "TCMB Ankara binası • 2014"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ],
+  "visualLabels": {
+    "ARŞİV": [
+      [
+        587,
+        1054,
+        "Ankara YHT Garı • 2018"
+      ],
+      [
+        1752,
+        2238,
+        "Marmaray, Suadiye istasyonu • 20.04.2025"
+      ],
+      [
+        2740,
+        3030,
+        "Ankara YHT Garı • 2018"
+      ],
+      [
+        3031,
+        3321,
+        "Marmaray, Suadiye istasyonu • 20.04.2025"
+      ],
+      [
+        3965,
+        4398,
+        "Ankara YHT Garı • 2018"
+      ],
+      [
+        6336,
+        6788,
+        "TCMB Ankara binası • 2014"
+      ],
+      [
+        7450,
+        7901,
+        "TCMB Ankara binası • 2014"
+      ]
+    ],
+    "TEMSİLİ GÖRSEL": [
+      [
+        5141,
+        5673,
+        "Gebze doğal gaz santrali • arşiv"
+      ]
+    ]
+  },
+  "originalSHA": "e6f835c82adc706a20d134f676075357d2af2c3dd4455840301a19ab506728f4",
+  "audioPreserved": true
+}
