@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T04:18:10Z",
+  "updatedAt": "2027-01-01T04:21:39Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -3498,6 +3498,34 @@
       "license": "Club-owned",
       "notes": "22 özgün Selin/Ozan konuşması; resmi Türk Patent kayıtlarına ve tarihli 2024 resmi tarım verilerine dayalı yerel kültür, 7 lisanslı arşiv fotoğrafı doğru yer/tarih etiketli, 720p30 H264/AAC stereo; müziksiz.",
       "publishedAt": "2027-01-01T04:18:10Z"
+    },
+    {
+      "id": "4c6a86d6beacf07ddfcf8dde5d4c5ded71080b14cbb69a961580515e3c691a7c",
+      "title": "Günaydın Özmacırlar | Avrupa ligleri 1/2: İngiltere ve İspanya",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 269,
+      "bytes": 7024746,
+      "sha256": "4c6a86d6beacf07ddfcf8dde5d4c5ded71080b14cbb69a961580515e3c691a7c",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/57af18389074dd7aef6fbc0fa166caf47abd367c/staging/morning-europe-football-20270101/part1.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/57af18389074dd7aef6fbc0fa166caf47abd367c/staging/morning-europe-football-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "22 özgün Selin/Ozan konuşması, 5 büyük ligin resmi güncel puan tabloları ve haftalık fikstürü TSİ, 5 gerçek lisanslı stadyum arşivi, telaffuz düzenlemesi, 720p30 H264/AAC stereo, müziksiz. Fotoğraf hakları korunur.",
+      "publishedAt": "2027-01-01T04:21:39Z"
+    },
+    {
+      "id": "e08c4e033435d414adf04c2a6c08eae414b2aad47c613f1b07dc96e8b5c8bd89",
+      "title": "Günaydın Özmacırlar | Avrupa ligleri 2/2: İtalya, Fransa, Almanya",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 265,
+      "bytes": 7109772,
+      "sha256": "e08c4e033435d414adf04c2a6c08eae414b2aad47c613f1b07dc96e8b5c8bd89",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/57af18389074dd7aef6fbc0fa166caf47abd367c/staging/morning-europe-football-20270101/part2.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/57af18389074dd7aef6fbc0fa166caf47abd367c/staging/morning-europe-football-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "22 özgün Selin/Ozan konuşması, 5 büyük ligin resmi güncel puan tabloları ve haftalık fikstürü TSİ, 5 gerçek lisanslı stadyum arşivi, telaffuz düzenlemesi, 720p30 H264/AAC stereo, müziksiz. Fotoğraf hakları korunur.",
+      "publishedAt": "2027-01-01T04:21:39Z"
     }
   ],
   "retiredIds": [
