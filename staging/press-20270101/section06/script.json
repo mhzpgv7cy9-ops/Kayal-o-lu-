@@ -1,0 +1,166 @@
+{
+  "headlines": [
+    {
+      "name": "00-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "İngiltere'de ilk hafta sonu",
+      "display": "Premier Lig • 19. hafta",
+      "photo": null,
+      "narration": "Sporun Manşetleri'nin futbol gündemine Avrupa'nın yılbaşı maçlarıyla dönüyoruz. İngiltere Premier Ligi'nde on dokuzuncu hafta bugün Leeds United ile Everton arasında oynanacak maçla başlayacak. İngiltere'de yılbaşı döneminde liglerin devam etmesi, Türkiye'de ise profesyonel liglerde devre arası verilmesi takvimlerin birbirinden farklı olmasının en görünür örneklerinden. Taraftarlar için bu yoğun takvim, arka arkaya farklı karşılaşmalar izleme imkanı sağlıyor. Kulüplerde ise oyuncu dinlenmesi ve rotasyonun önemi artıyor."
+    },
+    {
+      "name": "01-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Leeds United – Everton",
+      "display": "1 Ocak • 23.00 TSİ • Elland Road",
+      "photo": 13,
+      "narration": "Leeds United bugün Türkiye saatiyle yirmi üçte Everton'u ağırlayacak. Elland Road'da oynanacak bu mücadele İngiltere'de yeni yılın ilk Premier Lig karşılaşması. Ev sahibinin sahasını arşiv görüntüsünde görüyoruz. Leeds'in hücum oyuncularından Dominic Calvert Lewin'in eski takımına karşı oynayacak olması maçın ilgi çekici yanlarından biri. Futbolcular için eski takımlarına karşı oynanan mücadelelerin kendine özgü bir duygusu olabilir. Ancak maç sonucu takımın sahadaki genel performansıyla şekillenecek."
+    },
+    {
+      "name": "02-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Premier Lig zirvesi",
+      "display": "Arsenal 41 • Manchester City 35 • Brighton 34",
+      "photo": null,
+      "narration": "İngiltere'de iki bin yirmi altı yılının sonunda Arsenal on sekiz maçta kırk bir puanla lider. Manchester City otuz beş puanla ikinci sırada, Brighton otuz dört puanla üçüncülükte yer alıyor. Liverpool ise otuz üç puanla dördüncü sırada. Sezonun henüz yarısına yaklaşılırken altı puanlık liderlik avantajı önemli olsa da kalan maçların çokluğu yarışın henüz tamamlanmadığını gösteriyor. Özellikle doğrudan rakipler arasındaki maçlar, sezonun sonraki dönemlerinde farkların değişmesine yol açabilir."
+    },
+    {
+      "name": "03-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Premier Lig Cumartesi",
+      "display": "2 Ocak • 7 karşılaşma",
+      "photo": null,
+      "narration": "Cumartesi programında Türkiye saatiyle on beş otuzda Brighton ile Manchester United karşılaşacak. Saat on sekizde Arsenal Ipswich'i, Brentford Crystal Palace'ı, Liverpool Coventry'yi, Nottingham Forest Fulham'ı ve Sunderland Hull City'yi konuk edecek. Akşam yirmi otuzda Bournemouth ile Aston Villa karşı karşıya gelecek. Aynı gün çok sayıda karşılaşmanın oynanması ligdeki sıralamanın bir anda değişmesine neden olabilir. Yılın son haftasında bazı takımların üst sıralara doğru tırmanışını görmüştük, yeni haftada değişiklikleri takip edeceğiz."
+    },
+    {
+      "name": "04-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Premier Lig Pazar",
+      "display": "3 Ocak 17.00 / 19.30 TSİ",
+      "photo": null,
+      "narration": "Pazar günü Türkiye saatiyle on yedide Chelsea, Newcastle United'ı ağırlayacak. Ardından on dokuz otuzda Manchester City ile Tottenham karşı karşıya gelecek. Arsenal'in zirvede yer aldığı tabloda Manchester City'nin evinde oynayacağı karşılaşma şampiyonluk yarışını takip edenler açısından önemli. Diğer taraftan Chelsea ve Newcastle da sezonun ikinci bölümüne yaklaşırken kendi hedeflerinin peşinde olacak. Bu maçların önemi yalnızca ilk ikinin yarışıyla sınırlı değil, Avrupa kupalarına katılma mücadelesi de ligde devam ediyor."
+    },
+    {
+      "name": "05-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "İspanya'da derbi hafta sonu",
+      "display": "La Liga • 18. hafta",
+      "photo": null,
+      "narration": "İspanya'da da futbol yeni yılın ilk hafta sonunda yerel rekabetlerle öne çıkıyor. La Liga'nın yaptığı açıklamada birinci ve ikinci ligde toplam on farklı derbinin oynanacağı vurgulandı. Aynı kentin veya komşu bölgelerin takımları arasındaki bu karşılaşmaların taraftarlar için özel bir anlamı var. Madrid'de Rayo Vallecano ile Atletico Madrid, Valensiya'da Levante ile Valencia, Barselona'da ise Espanyol ile Barselona'nın karşılaşmaları bu hafta sonunun önemli eşleşmeleri arasında."
+    },
+    {
+      "name": "06-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Barselona derbisi",
+      "display": "2 Ocak • 23.00 TSİ",
+      "photo": 14,
+      "narration": "Espanyol, iki Ocak Cumartesi günü Barselona'yı Türkiye saatiyle yirmi üçte konuk edecek. Arşiv görüntüsünde Espanyol'un stadyumunu görüyoruz. Aynı şehrin iki futbol takımı, farklı tarihi ve taraftar kültürleriyle bu rekabette buluşuyor. Bir derbinin şehirdeki futbol sohbetlerine kattığı canlılık ayrı bir değer. Barselona ligde üst sıralarda yer alırken Espanyol'un kendi seyircisi önünde vereceği mücadele de önemli. Maç için açıklanmış başlama saati, yerel İspanya saatiyle yirmi bir."
+    },
+    {
+      "name": "07-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "İspanya'da Ocak programı",
+      "display": "7 Ocak • Kral Kupası",
+      "photo": null,
+      "narration": "Barselona'nın takviminde derbinin ardından yedi Ocak Perşembe günü Sporting ile Kral Kupası karşılaşması yer alıyor. Ocak ayında lig ve kupa maçlarının yanı sıra Avrupa kupası karşılaşmalarının da olduğunu görüyoruz. Yirmi Ocakta Sporting Portekiz ile, yirmi yedi Ocakta da Como ile Şampiyonlar Ligi maçları açıklanan programda bulunuyor. Bu tür sıkışık takvimlerde oyuncuların dinlenme süreleri ile seyahat koşulları kadro tercihlerinde etkili olabiliyor. Tek bir turnuvada gösterilen başarı, diğer turnuvalardaki planların da dikkatli yapılmasını gerektiriyor."
+    },
+    {
+      "name": "08-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Manisa amatör futbol gündemi",
+      "display": "3 Ocak • Turgutlu Grubu",
+      "photo": null,
+      "narration": "Şimdi yeniden bizim bölgemize dönelim. Manisa Amatör Spor Kulüpleri Federasyonu, otuz Aralıkta yayımladığı on dokuzuncu haftalık bültenle yeni yılın ilk hafta sonunu duyurdu. Birinci amatör ligde üç büyükler kategorisi karşılaşması üç Ocak Pazar günü Turgutlu grubunda oynanacak. Amatör futbolun kendine has temposu var. Profesyonellerin büyük tribünleri ve kameralarından farklı olarak burada her takımı gerçekten yakından tanıyan mahalleler ve aileler bulunuyor. Bu yüzden yerel futbolu düzenli şekilde gündemde tutuyoruz."
+    },
+    {
+      "name": "09-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Turgutlu Grubu",
+      "display": "3 Ocak 13.00 / 14.00 / 15.30",
+      "photo": null,
+      "narration": "Pazar günü Atatepe Sahasında saat on üçte Çatalköprü ile Ege Spor karşılaşacak. Saat on dörtte Ahmetli sahasında Ahmetli Belediye, Turgutlu Futbol Spor Kulübünü konuk edecek. Saat on beş otuzda Atatepe Sahasında Turgutlu Avşar ile Kasaba Spor mücadele edecek. Grubun son yayımlanan puan durumunda Ege Spor yirmi yedi, Turgutlu Futbol yirmi dört ve Ahmetli Belediye on dokuz puanda. Bu üç karşılaşmaya bütün amatör ekiplerimize başarılar dileyerek devam ediyoruz."
+    },
+    {
+      "name": "10-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Akhisar Grubu",
+      "display": "Akhisar 1922 22 • Karakurt 19 • Kayalıoğlu 18",
+      "photo": 15,
+      "narration": "Bizim Özmacırlar'ın yakından izlediği Akhisar grubunda son resmi tabloda Akhisar bin dokuz yüz yirmi iki sekiz maçta yirmi iki puanla lider durumda. Karakurt Gençlik dokuz maçta on dokuz puanla ikinci, Kayalıoğluspor sekiz maçta on sekiz puanla üçüncü sırada. Maç sayıları farklı olduğu için tabloyu değerlendirirken bu ayrıntıyı hatırlamak önemli. Akhisar'daki futbol kültürü, profesyonel ve amatör ekiplerin ayrı ayrı emekleriyle yıllar boyunca gelişti. Ekrandaki fotoğraf Akhisar Stadyumunun geçmiş yıllardaki arşiv görüntüsüdür."
+    },
+    {
+      "name": "11-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Kayalıoğluspor'un sıradaki maçı",
+      "display": "10 Ocak 13.00 • Karabulut – Kayalıoğlu",
+      "photo": null,
+      "narration": "Federasyonun yayımlanmış on birinci hafta fikstüründe Kayalıoğluspor'un on Ocak Pazar günü saat on üçte Karabulut ile karşılaşması planlanıyor. Aynı gün saat on dörtte Karakurt Gençlik ile Gölmarmara, saat on beşte Akhisar bin dokuz yüz yirmi iki ile Turgutalp Gençlik mücadele edecek. Taraftarlarımız kendi takımını izlerken rakip ekiplerin sonuçlarını da takip ediyor. Yeni yılın ilk haftalarının ardından grubun mücadelesi yeniden hız kazanacak. Takvimde olabilecek değişiklikler için güncel resmi haftalık bültenler esas alınmalı."
+    },
+    {
+      "name": "12-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Merkez A Grubu",
+      "display": "Hacırahmanlı 25 • Laleli 21 • Mütevelli 19",
+      "photo": null,
+      "narration": "Merkez A grubunun zirvesinde yirmi beş puanla Hacırahmanlı bulunuyor. Laleli Spor yirmi bir, Mütevelli Spor on dokuz puanda. Dokuz Ocak Cumartesi günü Mütevelli ile Laleli'nin karşılaşması üst sıraları takip edenler için dikkat çekici bir mücadele olacak. Hacırahmanlı ise aynı gün Selimşahlar karşısında sahaya çıkacak. Alınacak sonuçlar grup sıralamasına farklı etkiler yapabilir. Merkez grubundaki tüm kulüplerimize yeni yılın karşılaşmalarında başarılar diliyoruz."
+    },
+    {
+      "name": "13-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Merkez B Grubu",
+      "display": "Yunusemre 30 • Tirkeş 23 • Gümülceli 19",
+      "photo": null,
+      "narration": "Merkez B grubunda Yunusemre Belediye on maç sonunda otuz puanla zirvede. Tirkeş Spor yirmi üç, Gümülceli Spor on dokuz puanla onu takip ediyor. On Ocak Pazar günü Yunusemre ile Tirkeş arasında oynanması planlanan karşılaşma, ilk iki sıradaki ekipleri bir araya getirecek. Bu tür maçlarda her iki takımın da ligin geri kalanına nasıl başlayacağı daha fazla önem kazanır. Amatör futbolda kış dönemindeki saha ve hava koşulları da hazırlık sürecini etkileyebilir."
+    },
+    {
+      "name": "14-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Salihli ve Alaşehir grupları",
+      "display": "Salihli: Kocaçeşme 27 • Alaşehir: Killik 13",
+      "photo": null,
+      "narration": "Salihli grubunda Kocaçeşme Spor yirmi yedi, kırk beş Salihli Spor yirmi dört puanla zirve mücadelesinde. Alaşehir grubunda ise son yayımlanmış tabloda Killik Belediye on üç, Uluderbent on, Salihli Yıldırım dokuz puanda. Dokuz Ocakta Killik ile Salihli Yıldırım, Uluderbent ile Akhisar bin sekiz yüz seksen beş karşılaşacak. Bu iki grubun fikstürleri ve tamamlanmış karşılaşma sayıları farklı, bu nedenle rakamları kendi grup tabloları içerisinde değerlendirmek gerekiyor."
+    },
+    {
+      "name": "15-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Süper Amatör Lig",
+      "display": "Çağlak 16 • Salihli Bld. 13 • Yıldız 12",
+      "photo": null,
+      "narration": "Süper Amatör ligimizde de üç grup var. A grubunda Çağlak İdman Yurdu on altı, B grubunda Salihli Belediye on üç, C grubunda Yıldız Spor kırk beş on iki puanla son yayımlanmış tabloların ilk sırasında. B ve C gruplarında on Ocak için karşılaşmalar planlanmış durumda. Salihli Belediye ile Alaşehir Belediye, Selvili Tepe ile Yıldız Spor gibi eşleşmeler yeni yılın yerel futbol gündeminde izlenecek. A ve B gruplarındaki maçların takvimleri farklı olduğu için bütün liglerin aynı hafta sonu oynadığını varsaymıyoruz."
+    },
+    {
+      "name": "16-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Özmacırlar'a kapanış",
+      "display": "1 Ocak 2027 • Sporun Manşetleri",
+      "photo": null,
+      "narration": "Yeni yılın ilk Sporun Manşetleri programımızın sonuna geldik. Bugün bir Ocak tarihli Fanatik ve Fotomaç gazetelerinin spor gündemini, resmi transfer penceresini, kupa maçlarını, basketbol ve voleybolu, Türk sporunun başarılarını ve yerel futbolun takvimini konuştuk. Kerem, çaylarımız çoktan soğudu ama gündem hiç soğumadı. Bütün Özmacırlar'a mutlu, sağlıklı ve sporla dolu bir yıl diliyoruz. Ben Derya Akın, programımızın bugünlük sonuna geldiğimizi hatırlatıyorum."
+    },
+    {
+      "name": "17-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Günün devamı",
+      "display": "11.00 • Belgesel kuşağı",
+      "photo": null,
+      "narration": "Ben Kerem Yalçın. Yeni yılın ilk gazete programında bizimle olan bütün izleyicilerimize teşekkür ediyoruz. Bugünkü manşetleri değerlendirirken resmi maç sonuçları, açıklamalar ve gelecekteki fikstürü birbirinden ayırmaya özen gösterdik. Kayalıoğluspor TV'de yayın akışı belgesel kuşağıyla devam edecek. Daha sonra öğle haberlerinde günün yeni gelişmeleriyle yeniden görüşeceğiz. Sporun yalnızca sahadaki rekabet değil, komşularımızla paylaşabileceğimiz bir heyecan olduğunu unutmadan hepinize güzel bir gün diliyorum. Hoşça kalın Özmacırlar."
+    }
+  ]
+}

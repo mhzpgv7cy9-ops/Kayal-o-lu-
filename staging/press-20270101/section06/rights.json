@@ -1,0 +1,291 @@
+{
+  "date": "2027-01-01",
+  "programme": "Sporun Manşetleri",
+  "editionVerification": {
+    "Fotomaç": "First page reads 1 OCAK 2027 CUMA; actual image inspected at 07:53 TSİ via Haber7.",
+    "Fanatik": "First page reads 1 OCAK 2027 CUMA; year 31 issue 11367 actual GZT image inspected at 07:54 TSİ. Earlier Pencere filename was 31 Dec; Haber7 Fanatik unavailable. Neither cover nor promotional lottery banner broadcast."
+  },
+  "sources": {
+    "press": [
+      "https://www.haber7.com/gazete-mansetleri/fotomac",
+      "https://gazetemanset.gzt.com/fanatik-gazetesi/01-01-2027",
+      "https://www.fotomac.com.tr/superlig/2026/12/27/transfer-sezonu-ne-zaman-basliyor-2027-ara-transfer-tarihleri"
+    ],
+    "football": [
+      "https://www.trabzonspor.org.tr/tr/haberler/kamuoyuna-duyuru-87-31-12-2026",
+      "https://www.trabzonspor.org.tr/tr/haberler/kamuoyuna-duyuru-84-24-12-2026",
+      "https://www.trabzonspor.org.tr/tr/haberler/trabzonspor-4-1-sebat-spor-kulubu-24-12-2026",
+      "https://www.tff.org/default.aspx?ftxtID=50633&pageID=285",
+      "https://www.tff.org/default.aspx?ftxtID=52292&pageID=687",
+      "https://www.tff.org/default.aspx?ftxtID=52291&pageID=687",
+      "https://www.tff.org/default.aspx?ftxtID=52116&pageID=267",
+      "https://www.tff.org/default.aspx?ftxtID=52255&pageID=267",
+      "https://www.tff.org/default.aspx?ftxtID=52254&pageID=267",
+      "https://www.tff.org/default.aspx?pageID=598",
+      "https://www.fotomac.com.tr/superlig/2026/12/26/bu-hafta-super-lig-yok-mu-bu-hafta-neden-mac-oynanmiyor-tff-takvimi"
+    ],
+    "basketball": [
+      "https://www.paokbc.gr/en/news/team/3936-omer-yurtseven-joins-paok-until-2029",
+      "https://www.nba.com/player/1630578/alperen_sengun",
+      "https://www.nba.com/game/hou-vs-gsw-0022600476",
+      "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
+      "https://www.fiba.basketball/en/events/fiba-eurobasket-2029/news/vote-who-is-your-mens-european-player-of-the-year-2026",
+      "https://www.tbf.org.tr/ligler/bbl-2026-2027/haberler",
+      "https://www.sporx.com/basketbol-super-ligi-nde-14-hafta-derbi-heyecani-yasanacak-SXHBQ1189564SXQ",
+      "https://www.aa.com.tr/tr/latest/spor"
+    ],
+    "volleyball": [
+      "https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur",
+      "https://tvf.org.tr/lig/sultanlar-ligi?sekme=puan-durumu",
+      "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53",
+      "https://tvf.org.tr/icerik/vodafone-sultanlar-liginde-13hafta-oynanacak"
+    ],
+    "other": [
+      "https://gsb.gov.tr/tr/haber-detay/306570-bakan-bak-milli-sporcularimiz-2026-yilinda-7027-madalya-kazandi",
+      "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/",
+      "https://www.tsf.org.tr/haber/gm-ediz-guerel-duenya-ikincisi",
+      "https://www.tsf.org.tr/haber/ediz-den-duenya-hizli-satranc-sampiyonasi-nda-16-ncilik",
+      "https://www.ihf.info/index.php/media-center/events/30th-ihf-mens-world-championship",
+      "https://www.ihf.info/competitions/men/308/30th-ihf-mens-handball-world-championship-2027-germany/263667/news/320055",
+      "https://www.aksam.com.tr/spor/a-milli-erkek-hentbol-takiminin-dunya-sampiyonasi-kadrosu-aciklandi/haber-1726771",
+      "https://www.unitedcup.com/en/media/news/united-cup-2027-history-draw-schedule",
+      "https://www.unitedcup.com/en/media/news/croatia-kazakhstan-united-cup-2027-friday",
+      "https://www.pdc.tv/news/2026/december/30/Humphries-anderson-smith-complete-quarter-final-line-up",
+      "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab-403e8df0=2026-event-info"
+    ],
+    "europe": [
+      "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released",
+      "https://www.premierleague.com/en/clubs/3/arsenal/overview?tab=stats",
+      "https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/info",
+      "https://www.laliga.com/noticias/laliga-abre-2027-con-un-fin-de-semana-de-derbis-10-partidos-para-el-reencuentro-con-lo-que-somos",
+      "https://www.laliga.com/en-ES/clubs/fc-barcelona/next-matches",
+      "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-league-phase-fixtures-a/",
+      "https://www.uefa.com/uefachampionsleague/news/02a8-2176fa83582b-d99f0b27f405-1000--champions-league-league-phase-fixtures-and-results/",
+      "https://m.aa.com.tr/tr/spor/cristiano-ronaldo-yeni-yila-1000-gol-hedefinden-8-gol-uzakta-giriyor/4176560",
+      "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231"
+    ],
+    "manisa": [
+      "https://manisaaskf.com.tr/duyurular",
+      "https://manisaaskf.com.tr/fikstur?group=28&league=4&season=1&week=11",
+      "https://manisaaskf.com.tr/",
+      "https://manisaaskf.com.tr/fikstur?group=30&league=4&season=1&week=7"
+    ]
+  },
+  "images": [
+    {
+      "title": "Balogun asse asm 2425.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Balogun_asse_asm_2425.png",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Balogun_asse_asm_2425.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author": "Paté kroute",
+      "sha256": "bd2a04e06650bd91a32fe589e7fd4b1ad3a154f0c770cd6db05326a83bbd32c8",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed.",
+      "id": 0
+    },
+    {
+      "title": "Enciso 220826.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Enciso_220826.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Enciso_220826.jpg/960px-Enciso_220826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "author": "COYB123",
+      "sha256": "da63ebcd07cd9d9af397134850282874769a61aa1497a4b385326ca0d9b19da8",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed.",
+      "id": 1
+    },
+    {
+      "title": "Marcus Rashford England v Panama 27 June 26-087.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Panama_27_June_26-087.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Marcus_Rashford_England_v_Panama_27_June_26-087.jpg/960px-Marcus_Rashford_England_v_Panama_27_June_26-087.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Bryan Berlin",
+      "sha256": "09a91ef5a90cc4c355b6aa6f24dfd5da304f6da6fa7bc912a4fad1e8f53ecded",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed.",
+      "id": 2
+    },
+    {
+      "title": "MCI VS FER 2024 (Anis Hadj Moussa).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:MCI_VS_FER_2024_(Anis_Hadj_Moussa).jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/5/57/MCI_VS_FER_2024_%28Anis_Hadj_Moussa%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author": "Hainotdeptrai",
+      "sha256": "ec20fe6a4eef3c70a640cd0767deea2c4706a6ef23c3b5acd9c414f9a5530549",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed.",
+      "id": 3
+    },
+    {
+      "title": "Florian Thauvin, Lens - Marseille (03-02-2021) 34 (cropped).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Florian_Thauvin,_Lens_-_Marseille_(03-02-2021)_34_(cropped).jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Florian_Thauvin%2C_Lens_-_Marseille_%2803-02-2021%29_34_%28cropped%29.jpg/960px-Florian_Thauvin%2C_Lens_-_Marseille_%2803-02-2021%29_34_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author": "Supporterhéninois",
+      "sha256": "9d5b64bf6e5ca4fc0dbd0bb38213a440cf3d2204e6963e47d4a9066d42c00b11",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed.",
+      "id": 4
+    },
+    {
+      "title": "Richarlison Copa do Mundo 2022.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Richarlison_Copa_do_Mundo_2022.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/1/17/Richarlison_Copa_do_Mundo_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Hossein Zohrevand",
+      "sha256": "37b9769dec4338d2b48041e0403a1d806764ddc57ef839afd673f63955bdd873",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed.",
+      "id": 5
+    },
+    {
+      "title": "Omer Yurtseven.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Omer_Yurtseven.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Omer_Yurtseven.jpg/960px-Omer_Yurtseven.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "author": "SneakinDeacon from New River Valley, Va, United States",
+      "sha256": "f500f6f84ab7e2ff88e1cf4d3cb9c58243423a273d8a7f104dc4c5e390c65a8d",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed.",
+      "id": 6
+    },
+    {
+      "title": "1 alperen sengun.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:1_alperen_sengun.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/1_alperen_sengun.jpg/960px-1_alperen_sengun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Chensiyuan",
+      "sha256": "96cc0f547c4169ae3c3b8a5eb077f22a1463eebf99090e1e3f1e400cebbc82ec",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed.",
+      "id": 7
+    },
+    {
+      "title": "Ömer Yurtseven 77 Türkiye 20260828 (1).JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%96mer_Yurtseven_77_T%C3%BCrkiye_20260828_(1).JPG",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/%C3%96mer_Yurtseven_77_T%C3%BCrkiye_20260828_%281%29.JPG/960px-%C3%96mer_Yurtseven_77_T%C3%BCrkiye_20260828_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "User:Zafer",
+      "sha256": "9b13b8800f1265584dfffb3a4ee34b8ad12ceed521cc0c4a18f2bdeb13ffb187",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed.",
+      "id": 8
+    },
+    {
+      "title": "Emma Meesseman 11 Fenerbahçe WB EuroLeague Women 20251029.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Emma_Meesseman_11_Fenerbah%C3%A7e_WB_EuroLeague_Women_20251029.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Emma_Meesseman_11_Fenerbah%C3%A7e_WB_EuroLeague_Women_20251029.jpg/960px-Emma_Meesseman_11_Fenerbah%C3%A7e_WB_EuroLeague_Women_20251029.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "author": "Zafer",
+      "sha256": "1ee3f79ce14bba06e6f8f3dad5f45e4af488bbea747fc46280e3da0c2fb13a08",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed.",
+      "id": 9
+    },
+    {
+      "title": "FIDE Grand Swiss 2025 Samarkand Ediz Gurel.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:FIDE_Grand_Swiss_2025_Samarkand_Ediz_Gurel.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/FIDE_Grand_Swiss_2025_Samarkand_Ediz_Gurel.jpg/960px-FIDE_Grand_Swiss_2025_Samarkand_Ediz_Gurel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author": "TheBoburshokh",
+      "sha256": "526c049d1bba3f418d2df0a0ca5d8c76fb645f7ffc1b84f946afd43fe697bf29",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed.",
+      "id": 10
+    },
+    {
+      "title": "Turkey men's national handball team 20261108 (1).JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Turkey_men%27s_national_handball_team_20261108_(1).JPG",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Turkey_men%27s_national_handball_team_20261108_%281%29.JPG/960px-Turkey_men%27s_national_handball_team_20261108_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "User:Zafer",
+      "sha256": "eaa8ed436e470e96e5f77896bf875f0a4f03eaf15e01b9f8afb30d7866162513",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed.",
+      "id": 11
+    },
+    {
+      "title": "Turkey men's national handball team 20261108 (8).JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Turkey_men%27s_national_handball_team_20261108_(8).JPG",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Turkey_men%27s_national_handball_team_20261108_%288%29.JPG/960px-Turkey_men%27s_national_handball_team_20261108_%288%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "User:Zafer",
+      "sha256": "31fea2e4c42068addf4c2429f38bc636e39c8ece00db8272aa7a81f1a395cc7c",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed.",
+      "id": 12
+    },
+    {
+      "title": "Elland Road (11th August 2023) 014.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Elland_Road_(11th_August_2023)_014.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Elland_Road_%2811th_August_2023%29_014.jpg/960px-Elland_Road_%2811th_August_2023%29_014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Mtaylor848",
+      "sha256": "44ca82105790f8d4fee33b936b51bf81c98b8b73644fcf003e6512249ac2d5d6",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed.",
+      "id": 13
+    },
+    {
+      "title": "EstadioRCDE Pano.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:EstadioRCDE_Pano.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/EstadioRCDE_Pano.jpg/960px-EstadioRCDE_Pano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "author": "Elemaki",
+      "sha256": "995d8bd6f597ccb326a527a434467f890461af97cbf321abc198d14cea1a10d6",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed.",
+      "id": 14
+    },
+    {
+      "title": "Spor Toto Akhisar Stadyumu 20181118 (1).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Spor_Toto_Akhisar_Stadyumu_20181118_(1).jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Spor_Toto_Akhisar_Stadyumu_20181118_%281%29.jpg/960px-Spor_Toto_Akhisar_Stadyumu_20181118_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Sakhalinio",
+      "sha256": "85ea74b0d52c1646a7abed31a7a85049b119a4174490a59e6c0d9c699d0f3cde",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed.",
+      "id": 15
+    },
+    {
+      "title": "CR25AT.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:CR25AT.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/f/fd/CR25AT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author": "Kskhh",
+      "sha256": "8e85d14c54b17eac2b1ac9633b67410aeb86c94990675f90239c8a22a1e68740",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed.",
+      "id": 16
+    },
+    {
+      "title": "Şükrü Saraçoğlu Stadyumu 27102024.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%C5%9E%C3%BCkr%C3%BC_Sara%C3%A7o%C4%9Flu_Stadyumu_27102024.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/%C5%9E%C3%BCkr%C3%BC_Sara%C3%A7o%C4%9Flu_Stadyumu_27102024.jpg/960px-%C5%9E%C3%BCkr%C3%BC_Sara%C3%A7o%C4%9Flu_Stadyumu_27102024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "author": "Kayra",
+      "sha256": "ffe2da771eae3dcf5485c48027afcb0a7f737c22ed46b1dbae4558978c382db1",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed.",
+      "id": 17
+    },
+    {
+      "title": "PSG Parc des Princes z 17.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:PSG_Parc_des_Princes_z_17.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/PSG_Parc_des_Princes_z_17.jpg/960px-PSG_Parc_des_Princes_z_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Zakarie Faibis",
+      "sha256": "1279f4612b27c1dd6a62ab2a3be97ae3c6a0b076d59479997bf1e098a76e0c51",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed.",
+      "id": 18
+    }
+  ],
+  "audio": {
+    "narration": "Original Turkish editorial script, two fictional voices Derya Akın female-02 and Kerem Yalçın male-03 via local Yazgı-TTS, no NotebookLM output obtained (account signed out); no music.",
+    "model": "https://huggingface.co/erkamk/yazgi-tts-1/tree/744c2a5101cc53c482fcc9a6202287b359d55017",
+    "modelLicense": "Apache 2.0",
+    "notes": "Two independent voices, no pitch shifting; programme visuals original fictional presenter plates and original editorial data graphics, licensed CC archive stills credited. License requirements of each image retained; no claim of endorsement."
+  }
+}
