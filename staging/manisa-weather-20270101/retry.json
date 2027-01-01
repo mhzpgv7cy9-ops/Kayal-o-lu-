@@ -1,1 +1,1 @@
-{"reason":"Compare source timestamp in Europe/Istanbul time; strict raw data validation","attempt":2,"requestedAt":"2027-01-01T07:12:48.475Z"}
+{"reason":"MGM raw Akhisar response verified Gun0 and Gun1 identical for Jan1; accept identical duplicate timestamps, reject conflicts, validate all raw values","attempt":3,"requestedAt":"2027-01-01T07:16:52.084Z"}

@@ -20,8 +20,11 @@ for d in rows:
     except (ValueError,TypeError):return None
    target=parse(x['sourceValidTimestamp'])
    assert target is not None and target.astimezone(ZoneInfo('Europe/Istanbul')).date().isoformat()==x['date']
-   matching=[k for k in range(6) if parse(raw.get('tarihGun'+str(k)))==target];assert len(matching)==1
-   k=matching[0];assert raw['enDusukGun'+str(k)]==x['low'] and raw['enYuksekGun'+str(k)]==x['high'] and raw['hadiseGun'+str(k)]==x['code']
+   matching=[k for k in range(6) if parse(raw.get('tarihGun'+str(k)))==target];assert matching
+   # MGM publishes both Gun0 and Gun1 for today's identical timestamp. Match the exact dated raw slot used by fetch.py (last indexed occurrence).
+   k=max(matching)
+   assert all((raw['enDusukGun'+str(i)],raw['enYuksekGun'+str(i)],raw['hadiseGun'+str(i)])==(raw['enDusukGun'+str(k)],raw['enYuksekGun'+str(k)],raw['hadiseGun'+str(k)]) for i in matching), ('conflicting duplicate daily forecast',d['district'],x['date'],matching)
+   assert raw['enDusukGun'+str(k)]==x['low'] and raw['enYuksekGun'+str(k)]==x['high'] and raw['hadiseGun'+str(k)]==x['code']
    forecast_count+=1
   else:missing.append({'district':d['district'],'date':x['date']})
  if any(x['low'] is not None and x['high'] is not None for x in d['forecast']):valid+=1
