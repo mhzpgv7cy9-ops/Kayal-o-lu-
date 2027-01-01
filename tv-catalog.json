@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T18:42:52Z",
+  "updatedAt": "2027-01-01T19:32:30Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5595,6 +5595,21 @@
       "creator": "Kayalıoğluspor TV (özgün düzenleme ve müzik)",
       "notes": "Açık lisanslı / kamu malı film, kaynak kredileri ve özgün müzik korunmuştur. 720p30 AAC48 stereo. Hafif, ayrı dosya; tam A/V SHA doğrulandı.",
       "publishedAt": "2027-01-01T18:42:52Z"
+    },
+    {
+      "id": "2bd9b929702752392267e76acc46a184ff33183679018d5d9e4943b5f2c7c882",
+      "sha256": "2bd9b929702752392267e76acc46a184ff33183679018d5d9e4943b5f2c7c882",
+      "title": "22.30 | Özmacırlar Kahvesi - 1. Bölüm: Çayda VAR Kararı",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 174,
+      "bytes": 5787311,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/aa717ba19797582664916d02b0668c7a82f9b31f/staging/ozmacirlar-kahvesi-20270101/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/aa717ba19797582664916d02b0668c7a82f9b31f/staging/ozmacirlar-kahvesi-20270101/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV • özgün çizgi sitcom",
+      "notes": "Kurgusal 4 karakter, özgün sesli animasyon. 720p30 AAC48 stereo, %63 daha küçük yayın kopyası. Kullanıcı yayın onayı verdi.",
+      "publishedAt": "2027-01-01T19:32:30Z"
     }
   ],
   "retiredIds": [
