@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2027-01-01T11:24:13Z",
+  "updatedAt": "2027-01-01T11:47:00Z",
   "days": [
     {
       "date": "2026-12-30",
@@ -356,8 +356,19 @@
             "f1289aa654938d142cfe987a8dfc2ca67676291072119e209e454946dd32d876",
             "b2d3a038b23ab2dcec33f7cc8860df06eaaf338f55053713ab25bd8ef74add5f",
             "e75282d9d49fac52e2d17d4c5976a1b777c8d5e7c72b702ec573a73dec273786",
+            "c15a802ddbc86c749bc5d7e70db2318ce1187ca7ad9120085b54e241544e3d31",
+            "4108fe419ce4225718a7becfcb7c435b9998fe4e1a028dc2b216e19a7c05f2b5",
             "31a0c3ba1622918c0d583c649684b7c9f2a128abe5117fbdad6d4dcd2f4af5cc",
             "e05e55ec111ce3537d5edfadf22fb1b2cb27d89c602c722fa959bf4152094e14"
+          ]
+        },
+        "league": {
+          "programId": "2027-01-01-league",
+          "items": [
+            "50c763cd598b90124752239907ab7e5a0c2686696189aae26cf68e3502dfb320",
+            "4d642ca9b75d183b9fde15b6aa078d402d0f933da44168f781115a4b8608503a",
+            "04aee9cbe0ea332b0304e4402a2c2296d967e42519a6fbe8795b2bc0491c3db1",
+            "622ac0590f4f0468d022c2a7ba38cc68119a7ead994c6f9f7b31b884b70dc3ea"
           ]
         }
       }
