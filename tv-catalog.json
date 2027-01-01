@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T02:11:07Z",
+  "updatedAt": "2027-01-01T02:13:10Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -3274,6 +3274,34 @@
       "license": "Club-owned",
       "notes": "TFF resmi 31 Aralık harcama limitleri ve 1 Ocak itibarıyla geçerli FIFA hakem listesi; özgün Selin/Ozan anlatımı, gerçek arşiv fotoğrafları, CC lisansları korunur. 720p30 H264/AAC tam decode; -16.9 LUFS/-4.53 dBTP; no music.",
       "publishedAt": "2027-01-01T02:11:07Z"
+    },
+    {
+      "id": "43fe54d2b7dd87b79e1fb9d9f025fb5cfba27b7117bce441605602e25f9922ee",
+      "title": "Günaydın Özmacırlar | Manisa 2027 1/2: Kayalıoğlu, Akhisar ve ilçeler",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 226,
+      "bytes": 8664444,
+      "sha256": "43fe54d2b7dd87b79e1fb9d9f025fb5cfba27b7117bce441605602e25f9922ee",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d669f80ae38e371e9be7ed5bea1ab23d61a942a0/staging/morning-manisa-investments-20270101/part1.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d669f80ae38e371e9be7ed5bea1ab23d61a942a0/staging/morning-manisa-investments-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "31 Aralık yeni yıl gündemi ve resmi planlar; Kasım proje durumları kendi tarihiyle, hedefler hedef olarak. Özgün Selin/Ozan anlatımı, 3 hakları doğrulanmış arşiv fotoğrafı; 720p30 H264/AAC tam decode, yaklaşık -17 LUFS/-4.38 dBTP; müziksiz.",
+      "publishedAt": "2027-01-01T02:13:10Z"
+    },
+    {
+      "id": "482f86ffbcfc527dcfb78bc8a5b19ce6f71a44e22580e8cbf24761fffd03173f",
+      "title": "Günaydın Özmacırlar | Manisa 2027 2/2: Spor, gençlik ve kültür hedefleri",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 223,
+      "bytes": 8398620,
+      "sha256": "482f86ffbcfc527dcfb78bc8a5b19ce6f71a44e22580e8cbf24761fffd03173f",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d669f80ae38e371e9be7ed5bea1ab23d61a942a0/staging/morning-manisa-investments-20270101/part2.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d669f80ae38e371e9be7ed5bea1ab23d61a942a0/staging/morning-manisa-investments-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "31 Aralık yeni yıl gündemi ve resmi planlar; Kasım proje durumları kendi tarihiyle, hedefler hedef olarak. Özgün Selin/Ozan anlatımı, 3 hakları doğrulanmış arşiv fotoğrafı; 720p30 H264/AAC tam decode, yaklaşık -17 LUFS/-3.91 dBTP; müziksiz.",
+      "publishedAt": "2027-01-01T02:13:10Z"
     }
   ],
   "retiredIds": [
