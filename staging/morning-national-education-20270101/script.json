@@ -1,0 +1,140 @@
+{
+  "headlines": [
+    {
+      "name": "00-f",
+      "sex": "f",
+      "title": "Yılın ilk sabahı",
+      "display": "1 Ocak 2027 • Türkiye gündemi",
+      "host": "Selin Kaya",
+      "narration": "Özmacırlar, yılın ilk sabahında Türkiye gündemine dönüyoruz. Gece boyunca ülkemizin çeşitli şehirlerinde yeni yıl karşılandı. Sabahın ilk saatlerinde gündeme yansıyan haberleri, tatilin ardından başlayacak eğitim takvimini ve yıl içindeki sınav tarihlerini ele alacağız. Günün ilk günü güzel bir başlangıç olsun. Özellikle çalışan ve sınavlara hazırlanan izleyicilerimize gelecek aylardaki önemli tarihleri de hatırlatmak istiyoruz."
+    },
+    {
+      "name": "01-m",
+      "sex": "m",
+      "title": "Türkiye yeni yılı karşıladı",
+      "display": "İstanbul • Uludağ • Marmaris",
+      "host": "Ozan Ege",
+      "narration": "İstanbul'da Taksim ve Ortaköy gibi noktalarda yeni yıl kutlamaları gerçekleşti. Bursa'nın Uludağ bölgesinde ve Muğla'nın Marmaris ilçesinde de yılın değişmesiyle birlikte kutlama görüntüleri kaydedildi. Bu gelişmeler gece saatlerinde haber merkezlerine ulaştı. Bugün resmi tatil olduğu için açık iş yerlerinin ve toplu ulaşım seferlerinin saatleri yerel işletmelere göre değişebilir. Yola çıkacak izleyicilerimiz güncel duyuruları kontrol edebilir."
+    },
+    {
+      "name": "02-f",
+      "sex": "f",
+      "title": "İstanbul'da yılbaşı denetimleri",
+      "display": "Valilik • Acil çağrı merkezi ziyareti",
+      "host": "Selin Kaya",
+      "narration": "İstanbul Valisi Davut Gül, yılbaşı dolayısıyla kentteki çalışmaları yerinde takip etti. Gece saatlerinde yüz on iki acil çağrı merkezi ziyaretleri de gündeme geldi. Vali Gül o saate kadar İstanbul'da büyük bir sorun yaşanmadan gelindiğini ifade etti. Bu açıklama yapıldığı saat itibarıyla kentteki durumu anlatıyor. Acil çağrı merkezleri tatil günlerinde de hizmetlerini sürdürüyor."
+    },
+    {
+      "name": "03-m",
+      "sex": "m",
+      "title": "Yeni yılın ilk bebekleri",
+      "display": "31 Aralık gecesi • 1 Ocak sabahı",
+      "host": "Ozan Ege",
+      "narration": "Bir başka güzel haber de yılın ilk saatlerinde dünyaya gelen bebeklerden. İstanbul Sarıyer'de bir hastanede yeni yılın ilk doğumları gerçekleşti. Sağlık Bakanı da hastaneyi ziyaret etti. Elbette yeni doğan bütün bebeklere sağlıklı ve güzel bir ömür diliyoruz. Yılbaşının ilk dakikaları bazı aileler için bundan böyle doğum günü olarak anılacak. Ailelerin sevincine katılıyoruz."
+    },
+    {
+      "name": "04-f",
+      "sex": "f",
+      "title": "İstanbul gündemi",
+      "display": "Galata Köprüsü • 1 Ocak",
+      "host": "Selin Kaya",
+      "narration": "İstanbul'da bir Ocak için Galata Köprüsü çevresinde Gazze'ye destek yürüyüşü duyuruldu. Programın sabah sekiz buçukta yapılacağı açıklanmıştı. Kent merkezine gidecek vatandaşların ulaşım ve yol düzenlemeleriyle ilgili güncel resmi duyuruları takip etmeleri önemli. Bu etkinlik de yeni yılın ilk gününde İstanbul'un gündemindeki başlıklardan biri olarak yer aldı."
+    },
+    {
+      "name": "05-m",
+      "sex": "m",
+      "title": "Toplu taşımada güvenlik",
+      "display": "Otobüs sürücülerini izleme çalışması",
+      "host": "Ozan Ege",
+      "narration": "Ulaştırma alanında ise şehirler arası otobüslerle ilgili yeni bir güvenlik çalışması gündemde. Yapay zekâ destekli sürücü takip sistemi üzerinde çalışıldığı açıklandı. Amaç, sürüş güvenliğini desteklemek ve risk oluşturan durumların önüne geçilmesine katkı sağlamak. Söz konusu çalışma henüz geliştirme aşamasında olduğu için bütün otobüslerde kullanılmaya başlanmış bir sistemden söz etmiyoruz. Yolcu güvenliği açısından bu alandaki yeni adımlar yakından takip ediliyor."
+    },
+    {
+      "name": "06-f",
+      "sex": "f",
+      "title": "Avrupa gündemi",
+      "display": "Fransa • 11 ve 25 Nisan 2027",
+      "host": "Selin Kaya",
+      "narration": "Avrupa'daki siyasi takvimde bu yıl önemli bir seçim var. Fransa'da cumhurbaşkanlığı seçiminin ilk turu on bir Nisan, ikinci turu yirmi beş Nisan iki bin yirmi yedi olarak açıklandı. Bazı denizaşırı bölgelerde saat farkı nedeniyle oy verme bir gün önce yapılacak. Seçim sürecinde resmi takvime göre adaylık işlemleri ve kampanyalar ilerleyecek. Avrupa gündemindeki bu tarihleri de yeni yıl ajandamıza yazıyoruz."
+    },
+    {
+      "name": "07-m",
+      "sex": "m",
+      "title": "Okul takvimi",
+      "display": "22 Ocak • Birinci dönem sonu",
+      "host": "Ozan Ege",
+      "narration": "Selin, şimdi de evlerindeki takvimlere yeni notlar düşmek isteyen öğrencilere ve ailelere dönelim. Milli Eğitim Bakanlığının iki bin yirmi altı iki bin yirmi yedi eğitim öğretim yılı takviminde dönem sonu yirmi iki Ocak Cuma olarak belirlenmiş durumda. Yarıyıl tatili yirmi beş Ocakta başlayıp beş Şubatta bitecek. İkinci dönemde dersler sekiz Şubat Pazartesi günü başlayacak."
+    },
+    {
+      "name": "08-f",
+      "sex": "f",
+      "title": "İkinci dönem takvimi",
+      "display": "8–12 Mart • Ara tatil • 25 Haziran dönem sonu",
+      "host": "Selin Kaya",
+      "narration": "İkinci dönemin ara tatili sekiz ile on iki Mart tarihleri arasında yapılacak. Eğitim öğretim yılı ise yirmi beş Haziran Cuma günü sona erecek. Öğrencilerin derslerini ve tatil planlarını bu tarihlere göre düzenlemeleri mümkün. Buradaki tarihler Bakanlığın resmi yıllık çalışma takvimindeki tarihler. Okulların kendi etkinlikleri ve sınav duyuruları ayrıca değişiklik gösterebilir."
+    },
+    {
+      "name": "09-m",
+      "sex": "m",
+      "title": "Üniversiteye hazırlık",
+      "display": "YKS • 19–20 Haziran 2027",
+      "host": "Ozan Ege",
+      "narration": "Üniversite sınavına hazırlananların dikkatine. Ölçme Seçme ve Yerleştirme Merkezi'nin açıkladığı sınav takvimine göre Yükseköğretim Kurumları Sınavının temel yeterlilik oturumu on dokuz Haziranda, alan ve yabancı dil testleri yirmi Haziranda yapılacak. Başvuru dönemi dört Şubat ile iki Mart arasında planlandı. Sınav sonuçlarının yirmi bir Temmuzda açıklanması öngörülüyor. Başvuru koşulları için yayımlanacak resmi kılavuz takip edilmeli."
+    },
+    {
+      "name": "10-f",
+      "sex": "f",
+      "title": "Milli Savunma Üniversitesi",
+      "display": "20 Mart • MSÜ sınavı",
+      "host": "Selin Kaya",
+      "narration": "Milli Savunma Üniversitesi askeri öğrenci aday belirleme sınavı için yirmi Mart tarihi duyuruldu. Başvuruların on üç Ocak ile on Şubat arasında alınması öngörülüyor. Sonuç tarihi olarak ise on beş Nisan belirtiliyor. Bu sınavın ardından yapılacak diğer değerlendirmeler ilgili kurumların adaylara yönelik duyurularına göre ilerleyecek. Sınava girecek gençler takvime şimdiden başvuru dönemini not edebilir."
+    },
+    {
+      "name": "11-m",
+      "sex": "m",
+      "title": "Dikey geçiş takvimi",
+      "display": "18 Temmuz • DGS • 12 Ağustos sonuç",
+      "host": "Ozan Ege",
+      "narration": "Ön lisans eğitimini tamamlayan ve lisans programlarına geçişi hedefleyen adaylar için Dikey Geçiş Sınavının tarihi on sekiz Temmuz olarak açıklandı. Sonuçların on iki Ağustosta duyurulması planlanıyor. Sınav ve tercih sürecinde hangi programlara geçiş yapılabileceği resmi kılavuzda yer alacak. Adayların kendi mezuniyet alanlarını ve tercih şartlarını sınav takvimiyle birlikte incelemeleri faydalı olacak."
+    },
+    {
+      "name": "12-f",
+      "sex": "f",
+      "title": "Öğretmen adayları",
+      "display": "8–9 Mayıs • MEB AGS ve ÖABT",
+      "host": "Selin Kaya",
+      "narration": "Öğretmen adayları için bu yılın önemli sınav tarihleri de açıklandı. Akademi Giriş Sınavı sekiz Mayısta, Öğretmenlik Alan Bilgisi Testi dokuz Mayısta gerçekleştirilecek. Başvuru döneminin on dokuz ile yirmi dokuz Mart arasında olması, sonuçların on bir Haziranda açıklanması planlanıyor. Sınav türleri ve hangi alanlarda hangi koşulların uygulanacağı resmi başvuru kılavuzunda ayrıntılı olarak yer alacak."
+    },
+    {
+      "name": "13-m",
+      "sex": "m",
+      "title": "Kamu sınavları",
+      "display": "KPSS A grubu • 12 ve 18–19 Eylül",
+      "host": "Ozan Ege",
+      "narration": "Kamu Personeli Seçme Sınavı A grubu genel yetenek ve genel kültür oturumu on iki Eylül, alan bilgisi oturumları on sekiz ve on dokuz Eylül olarak ilan edildi. Başvurular sekiz ile on dokuz Temmuz arasında planlanıyor. Sonuçların on üç Ekimde açıklanması bekleniyor. ÖSYM'nin takviminde zaman içinde güncelleme olabileceği için adaylar başvuru öncesinde resmi tarihleri kontrol etmeli."
+    },
+    {
+      "name": "14-f",
+      "sex": "f",
+      "title": "Spor eğitimi hedefleyenler",
+      "display": "ÖZYES • 21–24 Temmuz",
+      "host": "Selin Kaya",
+      "narration": "Spor bilimleri alanında eğitim hedefleyen adaylar için de bir tarih var. Özel Yetenek Sınavının yirmi bir ile yirmi dört Temmuz arasında yapılması, başvuruların bir ile on Haziran arasında alınması planlandı. Sonuç tarihi on sekiz Ağustos olarak açıklandı. Sınava ilişkin koşullar ve uygulama ayrıntıları resmi kılavuzla duyurulacak. Yeni yılın ilk sabahında bütün öğrencilere ve sınavlara hazırlanan izleyicilerimize başarılar diliyoruz."
+    },
+    {
+      "name": "15-m",
+      "sex": "m",
+      "host": "Ozan Ege",
+      "title": "Akademik kariyer takvimi",
+      "display": "ALES • 18 Nisan • 11 Temmuz • 28 Kasım",
+      "narration": "Akademik kariyer planı yapanlar için Akademik Personel ve Lisansüstü Eğitimi Giriş Sınavı da üç ayrı dönemde yapılacak. İlk sınavın on sekiz Nisanda, ikinci sınavın on bir Temmuzda, üçüncü sınavın ise yirmi sekiz Kasımda gerçekleşmesi planlanıyor. Lisansüstü eğitim veya akademik kadro başvurularında sonuçların nasıl kullanılacağı ilgili üniversitenin duyurularında belirtiliyor. Bu nedenle adayların sınav hazırlıklarıyla birlikte hedefledikleri programın koşullarını da incelemeleri önemli."
+    },
+    {
+      "name": "16-f",
+      "sex": "f",
+      "host": "Selin Kaya",
+      "title": "2027 ajandası",
+      "display": "Resmî takvimleri takip edin",
+      "narration": "Gördüğümüz gibi yeni yılın ilk aylarından son aylarına kadar farklı eğitim ve sınav tarihleri var. Yıl boyunca bir sınava hazırlanırken yalnızca sınav gününü değil başvurunun başlangıç ve bitişini de not etmek gerekiyor. ÖSYM tarafından yeni bir kılavuz yayımlandığında başvuru ücretinden sınav merkezlerine kadar ayrıntılar orada açıklanıyor. Günaydın Özmacırlar olarak eğitim hayatına devam eden bütün gençlere ve yetişkinlere huzurlu, verimli ve başarılı bir yıl diliyoruz."
+    }
+  ]
+}
