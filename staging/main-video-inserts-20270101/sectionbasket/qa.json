@@ -1,0 +1,46 @@
+{
+  "duration": 262.4,
+  "frames": 7871,
+  "bytes": 17654762,
+  "sha256": "7005bf1c379dbe0fedfcbe3b6cef162151edb4f97205441df34acd5c5bbb82ca",
+  "lufs": -16.9,
+  "truePeakDBTP": -7.2,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Alperen Şengün • 2023",
+    "Ömer Faruk Yurtseven, Türkiye • 28.08.2026",
+    "Ömer Faruk Yurtseven • 2018",
+    "Emma Meesseman • 29 Ekim 2025"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ],
+  "originalSHA": "107fdfff843e99a6dd26766d77740bb9ddbbd9d46eb2c85ab40660a7fa3a03ee",
+  "audioPreserved": true,
+  "originalAudioHash": "SHA256=89db2eea4f2af8e00667d7e03eacf8f2fd88c572a327c1568fdaa94de31793c3",
+  "videoInsert": {
+    "startFrame": 300,
+    "endFrame": 449,
+    "seconds": 5.0,
+    "asset": {
+      "file": "basket.mp4",
+      "videoFile": "basketclip.mp4",
+      "videoSeconds": 5.0,
+      "videoSHA256": "ddbadb9253cd455b42b936a60136ca8fec377a830d9366d7924a11701a7ed97b",
+      "label": "ASVEL–Gravelines, Fransa • 28.04.2018 (temsili)",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Basketpass.webm",
+      "credit": "Benoît Prieur",
+      "note": "Temsili video, kaynak ses kullanılmadı | http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "visualKind": "representative",
+      "sha256": "ccccba87107a8edeb339f880eda8163d7e54a0e5c61aac7d3cebe9356d72e54b",
+      "originalAssetSha256": "a5d909156fef2abcf08428aaea2f15a234d9d7ac9aadd81f57a01e2b7dc2b1eb",
+      "excerptSeconds": 5,
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceAudioUsed": false
+    },
+    "frameMotionVerified": true
+  }
+}

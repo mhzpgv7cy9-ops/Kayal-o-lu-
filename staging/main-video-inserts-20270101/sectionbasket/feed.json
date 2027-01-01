@@ -1,0 +1,178 @@
+{
+  "headlines": [
+    {
+      "name": "07-01",
+      "shot": "c",
+      "lowerThird": "NBA | YENİ YILIN İLK SABAHI",
+      "category": "SPOR • BASKETBOL",
+      "subtitle": "1 Ocak TSİ tamamlanan maçlar",
+      "rows": [
+        "Phoenix 121–102 New York",
+        "Devin Booker: 37 sayı",
+        "Karl-Anthony Towns: 24 sayı / 20 ribaund"
+      ],
+      "photo": [],
+      "narration": "Basketbol gündemine Amerika Birleşik Devletlerinden başlayalım. En bi ey sahalarında Türkiye saatiyle yeni yılın ilk sabahında tamamlanan karşılaşmalardan birinde Phoenix Suns, New York Knicks karşısında yüz yirmi bir, yüz iki galip geldi. Phoenix adına Devin Booker otuz yedi sayıyla takımının en skorer ismi oldu. New York’ta Karl Anthony Towns yirmi dört sayı ve yirmi ribaundluk performans sergiledi. Karşılaşmada Phoenix on dokuz sayılık farkla galibiyete ulaştı. Gece oynanan diğer maçlarla birlikte bu karşılaşma yeni yılın ilk sabahının basketbol sonuçları arasına yazıldı.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231"
+      ]
+    },
+    {
+      "name": "07-02",
+      "shot": "a",
+      "lowerThird": "NBA | OKLAHOMA VE LAKERS GALİP",
+      "category": "SPOR • BASKETBOL",
+      "subtitle": "1 Ocak TSİ",
+      "rows": [
+        "Oklahoma City 114–109 Miami",
+        "LA Lakers 116–111 New Orleans",
+        "Gilgeous-Alexander 40 / Dončić 36 sayı"
+      ],
+      "photo": [],
+      "narration": "Oklahoma City Thunder, evinde Miami Heat’i yüz on dört, yüz dokuz mağlup etti. Oklahoma City’nin yıldızı Şey Gilgeous Alexander kırk sayı üreterek galibiyette öne çıktı. Miami’de Yannis Antetokunmpo yirmi yedi sayı ve on üç ribaundla mücadele etti. Los Angeles Lakers ise New Orleans Pelicans deplasmanında yüz on altı, yüz on bir kazandı. Luka Donçiç, otuz altı sayı ve sekiz ribaundla takımının en skorer oyuncusu oldu. Her iki maç da beş sayılık farklarla tamamlandı. Böylece Amerika’daki yılbaşı basketbol programında yıldız oyuncuların yüksek skorlu performansları dikkat çekti.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231"
+      ]
+    },
+    {
+      "name": "07-03",
+      "shot": "b",
+      "lowerThird": "NBA | DİĞER TAMAMLANAN KARŞILAŞMALAR",
+      "category": "SPOR • BASKETBOL",
+      "subtitle": "31 Aralık–1 Ocak gece programı",
+      "rows": [
+        "Brooklyn 129–105 Sacramento",
+        "Denver 123–114 Minnesota",
+        "Murray: 32 sayı"
+      ],
+      "photo": [],
+      "narration": "Diğer karşılaşmalarda Brooklyn Nets, Sacramento Kings deplasmanında yüz yirmi dokuz, yüz beş kazandı. Sacramento adına Zach LaVine yirmi dokuz sayı üretirken Brooklyn’de Trey Murphy yirmi üç sayıyla öne çıktı. Denver Nuggets da Minnesota Timberwolves karşısında deplasmanda yüz yirmi üç, yüz on dört galip geldi. Jamal Murray otuz iki sayı, Nikola Yokiç on ribaund ile Denver’ın galibiyetinde önemli rol oynadı. Minnesota’da LaMelo Ball yirmi üç sayı kaydetti. Amerika yerel takviminde otuz bir Aralık programında yer alan bu mücadeleler Türkiye’de yeni yılın ilk saatlerinde tamamlandı.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231"
+      ]
+    },
+    {
+      "name": "07-04",
+      "shot": "c",
+      "lowerThird": "NBA | HOUSTON–DALLAS TAKVİMİ",
+      "category": "SPOR • BASKETBOL",
+      "subtitle": "2 Ocak TSİ",
+      "rows": [
+        "04.30 Houston Rockets – Dallas Mavericks",
+        "04.00 Milwaukee – Philadelphia",
+        "05.30 Utah – Boston"
+      ],
+      "photo": [
+        "7"
+      ],
+      "narration": "Yeni yılın ikinci gününün erken saatlerinde En bi ey programı sürecek. Milli basketbolcumuz Alperen Şengün’ün takımı Houston Rockets, Dallas Mavericks ile Türkiye saatiyle sabah dört otuzda karşılaşacak. Bu mücadeleden yarım saat önce Milwaukee ile Philadelphia maçı başlayacak. Utah ile Boston karşılaşması ise saat beş otuz için programlandı. Türkiye’de basketbolseverlerin özellikle milli oyuncularımızın takımlarındaki performansını yakından izlediğini biliyoruz. Houston ile Dallas karşılaşmasının sonucu, maç tamamlandıktan sonra spor verilerimize yansıyacak.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101"
+      ]
+    },
+    {
+      "name": "07-05",
+      "shot": "a",
+      "lowerThird": "TÜRKİYE | BASKETBOL SÜPER LİGİ",
+      "category": "SPOR • BASKETBOL",
+      "subtitle": "14. hafta",
+      "rows": [
+        "1 Ocak 19.00: Körfez Basket – Bordo Bandırma",
+        "2 Ocak 15.30: Fenerbahçe – Galatasaray",
+        "3 Ocak 15.30: Anadolu Efes – Karşıyaka"
+      ],
+      "photo": [],
+      "narration": "Türkiye Sigorta Basketbol Süper Liginin on dördüncü haftası bugün Kocaeli’deki Biotekno Körfez Basket ile Pizzabulls Bordo Bandırma karşılaşmasıyla açılıyor. Maçın programdaki başlangıç saati on dokuz. Haftanın dikkat çeken diğer müsabakasında Fenerbahçe Tarfin, Galatasaray MCT Technic’i yarın saat on beş otuzda Ülker Spor ve Etkinlik Salonunda konuk edecek. Üç Ocak Pazar günü ise Anadolu Efes ile Karşıyaka karşılaşması saat on beş otuzda oynanacak. Türkiye Basketbol Federasyonunun yayımladığı müsabaka programına göre yeni yılın ilk hafta sonu salonlarda önemli bir fikstür yoğunluğu yaşanacak.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.tbf.org.tr/res/Dosya/Hakem%20G%C3%B6revlendirme%20B%C3%BClteni%202627-18.pdf",
+        "https://www.tbf.org.tr/ligler/bbl-2026-2027/haberler"
+      ]
+    },
+    {
+      "name": "07-06",
+      "shot": "b",
+      "lowerThird": "BASKETBOL | ÖMER FARUK YURTSEVEN PAOK’TA",
+      "category": "SPOR • BASKETBOL",
+      "subtitle": "31 Aralık 2026 resmî duyurusu",
+      "rows": [
+        "PAOK: sözleşme 2028–29 sezonu sonuna kadar",
+        "Millî basketbolcunun yeni takımı"
+      ],
+      "photo": [
+        "8",
+        "6"
+      ],
+      "narration": "Milli basketbolcu Ömer Faruk Yurtseven’in yeni takımı açıklandı. Yunanistan temsilcisi Paok, dün yaptığı resmi açıklamada oyuncuyla iki bin yirmi sekiz, iki bin yirmi dokuz sezonu sonuna kadar geçerli sözleşme imzalandığını duyurdu. Fenerbahçe altyapısından yetişen milli oyuncu, kariyerinde Amerika ve Avrupa’da farklı takımlarda forma giydi. Paok’un açıkladığı kariyer bilgilerine göre Yurtseven daha önce Miami Heat, Panathinaikos, Real Madrid ve Golden State Warriors kadrolarında yer aldı. Yeni yılda Yunanistan ligindeki ve Avrupa’daki mücadelelerinde milli basketbolcumuza başarılar diliyoruz.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.paokbc.gr/en/news/team/3936-omer-yurtseven-joins-paok-until-2029"
+      ]
+    },
+    {
+      "name": "07-07",
+      "shot": "c",
+      "lowerThird": "KADIN BASKETBOLU | EMMA MEESSEMAN",
+      "category": "SPOR • BASKETBOL",
+      "subtitle": "31 Aralık kulüp açıklaması",
+      "rows": [
+        "Project B: yaklaşık 3 ay",
+        "Sezonun final bölümünde İstanbul’a dönüş"
+      ],
+      "photo": [
+        "p9"
+      ],
+      "narration": "Kadın basketbolunda Fenerbahçe Tarfin, Belçikalı uzun forvet Emma Meesseman’ın gelecek üç aylık döneme ilişkin durumunu açıkladı. Kulüp tarafından yapılan bilgilendirmeye göre Belçikalı oyuncu sözleşmesinde yer alan Project B projesi kapsamında Amerika’da forma giyecek. Bu sürede Fenerbahçe takımında yer almayacak. Kulüp, sezonun final bölümünde Meesseman’ın İstanbul’a dönerek takıma yeniden katılacağını bildirdi. Meesseman bu sezon Süper Kupa ve Cumhurbaşkanlığı Kupası şampiyonluklarında sarı lacivertli takıma katkı sağladı. Fenerbahçe’nin önümüzdeki maçları ve oyuncunun Amerika’daki yeni dönemi basketbol gündeminde takip edilecek.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://beinsports.com.tr/haber/resmi-aciklama-fenerbahce-tarfinin-yildizi-3-ay-abdde-oynayacak"
+      ]
+    }
+  ],
+  "photos": {
+    "p9": {
+      "file": "press9.jpg",
+      "label": "Emma Meesseman • 29 Ekim 2025",
+      "credit": "Zafer",
+      "license": "CC BY 4.0",
+      "note": "https://creativecommons.org/licenses/by/4.0 • tarihli arşiv",
+      "source": "https://commons.wikimedia.org/wiki/File:Emma_Meesseman_11_Fenerbah%C3%A7e_WB_EuroLeague_Women_20251029.jpg",
+      "sha256": "bc844986a39d62874724ecf8c4eb310c681e27bb79137d377a55cce579074d36",
+      "originalAssetSha256": "1ee3f79ce14bba06e6f8f3dad5f45e4af488bbea747fc46280e3da0c2fb13a08"
+    },
+    "7": {
+      "file": "photo7.jpg",
+      "label": "Alperen Şengün • 2023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1_alperen_sengun.jpg",
+      "credit": "Chensiyuan",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "cbe7e0689d00761aa85b1da324f2b847b183b4a8ea6999426b7119b2620ccd51",
+      "originalAssetSha256": "96cc0f547c4169ae3c3b8a5eb077f22a1463eebf99090e1e3f1e400cebbc82ec"
+    },
+    "8": {
+      "file": "photo8.jpg",
+      "label": "Ömer Faruk Yurtseven, Türkiye • 28.08.2026",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%96mer_Yurtseven_77_T%C3%BCrkiye_20260828_(1).JPG",
+      "credit": "User:Zafer",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "8f319d8f36bd0a66c5c17d6fe401661a29b14a6545cbe68de551bfcc50821fa5",
+      "originalAssetSha256": "9b13b8800f1265584dfffb3a4ee34b8ad12ceed521cc0c4a18f2bdeb13ffb187"
+    },
+    "6": {
+      "file": "photo6.jpg",
+      "label": "Ömer Faruk Yurtseven • 2018",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Omer_Yurtseven.jpg",
+      "credit": "SneakinDeacon from New River Valley, Va, United States",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/2.0",
+      "sha256": "18297ad81035903d483cd3bc8ce3abb20fdbdcab4eb4c7451797d487e1899c0f",
+      "originalAssetSha256": "f500f6f84ab7e2ff88e1cf4d3cb9c58243423a273d8a7f104dc4c5e390c65a8d"
+    }
+  }
+}
