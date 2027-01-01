@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T15:50:17Z",
+  "updatedAt": "2027-01-01T15:54:23Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5415,6 +5415,36 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "1 Ocak 2027. 11 bölüm; gerçek lisanslı arşiv fotoğrafları, 2 hareketli temsili video. Tam A/V decode ve görsel QA geçti.",
       "publishedAt": "2027-01-01T15:50:17Z"
+    },
+    {
+      "id": "7e26abb9f50507c0b13b0ace378acb81e132ec8ab7face42854fa59acc8bef75",
+      "sha256": "7e26abb9f50507c0b13b0ace378acb81e132ec8ab7face42854fa59acc8bef75",
+      "title": "Münevver Şimşek'le Ana Haber • Açılış jeneriği",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 10,
+      "bytes": 1484799,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d03b4aad3bbd30cc335d4a8698b78cdfe861562a/staging/main-bumpers-20270101/opening.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d03b4aad3bbd30cc335d4a8698b78cdfe861562a/staging/main-bumpers-20270101/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "10 saniye, hareketli özel başlık ve özgün jenerik sesi korunmuştur; 720p30 AAC; tam decode ve SHA doğrulandı.",
+      "publishedAt": "2027-01-01T15:54:23Z"
+    },
+    {
+      "id": "4cbf4390cac566cb104f9d79114477d1b63d360194bed365adc6187705a6fc12",
+      "sha256": "4cbf4390cac566cb104f9d79114477d1b63d360194bed365adc6187705a6fc12",
+      "title": "Münevver Şimşek'le Ana Haber • Kapanış jeneriği",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 10,
+      "bytes": 1487904,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d03b4aad3bbd30cc335d4a8698b78cdfe861562a/staging/main-bumpers-20270101/closing.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/d03b4aad3bbd30cc335d4a8698b78cdfe861562a/staging/main-bumpers-20270101/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "10 saniye, hareketli özel başlık ve özgün jenerik sesi korunmuştur; 720p30 AAC; tam decode ve SHA doğrulandı.",
+      "publishedAt": "2027-01-01T15:54:23Z"
     }
   ],
   "retiredIds": [
