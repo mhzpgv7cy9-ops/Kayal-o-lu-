@@ -1,0 +1,32 @@
+[
+  {
+    "file": "part-01.mp4",
+    "bytes": 7646001,
+    "sha256": "e870ced5d496ba4682bbf5f5da5789d7260cf80bf4818bc730d8bd249e410230",
+    "duration": 96.0,
+    "frames": 2880,
+    "lufs": -18.0,
+    "truePeakDBTP": -7.2,
+    "fullDecodePassed": true
+  },
+  {
+    "file": "part-02.mp4",
+    "bytes": 15044045,
+    "sha256": "30764924ddc47ef5aa435df1ab30f8c995cf6120efb4c99d4688ae9565e4c218",
+    "duration": 212.933333,
+    "frames": 6388,
+    "lufs": -18.0,
+    "truePeakDBTP": -5.5,
+    "fullDecodePassed": true
+  },
+  {
+    "file": "part-03.mp4",
+    "bytes": 7534020,
+    "sha256": "07cf72c8e7727241f3d77f46f330e9914420bfb2899064fc6f3d65a1f15ee634",
+    "duration": 104.166667,
+    "frames": 3125,
+    "lufs": -17.9,
+    "truePeakDBTP": -5.8,
+    "fullDecodePassed": true
+  }
+]
