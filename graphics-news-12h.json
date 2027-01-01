@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T14:37:21Z",
+  "checkedAt": "2027-01-01T14:50:57Z",
   "headlines": [
     {
       "source": "İHA • 1 Ocak 15.18 TSİ",
@@ -19,19 +19,35 @@
       "body": "Dünya Dart Şampiyonası çeyrek finalinde Joyce, Soutar’ı 5–1 yenerek ilk kez dünya şampiyonası yarı finaline yükseldi. Rakibi Anderson–Smith karşılaşmasının galibi olacak."
     },
     {
-      "source": "The Guardian • 17.35 TSİ canlı güncelleme",
-      "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
-      "publishedAt": "2027-01-01T14:35:27Z",
-      "category": "DÜNYA • DART CANLI",
-      "title": "Gary Anderson 0–0 Ross Smith | 17.35 TSİ",
-      "body": "Çeyrek finalde ilk set devam ediyor; 17.35 itibarıyla Anderson 2–1 leg önde. Sonuç değil, anlık durum."
+      "publishedAt": "2027-01-01T14:50:57Z",
+      "source": "FIS resmî sonuçları • 1 Ocak",
+      "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52112",
+      "category": "KIŞ SPORLARI • TOUR DE SKI",
+      "title": "Erkekler klasik sprintte Klæbo birinci",
+      "body": "Les Rousses: Johannes Høsflot Klæbo 3:39.48; Erik Valnes +1.83 saniye ile ikinci, Jules Chappaz +2.44 ile üçüncü. Kesin sonuç."
     },
     {
-      "source": "United Cup resmî programı • 17.35 TSİ",
+      "publishedAt": "2027-01-01T14:50:57Z",
+      "source": "FIS resmî sonuçları • 1 Ocak",
+      "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52113",
+      "category": "KIŞ SPORLARI • TOUR DE SKI",
+      "title": "Kadınlar klasik sprintte Dahlqvist birinci",
+      "body": "Les Rousses: Maja Dahlqvist 4:13.34; Linn Svahn +0.15 saniye ile ikinci, Kristin Austgulen Fosnaes +0.76 ile üçüncü. Kesin sonuç."
+    },
+    {
+      "source": "The Guardian • 17.47 TSİ canlı güncelleme",
+      "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+      "publishedAt": "2027-01-01T14:47:49Z",
+      "category": "DÜNYA • DART CANLI",
+      "title": "Gary Anderson 0–1 Ross Smith | 17.47 TSİ",
+      "body": "İlk seti Smith kazandı. İkinci sette anlık durum 1–1 leg. Maç devam ediyor; kesin sonuç değildir."
+    },
+    {
+      "source": "United Cup resmî programı • 17.49 TSİ",
       "url": "https://www.unitedcup.com/en/scores/schedule?day=9",
-      "publishedAt": "2027-01-01T14:35:00Z",
+      "publishedAt": "2027-01-01T14:49:00Z",
       "category": "TENİS • UNITED CUP",
-      "title": "Polonya 1–1 İsviçre | 17.35 TSİ",
+      "title": "Polonya 1–1 İsviçre | 17.49 TSİ",
       "body": "Chwalińska, Bencic'i 7–5, 6–1 yendi. Kym ise Hurkacz'ı 7–6, 1–6, 6–4 geçti. Karışık çiftler buluşması belirleyici."
     },
     {
@@ -155,9 +171,9 @@
       "body": "Sultanlar Ligi tablosunda Manisa BBSK 12 maçta 5 puan, Kuzeyboru 14 maçta 14 puan. Yarın Aksaray’da 13.00."
     },
     {
-      "source": "FIS resmî etkinlik sayfası • 17.35 TSİ",
+      "source": "FIS resmî etkinlik sayfası • 17.49 TSİ",
       "url": "https://www.fis-ski.com/DB/general/event-details.html?eventid=63031&seasoncode=2027&sectorcode=JP",
-      "publishedAt": "2027-01-01T14:35:00Z",
+      "publishedAt": "2027-01-01T14:49:00Z",
       "category": "KIŞ SPORLARI • CANLI",
       "title": "Dört Tepe | Garmisch'te erkekler yarışı sürüyor",
       "body": "FIS resmî etkinlik sayfası ilk turun devam ettiğini bildiriyor. Sonuçlar kesinleştiğinde güncellenecek."
