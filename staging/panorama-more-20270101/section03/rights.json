@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-01",
+  "programme": "Spor Panorama",
+  "section": "Dört Tepe kayakla atlama",
+  "sources": [
+    "https://www.fis-ski.com/ski-jumping/news/2026-27/four-hills-tournament-begins-who-will-claim-the-men-s-golden-eagle-",
+    "https://www.fis-ski.com/ski-jumping/news/2026-27/stroem-claims-garmisch-partenkirchen-victory-as-home-fans-celebrate-scharfenberg-s-surprise-podium",
+    "https://assets.fis-ski.com/DB/v2/download/competition-attachment/67220cfe-fe20-43dc-93b7-1883692ffff2.pdf",
+    "https://beta.fis-ski.com/ski-jumping/news/2026-27/lindvik-soars-to-victory-in-four-hills-opener-ahead-of-defending-champion-prevc"
+  ],
+  "images": [
+    {
+      "title": "Skisprungschanze Garmisch-Partenkirchen.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Skisprungschanze_Garmisch-Partenkirchen.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Skisprungschanze_Garmisch-Partenkirchen.jpg/960px-Skisprungschanze_Garmisch-Partenkirchen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Geoprofi Lars",
+      "sha256": "173741c36b56b8a51aee4904e9900bf5a76b2c1b589240eb11454dedeb53287a",
+      "archive_label": "28 Haziran 2019 • Garmisch-Partenkirchen",
+      "attribution": "Resized to 720px and re-encoded JPEG only; archive date and license credited, same CC BY-SA applies to adaptation where relevant.",
+      "originalSha256": "282869223a52993835042a0ce6ed7b62749797d853792ce75574a2e261c8699d"
+    },
+    {
+      "title": "Marius Lindvik M 1st run Lillehammer 22-11-26 (1).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Marius_Lindvik_M_1st_run_Lillehammer_22-11-26_%281%29.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Marius_Lindvik_M_1st_run_Lillehammer_22-11-26_%281%29.jpg/960px-Marius_Lindvik_M_1st_run_Lillehammer_22-11-26_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Tournasol7",
+      "sha256": "785126dbf08736792006cb7bfe2b3a4f885fcbee9acf19f1dce5ebe143fe661d",
+      "archive_label": "22 Kasım 2026 • Marius Lindvik",
+      "attribution": "Resized to 720px and re-encoded JPEG only; archive date and license credited, same CC BY-SA applies to adaptation where relevant.",
+      "originalSha256": "36528f913b7b06a6afef57e943e9b97fae1b649e7c095d0ae1cad4cce3bbe4ae"
+    },
+    {
+      "title": "Nika Prevc W 1st run Lillehammer 22-11-26 (1).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nika_Prevc_W_1st_run_Lillehammer_22-11-26_%281%29.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Nika_Prevc_W_1st_run_Lillehammer_22-11-26_%281%29.jpg/960px-Nika_Prevc_W_1st_run_Lillehammer_22-11-26_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Tournasol7",
+      "sha256": "00f93ab87bf1b6ab70d38c8a02a9fe6941264189a4680dd1df3f22afb452b311",
+      "archive_label": "22 Kasım 2026 • Nika Prevc",
+      "attribution": "Resized to 720px and re-encoded JPEG only; archive date and license credited, same CC BY-SA applies to adaptation where relevant.",
+      "originalSha256": "c8fbdd4ba4f366d05a1b27c6455dee816e29ba61c5cb14b3264fcb283e6023ee"
+    }
+  ],
+  "audio": "Original Turkish dialogue Derya Akın and Kerem Yalçın, Yazgı TTS licensed; no music. Original studio and fact graphics, no protected event video."
+}
