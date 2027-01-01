@@ -1,0 +1,124 @@
+name: Render Jan 1 Spor Panorama - English football
+on:
+  push:
+    branches: [staging/panorama-20270101]
+    paths:
+      - staging/panorama-20270101/part01.tsv
+permissions:
+  contents: write
+concurrency:
+  group: panorama-20270101-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      max-parallel: 7
+      matrix:
+        section: ["01"]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          sparse-checkout: staging/panorama-20270101
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Restore pinned public Turkish voice and approved editorial assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/presswork"
+          curl -fsSL --retry 2 'https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e6f08238bd505d8535ec2cb7cfaab979c43aeb0f/staging/press-20270101/source.zip' -o "$RUNNER_TEMP/source.zip"
+          echo 'b5cab9b5ad8bbe46d420cff2fb40fbdde0037751cb1953954542f12c64feb648  '"$RUNNER_TEMP/source.zip" | sha256sum -c -
+          unzip -qo "$RUNNER_TEMP/source.zip" -d "$RUNNER_TEMP/presswork"
+          cp staging/panorama-20270101/part01.tsv "$RUNNER_TEMP/presswork/press/part01.tsv"
+          cp staging/panorama-20270101/rights.json "$RUNNER_TEMP/presswork/press/rights.json"
+          sed -i 's/SPORUN MANŞETLERİ/SPOR PANORAMA/g; s/1 OCAK 2027  •  DERYA/1 OCAK 2027 14.00 • DERYA/g' "$RUNNER_TEMP/presswork/press/render.py"
+          cd "$RUNNER_TEMP/presswork/pressvoice"
+          mkdir -p model/voices
+          REV=744c2a5101cc53c482fcc9a6202287b359d55017
+          for F in model.pt codec.pt voices/female-02.npz voices/male-03.npz; do
+            curl -fLsS --retry 2 --retry-delay 5 --max-time 500 "https://huggingface.co/erkamk/yazgi-tts-1/resolve/$REV/$F" -o "model/$F"
+          done
+          sha256sum -c model.sha256
+          python -m pip install 'torch==2.16.0+cpu' --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install 'yazgi-tts[hub] @ https://huggingface.co/erkamk/yazgi-tts-1/resolve/744c2a5101cc53c482fcc9a6202287b359d55017/dist/yazgi_tts-0.1.0-py3-none-any.whl' pillow numpy
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core)
+          ffmpeg -version | head -1
+      - name: Synthesize exact script and produce audio-synchronous studio cuts
+        shell: bash
+        env:
+          OMP_NUM_THREADS: "4"
+          MKL_NUM_THREADS: "4"
+          OPENBLAS_NUM_THREADS: "1"
+          SECTION: ${{ matrix.section }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/presswork"
+          python press/synth.py "$SECTION" | tee "press/part$SECTION-voice.log"
+          python press/render.py "$SECTION" | tee "press/part$SECTION-render.log"
+      - name: Verify whole media and preserve exact production metadata
+        shell: bash
+        env:
+          SECTION: ${{ matrix.section }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/presswork"
+          python - <<'PY'
+          import subprocess as sp, pathlib, json, hashlib, re, os
+          section=os.environ["SECTION"];root=pathlib.Path("press");d=root/("part"+section);rows=json.load(open(d/"script.json"))["headlines"]
+          assert len(rows)==len(list((d/"voice").glob("*.wav")))
+          qa=[]
+          for f in sorted(d.glob("final*.mp4"), key=lambda x:int(x.stem[5:])):
+              r=json.loads(sp.check_output(["ffprobe","-v","error","-show_streams","-show_format","-of","json",str(f)]))
+              a=next(x for x in r["streams"] if x["codec_type"]=="audio");v=next(x for x in r["streams"] if x["codec_type"]=="video")
+              assert (v["codec_name"],v["width"],v["height"],v["r_frame_rate"],a["codec_name"],a["sample_rate"],a["channels"])==("h264",1280,720,"30/1","aac","48000",2),r
+              sp.run(["ffmpeg","-v","error","-xerror","-i",str(f),"-f","null","-"],check=True)
+              p=sp.run(["ffmpeg","-hide_banner","-nostats","-i",str(f),"-af","ebur128=peak=true","-f","null","-"],capture_output=True,text=True,check=True)
+              loud=float(re.findall(r"I:\s*([-\d.]+) LUFS",p.stderr)[-1]);peak=float(re.findall(r"Peak:\s*([-\d.]+) dBFS",p.stderr)[-1])
+              if peak>-1.5 or not -20<=loud<=-14:
+                  tmp=f.with_suffix(".safe.mp4")
+                  sp.run(["ffmpeg","-v","error","-y","-i",str(f),"-c:v","copy","-af","loudnorm=I=-17:TP=-3:LRA=7","-c:a","aac","-b:a","128k","-ar","48000","-ac","2","-movflags","+faststart",str(tmp)],check=True)
+                  tmp.replace(f)
+                  sp.run(["ffmpeg","-v","error","-xerror","-i",str(f),"-f","null","-"],check=True)
+                  p=sp.run(["ffmpeg","-hide_banner","-nostats","-i",str(f),"-af","ebur128=peak=true","-f","null","-"],capture_output=True,text=True,check=True)
+                  loud=float(re.findall(r"I:\s*([-\d.]+) LUFS",p.stderr)[-1]);peak=float(re.findall(r"Peak:\s*([-\d.]+) dBFS",p.stderr)[-1])
+              assert peak<=-1.5 and -20<=loud<=-14,(f,loud,peak)
+              dur=float(sp.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",str(f)]))
+              assert f.stat().st_size<95000000
+              qa.append({"file":f.name,"bytes":f.stat().st_size,"sha256":hashlib.sha256(f.read_bytes()).hexdigest(),"seconds":dur,"lufs":loud,"truePeak":peak,"decode":"PASS","video":"1280x720 H264 30fps","audio":"AAC 48k stereo"})
+              print(qa[-1],flush=True)
+          assert qa
+          (d/"qa.json").write_text(json.dumps({"section":section,"turns":len(rows),"seconds":sum(q["seconds"] for q in qa),"media":qa},ensure_ascii=False,indent=2))
+          PY
+          dest="$GITHUB_WORKSPACE/staging/panorama-20270101/section$SECTION"
+          mkdir -p "$dest"
+          cp "press/part$SECTION"/final*.mp4 "press/part$SECTION"/script.json "press/part$SECTION"/qa.json "press/rights.json" "$dest/"
+          cp "press/part$SECTION-voice.log" "$dest/voice-qa.log"
+          # Small still contact sheet for independent visual verification; original programme images only.
+          python - <<'PY'
+          import os,pathlib
+          from PIL import Image,ImageDraw
+          sec=os.environ["SECTION"]
+          cards=sorted(pathlib.Path("press/part"+sec+"/cards").glob("*.png"))
+          im=Image.new("RGB",(960,180*((len(cards)+2)//3)),"#101820")
+          for i,f in enumerate(cards):
+              im.paste(Image.open(f).resize((320,180)),((i%3)*320,(i//3)*180))
+          im.save(pathlib.Path(os.environ["GITHUB_WORKSPACE"])/("staging/panorama-20270101/section"+sec)/"contact.jpg",quality=85)
+          PY
+      - name: Push only verified immutable output to isolated staging ref
+        shell: bash
+        env:
+          SECTION: ${{ matrix.section }}
+        run: |
+          set -euo pipefail
+          git config user.name "KayaliCast editorial render"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "staging/panorama-20270101/section$SECTION"
+          git commit -m "Verify Spor Panorama 2027-01-01 section $SECTION"
+          git push origin "HEAD:refs/heads/staging/panorama-20270101-part$SECTION"
+          git rev-parse HEAD
