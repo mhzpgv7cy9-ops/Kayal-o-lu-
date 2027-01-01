@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T15:45:14Z",
+  "checkedAt": "2027-01-01T16:06:35Z",
   "headlines": [
     {
       "source": "İHA • 1 Ocak 15.18 TSİ",
@@ -9,6 +9,46 @@
       "category": "MANİSA • AKHİSAR",
       "title": "Karabulutspor’un iki genç futbolcusu son yolculuğuna uğurlandı",
       "body": "Ramazan Akadar ve Muhammed Akgün, Akhisar’ın Söğütlü Mahallesi’nde cuma namazı sonrasında defnedildi. Spor camiası ve yakınları cenazede bir araya geldi."
+    },
+    {
+      "category": "İNGİLTERE • CHAMPIONSHIP",
+      "title": "Millwall 2–0 Wolverhampton | MAÇ SONU",
+      "body": "Yeni yılın ilk Championship mücadelesinde Millwall evinde 2–0 kazandı. Maç sona erdi.",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20270101",
+      "source": "ESPN maç sonu • 19.06 TSİ kontrolü",
+      "publishedAt": "2027-01-01T16:06:35Z"
+    },
+    {
+      "category": "İNGİLTERE • CHAMPIONSHIP CANLI",
+      "title": "Championship | 19.06 TSİ skorları",
+      "body": "Middlesbrough 4–0 Preston (47. dk), Swansea 3–1 Charlton (devre), Bristol City 0–1 West Ham (49. dk). Anlık skorlar, maçlar sürüyor.",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20270101",
+      "source": "ESPN canlı maç verisi • 19.06 TSİ",
+      "publishedAt": "2027-01-01T16:06:35Z"
+    },
+    {
+      "category": "İNGİLTERE • CHAMPIONSHIP CANLI",
+      "title": "Championship | diğer karşılaşmalar",
+      "body": "Birmingham 0–1 Portsmouth (devre), Derby 0–1 Blackburn (devre), Wrexham 0–1 Bolton (devre); Southampton 1–0 Cardiff (49. dk). Anlık skorlar.",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20270101",
+      "source": "ESPN canlı maç verisi • 19.06 TSİ",
+      "publishedAt": "2027-01-01T16:06:35Z"
+    },
+    {
+      "category": "TÜRKİYE • EKONOMİ",
+      "title": "2027’de ekonomi politikasının öncelikleri açıklandı",
+      "body": "Hazine ve Maliye Bakanı Mehmet Şimşek, emeklilerin alım gücünü artırma, sosyal konut projeleri, genç istihdamı, üretim ve ihracatı destekleme hedeflerini açıkladı.",
+      "url": "https://www.trthaber.com/haber/ekonomi/mehmet-simsek-emeklilerin-alim-gucunu-iyilestirecegiz-kazanimlar-refaha-yansiyacak-968791.html",
+      "source": "AA/TRT Haber • 16.15 TSİ",
+      "publishedAt": "2027-01-01T13:15:00Z"
+    },
+    {
+      "category": "TÜRKİYE • ULAŞIM",
+      "title": "Motorlu bisikletlerde zorunlu sigorta başladı",
+      "body": "50 cc ve altı benzinli motorlu bisikletler ve 4 kW’a kadar elektrikli motorlu bisikletler için zorunlu trafik sigortası uygulaması 1 Ocak’ta başladı.",
+      "url": "https://www.trthaber.com/haber/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basladi-968751.html",
+      "source": "AA/TRT Haber • 11.57 TSİ",
+      "publishedAt": "2027-01-01T08:57:00Z"
     },
     {
       "source": "The Guardian maç sonu • 17.11 TSİ",
@@ -43,12 +83,12 @@
       "body": "Dünya Dart Şampiyonası çeyrek finalini İngiliz Ross Smith 5–2 kazandı. Yarı finalde Ryan Joyce ile karşılaşacak."
     },
     {
-      "source": "United Cup resmî programı • 18.34 TSİ",
+      "source": "United Cup resmî programı • 19.06 TSİ",
       "url": "https://www.unitedcup.com/en/scores/schedule?day=9",
       "publishedAt": "2027-01-01T15:05:37Z",
       "category": "TENİS • UNITED CUP",
-      "title": "Polonya 1–1 İsviçre | 18.34 TSİ",
-      "body": "İki tekler karşılaşması tamamlandı. Karışık çiftlerin resmî kesin sonucu henüz açıklanmadı. Chwalińska–Bencic 7–5, 6–1; Kym–Hurkacz 7–6, 1–6, 6–4."
+      "title": "Polonya 1–1 İsviçre | 19.06 TSİ",
+      "body": "İki tekler maçı tamamlandı. Karışık çiftlerin resmî kesin sonucu henüz açıklanmadı. Chwalińska–Bencic 7–5, 6–1; Kym–Hurkacz 7–6, 1–6, 6–4."
     },
     {
       "source": "Habertürk • kulüp açıklaması, 14.10 TSİ",
@@ -171,12 +211,12 @@
       "body": "Sultanlar Ligi tablosunda Manisa BBSK 12 maçta 5 puan, Kuzeyboru 14 maçta 14 puan. Yarın Aksaray’da 13.00."
     },
     {
-      "source": "FIS resmî yarış sayfası • 18.34 TSİ",
+      "source": "FIS resmî sayfa • 19.06 TSİ",
       "url": "https://www.fis-ski.com/DB/general/event-details.html?eventid=63031&seasoncode=2027&sectorcode=JP",
       "publishedAt": "2027-01-01T15:05:37Z",
       "category": "KIŞ SPORLARI • CANLI",
-      "title": "Dört Tepe | Garmisch yarışında ikinci tur takvimi",
-      "body": "FIS erkekler büyük tepe ikinci turun başlangıcını 18.49 TSİ olarak gösteriyor. Yarışın kesin sıralaması henüz yayımlanmadı."
+      "title": "Dört Tepe | Garmisch final turu",
+      "body": "FIS sayfasında final turu başlangıç listesi yayımlandı; kesin yarış sonucu henüz yayımlanmadı."
     },
     {
       "source": "Manisa Voleybol İl Temsilciliği • fikstür kontrolü",
@@ -233,22 +273,6 @@
       "category": "TÜRKİYE • VOLEYBOL FİKSTÜR",
       "title": "Fenerbahçe–Beşiktaş voleybol derbisi yarın 19.00",
       "body": "2 Ocak Cumartesi TVF Burhan Felek Vestel Voleybol Salonu. Manisa BBSK aynı gün 13.00’te Kuzeyboru deplasmanında."
-    },
-    {
-      "source": "ESPN NBA maç verisi",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
-      "publishedAt": "2027-01-01T04:03:15Z",
-      "category": "NBA • MAÇ SONU",
-      "title": "Oklahoma City Thunder 114–109 Miami Heat",
-      "body": "Oklahoma City 114–109 Miami. Shai Gilgeous-Alexander 40 sayı, 7 asist; Giannis Antetokounmpo 27 sayı, 13 ribaund, 8 asist."
-    },
-    {
-      "source": "ESPN NBA maç verisi",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
-      "publishedAt": "2027-01-01T04:03:15Z",
-      "category": "NBA • MAÇ SONU",
-      "title": "Los Angeles Lakers 116–111 New Orleans Pelicans",
-      "body": "Lakers deplasmanda 116–111 kazandı. Luka Dončić 36 sayı, 11 asist, 8 ribaundla oynadı."
     }
   ]
 }
