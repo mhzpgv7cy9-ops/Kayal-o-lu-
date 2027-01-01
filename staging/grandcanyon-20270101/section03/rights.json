@@ -1,0 +1,103 @@
+{
+  "date": "2027-01-01",
+  "title": "Büyük Kanyon: Akıntıyla Yolculuk",
+  "sourceLibrary": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd_index.htm",
+  "audioLibrary": "https://www.nps.gov/yell/learn/photosmultimedia/soundlibrary.htm",
+  "narrationSources": [
+    "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd_index.htm",
+    "https://www.nps.gov/grca/learn/nature/index.htm",
+    "https://www.nps.gov/grca/learn/nature/grca-geology.htm",
+    "https://www.nps.gov/grca/learn/management/statistics.htm",
+    "https://www.nps.gov/grca/learn/nature/bighorn-sheep.htm",
+    "https://www.nps.gov/grca/learn/nature/california-condors.htm"
+  ],
+  "clips": [
+    {
+      "name": "grca-102",
+      "source": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd21.htm",
+      "direct": "https://www.nps.gov/nps-audiovideo/audiovideo/dd86f471-593c-4092-95ba-9a5f774c2e84720p.mp4",
+      "sourceSHA256": "a9d462df3023a931e9863417753927dde0ee5fdb72654ee43d3290b3003ffa6e",
+      "actualDuration": 45.416667,
+      "renderFrames": 1363,
+      "license": "Public domain, Grand Canyon NPS official B-Roll archive",
+      "credit": "National Park Service, Grand Canyon National Park",
+      "narrationSeconds": 19.94,
+      "tempo": 1,
+      "naturalSourceAudio": false
+    },
+    {
+      "name": "grca-103",
+      "source": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd21.htm",
+      "direct": "https://www.nps.gov/nps-audiovideo/audiovideo/6ec335f2-ef33-4569-bb8a-6bf8991f5d61720p.mp4",
+      "sourceSHA256": "fa23e1723bfafb38ef0c16ee53ac9a7112d67c03f141cde8166658afe6a60740",
+      "actualDuration": 75.708333,
+      "renderFrames": 2271,
+      "license": "Public domain, Grand Canyon NPS official B-Roll archive",
+      "credit": "National Park Service, Grand Canyon National Park",
+      "narrationSeconds": 26.55,
+      "tempo": 1,
+      "naturalSourceAudio": false
+    },
+    {
+      "name": "grca-104",
+      "source": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd21.htm",
+      "direct": "https://www.nps.gov/nps-audiovideo/audiovideo/11c57720-7ad0-4602-9af6-a3a26c056faf720p.mp4",
+      "sourceSHA256": "279cde9f740faf57a5379181af3926b5c064f942a187b770c731815e8e8c07ff",
+      "actualDuration": 98.098,
+      "renderFrames": 2943,
+      "license": "Public domain, Grand Canyon NPS official B-Roll archive",
+      "credit": "National Park Service, Grand Canyon National Park",
+      "narrationSeconds": 29.15,
+      "tempo": 1,
+      "naturalSourceAudio": false
+    },
+    {
+      "name": "grca-105",
+      "source": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd22.htm",
+      "direct": "https://www.nps.gov/nps-audiovideo/audiovideo/b7438c78-ca5b-4ce6-b482-f27cfdd5a9c2720p.mp4",
+      "sourceSHA256": "432fa4b43f3f4d8dd4f040200575f491638a5de313de9bab89aff9b71a9232d0",
+      "actualDuration": 64.48,
+      "renderFrames": 1934,
+      "license": "Public domain, Grand Canyon NPS official B-Roll archive",
+      "credit": "National Park Service, Grand Canyon National Park",
+      "narrationSeconds": 19.9,
+      "tempo": 1,
+      "naturalSourceAudio": false
+    },
+    {
+      "name": "grca-106",
+      "source": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd22.htm",
+      "direct": "https://www.nps.gov/nps-audiovideo/audiovideo/9ff3869c-0b0a-4840-a8c2-8cdb5d11afb3720p.mp4",
+      "sourceSHA256": "fe859920a9209f7c43b011a6e19b3e33ab48995855dfdc1867efb8f3b1d7baaa",
+      "actualDuration": 103.75,
+      "renderFrames": 3113,
+      "license": "Public domain, Grand Canyon NPS official B-Roll archive",
+      "credit": "National Park Service, Grand Canyon National Park",
+      "narrationSeconds": 29.08,
+      "tempo": 1,
+      "naturalSourceAudio": false
+    },
+    {
+      "name": "grca-109",
+      "source": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd22.htm",
+      "direct": "https://www.nps.gov/nps-audiovideo/audiovideo/fb36bedc-d2a0-4e14-89d3-e1eb0d58a0b4720p.mp4",
+      "sourceSHA256": "0f555e66b62d790053af75583715eb5316b8c41d63aafa658656795590c37f40",
+      "actualDuration": 95.875,
+      "renderFrames": 2876,
+      "license": "Public domain, Grand Canyon NPS official B-Roll archive",
+      "credit": "National Park Service, Grand Canyon National Park",
+      "narrationSeconds": 27.47,
+      "tempo": 1,
+      "naturalSourceAudio": false
+    }
+  ],
+  "ambient": {
+    "url": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-YELLLakeSoundscape20160914T06ms.mp3",
+    "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-soundscapes.htm",
+    "label": "Separate NPS field-recorded water and bird ambience",
+    "license": "Public domain, NPS sound library",
+    "credit": "NPS Yellowstone ayrı su ve kuş sesleri; Büyük Kanyon görüntülerinin senkron sesi değildir.",
+    "sha256": "8b363b1ccbe999b95777f17c339da273ee197b27189e99d51da3cce246c88918"
+  },
+  "rights": "NPS public domain footage and separate natural public domain audio. No protected music; original Turkish narration. No overlaid captions."
+}
