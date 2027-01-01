@@ -1,0 +1,14 @@
+{
+  "creator": "Kayalıoğluspor TV",
+  "license": "Club-owned",
+  "source": "Original club-owned 31 December news bumpers, original soundtrack retained byte-identical as AAC",
+  "sourceCommit": "29d7feadc2a8afcd7ab488658e9b228f3087000c",
+  "sourceOpenSHA256": "c5899577439910fb9fa0edf18ccedbf3c7520700391d2ca6f4de928b7e00aaae",
+  "sourceCloseSHA256": "98b97a247c5fe1d005974db4f5982df67c1af71b2d992782f95843a053bfe84c",
+  "openSHA256": "7e26abb9f50507c0b13b0ace378acb81e132ec8ab7face42854fa59acc8bef75",
+  "closeSHA256": "4cbf4390cac566cb104f9d79114477d1b63d360194bed365adc6187705a6fc12",
+  "audioPreserved": true,
+  "fullDecodePassed": true,
+  "eachSeconds": 10,
+  "eachFrames": 300
+}
