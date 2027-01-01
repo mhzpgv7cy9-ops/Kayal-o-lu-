@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T18:09:22Z",
+  "updatedAt": "2027-01-01T18:33:40Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5520,6 +5520,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "MGM resmi veri çekimi 21.06 TSİ. 17/17 güncel gözlem, 51/51 tarihli sıcaklık tahmin hücresi; dört ilçede 2 Ocak hava olayı kodu eksik, ekranda bilgi yok. Özgün animasyon ve Türkçe ses; tam A/V ve SHA doğrulandı.",
       "publishedAt": "2027-01-01T18:09:22Z"
+    },
+    {
+      "id": "35c79bfdda7818a8945ad130fa47d26022af2460573cda01ecc564bad6fa1edd",
+      "sha256": "35c79bfdda7818a8945ad130fa47d26022af2460573cda01ecc564bad6fa1edd",
+      "title": "21.00 | Çizgi Film Kuşağı • Kümesten Kaçış, Indigo ve Hayal Dünyası",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 413,
+      "bytes": 41354850,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7c31aea6101d1cad39d620c392701d807d9a0152/staging/cartoon-20270101/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7c31aea6101d1cad39d620c392701d807d9a0152/staging/cartoon-20270101/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV (özgün derleme ve müzik)",
+      "notes": "Koral Valladolid Flying the Coop (2021), Melissa Flores Indigo (2016): CC BY 3.0; Émile Cohl Fantasmagorie (1908): kamu malı. Kaynak hakları saklı, özgün müzik. Kaynak kredileri ekranda, tam A/V ve SHA doğrulandı.",
+      "publishedAt": "2027-01-01T18:33:40Z"
     }
   ],
   "retiredIds": [
