@@ -1,0 +1,80 @@
+{
+  "date": "2027-01-01",
+  "programme": "Münevver Şimşek’le Ana Haber",
+  "section": "10",
+  "sourceAsOf": "15.53 TSİ",
+  "sources": [
+    {
+      "title": "FUTBOL | BAŞSAĞLIĞI",
+      "urls": [
+        "https://www.tff.org/default.aspx?ftxtID=52293&pageID=1269"
+      ]
+    },
+    {
+      "title": "FUTBOL KÜLTÜRÜ | TAMSAHA",
+      "urls": [
+        "https://www.tff.org/default.aspx?ftxtID=52289&pageID=286"
+      ]
+    },
+    {
+      "title": "MİLLÎ TAKIM | EURO 2028",
+      "urls": [
+        "https://www.tff.org/default.aspx?ftxtID=52289&pageID=286"
+      ]
+    },
+    {
+      "title": "İZMİR | KARATE ŞAMPİYONASI",
+      "urls": [
+        "https://karate.gov.tr/faaliyet_detay.php?id=149",
+        "https://karate.gov.tr/uploads/faaliyet_belgeler/fb_1798618034_5592.pdf"
+      ]
+    },
+    {
+      "title": "KARATE | AVRUPA HEDEFİ",
+      "urls": [
+        "https://karate.gov.tr/faaliyet_detay.php?id=149",
+        "https://karate.gov.tr/uploads/faaliyet_belgeler/fb_1798618034_5592.pdf"
+      ]
+    },
+    {
+      "title": "SPOR KULÜPLERİ | YENİ İŞLEM",
+      "urls": [
+        "https://karabuk.gsb.gov.tr/HaberDetaylari/1/46/306492/%F0%9F%93%A2sporcu-saglik-raporlarinda-yeni-donem.aspx",
+        "https://istanbul.gsb.gov.tr/Sayfalar/1195/347/Kul%C3%BCp"
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "file": "hasi.jpg",
+      "label": "Besnik Hasi • 2014",
+      "credit": "Ultraslansi",
+      "license": "CC BY-SA 4.0",
+      "note": "Tarihli arşiv, yalnızca boyutlandırıldı • https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Besnik_Hasi.JPG",
+      "sha256": "3766a77a2684ab4008613018ecc08112e8053d3c676a5ebdb65692d48b5e4293",
+      "originalAssetSha256": "3f26b7a3068350564581a6a7128f8ac0fab5f10b56cdf8200fc6476d931bd88d"
+    },
+    {
+      "file": "karate.jpg",
+      "label": "Gençlik Olimpiyatları, Enes Bulut • 2018",
+      "credit": "BugWarp",
+      "license": "CC BY-SA 4.0",
+      "note": "Tarihli arşiv, yalnızca boyutlandırıldı • https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:TUR_vs_IRI_boys%27_kumite_%2B68_kg_Karate_2018_YOG_16.jpg",
+      "sha256": "90b0dd93ddef4a1bbe931ebdc31d34fc4332cf2921eaacefd8005c21256b9562",
+      "originalAssetSha256": "c1d583e647fd6f3c0c2f7fa4625a95f8fe91964ad778b153caeb86a49e9345c5"
+    },
+    {
+      "file": "hall.jpg",
+      "label": "İzmir Halkapınar Spor Salonu • 2009",
+      "credit": "Mach",
+      "license": "CC BY-SA 3.0",
+      "note": "Tarihli arşiv, yalnızca boyutlandırıldı • https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%C4%B0zmir_Halkap%C4%B1nar_Sport_Hall_Bornova-Efes.JPG",
+      "sha256": "5883a1d73da7e8a3058c22fb85fbc653d8dcfd35604f735964bac97fc024c008",
+      "originalAssetSha256": "721e450ec23ad0784720a2df3e4e3573e9a20db2e924fb8148fd161a661304ae"
+    }
+  ],
+  "rightsNote": "Özgün anlatım, olgusal kartlar, tarihli lisanslı fotoğraflar, boyutlandırılmış uyarlamalar kendi CC lisansları altında. Dergi sayfaları veya korunan ses/müzik yok."
+}

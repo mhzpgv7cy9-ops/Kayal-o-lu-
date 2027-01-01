@@ -1,0 +1,153 @@
+{
+  "headlines": [
+    {
+      "name": "main10-01",
+      "shot": "c",
+      "lowerThird": "FUTBOL | BAŞSAĞLIĞI",
+      "category": "TÜRKİYE • TAZİYE",
+      "subtitle": "Amed Sportif Faaliyetler",
+      "rows": [
+        "Besnik Hasi’nin annesi vefat etti",
+        "TFF’den başsağlığı mesajı"
+      ],
+      "photo": [
+        "hasi"
+      ],
+      "narration": "Futbol dünyasından üzücü bir haberle devam ediyoruz. Amed Sportif Faaliyetler teknik direktörü Besnik Hasi annesini kaybetti. Türkiye Futbol Federasyonu bugün bir başsağlığı mesajı yayımladı. Hasi ailesine ve Amed Sportif Faaliyetler camiasına başsağlığı dileklerimizi iletiyoruz. Kayalıoğluspor Televizyonu olarak kederli ailenin acısını paylaşıyoruz.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.tff.org/default.aspx?ftxtID=52293&pageID=1269"
+      ]
+    },
+    {
+      "name": "main10-02",
+      "shot": "a",
+      "lowerThird": "FUTBOL KÜLTÜRÜ | TAMSAHA",
+      "category": "TÜRKİYE • FUTBOL",
+      "subtitle": "Ocak sayısı yayımlandı",
+      "rows": [
+        "TamSaha 266. sayı",
+        "Futbol kültürü, röportajlar ve dosyalar"
+      ],
+      "photo": [],
+      "narration": "Futbolseverlere yeni yılın ilk okuma önerimiz var. Türkiye Futbol Federasyonunun aylık dergisi TamSaha, ocak sayısıyla okuyucularıyla buluştu. Dergi bu kez maç sonuçlarının ötesine geçerek futbolun insan hikâyelerini, mesleki ayrıntılarını ve tarihini ele alıyor. Milli takımın Avrupa Şampiyonası yolculuğu, liglerin ilk yarısına ilişkin değerlendirmeler ve futbol tercümanları üzerine röportajlar sayının gündeminde. Bu tür dosyalar, yerel futbolu takip edenler için de farklı bakış açıları sunuyor.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.tff.org/default.aspx?ftxtID=52289&pageID=286"
+      ]
+    },
+    {
+      "name": "main10-03",
+      "shot": "b",
+      "lowerThird": "MİLLÎ TAKIM | EURO 2028",
+      "category": "TÜRKİYE • FUTBOL",
+      "subtitle": "Eleme grubu",
+      "rows": [
+        "I Grubu",
+        "Slovakya, San Marino, Azerbaycan",
+        "Belçika–Almanya eşleşmesinin mağlubu"
+      ],
+      "photo": [],
+      "narration": "Milli takımın önümüzdeki Avrupa Şampiyonası yoluna da bakalım. Türkiye eleme kurasında I grubuna yerleşti. Slovakya, San Marino ve Azerbaycan grup rakiplerimiz arasında. Diğer rakip ise Belçika ile Almanya arasındaki Uluslar Ligi çeyrek final eşleşmesinin kaybedeni olacak. Bu nedenle o eşleşmenin sonucu, grubun son şeklini belirleyecek. Milli takımımız açısından yeni bir eleme döneminin başlangıcı, futbol takviminde yıl boyunca izlenecek önemli başlıklardan biri.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.tff.org/default.aspx?ftxtID=52289&pageID=286"
+      ]
+    },
+    {
+      "name": "main10-04",
+      "shot": "c",
+      "lowerThird": "İZMİR | KARATE ŞAMPİYONASI",
+      "category": "TÜRKİYE • KARATE",
+      "subtitle": "2–5 Ocak 2027",
+      "rows": [
+        "Halkapınar Spor Salonu",
+        "Ümit, genç ve 21 yaş altı",
+        "Milli takım seçmeleri"
+      ],
+      "photo": [
+        "hall",
+        "karate"
+      ],
+      "narration": "Ege Bölgesine geçiyoruz. İzmir yarından itibaren genç karatecileri ağırlamaya hazırlanıyor. Türkiye Karate Federasyonu tarafından duyurulan Ümit, Genç ve Yirmi Bir Yaş Altı Türkiye Şampiyonası, iki ile beş Ocak arasında Halkapınar Spor Salonunda düzenlenecek. Organizasyon aynı zamanda milli takım seçmeleri niteliği taşıyor. Genç sporcuların farklı illerden bir araya geleceği bu dört günlük program, yeni sezonun ilk önemli karate buluşması. Karateyle ilgilenen aileler ve sporseverler için federasyonun müsabaka programı önemli bir rehber olacak.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://karate.gov.tr/faaliyet_detay.php?id=149",
+        "https://karate.gov.tr/uploads/faaliyet_belgeler/fb_1798618034_5592.pdf"
+      ]
+    },
+    {
+      "name": "main10-05",
+      "shot": "a",
+      "lowerThird": "KARATE | AVRUPA HEDEFİ",
+      "category": "TÜRKİYE • KARATE",
+      "subtitle": "Sezonun ilk seçmeleri",
+      "rows": [
+        "2 Ocak açılış 15.00",
+        "Kata ve kumite müsabakaları",
+        "Avrupa şampiyonası için seçmeler"
+      ],
+      "photo": [
+        "karate",
+        "hall"
+      ],
+      "narration": "Şampiyonanın açılış töreni cumartesi günü saat on beşte planlanıyor. Yarışmanın programında hem kata hem kumite disiplinleri yer alıyor. Kata, tekniklerin belirli bir düzen içinde sergilenmesini; kumite ise sporcuların kurallar çerçevesinde karşılaşmasını içeriyor. Milli takım seçmelerinin yeni sezonun hemen başında yapılması, gençlerin uluslararası organizasyonlara hazırlanabilmesi açısından önemli. Dört gün boyunca İzmirde mücadele edecek bütün sporculara başarılar diliyoruz.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://karate.gov.tr/faaliyet_detay.php?id=149",
+        "https://karate.gov.tr/uploads/faaliyet_belgeler/fb_1798618034_5592.pdf"
+      ]
+    },
+    {
+      "name": "main10-06",
+      "shot": "b",
+      "lowerThird": "SPOR KULÜPLERİ | YENİ İŞLEM",
+      "category": "TÜRKİYE • AMATÖR SPOR",
+      "subtitle": "1 Ocak itibarıyla",
+      "rows": [
+        "Sporcu sağlık raporları dijital",
+        "Spor Bilgi Sistemi",
+        "Fiziki rapor kabul edilmiyor"
+      ],
+      "photo": [],
+      "narration": "Amatör kulüpleri de yakından ilgilendiren bir uygulama değişikliği yılın ilk günü itibarıyla yürürlüğe girdi. Gençlik ve Spor il müdürlüklerinin duyurusuna göre sporcu lisans işlemlerinde sağlık raporları artık elektronik sistem üzerinden görüntüleniyor. Elden sunulan fiziki raporların kabul edilmemesi nedeniyle, sporcuların ve kulüp görevlilerinin başvurularını ilgili resmi sistem üzerinden takip etmesi gerekiyor. Kulüpler yeni lisans işlemlerine başlamadan önce kendi il müdürlüklerinin güncel yönlendirmelerini incelemeli. Sporun yaygınlaşması için kayıt süreçlerinin doğru yürütülmesi de saha içindeki hazırlık kadar önemli.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://karabuk.gsb.gov.tr/HaberDetaylari/1/46/306492/%F0%9F%93%A2sporcu-saglik-raporlarinda-yeni-donem.aspx",
+        "https://istanbul.gsb.gov.tr/Sayfalar/1195/347/Kul%C3%BCp"
+      ]
+    }
+  ],
+  "photos": {
+    "hasi": {
+      "file": "hasi.jpg",
+      "label": "Besnik Hasi • 2014",
+      "credit": "Ultraslansi",
+      "license": "CC BY-SA 4.0",
+      "note": "Tarihli arşiv, yalnızca boyutlandırıldı • https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Besnik_Hasi.JPG",
+      "sha256": "3766a77a2684ab4008613018ecc08112e8053d3c676a5ebdb65692d48b5e4293",
+      "originalAssetSha256": "3f26b7a3068350564581a6a7128f8ac0fab5f10b56cdf8200fc6476d931bd88d"
+    },
+    "karate": {
+      "file": "karate.jpg",
+      "label": "Gençlik Olimpiyatları, Enes Bulut • 2018",
+      "credit": "BugWarp",
+      "license": "CC BY-SA 4.0",
+      "note": "Tarihli arşiv, yalnızca boyutlandırıldı • https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:TUR_vs_IRI_boys%27_kumite_%2B68_kg_Karate_2018_YOG_16.jpg",
+      "sha256": "90b0dd93ddef4a1bbe931ebdc31d34fc4332cf2921eaacefd8005c21256b9562",
+      "originalAssetSha256": "c1d583e647fd6f3c0c2f7fa4625a95f8fe91964ad778b153caeb86a49e9345c5"
+    },
+    "hall": {
+      "file": "hall.jpg",
+      "label": "İzmir Halkapınar Spor Salonu • 2009",
+      "credit": "Mach",
+      "license": "CC BY-SA 3.0",
+      "note": "Tarihli arşiv, yalnızca boyutlandırıldı • https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%C4%B0zmir_Halkap%C4%B1nar_Sport_Hall_Bornova-Efes.JPG",
+      "sha256": "5883a1d73da7e8a3058c22fb85fbc653d8dcfd35604f735964bac97fc024c008",
+      "originalAssetSha256": "721e450ec23ad0784720a2df3e4e3573e9a20db2e924fb8148fd161a661304ae"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "duration": 184.9,
+  "frames": 5545,
+  "bytes": 10913961,
+  "sha256": "2ca2c08c0cb460b6d96f7e0271af5bf7473c82f97fd3d5164050775449645578",
+  "lufs": -16.9,
+  "truePeakDBTP": -7.7,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Besnik Hasi \u2022 2014",
+    "\u0130zmir Halkap\u0131nar Spor Salonu \u2022 2009",
+    "Gen\u00e7lik Olimpiyatlar\u0131, Enes Bulut \u2022 2018",
+    "Gen\u00e7lik Olimpiyatlar\u0131, Enes Bulut \u2022 2018",
+    "\u0130zmir Halkap\u0131nar Spor Salonu \u2022 2009"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}
