@@ -1,0 +1,83 @@
+{
+  "date": "2027-01-01",
+  "programme": "Öğle Haberleri",
+  "sources": [
+    {
+      "title": "NEW YORK | 2027'YE MERHABA",
+      "urls": [
+        "https://apnews.com/article/8c0870b9549ec039b8c807495641ce02",
+        "https://www.timessquarenyc.org/nye/nye-live",
+        "https://onetimessquare.com/new-years-eve-ball/press"
+      ]
+    },
+    {
+      "title": "AVUSTRALYA | SİDNEY'DE YENİ YIL",
+      "urls": [
+        "https://apnews.com/article/8c0870b9549ec039b8c807495641ce02"
+      ]
+    },
+    {
+      "title": "DÜNYADA 2027 KARŞILAMALARI",
+      "urls": [
+        "https://apnews.com/article/8c0870b9549ec039b8c807495641ce02"
+      ]
+    },
+    {
+      "title": "GAZZE | İNSANİ YARDIM GÜNDEMİ",
+      "urls": [
+        "https://www.aa.com.tr/tr/latest",
+        "https://www.trthaber.com/haber/gundem/turkiye-gazzenin-sesi-oluyor-binlerce-kisi-galata-koprusunde-968728.html"
+      ]
+    },
+    {
+      "title": "FRANSA | YENİ YIL MESAJI",
+      "urls": [
+        "https://www.elysee.fr/emmanuel-macron/agenda",
+        "https://www.elysee.fr/emmanuel-macron/2025/12/31/voeux-aux-francais-pour-2026"
+      ]
+    }
+  ],
+  "visuals": {
+    "ots1": {
+      "file": "ots-1.webp",
+      "label": "Times Square • Konfeti denemesi • 29 Aralık 2026",
+      "credit": "One Times Square",
+      "license": "Haber kullanımı izni",
+      "note": "Resmî basın kütüphanesi; kutlama öncesi hazırlık, gece yarısı anı değil.",
+      "source": "https://onetimessquare.com/new-years-eve-ball/press/photos",
+      "rights": "https://onetimessquare.com/new-years-eve-ball/press",
+      "sha256": "309ae5f116f5bb00f87afa2119ebb704f37cde7d3b72e512fad8f0f5357e06ac"
+    },
+    "ots2": {
+      "file": "ots-2.webp",
+      "label": "Times Square • Kristal yerleştirme • 27 Aralık 2026",
+      "credit": "One Times Square",
+      "license": "Haber kullanımı izni",
+      "note": "Resmî basın kütüphanesi; kutlama öncesi hazırlık, gece yarısı anı değil.",
+      "source": "https://onetimessquare.com/new-years-eve-ball/press/photos",
+      "rights": "https://onetimessquare.com/new-years-eve-ball/press",
+      "sha256": "20c86f6ce6321a0057ce6386f4ca6260bca802b8642b990637883349eb42e691"
+    },
+    "ots3": {
+      "file": "ots-3.webp",
+      "label": "Times Square • 2027 rakamlarının kurulumu • 17 Aralık 2026",
+      "credit": "One Times Square",
+      "license": "Haber kullanımı izni",
+      "note": "Resmî basın kütüphanesi; kutlama öncesi hazırlık, gece yarısı anı değil.",
+      "source": "https://onetimessquare.com/new-years-eve-ball/press/photos",
+      "rights": "https://onetimessquare.com/new-years-eve-ball/press",
+      "sha256": "72e7704a9f52e39d6d9be68d72f6762ea84e2691f731fb6df670f43243694bbf"
+    },
+    "sydney": {
+      "file": "sydney.jpg",
+      "label": "Sidney Limanı, 2008–2009 yılbaşı",
+      "credit": "Adam.J.W.C.",
+      "license": "CC BY 3.0",
+      "note": "Geçmiş yılın kutlama görüntüsü; 2027 gösterisi değildir. creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Sydney_new_years_2008-9.JPG",
+      "sha256": "e21e1a14c18b1f6904576f23ca11755ea4e4c59bf3f8617ea6ad39de74c1df93"
+    }
+  },
+  "voice": "Münevver Şimşek V7 / original synthetic narration",
+  "music": "none"
+}

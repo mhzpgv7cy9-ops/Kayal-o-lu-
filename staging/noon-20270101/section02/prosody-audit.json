@@ -1,0 +1,27 @@
+[
+  {
+    "name": "01-newyork",
+    "frames": 1192,
+    "seconds": 39.733333333333334
+  },
+  {
+    "name": "02-sydney",
+    "frames": 1157,
+    "seconds": 38.56666666666667
+  },
+  {
+    "name": "03-dunya",
+    "frames": 1077,
+    "seconds": 35.9
+  },
+  {
+    "name": "04-gazze",
+    "frames": 1169,
+    "seconds": 38.96666666666667
+  },
+  {
+    "name": "05-fransa",
+    "frames": 1088,
+    "seconds": 36.266666666666666
+  }
+]

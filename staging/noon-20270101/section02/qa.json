@@ -1,0 +1,20 @@
+{
+  "duration": 189.433333,
+  "frames": 5683,
+  "bytes": 9554525,
+  "sha256": "ea1e17fa8e57b19770a6831214d02060773d6ccb9baa76d8d81b5d6d908ee15c",
+  "lufs": -18.1,
+  "truePeakDBTP": -4.6,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Times Square \u2022 Konfeti denemesi \u2022 29 Aral\u0131k 2026",
+    "Times Square \u2022 Kristal yerle\u015ftirme \u2022 27 Aral\u0131k 2026",
+    "Times Square \u2022 2027 rakamlar\u0131n\u0131n kurulumu \u2022 17 Aral\u0131k 2026",
+    "Sidney Liman\u0131, 2008\u20132009 y\u0131lba\u015f\u0131"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}
