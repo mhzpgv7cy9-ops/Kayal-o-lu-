@@ -1,0 +1,71 @@
+{
+  "date": "2027-01-01",
+  "title": "Günaydın Özmacırlar – Salon sporları",
+  "photos": [
+    {
+      "title": "20240309 183317 Fenerbahce THY 3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:20240309_183317_Fenerbahce_THY_3.jpg",
+      "author": "HalitBaris",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sha256": "d925a2d9a2beff921b779b4a5e9ecd76e8ef9e89645f737dd77229f79fa77d69",
+      "changes": "Thumbnail resized to fit original broadcast card without changing the underlying scene; photo license retained."
+    },
+    {
+      "title": "Luka Dončić 7 Real Madrid Baloncesto Euroleague 20171012.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Luka_Don%C4%8Di%C4%87_7_Real_Madrid_Baloncesto_Euroleague_20171012.jpg",
+      "author": "Sakhalinio",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "34ab2249d5131644ed143565b35978b78cb73120547e3921dc62091c11b06548",
+      "changes": "Thumbnail resized to fit original broadcast card without changing the underlying scene; photo license retained."
+    },
+    {
+      "title": "Shai Gilgeous-Alexander 2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Shai_Gilgeous-Alexander_2.jpg",
+      "author": "Frenchieinportland",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "43dfdb4300a8a6ecff7afb8bf832d277add4c6628c025b3d1079990ac7310d0c",
+      "changes": "Thumbnail resized to fit original broadcast card without changing the underlying scene; photo license retained."
+    },
+    {
+      "title": "Fenerbahçe WV TWVL 20261004 (14).JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Fenerbah%C3%A7e_WV_TWVL_20261004_(14).JPG",
+      "author": "User:Zafer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "07875982e6796cb4981d64709c92a88cd22b48eae9b25ebe6f26ea321e3d8834",
+      "changes": "Thumbnail resized to fit original broadcast card without changing the underlying scene; photo license retained."
+    },
+    {
+      "title": "European Women's Championship Volleyball 2016 (26000252440).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:European_Women%27s_Championship_Volleyball_2016_(26000252440).jpg",
+      "author": "Sander van Ginkel",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sha256": "ef61aa1afd55e3cf2e1f989c3936cf140abe9e5cfbfc5dbef6071cb4c6b9fb36",
+      "changes": "Thumbnail resized to fit original broadcast card without changing the underlying scene; photo license retained."
+    },
+    {
+      "title": "Vakifbanksk2018cl.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vakifbanksk2018cl.jpg",
+      "author": "Vakifbankskvolleyball",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "3d789036b84fb87595299238a5dd36c0222c2a403070990b74960d8d5774377d",
+      "changes": "Thumbnail resized to fit original broadcast card without changing the underlying scene; photo license retained."
+    }
+  ],
+  "textSources": [
+    "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
+    "https://www.reuters.com/sports/basketball/luka-doncic-austin-reaves-help-lakers-hand-pelicans-10th-straight-loss--flm-2027-01-01/",
+    "https://www.euroleaguebasketball.com/en/games/euroleague",
+    "https://www.euroleaguebasketball.com/en/news/besiktas-bounces-back-to-stun-bayern-in-munich-euroleague-round-20-recap",
+    "https://www.euroleaguebasketball.com/en/news/efes-routs-barcelona-strazel-cordinier-return",
+    "https://www.tbf.org.tr/res/Dosya/Hakem%20G%C3%B6revlendirme%20B%C3%BClteni%202627-18.pdf",
+    "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53",
+    "https://tvf.org.tr/icerik/turk-voleybolunda-2026-yili-boyle-gecti"
+  ],
+  "script": "Original Turkish factual commentary, no quoted articles, AI fictional presenters Selin Kaya and Ozan Ege; licensed photos are dated archive, no current match footage or protected audio, no music. CC BY-SA images retain license; independent original video elements remain club-owned."
+}
