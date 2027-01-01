@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T06:20:55Z",
+  "updatedAt": "2027-01-01T06:35:02Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -3890,6 +3890,34 @@
       "license": "Club-owned",
       "notes": "1 Ocak 2027 tarihli kaynak temelli özgün Türkçe haber; Münevver Şimşek V7, izinli güncel basın ve tarihlenmiş gerçek konum fotoğrafları, 720p30 H264/AAC stereo, müziksiz. Uzaktan SHA256, boyut ve tam decode doğrulandı.",
       "publishedAt": "2027-01-01T06:20:55Z"
+    },
+    {
+      "id": "e4742f6616834400345afca2b5f6b5dfc3800d4c96c6689c27e3e4576acb1839",
+      "title": "Öğle Haberleri | Türkiye profesyonel liglerinin puan ve yeni hafta ajandası",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 389,
+      "bytes": 19622325,
+      "sha256": "e4742f6616834400345afca2b5f6b5dfc3800d4c96c6689c27e3e4576acb1839",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9e63b4e049bd95feec01255309b99baac81179c9/staging/noon-sports-20270101/section05/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9e63b4e049bd95feec01255309b99baac81179c9/staging/noon-sports-20270101/section05/rights.json",
+      "license": "Club-owned",
+      "notes": "1 Ocak 2027 özgün Türkçe haber, resmi tarihli veriler ve özgün grafikler. Münevver Şimşek V7; 720p30 H264/AAC stereo; müziksiz; tam uzak dosya SHA256, boyut, decode ve ses tepesi doğrulandı.",
+      "publishedAt": "2027-01-01T06:35:02Z"
+    },
+    {
+      "id": "d3e0e814f5337bec233e46dcbd37fd3535664fab7917641396359767b3192d2e",
+      "title": "Öğle Haberleri | Ekonomi ve eğitim: yürürlüğe giren ücret, bütçe ve takvim",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 448,
+      "bytes": 18921730,
+      "sha256": "d3e0e814f5337bec233e46dcbd37fd3535664fab7917641396359767b3192d2e",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/69ccf8587b37b4c6bd0217ded5c1a4d4753646d5/staging/noon-service-20270101/section07/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/69ccf8587b37b4c6bd0217ded5c1a4d4753646d5/staging/noon-service-20270101/section07/rights.json",
+      "license": "Club-owned",
+      "notes": "1 Ocak 2027 özgün Türkçe haber, resmi tarihli veriler ve özgün grafikler. Münevver Şimşek V7; 720p30 H264/AAC stereo; müziksiz; tam uzak dosya SHA256, boyut, decode ve ses tepesi doğrulandı.",
+      "publishedAt": "2027-01-01T06:35:02Z"
     }
   ],
   "retiredIds": [
