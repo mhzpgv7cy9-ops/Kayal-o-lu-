@@ -1,0 +1,37 @@
+[
+  {
+    "name": "night01-01",
+    "frames": 883,
+    "seconds": 29.433333333333334
+  },
+  {
+    "name": "night01-02",
+    "frames": 1184,
+    "seconds": 39.46666666666667
+  },
+  {
+    "name": "night01-03",
+    "frames": 1271,
+    "seconds": 42.36666666666667
+  },
+  {
+    "name": "night01-04",
+    "frames": 1244,
+    "seconds": 41.46666666666667
+  },
+  {
+    "name": "night01-05",
+    "frames": 1128,
+    "seconds": 37.6
+  },
+  {
+    "name": "night01-06",
+    "frames": 1303,
+    "seconds": 43.43333333333333
+  },
+  {
+    "name": "night01-07",
+    "frames": 1203,
+    "seconds": 40.1
+  }
+]
