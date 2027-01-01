@@ -1,30 +1,30 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T03:02:46Z",
+  "checkedAt": "2027-01-01T04:03:15Z",
   "headlines": [
     {
-      "source": "ESPN NBA canlı maç verisi",
+      "source": "ESPN NBA maç verisi",
       "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
-      "publishedAt": "2027-01-01T03:02:46Z",
+      "publishedAt": "2027-01-01T04:03:15Z",
       "category": "NBA • CANLI SKOR",
-      "title": "Miami Heat 87–88 Oklahoma City Thunder",
-      "body": "06:02 TSİ 4. çeyrek 10:35 kala: Oklahoma City 88, Miami 87."
+      "title": "New York Knicks 81–94 Phoenix Suns",
+      "body": "07:03 TSİ, 3. çeyrek tamamlandı. Phoenix 94, New York 81."
     },
     {
-      "source": "ESPN NBA canlı maç verisi",
+      "source": "ESPN NBA maç verisi",
       "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
-      "publishedAt": "2027-01-01T03:02:46Z",
-      "category": "NBA • CANLI SKOR",
-      "title": "Los Angeles Lakers 94–81 New Orleans Pelicans",
-      "body": "06:02 TSİ 4. çeyrek 9:09 kala: Lakers 94, Pelicans 81."
+      "publishedAt": "2027-01-01T04:03:15Z",
+      "category": "NBA • MAÇ SONU",
+      "title": "Oklahoma City Thunder 114–109 Miami Heat",
+      "body": "Oklahoma City, Miami karşısında 114–109 galip geldi."
     },
     {
-      "source": "ESPN NBA canlı maç verisi",
+      "source": "ESPN NBA maç verisi",
       "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
-      "publishedAt": "2027-01-01T03:02:46Z",
-      "category": "NBA • CANLI SKOR",
-      "title": "New York Knicks 41–53 Phoenix Suns",
-      "body": "06:02 TSİ 2. çeyrek 3:27 kala: Phoenix 53, New York 41."
+      "publishedAt": "2027-01-01T04:03:15Z",
+      "category": "NBA • MAÇ SONU",
+      "title": "Los Angeles Lakers 116–111 New Orleans Pelicans",
+      "body": "Lakers deplasmanda 116–111 kazandı. Luka Dončić 36 sayı, 11 asist, 8 ribaundla oynadı."
     },
     {
       "source": "NBA maç sonucu",
@@ -97,22 +97,6 @@
       "category": "SUUDİ • MAÇ SONU",
       "title": "Al Ittihad 2-2 Al Taawoun (MAÇ SONU)",
       "body": "Al Ittihad: En-Nesyri 29′, Sharahili 88′. Al Taawoun: Hamdallah 57′, Al Aqel 90+3′. Karşılaşma 2-2 beraberlikle tamamlandı."
-    },
-    {
-      "source": "Skispringen / Eurosport • kesin sonuç",
-      "url": "https://www.skispringen.com/event/vierschanzentournee-garmisch-partenkirchen-2026-2027-frauen/ergebnis/wettkampf-donnerstag/",
-      "publishedAt": "2026-12-31T18:19:00+03:00",
-      "category": "KAYAKLA ATLAMA",
-      "title": "Garmisch'te Anna Odine Ström birinci",
-      "body": "Kadınlar Dört Tepe Turnuvası 2. ayağını Ström 268,7 puanla kazandı. Nika Prevc 265,2 ile 2., Anna-Fay Scharfenberg 262,7 ile 3.; Nika Vodan 142 m atlayışla 13. oldu."
-    },
-    {
-      "source": "ESPN • kesin maç sonucu",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231",
-      "publishedAt": "2026-12-31T18:08:06+03:00",
-      "category": "SUUDİ • MAÇ SONU",
-      "title": "Al Ettifaq 2-1 Al Fayha (MAÇ SONU)",
-      "body": "Al Ettifaq, Jordan Larsson (3′) ve Moussa Dembélé'nin (56′) golleriyle kazandı. Al Fayha'nın golü Fashion Sakala'dan 90+1'de geldi."
     }
   ]
 }
