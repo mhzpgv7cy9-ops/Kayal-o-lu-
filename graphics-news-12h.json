@@ -1,22 +1,30 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T02:02:39Z",
+  "checkedAt": "2027-01-01T02:16:50Z",
   "headlines": [
     {
-      "source": "NBA canlı maç verisi",
-      "url": "https://www.nba.com/games?date=2026-12-31",
-      "publishedAt": "2027-01-01T02:02:39Z",
+      "source": "ESPN NBA canlı maç verisi",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
+      "publishedAt": "2027-01-01T02:16:50Z",
       "category": "NBA • CANLI SKOR",
-      "title": "Miami Heat 44–48 Oklahoma City Thunder",
-      "body": "05:02 TSİ anlık skor: Miami 44, Oklahoma City 48. Karşılaşma devam ediyor."
+      "title": "Miami Heat 54–56 Oklahoma City Thunder",
+      "body": "05:16 TSİ devre arası: Oklahoma City 56, Miami 54."
     },
     {
-      "source": "NBA canlı maç verisi",
-      "url": "https://www.nba.com/games?date=2026-12-31",
-      "publishedAt": "2027-01-01T02:02:39Z",
+      "source": "ESPN NBA canlı maç verisi",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
+      "publishedAt": "2027-01-01T02:16:50Z",
       "category": "NBA • CANLI SKOR",
-      "title": "Los Angeles Lakers 59–52 New Orleans Pelicans",
-      "body": "05:02 TSİ anlık skor: Lakers 59, Pelicans 52. Karşılaşma devam ediyor."
+      "title": "Los Angeles Lakers 69–59 New Orleans Pelicans",
+      "body": "05:16 TSİ devre arası: Lakers 69, Pelicans 59."
+    },
+    {
+      "source": "ESPN NBA canlı maç verisi",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
+      "publishedAt": "2027-01-01T02:16:50Z",
+      "category": "NBA • CANLI SKOR",
+      "title": "New York Knicks 5–6 Phoenix Suns",
+      "body": "05:16 TSİ 1. çeyrek: 8:47 kala Phoenix 6, New York 5."
     },
     {
       "source": "NBA maç sonucu",
