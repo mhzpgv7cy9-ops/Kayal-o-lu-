@@ -1,0 +1,52 @@
+[
+  {
+    "name": "01-opening",
+    "frames": 544,
+    "seconds": 18.133333333333333
+  },
+  {
+    "name": "02-galata",
+    "frames": 1174,
+    "seconds": 39.13333333333333
+  },
+  {
+    "name": "03-ulasim",
+    "frames": 1074,
+    "seconds": 35.8
+  },
+  {
+    "name": "04-istanbul",
+    "frames": 1207,
+    "seconds": 40.233333333333334
+  },
+  {
+    "name": "05-calisanlar",
+    "frames": 1077,
+    "seconds": 35.9
+  },
+  {
+    "name": "06-bebekler",
+    "frames": 1107,
+    "seconds": 36.9
+  },
+  {
+    "name": "07-erzurum-update",
+    "frames": 1079,
+    "seconds": 35.96666666666667
+  },
+  {
+    "name": "08-butce",
+    "frames": 1092,
+    "seconds": 36.4
+  },
+  {
+    "name": "09-sanayi",
+    "frames": 1145,
+    "seconds": 38.166666666666664
+  },
+  {
+    "name": "10-tatil",
+    "frames": 1043,
+    "seconds": 34.766666666666666
+  }
+]

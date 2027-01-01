@@ -1,0 +1,215 @@
+{
+  "headlines": [
+    {
+      "name": "01-opening",
+      "shot": "c",
+      "lowerThird": "1 OCAK 2027 | ÖĞLE HABERLERİ",
+      "category": "ÖĞLE HABERLERİ",
+      "subtitle": "12.00 BÜLTENİ",
+      "rows": [
+        "Yeni yılın ilk saatlerinden haberler",
+        "İstanbul ve Türkiye gündemi",
+        "Dünyada 2027 karşılamaları",
+        "Manisa'nın yeni yıl ajandası"
+      ],
+      "photo": [],
+      "narration": "İyi günler. Ben Münevver Şimşek. Kayalıoğluspor Televizyonu'nda, bir Ocak iki bin yirmi yedinin öğle haberleri başlıyor. Yeni yılın ilk sabahında Türkiye'den ve dünyadan önemli gelişmeleri, Manisa'nın gündemini ve spor ajandasını ekranlarınıza getiriyoruz. İlk haberimiz İstanbul'dan.",
+      "pauseAfterMs": 420,
+      "sources": []
+    },
+    {
+      "name": "02-galata",
+      "shot": "a",
+      "lowerThird": "İSTANBUL | FİLİSTİN'E DESTEK YÜRÜYÜŞÜ",
+      "category": "TÜRKİYE",
+      "subtitle": "1 Ocak • İstanbul",
+      "rows": [
+        "Galata Köprüsü'ne doğru yürüyüş",
+        "Sabah namazı sonrası kortejler",
+        "Gazze için dayanışma çağrısı"
+      ],
+      "photo": [
+        "galata"
+      ],
+      "narration": "İstanbul'da yeni yılın ilk sabahı Filistin halkıyla dayanışma için düzenlenen yürüyüşle başladı. Milli İrade Platformu ve Türkiye Gençlik Vakfı öncülüğünde organize edilen buluşma kapsamında katılımcılar, sabah namazının ardından Ayasofya, Sultanahmet, Fatih, Süleymaniye ve Yeni Cami çevresinden Galata Köprüsü'ne doğru ilerledi. Katılımcılar Türk ve Filistin bayrakları taşıdı. Buluşmanın amacı, Gazze'deki sivillerin yaşadığı insani krize dikkat çekmek ve uluslararası kamuoyuna dayanışma mesajı vermek. Yürüyüşün dördüncü kez düzenlendiği duyuruldu. Bu sabah İstanbul'un tarihi yarımadasındaki toplanma noktalarında yoğunluk yaşandı.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.trthaber.com/haber/gundem/turkiye-gazzenin-sesi-oluyor-binlerce-kisi-galata-koprusunde-968728.html",
+        "https://www.aa.com.tr/tr/live-blog/filistine-destek-icin-on-binlerce-kisinin-galata-koprusune-yuruyusu-basladi/7590"
+      ]
+    },
+    {
+      "name": "03-ulasim",
+      "shot": "b",
+      "lowerThird": "İSTANBUL | ULAŞIM DÜZENLEMESİ",
+      "category": "TÜRKİYE",
+      "subtitle": "1 Ocak • sabah planı",
+      "rows": [
+        "04.00–12.00 deniz ulaşımı kısıtlaması",
+        "Galata Köprüsü çevresi",
+        "Güncel sefer duyurularını kontrol edin"
+      ],
+      "photo": [
+        "galata"
+      ],
+      "narration": "Etkinlik nedeniyle İstanbul'da ulaşım planlaması da değişti. İstanbul Bölge Liman Başkanlığının önceden yayımladığı duyuruda, Galata Köprüsü çevresindeki deniz ulaşımının bugün sabah dört ile öğle on iki arasında kapatılması öngörüldü. Fatih ve Beyoğlu'nda da yürüyüşe bağlı trafik düzenlemeleri yapıldı. Bu kısıtlamalar özellikle Eminönü, Karaköy ve köprü bağlantıları üzerinden yolculuk edenleri ilgilendiriyor. Öğle saatlerinde bölgeye gidecek vatandaşların, yol ve deniz ulaşımının güncel durumunu ilgili belediye ve ulaşım işletmesinin duyurularından kontrol etmesi önem taşıyor.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.denizticaretodasi.org.tr/tr/Media/ViewerWithName/144924?fileName=0_0_galata_k_pr_s_n_n_deniz_ula_m_na_kapat_lmas_.pdf",
+        "https://www.haber7.com/guncel/haber/3689585-bugun-istanbulun-kalbinde-gazze-atacak"
+      ]
+    },
+    {
+      "name": "04-istanbul",
+      "shot": "c",
+      "lowerThird": "YENİ YIL | KAMU HİZMETLERİ",
+      "category": "TÜRKİYE",
+      "subtitle": "İstanbul • yılbaşı gecesi",
+      "rows": [
+        "112 ve acil durum merkezleri",
+        "Emniyet, sağlık, itfaiye görevde",
+        "Vali Davut Gül'den açıklama"
+      ],
+      "photo": [],
+      "narration": "Yılbaşı gecesinde İstanbul'daki hizmetlerin durumuna ilişkin Vali Davut Gül'den de açıklama geldi. Gül, acil çağrı merkezi ile güvenlik ve acil durum koordinasyon merkezindeki çalışanları ziyaret etti. Açıklama yaptığı saat itibarıyla kentte büyük bir aksaklık yaşanmadığını belirtti. İtfaiye, jandarma, polis, sahil güvenlik ve sağlık ekiplerinin yanı sıra sosyal hizmet kuruluşlarında görev yapan personelin de yıl değişirken işlerinin başında olduğunu hatırlattı. Vali, fiyat denetimleri ve kayıt dışı ulaşım faaliyetlerine karşı kontrollerin sürdüğünü ifade etti. Gece yapılan bu değerlendirme yılın ilk sabahına ilişkin resmi açıklamalardan biri oldu.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.aa.com.tr/tr/gundem/vali-gul-istanbulumuzda-cok-onemli-bir-problem-olmadan-bu-saate-kadar-geldik/4177575"
+      ]
+    },
+    {
+      "name": "05-calisanlar",
+      "shot": "a",
+      "lowerThird": "2027'YE MESAİ BAŞINDA GİRDİLER",
+      "category": "TÜRKİYE",
+      "subtitle": "Yeni yılın ilk günü",
+      "rows": [
+        "Sağlık ve güvenlik görevlileri",
+        "Ulaşım ve hizmet sektörü",
+        "Gece vardiyalarında çalışanlar"
+      ],
+      "photo": [],
+      "narration": "Meydanlarda yeni yıl kutlanırken birçok kişi için gece, normal bir mesai günüydü. İstanbul'da sağlık ve güvenlik çalışanlarının yanı sıra sokak satıcıları, ulaşım hizmeti verenler ve çeşitli iş yerlerinde çalışanlar yeni yılı görevlerinin başında karşıladı. Taksim'deki esnaf, geç saatlere kadar hizmet vermeye devam etti. Sağlık Bakanı Kemal Memişoğlu da yıl değişirken seksen binden fazla sağlık çalışanının insanlara hizmet sunduğunu açıkladı. Yeni yılın ilk gününde bu emeği hatırlamak önemli. Tatil günü çalışan bütün emekçilere güvenli ve kolay bir mesai diliyoruz.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.aa.com.tr/tr/gundem/yeni-yila-calisarak-girdiler/4177580",
+        "https://www.aa.com.tr/tr/gundem/yeni-yilin-ilk-bebekleri-dunyaya-geldi/4177556"
+      ]
+    },
+    {
+      "name": "06-bebekler",
+      "shot": "b",
+      "lowerThird": "2027 | YENİ YILIN İLK BEBEKLERİ",
+      "category": "TÜRKİYE",
+      "subtitle": "İstanbul ve Rize",
+      "rows": [
+        "İstanbul Sarıyer'de hastane ziyareti",
+        "Rize'de yeni doğan bebek ziyareti",
+        "Ailelere yeni yıl dilekleri"
+      ],
+      "photo": [],
+      "narration": "Yeni yılın ilk güzel haberleri hastanelerden geldi. Türkiye'nin farklı illerinde aileler, iki bin yirmi yedinin ilk dakikalarında bebeklerine kavuştu. Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, İstanbul'da Şişli Hamidiye Etfal Eğitim ve Araştırma Hastanesinin Sarıyer yerleşkesinde doğum yapan aileleri ziyaret ederek sağlık durumları hakkında bilgi aldı. Sağlık Bakanı Kemal Memişoğlu da Rize Devlet Hastanesinde yeni doğan bir bebeğin ailesiyle görüştü. Adana ve diğer illerde de yılın ilk doğumları gerçekleşti. Yeni doğan çocuklara sağlıklı bir ömür, ailelerine mutluluk diliyoruz.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.aa.com.tr/tr/gundem/yeni-yilin-ilk-bebekleri-dunyaya-geldi/4177556",
+        "https://www.turkiyegazetesi.com.tr/yasam/yeni-yilin-ilk-dakikalarinda-dunyaya-geldiler-iste-2027nin-ilk-bebekleri-1839735"
+      ]
+    },
+    {
+      "name": "07-erzurum-update",
+      "shot": "c",
+      "lowerThird": "ERZURUM | YARALILARIN TEDAVİSİ",
+      "category": "TÜRKİYE • TAZİYE",
+      "subtitle": "31 Aralık kazası • 1 Ocak açıklaması",
+      "rows": [
+        "23 kişi hayatını kaybetti",
+        "26 yaralının tedavisi sürüyor",
+        "Sağlık Bakanı: 2 kişinin durumu kritik"
+      ],
+      "photo": [],
+      "narration": "Erzurum'un Tortum ilçesinde dün yaşanan ağır trafik kazasının ardından yaralıların tedavisi sürüyor. Yılbaşı günü Gürcistan'a gitmekte olan bir tur otobüsünün şarampole yuvarlanması sonucu yirmi üç vatandaşımız yaşamını yitirmişti. Sağlık Bakanı Kemal Memişoğlu, yeni yılın ilk saatlerinde Rize'de yaptığı açıklamada yirmi altı yaralının tedavi altında olduğunu ve iki kişinin durumunun kritik olduğunu bildirdi. Kazanın nedenine ilişkin adli inceleme başlatılmıştı. Ailelerin acısını paylaşıyor, hayatını kaybedenlere rahmet, tedavi gören vatandaşlarımıza acil şifalar diliyoruz.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.aa.com.tr/tr/gundem/yeni-yilin-ilk-bebekleri-dunyaya-geldi/4177556",
+        "https://mobile.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-26-kisi-yaralandi/4176367"
+      ]
+    },
+    {
+      "name": "08-butce",
+      "shot": "a",
+      "lowerThird": "2027 | MERKEZİ YÖNETİM BÜTÇESİ",
+      "category": "EKONOMİ",
+      "subtitle": "1 Ocak • yeni mali yıl",
+      "rows": [
+        "7600 sayılı kanun",
+        "31 Aralık 2026 mükerrer Resmî Gazete",
+        "Yeni bütçe yılı yürürlükte"
+      ],
+      "photo": [],
+      "narration": "Ekonomi gündemine geçiyoruz. İki bin yirmi yedi yılı merkezi yönetim bütçesi bugün yürürlüğe giriyor. Yedi bin altı yüz sayılı bütçe kanunu, dün Resmî Gazete'nin mükerrer sayısında yayımlandı. Bu kanun, merkezi yönetimin yeni mali yıldaki gelir ve harcama yetkilerinin temel çerçevesini oluşturuyor. Kamu kurumlarının bütçe uygulaması, ilgili ödenekler ve yıl boyunca yürürlüğe giren düzenlemelerle şekillenecek. Yeni yıla girerken yayımlanan resmî kararlarla uygulama takvimleri de gündemde. Bütçe, kesinleşen harcama sonuçlarını değil, mali yılın plan ve yetkilerini gösterir.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://resmigazete.gov.tr/fihrist?mukerrer=1&tarih=2026-12-31",
+        "https://www.aa.com.tr/tr/ekonomi/coinbasede-yazilim-hatasi-nedeniyle-sirketin-nakit-varliklarinin-bir-bolumu-ele-gecirildi/mailto%3Aombudsman%40aa.com.tr"
+      ]
+    },
+    {
+      "name": "09-sanayi",
+      "shot": "b",
+      "lowerThird": "SANAYİ | ÜRETİM BÖLGELERİ",
+      "category": "EKONOMİ",
+      "subtitle": "2026 yıl sonu verileri",
+      "rows": [
+        "9 yeni organize sanayi bölgesi",
+        "Toplam 422 organize sanayi bölgesi",
+        "2027'de yeni mali dönem"
+      ],
+      "photo": [
+        "manisa"
+      ],
+      "narration": "Üretim altyapısıyla ilgili yıl sonu verilerinde de organize sanayi bölgeleri öne çıkıyor. İki bin yirmi altıda dokuz yeni organize sanayi bölgesi kurulmasıyla Türkiye genelindeki toplam sayı dört yüz yirmi ikiye yükseldi. Sanayi bölgeleri işletmelerin ortak altyapıya, ulaşım bağlantılarına ve belli bir plan çerçevesinde üretim alanlarına erişmesini sağlıyor. Manisa gibi sanayinin güçlü olduğu kentlerde bu altyapı, yeni yatırım ve istihdam kapasitesi açısından önemli bir konu. Açıklanan bölge sayısı iki bin yirmi altının son durumunu gösteriyor; yeni yıldaki gerçekleşmeler ilerleyen dönemlerde açıklanacak.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.aa.com.tr/tr/ekonomi/coinbasede-yazilim-hatasi-nedeniyle-sirketin-nakit-varliklarinin-bir-bolumu-ele-gecirildi/mailto%3Aombudsman%40aa.com.tr"
+      ]
+    },
+    {
+      "name": "10-tatil",
+      "shot": "c",
+      "lowerThird": "1 OCAK | RESMÎ TATİL",
+      "category": "TÜRKİYE",
+      "subtitle": "Cuma • kamu ve hizmetler",
+      "rows": [
+        "Yeni yılın ilk günü resmî tatil",
+        "Acil hizmetler devam ediyor",
+        "Yerel kurumların çalışma duyuruları"
+      ],
+      "photo": [],
+      "narration": "Bugün cuma. Bir Ocak, yılbaşı nedeniyle resmî tatil. Birçok kamu kurumu ve bankanın normal çalışma düzeninde tatil uygulanırken acil sağlık, güvenlik ve diğer zorunlu hizmetler görevlerini sürdürüyor. Hafta sonu öncesindeki bu tatil gününde kütüphane, spor tesisi ve belediye hizmetleri gibi alanlarda her kurumun kendi çalışma duyuruları önem kazanıyor. Manisa'nın Şehzadeler Belediyesi, belediye kütüphanesinin bugün hizmet vermeyeceğini daha önce ilan etmişti. Yeni haftaya ilişkin yerel etkinlik ve spor takvimleri ise birazdan Manisa haberlerimizde.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.sehzadeler.bel.tr/tr/Haberler/Index"
+      ]
+    }
+  ],
+  "photos": {
+    "galata": {
+      "file": "galata.jpg",
+      "label": "Galata Köprüsü, İstanbul • Ağustos 2012",
+      "credit": "Stefan64",
+      "license": "CC BY-SA 3.0",
+      "note": "Konum fotoğrafı; bugünkü yürüyüş değildir. creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:GalataBridgeIstanbul.jpg",
+      "sha256": "f7aae22152f79a335f37ec2f02b24ce0a302fe24fd37d8f6d7275c0ff490b3fc"
+    },
+    "manisa": {
+      "file": "manisa.jpg",
+      "label": "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024",
+      "credit": "BSRF",
+      "license": "CC BY-SA 4.0",
+      "note": "Kent görüntüsü. creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuva-yi_Milliye_Monument_01.jpg",
+      "sha256": "0550a8e9b77bb255105d5cb3aa66f4df328396dc1f9ced9456798b9c4535f602"
+    }
+  }
+}

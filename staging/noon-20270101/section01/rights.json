@@ -1,0 +1,92 @@
+{
+  "date": "2027-01-01",
+  "programme": "Öğle Haberleri",
+  "sources": [
+    {
+      "title": "1 OCAK 2027 | ÖĞLE HABERLERİ",
+      "urls": []
+    },
+    {
+      "title": "İSTANBUL | FİLİSTİN'E DESTEK YÜRÜYÜŞÜ",
+      "urls": [
+        "https://www.trthaber.com/haber/gundem/turkiye-gazzenin-sesi-oluyor-binlerce-kisi-galata-koprusunde-968728.html",
+        "https://www.aa.com.tr/tr/live-blog/filistine-destek-icin-on-binlerce-kisinin-galata-koprusune-yuruyusu-basladi/7590"
+      ]
+    },
+    {
+      "title": "İSTANBUL | ULAŞIM DÜZENLEMESİ",
+      "urls": [
+        "https://www.denizticaretodasi.org.tr/tr/Media/ViewerWithName/144924?fileName=0_0_galata_k_pr_s_n_n_deniz_ula_m_na_kapat_lmas_.pdf",
+        "https://www.haber7.com/guncel/haber/3689585-bugun-istanbulun-kalbinde-gazze-atacak"
+      ]
+    },
+    {
+      "title": "YENİ YIL | KAMU HİZMETLERİ",
+      "urls": [
+        "https://www.aa.com.tr/tr/gundem/vali-gul-istanbulumuzda-cok-onemli-bir-problem-olmadan-bu-saate-kadar-geldik/4177575"
+      ]
+    },
+    {
+      "title": "2027'YE MESAİ BAŞINDA GİRDİLER",
+      "urls": [
+        "https://www.aa.com.tr/tr/gundem/yeni-yila-calisarak-girdiler/4177580",
+        "https://www.aa.com.tr/tr/gundem/yeni-yilin-ilk-bebekleri-dunyaya-geldi/4177556"
+      ]
+    },
+    {
+      "title": "2027 | YENİ YILIN İLK BEBEKLERİ",
+      "urls": [
+        "https://www.aa.com.tr/tr/gundem/yeni-yilin-ilk-bebekleri-dunyaya-geldi/4177556",
+        "https://www.turkiyegazetesi.com.tr/yasam/yeni-yilin-ilk-dakikalarinda-dunyaya-geldiler-iste-2027nin-ilk-bebekleri-1839735"
+      ]
+    },
+    {
+      "title": "ERZURUM | YARALILARIN TEDAVİSİ",
+      "urls": [
+        "https://www.aa.com.tr/tr/gundem/yeni-yilin-ilk-bebekleri-dunyaya-geldi/4177556",
+        "https://mobile.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-26-kisi-yaralandi/4176367"
+      ]
+    },
+    {
+      "title": "2027 | MERKEZİ YÖNETİM BÜTÇESİ",
+      "urls": [
+        "https://resmigazete.gov.tr/fihrist?mukerrer=1&tarih=2026-12-31",
+        "https://www.aa.com.tr/tr/ekonomi/coinbasede-yazilim-hatasi-nedeniyle-sirketin-nakit-varliklarinin-bir-bolumu-ele-gecirildi/mailto%3Aombudsman%40aa.com.tr"
+      ]
+    },
+    {
+      "title": "SANAYİ | ÜRETİM BÖLGELERİ",
+      "urls": [
+        "https://www.aa.com.tr/tr/ekonomi/coinbasede-yazilim-hatasi-nedeniyle-sirketin-nakit-varliklarinin-bir-bolumu-ele-gecirildi/mailto%3Aombudsman%40aa.com.tr"
+      ]
+    },
+    {
+      "title": "1 OCAK | RESMÎ TATİL",
+      "urls": [
+        "https://www.sehzadeler.bel.tr/tr/Haberler/Index"
+      ]
+    }
+  ],
+  "visuals": {
+    "galata": {
+      "file": "galata.jpg",
+      "label": "Galata Köprüsü, İstanbul • Ağustos 2012",
+      "credit": "Stefan64",
+      "license": "CC BY-SA 3.0",
+      "note": "Konum fotoğrafı; bugünkü yürüyüş değildir. creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:GalataBridgeIstanbul.jpg",
+      "sha256": "f7aae22152f79a335f37ec2f02b24ce0a302fe24fd37d8f6d7275c0ff490b3fc"
+    },
+    "manisa": {
+      "file": "manisa.jpg",
+      "label": "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024",
+      "credit": "BSRF",
+      "license": "CC BY-SA 4.0",
+      "note": "Kent görüntüsü. creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuva-yi_Milliye_Monument_01.jpg",
+      "sha256": "0550a8e9b77bb255105d5cb3aa66f4df328396dc1f9ced9456798b9c4535f602"
+    }
+  },
+  "voice": "Münevver Şimşek V7 / original synthetic narration",
+  "music": "none"
+}

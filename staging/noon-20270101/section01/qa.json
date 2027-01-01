@@ -1,0 +1,19 @@
+{
+  "duration": 351.4,
+  "frames": 10542,
+  "bytes": 16198248,
+  "sha256": "77470e200f8a5baf669fe2c711ee9e97df639987bdb4ed28b12a6e0dd2b4eba7",
+  "lufs": -16.0,
+  "truePeakDBTP": -2.7,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Galata K\u00f6pr\u00fcs\u00fc, \u0130stanbul \u2022 A\u011fustos 2012",
+    "Galata K\u00f6pr\u00fcs\u00fc, \u0130stanbul \u2022 A\u011fustos 2012",
+    "Manisa Kuvay\u0131 Milliye ve Cumhuriyet An\u0131t\u0131 \u2022 29.04.2024"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}
