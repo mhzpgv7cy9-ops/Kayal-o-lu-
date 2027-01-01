@@ -1,0 +1,297 @@
+{
+  "headlines": [
+    {
+      "name": "europe-night-01",
+      "shot": "c",
+      "lowerThird": "İNGİLTERE | YENİ YILIN İLK MAÇI",
+      "category": "SPOR • AVRUPA FUTBOLU",
+      "subtitle": "1 Ocak • 23.00",
+      "rows": [
+        "Leeds United–Everton",
+        "Elland Road",
+        "Türkiye saati 23.00"
+      ],
+      "narration": "Avrupa futbolunda yılın ilk hafta sonu yoğun geçecek. İngiltere Premier Lig'de yeni yılın ilk gününde Leeds United, Everton'ı ağırlıyor. Türkiye saatiyle yirmi üçte başlayacak karşılaşmanın adresi Elland Road. Leeds, evindeki taraftar desteğiyle yeni yıla iyi bir başlangıç yapmak isteyecek. Everton için de yılın ilk maçı deplasmanda önemli bir sınav. Ekranımızda Leeds'in tarihî stadından bir arşiv görüntüsü var. İngiltere'de tatil dönemindeki maç trafiği sebebiyle takımlar kısa aralıklarla yeniden sahaya çıkıyor. Bu nedenle hafta sonu maçları kadar takip eden hafta içi karşılaşmaları da lig yarışında önem taşıyor.",
+      "photo": [
+        "leeds"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-the-202627-season/"
+      ]
+    },
+    {
+      "name": "europe-night-02",
+      "shot": "b",
+      "lowerThird": "İNGİLTERE | CUMARTESİ PROGRAMI",
+      "category": "SPOR • AVRUPA FUTBOLU",
+      "subtitle": "2 Ocak • Premier Lig",
+      "rows": [
+        "15.30 Brighton–Manchester United",
+        "18.00 Arsenal–Ipswich",
+        "18.00 Liverpool–Coventry",
+        "20.30 Bournemouth–Aston Villa"
+      ],
+      "narration": "Yarın öğleden sonra Brighton, Manchester United ile karşılaşacak. Türkiye saatiyle on beş otuzda başlayacak maçın ardından saat on sekizde Arsenal ile Ipswich, Liverpool ile Coventry, Brentford ile Crystal Palace, Nottingham Forest ile Fulham ve Sunderland ile Hull City mücadele edecek. Günün son maçı Bournemouth ile Aston Villa arasında saat yirmi otuzda. Arsenal, geçen hafta sonunda en yakın takipçisinin altı puan önünde zirvede yer aldı. Londra ekibi, yeni yılın ilk maçında bu avantajını korumak istiyor. Bir hafta içinde birden fazla maç oynanması teknik ekiplerin kadro planlamasını daha da önemli hale getiriyor.",
+      "photo": [
+        "emirates"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-the-202627-season/",
+        "https://www.premierleague.com/en/matchweek/2026_18/blog"
+      ]
+    },
+    {
+      "name": "europe-night-03",
+      "shot": "a",
+      "lowerThird": "İNGİLTERE | PAZARIN MAÇLARI",
+      "category": "SPOR • AVRUPA FUTBOLU",
+      "subtitle": "3 Ocak • Premier Lig",
+      "rows": [
+        "17.00 Chelsea–Newcastle",
+        "19.30 Manchester City–Tottenham",
+        "5–7 Ocak: yeni lig haftası"
+      ],
+      "narration": "Pazar günü saat on yedide Chelsea, Newcastle United ile karşı karşıya gelecek. Saat on dokuz otuzda Manchester City ile Tottenham Hotspur arasında oynanacak maç da hafta sonunun dikkat çeken karşılaşmalarından. İngiltere'de lig, bu maçlardan sonra uzun bir ara vermeyecek. Ocak ayının beşi ile yedisi arasında yeni hafta karşılaşmaları oynanacak. Teknik ekipler için yalnızca bir maçın ilk on birini belirlemek değil, arka arkaya gelecek maçlarda oyuncuların dinlenme sürelerini ayarlamak da oldukça önemli. Haftanın tüm sonuçları, oynanacak maçların ardından puan tablosunu yeniden şekillendirecek.",
+      "photo": [
+        "emirates"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-the-202627-season/"
+      ]
+    },
+    {
+      "name": "europe-night-04",
+      "shot": "c",
+      "lowerThird": "İSPANYA | KATALONYA DERBİSİ",
+      "category": "SPOR • AVRUPA FUTBOLU",
+      "subtitle": "2 Ocak • 23.00",
+      "rows": [
+        "Espanyol–Barcelona",
+        "Barcelona: 18 maç, 51 puan",
+        "Real Madrid: 18 maç, 43 puan"
+      ],
+      "narration": "İspanya'da cumartesi akşamının en dikkat çeken maçlarından biri Katalonya derbisi. Espanyol, Barcelona'yı Türkiye saatiyle yirmi üçte ağırlayacak. Barcelona ligde on sekiz karşılaşma sonunda elli bir puanla zirvede yer alıyor. Real Madrid kırk üç, Atletico Madrid otuz sekiz puanda. İspanya liginde bugün itibarıyla bütün takımlar aynı sayıda karşılaşma oynamış değil. Barcelona'nın sekiz puanlık avantajı bulunuyor. Ancak yerel derbilerde puan tablosundaki konum tek başına maçın nasıl geçeceğini belirleyemez. Espanyol'un kendi sahasındaki mücadelesi, cumartesinin gece maçına ayrı bir heyecan katacak.",
+      "photo": [
+        "espanyol"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.laliga.com/laliga-easports/resultados",
+        "https://www.laliga.com/laliga-easports/clasificacion"
+      ]
+    },
+    {
+      "name": "europe-night-05",
+      "shot": "b",
+      "lowerThird": "İSPANYA | HAFTA SONU FİKSTÜRÜ",
+      "category": "SPOR • AVRUPA FUTBOLU",
+      "subtitle": "2–4 Ocak • La Liga",
+      "rows": [
+        "2 Ocak 16.00 Rayo–Atletico",
+        "2 Ocak 18.15 Levante–Valencia",
+        "3 Ocak 18.15 Real Madrid–Getafe",
+        "4 Ocak 23.00 Betis–Alaves"
+      ],
+      "narration": "İspanya'da yarın Katalonya derbisinden önce saat on altıda Rayo Vallecano ile Atletico Madrid oynayacak. Saat on sekiz on beşte Levante ile Valencia, saat yirmi otuzda Real Sociedad ile Osasuna karşı karşıya gelecek. Pazar günü Villarreal ile Sevilla'nın maçı on altıda. Real Madrid ile Getafe karşılaşması on sekiz on beşte başlayacak. Saat yirmi otuzda Malaga ile Elche ve Racing Santander ile Athletic Bilbao mücadele edecek. Celta Vigo ile Deportivo karşılaşmasının başlama saati yirmi üç. Haftanın kapanışında pazartesi akşamı saat yirmi üçte Real Betis ile Alaves oynayacak. Bu yoğun programı Türkiye saatine göre aktardık.",
+      "photo": [
+        "espanyol"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.laliga.com/laliga-easports/resultados"
+      ]
+    },
+    {
+      "name": "europe-night-06",
+      "shot": "a",
+      "lowerThird": "İTALYA | 17. HAFTA",
+      "category": "SPOR • AVRUPA FUTBOLU",
+      "subtitle": "2 Ocak • Serie A",
+      "rows": [
+        "14.30 Cagliari–Genoa",
+        "17.00 Fiorentina–Lazio",
+        "20.00 Roma–Frosinone",
+        "22.45 Monza–Milan"
+      ],
+      "narration": "İtalya Serie A'da on yedinci haftanın cumartesi programı beş karşılaşmadan oluşuyor. Saat on dört otuzda Cagliari ile Genoa karşılaşacak. Saat on yedide Fiorentina ile Lazio, Torino ile Venezia mücadele edecek. Roma, saat yirmide Frosinone'yi ağırlayacak. Cumartesinin son mücadelesinde Monza ile Milan karşı karşıya gelecek. Bu maçın Türkiye saati yirmi iki kırk beş. İtalya'da yeni yılın ilk hafta sonunun ardından hafta içi programı da açıklanmış durumda. Takımların kısa sürede yeniden maç oynaması sebebiyle sakatlık ve yorgunluk nedeniyle yapılacak kadro değişiklikleri takip edilecek.",
+      "photo": [
+        "bologna"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.legaseriea.it/serie-a/news/le-designazioni-della-17a-giornata",
+        "https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata"
+      ]
+    },
+    {
+      "name": "europe-night-07",
+      "shot": "c",
+      "lowerThird": "İTALYA | PAZAR AKŞAMI BOLOGNA",
+      "category": "SPOR • AVRUPA FUTBOLU",
+      "subtitle": "3 Ocak • Serie A",
+      "rows": [
+        "14.30 Inter–Sassuolo",
+        "17.00 Como–Lecce / Udinese–Atalanta",
+        "20.00 Parma–Napoli",
+        "22.45 Bologna–Juventus"
+      ],
+      "narration": "Pazar günü İtalya'da Inter ile Sassuolo karşılaşması saat on dört otuzda başlayacak. Como ile Lecce ve Udinese ile Atalanta saat on yedide sahaya çıkacak. Parma ile Napoli'nin maçı saat yirmide. Hafta, Türkiye saatiyle yirmi iki kırk beşte Bologna ile Juventus arasındaki karşılaşmayla tamamlanacak. Bologna şehrindeki Renato Dall'Ara Stadı, ekranımızdaki arşiv görüntüsünde yer alıyor. Sonraki hafta içi programında beş ocakta Milan ile Fiorentina, altı ocakta Juventus ile Torino ve aynı akşam Lazio ile Inter karşılaşmaları bulunuyor. İtalya'da sezonun ilk bölümünün sonuna yaklaşılırken bu maçların lig sıralamasına etkisi yakından izlenecek.",
+      "photo": [
+        "bologna"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.legaseriea.it/serie-a/news/le-designazioni-della-17a-giornata",
+        "https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata"
+      ]
+    },
+    {
+      "name": "europe-night-08",
+      "shot": "b",
+      "lowerThird": "ALMANYA | KIŞ ARASINDA ZİRVE YARIŞI",
+      "category": "SPOR • AVRUPA FUTBOLU",
+      "subtitle": "Bundesliga • 14 maç sonrası",
+      "rows": [
+        "Leverkusen: 31 puan",
+        "Freiburg / Dortmund: 30 puan",
+        "Bayern Münih: 29 puan",
+        "Leipzig: 25 puan"
+      ],
+      "narration": "Almanya Bundesliga'da takımlar kış arasını sürdürüyor. On dört karşılaşmanın ardından Bayer Leverkusen otuz bir puanla ilk sırada. Freiburg ve Borussia Dortmund otuzar puanla takipte. Bayern Münih yirmi dokuz, Leipzig yirmi beş puana sahip. İlk dört takımın arasında sadece iki puan var. Bu denge, kış arasından sonra oynanacak maçların önemini artırıyor. Takımların ocak ayı programında ilk sıraları doğrudan ilgilendirecek birden çok karşılaşma bulunuyor. Bundesliga'nın tatil sonrası fikstüründe on günlük sürede yirmi yedi karşılaşma oynanması planlanıyor. Bu kadar kısa bir süre içinde tablonun nasıl değişeceğini sahadaki sonuçlar gösterecek.",
+      "photo": [
+        "dortmund",
+        "allianz"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.bundesliga.com/en/bundesliga/news/return-winter-break-2027-title-race-bayern-munich-leverkusen-dortmund-freiburg-40570",
+        "https://www.bundesliga.com/en/bundesliga/clubs/bayer-04-leverkusen"
+      ]
+    },
+    {
+      "name": "europe-night-09",
+      "shot": "a",
+      "lowerThird": "ALMANYA | LİG 8 OCAK’TA DÖNÜYOR",
+      "category": "SPOR • AVRUPA FUTBOLU",
+      "subtitle": "15. hafta • Bundesliga",
+      "rows": [
+        "8 Ocak 22.30 Dortmund–Mainz",
+        "9 Ocak 20.30 Mönchengladbach–Bayern",
+        "10 Ocak 19.30 Hamburg–Leverkusen",
+        "13 Ocak Bayern–Leverkusen"
+      ],
+      "narration": "Almanya'da lig sekiz ocak cuma günü Borussia Dortmund ile Mainz arasındaki maçla yeniden başlayacak. Başlama saati Türkiye saatiyle yirmi iki otuz. Dokuz ocakta Bayern Münih, Borussia Mönchengladbach deplasmanında saat yirmi otuzda sahaya çıkacak. On ocak pazar günü Hamburg, Bayer Leverkusen'i saat on dokuz otuzda ağırlayacak. Bu üç maçın ardından, on üç ocakta Bayern Münih ile Leverkusen karşılaşacak. On altı ocakta ise Dortmund ile Freiburg sahada kozlarını paylaşacak. Dört zirve adayından ikisinin birbirine rakip olduğu bu karşılaşmalar, yılın ilk bölümündeki futbol takviminin en önemli randevuları arasında.",
+      "photo": [
+        "allianz",
+        "dortmund"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.bundesliga.com/en/bundesliga/news/return-winter-break-2027-title-race-bayern-munich-leverkusen-dortmund-freiburg-40570",
+        "https://www.bundesliga.com/en/bundesliga/clubs/bayer-04-leverkusen"
+      ]
+    },
+    {
+      "name": "europe-night-10",
+      "shot": "c",
+      "lowerThird": "FRANSA | YENİ YILIN DERBİLERİ",
+      "category": "SPOR • AVRUPA FUTBOLU",
+      "subtitle": "2–3 Ocak • Ligue 1",
+      "rows": [
+        "2 Ocak 19.00 Brest–Marsilya",
+        "2 Ocak 23.00 Monaco–Nice",
+        "3 Ocak 19.15 Lille–Strasbourg",
+        "3 Ocak 22.45 Lens–PSG"
+      ],
+      "narration": "Fransa Ligue 1'de iki ocak cumartesi günü Brest ile Marsilya saat on dokuzda karşı karşıya gelecek. Aynı akşam saat yirmi üçte Monaco ile Nice, Troyes ile Rennes, Toulouse ile Angers, Lorient ile Auxerre ve Paris Futbol Kulübü ile Le Havre mücadele edecek. Pazar günü saat on yedide Le Mans ile Lyon, saat on dokuz on beşte Lille ile Strasbourg oynayacak. Haftanın kapanış maçı Lens ile Paris Saint Germain arasında saat yirmi iki kırk beşte. Lens şehrindeki Bollaert Delelis Stadı, ekranımızda yer alan tarihî arşiv görüntüsüyle Fransız futbolunun güçlü tribün kültürünün bir örneği. Ocak ayının ilerleyen haftalarında Marsilya ile Lille ve Monaco ile Paris Saint Germain maçları da futbolseverleri bekliyor.",
+      "photo": [
+        "lens"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://ligue1.com/en/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18",
+        "https://ligue1.com/en/articles/l1_article_5732-mpp-les-infos-de-la-journee-l1"
+      ]
+    }
+  ],
+  "photos": {
+    "allianz": {
+      "file": "allianz.jpg",
+      "label": "Münih, Allianz Arena • 25.11.2023",
+      "credit": "SonoGrazy",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Allianz_Arena_(25-11-2023)_02.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Allianz_Arena_%2825-11-2023%29_02.jpg/960px-Allianz_Arena_%2825-11-2023%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "c6a38b7d5319d5bab2194f36d74cfb955bbb32282983e11cab7636752e171c69",
+      "originalAssetSha256": "6cc50d0c240b0107e2d49f830a793729beced9318e812c5def4da4cbd9ac4486"
+    },
+    "bologna": {
+      "file": "bologna.jpg",
+      "label": "Bologna, Renato Dall’Ara • 01.02.2020",
+      "credit": "Beric Dondarrion",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Stadio_Dall%27Ara_01-02-2020.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Stadio_Dall%27Ara_01-02-2020.jpg/960px-Stadio_Dall%27Ara_01-02-2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "cdde0e9cb221951fa150df58ca055b48e9479f14f1d39efb594cc9e6eee3d5c7",
+      "originalAssetSha256": "7083475f56a7c47d7cc5e034e8bfec9d66432d9aa791bcc5e2aed2c7a58f9ab8"
+    },
+    "espanyol": {
+      "file": "photo14.jpg",
+      "label": "Espanyol stadyumu • 2009",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:EstadioRCDE_Pano.jpg",
+      "credit": "Elemaki",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by/3.0",
+      "sha256": "234a3e3052697efce70fed6830a29bf81e7ab157be55a2235a9a764c065d8979",
+      "originalAssetSha256": "995d8bd6f597ccb326a527a434467f890461af97cbf321abc198d14cea1a10d6"
+    },
+    "leeds": {
+      "file": "photo13.jpg",
+      "label": "Elland Road, Leeds • 11.08.2023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Elland_Road_(11th_August_2023)_014.jpg",
+      "credit": "Mtaylor848",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "d7ac8f305cea1a2f3d5ac8444c86aaa998ed19b9fa291d3cc090f7f92785d425",
+      "originalAssetSha256": "44ca82105790f8d4fee33b936b51bf81c98b8b73644fcf003e6512249ac2d5d6"
+    },
+    "dortmund": {
+      "file": "dortmund.jpg",
+      "label": "Dortmund, Signal Iduna Park • arşiv",
+      "credit": "IFP2016",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:IMAG0206BorussiaDortmundStadium.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/IMAG0206BorussiaDortmundStadium.jpg/960px-IMAG0206BorussiaDortmundStadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "1e16a02327788ca83371e6ecc2455dfa522f50feba32264604b2bad3dcd802da",
+      "originalAssetSha256": "dfe9dffc5b46407b3009e5999a711cd7341e1383a3891e7a75b6885d2ac160bf"
+    },
+    "lens": {
+      "file": "lens.jpg",
+      "label": "Lens, Bollaert-Delelis • arşiv",
+      "credit": "Liondartois",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Stade_Bollaert_Delelis.JPG",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Stade_Bollaert_Delelis.JPG/960px-Stade_Bollaert_Delelis.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "a3cd65d709b3ef4d079916eb86c4ff31974e90f12644158ab55f21fc7c624392",
+      "originalAssetSha256": "025c7ed0e57203d78182c6b64d295e828c0944948d1631786ce6469a846923ec"
+    },
+    "emirates": {
+      "file": "emirates.jpg",
+      "label": "Emirates Stadyumu • 2011",
+      "credit": "wonker",
+      "license": "CC BY 2.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Emirates_Stadium_Arsenal_vs_Marseille.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Emirates_Stadium_Arsenal_vs_Marseille.jpg/960px-Emirates_Stadium_Arsenal_vs_Marseille.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "a02b8a496b1eb641269248d2a8767b889bd237e04327d50da32a8efab202795c",
+      "originalAssetSha256": "91455ff7002c84b71de20142d5ae44d48c278e91b0fbb4fb556383c4108fd3cb"
+    }
+  }
+}

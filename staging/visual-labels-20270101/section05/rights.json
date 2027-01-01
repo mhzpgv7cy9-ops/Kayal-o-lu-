@@ -1,0 +1,159 @@
+{
+  "date": "2027-01-01",
+  "title": "22.00 Gece Bülteni • Avrupa futbolu hafta sonu",
+  "photos": {
+    "allianz": {
+      "file": "allianz.jpg",
+      "label": "Münih, Allianz Arena • 25.11.2023",
+      "credit": "SonoGrazy",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Allianz_Arena_(25-11-2023)_02.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Allianz_Arena_%2825-11-2023%29_02.jpg/960px-Allianz_Arena_%2825-11-2023%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "c6a38b7d5319d5bab2194f36d74cfb955bbb32282983e11cab7636752e171c69",
+      "originalAssetSha256": "6cc50d0c240b0107e2d49f830a793729beced9318e812c5def4da4cbd9ac4486"
+    },
+    "bologna": {
+      "file": "bologna.jpg",
+      "label": "Bologna, Renato Dall’Ara • 01.02.2020",
+      "credit": "Beric Dondarrion",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Stadio_Dall%27Ara_01-02-2020.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Stadio_Dall%27Ara_01-02-2020.jpg/960px-Stadio_Dall%27Ara_01-02-2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "cdde0e9cb221951fa150df58ca055b48e9479f14f1d39efb594cc9e6eee3d5c7",
+      "originalAssetSha256": "7083475f56a7c47d7cc5e034e8bfec9d66432d9aa791bcc5e2aed2c7a58f9ab8"
+    },
+    "espanyol": {
+      "file": "photo14.jpg",
+      "label": "Espanyol stadyumu • 2009",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:EstadioRCDE_Pano.jpg",
+      "credit": "Elemaki",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by/3.0",
+      "sha256": "234a3e3052697efce70fed6830a29bf81e7ab157be55a2235a9a764c065d8979",
+      "originalAssetSha256": "995d8bd6f597ccb326a527a434467f890461af97cbf321abc198d14cea1a10d6"
+    },
+    "leeds": {
+      "file": "photo13.jpg",
+      "label": "Elland Road, Leeds • 11.08.2023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Elland_Road_(11th_August_2023)_014.jpg",
+      "credit": "Mtaylor848",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "d7ac8f305cea1a2f3d5ac8444c86aaa998ed19b9fa291d3cc090f7f92785d425",
+      "originalAssetSha256": "44ca82105790f8d4fee33b936b51bf81c98b8b73644fcf003e6512249ac2d5d6"
+    },
+    "dortmund": {
+      "file": "dortmund.jpg",
+      "label": "Dortmund, Signal Iduna Park • arşiv",
+      "credit": "IFP2016",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:IMAG0206BorussiaDortmundStadium.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/IMAG0206BorussiaDortmundStadium.jpg/960px-IMAG0206BorussiaDortmundStadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "1e16a02327788ca83371e6ecc2455dfa522f50feba32264604b2bad3dcd802da",
+      "originalAssetSha256": "dfe9dffc5b46407b3009e5999a711cd7341e1383a3891e7a75b6885d2ac160bf"
+    },
+    "lens": {
+      "file": "lens.jpg",
+      "label": "Lens, Bollaert-Delelis • arşiv",
+      "credit": "Liondartois",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Stade_Bollaert_Delelis.JPG",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Stade_Bollaert_Delelis.JPG/960px-Stade_Bollaert_Delelis.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "a3cd65d709b3ef4d079916eb86c4ff31974e90f12644158ab55f21fc7c624392",
+      "originalAssetSha256": "025c7ed0e57203d78182c6b64d295e828c0944948d1631786ce6469a846923ec"
+    },
+    "emirates": {
+      "file": "emirates.jpg",
+      "label": "Emirates Stadyumu • 2011",
+      "credit": "wonker",
+      "license": "CC BY 2.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Emirates_Stadium_Arsenal_vs_Marseille.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Emirates_Stadium_Arsenal_vs_Marseille.jpg/960px-Emirates_Stadium_Arsenal_vs_Marseille.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "a02b8a496b1eb641269248d2a8767b889bd237e04327d50da32a8efab202795c",
+      "originalAssetSha256": "91455ff7002c84b71de20142d5ae44d48c278e91b0fbb4fb556383c4108fd3cb"
+    }
+  },
+  "facts": [
+    "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-the-202627-season/",
+    "https://www.premierleague.com/en/matchweek/2026_18/blog",
+    "https://www.laliga.com/laliga-easports/resultados",
+    "https://www.laliga.com/laliga-easports/clasificacion",
+    "https://www.legaseriea.it/serie-a/news/le-designazioni-della-17a-giornata",
+    "https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata",
+    "https://www.bundesliga.com/en/bundesliga/news/return-winter-break-2027-title-race-bayern-munich-leverkusen-dortmund-freiburg-40570",
+    "https://www.bundesliga.com/en/bundesliga/clubs/bayer-04-leverkusen",
+    "https://ligue1.com/en/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18",
+    "https://ligue1.com/en/articles/l1_article_5732-mpp-les-infos-de-la-journee-l1"
+  ],
+  "rights": "Verified Commons licences with archive captions, actual stadium photographs, original text and narration, no music",
+  "visualLabels": {
+    "ARŞİV": [
+      [
+        596,
+        1072,
+        "Elland Road, Leeds • 11.08.2023"
+      ],
+      [
+        1772,
+        2260,
+        "Emirates Stadyumu • 2011"
+      ],
+      [
+        2929,
+        3387,
+        "Emirates Stadyumu • 2011"
+      ],
+      [
+        4065,
+        4532,
+        "Espanyol stadyumu • 2009"
+      ],
+      [
+        5247,
+        5750,
+        "Espanyol stadyumu • 2009"
+      ],
+      [
+        6421,
+        6881,
+        "Bologna, Renato Dall’Ara • 01.02.2020"
+      ],
+      [
+        7602,
+        8111,
+        "Bologna, Renato Dall’Ara • 01.02.2020"
+      ],
+      [
+        8660,
+        8997,
+        "Dortmund, Signal Iduna Park • arşiv"
+      ],
+      [
+        8998,
+        9336,
+        "Münih, Allianz Arena • 25.11.2023"
+      ],
+      [
+        9868,
+        10188,
+        "Münih, Allianz Arena • 25.11.2023"
+      ],
+      [
+        10189,
+        10510,
+        "Dortmund, Signal Iduna Park • arşiv"
+      ],
+      [
+        11303,
+        11885,
+        "Lens, Bollaert-Delelis • arşiv"
+      ]
+    ]
+  },
+  "priorVersion": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/964ba768bda06bf1e34e2c121d97d56a4f796be1/staging/night-europe-20270101/section05/programme.mp4"
+}

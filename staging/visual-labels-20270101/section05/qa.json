@@ -1,0 +1,94 @@
+{
+  "duration": 399.2,
+  "frames": 11976,
+  "bytes": 29417236,
+  "sha256": "31f0ab1b22e8b6d012e26178389fef7e0c2365094cd92889a042cd0489223cb6",
+  "lufs": -16.9,
+  "truePeakDBTP": -7.0,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Elland Road, Leeds • 11.08.2023",
+    "Emirates Stadyumu • 2011",
+    "Emirates Stadyumu • 2011",
+    "Espanyol stadyumu • 2009",
+    "Espanyol stadyumu • 2009",
+    "Bologna, Renato Dall’Ara • 01.02.2020",
+    "Bologna, Renato Dall’Ara • 01.02.2020",
+    "Dortmund, Signal Iduna Park • arşiv",
+    "Münih, Allianz Arena • 25.11.2023",
+    "Münih, Allianz Arena • 25.11.2023",
+    "Dortmund, Signal Iduna Park • arşiv",
+    "Lens, Bollaert-Delelis • arşiv"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ],
+  "visualLabels": {
+    "ARŞİV": [
+      [
+        596,
+        1072,
+        "Elland Road, Leeds • 11.08.2023"
+      ],
+      [
+        1772,
+        2260,
+        "Emirates Stadyumu • 2011"
+      ],
+      [
+        2929,
+        3387,
+        "Emirates Stadyumu • 2011"
+      ],
+      [
+        4065,
+        4532,
+        "Espanyol stadyumu • 2009"
+      ],
+      [
+        5247,
+        5750,
+        "Espanyol stadyumu • 2009"
+      ],
+      [
+        6421,
+        6881,
+        "Bologna, Renato Dall’Ara • 01.02.2020"
+      ],
+      [
+        7602,
+        8111,
+        "Bologna, Renato Dall’Ara • 01.02.2020"
+      ],
+      [
+        8660,
+        8997,
+        "Dortmund, Signal Iduna Park • arşiv"
+      ],
+      [
+        8998,
+        9336,
+        "Münih, Allianz Arena • 25.11.2023"
+      ],
+      [
+        9868,
+        10188,
+        "Münih, Allianz Arena • 25.11.2023"
+      ],
+      [
+        10189,
+        10510,
+        "Dortmund, Signal Iduna Park • arşiv"
+      ],
+      [
+        11303,
+        11885,
+        "Lens, Bollaert-Delelis • arşiv"
+      ]
+    ]
+  },
+  "originalSHA": "20fb23500fa451f203838c92eee95462fa100faf579b8faa056096fe7cf327fb",
+  "audioPreserved": true
+}
