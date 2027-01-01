@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T03:12:58Z",
+  "updatedAt": "2027-01-01T03:14:24Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -3386,6 +3386,34 @@
       "license": "Club-owned",
       "notes": "TMOK güncel resmi tarihsel madalya kayıtları, İstanbul 2027 ve LA28 resmi duyuruları; 44 özgün Selin/Ozan konuşması, 8 gerçek lisanslı arşiv fotoğrafı (lisansları korunur). 720p30 H264/AAC tam decode, yaklaşık -16.8 LUFS/-4.11 dBTP; müziksiz.",
       "publishedAt": "2027-01-01T03:12:58Z"
+    },
+    {
+      "id": "bdb4a9d41b7cdd97751c62a249f2cb373b857508be4ad0f9713a213118bbd569",
+      "title": "Günaydın Özmacırlar | Dünyada yeni yıl: Pasifik’ten New York’a",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 220,
+      "bytes": 7950605,
+      "sha256": "bdb4a9d41b7cdd97751c62a249f2cb373b857508be4ad0f9713a213118bbd569",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9d1475310f0e4a0a0ea64bc06cf8551969464def/staging/morning-newyear-sky-20270101/part1.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9d1475310f0e4a0a0ea64bc06cf8551969464def/staging/morning-newyear-sky-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "1 Ocak yeni yıl haberleri (Reuters, AAP ve resmi organizasyonlar), NASA tutulma takvimi ve Akhisar/Manisa astronomik saat tahminleri; 7 gerçek lisanslı / kamu malı arşiv fotoğrafı, özgün Selin/Ozan anlatımı. 720p30 H264/AAC tam decode, yaklaşık -17 LUFS/-4.27 dBTP; müziksiz.",
+      "publishedAt": "2027-01-01T03:14:24Z"
+    },
+    {
+      "id": "7a983d8cbafef8ef9605ad3e746bcdc8dfc948e437ce4a1c16bde80d512d1ecd",
+      "title": "Günaydın Özmacırlar | Akhisar 2027 gökyüzü ajandası",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 209,
+      "bytes": 7063936,
+      "sha256": "7a983d8cbafef8ef9605ad3e746bcdc8dfc948e437ce4a1c16bde80d512d1ecd",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9d1475310f0e4a0a0ea64bc06cf8551969464def/staging/morning-newyear-sky-20270101/part2.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9d1475310f0e4a0a0ea64bc06cf8551969464def/staging/morning-newyear-sky-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "1 Ocak yeni yıl haberleri (Reuters, AAP ve resmi organizasyonlar), NASA tutulma takvimi ve Akhisar/Manisa astronomik saat tahminleri; 7 gerçek lisanslı / kamu malı arşiv fotoğrafı, özgün Selin/Ozan anlatımı. 720p30 H264/AAC tam decode, yaklaşık -17 LUFS/-4.24 dBTP; müziksiz.",
+      "publishedAt": "2027-01-01T03:14:24Z"
     }
   ],
   "retiredIds": [
