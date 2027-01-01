@@ -1,0 +1,68 @@
+{
+  "date": "2027-01-01",
+  "programme": "Ara Haber",
+  "section": "03",
+  "sourceAsOf": "14.14 TSİ",
+  "sources": [
+    {
+      "title": "EKONOMİ | YENİ ASGARİ ÜCRET DÖNEMİ",
+      "urls": [
+        "https://www.csgb.gov.tr/haberler/2027-yilinda-gecerli-olacak-yeni-asgari-ucret-36-bin-521-lira-olarak-belirlendi/",
+        "https://csgb.gov.tr/Media/5o0gwuqm/asgari-%C3%BCcret-2027.pdf"
+      ]
+    },
+    {
+      "title": "ÇALIŞMA HAYATI | GENÇLİK VE UYUM PROGRAMLARI",
+      "urls": [
+        "https://www.csgb.gov.tr/tr/haberler/bakan-isikhan-20272031-ulusal-is-sagligi-ve-guvenligi-politika-belgesi-tanitim-torenine-katildi/"
+      ]
+    },
+    {
+      "title": "EKONOMİ | TAPUDA GÜVENLİ ÖDEME",
+      "urls": [
+        "https://dabm.ticaret.gov.tr/haberler/tasinmaz-satislarinda-guvenli-odeme-sistemi-1-ocak-2027-itibariyla-zorunlu-uygulamaya-aliniyor"
+      ]
+    },
+    {
+      "title": "TÜKETİCİ | ARAÇ KİRALAMADA YENİ KURALLAR",
+      "urls": [
+        "https://koop.ticaret.gov.tr/haberler/motorlu-kara-tasitlarinin-kiralanmasina-iliskin-yonetmelik-1-ocak-2027-itibariyla-yururluge-giriyor"
+      ]
+    },
+    {
+      "title": "DIŞ TİCARET | TÜRKİYE VE AVRUPA BİRLİĞİ",
+      "urls": [
+        "https://dabm.ticaret.gov.tr/haberler/turkiye-ab-ticaretinde-yeni-donem-gumruk-islemleri-hizlanacak-maliyetler-azalacak"
+      ]
+    },
+    {
+      "title": "ULAŞIM | RESMÎ TATİLDE RAYLI SİSTEMLER",
+      "urls": [
+        "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-18.pdf"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "home.jpg",
+      "label": "Ankara Balgat apartmanları • 2017",
+      "credit": "Pivox",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:Balgat_apartments.jpg",
+      "sha256": "ab139e299d34a365820c621eb7e44979b71d8a4c907ba35853448292a28fc4c2",
+      "originalAssetSha256": "808b5ac8e7f71cfbd55b59cee8d4a210a29f3ff927e6ccf15d1f12156b82e6c0"
+    },
+    {
+      "file": "port.jpg",
+      "label": "İzmir Limanı • 2013",
+      "credit": "SusaTom",
+      "license": "CC0",
+      "note": "http://creativecommons.org/publicdomain/zero/1.0/deed.en • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:Port_of_%C4%B0zmir,_2013_01.jpg",
+      "sha256": "e31d261c0d9cbee4edb63c7ee6a94a8a5102e790a02ba88fa12bfacde8eff920",
+      "originalAssetSha256": "3bf61a3110d592446cc27b014049b574a4cc7da0810967e0c9883da905c22e8c"
+    }
+  ],
+  "audio": "Özgün haber metni, onaylı Münevver V7 yapay zekâ sesi; müzik yok."
+}

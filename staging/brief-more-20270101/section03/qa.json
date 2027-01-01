@@ -1,0 +1,18 @@
+{
+  "duration": 255.466667,
+  "frames": 7664,
+  "bytes": 11530931,
+  "sha256": "e75282d9d49fac52e2d17d4c5976a1b777c8d5e7c72b702ec573a73dec273786",
+  "lufs": -18.1,
+  "truePeakDBTP": -5.5,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Ankara Balgat apartmanlar\u0131 \u2022 2017",
+    "\u0130zmir Liman\u0131 \u2022 2013"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}

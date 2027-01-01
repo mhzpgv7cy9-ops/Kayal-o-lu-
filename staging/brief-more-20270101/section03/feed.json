@@ -1,0 +1,139 @@
+{
+  "headlines": [
+    {
+      "name": "03-01",
+      "shot": "c",
+      "lowerThird": "EKONOMİ | YENİ ASGARİ ÜCRET DÖNEMİ",
+      "category": "TÜRKİYE • ÇALIŞMA HAYATI",
+      "subtitle": "1 Ocak 2027 • Ara Haber",
+      "rows": [
+        "Net: 36.521,10 TL",
+        "Brüt: 42.966 TL",
+        "1 Ocak – 31 Aralık 2027"
+      ],
+      "photo": [],
+      "narration": "Ekonomi gündeminde yeni yılın ilk günü, asgari ücretin yeni tutarının yürürlüğe girmesiyle başladı. Çalışma ve Sosyal Güvenlik Bakanlığı tarafından geçen hafta açıklanan karara göre aylık net asgari ücret otuz altı bin beş yüz yirmi bir lira on kuruş olarak belirlendi. Brüt tutar kırk iki bin dokuz yüz altmış altı lira. Üretimden perakendeye, hizmet sektöründen sanayiye kadar asgari ücretle çalışanların ücret bordrolarının yeni tutara göre düzenleneceği dönem bugün başlıyor. Bakanlık, asgari ücret desteğinin de yeni yılda aylık iki bin iki yüz yetmiş liraya çıkarıldığını açıkladı. Net ücret işçinin eline geçen tutarı, brüt ücret ise kesintiler öncesindeki tutarı gösteriyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.csgb.gov.tr/haberler/2027-yilinda-gecerli-olacak-yeni-asgari-ucret-36-bin-521-lira-olarak-belirlendi/",
+        "https://csgb.gov.tr/Media/5o0gwuqm/asgari-%C3%BCcret-2027.pdf"
+      ]
+    },
+    {
+      "name": "03-02",
+      "shot": "a",
+      "lowerThird": "ÇALIŞMA HAYATI | GENÇLİK VE UYUM PROGRAMLARI",
+      "category": "TÜRKİYE • İSTİHDAM",
+      "subtitle": "1 Ocak 2027 • Ara Haber",
+      "rows": [
+        "Günlük ödeme 1.790 TL",
+        "Önceki ödeme 1.375 TL",
+        "Ayda 14 güne kadar"
+      ],
+      "photo": [],
+      "narration": "İstihdam programlarında da yeni yıl için açıklanan rakamlar var. Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, İşgücü Uyum Programı ve İŞKUR Gençlik Programı kapsamında günlük ödemelerin bin üç yüz yetmiş beş liradan bin yedi yüz doksan liraya yükseltileceğini duyurdu. Bakanlığın açıklamasına göre bir ayda on dört güne kadar katılım sağlayan kişiler için aylık ödeme yirmi beş bin altmış liraya kadar ulaşabilecek. Üniversite öğrencilerine ve ilgili program koşullarını karşılayan vatandaşlara yönelik bu uygulamalarda başvuru şartları ve çalışma günleri, program duyurularından takip ediliyor. Yeni ödeme tutarının uygulanacağı dönem iki bin yirmi yedi yılı.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.csgb.gov.tr/tr/haberler/bakan-isikhan-20272031-ulusal-is-sagligi-ve-guvenligi-politika-belgesi-tanitim-torenine-katildi/"
+      ]
+    },
+    {
+      "name": "03-03",
+      "shot": "b",
+      "lowerThird": "EKONOMİ | TAPUDA GÜVENLİ ÖDEME",
+      "category": "TÜRKİYE • TAŞINMAZ",
+      "subtitle": "1 Ocak 2027 • Ara Haber",
+      "rows": [
+        "1 Ocak itibarıyla zorunlu",
+        "1 Aralık 2026: isteğe bağlı başlangıç",
+        "Tapu devri ve satış bedeli güvenliği"
+      ],
+      "photo": [
+        "home"
+      ],
+      "narration": "Ev, arsa veya iş yeri almak isteyenleri ilgilendiren önemli bir düzenleme bugün yürürlüğe girdi. Taşınmaz satışlarında Güvenli Ödeme Sistemi, bir Aralıkta isteğe bağlı olarak başlatılmıştı. Ticaret Bakanlığı, bir Ocaktan itibaren uygulamanın zorunlu olacağını açıkladı. Tapu devrinde satış bedelinin güvenli biçimde el değiştirmesi amaçlanıyor. Tapu ve Kadastro Genel Müdürlüğü ile Türkiye Odalar ve Borsalar Birliği, sistemin teknik altyapısı üzerinde birlikte çalıştı. Bedelin güvenli bir havuz hesabında tutulmasıyla alıcı ve satıcının işlemlerinin eşgüdümlü biçimde gerçekleşmesi hedefleniyor. Bakanlık ayrıca telefon veya mesaj üzerinden ödeme talebinde bulunan kişilere karşı dikkat edilmesi çağrısında bulundu.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://dabm.ticaret.gov.tr/haberler/tasinmaz-satislarinda-guvenli-odeme-sistemi-1-ocak-2027-itibariyla-zorunlu-uygulamaya-aliniyor"
+      ]
+    },
+    {
+      "name": "03-04",
+      "shot": "c",
+      "lowerThird": "TÜKETİCİ | ARAÇ KİRALAMADA YENİ KURALLAR",
+      "category": "TÜRKİYE • TİCARET",
+      "subtitle": "1 Ocak 2027 • Ara Haber",
+      "rows": [
+        "Yetki belgesi",
+        "Depozito iadesi: 7 günlük süre",
+        "Filo standartlarına geçiş: 1 Ocak 2028"
+      ],
+      "photo": [],
+      "narration": "Araç kiralama sektöründe de bugün yeni bir dönem başladı. Motorlu kara taşıtlarının kiralanması hakkında Ağustos ayında yayımlanan yönetmelik, bir Ocak iki bin yirmi yedi itibarıyla yürürlüğe girdi. Bakanlığın açıklamasında yetki belgesi sistemi, tüketici hakları, depozito güvencesi ve araç standartları yer alıyor. Depozito iadeleri yedi günlük süreye bağlanırken, tutarın kiralama süresiyle orantılı olması öngörülüyor. Yönetmelikte filo için belirlenen yaş, kilometre ve sayısal şartlara uyum konusunda işletmelere bir Ocak iki bin yirmi sekize kadar süre tanınıyor. Böylelikle yeni düzenlemelerin tüm maddeleri aynı anda değil, ilgili geçiş takvimi içerisinde uygulanacak.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://koop.ticaret.gov.tr/haberler/motorlu-kara-tasitlarinin-kiralanmasina-iliskin-yonetmelik-1-ocak-2027-itibariyla-yururluge-giriyor"
+      ]
+    },
+    {
+      "name": "03-05",
+      "shot": "a",
+      "lowerThird": "DIŞ TİCARET | TÜRKİYE VE AVRUPA BİRLİĞİ",
+      "category": "EKONOMİ • GÜMRÜK",
+      "subtitle": "1 Ocak 2027 • Ara Haber",
+      "rows": [
+        "Karşılıklı tanıma kararı yürürlükte",
+        "Yetkilendirilmiş Yükümlü Statüsü",
+        "Fiilî uygulama: teknik çalışmalar sonrası"
+      ],
+      "photo": [
+        "port"
+      ],
+      "narration": "Türkiye ile Avrupa Birliği arasında gümrük işlemlerine ilişkin yeni bir karar bugün yürürlüğe girdi. Yetkilendirilmiş Yükümlü Statüsü programlarının karşılıklı tanınması, gümrük yükümlülüklerini düzenli biçimde yerine getiren ve güvenlik standartlarını karşılayan firmalar için kolaylıklar sağlamayı amaçlıyor. Ticaret Bakanlığının açıklamasına göre kararın hukuki yürürlük tarihi bugün. Ancak programın fiilen uygulanması, iki tarafın teknik ekiplerinin elektronik veri paylaşımına ilişkin çalışmaları tamamlamasının ardından başlayacak. İhracatçıların gümrük süreçlerinde öngörülebilirliğin artırılması ve güvenli tedarik zincirlerinin desteklenmesi amaçlanıyor. Bu uygulama, Türkiye ile Avrupa Birliği arasındaki mevcut Gümrük Birliği kapsamında yapılan iş birliğinin bir parçası.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://dabm.ticaret.gov.tr/haberler/turkiye-ab-ticaretinde-yeni-donem-gumruk-islemleri-hizlanacak-maliyetler-azalacak"
+      ]
+    },
+    {
+      "name": "03-06",
+      "shot": "b",
+      "lowerThird": "ULAŞIM | RESMÎ TATİLDE RAYLI SİSTEMLER",
+      "category": "TÜRKİYE • KAMU HİZMETİ",
+      "subtitle": "1 Ocak 2027 • Ara Haber",
+      "rows": [
+        "İzmir İZBAN ücretsiz",
+        "Ankara Başkentray ücretsiz",
+        "İstanbul: belirlenen 3 raylı hat ücretsiz"
+      ],
+      "photo": [],
+      "narration": "Yeni yılın ilk gününde toplu taşıma yolcuları için de bir hatırlatma var. Otuz Aralık tarihli Resmî Gazetede yayımlanan Cumhurbaşkanı kararı uyarınca bugün Başkentray, Marmaray, İzban, Sirkeci Kazlıçeşme Raylı Sistem Hattı ve Gayrettepe İstanbul Havalimanı Halkalı Metro Hattı ücretsiz hizmet veriyor. İzmir yönüne seyahat edecek Manisalılar için İzban, bu kararın Ege bölümünü oluşturuyor. Uygulama bir Ocak gününe özel. Diğer belediye otobüslerinin ya da bütün raylı sistemlerin ücretsiz olduğu anlamına gelmiyor. Tatil tarifeleri ve sefer sıklığı, ilgili işletmenin duyurularına göre değişebiliyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-18.pdf"
+      ]
+    }
+  ],
+  "photos": {
+    "home": {
+      "file": "home.jpg",
+      "label": "Ankara Balgat apartmanları • 2017",
+      "credit": "Pivox",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:Balgat_apartments.jpg",
+      "sha256": "ab139e299d34a365820c621eb7e44979b71d8a4c907ba35853448292a28fc4c2",
+      "originalAssetSha256": "808b5ac8e7f71cfbd55b59cee8d4a210a29f3ff927e6ccf15d1f12156b82e6c0"
+    },
+    "port": {
+      "file": "port.jpg",
+      "label": "İzmir Limanı • 2013",
+      "credit": "SusaTom",
+      "license": "CC0",
+      "note": "http://creativecommons.org/publicdomain/zero/1.0/deed.en • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:Port_of_%C4%B0zmir,_2013_01.jpg",
+      "sha256": "e31d261c0d9cbee4edb63c7ee6a94a8a5102e790a02ba88fa12bfacde8eff920",
+      "originalAssetSha256": "3bf61a3110d592446cc27b014049b574a4cc7da0810967e0c9883da905c22e8c"
+    }
+  }
+}
