@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T18:38:24Z",
+  "checkedAt": "2027-01-01T19:05:26Z",
   "headlines": [
     {
       "source": "İHA • 1 Ocak 15.18 TSİ",
@@ -67,6 +67,14 @@
       "publishedAt": "2027-01-01T15:47:00Z"
     },
     {
+      "category": "TÜRKİYE • FUTBOL",
+      "title": "Richarlison Trabzon'a geldi",
+      "body": "Brezilyalı forvet Trabzon Havalimanı'nda bordo-mavili taraftarlar tarafından karşılandı. Yeni transfer 22 numaralı formayla taraftarları selamladı.",
+      "source": "AA • 1 Ocak 16.24 TSİ",
+      "publishedAt": "2027-01-01T13:24:00Z",
+      "url": "https://u.aa.com.tr/tr/spor/trabzonsporun-yeni-transferi-richarlison-trabzonda/4178065"
+    },
+    {
       "category": "DÜNYA • BASKETBOL",
       "title": "Barcelona'nın yeni başantrenörü Paolo Galbiati",
       "body": "42 yaşındaki İtalyan çalıştırıcının sözleşmesi 30 Haziran 2029'a kadar. Kulüp tarihinin ilk İtalyan başantrenörü.",
@@ -89,6 +97,14 @@
       "url": "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-depremler-nedeniyle-okullar-bir-hafta-tatil-edildi/4178138",
       "source": "AA/Kaymakamlık • 17.54 TSİ",
       "publishedAt": "2027-01-01T14:54:00Z"
+    },
+    {
+      "category": "DÜNYA • HAVA",
+      "title": "Eric Fırtınası Fransa’da elektrik kesintilerine yol açtı",
+      "body": "Enedis, fırtınadan dolayı 400 bin hanenin elektriksiz kaldığını bildirdi. En çok etkilenen bölgeler arasında Bretonya var; tren ulaşımında da aksamalar yaşandı.",
+      "source": "AA/Enedis • 1 Ocak 16.40 TSİ",
+      "publishedAt": "2027-01-01T13:40:00Z",
+      "url": "https://f.aa.com.tr/tr/dunya/-fransada-eric-firtinasi-nedeniyle-400-bin-hane-elektriksiz-kaldi/4178084"
     },
     {
       "category": "DÜNYA • SAĞLIK",
@@ -123,14 +139,6 @@
       "body": "Bristol City 1–2 West Ham, West Bromwich 1–0 Stoke, Swansea 3–1 Charlton, Norwich 3–0 Lincoln, Southampton 2–1 Cardiff."
     },
     {
-      "source": "AA • 1 Ocak 18.15 TSİ",
-      "url": "https://www.aa.com.tr/tr/gundem/amasyada-425-konutluk-toki-projesinin-yuzde-88i-tamamlandi/4178151",
-      "publishedAt": "2027-01-01T15:15:00Z",
-      "category": "TÜRKİYE • KONUT",
-      "title": "Amasya’da 425 konutluk projede %88 ilerleme",
-      "body": "İpekköy’deki TOKİ projesinde 297 adet 2+1 ve 128 adet 3+1 konutun altyapı ve çevre düzenlemesi sonrası 2027’de teslim edilmesi planlanıyor."
-    },
-    {
       "source": "The Guardian • 1 Ocak 19.54 TSİ",
       "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
       "publishedAt": "2027-01-01T16:54:00Z",
@@ -151,16 +159,8 @@
       "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
       "publishedAt": "2027-01-01T15:42:48Z",
       "category": "DÜNYA • DART SONUÇ",
-      "title": "Ross Smith 5–2 Gary Anderson | MAÇ SONU",
-      "body": "Dünya Dart Şampiyonası çeyrek finalini İngiliz Ross Smith 5–2 kazandı. Yarı finalde Ryan Joyce ile karşılaşacak."
-    },
-    {
-      "source": "The Guardian maç sonu • 17.11 TSİ",
-      "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
-      "publishedAt": "2027-01-01T14:11:46Z",
-      "category": "DÜNYA • DART SONUÇ",
-      "title": "Ryan Joyce 5–1 Alan Soutar | MAÇ SONU",
-      "body": "Ryan Joyce, Alan Soutar’ı 5–1 yenerek ilk kez Dünya Dart Şampiyonası yarı finaline yükseldi. Yarı finalde Ross Smith ile eşleşti."
+      "title": "Dünya Dart Şampiyonası: Smith ve Joyce yarı finalde",
+      "body": "Ross Smith, Gary Anderson’ı 5–2; Ryan Joyce, Alan Soutar’ı 5–1 yendi. Smith ile Joyce yarı finalde karşılaşacak."
     },
     {
       "source": "Habertürk • kulüp açıklaması, 14.10 TSİ",
