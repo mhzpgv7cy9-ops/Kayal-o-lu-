@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T04:03:15Z",
+  "checkedAt": "2027-01-01T04:19:27Z",
   "headlines": [
     {
-      "source": "ESPN NBA maç verisi",
+      "source": "ESPN NBA canlı maç verisi",
       "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
-      "publishedAt": "2027-01-01T04:03:15Z",
+      "publishedAt": "2027-01-01T04:19:27Z",
       "category": "NBA • CANLI SKOR",
-      "title": "New York Knicks 81–94 Phoenix Suns",
-      "body": "07:03 TSİ, 3. çeyrek tamamlandı. Phoenix 94, New York 81."
+      "title": "New York Knicks 88–104 Phoenix Suns",
+      "body": "07:19 TSİ, 4. çeyrek 7:40 kala Phoenix 104, New York 88."
     },
     {
       "source": "ESPN NBA maç verisi",
