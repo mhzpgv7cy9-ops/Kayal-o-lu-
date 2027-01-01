@@ -1,0 +1,224 @@
+{
+  "headlines": [
+    {
+      "name": "01-galata",
+      "shot": "a",
+      "lowerThird": "Galata'dan yeni açıklama",
+      "category": "GÜNDEM",
+      "subtitle": "09.58 TSİ | KATILIM AÇIKLAMASI",
+      "rows": [
+        "Galata Köprüsü • 1 Ocak",
+        "Kürsüden açıklanan katılım: 670.000",
+        "Program sabah saatlerinde sürdü"
+      ],
+      "narration": "İstanbul'daki Filistin'e destek yürüyüşünden yeni bilgi var. Sabah başlayan programda, alandaki yetkililer kürsüden yaklaşık altı yüz yetmiş bin kişinin katıldığını açıkladı. Bu rakam organizasyonun yaptığı duyuruya dayanıyor. Kentin farklı noktalarından yola çıkan katılımcılar, Galata Köprüsü ve çevresinde bir araya geldi. Etkinlikte çocuklarıyla gelen aileler, sivil toplum temsilcileri ve kamu görevlileri de yer aldı. Dokuzu elli sekiz geçe yapılan güncellemeye göre, programdaki konuşmalar o sırada sürüyordu. Toplantının temel mesajı, Gazze'deki sivillerin yaşadığı insani krize dikkat çekilmesi ve Filistin halkıyla dayanışma gösterilmesi oldu.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.trthaber.com/haber/gundem/herkes-sussa-biz-susmayiz-diyen-670-bin-kisi-yilin-ilk-gununde-galata-koprusunde-968734.html",
+        "https://www.trthaber.com/haber/gundem/turkiye-gazzenin-sesi-oluyor-binlerce-kisi-galata-koprusunde-968728.html"
+      ],
+      "photo": [
+        "galata"
+      ]
+    },
+    {
+      "name": "02-tarife",
+      "shot": "b",
+      "lowerThird": "2027 gelir vergisi tarifesi",
+      "category": "EKONOMİ",
+      "subtitle": "YENİ TARİFE BUGÜN YÜRÜRLÜKTE",
+      "rows": [
+        "İlk dilim: 240.000 TL • %15",
+        "İkinci sınır: 500.000 TL • %20",
+        "Ücrette üçüncü sınır: 1.900.000 TL • %27",
+        "Üst sınır: 6.700.000 TL • %35 / üzeri %40"
+      ],
+      "narration": "Ekonomide yılın ilk günüyle birlikte gelir vergisinin yeni dilimleri yürürlüğe girdi. Gelir İdaresi Başkanlığının yılın son günü yayımladığı genel tebliğe göre ilk dilimin sınırı iki yüz kırk bin lira oldu. Bu dilimde oran yüzde on beş. Beş yüz bin liraya kadarki ikinci dilimde, ilk kısmın vergisi otuz altı bin lira olarak belirlenirken aşan kısım için yüzde yirmi oranı uygulanıyor. Ücret gelirlerinde üçüncü dilimin üst sınırı bir milyon dokuz yüz bin lira. Ücret dışındaki gelirlerde bu sınır bir milyon iki yüz yetmiş bin lira. Sonraki dilimde oran yüzde otuz beş, altı milyon yedi yüz bin lirayı aşan bölümde yüzde kırk. Buradaki rakamlar vergi matrahına ilişkin yıllık eşikler. Bir üst dilime geçmek, daha önceki dilimin tamamına yeni oranın uygulanacağı anlamına gelmiyor.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-20.pdf"
+      ],
+      "photo": []
+    },
+    {
+      "name": "03-istisna",
+      "shot": "c",
+      "lowerThird": "Çalışanlar için yeni istisnalar",
+      "category": "EKONOMİ",
+      "subtitle": "1 OCAK 2027 | GENEL TEBLİĞ",
+      "rows": [
+        "Yemek bedeli istisnası: günlük 380 TL",
+        "Ulaşım istisnası: günlük 200 TL",
+        "Engellilik indirimi: 15.000 / 8.900 / 3.800 TL",
+        "Mesken kira istisnası: 74.000 TL"
+      ],
+      "narration": "Aynı tebliğ çalışanların ve gelir sahiplerinin takip ettiği bazı istisna tutarlarını da değiştirdi. İşyerinde yemek sağlanmadığı durumlarda, çalışılan günler için günlük yemek bedeline ilişkin gelir vergisi istisnası üç yüz seksen lira olarak belirlendi. İşverence işe gidiş geliş için sağlanan menfaatlerin ilgili istisna tutarı ise iki yüz lira oldu. Engellilik indirimi birinci derece için on beş bin, ikinci derece için sekiz bin dokuz yüz, üçüncü derece için üç bin sekiz yüz lira olarak açıklandı. Bu rakamlar doğrudan ele geçen ek ücret değil, ilgili koşullar oluştuğunda vergi matrahında kullanılan indirim tutarları. Mesken kira gelirlerine ilişkin genel istisna tutarı yetmiş dört bin lira oldu. Her uygulamanın kendi şartları bulunduğundan, bir çalışanın veya gelir sahibinin hesabı kişisel durumuyla birlikte değerlendirilir.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-20.pdf"
+      ],
+      "photo": []
+    },
+    {
+      "name": "04-isletme",
+      "shot": "a",
+      "lowerThird": "Yeni yılın işletme gündemi",
+      "category": "EKONOMİ",
+      "subtitle": "RESMÎ GAZETE | 337 SAYILI TEBLİĞ",
+      "rows": [
+        "Yeniden değerleme oranı: %27,83",
+        "Belirli basit usul kira hadleri: 126.000 / 76.000 TL",
+        "Gün sonu toplu belge uygulaması: 31 Aralık 2027"
+      ],
+      "narration": "Yeni yılın vergi düzenlemelerinde küçük işletmeleri ilgilendiren tarihler de var. Genel tebliğde iki bin yirmi altı için tespit edilen yüzde yirmi yedi virgül seksen üçlük yeniden değerleme oranı esas alınarak çeşitli haddi ve tutarlar güncellendi. Basit usulde kazanç tespitine ilişkin yıllık kira bedeli sınırı büyükşehir belediye sınırlarında yüz yirmi altı bin, diğer yerlerde yetmiş altı bin lira olarak belirlendi. Belirli şartlara tabi basit usul mükelleflerin belge verilmemiş günlük hasılatı için gün sonunda tek belge düzenleyebilmesine ilişkin uygulama da iki bin yirmi yedinin sonuna kadar uzatıldı. Bu, bütün işletmelerin fatura düzenleme yükümlülüklerinin ortadan kalktığı anlamına gelmiyor. Yılın ilk iş günleri yaklaşırken işletmeler yeni yürürlüğe giren tutarların kendi kayıt ve beyan süreçlerine nasıl yansıdığını kontrol ediyor.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-20.pdf"
+      ],
+      "photo": []
+    },
+    {
+      "name": "05-tapu",
+      "shot": "b",
+      "lowerThird": "Taşınmaz satışında güvenli ödeme",
+      "category": "EKONOMİ",
+      "subtitle": "10.01 TSİ | BUGÜN ZORUNLU",
+      "rows": [
+        "1 Aralık 2026: isteğe bağlı",
+        "1 Ocak 2027: zorunlu uygulama",
+        "Web Tapu • banka • devir sonrası ödeme"
+      ],
+      "narration": "Günün bir diğer ekonomi haberi taşınmaz alacak ve satacakları ilgilendiriyor. Ticaret Bakanlığı, Güvenli Ödeme Sisteminin bugün itibarıyla zorunlu aşamaya geçtiğini duyurdu. Aralık başında isteğe bağlı başlatılan sistem, tapu devriyle banka transferinin güvenli biçimde tamamlanmasını amaçlıyor. Esas değişiklik, nakit veya banka transferiyle ödenecek satış bedelinin tapu devri yapılana kadar banka bünyesindeki havuz hesabında tutulması. Böylece taraflardan birinin ödemeyi yaptığı ancak mülkiyet devrinin gerçekleşmediği durumların önüne geçilmesi hedefleniyor. Teknik çalışmalar Tapu ve Kadastro Genel Müdürlüğü ile Türkiye Odalar ve Borsalar Birliğinin iş birliğiyle tamamlandı. Satış tamamlandığında bedel satıcıya aktarılıyor. Yeni uygulama, özellikle konut alım satımı yapacaklar için yılın ilk gününden itibaren önemli bir değişiklik.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.ticaret.gov.tr/haberler/tasinmaz-satislarinda-guvenli-odeme-sistemi-1-ocak-2027-itibariyla-zorunlu-uygulamaya-aliniyor"
+      ],
+      "photo": []
+    },
+    {
+      "name": "06-tapu-kontrol",
+      "shot": "c",
+      "lowerThird": "Güvenli ödeme: dikkat edilmesi gerekenler",
+      "category": "EKONOMİ",
+      "subtitle": "BAKANLIK REHBERİ",
+      "rows": [
+        "Başvuru: Web Tapu",
+        "Referans: bankanın güvenli ödeme ekranı",
+        "Devri takiben satıcı hesabına aktarım",
+        "Ek SMS onayı veya telefon araması gerekmiyor"
+      ],
+      "narration": "Bakanlığın açıklamasındaki işleyişe göre satıcı Web Tapu üzerinden başvuru yapıyor ve satış bedelinin tutulacağı bankayı seçiyor. İşleme ilişkin referans numarası taraflara iletiliyor. Alıcı, katılımcı bankasının kendi uygulamasındaki güvenli ödeme ekranını kullanarak işlemi ve taşınmaza ait bilgileri kontrol edebiliyor. Devir gerçekleşene kadar tutar havuz hesabında kalıyor. Bakanlık ayrıca bu sistem kapsamında ilave telefon araması veya mesaj onayı gerekmediğini belirtiyor. Dolayısıyla üçüncü kişilerden gelen şüpheli bağlantılara veya telefonla verilen ödeme talimatlarına karşı dikkatli olmak gerekiyor. İşlemlerin güncel şartları, Ticaret Bakanlığının resmi rehberinden ve kullanılan bankanın kendi kanallarından kontrol edilebilir.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.ticaret.gov.tr/haberler/tasinmaz-satislarinda-guvenli-odeme-sistemi-1-ocak-2027-itibariyla-zorunlu-uygulamaya-aliniyor"
+      ],
+      "photo": []
+    },
+    {
+      "name": "07-gumruk",
+      "shot": "a",
+      "lowerThird": "Türkiye ile AB arasında yeni gümrük uygulaması",
+      "category": "EKONOMİ",
+      "subtitle": "1 OCAK | KARŞILIKLI TANIMA",
+      "rows": [
+        "Yetkilendirilmiş Yükümlü Statüsü",
+        "16 Temmuz 2026: karar",
+        "1 Ocak 2027: yürürlük",
+        "Gümrük risk değerlendirmesinde karşılıklı tanıma"
+      ],
+      "narration": "Türkiye ile Avrupa Birliği arasındaki dış ticarette, yeni yılın ilk günü bir gümrük iş birliği kararı yürürlüğe girdi. İki tarafın güvenilir ticaret işletmelerine tanıdığı yetkilendirilmiş yükümlü statüsünün karşılıklı olarak dikkate alınması hedefleniyor. Bu statü, belirli kayıt, güvenlik, mali yeterlilik ve gümrük mevzuatına uyum şartlarını sağlayan işletmelere veriliyor. Ortak komitenin temmuz ayında aldığı karar, gerekli bilgi paylaşımı altyapısı tamamlandıktan sonra bugün uygulamaya girdi. Avrupa Komisyonu, bu işletmelerin statüsünün gümrük risk değerlendirmelerinde ve kontrol düzeyinin belirlenmesinde dikkate alınabileceğini bildiriyor. Karar, tüm mallar için yeni bir serbest dolaşım rejimi veya gümrük vergilerinin tamamen kaldırılması anlamına gelmiyor. Güvenilir ticaret işletmelerinin iki pazarda yürüttüğü işlemleri kolaylaştırmaya yönelik belirli bir düzenleme.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.ticaret.gov.tr/haberler/turkiye-ab-ticaretinde-yeni-donem-gumruk-islemleri-hizlanacak-maliyetler-azalacak",
+        "https://taxation-customs.ec.europa.eu/news/new-agreement-between-eu-and-turkiye-enters-force-1-january-2027-2026-12-21_en"
+      ],
+      "photo": []
+    },
+    {
+      "name": "08-litvanya",
+      "shot": "b",
+      "lowerThird": "AB Konseyi dönem başkanlığı Litvanya'da",
+      "category": "DÜNYA",
+      "subtitle": "1 OCAK – 30 HAZİRAN 2027",
+      "rows": [
+        "İrlanda → Litvanya → Yunanistan",
+        "6 ay • Konsey çalışmalarının koordinasyonu",
+        "Genişleme ve 2028–2034 mali çerçeve"
+      ],
+      "narration": "Avrupa siyasetinde yeni dönem bugün başladı. Avrupa Birliği Konseyi'nin dönüşümlü başkanlığı İrlanda'dan Litvanya'ya geçti. Litvanya, otuz Haziran'a kadar altı aylık görev üstlenecek. Dönem başkanlığı, Birliğin tüm kararlarını tek başına almak anlamına gelmiyor. Görev, üye ülkelerin bakanları ve ilgili kurumları arasındaki çalışmaları düzenlemek, toplantıları yönetmek ve ortak görüş oluşturulmasına yardımcı olmaktan oluşuyor. Litvanya'nın yayımladığı çalışma programında Birliğin genişleme süreci, demokratik kurumlar ve hukukun üstünlüğü, ekonomik rekabet gücü ve iki bin yirmi sekiz ile iki bin otuz dört arasındaki mali çerçeve öne çıkıyor. İrlanda, Litvanya ve Yunanistan'ın birbirini izleyen dönem başkanlıkları ortak bir program da izliyor. Yunanistan temmuz başında görevi devralacak.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://lithuanian-presidency.consilium.europa.eu/en/programme/programme-of-the-lithuanian-presidency/",
+        "https://lithuanian-presidency.consilium.europa.eu/en/presidency/presidency-of-the-council-of-the-eu/"
+      ],
+      "photo": []
+    },
+    {
+      "name": "09-kanada",
+      "shot": "c",
+      "lowerThird": "Kanada'dan otomotiv vergisi açıklaması",
+      "category": "DÜNYA EKONOMİSİ",
+      "subtitle": "31 ARALIK AÇIKLAMASI | SABAH GÜNCELLEMESİ",
+      "rows": [
+        "Mark Carney • önerilen ABD otomotiv tarifeleri",
+        "Kuzey Amerika otomotiv sektörüne etkiler",
+        "Kanada: doğrudan müzakere ve çeşitlilik hedefi"
+      ],
+      "narration": "Kuzey Amerika'da otomotiv ticareti yılın ilk gündemlerinden biri. Kanada Başbakanı Mark Carney, Amerika Birleşik Devletleri'nin önerdiği otomotiv gümrük vergileri hakkında yılın son günü bir açıklama yayımladı. Carney, yeni tarifelerin uygulanması halinde bölgenin bütün otomotiv sektörünü etkileyeceğini savundu. Açıklamasında Kanada'da yüz yirmi beş bin, Meksika'da sekiz yüz bin, Amerika Birleşik Devletleri'nde bir milyon kişinin otomotiv sektöründe doğrudan çalıştığını belirtti. Bunlar Kanada hükümetinin paylaştığı istihdam rakamları. Carney, Kanada'nın müzakerelerde yapıcı bir tutum izlemeye devam edeceğini ve Amerika dışındaki ihracat pazarlarını genişletmeyi hedeflediğini ifade etti. Söz konusu tarife önerisi hakkında bu açıklama, yeni yılın ilk saatlerinde iki ülke arasındaki ticaret gündeminin önemli başlığı olarak öne çıktı.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.pm.gc.ca/en/news/statements/2026/12/31/statement-prime-minister-carney-proposed-us-auto-tariffs"
+      ],
+      "photo": []
+    },
+    {
+      "name": "10-faa",
+      "shot": "a",
+      "lowerThird": "Hava ulaşımında teknoloji anlaşması",
+      "category": "DÜNYA • TEKNOLOJİ",
+      "subtitle": "31 ARALIK | AMERİKAN HAVACILIK İDARESİ",
+      "rows": [
+        "Hava trafiği planlamasında yeni anlaşma",
+        "Trafik kontrolü insanlarda kalacak",
+        "İdare: ortalama 12 dakika tasarruf",
+        "Yeni yönetim altyapısı hedefi: 2027 sonu"
+      ],
+      "narration": "Hava ulaşımında da yeni yıl öncesinde duyurulan teknoloji anlaşması gündemde. Amerika Birleşik Devletleri Federal Havacılık İdaresi, hava trafik akışına ilişkin verileri değerlendiren bir şirketle mevcut iş birliğini geliştiren anlaşma imzaladı. Kurum, yeni araçların hava sahasındaki yoğunluğu önceden görmeye ve uçuş planlamasını iyileştirmeye yardımcı olmasını hedefliyor. Öneriler, uzmanlar tarafından değerlendirilerek uygun bulunması halinde ilgili birimlere iletiliyor. Kurum özellikle hava trafik kontrolörlerinin görev ve karar yetkilerinin devam ettiğini vurguluyor. İdarenin kendi değerlendirmesine göre ilk uygulamayla binden fazla uçuşta rota iyileştirmesi yapılmış ve yolcular ortalama on iki dakika kazanmış. Geliştirilen yeni akış yönetimi altyapısının iki bin yirmi yedi sonunda işletilebilir duruma gelmesi hedefleniyor. Bunlar kurumun açıkladığı hedefler ve mevcut uygulamaya ilişkin kendi rakamları.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart"
+      ],
+      "photo": []
+    },
+    {
+      "name": "11-tenis",
+      "shot": "b",
+      "lowerThird": "United Cup'ta Kazakistan eşitliği sağladı",
+      "category": "SPOR • TENİS",
+      "subtitle": "10.13 TSİ | GÜNCEL SKOR",
+      "rows": [
+        "Hırvatistan 1–1 Kazakistan",
+        "Prižmić – Şevçenko: 4-6, 6-3, 6-4",
+        "Putintseva – Vekić: 7-5, 6-3",
+        "Karışık çiftler belirleyici"
+      ],
+      "narration": "Teniste yılın ilk takım organizasyonundan yeni bir sonuç var. Perth'te oynanan Hırvatistan ile Kazakistan karşılaşmasında ilk tekler maçını Hırvatistan'dan Dino Prijmiç kazanmıştı. Kadınlar tekler karşılaşmasında Kazakistan'dan Yuliya Putintseva, Donna Vekiç'i iki sette mağlup etti. Setler yedi beş ve altı üç sonuçlandı. Bu sonuçla A Grubu'ndaki eşleşme bir bir oldu. Turnuvanın resmi bilgi sayfasının sabah güncellemesine göre hangi ülkenin ilk grup karşılaşmasını kazanacağını karışık çiftler mücadelesi belirleyecekti. Turnuvanın diğer eşleşmelerini ve kesin sonuçları spor gündeminde takip edeceğiz.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.unitedcup.com/en/media/news/croatia-kazakhstan-united-cup-2027-friday"
+      ],
+      "photo": []
+    }
+  ],
+  "photos": {
+    "galata": {
+      "file": "galata.jpg",
+      "label": "Galata Köprüsü, İstanbul • Ağustos 2012",
+      "credit": "Stefan64",
+      "license": "CC BY-SA 3.0",
+      "note": "Konum fotoğrafı; 1 Ocak 2027 yürüyüşünü göstermez. creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:GalataBridgeIstanbul.jpg",
+      "sha256": "f7aae22152f79a335f37ec2f02b24ce0a302fe24fd37d8f6d7275c0ff490b3fc"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "date": "2027-01-01",
+  "edition": "12:00",
+  "editorial": "1 Ocak 10.15 TSİ itibarıyla doğrulanmış yeni gelişmeler; resmi belge ve açıklamalara dayalı özgün Türkçe metin. Katılım iddiası açıkça organizasyon açıklaması olarak atfedilmiştir.",
+  "photos": {
+    "galata": {
+      "file": "galata.jpg",
+      "label": "Galata Köprüsü, İstanbul • Ağustos 2012",
+      "credit": "Stefan64",
+      "license": "CC BY-SA 3.0",
+      "note": "Konum fotoğrafı; 1 Ocak 2027 yürüyüşünü göstermez. creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:GalataBridgeIstanbul.jpg",
+      "sha256": "f7aae22152f79a335f37ec2f02b24ce0a302fe24fd37d8f6d7275c0ff490b3fc"
+    }
+  },
+  "voice": "Münevver Şimşek V7 EMA Lightning, same female voice",
+  "music": "none",
+  "sources": [
+    {
+      "title": "Galata'dan yeni açıklama",
+      "sources": [
+        "https://www.trthaber.com/haber/gundem/herkes-sussa-biz-susmayiz-diyen-670-bin-kisi-yilin-ilk-gununde-galata-koprusunde-968734.html",
+        "https://www.trthaber.com/haber/gundem/turkiye-gazzenin-sesi-oluyor-binlerce-kisi-galata-koprusunde-968728.html"
+      ]
+    },
+    {
+      "title": "2027 gelir vergisi tarifesi",
+      "sources": [
+        "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-20.pdf"
+      ]
+    },
+    {
+      "title": "Çalışanlar için yeni istisnalar",
+      "sources": [
+        "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-20.pdf"
+      ]
+    },
+    {
+      "title": "Yeni yılın işletme gündemi",
+      "sources": [
+        "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-20.pdf"
+      ]
+    },
+    {
+      "title": "Taşınmaz satışında güvenli ödeme",
+      "sources": [
+        "https://www.ticaret.gov.tr/haberler/tasinmaz-satislarinda-guvenli-odeme-sistemi-1-ocak-2027-itibariyla-zorunlu-uygulamaya-aliniyor"
+      ]
+    },
+    {
+      "title": "Güvenli ödeme: dikkat edilmesi gerekenler",
+      "sources": [
+        "https://www.ticaret.gov.tr/haberler/tasinmaz-satislarinda-guvenli-odeme-sistemi-1-ocak-2027-itibariyla-zorunlu-uygulamaya-aliniyor"
+      ]
+    },
+    {
+      "title": "Türkiye ile AB arasında yeni gümrük uygulaması",
+      "sources": [
+        "https://www.ticaret.gov.tr/haberler/turkiye-ab-ticaretinde-yeni-donem-gumruk-islemleri-hizlanacak-maliyetler-azalacak",
+        "https://taxation-customs.ec.europa.eu/news/new-agreement-between-eu-and-turkiye-enters-force-1-january-2027-2026-12-21_en"
+      ]
+    },
+    {
+      "title": "AB Konseyi dönem başkanlığı Litvanya'da",
+      "sources": [
+        "https://lithuanian-presidency.consilium.europa.eu/en/programme/programme-of-the-lithuanian-presidency/",
+        "https://lithuanian-presidency.consilium.europa.eu/en/presidency/presidency-of-the-council-of-the-eu/"
+      ]
+    },
+    {
+      "title": "Kanada'dan otomotiv vergisi açıklaması",
+      "sources": [
+        "https://www.pm.gc.ca/en/news/statements/2026/12/31/statement-prime-minister-carney-proposed-us-auto-tariffs"
+      ]
+    },
+    {
+      "title": "Hava ulaşımında teknoloji anlaşması",
+      "sources": [
+        "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart"
+      ]
+    },
+    {
+      "title": "United Cup'ta Kazakistan eşitliği sağladı",
+      "sources": [
+        "https://www.unitedcup.com/en/media/news/croatia-kazakhstan-united-cup-2027-friday"
+      ]
+    }
+  ]
+}
