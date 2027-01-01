@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T06:58:26Z",
+  "updatedAt": "2027-01-01T07:23:26Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -3946,6 +3946,20 @@
       "license": "Club-owned",
       "notes": "Resmî tarihli 9 grup puan tabloları ve fikstür; gerçek lisanslı Akhisar Stadyumu fotoğrafı, Münevver Şimşek V7, 720p30 H264/AAC stereo, müziksiz. Uzak dosya SHA256, boyut, tam decode ve ses doğrulandı.",
       "publishedAt": "2027-01-01T06:58:26Z"
+    },
+    {
+      "id": "83acae631dfadd2afd4fd079527f092968b9442a92f7461c1947dc2c925fe154",
+      "title": "Öğle Haberleri | 10.15 güncellemesi: Galata, ekonomi, dünya, tenis",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 538,
+      "bytes": 23122852,
+      "sha256": "83acae631dfadd2afd4fd079527f092968b9442a92f7461c1947dc2c925fe154",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/183699d7c0c6e0d7ace26a2d8c0f1d0cc64ea422/staging/noon-update-20270101/section08/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/183699d7c0c6e0d7ace26a2d8c0f1d0cc64ea422/staging/noon-update-20270101/section08/rights.json",
+      "license": "Club-owned",
+      "notes": "1 Ocak 10.15 TSİ doğrulanmış 11 yeni gelişme. Münevver Şimşek V7, özgün grafikler ve açıkça tarihli lisanslı Galata arşiv karesi. Kaynaklar ve zamanlar korunmuştur. 720p30 H264/AAC stereo, müziksiz, uzak dosya bağımsız boyut/SHA256/tam decode ve görsel örnek doğrulandı.",
+      "publishedAt": "2027-01-01T07:23:26Z"
     }
   ],
   "retiredIds": [
