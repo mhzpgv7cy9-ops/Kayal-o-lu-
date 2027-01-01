@@ -1,0 +1,46 @@
+{
+  "title": "Çizgi Film Kuşağı • 3 kısa animasyon",
+  "sources": [
+    {
+      "key": "coop",
+      "name": "Flying the Coop",
+      "title_tr": "Kümesten Kaçış",
+      "year": 2021,
+      "creator": "Koral Valladolid (reef.koral)",
+      "licence": "Creative Commons Attribution 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Koral_Valladolid_-_Flying_the_Coop_(2021)_(without_audio_variant).webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Koral_Valladolid_-_Flying_the_Coop_%282021%29_%28without_audio_variant%29.webm",
+      "originalSha256": "b7e8a402d1b86fffcfc903149455ff16ce424d090678d9978533c5e483ac10db",
+      "rightsReview": "Wikimedia Commons review 29 July 2022; original CC BY3.0; no source audio."
+    },
+    {
+      "key": "indigo",
+      "name": "Indigo",
+      "title_tr": "Indigo",
+      "year": 2016,
+      "creator": "Melissa Flores (Raptorraz)",
+      "licence": "Creative Commons Attribution 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Melissa_Flores_-_Indigo_(2016)_(without_audio_variant).webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Melissa_Flores_-_Indigo_%282016%29_%28without_audio_variant%29.webm",
+      "originalSha256": "064d48eb83b2b14a61090c72756ac0b9574f162fd5000f58a130c20583dafca8",
+      "rightsReview": "Wikimedia Commons review 4 October 2024; public CC BY3.0, audio-free variant."
+    },
+    {
+      "key": "fantasmagorie",
+      "name": "Fantasmagorie",
+      "title_tr": "Hayal Dünyası",
+      "year": 1908,
+      "creator": "Émile Cohl",
+      "licence": "Kamu malı • Public Domain Mark",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Fantasmagorie_(1908).webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Fantasmagorie_%281908%29.webm",
+      "originalSha256": "262d0fb913355b5617b949dd2b6f9da445d690cf2ffbe433d56f81b2e7f1b127",
+      "rightsReview": "Wikimedia Commons PD in origin, author died 1938, life+80 years or less and US PD; silent video."
+    }
+  ],
+  "audio": "Original procedurally composed soundtrack; no source audio, no pre-existing music or samples. Original credits retained; source and license shown on separate card for each film.",
+  "edits": "Padded/scaled to 1280x720, original image preserved; new original score; 6 sec identification and credit slate per film."
+}

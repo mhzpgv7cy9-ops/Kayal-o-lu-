@@ -1,0 +1,15 @@
+{
+  "duration": 413.154037,
+  "sha256": "35c79bfdda7818a8945ad130fa47d26022af2460573cda01ecc564bad6fa1edd",
+  "bytes": 41354850,
+  "streams": [
+    "h264 1280x720 30fps",
+    "aac 48000 stereo"
+  ],
+  "lufs": -17.9,
+  "truePeakDBTP": -5.5,
+  "fullDecodePassed": true,
+  "sourceCount": 3,
+  "sourceAudioUsed": false,
+  "originalMusic": true
+}
