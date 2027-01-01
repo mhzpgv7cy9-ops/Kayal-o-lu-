@@ -1,0 +1,19 @@
+{
+  "duration": 207.5,
+  "frames": 6225,
+  "bytes": 9543813,
+  "sha256": "f1289aa654938d142cfe987a8dfc2ca67676291072119e209e454946dd32d876",
+  "lufs": -18.2,
+  "truePeakDBTP": -5.6,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Manisa Kuvay\u0131 Milliye ve Cumhuriyet An\u0131t\u0131 \u2022 29.04.2024",
+    "Manisa Kuvay\u0131 Milliye ve Cumhuriyet An\u0131t\u0131 \u2022 29.04.2024",
+    "Akhisar Stadyumu \u2022 18.11.2018"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}

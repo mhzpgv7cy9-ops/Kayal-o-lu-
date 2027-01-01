@@ -1,0 +1,62 @@
+{
+  "date": "2027-01-01",
+  "programme": "Ara Haber",
+  "section": "05",
+  "sourceAsOf": "14.14 TSİ",
+  "sources": [
+    {
+      "title": "MANİSA | SOMA’DA YENİ YILA GÖREV BAŞINDA GİRENLER",
+      "urls": [
+        "https://www.haberler.com/amp/soma-kaymakami-koc-yeni-yil-ziyaretinde-personel-20581396-haberi/",
+        "https://www.nhaberizmir.com/soma-kaymakami-koc-yeni-yili-madencilerle-ve-personelle-karsiladi"
+      ]
+    },
+    {
+      "title": "MANİSA | KENTTE YENİ YIL TEDBİRLERİ",
+      "urls": [
+        "https://yerel-haberler.haberturk.com/manisa-haberleri/manisa-valisi-ozkan-yilbasi-tedbirlerini-inceledi-119567863",
+        "https://www.manisameydangazetesi.com.tr/vali-ozkandan-gorev-basindaki-personele-ve-suruculere-yeni-yil-tebrigi/112195"
+      ]
+    },
+    {
+      "title": "MANİSA | BEBEK DOSTU DESTEKLEYİCİ KURULUŞ",
+      "urls": [
+        "https://manisaism.saglik.gov.tr/TR-401582/anne-sutunun-tesviki-ve-bebek-dostu-saglik-kuruluslari-programi.html"
+      ]
+    },
+    {
+      "title": "EGE | YARIN YEREL KUVVETLİ YAĞIŞ UYARISI",
+      "urls": [
+        "https://www.mgm.gov.tr/tahmin/uyari-goster.aspx?sN=27010690y"
+      ]
+    },
+    {
+      "title": "MANİSA | PAZAR GÜNÜ SPOR VE KÜLTÜR TAKVİMİ",
+      "urls": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2",
+        "https://manisaaskf.com.tr/fikstur?season=1&league=4&group=28&week=11"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "manisa.jpg",
+      "label": "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024",
+      "credit": "BSRF",
+      "license": "CC BY-SA 4.0",
+      "note": "Kent görüntüsü. creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuva-yi_Milliye_Monument_01.jpg",
+      "sha256": "0550a8e9b77bb255105d5cb3aa66f4df328396dc1f9ced9456798b9c4535f602"
+    },
+    {
+      "file": "akhisar.jpg",
+      "label": "Akhisar Stadyumu • 18.11.2018",
+      "credit": "Sakhalinio",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • arşiv fotoğrafı, yeniden boyutlandırılmış",
+      "source": "https://commons.wikimedia.org/wiki/File:Spor_Toto_Akhisar_Stadyumu_20181118_(1).jpg",
+      "sha256": "dbd6d27b011ed20565354daf2febd9ab93c5a85e755e5539eb20f2cd0ea53eb1"
+    }
+  ],
+  "audio": "Özgün haber metni, onaylı Münevver V7 yapay zekâ sesi; müzik yok."
+}
