@@ -1,0 +1,62 @@
+{
+  "date": "2027-01-01",
+  "programme": "Münevver Şimşek'le Ana Haber",
+  "section": "01",
+  "sourceAsOf": "15.05 TSİ",
+  "sources": [
+    {
+      "title": "1 OCAK 2027 | MANİSA GÜNDEMİ",
+      "urls": [
+        "https://www.haberler.com/amp/manisa-da-2027-cks-basvurulari-sona-erdi-akhisar-20581824-haberi/",
+        "https://www.nethaber.com.tr/haber/saruhanlida-yol-yenileme-calismalari-tamamlandi-1082484",
+        "https://www.haberler.com/amp/soma-kaymakami-koc-yeni-yil-ziyaretinde-personel-20581396-haberi/",
+        "https://enkayseri.com/haber/64557/alasehir-kizilay-dan-2026-da-milyonluk-yardim-seferberligi"
+      ]
+    },
+    {
+      "title": "AKHİSAR VE SALİHLİ | ÇİFTÇİ KAYITLARI",
+      "urls": [
+        "https://www.haberler.com/amp/manisa-da-2027-cks-basvurulari-sona-erdi-akhisar-20581824-haberi/",
+        "https://24sondakika.com/gundem/manisada-2027-cks-basvurulari-sona-erdi-akhisar-ve-salihli-odalari-ziyaret-edildi-264039"
+      ]
+    },
+    {
+      "title": "SARUHANLI | DÖRT MAHALLEDE YOL YENİLEME",
+      "urls": [
+        "https://www.nethaber.com.tr/haber/saruhanlida-yol-yenileme-calismalari-tamamlandi-1082484",
+        "https://ihavideo.com.tr/Video/Detay/2051275-saruhanlinin-dort-mahallesinde-yollar-yenilendi"
+      ]
+    },
+    {
+      "title": "SOMA | YENİ YILA GÖREV BAŞINDA GİRENLER",
+      "urls": [
+        "https://www.haberler.com/amp/soma-kaymakami-koc-yeni-yil-ziyaretinde-personel-20581396-haberi/",
+        "https://www.pembepusula.org/soma-kaymakami-koc-yeni-yila-gorev-basinda-girenleri-unutmadi/672226"
+      ]
+    },
+    {
+      "title": "ALAŞEHİR | KIZILAY’IN 2026 ÇALIŞMALARI",
+      "urls": [
+        "https://enkayseri.com/haber/64557/alasehir-kizilay-dan-2026-da-milyonluk-yardim-seferberligi"
+      ]
+    },
+    {
+      "title": "MANİSA | KÜTÜPHANE ÇALIŞMA SAATLERİ",
+      "urls": [
+        "https://yerel-haberler.haberturk.com/manisa-haberleri/sehzadeler-belediyesi-kutuphanesinde-yilbasi-duzenlemesi-119566292"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "manisa.jpg",
+      "label": "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024",
+      "credit": "BSRF",
+      "license": "CC BY-SA 4.0",
+      "note": "Kent görüntüsü. creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuva-yi_Milliye_Monument_01.jpg",
+      "sha256": "0550a8e9b77bb255105d5cb3aa66f4df328396dc1f9ced9456798b9c4535f602"
+    }
+  ],
+  "rights": "Özgün Türkçe haber metni, lisanslı arşiv fotoğrafları, Münevver Şimşek yapay zekâ sunucu; müzik yok."
+}
