@@ -1,0 +1,166 @@
+{
+  "headlines": [
+    {
+      "name": "00-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Futbol ekonomisi",
+      "display": "31 Aralık 2026 • Harcama limitleri",
+      "photo": null,
+      "narration": "Sporun Manşetleri devam ediyor. Kerem, Fotomaç'ın bugünkü birinci sayfasında Süper Lig transfer limitlerinin açıklandığına dair bir başlık da var. Türkiye Futbol Federasyonunun Kulüp Lisans Kurulu, yılın son günü Süper Lig ve birinci lig için yeni takım harcama limitlerini duyurdu. Bu tablolar futbol ekonomisine dair konuşurken önemli, çünkü gazetede yer alan bir transfer fiyatıyla bir kulübün sezonluk harcama limitini aynı şey olarak görmememiz gerekiyor."
+    },
+    {
+      "name": "01-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Süper Lig'in en yüksek limitleri",
+      "display": "Galatasaray 11,695 • Fenerbahçe 11,410 milyar TL",
+      "photo": null,
+      "narration": "Galatasaray için belirlenen sezonluk limit yaklaşık on bir milyar altı yüz doksan beş milyon lira, Fenerbahçe için ise on bir milyar dört yüz on milyon lira olarak duyuruldu. Bu iki rakam birbirine yakın olsa da her kulübün mevcut mali yükümlülükleri ve daha önce yaptığı harcamalar farklı. Dolayısıyla yalnızca limit büyüklüğüne bakarak bugün hangi takım ne kadar yeni transfer harcaması yapabilir sorusuna cevap verilemez. Burada toplam izin verilen harcama çerçevesinden söz ediyoruz."
+    },
+    {
+      "name": "02-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Beşiktaş ve Trabzonspor",
+      "display": "7,039 • 4,469 milyar TL",
+      "photo": null,
+      "narration": "Beşiktaş'ın limiti yaklaşık yedi milyar otuz dokuz milyon lira, Trabzonspor'unki dört milyar dört yüz altmış dokuz milyon lira. Dört büyük takım arasındaki bu fark, tüm oyuncu ihtiyaçlarını yalnızca yüksek bonservis ödeyerek karşılamanın gerekli olmadığı fikrini de gündeme getiriyor. Genç futbolcuların gelişimi, sağlıklı sözleşme planlaması ve mevcut oyuncuların veriminden yararlanmak da kadro oluşturmanın yolları. Ayrıca transferde ücretin dışında oyuncunun maaş ve diğer sözleşme yükümlülükleri hesaba katılır."
+    },
+    {
+      "name": "03-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Anadolu kulüpleri",
+      "display": "Çorum FK 4,104 • Rizespor 2,596 milyar TL",
+      "photo": null,
+      "narration": "Tabloda Anadolu futbolu açısından da dikkat çekici rakamlar bulunuyor. Çorum Futbol Kulübünün limiti dört milyar yüz dört milyon lira civarında. Çaykur Rizespor için iki milyar beş yüz doksan altı milyon lira, Başakşehir için iki milyar iki yüz seksen altı milyon lira belirlendi. Ligdeki sıralamadan bağımsız olarak kulüplerin mali çerçevelerinin farklı olması, gelir yapısının ve federasyonun hesaplama esaslarının önemini gösterir. Bu rakamlar ligde toplanmış puanların karşılığı değildir."
+    },
+    {
+      "name": "04-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Orta grup kulüpleri",
+      "display": "Samsun 1,854 • Amed 1,619 • Konya 1,259 milyar TL",
+      "photo": null,
+      "narration": "Samsunspor'un limiti yaklaşık bir milyar sekiz yüz elli dört milyon lira. Amedspor için bir milyar altı yüz on dokuz milyon, Konyaspor için bir milyar iki yüz elli dokuz milyon lira. Bir taraftan kupa maçlarına hazırlanan takımlar, öte yandan sezonun ikinci yarısı için kadrolarını gözden geçiriyor. Benim futbol ekonomisi açısından önemsediğim konu, sezon içinde bir transferin yaratacağı yeni yükümlülüğün uzun vadeli planlara uygun olması. Sadece altı aylık performansı düşünmek yeterli olmayabilir."
+    },
+    {
+      "name": "05-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Diğer Süper Lig kulüpleri",
+      "display": "Kocaeli 1,090 • Alanya 1,068 • Erzurum 1,025 milyar TL",
+      "photo": null,
+      "narration": "Kocaelispor için belirlenen sınır yaklaşık bir milyar doksan milyon lira, Alanyaspor için bir milyar altmış sekiz milyon lira. Gençlerbirliği ile Erzurumspor'un limitleri bir milyar yirmi beş milyon lira seviyesinde. Bu kulüplerin bütçe olanaklarını birbirlerinden farklı sportif hedeflere göre kullanmaları mümkün. Sezon sonu küme düşmeme hedefiyle hareket etmekle Avrupa kupalarına katılmayı amaçlamak aynı kadro planını gerektirmez. Oyuncu seçimi de bu hedeflere göre biçimlenir."
+    },
+    {
+      "name": "06-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Ege temsilcisi ve diğer kulüpler",
+      "display": "Göztepe 969 • Gaziantep 935 • Eyüp 935 milyon TL",
+      "photo": null,
+      "narration": "Ege temsilcisi Göztepe'nin takım harcama limiti yaklaşık dokuz yüz altmış dokuz milyon lira. Gaziantep ve Eyüpspor için dokuz yüz otuz beş milyon, Kasımpaşa için dokuz yüz yirmi altı milyon lira civarında rakamlar açıklandı. Bu tabloda her kulüp açısından aynı mali talimatın uygulanması önemli, fakat her kulübün gelirlerinin ve finansal durumunun aynı olduğu söylenemez. Kulüplerin şartları gerçekleştiğinde limit artırım başvurusu yapabilmesine ilişkin federasyon düzenlemesi de bulunuyor."
+    },
+    {
+      "name": "07-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "1. Lig mali tablosu",
+      "display": "Manisa FK 180.006.408 TL",
+      "photo": null,
+      "narration": "Gelelim Manisa'yı yakından ilgilendiren birinci lig tablosuna. Manisa Futbol Kulübü için yeni harcama limiti yüz seksen milyon altı bin dört yüz sekiz lira olarak açıklandı. Elbette Manisa'daki futbolseverler öncelikle takımın sahadaki performansını takip ediyor. Ancak bu rakam bir kulübün kadro planlamasının mali çerçevesini anlamak açısından da değerli. Bu çerçevede altyapıdan yetişen oyuncuların profesyonel futbol ortamına hazırlanması yerel futbol açısından özel önem taşıyor."
+    },
+    {
+      "name": "08-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "1. Lig'in yüksek limitli ekipleri",
+      "display": "Bursaspor 1.058 • Antalya 805 • Kayseri 678 milyon TL",
+      "photo": null,
+      "narration": "Birinci ligde Bursaspor bir milyar elli sekiz milyon liralık limit ile dikkat çekiyor. Antalyaspor'un limiti yaklaşık sekiz yüz beş milyon, Kayserispor'unki altı yüz yetmiş sekiz milyon lira. Batman Petrolspor altı yüz yirmi dört milyon lira civarında bir limite sahip. Bu rakamlar kendi başlarına takım kalitesi veya sezon sonunda oluşacak sıralama hakkında kesin sonuç vermez. Futbolun güzelliği de burada. Doğru kurulan bir takım sahadaki emeğiyle birçok beklentiyi değiştirebilir."
+    },
+    {
+      "name": "09-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "1. Lig'in diğer bütçeleri",
+      "display": "Esenler 544 • Sivas 537 • Bodrum 501 milyon TL",
+      "photo": null,
+      "narration": "Birinci ligin diğer takımlarından Esenler Erokspor için yaklaşık beş yüz kırk dört milyon lira, Sivasspor için beş yüz otuz yedi milyon, Bodrum Futbol Kulübü için beş yüz bir milyon lira sınır açıklandı. Iğdır dört yüz seksen bir milyon, Sarıyer üç yüz yetmiş altı milyon lira civarında yer alıyor. Karagümrük, Muğlaspor ve Mardin için yaklaşık iki yüz yetmiş sekiz milyon liralık limitler duyuruldu. Tablonun farklı ekipleri karşılaştırırken neyi ifade ettiğine dikkat etmek gerekir."
+    },
+    {
+      "name": "10-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Manisa'da sürdürülebilir kadro",
+      "display": "Altyapı • Yerel kaynaklar",
+      "photo": null,
+      "narration": "Kerem, birinci ligdeki mali limit tablosunu Manisa'nın amatör kulüpleriyle karıştırmamak da önemli. Profesyonel takım harcama limiti ilan edilen rakamları, yerel amatör takımın transfer bütçesi gibi okuyamayız. Ama sürdürülebilir spor anlayışı bütün seviyelerde benzer sorular doğuruyor. Kulübün gelirleri nasıl çeşitlendirilir, gençlere nasıl düzenli antrenman olanağı sağlanır, tesisler nasıl kullanılır, ulaşım masrafları ve ekipman nasıl yönetilir? Bunların her biri farklı liglerde takımın başarısına katkı sağlayabilir."
+    },
+    {
+      "name": "11-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Süper Kupa heyecanı",
+      "display": "4 Ocak • Galatasaray – Konyaspor",
+      "photo": null,
+      "narration": "Gazetelerin önemli gündemlerinden bir diğeri de Süper Kupa. Dört Ocak Pazartesi günü saat yirmi otuzda Yeni Adana Stadyumu'nda Galatasaray ile Konyaspor karşılaşacak. İlk yarı finalin galibi Antalya'daki finale gidecek. Galatasaray geçen sezon lig şampiyonu, Konyaspor ise Türkiye Kupası finalistiydi. Bu turnuvada her iki takım açısından kupaya ulaşmak için iki maç kazanmak gerekiyor. Uzun lig maratonundan farklı olarak maç içindeki küçük ayrıntılar çok daha belirleyici hale gelebilir."
+    },
+    {
+      "name": "12-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Süper Kupa ikinci yarı finali",
+      "display": "5 Ocak 20.30 • Trabzonspor – Fenerbahçe",
+      "photo": null,
+      "narration": "Salı günü ikinci yarı final İzmir'de. Trabzonspor ile Fenerbahçe Gürsel Aksel Spor ve Sağlıklı Yaşam Merkezinde saat yirmi otuzda karşılaşacak. Trabzonspor geçen sezon Türkiye Kupası'nı kazanmıştı, Fenerbahçe ise ligi ikinci sırada tamamlamıştı. Federasyonun açıklamasına göre bu dört takımlı format son kez uygulanıyor. Tek maçlık mücadelede sonuca göre bir sonraki tur belli olacağı için oyun planını iyi uygulamak ve maç boyunca konsantrasyonu korumak büyük önem taşıyacak."
+    },
+    {
+      "name": "13-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Süper Kupa finali",
+      "display": "9 Ocak • Antalya Stadyumu",
+      "photo": null,
+      "narration": "İki yarı finalin galibi dokuz Ocak Cumartesi günü Antalya Stadyumu'nda buluşacak. Fotomaç'ın bugün kupaya üç gün kaldığını hatırlatan haberini bu takvimle birlikte ele alıyoruz. Yarı final maçlarında hangi takımın kazanacağını şimdiden söylemek mümkün değil, ama takvim belli. Her iki maçın galibi açısından finalden önceki toparlanma süreci de önemli. Organizasyonun farklı kentlerde yapılması Adana, İzmir ve Antalya'daki futbolseverlerin ilgisini artırabilecek bir unsur."
+    },
+    {
+      "name": "14-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Türkiye Kupası 1. gün",
+      "display": "12 Ocak • 15.30 / 18.00 / 20.30",
+      "photo": null,
+      "narration": "Süper Kupa'nın ardından Türkiye Kupası'nda son on altı turu başlayacak. On iki Ocak Salı günü saat on beş otuzda Konyaspor ile Erzurumspor, saat on sekizde Amedspor ile Samsunspor, akşam yirmi otuzda Gaziantep Futbol Kulübü ile Galatasaray karşılaşacak. Kupa formatı grup usulü değil, doğrudan eleme temelli. Her karşılaşmanın kendi hikayesi olacak. Ligdeki konumlarına bakılmaksızın sahada bir üst tura çıkma mücadelesi verecek altı takım var."
+    },
+    {
+      "name": "15-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Türkiye Kupası 2. gün",
+      "display": "13 Ocak • 3 eşleşme",
+      "photo": null,
+      "narration": "On üç Ocak Çarşamba günü program saat on beş otuzda Gençlerbirliği ile İstanbul Başakşehir karşılaşmasıyla başlayacak. Saat on sekizde Çorum Futbol Kulübü Trabzonspor'u ağırlayacak. Yirmi otuzda ise Fenerbahçe ile Kocaelispor'un maçı var. Gençlerbirliği açısından yeni transferleriyle kadrosunu nasıl şekillendireceği de izlenen başlıklardan biri olacak. Kocaelispor, Samsunspor ve Amedspor gibi ekiplerin kendi futbol planlarıyla kupa heyecanının bir parçası olması turnuvaya çeşitlilik katıyor."
+    },
+    {
+      "name": "16-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Türkiye Kupası 3. gün",
+      "display": "14 Ocak • Rize–Alanya / Kasımpaşa–Beşiktaş",
+      "photo": null,
+      "narration": "Son iki eşleşme on dört Ocak Perşembe günü oynanacak. Program saat on yedide Çaykur Rizespor ile Alanyaspor'u bir araya getirecek. Akşam yirmi otuzda ise Kasımpaşa ve Beşiktaş karşılaşacak. Sekiz maçın tamamlanmasıyla çeyrek finale yükselecek sekiz takım belli olacak. Türkiye Kupası'nın önemli yanlarından biri farklı lig seviyelerinden gelen ekipleri bir araya getirebilmesi. Bu turda yoluna devam eden takımların lig performansından ayrı bir kupa sınavı vereceğini görüyoruz."
+    },
+    {
+      "name": "17-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Profesyonel liglerin dönüşü",
+      "display": "1. Lig 8 Ocak • Süper Lig 15 Ocak",
+      "photo": null,
+      "narration": "Takvimde son olarak profesyonel liglerin ikinci yarı başlangıçlarını hatırlatalım. Birinci ligde sekiz Ocak, Süper Lig'de on beş Ocak tarihi programda yer alıyor. İkinci ve üçüncü ligde de Ocak ayının ortasında mücadeleler yeniden başlayacak. Kupa maçlarıyla lig maçlarının yakın tarihlerde oynanması, kulüplerin kadro ve antrenman planlarını önemli hale getiriyor. Futbol ekonomisi ve kupa gündemini burada tamamlayıp birazdan farklı branşlara geçeceğiz."
+    }
+  ]
+}
