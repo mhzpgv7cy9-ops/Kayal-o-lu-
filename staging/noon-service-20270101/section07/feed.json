@@ -1,0 +1,231 @@
+{
+  "headlines": [
+    {
+      "name": "01-wage",
+      "shot": "c",
+      "lowerThird": "2027 ASGARİ ÜCRETİ BUGÜN YÜRÜRLÜKTE",
+      "category": "EKONOMİ",
+      "subtitle": "1 Ocak 2027 • yürürlük ve takvim",
+      "rows": [
+        "2027 net: 36.521,10 TL",
+        "2027 brüt: 42.966,00 TL",
+        "2026 net: 28.075,50 TL",
+        "Artış: %30,08"
+      ],
+      "photo": [],
+      "narration": "Yeni yılın çalışma hayatını doğrudan ilgilendiren başlıklarına geçiyoruz. Bugün itibarıyla iki bin yirmi yedi yılı asgari ücret tutarı yürürlüğe girdi. Çalışma ve Sosyal Güvenlik Bakanlığının yayımladığı hesaplama tablosunda aylık net asgari ücret otuz altı bin beş yüz yirmi bir lira on kuruş, brüt ücret ise kırk iki bin dokuz yüz altmış altı lira olarak gösteriliyor. Geçen yıl net asgari ücret yirmi sekiz bin yetmiş beş lira elli kuruştu. İki yılın aylık net tutarları arasındaki fark sekiz bin dört yüz kırk beş lira altmış kuruş. Nominal artış oranı yüzde otuzdan biraz fazla olarak açıklanmıştı.",
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://csgb.gov.tr/yayinlar/calisma-hayati-istatistikleri-e-bulteni/aralik-2026/index.html",
+        "https://www.csgb.gov.tr/tr/haberler/2027-yilinda-gecerli-olacak-yeni-asgari-ucret-36-bin-521-lira-olarak-belirlendi/"
+      ]
+    },
+    {
+      "name": "02-gross",
+      "shot": "a",
+      "lowerThird": "ASGARİ ÜCRET | BRÜT VE NET TUTAR",
+      "category": "EKONOMİ",
+      "subtitle": "1 Ocak 2027 • yürürlük ve takvim",
+      "rows": [
+        "Brüt 42.966,00 TL",
+        "Net 36.521,10 TL",
+        "Aradaki fark 6.444,90 TL"
+      ],
+      "photo": [],
+      "narration": "Asgari ücretin brüt ve net tutarları arasındaki farkı da açıklayalım. Brüt ücret, çalışanın ücret hesabında kesintilerden önceki tutarı gösteriyor. Net ücret ise asgari ücret hesabındaki kesintiler uygulandıktan sonra ortaya çıkan miktar. Bakanlığın bu yılki tablosunda iki tutar arasındaki fark altı bin dört yüz kırk dört lira doksan kuruş. İşverenin ödediği toplam maliyet ise brüt ücretten farklı bir hesaplama. Çalışanın işe başlama tarihi, çalışma süresi, varsa fazla mesai ve iş sözleşmesinden doğan diğer ödemeler kişisel bordronun ayrıca incelenmesini gerektiriyor. Ekrandaki rakamlar resmi standart aylık asgari ücret hesabıdır.",
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://csgb.gov.tr/yayinlar/calisma-hayati-istatistikleri-e-bulteni/aralik-2026/index.html"
+      ]
+    },
+    {
+      "name": "03-cost",
+      "shot": "b",
+      "lowerThird": "İŞVEREN MALİYETİ | RESMÎ TABLO",
+      "category": "EKONOMİ",
+      "subtitle": "1 Ocak 2027 • yürürlük ve takvim",
+      "rows": [
+        "İmalat, indirim koşullu: 51.022,13 TL",
+        "Diğer sektörler, koşullu: 52.311,11 TL",
+        "Prim indirimsiz: 53.170,43 TL"
+      ],
+      "photo": [],
+      "narration": "Bakanlığın yeni ücret tablosunda işveren maliyetleri de ayrı ayrı yer alıyor. İmalat sektöründe beş puanlık sosyal güvenlik primi indirimi uygulanması halinde bir asgari ücretlinin aylık toplam maliyeti yaklaşık elli bir bin yirmi iki lira. Diğer sektörlerde iki puanlık indirim varsayımıyla yaklaşık elli iki bin üç yüz on bir lira gösteriliyor. Prim indiriminin uygulanmadığı hesapta ise bu tutar elli üç bin yüz yetmiş lirayı aşıyor. Bunlar farklı prim koşullarına göre yapılmış resmi örnek hesaplar. Bu maliyetlerin tamamı çalışanın cebine giren ücret değildir.",
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://csgb.gov.tr/yayinlar/calisma-hayati-istatistikleri-e-bulteni/aralik-2026/index.html"
+      ]
+    },
+    {
+      "name": "04-support",
+      "shot": "c",
+      "lowerThird": "ASGARİ ÜCRET DESTEĞİ",
+      "category": "EKONOMİ",
+      "subtitle": "1 Ocak 2027 • yürürlük ve takvim",
+      "rows": [
+        "Bakanlık açıklaması: aylık 2.270 TL",
+        "2027 uygulaması",
+        "İşveren desteği ile net ücret farklıdır"
+      ],
+      "photo": [],
+      "narration": "Asgari ücretin açıklanması sırasında hükümetin işverenlere yönelik aylık asgari ücret desteğini iki bin iki yüz yetmiş liraya çıkarma kararı aldığı da bildirilmişti. Bu destek, işverenlerin iş gücü maliyetlerine ilişkin bir uygulama olarak açıklanıyor. Net asgari ücretle aynı kalem değildir. İlgili uygulama koşulları ve işverenin durumuna göre yararlanma ayrıntıları ayrıca belirleniyor. Yeni yılın ilk gününde çalışma hayatının ekonomi gündemi açısından en önemli konularından biri, hem çalışanların ücret artışı hem de işletmelerin artan iş gücü maliyetleri oldu.",
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://www.csgb.gov.tr/tr/haberler/2027-yilinda-gecerli-olacak-yeni-asgari-ucret-36-bin-521-lira-olarak-belirlendi/"
+      ]
+    },
+    {
+      "name": "05-budget",
+      "shot": "a",
+      "lowerThird": "2027 GENEL BÜTÇE | RESMÎ RAKAMLAR",
+      "category": "EKONOMİ",
+      "subtitle": "1 Ocak 2027 • yürürlük ve takvim",
+      "rows": [
+        "Genel bütçe idarelerine ödenek: 27,064 trilyon TL",
+        "Genel bütçe gelir tahmini: 23,183 trilyon TL",
+        "Fark: yaklaşık 3,881 trilyon TL"
+      ],
+      "photo": [],
+      "narration": "Bugün yürürlüğe giren merkezi yönetim bütçe kanununun ilk maddesindeki rakamlara da bakalım. Genel bütçe kapsamındaki kamu idarelerine yaklaşık yirmi yedi trilyon altmış dört milyar liralık ödenek verilmiş durumda. İkinci maddede aynı genel bütçenin gelirleri yaklaşık yirmi üç trilyon yüz seksen üç milyar lira olarak tahmin ediliyor. Bu iki genel bütçe kalemi arasındaki fark yaklaşık üç trilyon sekiz yüz seksen bir milyar lira. Kanunun denge maddesinde bu farkın net borçlanma yoluyla karşılanacağı düzenleniyor. Ekrandaki hesap genel bütçe cetveline ait olup bütün merkezi yönetimin birleştirilmiş hesabıyla karıştırılmamalı.",
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://www.sbb.gov.tr/wp-content/uploads/2026/12/1-2027-Yili-Merkezi-Yonetim-Butce-Kanunu.pdf",
+        "https://resmigazete.gov.tr/fihrist?mukerrer=1&tarih=2026-12-31"
+      ]
+    },
+    {
+      "name": "06-budget-categories",
+      "shot": "b",
+      "lowerThird": "BÜTÇE | AYRI ÖDENEK GRUPLARI",
+      "category": "EKONOMİ",
+      "subtitle": "1 Ocak 2027 • yürürlük ve takvim",
+      "rows": [
+        "Özel bütçeli idarelere: 2,359 trilyon TL",
+        "Düzenleyici kurumlara: 115,220 milyar TL",
+        "Ödenekler; yıl boyunca uygulama"
+      ],
+      "photo": [],
+      "narration": "Bütçe kanununda genel bütçeli kamu idareleri dışında özel bütçeli idareler ve düzenleyici, denetleyici kurumlara ilişkin ödenekler ayrı kalemler halinde bulunuyor. Özel bütçeli idarelere yaklaşık iki trilyon üç yüz elli dokuz milyar lira, düzenleyici ve denetleyici kurumlara yaklaşık yüz on beş milyar iki yüz yirmi milyon lira ödenek ayrılmış durumda. Bu tutarlar bütçe kanununda yer alan planlanmış ödenekler. Harcamaların nihai gerçekleşmesi, iki bin yirmi yedi yılı boyunca ilgili kamu kurumlarının bütçe uygulaması sonucunda ortaya çıkacak.",
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://www.sbb.gov.tr/wp-content/uploads/2026/12/1-2027-Yili-Merkezi-Yonetim-Butce-Kanunu.pdf"
+      ]
+    },
+    {
+      "name": "07-inflation",
+      "shot": "c",
+      "lowerThird": "ARALIK ENFLASYONU | 4 OCAK TAKVİMİ",
+      "category": "EKONOMİ",
+      "subtitle": "1 Ocak 2027 • yürürlük ve takvim",
+      "rows": [
+        "4 Ocak Pazartesi • 10.00",
+        "Aralık 2026 TÜFE ve Yİ-ÜFE",
+        "2026 yılı enflasyon verileri"
+      ],
+      "photo": [],
+      "narration": "Ekonominin yeni yıldaki ilk önemli veri açıklamalarından biri pazartesi günü yapılacak. Dört Ocak'ta Türkiye İstatistik Kurumunun aralık ayına ilişkin tüketici ve yurt içi üretici fiyat endeksi verilerini açıklaması planlanıyor. Aralık verisiyle geçen yılın on iki aylık fiyat değişimi ve yılın ikinci yarısının enflasyon oranı hesaplanmış olacak. Bu veri, memur ve emekli ücretlerine ilişkin uygulanacak artış hesaplamaları açısından da önem taşıyor. Bugün henüz yeni oranlar açıklanmadı. Bu nedenle resmi gerçekleşme açıklanmadan bir zam oranını kesinleşmiş gibi aktarmak doğru olmaz. Pazartesi günü açıklanan verileri ekonomi gündeminde ele alacağız.",
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://www.haberturk.com/bilgi/foto/aralik-ayi-enflasyon-verisi-aciklanma-tarihi-belli-oldu-tuik-aralik-enflasyonu-ne-zaman-aciklayacak-2027-emekli-zammi-ve-kira-artis-orani-ne-zaman-belli-olacak-3938578"
+      ]
+    },
+    {
+      "name": "08-ppk",
+      "shot": "a",
+      "lowerThird": "MERKEZ BANKASI | OCAK TOPLANTI TAKVİMİ",
+      "category": "EKONOMİ",
+      "subtitle": "1 Ocak 2027 • yürürlük ve takvim",
+      "rows": [
+        "21 Ocak: Para Politikası Kurulu",
+        "28 Ocak: toplantı özeti",
+        "11 Şubat: Enflasyon Raporu"
+      ],
+      "photo": [],
+      "narration": "Türkiye Cumhuriyet Merkez Bankası'nın iki bin yirmi yedi yılı toplantı takviminde ilk Para Politikası Kurulu toplantısı yirmi bir Ocak Perşembe günü yer alıyor. Toplantı özetinin yirmi sekiz Ocak'ta, yılın ilk Enflasyon Raporunun da on bir Şubat'ta yayımlanması planlandı. Merkez Bankası, yeni yıl için sekiz kurul toplantısı öngören para politikası takvimini daha önce kamuoyuyla paylaşmıştı. Kurul toplantısında alınan karar ve kısa gerekçesi aynı gün açıklanıyor. Böylece Ocak ayındaki enflasyon verileri ve yılın ilk kurul kararı, ekonomiyi takip edenlerin ajandasında farklı tarihler olarak yer alıyor.",
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Main%2BMenu/Temel%2BFaaliyetler/Para%2BPolitikasi/PPK/2027",
+        "https://www.tcmb.gov.tr/wps/wcm/connect/ea5d7e65-1943-4d8e-9178-3a1b3e1010db/2027_Para_Politikas%C4%B1_Metni.pdf?MOD=AJPERES"
+      ]
+    },
+    {
+      "name": "09-birth",
+      "shot": "b",
+      "lowerThird": "DOĞUM YARDIMI | OCAK UYGULAMASI",
+      "category": "KAMU HİZMETLERİ",
+      "subtitle": "1 Ocak 2027 • yürürlük ve takvim",
+      "rows": [
+        "İlk çocuk: 5.000 TL tek sefer",
+        "İkinci çocuk: aylık 2.000 TL",
+        "3. ve sonraki çocuk: aylık 5.000 TL",
+        "Hak sahipliği ve başvuru koşulları geçerli"
+      ],
+      "photo": [],
+      "narration": "Yeni yılda ailelere yönelik doğum yardımı uygulaması da gündemde. Aile ve Sosyal Hizmetler Bakanlığının yayımladığı bilgilendirmeye göre, şartları sağlayan aileler için ilk çocukta tek seferlik beş bin liralık yardım, ikinci çocukta çocuk beş yaşını tamamlayana kadar aylık iki bin lira, üçüncü ve sonraki çocuklarda aylık beş bin liralık destek öngörülüyor. Bu yardımlar otomatik olarak her durumda aynı biçimde ödenmez; programın hak sahipliği, başvuru ve süre şartları bulunuyor. Başvurularla ilgili ayrıntılı bilgiyi Bakanlığın resmi açıklamalarından ve e Devlet hizmetinden almak mümkün.",
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://www.aile.gov.tr/sss/sosyal-yardimlar-genel-mudurlugu/yeni-dogum-yardimi",
+        "https://www.aa.com.tr/tr/gundem/yeni-yilin-ilk-bebekleri-dunyaya-geldi/4177556"
+      ]
+    },
+    {
+      "name": "10-meb",
+      "shot": "c",
+      "lowerThird": "EĞİTİM | OCAK AYI OKUL TAKVİMİ",
+      "category": "EĞİTİM",
+      "subtitle": "1 Ocak 2027 • yürürlük ve takvim",
+      "rows": [
+        "22 Ocak: birinci dönem sonu",
+        "25 Ocak – 5 Şubat: yarıyıl tatili",
+        "8 Şubat: ikinci dönem",
+        "8–12 Mart: ikinci ara tatil"
+      ],
+      "photo": [],
+      "narration": "Eğitim takviminde de Ocak ayı önemli. Milli Eğitim Bakanlığının açıkladığı çalışma takvimine göre, okullarda birinci dönem yirmi iki Ocak Cuma günü sona erecek. Yarıyıl tatili yirmi beş Ocak Pazartesi başlayıp beş Şubat Cuma günü bitecek. İkinci dönem sekiz Şubat Pazartesi başlayacak. Martın sekizi ile on ikisi arasındaki günler de ikinci dönem ara tatili olarak belirlenmiş durumda. Bugün resmi tatil nedeniyle öğrenciler ders başında değil. Yeni haftadan itibaren dönem sonu yaklaşırken öğrencilerin sınav ve karne hazırlıkları devam edecek.",
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://www.meb.gov.tr/2026-2027-egitim-ogretim-yili-takvimi-aciklandi/haber/41057/trtr",
+        "https://nizip.meb.gov.tr/www/2026-kasim-ara-tatili-sona-erdi-ogrenciler-yeniden-ders-basi-yapti/icerik/1685/tr"
+      ]
+    },
+    {
+      "name": "11-exams",
+      "shot": "a",
+      "lowerThird": "2027 SINAV TAKVİMİ | OCAK BAŞVURULARI",
+      "category": "EĞİTİM",
+      "subtitle": "1 Ocak 2027 • yürürlük ve takvim",
+      "rows": [
+        "6 Ocak: MEB EKYS başvuruları",
+        "12 Ocak: YÖKDİL/1 başvuruları",
+        "13 Ocak: MSÜ başvuruları"
+      ],
+      "photo": [],
+      "narration": "Sınav hazırlığı yapan adaylar için Ölçme, Seçme ve Yerleştirme Merkezi'nin yayımladığı iki bin yirmi yedi takvimindeki Ocak tarihleri de yaklaşıyor. Milli Eğitim Bakanlığı Eğitim Kurumlarına Yönetici Seçme Sınavı başvuruları altı Ocak'ta başlayacak. Yükseköğretim Kurumları Yabancı Dil Sınavının ilk dönem başvurularının on iki Ocak'ta başlaması, Milli Savunma Üniversitesi askeri öğrenci aday belirleme sınavı başvurularının ise on üç Ocak'ta alınmaya başlaması planlanıyor. Her sınavın başvuru koşulları kendi kılavuzunda yer alıyor. Adayların güncel resmi takvimi takip etmeleri önemli.",
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://www.osym.gov.tr/Sayfa/SinavTakvimi/tr-TR"
+      ]
+    },
+    {
+      "name": "12-yks",
+      "shot": "b",
+      "lowerThird": "2027 | ÜNİVERSİTE VE DİKEY GEÇİŞ SINAVLARI",
+      "category": "EĞİTİM",
+      "subtitle": "1 Ocak 2027 • yürürlük ve takvim",
+      "rows": [
+        "YKS: 19–20 Haziran 2027",
+        "DGS: 18 Temmuz",
+        "ÖZYES: 21–24 Temmuz",
+        "ALES: 18 Nisan, 11 Temmuz, 28 Kasım"
+      ],
+      "photo": [],
+      "narration": "Üniversite hazırlığı yapan öğrenciler için yılın önemli sınav tarihleri de belli. Yükseköğretim Kurumları Sınavı on dokuz ve yirmi Haziran'da yapılacak. Dikey Geçiş Sınavı on sekiz Temmuz, spor bilimleri alanında merkezi özel yetenek sınavı ise yirmi bir ile yirmi dört Temmuz arasında planlandı. Akademik Personel ve Lisansüstü Eğitimi Giriş Sınavı için üç ayrı tarih açıklandı: on sekiz Nisan, on bir Temmuz ve yirmi sekiz Kasım. Bu tarihler yayımlanmış sınav takvimindeki planlamalardır. Sınav tarihleriyle birlikte ilgili başvuru, geç başvuru ve sonuç duyuru tarihleri de adaylar tarafından ayrı ayrı izlenmeli.",
+      "pauseAfterMs": 450,
+      "sources": [
+        "https://www.osym.gov.tr/yks-19-20-haziran-2027de-yapilacak",
+        "https://www.osym.gov.tr/Sayfa/SinavTakvimi/tr-TR"
+      ]
+    }
+  ],
+  "photos": {}
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "name": "01-wage",
+    "frames": 1152,
+    "seconds": 38.4
+  },
+  {
+    "name": "02-gross",
+    "frames": 1226,
+    "seconds": 40.86666666666667
+  },
+  {
+    "name": "03-cost",
+    "frames": 1066,
+    "seconds": 35.53333333333333
+  },
+  {
+    "name": "04-support",
+    "frames": 1053,
+    "seconds": 35.1
+  },
+  {
+    "name": "05-budget",
+    "frames": 1177,
+    "seconds": 39.233333333333334
+  },
+  {
+    "name": "06-budget-categories",
+    "frames": 1043,
+    "seconds": 34.766666666666666
+  },
+  {
+    "name": "07-inflation",
+    "frames": 1205,
+    "seconds": 40.166666666666664
+  },
+  {
+    "name": "08-ppk",
+    "frames": 1129,
+    "seconds": 37.63333333333333
+  },
+  {
+    "name": "09-birth",
+    "frames": 1091,
+    "seconds": 36.36666666666667
+  },
+  {
+    "name": "10-meb",
+    "frames": 1031,
+    "seconds": 34.36666666666667
+  },
+  {
+    "name": "11-exams",
+    "frames": 1073,
+    "seconds": 35.766666666666666
+  },
+  {
+    "name": "12-yks",
+    "frames": 1168,
+    "seconds": 38.93333333333333
+  }
+]
