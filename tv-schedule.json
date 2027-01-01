@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2027-01-01T04:14:31Z",
+  "updatedAt": "2027-01-01T04:18:10Z",
   "days": [
     {
       "date": "2026-12-30",
@@ -273,6 +273,8 @@
             "482f86ffbcfc527dcfb78bc8a5b19ce6f71a44e22580e8cbf24761fffd03173f",
             "a73090bc6ed6f90ee45ffcebe4857f870d59db35d321a82f5d172ceabdd763fa",
             "8729fe971ea55ff0c08e7e9628a0d4f4ce405b6345d73974de71ba3e0485d8a4",
+            "731c9a4add6441d546f64614cdd73653737857fabf660a38fefa82742dc8e131",
+            "2a1545b1149e39d2380f35f62625bdde468e7a8e13f16649ef0e59d7ba43305c",
             "5f7456acb9d3855893c6691abbdcff695856d04500a2dbfe6ce2e72b703a051c",
             "03249350deaeccbbac1c15a353b61459ac38a79fe10de290cc0e32d2b5fe6e23",
             "34cce10890ec66c79ef15036723eb3e544c2fe4e8ac3c6aef5476341f6a815d5"

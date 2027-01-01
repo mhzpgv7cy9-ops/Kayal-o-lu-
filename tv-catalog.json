@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T04:14:31Z",
+  "updatedAt": "2027-01-01T04:18:10Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -3470,6 +3470,34 @@
       "license": "Club-owned",
       "notes": "20 özgün Selin/Ozan konuşma sırası; resmi 2027 bütçe/asgari ücret verileri ve Manisa-İzmir etkinlik takvimi, 6 lisanslı gerçek arşiv fotoğrafı, animasyonlu sunucu açılış/kapanış; 720p30 H264/AAC stereo, müziksiz. Fotoğrafların ayrı hakları korunur.",
       "publishedAt": "2027-01-01T04:14:31Z"
+    },
+    {
+      "id": "731c9a4add6441d546f64614cdd73653737857fabf660a38fefa82742dc8e131",
+      "title": "Günaydın Özmacırlar | Bereketli Topraklar 1/2: Akhisar zeytini ve zeytinyağı",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 300,
+      "bytes": 8103108,
+      "sha256": "731c9a4add6441d546f64614cdd73653737857fabf660a38fefa82742dc8e131",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/5cfad98fcaa4bbf35f689c94317290a926ce87c9/staging/morning-localfood-20270101/part1.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/5cfad98fcaa4bbf35f689c94317290a926ce87c9/staging/morning-localfood-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "22 özgün Selin/Ozan konuşması; resmi Türk Patent kayıtlarına ve tarihli 2024 resmi tarım verilerine dayalı yerel kültür, 7 lisanslı arşiv fotoğrafı doğru yer/tarih etiketli, 720p30 H264/AAC stereo; müziksiz.",
+      "publishedAt": "2027-01-01T04:18:10Z"
+    },
+    {
+      "id": "2a1545b1149e39d2380f35f62625bdde468e7a8e13f16649ef0e59d7ba43305c",
+      "title": "Günaydın Özmacırlar | Bereketli Topraklar 2/2: Manisa coğrafi işaretleri",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 289,
+      "bytes": 8041318,
+      "sha256": "2a1545b1149e39d2380f35f62625bdde468e7a8e13f16649ef0e59d7ba43305c",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/5cfad98fcaa4bbf35f689c94317290a926ce87c9/staging/morning-localfood-20270101/part2.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/5cfad98fcaa4bbf35f689c94317290a926ce87c9/staging/morning-localfood-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "22 özgün Selin/Ozan konuşması; resmi Türk Patent kayıtlarına ve tarihli 2024 resmi tarım verilerine dayalı yerel kültür, 7 lisanslı arşiv fotoğrafı doğru yer/tarih etiketli, 720p30 H264/AAC stereo; müziksiz.",
+      "publishedAt": "2027-01-01T04:18:10Z"
     }
   ],
   "retiredIds": [
