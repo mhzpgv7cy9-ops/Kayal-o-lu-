@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T01:42:43Z",
+  "updatedAt": "2027-01-01T01:47:09Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -3218,6 +3218,20 @@
       "license": "Club-owned",
       "notes": "1 Ocak 2027 tarihli özgün ve kaynakları doğrulanmış sabah dosyası; Selin/Ozan yapay zekâ sunucular, gerçek CC0 yerel arşiv fotoğrafları ve özgün veri grafikleri. 720p30 H264/AAC tam decode.",
       "publishedAt": "2027-01-01T01:42:43Z"
+    },
+    {
+      "id": "9bbf35160996eaba6a480753441bf95c2a4acdbb866aed67776817474fadb22f",
+      "title": "Günaydın Özmacırlar | Manisa 9 amatör lig grubu puan durumları",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 277,
+      "bytes": 10121851,
+      "sha256": "9bbf35160996eaba6a480753441bf95c2a4acdbb866aed67776817474fadb22f",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/995f75cec325260783ad31ef1bf637a4f9cde343/staging/morning-manisa-leagues-20270101/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/995f75cec325260783ad31ef1bf637a4f9cde343/staging/morning-manisa-leagues-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "1 Ocak 2027 sabahı 9 resmi Manisa ASKF tablo kaynağı yeniden doğrulandı, gerçek son güncelleme tarihleri ekranda; 18 özgün Selin/Ozan konuşması, özgün veri kartları. 720p30 tam decode.",
+      "publishedAt": "2027-01-01T01:47:09Z"
     }
   ],
   "retiredIds": [
