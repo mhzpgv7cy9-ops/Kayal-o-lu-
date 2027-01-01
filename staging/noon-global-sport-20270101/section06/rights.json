@@ -1,0 +1,122 @@
+{
+  "date": "2027-01-01",
+  "programme": "Öğle Haberleri – spor",
+  "sources": [
+    {
+      "title": "PREMIER LEAGUE | BUGÜNÜN MAÇI",
+      "urls": [
+        "https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/info",
+        "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released"
+      ]
+    },
+    {
+      "title": "INGİLTERE | HAFTA SONU FİKSTÜRÜ",
+      "urls": [
+        "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=14&co=1",
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-202627-premier-league-season"
+      ]
+    },
+    {
+      "title": "LA LIGA | KATALONYA DERBİSİ",
+      "urls": [
+        "https://www.laliga.com/laliga-easports/resultados"
+      ]
+    },
+    {
+      "title": "SERIE A | 17. HAFTA",
+      "urls": [
+        "https://www.legaseriea.it/serie-a/news/le-designazioni-della-17a-giornata",
+        "https://en.legaseriea.it/serie-a/fixtures-results"
+      ]
+    },
+    {
+      "title": "NBA | BU GECE MAÇ PROGRAMI",
+      "urls": [
+        "https://www.nba.com/schedule?cal=all&season=Regular+Season",
+        "https://www.nba.com/games?date=2027-01-01"
+      ]
+    },
+    {
+      "title": "BASKETBOL SÜPER LİGİ | 14. HAFTA",
+      "urls": [
+        "https://www.tbf.org.tr/res/Dosya/Hakem%20G%C3%B6revlendirme%20B%C3%BClteni%202627-18.pdf"
+      ]
+    },
+    {
+      "title": "ÖMER FARUK YURTSEVEN | YENİ KULÜP",
+      "urls": [
+        "https://www.duyuru.tr/p/i/?a=reader&get=c_6&order=DESC&rid=6af3b0ae96b5c&sort=id&state=3",
+        "https://gazetemanset.gzt.com/fanatik-gazetesi/01-01-2027"
+      ]
+    },
+    {
+      "title": "DART | DÜNYA ŞAMPİYONASI ÇEYREK FİNALİ",
+      "urls": [
+        "https://ui.pdc.tv/tournaments/paddy-power-world-darts-championship",
+        "https://www.pdc.tv/news/2026/december/30/Humphries-anderson-smith-complete-quarter-final-line-up"
+      ]
+    },
+    {
+      "title": "UNITED CUP | YENİ SEZON BAŞLADI",
+      "urls": [
+        "https://www.unitedcup.com/en/media/news/croatia-kazakhstan-united-cup-2027-friday",
+        "https://www.unitedcup.com/en/about/overview"
+      ]
+    }
+  ],
+  "visuals": {
+    "13": {
+      "file": "photo13.jpg",
+      "label": "Elland Road, Leeds • 11.08.2023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Elland_Road_(11th_August_2023)_014.jpg",
+      "credit": "Mtaylor848",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "d7ac8f305cea1a2f3d5ac8444c86aaa998ed19b9fa291d3cc090f7f92785d425",
+      "originalAssetSha256": "44ca82105790f8d4fee33b936b51bf81c98b8b73644fcf003e6512249ac2d5d6"
+    },
+    "14": {
+      "file": "photo14.jpg",
+      "label": "Espanyol stadyumu • 2009",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:EstadioRCDE_Pano.jpg",
+      "credit": "Elemaki",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by/3.0",
+      "sha256": "234a3e3052697efce70fed6830a29bf81e7ab157be55a2235a9a764c065d8979",
+      "originalAssetSha256": "995d8bd6f597ccb326a527a434467f890461af97cbf321abc198d14cea1a10d6"
+    },
+    "7": {
+      "file": "photo7.jpg",
+      "label": "Alperen Şengün • 2023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1_alperen_sengun.jpg",
+      "credit": "Chensiyuan",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "cbe7e0689d00761aa85b1da324f2b847b183b4a8ea6999426b7119b2620ccd51",
+      "originalAssetSha256": "96cc0f547c4169ae3c3b8a5eb077f22a1463eebf99090e1e3f1e400cebbc82ec"
+    },
+    "8": {
+      "file": "photo8.jpg",
+      "label": "Ömer Faruk Yurtseven, Türkiye • 28.08.2026",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%96mer_Yurtseven_77_T%C3%BCrkiye_20260828_(1).JPG",
+      "credit": "User:Zafer",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "8f319d8f36bd0a66c5c17d6fe401661a29b14a6545cbe68de551bfcc50821fa5",
+      "originalAssetSha256": "9b13b8800f1265584dfffb3a4ee34b8ad12ceed521cc0c4a18f2bdeb13ffb187"
+    },
+    "6": {
+      "file": "photo6.jpg",
+      "label": "Ömer Faruk Yurtseven • 2018",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Omer_Yurtseven.jpg",
+      "credit": "SneakinDeacon from New River Valley, Va, United States",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/2.0",
+      "sha256": "18297ad81035903d483cd3bc8ce3abb20fdbdcab4eb4c7451797d487e1899c0f",
+      "originalAssetSha256": "f500f6f84ab7e2ff88e1cf4d3cb9c58243423a273d8a7f104dc4c5e390c65a8d"
+    }
+  },
+  "voice": "Münevver Şimşek V7 / original synthetic narration",
+  "music": "none",
+  "fixture_context": "Manisa and TFF prior officially checked tables; exact snapshot dates printed on screen, only dated fixtures and final results."
+}

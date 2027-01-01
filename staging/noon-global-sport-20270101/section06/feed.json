@@ -1,0 +1,237 @@
+{
+  "headlines": [
+    {
+      "name": "01-premier",
+      "shot": "c",
+      "lowerThird": "PREMIER LEAGUE | BUGÜNÜN MAÇI",
+      "category": "DÜNYA • FUTBOL",
+      "subtitle": "1 Ocak • 23.00 TSİ",
+      "rows": [
+        "Leeds United – Everton",
+        "Elland Road",
+        "19. hafta"
+      ],
+      "photo": [
+        "13"
+      ],
+      "narration": "İngiltere'de Premier Lig'in yeni yıldaki ilk karşılaşması bugün oynanacak. Leeds United, Elland Road'da Everton'ı ağırlayacak. Mücadelenin İngiltere'deki başlangıç saati yirmi. Türkiye saatiyle yirmi üçte başlayacak. Bu karşılaşma on dokuzuncu haftanın açılış maçı. İngiltere'de yılbaşı döneminde lig programı devam ederken takımların maçlar arasındaki dinlenme süreleri de yoğun takvim nedeniyle önem kazanıyor. Bu akşamki skor kesinleştiğinde spor verileri ekranında paylaşılacak.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/info",
+        "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released"
+      ]
+    },
+    {
+      "name": "02-premier-weekend",
+      "shot": "a",
+      "lowerThird": "INGİLTERE | HAFTA SONU FİKSTÜRÜ",
+      "category": "DÜNYA • FUTBOL",
+      "subtitle": "2–3 Ocak",
+      "rows": [
+        "2 Ocak 15.30 Brighton – Manchester Utd",
+        "2 Ocak 18.00 Arsenal – Ipswich",
+        "3 Ocak 17.00 Chelsea – Newcastle",
+        "3 Ocak 19.30 Man. City – Tottenham"
+      ],
+      "photo": [],
+      "narration": "Premier Lig'in on dokuzuncu hafta programı hafta sonu da devam edecek. Yarın Brighton ile Manchester United Türkiye saatiyle on beş otuzda karşılaşacak. Arsenal ile Ipswich mücadelesi ise on sekizde. Pazar günü Chelsea, Newcastle United'ı saat on yedide ağırlayacak. Manchester City ile Tottenham arasındaki maçın başlangıcı on dokuz otuz. İngiltere Ligi'nin bu yoğun dönemi, yeni yılın ilk günlerinde futbolseverler için çok sayıda karşılaşma içeriyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=14&co=1",
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-202627-premier-league-season"
+      ]
+    },
+    {
+      "name": "03-ispanya",
+      "shot": "b",
+      "lowerThird": "LA LIGA | KATALONYA DERBİSİ",
+      "category": "DÜNYA • FUTBOL",
+      "subtitle": "2 Ocak • 23.00 TSİ",
+      "rows": [
+        "Espanyol – Barcelona",
+        "3 Ocak 18.15 Real Madrid – Getafe",
+        "18. hafta"
+      ],
+      "photo": [
+        "14"
+      ],
+      "narration": "İspanya'da La Liga'nın on sekizinci haftasında önemli bir şehir derbisi var. Espanyol, Barselona'yı yarın kendi sahasında konuk edecek. İspanya saatiyle yirmi birde, Türkiye saatiyle yirmi üçte başlayacak karşılaşma Katalonya futbolunun dikkat çeken buluşmalarından biri. Pazar günü Real Madrid ile Getafe'nin mücadelesi yine Madrid bölgesinin iki takımı arasında yapılacak. Bu karşılaşmanın Türkiye saatiyle başlangıcı on sekiz on beş. İspanya'da yeni yılın ilk hafta sonu futbolun farklı şehir rekabetlerine sahne olacak.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.laliga.com/laliga-easports/resultados"
+      ]
+    },
+    {
+      "name": "04-italya",
+      "shot": "c",
+      "lowerThird": "SERIE A | 17. HAFTA",
+      "category": "DÜNYA • FUTBOL",
+      "subtitle": "2–3 Ocak",
+      "rows": [
+        "2 Ocak 14.30 Cagliari – Genoa",
+        "2 Ocak 20.00 Roma – Frosinone",
+        "3 Ocak 20.00 Parma – Napoli",
+        "3 Ocak 22.45 Bologna – Juventus"
+      ],
+      "photo": [],
+      "narration": "İtalya Serie A'da yeni yılın ilk hafta programı iki Ocak Cumartesi günü Cagliari ile Genoa karşılaşmasıyla açılacak. Mücadele Türkiye saatiyle on dört otuzda başlayacak. Roma ile Frosinone'nin maçı saat yirmide. Pazar akşamı Parma ile Napoli saat yirmide karşılaşacak. Bologna ile Juventus arasındaki mücadele ise yirmi iki kırk beşte haftanın kapanış programında yer alıyor. İtalya'da da Ocak ayının ilk günlerinde futbol takvimi yeniden yoğunlaşıyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.legaseriea.it/serie-a/news/le-designazioni-della-17a-giornata",
+        "https://en.legaseriea.it/serie-a/fixtures-results"
+      ]
+    },
+    {
+      "name": "05-nba",
+      "shot": "a",
+      "lowerThird": "NBA | BU GECE MAÇ PROGRAMI",
+      "category": "DÜNYA • BASKETBOL",
+      "subtitle": "2 Ocak TSİ",
+      "rows": [
+        "01.00 San Antonio – Washington",
+        "03.30 Orlando – Detroit; Clippers – Toronto",
+        "04.00 Philadelphia – Milwaukee",
+        "04.30 Dallas – Houston; 05.30 Boston – Utah"
+      ],
+      "photo": [
+        "7"
+      ],
+      "narration": "Amerikan Basketbol Ligi'nde, en bi ey'de, Amerika'daki bir Ocak günü altı karşılaşma programda. Türkiye saatiyle bu gece saat birde San Antonio Spurs, Washington Wizards deplasmanında olacak. Saat üç otuzda Orlando ile Detroit, Los Angeles Clippers ile Toronto karşılaşacak. Dörtte Philadelphia ile Milwaukee, dört otuzda Dallas ile Houston mücadele edecek. Son karşılaşma ise saat beş otuzda Boston ile Utah arasında oynanacak. Alperen Şengün'ün takımı Houston'ın Dallas ile yapacağı mücadele, Türkiye'deki basketbolseverlerin de takip edeceği bir karşılaşma.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.nba.com/schedule?cal=all&season=Regular+Season",
+        "https://www.nba.com/games?date=2027-01-01"
+      ]
+    },
+    {
+      "name": "06-basketbol",
+      "shot": "b",
+      "lowerThird": "BASKETBOL SÜPER LİGİ | 14. HAFTA",
+      "category": "TÜRKİYE • BASKETBOL",
+      "subtitle": "1–3 Ocak",
+      "rows": [
+        "1 Ocak 19.00 Körfez Basket – Bordo Bandırma",
+        "2 Ocak 15.30 Fenerbahçe – Galatasaray",
+        "3 Ocak 15.30 Anadolu Efes – Karşıyaka"
+      ],
+      "photo": [],
+      "narration": "Türkiye Sigorta Basketbol Süper Ligi'nde on dördüncü hafta bugün başlıyor. Saat on dokuzda Körfez Basket ile Bordo Bandırma Kocaeli'de karşılaşacak. Yarın İstanbul'da Fenerbahçe ile Galatasaray arasındaki derbi saat on beş otuzda başlayacak. Cumartesi programında Türk Telekom ile Bahçeşehir Koleji ve Tofaş ile Bursaspor da yer alıyor. Pazar günü Aliağa Petkim, Beşiktaş'ı; Anadolu Efes de Karşıyaka'yı konuk edecek. Trabzonspor ile Çayırova Belediyesi karşılaşması Pazar programının bir diğer mücadelesi.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.tbf.org.tr/res/Dosya/Hakem%20G%C3%B6revlendirme%20B%C3%BClteni%202627-18.pdf"
+      ]
+    },
+    {
+      "name": "07-yurtseven",
+      "shot": "c",
+      "lowerThird": "ÖMER FARUK YURTSEVEN | YENİ KULÜP",
+      "category": "TÜRKİYE • BASKETBOL",
+      "subtitle": "Yeni yılın transfer gündemi",
+      "rows": [
+        "PAOK ile anlaşma",
+        "2028–29 sezonuna kadar",
+        "Milli oyuncunun Avrupa kariyeri"
+      ],
+      "photo": [
+        "8",
+        "6"
+      ],
+      "narration": "Milli basketbolcu Ömer Faruk Yurtseven'in yeni adresi Yunanistan oldu. PAOK ile yapılan anlaşmanın iki bin yirmi sekiz, yirmi dokuz sezonuna kadar süreceği duyuruldu. Türk basketbolunun uzun oyuncularından Yurtseven, kariyerinde Türkiye ve Amerika'daki takımlardan sonra Avrupa basketbolunda yeniden önemli bir adım atıyor. Transferin ardından yeni takımının maç programı ve oyuncunun sahaya çıkacağı ilk karşılaşma takip edilecek. Bu haber, bugün spor gazetelerinde ve basketbol gündeminde öne çıkan gelişmelerden biri.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.duyuru.tr/p/i/?a=reader&get=c_6&order=DESC&rid=6af3b0ae96b5c&sort=id&state=3",
+        "https://gazetemanset.gzt.com/fanatik-gazetesi/01-01-2027"
+      ]
+    },
+    {
+      "name": "08-dart",
+      "shot": "a",
+      "lowerThird": "DART | DÜNYA ŞAMPİYONASI ÇEYREK FİNALİ",
+      "category": "DÜNYA • DART",
+      "subtitle": "1 Ocak",
+      "rows": [
+        "Bugün 4 çeyrek final",
+        "2 Ocak yarı finaller",
+        "3 Ocak final"
+      ],
+      "photo": [],
+      "narration": "Dartta dünya şampiyonasında son sekiz takım değil, son sekiz sporcu aşamasına gelindi. Londra'daki turnuvada bugün dört çeyrek final karşılaşması iki ayrı oturumda yapılacak. Çeyrek final maçları dokuz set üzerinden oynanıyor. Yarı finaller yarın, final ise üç Ocak Pazar günü. İki bin yirmi altının Aralık ayında başlayıp yeni yıla uzanan şampiyona, bu hafta sonu şampiyonunu belirleyecek. Sonuçlar karşılaşmalar tamamlandıktan sonra spor gündeminde yer alacak.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://ui.pdc.tv/tournaments/paddy-power-world-darts-championship",
+        "https://www.pdc.tv/news/2026/december/30/Humphries-anderson-smith-complete-quarter-final-line-up"
+      ]
+    },
+    {
+      "name": "09-tennis",
+      "shot": "b",
+      "lowerThird": "UNITED CUP | YENİ SEZON BAŞLADI",
+      "category": "DÜNYA • TENİS",
+      "subtitle": "1 Ocak • Perth",
+      "rows": [
+        "Dino Prižmić 2–1 Aleksandr Şevçenko",
+        "4–6, 6–3, 6–4",
+        "A Grubu • ilk tekler"
+      ],
+      "photo": [],
+      "narration": "Teniste yeni sezon Avustralya'da United Cup ile başladı. Perth'teki A Grubu eşleşmesinde Hırvatistan'ın Dino Prižmiç'i, Kazakistan'ın Aleksandr Şevçenko'suna karşı ilk tekler maçını kazandı. İlk seti dört altı kaybeden Prižmiç, ikinci seti altı üç, üçüncü seti altı dört alarak karşılaşmadan galip ayrıldı. İkinci sette sıfır üç geriye düşmesine rağmen arka arkaya altı oyun kazandı. Turnuvanın ülke eşleşmeleri erkek tekler, kadın tekler ve karışık çiftlerden oluşuyor. Bu skor, ülke eşleşmesindeki ilk tekler karşılaşmasına ait.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.unitedcup.com/en/media/news/croatia-kazakhstan-united-cup-2027-friday",
+        "https://www.unitedcup.com/en/about/overview"
+      ]
+    }
+  ],
+  "photos": {
+    "13": {
+      "file": "photo13.jpg",
+      "label": "Elland Road, Leeds • 11.08.2023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Elland_Road_(11th_August_2023)_014.jpg",
+      "credit": "Mtaylor848",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "d7ac8f305cea1a2f3d5ac8444c86aaa998ed19b9fa291d3cc090f7f92785d425",
+      "originalAssetSha256": "44ca82105790f8d4fee33b936b51bf81c98b8b73644fcf003e6512249ac2d5d6"
+    },
+    "14": {
+      "file": "photo14.jpg",
+      "label": "Espanyol stadyumu • 2009",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:EstadioRCDE_Pano.jpg",
+      "credit": "Elemaki",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by/3.0",
+      "sha256": "234a3e3052697efce70fed6830a29bf81e7ab157be55a2235a9a764c065d8979",
+      "originalAssetSha256": "995d8bd6f597ccb326a527a434467f890461af97cbf321abc198d14cea1a10d6"
+    },
+    "7": {
+      "file": "photo7.jpg",
+      "label": "Alperen Şengün • 2023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1_alperen_sengun.jpg",
+      "credit": "Chensiyuan",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "cbe7e0689d00761aa85b1da324f2b847b183b4a8ea6999426b7119b2620ccd51",
+      "originalAssetSha256": "96cc0f547c4169ae3c3b8a5eb077f22a1463eebf99090e1e3f1e400cebbc82ec"
+    },
+    "8": {
+      "file": "photo8.jpg",
+      "label": "Ömer Faruk Yurtseven, Türkiye • 28.08.2026",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%96mer_Yurtseven_77_T%C3%BCrkiye_20260828_(1).JPG",
+      "credit": "User:Zafer",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "8f319d8f36bd0a66c5c17d6fe401661a29b14a6545cbe68de551bfcc50821fa5",
+      "originalAssetSha256": "9b13b8800f1265584dfffb3a4ee34b8ad12ceed521cc0c4a18f2bdeb13ffb187"
+    },
+    "6": {
+      "file": "photo6.jpg",
+      "label": "Ömer Faruk Yurtseven • 2018",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Omer_Yurtseven.jpg",
+      "credit": "SneakinDeacon from New River Valley, Va, United States",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/2.0",
+      "sha256": "18297ad81035903d483cd3bc8ce3abb20fdbdcab4eb4c7451797d487e1899c0f",
+      "originalAssetSha256": "f500f6f84ab7e2ff88e1cf4d3cb9c58243423a273d8a7f104dc4c5e390c65a8d"
+    }
+  }
+}

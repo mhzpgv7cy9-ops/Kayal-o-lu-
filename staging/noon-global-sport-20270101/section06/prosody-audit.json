@@ -1,0 +1,47 @@
+[
+  {
+    "name": "01-premier",
+    "frames": 896,
+    "seconds": 29.866666666666667
+  },
+  {
+    "name": "02-premier-weekend",
+    "frames": 863,
+    "seconds": 28.766666666666666
+  },
+  {
+    "name": "03-ispanya",
+    "frames": 986,
+    "seconds": 32.86666666666667
+  },
+  {
+    "name": "04-italya",
+    "frames": 862,
+    "seconds": 28.733333333333334
+  },
+  {
+    "name": "05-nba",
+    "frames": 1082,
+    "seconds": 36.06666666666667
+  },
+  {
+    "name": "06-basketbol",
+    "frames": 960,
+    "seconds": 32.0
+  },
+  {
+    "name": "07-yurtseven",
+    "frames": 972,
+    "seconds": 32.4
+  },
+  {
+    "name": "08-dart",
+    "frames": 888,
+    "seconds": 29.6
+  },
+  {
+    "name": "09-tennis",
+    "frames": 1038,
+    "seconds": 34.6
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "duration": 284.9,
+  "frames": 8547,
+  "bytes": 10383219,
+  "sha256": "cf789d97b31b6fc2dbf0a59602b491ca71617344c4ac5e6ca9c16c28a94914d3",
+  "lufs": -18.1,
+  "truePeakDBTP": -5.4,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Elland Road, Leeds \u2022 11.08.2023",
+    "Espanyol stadyumu \u2022 2009",
+    "Alperen \u015eeng\u00fcn \u2022 2023",
+    "\u00d6mer Faruk Yurtseven, T\u00fcrkiye \u2022 28.08.2026",
+    "\u00d6mer Faruk Yurtseven \u2022 2018"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}
