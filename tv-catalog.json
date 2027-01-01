@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T17:36:06Z",
+  "updatedAt": "2027-01-01T18:04:51Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5490,6 +5490,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "1 Ocak 2027. Muradiye, beyaz et, İngiltere tütün düzenlemesi, tamamlanan futbol ve tenis karşılaşmaları. 8 sn gerçek CC0 temsili hareketli video, arşiv tarihli, tam A/V decode ve etiket QA.",
       "publishedAt": "2027-01-01T17:36:06Z"
+    },
+    {
+      "id": "7a7326313b6a0ecc2bc30407686050e0be7d704902e0a0e8d54ce63f9a7b0147",
+      "sha256": "7a7326313b6a0ecc2bc30407686050e0be7d704902e0a0e8d54ce63f9a7b0147",
+      "title": "22.00 | Gece Bülteni • Konut, afet hazırlığı, İngiltere futbolu ve Dört Tepe",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 203,
+      "bytes": 13091449,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/a9d3edfe377f782ca72e57ab771196db26557bbb/staging/night-results-20270101/section15/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/a9d3edfe377f782ca72e57ab771196db26557bbb/staging/night-results-20270101/section15/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak 2027: Amasya, AFAD bilançosu, İngiltere futbol sonuçları ve Garmisch. Gerçek lisanslı hareketli video ve fotoğraflar; temsili/arşiv etiketli; tam A/V ve SHA doğrulandı.",
+      "publishedAt": "2027-01-01T18:04:51Z"
     }
   ],
   "retiredIds": [
