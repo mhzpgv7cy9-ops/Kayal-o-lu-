@@ -1,0 +1,57 @@
+[
+  {
+    "name": "01-galata",
+    "frames": 1217,
+    "seconds": 40.56666666666667
+  },
+  {
+    "name": "02-tarife",
+    "frames": 1475,
+    "seconds": 49.166666666666664
+  },
+  {
+    "name": "03-istisna",
+    "frames": 1558,
+    "seconds": 51.93333333333333
+  },
+  {
+    "name": "04-isletme",
+    "frames": 1531,
+    "seconds": 51.03333333333333
+  },
+  {
+    "name": "05-tapu",
+    "frames": 1550,
+    "seconds": 51.666666666666664
+  },
+  {
+    "name": "06-tapu-kontrol",
+    "frames": 1356,
+    "seconds": 45.2
+  },
+  {
+    "name": "07-gumruk",
+    "frames": 1601,
+    "seconds": 53.36666666666667
+  },
+  {
+    "name": "08-litvanya",
+    "frames": 1464,
+    "seconds": 48.8
+  },
+  {
+    "name": "09-kanada",
+    "frames": 1549,
+    "seconds": 51.63333333333333
+  },
+  {
+    "name": "10-faa",
+    "frames": 1671,
+    "seconds": 55.7
+  },
+  {
+    "name": "11-tenis",
+    "frames": 1149,
+    "seconds": 38.3
+  }
+]
