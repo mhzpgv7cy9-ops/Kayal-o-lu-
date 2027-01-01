@@ -4,6 +4,7 @@ on:
     branches: [staging/press-20270101]
     paths:
       - staging/press-20270101/source.zip
+      - .github/workflows/render-press-20270101.yml
 permissions:
   contents: write
 concurrency:
@@ -56,6 +57,7 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/presswork"
           python press/synth.py "$SECTION" | tee "press/part$SECTION-voice.log"
+          sed -i -e "s/for label,lo,hi in/for piece_kind,lo,hi in/" -e "s/{name}-{label}.mp4/{name}-{piece_kind}.mp4/" -e "s/if label=='data':/if piece_kind=='data':/" press/render.py
           python press/render.py "$SECTION" | tee "press/part$SECTION-render.log"
       - name: Verify whole media and preserve exact production metadata
         shell: bash
