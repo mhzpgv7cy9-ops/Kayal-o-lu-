@@ -1,0 +1,48 @@
+{
+  "date": "2027-01-01",
+  "programme": "Lig Masası",
+  "section": "01",
+  "sources": [
+    "https://www.tff.org/Default.aspx?pageID=198",
+    "https://www.tff.org/Default.aspx?pageID=198&hafta=16",
+    "https://www.tff.org/Default.aspx?pageID=198&hafta=17"
+  ],
+  "images": [
+    {
+      "title": "Şükrü Saraçoğlu Stadyumu 27102024.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%C5%9E%C3%BCkr%C3%BC_Sara%C3%A7o%C4%9Flu_Stadyumu_27102024.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/%C5%9E%C3%BCkr%C3%BC_Sara%C3%A7o%C4%9Flu_Stadyumu_27102024.jpg/960px-%C5%9E%C3%BCkr%C3%BC_Sara%C3%A7o%C4%9Flu_Stadyumu_27102024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "author": "Kayra",
+      "sha256": "0359882f257714ab5ed559e6913d2c1349ef0228053a922cb3d149110f7e641f",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed.",
+      "archive_label": "27.10.2024 • Şükrü Saracoğlu Stadyumu",
+      "originalSha256": "ffe2da771eae3dcf5485c48027afcb0a7f737c22ed46b1dbae4558978c382db1"
+    },
+    {
+      "title": "2022 • Beşiktaş Stadyumu",
+      "source": "https://commons.wikimedia.org/wiki/File:Vodafone_Park.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Matt Growcoot",
+      "sha256": "65557b7154a074804a4f63d2fe68ce9380174bf1db3f2a3bc6fe071b7a6ff73a",
+      "originalSha256": "65b6bedcd33cfe312333c3e6c1a92bdbe3a183c81512d0cf3fef8e69b114e04f",
+      "archive_label": "2022 • Beşiktaş Stadyumu",
+      "attribution": "Yeniden boyutlandırılmış tarihli arşiv fotoğrafı; orijinal maç görüntüsü olarak sunulmaz."
+    },
+    {
+      "title": "2018 • Bursa Büyükşehir Belediye Stadyumu",
+      "source": "https://commons.wikimedia.org/wiki/File:Bursa_B%C3%BCy%C3%BCk%C5%9Fehir_Belediye_Stadium_20181026_(2).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Sakhalinio",
+      "sha256": "dafeb23bbb36c47fc4e60feb0c81f1b1ce7c36b3a03a04266172dad2de9970e2",
+      "originalSha256": "bd5a76e30db848034324a97fc7f0e416bba2ebee881268f23a676694b04054e7",
+      "archive_label": "2018 • Bursa Büyükşehir Belediye Stadyumu",
+      "attribution": "Yeniden boyutlandırılmış tarihli arşiv fotoğrafı; orijinal maç görüntüsü olarak sunulmaz."
+    }
+  ],
+  "audio": "Özgün Derya Akın ve Kerem Yalçın diyalog metni ve yerel Yazgı-TTS sesleri; müzik yok.",
+  "editorial": "TFF 1 Ocak resmi tablo ve program kontrolü; doğrulanmış gerçekler ile açıkça yorum ayrılmış."
+}

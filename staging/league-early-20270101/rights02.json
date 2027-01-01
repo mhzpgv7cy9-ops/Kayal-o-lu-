@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "programme": "Lig Masası",
+  "section": "02",
+  "sources": [
+    "https://www.tff.org/Default.aspx?pageID=142",
+    "https://www.tff.org/Default.aspx?pageID=142&hafta=19",
+    "https://www.tff.org/Default.aspx?pageID=142&hafta=20"
+  ],
+  "images": [
+    {
+      "title": "2018 • Bursa Büyükşehir Belediye Stadyumu",
+      "source": "https://commons.wikimedia.org/wiki/File:Bursa_B%C3%BCy%C3%BCk%C5%9Fehir_Belediye_Stadium_20181026_(2).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Sakhalinio",
+      "sha256": "dafeb23bbb36c47fc4e60feb0c81f1b1ce7c36b3a03a04266172dad2de9970e2",
+      "originalSha256": "bd5a76e30db848034324a97fc7f0e416bba2ebee881268f23a676694b04054e7",
+      "archive_label": "2018 • Bursa Büyükşehir Belediye Stadyumu",
+      "attribution": "Yeniden boyutlandırılmış tarihli arşiv fotoğrafı; orijinal maç görüntüsü olarak sunulmaz."
+    },
+    {
+      "title": "05.09.2022 • Samsunspor–Manisa FK",
+      "source": "https://commons.wikimedia.org/wiki/File:Samsunspor-Manisa_ma%C3%A7%C4%B1_(05.09.22)_dk_60.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "𐰇𐱅𐰚𐰤",
+      "sha256": "f90b204c18da3d88f2d8a4e443392ccbff68ed4bd471ee8994ac61d721f8c314",
+      "originalSha256": "f501a19293febaccca218d28ff00bd2528f329333a0013faebde66c6cb245146",
+      "archive_label": "05.09.2022 • Samsunspor–Manisa FK",
+      "attribution": "Yeniden boyutlandırılmış tarihli arşiv fotoğrafı; orijinal maç görüntüsü olarak sunulmaz."
+    }
+  ],
+  "audio": "Özgün Derya Akın ve Kerem Yalçın diyalog metni ve yerel Yazgı-TTS sesleri; müzik yok.",
+  "editorial": "TFF 1 Ocak resmi tablo ve program kontrolü; doğrulanmış gerçekler ile açıkça yorum ayrılmış."
+}
