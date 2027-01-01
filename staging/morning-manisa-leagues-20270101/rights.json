@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-01",
+  "description": "Nine Manisa ASKF senior group official tables rechecked on Jan 1, actual standings last update dates shown. 18 original conversational turns, no music, original graphics, established approved fictional synthetic pair. No current scores inferred.",
+  "sources": [
+    {
+      "name": "Akhisar",
+      "lastUpdate": "2026-12-27T15:22:37+00:00",
+      "url": "https://manisaaskf.com.tr/puan-durumlari?group=28&league=4&season=1"
+    },
+    {
+      "name": "Alaşehir",
+      "lastUpdate": "2026-12-05T21:13:33+00:00",
+      "url": "https://manisaaskf.com.tr/puan-durumlari?group=30&league=4&season=1"
+    },
+    {
+      "name": "Merkez A",
+      "lastUpdate": "2026-12-27T17:41:41+00:00",
+      "url": "https://manisaaskf.com.tr/puan-durumlari?group=25&league=4&season=1"
+    },
+    {
+      "name": "Merkez B",
+      "lastUpdate": "2026-12-26T14:40:13+00:00",
+      "url": "https://manisaaskf.com.tr/puan-durumlari?group=26&league=4&season=1"
+    },
+    {
+      "name": "Salihli",
+      "lastUpdate": "2026-12-26T14:38:13+00:00",
+      "url": "https://manisaaskf.com.tr/puan-durumlari?group=29&league=4&season=1"
+    },
+    {
+      "name": "Turgutlu",
+      "lastUpdate": "2026-12-23T11:54:16+00:00",
+      "url": "https://manisaaskf.com.tr/puan-durumlari?group=27&league=4&season=1"
+    },
+    {
+      "name": "A Grubu",
+      "lastUpdate": "2026-12-26T14:12:24+00:00",
+      "url": "https://manisaaskf.com.tr/puan-durumlari?group=31&league=5&season=1"
+    },
+    {
+      "name": "B Grubu",
+      "lastUpdate": "2026-12-27T15:16:37+00:00",
+      "url": "https://manisaaskf.com.tr/puan-durumlari?group=32&league=5&season=1"
+    },
+    {
+      "name": "C Grubu",
+      "lastUpdate": "2026-12-27T15:17:52+00:00",
+      "url": "https://manisaaskf.com.tr/puan-durumlari?group=33&league=5&season=1"
+    }
+  ]
+}
