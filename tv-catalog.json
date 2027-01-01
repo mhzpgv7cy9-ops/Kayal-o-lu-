@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T13:15:31Z",
+  "updatedAt": "2027-01-01T13:20:52Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -4890,6 +4890,36 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "1 Ocak 2027, özgün metin ve NASA gerçek görseller, bağımsız SHA/tam decode/ses/görsel QA geçti.",
       "publishedAt": "2027-01-01T13:15:31Z"
+    },
+    {
+      "id": "17268d654868388cb6146298b825cb0d678fec7b01665c8a2738b10ed2bf5c54",
+      "sha256": "17268d654868388cb6146298b825cb0d678fec7b01665c8a2738b10ed2bf5c54",
+      "title": "21.00 | Yellowstone: Yerin İçinden Gelen Sıcaklık",
+      "type": "documentary",
+      "date": "2027-01-01",
+      "durationSeconds": 361,
+      "bytes": 64546195,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/cb69f88b7d3c964a04ba78fe1851122b919a5611/staging/yellowstone-20270101/section01/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/cb69f88b7d3c964a04ba78fe1851122b919a5611/staging/yellowstone-20270101/section01/rights.json",
+      "license": "NPS public domain footage and field recordings; original narration",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Gerçek NPS video, ayrı doğal ses, özgün Türkçe anlatım; dekoratif yazı yok. SHA/tam A/V decode/ses/görsel QA tamam.",
+      "publishedAt": "2027-01-01T13:20:52Z"
+    },
+    {
+      "id": "7e92f6731de3c617ef6e32f8e3bb23cae37439421eddadaec5aa0801fd2c4da7",
+      "sha256": "7e92f6731de3c617ef6e32f8e3bb23cae37439421eddadaec5aa0801fd2c4da7",
+      "title": "21.00 | Yellowstone: Bizonların Dünyası",
+      "type": "documentary",
+      "date": "2027-01-01",
+      "durationSeconds": 412,
+      "bytes": 74050403,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c99b30eaba61d24899fbb3f71ac956f40a0617a4/staging/yellowstone-20270101/section02/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c99b30eaba61d24899fbb3f71ac956f40a0617a4/staging/yellowstone-20270101/section02/rights.json",
+      "license": "NPS public domain footage and field recordings; original narration",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Gerçek NPS video, ayrı doğal ses, özgün Türkçe anlatım; dekoratif yazı yok. SHA/tam A/V decode/ses/görsel QA tamam.",
+      "publishedAt": "2027-01-01T13:20:52Z"
     }
   ],
   "retiredIds": [
