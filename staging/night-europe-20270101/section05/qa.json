@@ -1,0 +1,28 @@
+{
+  "duration": 399.2,
+  "frames": 11976,
+  "bytes": 27323992,
+  "sha256": "20fb23500fa451f203838c92eee95462fa100faf579b8faa056096fe7cf327fb",
+  "lufs": -16.9,
+  "truePeakDBTP": -7.0,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Elland Road, Leeds \u2022 11.08.2023",
+    "Emirates Stadyumu \u2022 2011",
+    "Emirates Stadyumu \u2022 2011",
+    "Espanyol stadyumu \u2022 2009",
+    "Espanyol stadyumu \u2022 2009",
+    "Bologna, Renato Dall\u2019Ara \u2022 01.02.2020",
+    "Bologna, Renato Dall\u2019Ara \u2022 01.02.2020",
+    "Dortmund, Signal Iduna Park \u2022 ar\u015fiv",
+    "M\u00fcnih, Allianz Arena \u2022 25.11.2023",
+    "M\u00fcnih, Allianz Arena \u2022 25.11.2023",
+    "Dortmund, Signal Iduna Park \u2022 ar\u015fiv",
+    "Lens, Bollaert-Delelis \u2022 ar\u015fiv"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}
