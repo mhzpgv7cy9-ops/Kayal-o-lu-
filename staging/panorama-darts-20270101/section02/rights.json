@@ -1,0 +1,58 @@
+{
+  "date": "2027-01-01",
+  "programme": "Spor Panorama",
+  "section": "Dünya Dart Şampiyonası",
+  "sources": [
+    "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/",
+    "https://www.pdc.tv/news/2026/december/30/Humphries-anderson-smith-complete-quarter-final-line-up",
+    "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship?tab-403e8df0=2026-event-info"
+  ],
+  "images": [
+    {
+      "id": 19,
+      "title": "Luke Littler • 03.04.2025",
+      "author": "Sandro Halank, Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:2025-04-03_Premier_League_Darts_Berlin_2025_by_Sandro_Halank%E2%80%93131.jpg",
+      "originalSha256": "8be0aa2c3e5854811e6ecb198da91edb1dbea0eb786e7189fc55cd62911fbce0",
+      "sha256": "b9101c9583d64f1b5331af11bcee674587f24fc58ac9d62cd31ff8b13abc0d6c",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modification": "Resized to 720px and JPEG re-encoded only; same CC BY-SA 4.0 license applies to derivative. Archive not current event."
+    },
+    {
+      "id": 20,
+      "title": "Gary Anderson • 02.03.2016",
+      "author": "Jakob Gottfried",
+      "source": "https://commons.wikimedia.org/wiki/File:Gary_Anderson_(Exeter_2016).jpg",
+      "originalSha256": "ca3a45a1dd24b26727f6a3c16f345e451368d529dd128fdc55d896c4045a09ed",
+      "sha256": "4e912fd2d2b0165ad70936304940a6e14931c4fc200559799d71a18764abc0aa",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modification": "Resized to 720px and JPEG re-encoded only; same CC BY-SA 4.0 license applies to derivative. Archive not current event."
+    },
+    {
+      "id": 21,
+      "title": "Luke Humphries • 03.04.2025",
+      "author": "Sandro Halank, Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:2025-04-03_Premier_League_Darts_Berlin_2025_by_Sandro_Halank%E2%80%93085.jpg",
+      "originalSha256": "85b82755b1bee1bd8769124c4f64334a5b331326d32216eb79e1584a90c54beb",
+      "sha256": "8afe46fb8545f270223d0bd8b68a263fa378b97d9c94751dc8b333eddf06942f",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modification": "Resized to 720px and JPEG re-encoded only; same CC BY-SA 4.0 license applies to derivative. Archive not current event."
+    },
+    {
+      "id": 22,
+      "title": "Rob Cross • 03.04.2025",
+      "author": "Sandro Halank, Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:2025-04-03_Premier_League_Darts_Berlin_2025_by_Sandro_Halank%E2%80%93100.jpg",
+      "originalSha256": "709ee7dab92db4446de1d25271429139edaea27b04ed1ee1af6ea48846b8699f",
+      "sha256": "e9e67aa5d3e177788c07053ca2913ffeb7650d1ea876a2ee301727e1e43e288f",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modification": "Resized to 720px and JPEG re-encoded only; same CC BY-SA 4.0 license applies to derivative. Archive not current event."
+    }
+  ],
+  "editorial": "Original sports analysis and rules, future fixture timings shown TSİ; no gambling promotions, no broadcasts or match clips; four license-verified archive images with dates and attribution.",
+  "audio": "Original dialogue with existing Yazgı voices; no music."
+}
