@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T15:54:23Z",
+  "updatedAt": "2027-01-01T16:31:01Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5445,6 +5445,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "10 saniye, hareketli özel başlık ve özgün jenerik sesi korunmuştur; 720p30 AAC; tam decode ve SHA doğrulandı.",
       "publishedAt": "2027-01-01T15:54:23Z"
+    },
+    {
+      "id": "87b12d7eca722c5c2fb3e5f21bc5392bc8666c0ffa6aba091f8ddb54fc8568ca",
+      "sha256": "87b12d7eca722c5c2fb3e5f21bc5392bc8666c0ffa6aba091f8ddb54fc8568ca",
+      "title": "22.00 | Gece Bülteni • Tarım ve gıda düzenlemeleri",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 296,
+      "bytes": 21744588,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/fe269bae0e9b3e08a95e7bc8d321ce1ce4b2a1f8/staging/night-food-20270101/section12/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/fe269bae0e9b3e08a95e7bc8d321ce1ce4b2a1f8/staging/night-food-20270101/section12/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak 2027. Tarımsal krediler, kırsal kalkınma ve gıda etiket düzenlemeleri; 2 gerçek CC0 temsili hareketli video etiketli, SHA, tam A/V decode, ses ve görsel QA.",
+      "publishedAt": "2027-01-01T16:31:01Z"
     }
   ],
   "retiredIds": [
