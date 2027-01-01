@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T20:05:48Z",
+  "checkedAt": "2027-01-01T21:10:31Z",
   "headlines": [
     {
       "source": "İHA • 1 Ocak 15.18 TSİ",
@@ -15,7 +15,7 @@
       "url": "https://tbf.org.tr/ligler/kbsl-2026-2027/haber/halkbank-kadinlar-basketbol-super-ligi-nde-14-hafta-karsilasmalari-oynanacak-2026-12-31",
       "publishedAt": "2027-01-01T14:09:50Z",
       "category": "MANİSA • BASKETBOL",
-      "title": "Turgutlu Belediyespor yarın Beşiktaş deplasmanında",
+      "title": "Turgutlu Belediyespor 2 Ocak’ta Beşiktaş deplasmanında",
       "body": "Halkbank Kadınlar Basketbol Süper Ligi 14. hafta: 2 Ocak Cumartesi 17.00, Beşiktaş BOA–Turgutlu Belediyespor."
     },
     {
@@ -24,7 +24,7 @@
       "publishedAt": "2027-01-01T09:15:11Z",
       "category": "MANİSA • VOLEYBOL",
       "title": "Manisa 2 Ocak’ta Kuzeyboru deplasmanında",
-      "body": "Sultanlar Ligi tablosunda Manisa BBSK 12 maçta 5 puan, Kuzeyboru 14 maçta 14 puan. Yarın Aksaray’da 13.00."
+      "body": "Sultanlar Ligi tablosunda Manisa BBSK 12 maçta 5 puan, Kuzeyboru 14 maçta 14 puan. 2 Ocak’ta Aksaray’da 13.00."
     },
     {
       "source": "45 Haber • 1 Ocak 16.13 TSİ",
@@ -33,6 +33,30 @@
       "category": "MANİSA • KÜLTÜR",
       "title": "Şehir Tiyatrosu ocak ayı programı açıklandı",
       "body": "Uğur Mumcu Sahnesi’nde 6 Ocak saat 19.00’da G.D.K., 9 Ocak saat 14.00’te Çizmeli Kedi; 17 Ocak saat 20.00’de fasıl konseri var."
+    },
+    {
+      "category": "İNGİLTERE • FUTBOL",
+      "title": "Leeds United 3–0 Everton | İLK YARI SONU",
+      "body": "Elland Road’da ilk yarıda Noah Okafor, Sean Longstaff ve Dominic Calvert-Lewin gol attı.",
+      "source": "The Guardian • ilk yarı kontrolü",
+      "url": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
+      "publishedAt": "2027-01-01T21:10:31Z"
+    },
+    {
+      "category": "DÜNYA • DART SONUÇ",
+      "title": "Luke Humphries 5–1 Andrew Gilding | MAÇ SONU",
+      "body": "Dünya Dart Şampiyonası çeyrek finalini kazanan Humphries yarı finale çıktı.",
+      "source": "The Guardian • 1 Ocak 23.32 TSİ",
+      "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+      "publishedAt": "2027-01-01T20:32:00Z"
+    },
+    {
+      "category": "MANİSA • HAVA",
+      "title": "Akhisar’da 2 Ocak için yağışlı hava beklentisi",
+      "body": "Hafta sonu hava tahmininde Cumartesi yağış ihtimali var. Gün içindeki hava koşullarını takip edin.",
+      "source": "Mynet • 1 Ocak 21.00 TSİ",
+      "url": "https://www.mynet.com/hava-durumu/manisa-akhisar-haftalik-hava-durumu",
+      "publishedAt": "2027-01-01T18:00:00Z"
     },
     {
       "source": "TRT Haber • 1 Ocak 20.19 TSİ",
@@ -115,14 +139,6 @@
       "body": "Dört Tepe Turnuvası erkekler 2. ayağında İsviçreli sporcu 151,5 puanla birinci. Jan Hörl 148,8 ve Marius Lindvik 147,1 puanla podyumda."
     },
     {
-      "source": "Sky Sports • 23.05 TSİ skor kontrolü",
-      "url": "https://www.skysports.com/football/leeds-united-vs-everton/teams/4698429843558961232",
-      "publishedAt": "2027-01-01T20:05:48Z",
-      "category": "İNGİLTERE • CANLI SKOR",
-      "title": "Leeds United 0–0 Everton | 23.05 TSİ",
-      "body": "Premier Lig 19. hafta, Elland Road. Saat 23.05 itibarıyla skor 0–0."
-    },
-    {
       "source": "The Guardian • 1 Ocak 22.32 TSİ",
       "url": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
       "publishedAt": "2027-01-01T19:32:00Z",
@@ -175,16 +191,8 @@
       "url": "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
       "publishedAt": "2027-01-01T12:04:37Z",
       "category": "TÜRKİYE • FUTBOL",
-      "title": "Ara transfer ve tescil dönemi bugün başladı",
+      "title": "Ara transfer ve tescil dönemi 1 Ocak’ta başladı",
       "body": "Profesyonel futbol liglerinde 1 Ocak–5 Şubat 2027 arası ikinci transfer dönemi."
-    },
-    {
-      "source": "TVF resmî fikstürü • 17.05 TSİ kontrolü",
-      "url": "https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur",
-      "publishedAt": "2027-01-01T14:05:10Z",
-      "category": "TÜRKİYE • VOLEYBOL",
-      "title": "Fenerbahçe–Beşiktaş voleybol derbisi yarın 19.00",
-      "body": "2 Ocak Cumartesi TVF Burhan Felek Vestel Voleybol Salonu. Manisa BBSK aynı gün 13.00’te Kuzeyboru deplasmanında."
     }
   ]
 }
