@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T22:04:39Z",
+  "checkedAt": "2027-01-01T23:07:47Z",
   "headlines": [
     {
       "source": "İHA • 1 Ocak 15.18 TSİ",
@@ -19,6 +19,14 @@
       "body": "Halkbank Kadınlar Basketbol Süper Ligi 14. hafta: 2 Ocak Cumartesi 17.00, Beşiktaş BOA–Turgutlu Belediyespor."
     },
     {
+      "category": "MANİSA • VOLEYBOL",
+      "title": "Manisa BBSK bugün Kuzeyboru deplasmanında",
+      "body": "Vodafone Sultanlar Ligi 15. hafta karşılaşması 2 Ocak Cumartesi 13.00’te Aksaray Spor Salonu’nda oynanacak.",
+      "source": "TVF fikstürü • 2 Ocak kontrolü",
+      "url": "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53",
+      "publishedAt": "2027-01-01T23:07:47Z"
+    },
+    {
       "source": "45 Haber • 1 Ocak 16.13 TSİ",
       "url": "https://www.45haber.com/manisada-ocak-ayi-sanatla-dolu-gececek-iste-etkinlik-takvimi",
       "publishedAt": "2027-01-01T13:13:00Z",
@@ -28,19 +36,19 @@
     },
     {
       "category": "İNGİLTERE • FUTBOL",
-      "title": "Leeds United 3–1 Everton | 90+2. DAKİKA",
-      "body": "1 Ocak karşılaşmasında Okafor, Longstaff ve Calvert-Lewin gol attı; Everton’ın golü Alcaraz’dan geldi. Son teyit: 2 Ocak 00.57 TSİ.",
-      "source": "The Guardian • 2 Ocak 00.57 TSİ",
-      "url": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
-      "publishedAt": "2027-01-01T21:57:35Z"
+      "title": "Leeds United 3–1 Everton | MAÇ SONU",
+      "body": "Okafor, Longstaff ve Calvert-Lewin’in golleriyle Leeds kazandı. Everton’ın golünü Alcaraz attı. Leeds 4. sıraya yükseldi.",
+      "source": "The Guardian • 2 Ocak 01.03 TSİ",
+      "url": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
+      "publishedAt": "2027-01-01T22:03:05Z"
     },
     {
       "category": "DÜNYA • DART",
-      "title": "Luke Littler 3–2 Rob Cross | 6. SET",
-      "body": "Dünya Şampiyonası çeyrek finalinde son teyit edilen skor 2 Ocak 00.56 TSİ itibarıyla Littler lehine 3–2.",
-      "source": "The Guardian • 2 Ocak 00.56 TSİ",
+      "title": "Luke Littler 5–3 Rob Cross | MAÇ SONU",
+      "body": "Dünya Dart Şampiyonası’nda Littler yarı finale yükseldi; 2 Ocak’ta Luke Humphries ile karşılaşacak.",
+      "source": "The Guardian • 2 Ocak 01.27 TSİ",
       "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
-      "publishedAt": "2027-01-01T21:56:00Z"
+      "publishedAt": "2027-01-01T22:27:00Z"
     },
     {
       "category": "DÜNYA • DART SONUÇ",
@@ -49,6 +57,22 @@
       "source": "The Guardian • 1 Ocak 23.32 TSİ",
       "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
       "publishedAt": "2027-01-01T20:32:00Z"
+    },
+    {
+      "category": "TÜRKİYE • BASKETBOL",
+      "title": "Kadınlar Türkiye Kupası finali için disiplin cezaları",
+      "body": "TBF Disiplin Kurulu Galatasaray ve Fenerbahçe’ye ayrı ayrı 5 kupa maçında seyircisiz oynama ve 4 milyon 525 bin TL para cezası verdi.",
+      "source": "AA/TBF • 1 Ocak 21.30 TSİ",
+      "url": "https://m.aa.com.tr/tr/spor/kadin-basketbol-derbisindeki-olaylarin-cezalari-aciklandi/4178264",
+      "publishedAt": "2027-01-01T18:30:00Z"
+    },
+    {
+      "category": "TÜRKİYE • FUTBOL",
+      "title": "Davie Selke, Başakşehir’den Union Berlin’e transfer oldu",
+      "body": "Başakşehir, Alman santrforun Bundesliga ekibi Union Berlin’e transferini resmî olarak duyurdu.",
+      "source": "Başakşehir/AA • 1 Ocak 22.12 TSİ",
+      "url": "https://ibfk.com.tr/haberler/tesekkurler-davie-selke",
+      "publishedAt": "2027-01-01T19:12:00Z"
     },
     {
       "category": "MANİSA • HAVA",
@@ -139,22 +163,6 @@
       "body": "Dört Tepe Turnuvası erkekler 2. ayağında İsviçreli sporcu 151,5 puanla birinci. Jan Hörl 148,8 ve Marius Lindvik 147,1 puanla podyumda."
     },
     {
-      "source": "The Guardian • 1 Ocak 22.32 TSİ",
-      "url": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
-      "publishedAt": "2027-01-01T19:32:00Z",
-      "category": "İNGİLTERE • FUTBOL",
-      "title": "Burnley 4–2 Sheffield United | MAÇ SONU",
-      "body": "Championship'te Burnley devreyi 2–0 geride kapattı; ikinci yarıda 4 golle maçı kazanıp 19. sıraya yükseldi."
-    },
-    {
-      "source": "Football Web Pages • maç sonu kontrolü",
-      "url": "https://www.footballwebpages.co.uk/championship/fixtures-results",
-      "publishedAt": "2027-01-01T17:33:55Z",
-      "category": "İNGİLTERE • FUTBOL",
-      "title": "Championship: West Ham ve West Brom kazandı",
-      "body": "Bristol City 1–2 West Ham, West Bromwich 1–0 Stoke, Swansea 3–1 Charlton, Norwich 3–0 Lincoln, Southampton 2–1 Cardiff."
-    },
-    {
       "source": "The Guardian • 1 Ocak 19.54 TSİ",
       "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
       "publishedAt": "2027-01-01T16:54:00Z",
@@ -177,14 +185,6 @@
       "category": "DÜNYA • DART SONUÇ",
       "title": "Dünya Dart Şampiyonası: Smith ve Joyce yarı finalde",
       "body": "Ross Smith, Gary Anderson’ı 5–2; Ryan Joyce, Alan Soutar’ı 5–1 yendi. Smith ile Joyce yarı finalde karşılaşacak."
-    },
-    {
-      "source": "Habertürk • kulüp açıklaması, 14.10 TSİ",
-      "url": "https://www.haberturk.com/spor/kasimpasa-da-nicky-hayen-donemi-3939414",
-      "publishedAt": "2027-01-01T11:10:00Z",
-      "category": "TÜRKİYE • FUTBOL",
-      "title": "Kasımpaşa, Nicky Hayen ile resmî görüşmelere başladı",
-      "body": "Kulüp, Belçikalı teknik adamla nihai anlaşma için görüşmelerin sürdüğünü açıkladı. Hayen'in bugün İstanbul'a gelmesi planlandı."
     },
     {
       "source": "TFF resmî karar • 1 Ocak uygulama",
