@@ -1,0 +1,93 @@
+{
+  "headlines": [
+    {
+      "name": "07-01",
+      "shot": "c",
+      "lowerThird": "ABD | KANADA OTOMOBİLLERİNE YENİ TARİFE KARARI",
+      "category": "DÜNYA • DIŞ TİCARET",
+      "subtitle": "1 Ocak 2027 • Ara Haber",
+      "rows": [
+        "Binek araçlarda %25 → %35",
+        "Temel otomobil parçaları: %35",
+        "Yürürlük: Federal Register bildirimi sonrası"
+      ],
+      "photo": [],
+      "narration": "Dünya ekonomisinde yılın son günü Washington ile Ottawa arasındaki otomotiv ticareti yeniden gündeme geldi. Amerika Birleşik Devletleri Başkanı Donald Trump, Kanada’dan ithal edilen binek otomobillere uygulanan gümrük vergisini yüzde yirmi beşten yüzde otuz beşe çıkaran bildiriyi imzaladı. Temel otomobil parçaları için de yüzde otuz beş oranı açıklandı. Beyaz Sarayın duyurusuna göre Kuzey Amerika ticaret anlaşması kapsamında tercihli muameleye uygun otomobillerde yeni vergi yalnızca Amerika Birleşik Devletleri dışında üretilen içeriğin değeri üzerinden hesaplanacak. Tarife artışının, Ticaret Bakanlığının Federal Register bildiriminin yayımlanmasını takip eden bir hafta içinde yürürlüğe gireceği bildirildi. Dolayısıyla imza tarihi ile tarifelerin fiilen uygulanmaya başlayacağı tarih aynı değil.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+      ]
+    },
+    {
+      "name": "07-02",
+      "shot": "a",
+      "lowerThird": "KANADA | BAŞBAKAN CARNEY’DEN TARİFE TEPKİSİ",
+      "category": "DÜNYA • DIŞ TİCARET",
+      "subtitle": "1 Ocak 2027 • Ara Haber",
+      "rows": [
+        "Ottawa yeni önlemleri inceliyor",
+        "Kuzey Amerika tedarik zinciri gündemde",
+        "Carney: ortak rekabet gücü vurgusu"
+      ],
+      "photo": [],
+      "narration": "Kanada Başbakanı Mark Carney, tarifelerin açıklanmasının ardından yayımladığı değerlendirmede karara karşı çıktı. Carney, bu adımın Kanada, Amerika Birleşik Devletleri ve Meksika arasındaki ticaret anlaşmasıyla bağdaşmadığını savundu. Otomotiv üretiminin Kuzey Amerika’da birbirine bağlı fabrikalar ve tedarikçiler üzerinden yürüdüğüne dikkat çekerek yeni tarifelerin maliyetleri yükseltebileceğini söyledi. Kanada hükümetinin yeni tarife kararını incelediğini ve uygulamaya konulması halinde kendi çalışanları ile işletmelerini korumak için gerekli adımları değerlendireceğini belirtti. Washington yönetimi ise aldığı kararı kendi otomotiv üretim kapasitesini güçlendirme hedefiyle gerekçelendiriyor. İki ülkenin açıklamalarının ardından ticaret müzakerelerindeki gelişmeler yeni yılın ilk ekonomik gündemlerinden biri oldu.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.pm.gc.ca/en/news/statements/2026/12/31/statement-prime-minister-carney-proposed-us-auto-tariffs",
+        "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+      ]
+    },
+    {
+      "name": "07-03",
+      "shot": "b",
+      "lowerThird": "VATİKAN | DÜNYA BARIŞ GÜNÜ",
+      "category": "DÜNYA • GÜNDEM",
+      "subtitle": "1 Ocak 2027 • Ara Haber",
+      "rows": [
+        "1 Ocak: 60. Dünya Barış Günü",
+        "Teknoloji ve barış teması",
+        "Aziz Petrus Bazilikası"
+      ],
+      "photo": [
+        "vatican"
+      ],
+      "narration": "Vatikan’da yeni yılın ilk günü Katolik Kilisesinin altmışıncı Dünya Barış Günü olarak anılıyor. Papa On Dördüncü Leo, bugün Aziz Petrus Bazilikasında düzenlenen ayinde çatışmalarla bölünmüş toplumlarda ortak insanlık bağlarının güçlendirilmesi ve barışın korunması çağrısı yaptı. Dünya Barış Günü için önceden yayımlanan resmî mesajda teknolojinin barışa hizmet edecek biçimde kullanılması, siyasi sorumluluk ve insan onurunun korunması konuları öne çıktı. Mesaj, gelişen teknolojilerin kamu yararını gözeten etik ve hukuki sorumlulukla birlikte ele alınması gerektiğine işaret ediyor. Dünya Barış Günü, bin dokuz yüz altmış sekiz yılından bu yana her yıl bir Ocakta anılıyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.vatican.va/content/leo-xiv/en/messages/peace/documents/20261208-messaggio-pace.html",
+        "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2027/1/1/madre-di-dio.html",
+        "https://www.reuters.com/world/pope-warns-against-worship-power-new-year-homily-2027-01-01/"
+      ]
+    },
+    {
+      "name": "07-04",
+      "shot": "c",
+      "lowerThird": "HAVACILIK | ABD’DE UÇUŞ PLANLAMA ANLAŞMASI",
+      "category": "DÜNYA • TEKNOLOJİ",
+      "subtitle": "1 Ocak 2027 • Ara Haber",
+      "rows": [
+        "FAA ile Air Space Intelligence anlaşması",
+        "Gecikmelerin azaltılması hedefleniyor",
+        "Mevcut pilot uygulama: 1.000’den fazla uçuş"
+      ],
+      "photo": [],
+      "narration": "Amerika Birleşik Devletleri’nde sivil havacılık altyapısına yönelik yeni bir teknoloji anlaşması duyuruldu. Federal Havacılık İdaresi, Air Space Intelligence şirketiyle uçuş planlama ve hava sahası yönetimine ilişkin iş birliğini geliştiren bir anlaşma imzaladı. Kurumun otuz bir Aralık tarihli açıklamasında uçuş gecikmelerini azaltmayı amaçlayan mevcut programın binin üzerinde uçuşta güzergâh düzenlemesine yardımcı olduğu, ortalama on iki dakika zaman tasarrufu sağlandığı belirtildi. Sistem, hava trafik uzmanlarına uçuş planlama konusunda tavsiyeler sunuyor. Hava trafik kontrolörlerinin uçuş güvenliğiyle ilgili karar ve sorumlulukları aynen devam ediyor. Kurum, daha kapsamlı veri yönetim platformunun iki bin yirmi yedinin sonlarına doğru işler hale gelmesini beklediğini açıkladı.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart"
+      ]
+    }
+  ],
+  "photos": {
+    "vatican": {
+      "file": "vatican.jpg",
+      "label": "Vatikan Aziz Petrus Meydanı • 2022 arşiv",
+      "credit": "Fatima ezzahra el bouabi",
+      "license": "CC0",
+      "note": "http://creativecommons.org/publicdomain/zero/1.0/deed.en • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:Saint_Peter%E2%80%99s_square.jpg",
+      "sha256": "1d79fe99d6e972e6f6e5d85c262efcf45138e5fa4181636958713882e9da539c",
+      "originalAssetSha256": "eb24385951e23481560fea40cfc00e323168a789b575671981b81b3d26af1ae3"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "duration": 190.0,
+  "frames": 5699,
+  "bytes": 9587414,
+  "sha256": "4108fe419ce4225718a7becfcb7c435b9998fe4e1a028dc2b216e19a7c05f2b5",
+  "lufs": -16.9,
+  "truePeakDBTP": -4.3,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Vatikan Aziz Petrus Meydan\u0131 \u2022 2022 ar\u015fiv"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}

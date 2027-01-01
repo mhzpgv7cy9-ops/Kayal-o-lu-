@@ -1,0 +1,48 @@
+{
+  "date": "2027-01-01",
+  "programme": "Ara Haber",
+  "section": "07",
+  "sourceAsOf": "14.19 TSİ",
+  "sources": [
+    {
+      "title": "ABD | KANADA OTOMOBİLLERİNE YENİ TARİFE KARARI",
+      "urls": [
+        "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+      ]
+    },
+    {
+      "title": "KANADA | BAŞBAKAN CARNEY’DEN TARİFE TEPKİSİ",
+      "urls": [
+        "https://www.pm.gc.ca/en/news/statements/2026/12/31/statement-prime-minister-carney-proposed-us-auto-tariffs",
+        "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+      ]
+    },
+    {
+      "title": "VATİKAN | DÜNYA BARIŞ GÜNÜ",
+      "urls": [
+        "https://www.vatican.va/content/leo-xiv/en/messages/peace/documents/20261208-messaggio-pace.html",
+        "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2027/1/1/madre-di-dio.html",
+        "https://www.reuters.com/world/pope-warns-against-worship-power-new-year-homily-2027-01-01/"
+      ]
+    },
+    {
+      "title": "HAVACILIK | ABD’DE UÇUŞ PLANLAMA ANLAŞMASI",
+      "urls": [
+        "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "vatican.jpg",
+      "label": "Vatikan Aziz Petrus Meydanı • 2022 arşiv",
+      "credit": "Fatima ezzahra el bouabi",
+      "license": "CC0",
+      "note": "http://creativecommons.org/publicdomain/zero/1.0/deed.en • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:Saint_Peter%E2%80%99s_square.jpg",
+      "sha256": "1d79fe99d6e972e6f6e5d85c262efcf45138e5fa4181636958713882e9da539c",
+      "originalAssetSha256": "eb24385951e23481560fea40cfc00e323168a789b575671981b81b3d26af1ae3"
+    }
+  ],
+  "audio": "Özgün Türkçe anlatım, Münevver V7; müzik yok."
+}
