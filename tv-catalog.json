@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T01:47:09Z",
+  "updatedAt": "2027-01-01T01:53:44Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -3232,6 +3232,20 @@
       "license": "Club-owned",
       "notes": "1 Ocak 2027 sabahı 9 resmi Manisa ASKF tablo kaynağı yeniden doğrulandı, gerçek son güncelleme tarihleri ekranda; 18 özgün Selin/Ozan konuşması, özgün veri kartları. 720p30 tam decode.",
       "publishedAt": "2027-01-01T01:47:09Z"
+    },
+    {
+      "id": "6c355dc7437833d0fb15feacb92c6e3810bcbe7afb234b3adbc3bc896d13db16",
+      "title": "Günaydın Özmacırlar | 2027 dünya spor takvimi",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 288,
+      "bytes": 10702453,
+      "sha256": "6c355dc7437833d0fb15feacb92c6e3810bcbe7afb234b3adbc3bc896d13db16",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/5c4491a252198e06f404d512a72ee61bfb02c929/staging/morning-sport-calendar-20270101/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/5c4491a252198e06f404d512a72ee61bfb02c929/staging/morning-sport-calendar-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "16 özgün Selin/Ozan anlatımı; 3 CC0 stadyum arşiv fotoğrafı, özgün grafikler, resmi 2027 takvimi; 720p30 tam decode, -16.91 LUFS / -4.55 dBTP, müziksiz.",
+      "publishedAt": "2027-01-01T01:53:44Z"
     }
   ],
   "retiredIds": [
