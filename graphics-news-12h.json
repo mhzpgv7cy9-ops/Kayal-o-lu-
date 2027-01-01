@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T16:09:08Z",
+  "checkedAt": "2027-01-01T16:34:21Z",
   "headlines": [
     {
       "source": "İHA • 1 Ocak 15.18 TSİ",
@@ -51,27 +51,51 @@
       "body": "3 Ocak 18.00 Akhisar Gücü–Al-Ka Altın Kanatlar (Akhisar Spor Salonu). 2 Ocak 12.30 Manisa BBSK–Karşıyaka; 3 Ocak 14.00 Turgutlu Bld.–Arkas Spor."
     },
     {
+      "category": "TÜRKİYE • SATRANÇ",
+      "title": "Dünya gençler sıralamasında Türkiye 1. ve 2.",
+      "body": "Yağız Kaan Erdoğmuş 2719 ELO ile 1., Ediz Gürel 2660 ELO ile 2. oldu. İlk 100'e 8 Türk sporcu girdi.",
+      "url": "https://www.aa.com.tr/tr/spor/genc-milli-satranccilar-dunya-siralamasinda-1-ve-2-numaraya-yukseldi/4178176",
+      "source": "AA/TSF • 18.47 TSİ",
+      "publishedAt": "2027-01-01T15:47:00Z"
+    },
+    {
+      "category": "DÜNYA • BASKETBOL",
+      "title": "Barcelona'nın yeni başantrenörü Paolo Galbiati",
+      "body": "42 yaşındaki İtalyan çalıştırıcının sözleşmesi 30 Haziran 2029'a kadar. Kulüp tarihinin ilk İtalyan başantrenörü.",
+      "url": "https://www.aa.com.tr/tr/spor/barcelonada-basantrenorluge-paolo-galbiati-getirildi/4178121",
+      "source": "AA/kulüp • 17.33 TSİ",
+      "publishedAt": "2027-01-01T14:33:00Z"
+    },
+    {
+      "category": "TÜRKİYE • GIDA",
+      "title": "Bakanlıktan beyaz et arzına ilişkin açıklama",
+      "body": "Bakanlık, üretimi durdurma girişiminin mevcut katılımıyla beyaz et arzında kesinti beklemediğini, fiyat ve arzı takip ettiğini açıkladı.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama/4178163",
+      "source": "AA/Bakanlık • 18.27 TSİ",
+      "publishedAt": "2027-01-01T15:27:00Z"
+    },
+    {
+      "category": "TÜRKİYE • EĞİTİM",
+      "title": "Muradiye'de okullara 4–8 Ocak'ta ara",
+      "body": "20–21 Aralık depremlerinden sonra Van'ın Muradiye ilçesindeki resmî ve özel eğitim kurumları 4–8 Ocak tarihlerinde tatil edildi.",
+      "url": "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-depremler-nedeniyle-okullar-bir-hafta-tatil-edildi/4178138",
+      "source": "AA/Kaymakamlık • 17.54 TSİ",
+      "publishedAt": "2027-01-01T14:54:00Z"
+    },
+    {
+      "category": "DÜNYA • SAĞLIK",
+      "title": "Birleşik Krallık'ta nesil temelli tütün satış yasağı",
+      "body": "1 Ocak 2009 ve sonrasında doğanlara tütün ürünlerinin satışı 1 Ocak 2027 itibarıyla yasaklandı.",
+      "url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
+      "source": "GOV.UK • 1 Ocak",
+      "publishedAt": "2027-01-01T15:36:00Z"
+    },
+    {
       "category": "İNGİLTERE • CHAMPIONSHIP",
       "title": "Millwall 2–0 Wolverhampton | MAÇ SONU",
       "body": "Yeni yılın ilk Championship mücadelesinde Millwall evinde 2–0 kazandı. Maç sona erdi.",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20270101",
       "source": "ESPN maç sonu • 19.06 TSİ kontrolü",
-      "publishedAt": "2027-01-01T16:06:35Z"
-    },
-    {
-      "category": "İNGİLTERE • CANLI SKOR",
-      "title": "Championship | 19.06 TSİ skorları",
-      "body": "Middlesbrough 4–0 Preston (47. dk), Swansea 3–1 Charlton (devre), Bristol City 0–1 West Ham (49. dk). Anlık skorlar, maçlar sürüyor.",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20270101",
-      "source": "ESPN canlı maç verisi • 19.06 TSİ",
-      "publishedAt": "2027-01-01T16:06:35Z"
-    },
-    {
-      "category": "İNGİLTERE • CANLI SKOR",
-      "title": "Championship | diğer karşılaşmalar",
-      "body": "Birmingham 0–1 Portsmouth (devre), Derby 0–1 Blackburn (devre), Wrexham 0–1 Bolton (devre); Southampton 1–0 Cardiff (49. dk). Anlık skorlar.",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20270101",
-      "source": "ESPN canlı maç verisi • 19.06 TSİ",
       "publishedAt": "2027-01-01T16:06:35Z"
     },
     {
@@ -89,22 +113,6 @@
       "category": "DÜNYA • DART SONUÇ",
       "title": "Ryan Joyce 5–1 Alan Soutar | MAÇ SONU",
       "body": "Ryan Joyce, Alan Soutar’ı 5–1 yenerek ilk kez Dünya Dart Şampiyonası yarı finaline yükseldi. Yarı finalde Ross Smith ile eşleşti."
-    },
-    {
-      "source": "United Cup resmî programı • 19.06 TSİ",
-      "url": "https://www.unitedcup.com/en/scores/schedule?day=9",
-      "publishedAt": "2027-01-01T15:05:37Z",
-      "category": "TENİS • UNITED CUP",
-      "title": "Polonya 1–1 İsviçre | 19.06 TSİ",
-      "body": "İki tekler maçı tamamlandı. Karışık çiftlerin resmî kesin sonucu henüz açıklanmadı. Chwalińska–Bencic 7–5, 6–1; Kym–Hurkacz 7–6, 1–6, 6–4."
-    },
-    {
-      "source": "FIS resmî sayfa • 19.06 TSİ",
-      "url": "https://www.fis-ski.com/DB/general/event-details.html?eventid=63031&seasoncode=2027&sectorcode=JP",
-      "publishedAt": "2027-01-01T15:05:37Z",
-      "category": "KIŞ SPORLARI • CANLI",
-      "title": "Dört Tepe | Garmisch final turu",
-      "body": "FIS sayfasında final turu başlangıç listesi yayımlandı; kesin yarış sonucu henüz yayımlanmadı."
     },
     {
       "publishedAt": "2027-01-01T14:50:57Z",
@@ -145,14 +153,6 @@
       "category": "TÜRKİYE • SÜPER KUPA",
       "title": "Süper Kupa yarı finalleri 4 ve 5 Ocak",
       "body": "4 Ocak 20.30 Galatasaray–Konyaspor Adana’da; 5 Ocak 20.30 Trabzonspor–Fenerbahçe İzmir’de. Final 9 Ocak."
-    },
-    {
-      "source": "Türkiye Basketbol Federasyonu • fikstür kontrolü",
-      "url": "https://www.tbf.org.tr/res/Dosya/Hakem%20G%C3%B6revlendirme%20B%C3%BClteni%202627-18.pdf",
-      "publishedAt": "2027-01-01T06:04:09Z",
-      "category": "TÜRKİYE • BASKETBOL",
-      "title": "Basketbol Süper Ligi'nde 14. hafta bugün başlıyor",
-      "body": "1 Ocak saat 19.00: Biotekno Körfez Basket–Pizzabulls Bordo Bandırma. Yarın 15.30 Fenerbahçe–Galatasaray derbisi."
     },
     {
       "source": "TVF resmî fikstürü • 17.05 TSİ kontrolü",
