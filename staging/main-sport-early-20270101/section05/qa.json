@@ -1,0 +1,19 @@
+{
+  "duration": 243.7,
+  "frames": 7309,
+  "bytes": 13618450,
+  "sha256": "d4f84a4f088627f7ad9aca36ba74fc47d3963a445e606a95e14869296bb35fbb",
+  "lufs": -16.9,
+  "truePeakDBTP": -7.6,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Akhisar Stadyumu \u2022 18.11.2018",
+    "\u015e\u00fckr\u00fc Saraco\u011flu Stadyumu \u2022 27.10.2024",
+    "\u015e\u00fckr\u00fc Saraco\u011flu Stadyumu \u2022 27.10.2024"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}

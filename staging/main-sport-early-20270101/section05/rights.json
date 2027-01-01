@@ -1,0 +1,76 @@
+{
+  "date": "2027-01-01",
+  "programme": "Münevver Şimşek'le Ana Haber",
+  "section": "05",
+  "sourceAsOf": "15.05 TSİ",
+  "sources": [
+    {
+      "title": "KAYALIOĞLUSPOR | YENİ YILIN İLK MAÇI",
+      "urls": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2",
+        "https://manisaaskf.com.tr/fikstur?season=1&league=4&group=28&week=11"
+      ]
+    },
+    {
+      "title": "MANİSA | 3 OCAK AMATÖR FUTBOL FİKSTÜRÜ",
+      "urls": [
+        "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2"
+      ]
+    },
+    {
+      "title": "MANİSA FK | TRANSFER DÖNEMİ HARCAMA LİMİTİ",
+      "urls": [
+        "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
+        "https://www.tff.org/default.aspx?ftxtID=52291&pageID=687"
+      ]
+    },
+    {
+      "title": "MANİSA FK | İKİNCİ DEVRE TAKVİMİ",
+      "urls": [
+        "https://www.tff.org/Default.aspx?pageID=142",
+        "https://www.tff.org/Default.aspx?pageID=142&hafta=20",
+        "https://www.tff.org/Default.aspx?pageID=142&hafta=19"
+      ]
+    },
+    {
+      "title": "SÜPER LİG | ARA TRANSFER VE HARCAMA LİMİTLERİ",
+      "urls": [
+        "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
+        "https://www.tff.org/default.aspx?ftxtID=52292&pageID=201"
+      ]
+    },
+    {
+      "title": "TÜRKİYE | SÜPER KUPA HAFTASI",
+      "urls": [
+        "https://www.tff.org/default.aspx?ftxtID=52116&pageID=267",
+        "https://www.tff.org/Default.aspx?ftxtId=52176&pageId=200",
+        "https://www.tff.org/default.aspx?ftxtID=52255&pageID=267",
+        "https://www.tff.org/default.aspx?ftxtID=52254&pageID=267",
+        "https://www.tff.org/default.aspx?ftxtID=52264&pageID=201"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "photo15.jpg",
+      "label": "Akhisar Stadyumu • 18.11.2018",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Spor_Toto_Akhisar_Stadyumu_20181118_(1).jpg",
+      "credit": "Sakhalinio",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "dbd6d27b011ed20565354daf2febd9ab93c5a85e755e5539eb20f2cd0ea53eb1",
+      "originalAssetSha256": "85ea74b0d52c1646a7abed31a7a85049b119a4174490a59e6c0d9c699d0f3cde"
+    },
+    {
+      "file": "photo17.jpg",
+      "label": "Şükrü Saracoğlu Stadyumu • 27.10.2024",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C5%9E%C3%BCkr%C3%BC_Sara%C3%A7o%C4%9Flu_Stadyumu_27102024.jpg",
+      "credit": "Kayra",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by/4.0",
+      "sha256": "0359882f257714ab5ed559e6913d2c1349ef0228053a922cb3d149110f7e641f",
+      "originalAssetSha256": "ffe2da771eae3dcf5485c48027afcb0a7f737c22ed46b1dbae4558978c382db1"
+    }
+  ],
+  "rights": "Özgün Türkçe haber metni, lisanslı arşiv fotoğrafları, Münevver Şimşek yapay zekâ sunucu; müzik yok."
+}
