@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T13:52:13Z",
+  "checkedAt": "2027-01-01T14:05:10Z",
   "headlines": [
     {
       "source": "İHA • 1 Ocak 15.18 TSİ",
@@ -11,12 +11,12 @@
       "body": "Ramazan Akadar ve Muhammed Akgün, Akhisar’ın Söğütlü Mahallesi’nde cuma namazı sonrasında defnedildi. Spor camiası ve yakınları cenazede bir araya geldi."
     },
     {
-      "source": "The Guardian canlı maç takibi • 16.49 TSİ",
+      "source": "The Guardian canlı maç takibi • 17.03 TSİ",
       "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
-      "publishedAt": "2027-01-01T13:49:21Z",
+      "publishedAt": "2027-01-01T14:03:34Z",
       "category": "DÜNYA • DART CANLI",
-      "title": "Soutar 1–3 Joyce | 16.49 TSİ",
-      "body": "Dünya Dart Şampiyonası çeyrek finalinde 5. sette leg skoru 1–1. Set skoru 1–3, maç sürüyor."
+      "title": "Soutar 1–4 Joyce | 17.03 TSİ",
+      "body": "Dünya Dart Şampiyonası çeyrek finalinde 6. sette leg skoru 1–1. Set skoru 1–4, maç sürüyor."
     },
     {
       "source": "TFF • 1 Ocak tarihli açıklama",
@@ -179,12 +179,12 @@
       "body": "1 Ocak TSİ sabahı tamamlandı. Devin Booker 37 sayı, 9 asist; Karl-Anthony Towns 24 sayı, 20 ribaund."
     },
     {
-      "source": "Türkiye Voleybol Federasyonu (07.50 TSİ güncellemesi)",
+      "source": "TVF resmî fikstürü • 17.05 TSİ kontrolü",
       "url": "https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur",
-      "publishedAt": "2027-01-01T04:50:00Z",
+      "publishedAt": "2027-01-01T14:05:10Z",
       "category": "TÜRKİYE • VOLEYBOL FİKSTÜR",
-      "title": "Sultanlar Ligi 15. hafta 2–3 Ocak",
-      "body": "2 Ocak 14.00 VakıfBank–Göztepe, 19.00 Fenerbahçe–Beşiktaş; 3 Ocak 16.00 Nilüfer–Galatasaray, 19.00 Aras Kargo–Eczacıbaşı."
+      "title": "Fenerbahçe–Beşiktaş voleybol derbisi yarın 19.00",
+      "body": "2 Ocak Cumartesi TVF Burhan Felek Vestel Voleybol Salonu. Manisa BBSK aynı gün 13.00’te Kuzeyboru deplasmanında."
     },
     {
       "source": "ESPN NBA maç verisi",
@@ -201,14 +201,6 @@
       "category": "NBA • MAÇ SONU",
       "title": "Los Angeles Lakers 116–111 New Orleans Pelicans",
       "body": "Lakers deplasmanda 116–111 kazandı. Luka Dončić 36 sayı, 11 asist, 8 ribaundla oynadı."
-    },
-    {
-      "source": "NBA maç sonucu",
-      "url": "https://www.nba.com/games?date=2026-12-31",
-      "publishedAt": "2027-01-01T02:02:39Z",
-      "category": "NBA • MAÇ SONU",
-      "title": "Brooklyn Nets 129–105 Sacramento Kings",
-      "body": "31 Aralık NBA karşılaşmasında Brooklyn Nets, Sacramento deplasmanında 129–105 kazandı."
     }
   ]
 }

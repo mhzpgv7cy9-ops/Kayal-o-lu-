@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T13:52:13Z",
+  "updatedAt": "2027-01-01T14:05:10Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5055,6 +5055,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "1 Ocak gece bülteni için özgün metin, izinli gerçek arşiv fotoğrafları ve olgusal kartlar. SHA/tam A/V decode/ses/görsel QA tamam.",
       "publishedAt": "2027-01-01T13:52:13Z"
+    },
+    {
+      "id": "e6f835c82adc706a20d134f676075357d2af2c3dd4455840301a19ab506728f4",
+      "sha256": "e6f835c82adc706a20d134f676075357d2af2c3dd4455840301a19ab506728f4",
+      "title": "22.00 | Münevver Şimşek'le Gece Bülteni • Türkiye ekonomisi ve ulaşım",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 266,
+      "bytes": 17444837,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9c90c1e7171e576cf9af2743648b48b6e10e653a/staging/night-economy-20270101/section03/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9c90c1e7171e576cf9af2743648b48b6e10e653a/staging/night-economy-20270101/section03/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak gece bülteni özgün metin, hakları doğrulanmış gerçek arşiv fotoğrafları. SHA, tam decode, ses ve görsel QA tamam.",
+      "publishedAt": "2027-01-01T14:05:10Z"
     }
   ],
   "retiredIds": [
