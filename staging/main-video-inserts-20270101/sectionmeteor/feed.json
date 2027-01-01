@@ -1,0 +1,151 @@
+{
+  "headlines": [
+    {
+      "name": "09-01",
+      "shot": "c",
+      "lowerThird": "OCAK GÖKYÜZÜ | VENÜS VE HİLAL",
+      "category": "BİLİM • ASTRONOMİ",
+      "subtitle": "NASA 31 Aralık rehberi",
+      "rows": [
+        "3 Ocak: Dünya’dan Venüs gözlemi",
+        "Gün doğumundan önce güneydoğu"
+      ],
+      "photo": [
+        "venus"
+      ],
+      "narration": "Bilim gündeminde yılın ilk ayına ilişkin gökyüzü gözlem rehberi yayımlandı. Amerikan Havacılık ve Uzay Dairesinin otuz bir Aralık tarihli ocak programına göre üç Ocak sabahı Venüs, hilal biçimindeki Ay’a yakın bir konumda izlenebilecek. Venüs o gün Dünya’dan bakıldığında Güneş’in batısındaki en uzak görünür konumuna ulaşacak. Bu nedenle Güneş doğmadan önce gezegeni açık bir ufukta görmek mümkün olabilir. Ekrandaki bilimsel harita, güneydoğu yönünde Venüs ile hilalin gökyüzündeki göreli konumlarını gösteriyor. Görünümün yüksekliği, gözlem yapılan konuma ve yerel hava koşullarına göre değişiyor.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+      ]
+    },
+    {
+      "name": "09-02",
+      "shot": "a",
+      "lowerThird": "OCAK GÖKYÜZÜ | METEOR YAĞMURU",
+      "category": "BİLİM • ASTRONOMİ",
+      "subtitle": "3–4 Ocak gecesi",
+      "rows": [
+        "Quadrantid meteor yağmuru",
+        "Kuzey yarımkürede açık, karanlık gökyüzü"
+      ],
+      "photo": [],
+      "narration": "Yeni yılın ilk önemli meteor yağmuru olan Quadrantid, üç Ocak ile dört Ocak arasındaki gece en yüksek etkinliğine ulaşacak. Dünya her yıl ocak ayında iki bin üç EH bir olarak adlandırılan gök cisminin yörüngesinde bıraktığı küçük parçacıkların arasından geçiyor. Atmosfere giren bu parçacıkların oluşturduğu ışık izleri gökyüzünde görülebiliyor. NASA’nın ocak ayı rehberi kuzey yarımkürede gözlem için gün doğumundan önceki saatleri öneriyor. Ay’ın hilal görünümünde olması da gecenin büyük bölümünde gökyüzünün daha karanlık kalmasına yardımcı olabilir. Açık ve güvenli bir gözlem alanı, şehir ışıklarından uzak bir çevre ve sabırlı gözlem bu doğa olayını izlemeyi kolaylaştırıyor.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+      ]
+    },
+    {
+      "name": "09-03",
+      "shot": "b",
+      "lowerThird": "OCAK GÖKYÜZÜ | AY EVRELERİ",
+      "category": "BİLİM • ASTRONOMİ",
+      "subtitle": "Ocak 2027",
+      "rows": [
+        "7 Ocak yeni ay",
+        "15 Ocak ilk dördün",
+        "22 Ocak dolunay",
+        "29 Ocak son dördün"
+      ],
+      "photo": [
+        "moon"
+      ],
+      "narration": "Ocak ayında Ay’ın da önemli bir gözlem programı var. NASA’nın yayımladığı aylık Ay evreleri takviminde yedi Ocak yeni ay, on beş Ocak ilk dördün, yirmi iki Ocak dolunay ve yirmi dokuz Ocak son dördün olarak gösteriliyor. Yirmi iki Ocaktaki dolunay, yılın Dünya’ya en yakın dolunayı olacak. Astronomi meraklıları teleskopla Ay’ın yüzeyindeki kraterleri daha yakından inceleyebilir. Görünen yüzeydeki kraterlerin kenarlara doğru daha oval görünmesi, Dünya’dan Ay’a bakış açımızla ilgili bir perspektif etkisi. Bu ayın dolunayı, doğa kaşifleri ve gökyüzü fotoğrafçılığıyla ilgilenenler için önemli bir gözlem fırsatı.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+      ]
+    },
+    {
+      "name": "09-04",
+      "shot": "c",
+      "lowerThird": "OCAK GÖKYÜZÜ | ENCKE KUYRUKLU YILDIZI",
+      "category": "BİLİM • ASTRONOMİ",
+      "subtitle": "23–25 Ocak",
+      "rows": [
+        "Gün batımından sonra batı ufku",
+        "Teleskopla gözlem"
+      ],
+      "photo": [
+        "comet"
+      ],
+      "narration": "Ocak ayının son haftasında ise Encke kuyruklu yıldızı gökyüzü meraklılarının takviminde. NASA, kuzey yarımkürede yirmi üç ile yirmi beş Ocak arasındaki akşamlarda, gün batımından sonra batı yönünde teleskopla gözlem yapılabileceğini bildiriyor. Kuyruklu yıldızın görünür konumu geceden geceye değişiyor. Bu nedenle gözlem günü için güncel gökyüzü haritasına bakmak gerekiyor. Encke’nin Güneş çevresindeki yörünge dönemi üç yıldan biraz daha uzun. Şubat ayının başına yaklaşıldığında parlaklığı artabilir ancak batı ufkunda daha alçak konumda bulunması gözlemi zorlaştırabilir. Ekrandaki bilimsel harita yirmi üç Ocak akşamı için genel yönü gösteriyor.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+      ]
+    },
+    {
+      "name": "09-05",
+      "shot": "a",
+      "lowerThird": "İZMİR | ADNAN SAYGUN ANMA KONSERLERİ",
+      "category": "KÜLTÜR SANAT",
+      "subtitle": "6–8 Ocak",
+      "rows": [
+        "6 Ocak 20.00 İzmir Oda Orkestrası",
+        "8 Ocak 20.00 İzmir Devlet Senfoni Orkestrası",
+        "Ahmed Adnan Saygun Sanat Merkezi"
+      ],
+      "photo": [],
+      "narration": "Kültür sanat gündeminde İzmir’in ocak ayı programını da hatırlatalım. Ahmed Adnan Saygun Sanat Merkezinde yeni yılın ilk etkinliği altı Ocak Çarşamba akşamı İzmir Oda Orkestrasının Ahmed Adnan Saygun’u anma konseri olacak. Kerem Hasan yönetimindeki konserde Elçim Özdemir solist olarak yer alacak. Yedi Ocakta Viyana Mozart Orkestrası yeni yıl konserini verecek. Sekiz Ocak Cuma akşamı ise İzmir Devlet Senfoni Orkestrası anma programıyla dinleyicilerin karşısına çıkacak. Ari Rasilainen yönetimindeki bu konserde İlyun Bürkev piyanoda solist olacak. Üç etkinliğin de saati yirmi olarak açıklandı.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.izmir.bel.tr/tr/Haberler/aassm-de-yeni-yilin-ilk-ayi-sanatla-dolu-gececek/60128/156"
+      ]
+    },
+    {
+      "name": "09-06",
+      "shot": "b",
+      "lowerThird": "İZMİR | SERGİ, ATÖLYE VE KONSERLER",
+      "category": "KÜLTÜR SANAT",
+      "subtitle": "Ocak 2027",
+      "rows": [
+        "6–29 Ocak Halikarnas Balıkçısı resim sergisi",
+        "9 Ocak 14.00 çocuk drama atölyesi",
+        "12 Ocak 20.00 ücretsiz Klasik Türk Müziği konseri"
+      ],
+      "photo": [],
+      "narration": "İzmir’de ocak ayının kültür ajandasında sergiler ve çocuklara yönelik etkinlikler de yer alıyor. Altı ile yirmi dokuz Ocak tarihleri arasında Halikarnas Balıkçısı Cevat Şakir Kabaağaçlı’nın Merhaba adlı resim sergisi ziyaret edilebilecek. Dokuz Ocak Cumartesi saat on dörtte müzik kütüphanesinde çocuklar için yaratıcı drama atölyesi düzenlenecek. Aynı akşam saat yirmide Fazıl Say sahneye çıkacak. İzmir Büyükşehir Belediyesinin Klasik Türk Müziği Korosu ise on iki Ocak Salı günü saat yirmide ücretsiz izlenebilecek bir konser verecek. Etkinliklerin ayrıntıları ve katılım koşulları sanat merkezinin güncel programında yer alıyor.",
+      "pauseAfterMs": 420,
+      "sources": [
+        "https://www.izmir.bel.tr/tr/Haberler/aassm-de-yeni-yilin-ilk-ayi-sanatla-dolu-gececek/60128/156"
+      ]
+    }
+  ],
+  "photos": {
+    "venus": {
+      "file": "venus.jpg",
+      "label": "3 Ocak gökyüzü haritası • NASA/JPL",
+      "credit": "Courtesy NASA/JPL-Caltech",
+      "license": "NASA/JPL Image Use Policy",
+      "note": "https://www.jpl.nasa.gov/jpl-image-use-policy/ • editoryal kullanım",
+      "source": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/SkyChart%20-%20Jan%203.jpg?w=1920&h=1080&fit=clip",
+      "sha256": "336fde42349181fb2068f546a3678d4cb78ec56a87268506dfe52bd38930d15d",
+      "originalAssetSha256": "9ad988ef31ac07af5ce13a4082fce7848b5901a72d99dc6c511c8c7b3f131dbe"
+    },
+    "moon": {
+      "file": "moon.jpg",
+      "label": "Ocak 2027 Ay evreleri • NASA/JPL",
+      "credit": "Courtesy NASA/JPL-Caltech",
+      "license": "NASA/JPL Image Use Policy",
+      "note": "https://www.jpl.nasa.gov/jpl-image-use-policy/ • editoryal kullanım",
+      "source": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/WhatsUp_2027-01_MoonPhases_1920x1080.jpeg?w=1920&h=1080&fit=clip",
+      "sha256": "79004056200942b8a7f7048407235f51d219a91bf828737e9b0b0f3431b82bb5",
+      "originalAssetSha256": "c61ad6419ae0453d1d2bfac263ad8c2d5538413f57da40264aae1dd9b90cfc0c"
+    },
+    "comet": {
+      "file": "comet.jpg",
+      "label": "23 Ocak Encke görünümü • NASA/JPL",
+      "credit": "Courtesy NASA/JPL-Caltech",
+      "license": "NASA/JPL Image Use Policy",
+      "note": "https://www.jpl.nasa.gov/jpl-image-use-policy/ • editoryal kullanım",
+      "source": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/SkyChart%20-%20Jan%2023.jpg?w=1920&h=1080&fit=clip",
+      "sha256": "1ff1af0b1a06f2fb89ae6502189994a08418670752485636e01aed52be67c478",
+      "originalAssetSha256": "4fad546c0c9573cfab9322bf7a30e0c108fd54c78a590d3325d58bd327e99966"
+    }
+  }
+}

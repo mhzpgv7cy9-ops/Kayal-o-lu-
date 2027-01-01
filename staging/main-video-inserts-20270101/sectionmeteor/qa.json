@@ -1,0 +1,41 @@
+{
+  "duration": 233.7,
+  "frames": 7009,
+  "bytes": 14214104,
+  "sha256": "1dd10fa2df3078147a27adbeb394dd782072568dbade2640cef610d554f0884e",
+  "lufs": -16.9,
+  "truePeakDBTP": -5.9,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "3 Ocak gökyüzü haritası • NASA/JPL",
+    "Ocak 2027 Ay evreleri • NASA/JPL",
+    "23 Ocak Encke görünümü • NASA/JPL"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ],
+  "originalSHA": "38aac67601a635cae12d68a1e0b6bce64229d9abcc74e3e33912e4e58987b0f1",
+  "audioPreserved": true,
+  "originalAudioHash": "SHA256=1cd3f6761ff62778888fc5a73230e3291f728325653bd007ee020af1368eb1bf",
+  "videoInsert": {
+    "startFrame": 1320,
+    "endFrame": 1499,
+    "seconds": 6.0,
+    "asset": {
+      "file": "meteor.mp4",
+      "visualKind": "representative",
+      "label": "Perseid meteorları, Almanya • 12.08.2020",
+      "source": "https://commons.wikimedia.org/wiki/File:Perseids.202-08-12.1.00x.webm",
+      "credit": "Bautsch",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "originalAssetSha256": "d80a6d6be61e07e4eaaca1cd1a3ce52e35247fcdbda1162cd1cf64f60dcbdd5d",
+      "videoSHA256": "e460ab46efd8198c8008f8d5dcd9dbcaa82d3e2dcfc41bdcb05a4bdd77f0043d",
+      "sourceAudioUsed": false,
+      "excerptSeconds": 6
+    },
+    "frameMotionVerified": true
+  }
+}
