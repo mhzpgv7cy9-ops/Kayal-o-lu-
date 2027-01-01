@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2027-01-01T04:40:14Z",
+  "updatedAt": "2027-01-01T05:54:05Z",
   "days": [
     {
       "date": "2026-12-30",
@@ -285,6 +285,29 @@
             "6f94c0112cc3c492af94ad07e661e20ad56191c5eb34880b4f7e3b43fc8edf64",
             "8cf9211847e8381660ea92afffd4f4f868c0b5ce1e0249497cf1b779a2e345e7",
             "34cce10890ec66c79ef15036723eb3e544c2fe4e8ac3c6aef5476341f6a815d5"
+          ]
+        },
+        "headlines": {
+          "programId": "2027-01-01-headlines",
+          "items": [
+            "699929aae1f30d2ae066908ec40118ff122b44e1817f86b6ff25929ee8e64fc3",
+            "6f820f731d494eb5266fed1e0c11b4e2921a55a6fe16795687d75b59acc5e559",
+            "4fd477a08bd8642fdb128efae2d7414b90dd2cb622d3ba47f8235f29b088427c",
+            "2c668475c7086a4f675719daaad734a7b223977d80bb0c8f72d8951229ccfe4f",
+            "83c2f92c1410e4a629ff2f17d14a538c92691925f0151a4e6bdbec6fb933e984",
+            "fbedf875f3129ef17d974531fa3a1479dda0ed0840f8b17dbfd26ed117a6a284",
+            "cdc699d8cfe7d89aadbcab01db4562c141e8e5b6156a6fda0b3af897c63e2cb4",
+            "65e7358babcc7f78c59e0750a4b4834dd335700f94ecb246ddc2f66332cc64c5",
+            "8f31cd14a8d88c2194a4c63b7c2cbeb7caaddc03ef1c760236e7c3c82127bb32",
+            "b993d269ddc40d45141cd9bca199ebaeb31f0b6815c20ccfb9755de25e9ce7c4",
+            "5ec49d81b686b7479af73e42f40aca89964e84f026fd5f1694fd08977a4788f3",
+            "3d051c6663c9c0cc7f8fa641937bebd4686fc3aa5ea0265b96f89e6412155119",
+            "57121574a394857bdfdf3ec7ffd10c079db5427d5e36eec96b3bfeae8a73b28d",
+            "8aca320141e92e9fdf8763c4abf17994064dbe3084f66fe338875802063960bd",
+            "52c5ba2ef9ed3bd5fa4fb3e9577d6959946206071df61ae71859b2546d815952",
+            "17905bbe5bac286f4ad4f3374711f4ac728a6b9ae3a2f1347688c0f94209df96",
+            "974c35941220f23b47f4f538571ccacbe1a4d08f364b3b3dd3426c10abacc116",
+            "bb4786c42e9263825da7bb630e69158253e2c1eecded236f17c9f95c945b01c2"
           ]
         }
       }
