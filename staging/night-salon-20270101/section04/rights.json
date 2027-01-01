@@ -1,0 +1,104 @@
+{
+  "date": "2027-01-01",
+  "title": "22.00 Gece Bülteni • Salon sporları",
+  "photos": {
+    "vargas": {
+      "file": "vargas.jpg",
+      "label": "Melissa Vargas • 16.04.2026",
+      "credit": "Zafer",
+      "license": "CC BY 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Melissa_Vargas_44_Fenerbah%C3%A7e_WV_TWVL_20260416_(3)_(cropped).jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Melissa_Vargas_44_Fenerbah%C3%A7e_WV_TWVL_20260416_%283%29_%28cropped%29.jpg/960px-Melissa_Vargas_44_Fenerbah%C3%A7e_WV_TWVL_20260416_%283%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "0e4cbd82709836be1976167a712b578dd16efa008a3b6c1224302a4d65153679",
+      "originalAssetSha256": "10fc4ea782a79de016e2c9a9db79f84bd0892e66529547a85ee5e660418a052c"
+    },
+    "voley": {
+      "file": "voley.jpg",
+      "label": "Fenerbahçe–THY • 09.03.2024",
+      "credit": "HalitBaris",
+      "license": "CC0 1.0",
+      "note": "Arşiv görüntüsü • http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:20240309_182704_Fenerbahce_THY_1.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/20240309_182704_Fenerbahce_THY_1.jpg/960px-20240309_182704_Fenerbahce_THY_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "03b27aff8d1ce0d6f80c464fcaa4d9bb01b323ef61e8e8bd3794048a0a71f36e",
+      "originalAssetSha256": "b959681dbc81825c4822c8a86bce273ca7636f2c3fd6ada2dc325c549e86cd96"
+    },
+    "arena": {
+      "file": "arena.jpg",
+      "label": "Ülker Spor Arena • 2017",
+      "credit": "Yigitylnz",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Interior_of_the_%C3%BClker_sports_arena.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Interior_of_the_%C3%BClker_sports_arena.jpg/960px-Interior_of_the_%C3%BClker_sports_arena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "8f005142cbb1ec28824497d3e6f3b646f7164d55ec4219bf47850f17edd7165c",
+      "originalAssetSha256": "5a518242a482e4a93b33ff02885f6c79eff6fc5e69c533860db3ff02a6af43fc"
+    },
+    "manisa": {
+      "file": "manisa.jpg",
+      "label": "Manisa BBSK • 04.10.2026",
+      "credit": "User:Zafer",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Manisa_BB_WV_TWVL_20261004_(4).JPG",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Manisa_BB_WV_TWVL_20261004_%284%29.JPG/960px-Manisa_BB_WV_TWVL_20261004_%284%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "d74cfb6188bbc07f1d9d3d7189d1424fbf880d5639ea31ad61fd7750c672c821",
+      "originalAssetSha256": "b14fa3eca8d43db186dadeadf276bfb277773eb9e63bc3789b92de77be9df5ad"
+    },
+    "kuzey": {
+      "file": "kuzey.jpg",
+      "label": "Kuzeyboru • 18.10.2026",
+      "credit": "User:Zafer",
+      "license": "CC BY-SA 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuzeyboru_GSK_TWVL_20261018_(12).JPG",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Kuzeyboru_GSK_TWVL_20261018_%2812%29.JPG/960px-Kuzeyboru_GSK_TWVL_20261018_%2812%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "8af116b80b91c8f9034054134b3e73e05d2df1d1d58545c55b06627636f26433",
+      "originalAssetSha256": "726aee4721df1e9fabb4f84800a3cc0609f1fcadadc1a4201bd3688b2b0ac144"
+    },
+    "turgutlu": {
+      "file": "turgutlu.jpg",
+      "label": "Turgutlu Belediyespor • 19.01.2025",
+      "credit": "Zafer",
+      "license": "CC BY 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Turgutlu_Belediyespor_FCW_20250119_(1).jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Turgutlu_Belediyespor_FCW_20250119_%281%29.jpg/960px-Turgutlu_Belediyespor_FCW_20250119_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "cb8fd8b1e985acb3075f9d5a8ee50f79b43bcd6535b6cb2670ccccef387969d1",
+      "originalAssetSha256": "5b91458b63ac473687b01f37dfbd7667d5ae3e116ba7494d076427d1898daf74"
+    },
+    "derbi": {
+      "file": "derbi.jpg",
+      "label": "Fenerbahçe–Galatasaray • 17.05.2025",
+      "credit": "Zafer",
+      "license": "CC BY 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fenerbah%C3%A7e_Basketbol_vs_Galatasaray_MB_TBSL_20250517_(5).jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Fenerbah%C3%A7e_Basketbol_vs_Galatasaray_MB_TBSL_20250517_%285%29.jpg/960px-Fenerbah%C3%A7e_Basketbol_vs_Galatasaray_MB_TBSL_20250517_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "1630d4ca205f6cd46e2d4a31f4584f344d17ee85e4c512bf2ba0e076c460ccd2",
+      "originalAssetSha256": "912810378f7b2de200e6b60bb1447793fda9ea0c5dc108ad83b3dcc0faaa4319"
+    },
+    "tbl": {
+      "file": "tbl.jpg",
+      "label": "iLab–Ankaragücü • 28.10.2024",
+      "credit": "Zafer",
+      "license": "CC BY 4.0",
+      "note": "Arşiv görüntüsü • https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:ILab_Basketbol_vs_MKE_Ankarag%C3%BCc%C3%BC_(basketball)_TBL_20241028_(16).jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/ILab_Basketbol_vs_MKE_Ankarag%C3%BCc%C3%BC_%28basketball%29_TBL_20241028_%2816%29.jpg/960px-ILab_Basketbol_vs_MKE_Ankarag%C3%BCc%C3%BC_%28basketball%29_TBL_20241028_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "f4701cc40c52f9e01ae548a804ebc9e244a77b6dd12778d596ce3cee10818dd0",
+      "originalAssetSha256": "adf02cb5be69fd4b72a06f8c7d71c82216f69b0628b67e33986871f9594ebd89"
+    }
+  },
+  "facts": [
+    "https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur",
+    "https://tvf.org.tr/lig/sultanlar-ligi?sekme=puan-durumu",
+    "https://tvf.org.tr/icerik/vodafone-sultanlar-liginde-14hafta-sona-erdi-2",
+    "https://www.aa.com.tr/tr/spor/melissa-vargasin-evi-istanbul-ailesi-fenerbahce/4177759",
+    "https://tbf.org.tr/ligler/kbsl-2026-2027/haber/halkbank-kadinlar-basketbol-super-ligi-nde-14-hafta-karsilasmalari-oynanacak-2026-12-31",
+    "https://www.tbf.org.tr/ligler/bbl-2026-2027/haber/turkiye-sigorta-basketbol-super-ligi-nde-14-hafta-heyecani-yasanacak-2026-12-31",
+    "https://www.tbf.org.tr/ligler/bbl-2026-2027/haber/turkiye-sigorta-turkiye-basketbol-ligi-nde-18-hafta-programi-2026-12-31"
+  ],
+  "rights": "All real archival photographs used with verified Commons permissions, captions and credits; original text and narration, no music"
+}

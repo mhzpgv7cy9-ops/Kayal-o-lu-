@@ -1,0 +1,376 @@
+[
+  {
+    "file": "00-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 26,
+      "blinks": [
+        [
+          1.6,
+          0.17
+        ]
+      ],
+      "audioRms": 0.04668178781867027
+    }
+  },
+  {
+    "file": "00-10.mp4",
+    "frames": 392,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "00-11.mp4",
+    "frames": 393,
+    "audit": {
+      "visual": "photo",
+      "photo": "Manisa BBSK \u2022 04.10.2026"
+    }
+  },
+  {
+    "file": "00-12.mp4",
+    "frames": 393,
+    "audit": {
+      "visual": "photo",
+      "photo": "Kuzeyboru \u2022 18.10.2026"
+    }
+  },
+  {
+    "file": "00-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 20,
+      "blinks": [
+        [
+          1.6,
+          0.17
+        ]
+      ],
+      "audioRms": 0.052956316620111465
+    }
+  },
+  {
+    "file": "01-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "b",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 32,
+      "blinks": [
+        [
+          1.77,
+          0.195
+        ]
+      ],
+      "audioRms": 0.047832369804382324
+    }
+  },
+  {
+    "file": "01-10.mp4",
+    "frames": 532,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "01-11.mp4",
+    "frames": 533,
+    "audit": {
+      "visual": "photo",
+      "photo": "Manisa BBSK \u2022 04.10.2026"
+    }
+  },
+  {
+    "file": "01-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "b",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 18,
+      "blinks": [
+        [
+          1.77,
+          0.195
+        ]
+      ],
+      "audioRms": 0.03560702130198479
+    }
+  },
+  {
+    "file": "02-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "a",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 34,
+      "blinks": [
+        [
+          1.9400000000000002,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.05926022306084633
+    }
+  },
+  {
+    "file": "02-10.mp4",
+    "frames": 336,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "02-11.mp4",
+    "frames": 336,
+    "audit": {
+      "visual": "photo",
+      "photo": "Fenerbah\u00e7e\u2013THY \u2022 09.03.2024"
+    }
+  },
+  {
+    "file": "02-12.mp4",
+    "frames": 336,
+    "audit": {
+      "visual": "photo",
+      "photo": "Melissa Vargas \u2022 16.04.2026"
+    }
+  },
+  {
+    "file": "02-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "a",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 22,
+      "blinks": [
+        [
+          1.9400000000000002,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.04529824107885361
+    }
+  },
+  {
+    "file": "03-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 31,
+      "blinks": [
+        [
+          2.1100000000000003,
+          0.17
+        ]
+      ],
+      "audioRms": 0.055239662528038025
+    }
+  },
+  {
+    "file": "03-10.mp4",
+    "frames": 564,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "03-11.mp4",
+    "frames": 565,
+    "audit": {
+      "visual": "photo",
+      "photo": "Fenerbah\u00e7e\u2013THY \u2022 09.03.2024"
+    }
+  },
+  {
+    "file": "03-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 21,
+      "blinks": [
+        [
+          2.1100000000000003,
+          0.17
+        ]
+      ],
+      "audioRms": 0.04240638017654419
+    }
+  },
+  {
+    "file": "04-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "b",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 28,
+      "blinks": [
+        [
+          2.2800000000000002,
+          0.195
+        ]
+      ],
+      "audioRms": 0.04747628793120384
+    }
+  },
+  {
+    "file": "04-10.mp4",
+    "frames": 499,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "04-11.mp4",
+    "frames": 500,
+    "audit": {
+      "visual": "photo",
+      "photo": "Turgutlu Belediyespor \u2022 19.01.2025"
+    }
+  },
+  {
+    "file": "04-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "b",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 21,
+      "blinks": [
+        [
+          2.2800000000000002,
+          0.195
+        ]
+      ],
+      "audioRms": 0.04623812809586525
+    }
+  },
+  {
+    "file": "05-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "a",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 31,
+      "blinks": [
+        [
+          2.45,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.06060892716050148
+    }
+  },
+  {
+    "file": "05-10.mp4",
+    "frames": 404,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "05-11.mp4",
+    "frames": 405,
+    "audit": {
+      "visual": "photo",
+      "photo": "Fenerbah\u00e7e\u2013Galatasaray \u2022 17.05.2025"
+    }
+  },
+  {
+    "file": "05-12.mp4",
+    "frames": 405,
+    "audit": {
+      "visual": "photo",
+      "photo": "\u00dclker Spor Arena \u2022 2017"
+    }
+  },
+  {
+    "file": "05-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "a",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 19,
+      "blinks": [
+        [
+          2.45,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.04443620145320892
+    }
+  },
+  {
+    "file": "06-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 28,
+      "blinks": [
+        [
+          2.62,
+          0.17
+        ]
+      ],
+      "audioRms": 0.04873786121606827
+    }
+  },
+  {
+    "file": "06-10.mp4",
+    "frames": 595,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "06-11.mp4",
+    "frames": 595,
+    "audit": {
+      "visual": "photo",
+      "photo": "iLab\u2013Ankarag\u00fcc\u00fc \u2022 28.10.2024"
+    }
+  },
+  {
+    "file": "06-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 23,
+      "blinks": [
+        [
+          2.62,
+          0.17
+        ]
+      ],
+      "audioRms": 0.044669345021247864
+    }
+  }
+]

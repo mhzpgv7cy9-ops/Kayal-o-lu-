@@ -1,0 +1,26 @@
+{
+  "duration": 308.5,
+  "frames": 9253,
+  "bytes": 20941919,
+  "sha256": "0886545308b8a07837c0b451b0804081dc6d449080932d4d3619553ea653afe2",
+  "lufs": -16.9,
+  "truePeakDBTP": -4.1,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Manisa BBSK \u2022 04.10.2026",
+    "Kuzeyboru \u2022 18.10.2026",
+    "Manisa BBSK \u2022 04.10.2026",
+    "Fenerbah\u00e7e\u2013THY \u2022 09.03.2024",
+    "Melissa Vargas \u2022 16.04.2026",
+    "Fenerbah\u00e7e\u2013THY \u2022 09.03.2024",
+    "Turgutlu Belediyespor \u2022 19.01.2025",
+    "Fenerbah\u00e7e\u2013Galatasaray \u2022 17.05.2025",
+    "\u00dclker Spor Arena \u2022 2017",
+    "iLab\u2013Ankarag\u00fcc\u00fc \u2022 28.10.2024"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}
