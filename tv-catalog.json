@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T05:54:05Z",
+  "updatedAt": "2027-01-01T06:20:55Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -3848,6 +3848,48 @@
       "license": "Club-owned",
       "notes": "1 Ocak 2027 tarihli gerçek gazete baskılarından özgün Türkçe yorum; izinli tarih etiketli gerçek fotoğraflar, özgün grafikler, Derya Akın ve Kerem Yalçın ayrı yapay zekâ sesleri; Yazgı TTS yerel açık model, NotebookLM kullanılmadı. 720p30 H264/AAC stereo, müziksiz; tam dosya SHA256, boyut ve decode doğrulandı.",
       "publishedAt": "2027-01-01T05:54:05Z"
+    },
+    {
+      "id": "77470e200f8a5baf669fe2c711ee9e97df639987bdb4ed28b12a6e0dd2b4eba7",
+      "title": "Öğle Haberleri | Türkiye: yeni yılın ilk gelişmeleri ve ekonomi",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 352,
+      "bytes": 16198248,
+      "sha256": "77470e200f8a5baf669fe2c711ee9e97df639987bdb4ed28b12a6e0dd2b4eba7",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e8c04ae16bc95a30d771d9f608e9c2b91026abcc/staging/noon-20270101/section01/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/e8c04ae16bc95a30d771d9f608e9c2b91026abcc/staging/noon-20270101/section01/rights.json",
+      "license": "Club-owned",
+      "notes": "1 Ocak 2027 tarihli kaynak temelli özgün Türkçe haber; Münevver Şimşek V7, izinli güncel basın ve tarihlenmiş gerçek konum fotoğrafları, 720p30 H264/AAC stereo, müziksiz. Uzaktan SHA256, boyut ve tam decode doğrulandı.",
+      "publishedAt": "2027-01-01T06:20:55Z"
+    },
+    {
+      "id": "ea1e17fa8e57b19770a6831214d02060773d6ccb9baa76d8d81b5d6d908ee15c",
+      "title": "Öğle Haberleri | Dünya: New York, Sidney ve dünya gündemi",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 190,
+      "bytes": 9554525,
+      "sha256": "ea1e17fa8e57b19770a6831214d02060773d6ccb9baa76d8d81b5d6d908ee15c",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f5ba7daadc97c6c8bbc69c6178819a13b61fab25/staging/noon-20270101/section02/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f5ba7daadc97c6c8bbc69c6178819a13b61fab25/staging/noon-20270101/section02/rights.json",
+      "license": "Club-owned",
+      "notes": "1 Ocak 2027 tarihli kaynak temelli özgün Türkçe haber; Münevver Şimşek V7, izinli güncel basın ve tarihlenmiş gerçek konum fotoğrafları, 720p30 H264/AAC stereo, müziksiz. Uzaktan SHA256, boyut ve tam decode doğrulandı.",
+      "publishedAt": "2027-01-01T06:20:55Z"
+    },
+    {
+      "id": "ff86da3b58613e51c09641f758dbb555cd7c9a4ae787f8eb3f8812e2699798e2",
+      "title": "Öğle Haberleri | Manisa: yatırım, kültür ve spor ajandası",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 306,
+      "bytes": 13164220,
+      "sha256": "ff86da3b58613e51c09641f758dbb555cd7c9a4ae787f8eb3f8812e2699798e2",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9c2a835b5d23a434232e87ac9bffd74216b1f0dd/staging/noon-20270101/section03/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9c2a835b5d23a434232e87ac9bffd74216b1f0dd/staging/noon-20270101/section03/rights.json",
+      "license": "Club-owned",
+      "notes": "1 Ocak 2027 tarihli kaynak temelli özgün Türkçe haber; Münevver Şimşek V7, izinli güncel basın ve tarihlenmiş gerçek konum fotoğrafları, 720p30 H264/AAC stereo, müziksiz. Uzaktan SHA256, boyut ve tam decode doğrulandı.",
+      "publishedAt": "2027-01-01T06:20:55Z"
     }
   ],
   "retiredIds": [
