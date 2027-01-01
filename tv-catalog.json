@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T15:48:54Z",
+  "updatedAt": "2027-01-01T15:50:17Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5400,6 +5400,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "1 Ocak 2027 Ana Haber özgün metin, lisanslı arşiv görselleri ve olgusal kartlar. Bağımsız SHA, tam decode, ses ve görsel QA geçildi. Temsili ve arşiv görüntüsü etiketleri eklendi; ses paketleri aynı, tam decode ve görsel QA doğrulandı. Lisanslı hareketli görüntü eklendi; özgün ses, kare sayısı ve yayın süresi korundu.",
       "publishedAt": "2027-01-01T15:48:54Z"
+    },
+    {
+      "id": "f18277de6a13c3fd5ceab66de423372fa393da664aaa4099984f15c02dc2eb20",
+      "sha256": "f18277de6a13c3fd5ceab66de423372fa393da664aaa4099984f15c02dc2eb20",
+      "title": "22.00 | Gece Bülteni • Kuzey Amerika basketbol ve buz hokeyi",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 417,
+      "bytes": 26608765,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/02714182927b2cf088413b72b5f1fd5d017f8436/staging/night-america-20270101/section11/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/02714182927b2cf088413b72b5f1fd5d017f8436/staging/night-america-20270101/section11/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak 2027. 11 bölüm; gerçek lisanslı arşiv fotoğrafları, 2 hareketli temsili video. Tam A/V decode ve görsel QA geçti.",
+      "publishedAt": "2027-01-01T15:50:17Z"
     }
   ],
   "retiredIds": [
