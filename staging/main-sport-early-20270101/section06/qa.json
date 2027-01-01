@@ -1,0 +1,17 @@
+{
+  "duration": 238.9,
+  "frames": 7166,
+  "bytes": 11906501,
+  "sha256": "34a136c93bdce6c79b74e3b00efd17078e769ad2c9322f8a7ff26d97c5d8d996",
+  "lufs": -17.0,
+  "truePeakDBTP": -7.4,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Elland Road, Leeds \u2022 11.08.2023"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}

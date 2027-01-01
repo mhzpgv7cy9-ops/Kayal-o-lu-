@@ -1,0 +1,63 @@
+{
+  "date": "2027-01-01",
+  "programme": "Münevver Şimşek'le Ana Haber",
+  "section": "06",
+  "sourceAsOf": "15.05 TSİ",
+  "sources": [
+    {
+      "title": "İNGİLTERE | LEEDS UNITED–EVERTON",
+      "urls": [
+        "https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/info",
+        "https://www.premierleague.com/en/news/4814880/everton-team-news-for-2027-opener-at-leeds",
+        "https://www.premierleague.com/en/clubs/2/leeds-united"
+      ]
+    },
+    {
+      "title": "SUUDİ ARABİSTAN | RİYAD DERBİSİ",
+      "urls": [
+        "https://www.spl.com.sa/ar/match/a1894b0563d44fdc8b2e86a418d79a97/nassr-vs-al-hilal",
+        "https://images.spl.com.sa/image/private/fl_attachment/prd/azyhwhq5kay9wqq335vy.pdf"
+      ]
+    },
+    {
+      "title": "KADIN FUTBOLU | 2027 DÜNYA KUPASI",
+      "urls": [
+        "https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/articles/everything-you-need-to-know",
+        "https://inside.fifa.com/tournament-organisation/media-releases/womens-world-cup-brazil-2027-match-schedule-confirmed"
+      ]
+    },
+    {
+      "title": "AVUSTRALYA | UNITED CUP İLK SONUCU",
+      "urls": [
+        "https://www.unitedcup.com/en/media/news/croatia-kazakhstan-united-cup-2027-friday"
+      ]
+    },
+    {
+      "title": "UNITED CUP | TAKIM TURNUVASI FORMATI",
+      "urls": [
+        "https://www.unitedcup.com/en/media/news/united-cup-2027-history-draw-schedule",
+        "https://www.wtatennis.com/news/4623639/united-cup-2027-preview-format-schedule-groups-and-everything-you-need-to-know"
+      ]
+    },
+    {
+      "title": "1920 KOŞUSU | KAYITLAR AÇILDI",
+      "urls": [
+        "https://1920kosusu.com/tr/",
+        "https://www.aa.com.tr/tr/spor/anadolu-ajansinin-1920-kosusu-4-nisan-2027-de-duzenlenecek/4159806"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "photo13.jpg",
+      "label": "Elland Road, Leeds • 11.08.2023",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Elland_Road_(11th_August_2023)_014.jpg",
+      "credit": "Mtaylor848",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "d7ac8f305cea1a2f3d5ac8444c86aaa998ed19b9fa291d3cc090f7f92785d425",
+      "originalAssetSha256": "44ca82105790f8d4fee33b936b51bf81c98b8b73644fcf003e6512249ac2d5d6"
+    }
+  ],
+  "rights": "Özgün Türkçe haber metni, lisanslı arşiv fotoğrafları, Münevver Şimşek yapay zekâ sunucu; müzik yok."
+}
