@@ -1,14 +1,22 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T13:39:56Z",
+  "checkedAt": "2027-01-01T13:42:22Z",
   "headlines": [
     {
-      "source": "The Guardian canlı maç takibi • 16.39 TSİ",
+      "source": "İHA • 1 Ocak 15.18 TSİ",
+      "url": "https://www.ihavideo.com.tr/Video/Detay/2051373-kazada-hayatini-kaybeden-iki-genc-futbolcu-son-yolculuklarina-ugurlandi",
+      "publishedAt": "2027-01-01T12:18:58Z",
+      "category": "MANİSA • AKHİSAR",
+      "title": "Karabulutspor’un iki genç futbolcusu son yolculuğuna uğurlandı",
+      "body": "Ramazan Akadar ve Muhammed Akgün, Akhisar’ın Söğütlü Mahallesi’nde cuma namazı sonrasında defnedildi. Spor camiası ve yakınları cenazede bir araya geldi."
+    },
+    {
+      "source": "The Guardian canlı maç takibi • 16.42 TSİ",
       "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
-      "publishedAt": "2027-01-01T13:39:40Z",
+      "publishedAt": "2027-01-01T13:42:07Z",
       "category": "DÜNYA • DART CANLI",
-      "title": "Soutar 1–3 Joyce | 16.39 TSİ",
-      "body": "Dünya Dart Şampiyonası çeyrek finalinde Ryan Joyce dördüncü seti 3–0 aldı. 16.39 itibarıyla set skoru 1–3; maç sürüyor."
+      "title": "Soutar 1–3 Joyce | 16.42 TSİ",
+      "body": "Dünya Dart Şampiyonası çeyrek finalinde Ryan Joyce dördüncü seti 3–0 aldı. 16.42 itibarıyla set skoru 1–3; maç sürüyor."
     },
     {
       "source": "TFF • 1 Ocak tarihli açıklama",
@@ -204,4 +212,3 @@
     }
   ]
 }
-
