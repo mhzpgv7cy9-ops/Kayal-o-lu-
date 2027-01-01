@@ -1,0 +1,21 @@
+{
+  "duration": 314.316,
+  "frames": 9428,
+  "bytes": 17736547,
+  "sha256": "9bf4f9864ecdd40c2f83bb82df554285c3bbc058d09fd8e44566c6d201077299",
+  "lufs": -17.8,
+  "truePeakDBTP": -3.2,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Manisa Kuvay\u0131 Milliye ve Cumhuriyet An\u0131t\u0131 \u2022 29.04.2024",
+    "Akhisar H\u00fcrriyet Mahallesi \u2022 2022",
+    "Manisa Kuvay\u0131 Milliye ve Cumhuriyet An\u0131t\u0131 \u2022 29.04.2024",
+    "Engelli eri\u015fim platformu \u2022 temsili",
+    "Manisa Kuvay\u0131 Milliye ve Cumhuriyet An\u0131t\u0131 \u2022 29.04.2024"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "headlines": [
+    {
+      "name": "local-night-01",
+      "shot": "c",
+      "lowerThird": "MANİSA | 2027 YATIRIM AJANDASI",
+      "category": "MANİSA • KENT AJANDASI",
+      "subtitle": "31 Aralık açıklaması ve 24 Kasım bütçe toplantısı",
+      "rows": [
+        "17 ilçe",
+        "2027 performans programı kabul edildi",
+        "Yeni yatırım ve hizmetler"
+      ],
+      "narration": "Yeni yılın ilk gününde Manisa'nın yatırım gündemine daha yakından bakalım. Büyükşehir Belediye Başkanı Besim Dutlulu'nun otuz bir aralık tarihli yeni yıl açıklamasında ulaşım, eğitim, spor, sosyal tesisler ve gençlik merkezleri öncelikli konular arasında yer aldı. Büyükşehir Meclisindeki yirmi dört kasım oturumunda iki bin yirmi yedi yılı performans programı oy birliğiyle, mali yıl bütçe raporu ise oy çokluğuyla kabul edilmişti. Belediye, Aralık ve Ocak aylarında toplam bedeli iki milyar lirayı aşan ihaleler planladığını duyurmuştu. Bu plan, yeni yıl içinde işlerin gelişimini tek tek takip etmek için bir başlangıç noktası oluşturuyor. Açıklanan ihale takvimi ile tamamlanan inşaatların birbirinden farklı aşamalar olduğunu da hatırlatalım.",
+      "photo": [
+        "manisa"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.manisa.bel.tr/Haberler/46461_baskan-dutlulu-iki-ayda-2-milyar-liranin-uzerinde-.aspx",
+        "https://www.manisa.bel.tr/Haberler/46551_baskan-dutlulu-2027-manisa-icin-proje-yili-olacak.aspx"
+      ]
+    },
+    {
+      "name": "local-night-02",
+      "shot": "b",
+      "lowerThird": "AKHİSAR | KÖPRÜLÜ KAVŞAK PROJELERİ",
+      "category": "MANİSA • KENT AJANDASI",
+      "subtitle": "Ocak 2027 için planlanan ihale",
+      "rows": [
+        "Hüseyin Eryüksel köprülü kavşak",
+        "Hilaliye köprülü kavşak",
+        "Ulaşım altyapısı"
+      ],
+      "narration": "Akhisar açısından ocak ayının dikkatle takip edilecek yatırım başlıklarından biri iki köprülü kavşak projesi. Büyükşehir Belediyesinin kasım ayında kamuoyuyla paylaştığı programa göre Hüseyin Eryüksel ve Hilaliye köprülü kavşakları için ihale işlemleri ocak ayında planlandı. Ekranımızda Akhisar'ın Hürriyet Mahallesinden iki bin yirmi iki yılına ait şehir görüntüsü var. Bu görüntü projelerin yapım alanını göstermiyor; ilçenin kent dokusuna ilişkin bir arşiv karesi. Kavşakların, ilçenin kent içi ulaşımında trafik yoğunluğunu azaltması hedefleniyor. İhale sonuçlarının ardından uygulama takviminin nasıl şekilleneceği yerel gündemin önemli konularından biri olacak.",
+      "photo": [
+        "akhisar"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.manisa.bel.tr/Haberler/46461_baskan-dutlulu-iki-ayda-2-milyar-liranin-uzerinde-.aspx"
+      ]
+    },
+    {
+      "name": "local-night-03",
+      "shot": "a",
+      "lowerThird": "SARUHANLI | YOL YENİLEME ÇALIŞMASI",
+      "category": "MANİSA • KENT AJANDASI",
+      "subtitle": "31 Aralık • tamamlandığı açıklandı",
+      "rows": [
+        "2,5 km yol",
+        "Yaklaşık 4.000 ton sıcak asfalt",
+        "4 mahalle ve 3 ana cadde"
+      ],
+      "narration": "Saruhanlı'da otuz bir aralıkta tamamlandığı duyurulan yol çalışması, ilçenin dört mahallesini kapsıyor. İstasyon, Atatürk, Saruhan ve Cumhuriyet mahallelerinin yanı sıra Yedi Eylül, Hükümet ve Gaziosmanpaşa caddelerinde altyapı hatları yenilendi. Ardından iki kilometre beş yüz metrelik güzergâhta yaklaşık dört bin ton sıcak asfalt kullanıldığı bildirildi. İkinci kat asfalt serimi ve aydınlatma çalışmaları da tamamlandı. Belediye açıklamasına göre bu çalışmalarda iki finişer, iki silindir, on beş kamyon ve yaklaşık altmış personel görev aldı. Saruhanlı için bu çalışmanın asıl sonucu, günlük yaşamda sık kullanılan caddelerin yenilenmesi. Altyapı çalışmasının ardından üstyapının tamamlanmasıyla proje yeni yılın başlangıcında hizmete hazır hale geldi.",
+      "photo": [],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.manisa.bel.tr/Haberler/46553_saruhanlida-25-kilometrelik-yol-bastan-sona-yenile.aspx"
+      ]
+    },
+    {
+      "name": "local-night-04",
+      "shot": "c",
+      "lowerThird": "MANİSA | SOSYAL TESİS VE GENÇLİK ALANLARI",
+      "category": "MANİSA • KENT AJANDASI",
+      "subtitle": "2027 için açıklanan planlar",
+      "rows": [
+        "Laleli sosyal tesisi: 550 kişilik",
+        "Şehzadeler performans salonu: 875 kişilik",
+        "Kırkağaç ve Gölmarmara gençlik merkezleri"
+      ],
+      "narration": "Büyükşehir Belediyesinin yeni yıl için açıkladığı yatırım planının bir başka bölümü kültürel ve sosyal yaşamla ilgili. Kasım meclisinde Laleli'de beş yüz elli kişi kapasiteli sosyal tesisin ocak ayında ihale edilmesinin planlandığı bildirildi. Şehzadeler ilçesindeki fuar merkezinin modernizasyonu ve bünyesine sekiz yüz yetmiş beş kişilik bir performans salonu kazandırılması da aynı ayın planları arasında bulunuyordu. Keçiliköy'de huzurevi projesi ve Kırkağaç ile Gölmarmara'da gençlik merkezleri diğer hedefler arasında yer aldı. Spor alanlarının ve gençlik merkezlerinin ilçelerde yaygınlaşması, yerel kulüpler ile gençlerin kentteki hizmetlerden yararlanması bakımından da önem taşıyor.",
+      "photo": [
+        "manisa"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.manisa.bel.tr/Haberler/46461_baskan-dutlulu-iki-ayda-2-milyar-liranin-uzerinde-.aspx",
+        "https://www.manisa.bel.tr/Haberler/46551_baskan-dutlulu-2027-manisa-icin-proje-yili-olacak.aspx"
+      ]
+    },
+    {
+      "name": "local-night-05",
+      "shot": "b",
+      "lowerThird": "MANİSA | ÜCRETSİZ ERİŞİLEBİLİR ULAŞIM",
+      "category": "MANİSA • KENT AJANDASI",
+      "subtitle": "30 Aralık • belediye hizmet duyurusu",
+      "rows": [
+        "2 engelli nakil aracı",
+        "Kapıdan kapıya ücretsiz ulaşım",
+        "Randevu: manisa.bel.tr",
+        "Bilgi: Belediye 153"
+      ],
+      "narration": "Manisa'da kamu hizmetlerine erişimde güçlük yaşayan engelli bireylere yönelik ücretsiz bir ulaşım hizmeti bulunuyor. Büyükşehir Belediyesi otuz aralık tarihli açıklamasında, Sağlık ve Sosyal Hizmetler Dairesi bünyesindeki iki engelli nakil aracıyla randevulu ulaşım sağlandığını duyurdu. Özel olarak düzenlenmiş araçlarla vatandaşlar evlerinden alınıyor, il merkezindeki hastanelere ve Sosyal Güvenlik Kurumu veya Nüfus Müdürlüğü gibi kamu kurumlarına ulaştırılıyor, işlemlerinin ardından evlerine bırakılıyor. Hizmetten yararlanmak isteyenler Büyükşehir Belediyesinin resmî internet sitesi üzerinden randevu oluşturabiliyor. Ekranımızdaki görüntü erişilebilir taşıt platformlarının nasıl göründüğünü anlatan temsili bir fotoğraf. Belediye araçlarına ait değil. Başvuru koşulları ve araç müsaitliği için belediyenin resmî kanallarına başvurulabiliyor.",
+      "photo": [
+        "access"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.manisa.bel.tr/Haberler/46550_manisa-buyuksehirden-engelli-bireylere-kapidan-kap.aspx"
+      ]
+    },
+    {
+      "name": "local-night-06",
+      "shot": "a",
+      "lowerThird": "MANİSA | ARAÇ FİLOSU VE KAMU HİZMETİ",
+      "category": "MANİSA • KENT AJANDASI",
+      "subtitle": "2026 yatırımı • yıl sonu değerlendirmesi",
+      "rows": [
+        "376 yeni araç",
+        "2026 açıklaması: 2,348 milyar TL yatırım",
+        "İtfaiye, ulaşım, altyapı, sosyal hizmetler"
+      ],
+      "narration": "Manisa Büyükşehir Belediyesinin geçen yıl açıkladığı büyük araç filosu yatırımı da yeni dönemdeki hizmetler açısından önemli bir başlık. Belediyenin açıklamasına göre filoya üç yüz yetmiş altı yeni araç katıldı. Yatırımın açıklanan bedeli yaklaşık iki milyar üç yüz kırk sekiz milyon liraydı. Yeni araçların yol çalışmaları, temizlik, ulaşım, itfaiye ve sosyal hizmet alanlarında kullanılacağı bildirildi. Belediye, bu alımın kendi kaynaklarıyla gerçekleştirildiğini belirtti. Böyle yatırımların günlük yaşama etkisi araç sayısının yanı sıra hizmetlerin ne kadar düzenli sunulduğu ve hangi ilçelerde kullanıldığıyla da değerlendiriliyor. Önümüzdeki dönemde ulaşım ve altyapı projelerinin uygulanmasını ilçelerimiz açısından takip etmeyi sürdüreceğiz.",
+      "photo": [
+        "manisa"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.manisa.bel.tr/Haberler/45843_buyuksehirden-arac-filosuna-23-milyarlik-dev-yatir.aspx",
+        "https://www.manisa.bel.tr/Haberler/46551_baskan-dutlulu-2027-manisa-icin-proje-yili-olacak.aspx"
+      ]
+    },
+    {
+      "name": "local-night-07",
+      "shot": "c",
+      "lowerThird": "MANİSA | OCAK MECLİS TAKVİMİ",
+      "category": "MANİSA • KENT AJANDASI",
+      "subtitle": "12 Ocak Salı • 18.00",
+      "rows": [
+        "Büyükşehir Belediye Meclisi",
+        "Yılın ilk toplantısı için açıklanan saat",
+        "Güncel karar ve duyurular: manisa.bel.tr"
+      ],
+      "narration": "Yeni yılın ilk Büyükşehir Belediye Meclisi toplantısına ilişkin takvim, aralık meclisinin ardından kamuoyuyla paylaşılmıştı. Açıklanan programa göre toplantı on iki ocak salı günü saat on sekizde yapılacak. Manisa'da bütçe ve yatırım kararları kadar ilçelerin hizmet ihtiyaçlarıyla ilgili gündem maddeleri de meclis toplantılarında ele alınıyor. Belediye, gündem maddeleri ve karar özetlerini internet sitesinde yayımlıyor. Vatandaşlar kendi ilçelerini ilgilendiren projelerin takvimini bu kamuya açık belgelerden takip edebiliyor. Akhisar'da ve diğer ilçelerimizde başlanması planlanan yatırımların hangi aşamada olduğunu önümüzdeki haftaların açıklamalarında takip edeceğiz.",
+      "photo": [],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.akhisarhaber.net/dutlulu-manisanin-2026-yili-hizmetlerini-acikladi/20274",
+        "https://www.manisa.bel.tr/Haberler/46461_baskan-dutlulu-iki-ayda-2-milyar-liranin-uzerinde-.aspx"
+      ]
+    }
+  ],
+  "photos": {
+    "akhisar": {
+      "file": "akhisar.jpg",
+      "label": "Akhisar Hürriyet Mahallesi • 2022",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:G%C3%BCn%C3%BCm%C3%BCzden_Akhisar_Genel_G%C3%B6r%C3%BCn%C3%BCm.jpg",
+      "credit": "Barisgezici",
+      "note": "Temsili stok fotoğraf | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "42678aae26cde8bbc51f74124e078a7b24356ffeed7463dc5aa6e3c41b6e8ed4",
+      "originalAssetSha256": "a2e18242e31c20c8924430a95d42ba9eabc62b04c1adc50b38df6cd02b80f1ac",
+      "visualKind": "representative"
+    },
+    "access": {
+      "file": "access.jpg",
+      "label": "Engelli erişim platformu • temsili",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Wheelchair_hoist_and_lift_platform_DSCF8913.jpg",
+      "credit": "John Robert McPherson",
+      "note": "Temsili stok fotoğraf | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "7b238b9d49a64b429b865a2c1411b0a08a6779040719dd5b1c0055f2beeada18",
+      "originalAssetSha256": "950f97ccf737f2b84d264e6369ad1d98ae21142432883f011e48b6cd3c5b9d85",
+      "visualKind": "representative"
+    },
+    "manisa": {
+      "file": "manisa.jpg",
+      "label": "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024",
+      "credit": "BSRF",
+      "license": "CC BY-SA 4.0",
+      "note": "Kent görüntüsü. creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuva-yi_Milliye_Monument_01.jpg",
+      "sha256": "0550a8e9b77bb255105d5cb3aa66f4df328396dc1f9ced9456798b9c4535f602",
+      "visualKind": "representative"
+    }
+  }
+}

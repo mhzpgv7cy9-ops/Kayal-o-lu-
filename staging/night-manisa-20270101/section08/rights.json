@@ -1,0 +1,47 @@
+{
+  "date": "2027-01-01",
+  "title": "Gece Bülteni • Manisa yılbaşı kent ajandası",
+  "photos": {
+    "akhisar": {
+      "file": "akhisar.jpg",
+      "label": "Akhisar Hürriyet Mahallesi • 2022",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:G%C3%BCn%C3%BCm%C3%BCzden_Akhisar_Genel_G%C3%B6r%C3%BCn%C3%BCm.jpg",
+      "credit": "Barisgezici",
+      "note": "Temsili stok fotoğraf | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "42678aae26cde8bbc51f74124e078a7b24356ffeed7463dc5aa6e3c41b6e8ed4",
+      "originalAssetSha256": "a2e18242e31c20c8924430a95d42ba9eabc62b04c1adc50b38df6cd02b80f1ac",
+      "visualKind": "representative"
+    },
+    "access": {
+      "file": "access.jpg",
+      "label": "Engelli erişim platformu • temsili",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Wheelchair_hoist_and_lift_platform_DSCF8913.jpg",
+      "credit": "John Robert McPherson",
+      "note": "Temsili stok fotoğraf | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "7b238b9d49a64b429b865a2c1411b0a08a6779040719dd5b1c0055f2beeada18",
+      "originalAssetSha256": "950f97ccf737f2b84d264e6369ad1d98ae21142432883f011e48b6cd3c5b9d85",
+      "visualKind": "representative"
+    },
+    "manisa": {
+      "file": "manisa.jpg",
+      "label": "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024",
+      "credit": "BSRF",
+      "license": "CC BY-SA 4.0",
+      "note": "Kent görüntüsü. creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuva-yi_Milliye_Monument_01.jpg",
+      "sha256": "0550a8e9b77bb255105d5cb3aa66f4df328396dc1f9ced9456798b9c4535f602",
+      "visualKind": "representative"
+    }
+  },
+  "facts": [
+    "https://www.manisa.bel.tr/Haberler/46461_baskan-dutlulu-iki-ayda-2-milyar-liranin-uzerinde-.aspx",
+    "https://www.manisa.bel.tr/Haberler/46551_baskan-dutlulu-2027-manisa-icin-proje-yili-olacak.aspx",
+    "https://www.manisa.bel.tr/Haberler/46553_saruhanlida-25-kilometrelik-yol-bastan-sona-yenile.aspx",
+    "https://www.manisa.bel.tr/Haberler/46550_manisa-buyuksehirden-engelli-bireylere-kapidan-kap.aspx",
+    "https://www.manisa.bel.tr/Haberler/45843_buyuksehirden-arac-filosuna-23-milyarlik-dev-yatir.aspx",
+    "https://www.akhisarhaber.net/dutlulu-manisanin-2026-yili-hizmetlerini-acikladi/20274"
+  ],
+  "rights": "Original programme from dated official municipal information, licensed archive locations and generic vehicle photos explicitly labelled TEMSİLİ GÖRSEL. No music."
+}
