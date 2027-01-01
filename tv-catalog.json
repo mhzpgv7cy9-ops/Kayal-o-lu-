@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T06:51:33Z",
+  "updatedAt": "2027-01-01T06:58:26Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -3932,6 +3932,20 @@
       "license": "Club-owned",
       "notes": "1 Ocak 2027 resmi maç takvimleri ve doğrulanmış kesin tekler sonucu. Gerçek lisanslı ve tarihli sporcu/stadyum fotoğrafları, Münevver Şimşek V7, 720p30 H264/AAC stereo; müziksiz. Kompakt aktarım ve bağımsız SHA256, tam decode doğrulandı.",
       "publishedAt": "2027-01-01T06:51:33Z"
+    },
+    {
+      "id": "6eebe2075b8334334e4cd55e1ca5fa9f378028838a8ff1b4b1cfa7bcc3daf69e",
+      "title": "Öğle Haberleri | Manisa 1. Amatör ve Süper Amatör ligleri – 9 grup",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 510,
+      "bytes": 25245734,
+      "sha256": "6eebe2075b8334334e4cd55e1ca5fa9f378028838a8ff1b4b1cfa7bcc3daf69e",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c1ae49e90ac78b5dada8e9f302804fcce18bca8b/staging/noon-sports-20270101/section04/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c1ae49e90ac78b5dada8e9f302804fcce18bca8b/staging/noon-sports-20270101/section04/rights.json",
+      "license": "Club-owned",
+      "notes": "Resmî tarihli 9 grup puan tabloları ve fikstür; gerçek lisanslı Akhisar Stadyumu fotoğrafı, Münevver Şimşek V7, 720p30 H264/AAC stereo, müziksiz. Uzak dosya SHA256, boyut, tam decode ve ses doğrulandı.",
+      "publishedAt": "2027-01-01T06:58:26Z"
     }
   ],
   "retiredIds": [
