@@ -1,0 +1,336 @@
+[
+  {
+    "file": "00-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 36,
+      "blinks": [
+        [
+          1.6,
+          0.17
+        ]
+      ],
+      "audioRms": 0.058970946818590164
+    }
+  },
+  {
+    "file": "00-10.mp4",
+    "frames": 937,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "00-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 20,
+      "blinks": [
+        [
+          1.6,
+          0.17
+        ]
+      ],
+      "audioRms": 0.04769099876284599
+    }
+  },
+  {
+    "file": "01-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "a",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 34,
+      "blinks": [
+        [
+          1.77,
+          0.195
+        ]
+      ],
+      "audioRms": 0.056298382580280304
+    }
+  },
+  {
+    "file": "01-10.mp4",
+    "frames": 894,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "01-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "a",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 19,
+      "blinks": [
+        [
+          1.77,
+          0.195
+        ]
+      ],
+      "audioRms": 0.03945112228393555
+    }
+  },
+  {
+    "file": "02-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "b",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 30,
+      "blinks": [
+        [
+          1.9400000000000002,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.05399166792631149
+    }
+  },
+  {
+    "file": "02-10.mp4",
+    "frames": 935,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "02-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "b",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 22,
+      "blinks": [
+        [
+          1.9400000000000002,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.048809703439474106
+    }
+  },
+  {
+    "file": "03-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 35,
+      "blinks": [
+        [
+          2.1100000000000003,
+          0.17
+        ]
+      ],
+      "audioRms": 0.0490870401263237
+    }
+  },
+  {
+    "file": "03-10.mp4",
+    "frames": 338,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "03-11.mp4",
+    "frames": 338,
+    "audit": {
+      "visual": "photo",
+      "photo": "T\u00fcrkiye Erkek Mill\u00ee Hentbol Tak\u0131m\u0131 \u2022 8 Kas\u0131m 2026"
+    }
+  },
+  {
+    "file": "03-12.mp4",
+    "frames": 339,
+    "audit": {
+      "visual": "photo",
+      "photo": "T\u00fcrkiye Erkek Mill\u00ee Hentbol Tak\u0131m\u0131 \u2022 8 Kas\u0131m 2026"
+    }
+  },
+  {
+    "file": "03-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 20,
+      "blinks": [
+        [
+          2.1100000000000003,
+          0.17
+        ]
+      ],
+      "audioRms": 0.04754597693681717
+    }
+  },
+  {
+    "file": "04-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "a",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 26,
+      "blinks": [
+        [
+          2.2800000000000002,
+          0.195
+        ]
+      ],
+      "audioRms": 0.05253733694553375
+    }
+  },
+  {
+    "file": "04-10.mp4",
+    "frames": 283,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "04-11.mp4",
+    "frames": 283,
+    "audit": {
+      "visual": "photo",
+      "photo": "T\u00fcrkiye Erkek Mill\u00ee Hentbol Tak\u0131m\u0131 \u2022 8 Kas\u0131m 2026"
+    }
+  },
+  {
+    "file": "04-12.mp4",
+    "frames": 283,
+    "audit": {
+      "visual": "photo",
+      "photo": "T\u00fcrkiye Erkek Mill\u00ee Hentbol Tak\u0131m\u0131 \u2022 8 Kas\u0131m 2026"
+    }
+  },
+  {
+    "file": "04-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "a",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 18,
+      "blinks": [
+        [
+          2.2800000000000002,
+          0.195
+        ]
+      ],
+      "audioRms": 0.05086597055196762
+    }
+  },
+  {
+    "file": "05-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "b",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 27,
+      "blinks": [
+        [
+          2.45,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.05160506069660187
+    }
+  },
+  {
+    "file": "05-10.mp4",
+    "frames": 477,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "05-11.mp4",
+    "frames": 478,
+    "audit": {
+      "visual": "photo",
+      "photo": "Ediz G\u00fcrel \u2022 FIDE Grand Swiss 2025"
+    }
+  },
+  {
+    "file": "05-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "b",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 11,
+      "blinks": [
+        [
+          2.45,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.040068723261356354
+    }
+  },
+  {
+    "file": "06-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 31,
+      "blinks": [
+        [
+          2.62,
+          0.17
+        ]
+      ],
+      "audioRms": 0.05236164480447769
+    }
+  },
+  {
+    "file": "06-10.mp4",
+    "frames": 957,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "06-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 17,
+      "blinks": [
+        [
+          2.62,
+          0.17
+        ]
+      ],
+      "audioRms": 0.04263987019658089
+    }
+  }
+]

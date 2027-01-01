@@ -1,0 +1,85 @@
+{
+  "date": "2027-01-01",
+  "programme": "Münevver Şimşek’le Ana Haber",
+  "section": "08",
+  "sourceAsOf": "15.20 TSİ",
+  "sources": [
+    {
+      "title": "MANİSA | SULTANLAR LİGİ DEPLASMANI",
+      "urls": [
+        "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53"
+      ]
+    },
+    {
+      "title": "SULTANLAR LİGİ | YILIN İLK HAFTA SONU",
+      "urls": [
+        "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53"
+      ]
+    },
+    {
+      "title": "VOLEYBOL | U16 KIZ MİLLÎ TAKIMI",
+      "urls": [
+        "https://tvf.org.tr/icerik/u16-kiz-milli-takimimiz-avrupa-sampiyonasi-elemeleri-icin-ankarada-kampa-girdi"
+      ]
+    },
+    {
+      "title": "HENTBOL | TARİHİ DÜNYA ŞAMPİYONASI",
+      "urls": [
+        "https://www.ihf.info/media-center/news/group-c-decoded-archrivals-rekindle-flame-munich",
+        "https://www.ihf.info/competitions/men/308/30th-ihf-mens-world-handball-championship-2027-germany/263667/team-matches/1635"
+      ]
+    },
+    {
+      "title": "HENTBOL | TÜRKİYE’NİN GRUP MAÇLARI",
+      "urls": [
+        "https://www.ihf.info/media-center/news/group-c-decoded-archrivals-rekindle-flame-munich",
+        "https://www.ihf.info/competitions/men/308/30th-ihf-mens-world-handball-championship-2027-germany/263667/team-matches/1635"
+      ]
+    },
+    {
+      "title": "SATRANÇ | EDİZ GÜREL’İN TARİHİ MADALYASI",
+      "urls": [
+        "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
+      ]
+    },
+    {
+      "title": "TÜRK SPORU | 2026 MADALYA BİLANÇOSU",
+      "urls": [
+        "https://gsb.gov.tr/tr/haber-detay/306570-bakan-bak-milli-sporcularimiz-2026-yilinda-7027-madalya-kazandi"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "press11.jpg",
+      "label": "Türkiye Erkek Millî Hentbol Takımı • 8 Kasım 2026",
+      "credit": "User:Zafer",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • tarihli arşiv",
+      "source": "https://commons.wikimedia.org/wiki/File:Turkey_men%27s_national_handball_team_20261108_(1).JPG",
+      "sha256": "af75a7a9a45115130c9d96a7550780b0e5b537885930fbc5413a22ca1cc68c6c",
+      "originalAssetSha256": "eaa8ed436e470e96e5f77896bf875f0a4f03eaf15e01b9f8afb30d7866162513"
+    },
+    {
+      "file": "press12.jpg",
+      "label": "Türkiye Erkek Millî Hentbol Takımı • 8 Kasım 2026",
+      "credit": "User:Zafer",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • tarihli arşiv",
+      "source": "https://commons.wikimedia.org/wiki/File:Turkey_men%27s_national_handball_team_20261108_(8).JPG",
+      "sha256": "029454014286505a7ff9e88391bc87ee26537095e687a8b3352b651ad87ef957",
+      "originalAssetSha256": "31fea2e4c42068addf4c2429f38bc636e39c8ece00db8272aa7a81f1a395cc7c"
+    },
+    {
+      "file": "press10.jpg",
+      "label": "Ediz Gürel • FIDE Grand Swiss 2025",
+      "credit": "TheBoburshokh",
+      "license": "CC0",
+      "note": "http://creativecommons.org/publicdomain/zero/1.0/deed.en • tarihli arşiv",
+      "source": "https://commons.wikimedia.org/wiki/File:FIDE_Grand_Swiss_2025_Samarkand_Ediz_Gurel.jpg",
+      "sha256": "e6a97dd2afaaa1626a201d772ebb1f6753191cc758cd3ffe8d1aecbc46b872d7",
+      "originalAssetSha256": "526c049d1bba3f418d2df0a0ca5d8c76fb645f7ffc1b84f946afd43fe697bf29"
+    }
+  ],
+  "rights": "Özgün Türkçe haber metni, lisanslı arşiv fotoğrafları ve kurumların kullanım izni verilen görselleri, yapay zekâ sunucu; müzik yok."
+}
