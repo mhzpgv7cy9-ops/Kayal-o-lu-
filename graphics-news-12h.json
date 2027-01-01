@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T00:08:47Z",
+  "checkedAt": "2027-01-01T01:01:25Z",
   "headlines": [
     {
       "source": "Türkiye Futbol Federasyonu",
@@ -45,10 +45,10 @@
     {
       "source": "NBA canlı maç verisi",
       "url": "https://www.nba.com/games?date=2026-12-31",
-      "publishedAt": "2027-01-01T00:08:47Z",
+      "publishedAt": "2027-01-01T01:01:25Z",
       "category": "NBA • CANLI SKOR",
-      "title": "Brooklyn 66–52 Sacramento",
-      "body": "03:08 TSİ anlık skor: Brooklyn Nets 66–52 Sacramento Kings. Maç devam ediyor."
+      "title": "Brooklyn 101–83 Sacramento",
+      "body": "04:01 TSİ anlık skor: Brooklyn Nets 101–83 Sacramento Kings. Maç devam ediyor."
     },
     {
       "source": "NBA maç sonucu",
@@ -89,30 +89,6 @@
       "category": "SUUDİ • MAÇ SONU",
       "title": "Al Ettifaq 2-1 Al Fayha (MAÇ SONU)",
       "body": "Al Ettifaq, Jordan Larsson (3′) ve Moussa Dembélé'nin (56′) golleriyle kazandı. Al Fayha'nın golü Fashion Sakala'dan 90+1'de geldi."
-    },
-    {
-      "source": "TVF • güncel puan tablosu",
-      "url": "https://tvf.org.tr/lig/sultanlar-ligi?sekme=puan-durumu",
-      "publishedAt": "2026-12-31T16:00:00+03:00",
-      "category": "MANİSA • VOLEYBOL",
-      "title": "Sultanlar Ligi'nde yeni yılın ilk haftası",
-      "body": "TVF tablosunda Manisa BBSK 12 maçta 5 puanla 14.; Fenerbahçe 38 puanla lider. Manisa, 2 Ocak 13.00'te Aksaray'da Kuzeyboru ile karşılaşacak."
-    },
-    {
-      "source": "AA / İstanbul Başakşehir",
-      "url": "https://m.aa.com.tr/tr/spor/istanbul-basaksehire-yeni-isim-sponsoru-/4177025",
-      "publishedAt": "2026-12-31T15:20:22+03:00",
-      "category": "TÜRKİYE • FUTBOL",
-      "title": "Başakşehir’in yeni isim sponsoru YKT Filo",
-      "body": "Kulüp, sezon sonuna dek Süper Lig ve Türkiye Kupası'nda YKT Filo Başakşehir adıyla mücadele edeceğini açıkladı."
-    },
-    {
-      "source": "AA / Fenerbahçe",
-      "url": "https://m.aa.com.tr/tr/spor/fenerbahceli-basketbolcu-emma-meesseman-uc-ay-abdde-oynayacak/4177020",
-      "publishedAt": "2026-12-31T15:19:23+03:00",
-      "category": "TÜRKİYE • BASKETBOL",
-      "title": "Emma Meesseman üç ay ABD’de oynayacak",
-      "body": "Fenerbahçe Tarfin'in Belçikalı oyuncusu, sözleşmesindeki Project B kapsamında üç ay ayrılacak; kulüp sezonun son bölümünde İstanbul’a döneceğini açıkladı."
     }
   ]
 }
