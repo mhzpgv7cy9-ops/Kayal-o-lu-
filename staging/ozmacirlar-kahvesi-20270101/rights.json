@@ -1,0 +1,17 @@
+{
+  "title": "Özmacırlar Kahvesi — Bölüm 1: Çayda VAR Kararı",
+  "creator": "Kayalıoğluspor TV / özgün kurgu prodüksiyonu",
+  "license": "Club-owned",
+  "description": "Özgün kurgu senaryo, programatik çizim ve animasyon. Kurgusal dört karakter, açık kaynak Yazgı-TTS-1 yerleşik sentetik Türkçe sesleri. Gerçek kişilerin ses taklidi yapılmadı. Özgün Foley, müzik yok. Kullanıcının 1 Ocak 2027 yayın izni.",
+  "voiceModel": "https://huggingface.co/erkamk/yazgi-tts-1/tree/744c2a5101cc53c482fcc9a6202287b359d55017",
+  "voiceModelLicense": "Apache-2.0",
+  "originalPreviewSHA256": "6c222524a05d5ac045c7810adce94cbb1b282816b8b06f55017a48fb960a5d41",
+  "broadcastSHA256": "2bd9b929702752392267e76acc46a184ff33183679018d5d9e4943b5f2c7c882",
+  "durationSeconds": 174.4,
+  "bytes": 5787311,
+  "video": "H264 1280x720 30fps",
+  "audio": "AAC 48000 stereo",
+  "lufs": -17.2,
+  "truePeakDBTP": -3.9,
+  "fullDecodePassed": true
+}
