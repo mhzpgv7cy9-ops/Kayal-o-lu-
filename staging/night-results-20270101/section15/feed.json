@@ -1,0 +1,219 @@
+{
+  "headlines": [
+    {
+      "name": "late-01",
+      "shot": "a",
+      "category": "TÜRKİYE • KONUT",
+      "lowerThird": "AMASYA | 425 KONUTLUK PROJE",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "İpekköy • %88 fiziki gerçekleşme",
+        "297 adet 2+1 • 128 adet 3+1",
+        "Teslim: 2027 hedefi"
+      ],
+      "narration": "Amasya'da İpekköy Mahallesi'nde devam eden toplu konut projesinde fiziki ilerleme oranı yüzde seksen sekize ulaştı. Dört yüz yirmi beş dairenin iki yüz doksan yedisi iki oda bir salon, yüz yirmi sekizi üç oda bir salon olarak yapılıyor. Doğal gaz ve elektrik tesisatlarının tamamlandığı, kanalizasyon ve arıtma bağlantıları için son işlemlerin sürdüğü açıklandı. Altyapı ve çevre düzenlemesi tamamlandıktan sonra konutların iki bin yirmi yedi içinde hak sahiplerine teslim edilmesi planlanıyor.",
+      "photo": [
+        "construction",
+        "workclip"
+      ],
+      "sources": [
+        "https://www.aa.com.tr/tr/gundem/amasyada-425-konutluk-toki-projesinin-yuzde-88i-tamamlandi/4178151"
+      ],
+      "pauseAfterMs": 480
+    },
+    {
+      "name": "late-02",
+      "shot": "b",
+      "category": "TÜRKİYE • AFET",
+      "lowerThird": "AFAD | 2026 GÖZLEM BİLANÇOSU",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "38.156 sarsıntı kaydı",
+        "1.215 gözlem istasyonu",
+        "11 yeni istasyon, 3 derin kuyu"
+      ],
+      "narration": "Afet ve Acil Durum Yönetimi Başkanlığı iki bin yirmi altı yılı deprem izleme verilerini paylaştı. Türkiye ve yakın çevresinde toplam otuz sekiz bin yüz elli altı sarsıntı kayda girdi. Kurum, bin iki yüz on beş istasyonla yıl boyunca kesintisiz izleme yapıldığını ve üçü derin kuyu olmak üzere on bir yeni istasyon kurulduğunu bildirdi. Bu kayıtlar, büyüklüğü sıfır tam onda beş ile beş tam onda dokuz arasında değişen sismik olayları kapsıyor.",
+      "photo": [
+        "station"
+      ],
+      "sources": [
+        "https://www.aa.com.tr/tr/gundem/turkiye-ve-yakin-cevresinde-2026da-buyuklukleri-0-5-ile-5-9-arasinda-degisen-38-bin-156-deprem-kaydedildi/4177946",
+        "https://www.aa.com.tr/tr/gundem/afad-gecen-yil-11-yeni-deprem-gozlem-istasyonu-kurdu/4177897"
+      ],
+      "pauseAfterMs": 480
+    },
+    {
+      "name": "late-03",
+      "shot": "c",
+      "category": "TÜRKİYE • AFET",
+      "lowerThird": "AFAD | RİSK AZALTMA VE GÖNÜLLÜLÜK",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "2027–2031 il risk azaltma planları",
+        "2026: 66 tatbikat",
+        "65.579 yeni gönüllü başvurusu"
+      ],
+      "narration": "Yeni dönemin afet hazırlık çalışmalarında il afet risk azaltma planları da güncellendi. Kurum, iki bin yirmi yedi ile iki bin otuz bir yıllarını kapsayan uygulama sürecini başlattı. Geçen yıl elli dokuzu yerel, altısı bölgesel ve biri ulusal düzeyde olmak üzere altmış altı tatbikat gerçekleştirildi. Gönüllülük sistemine altmış beş bin beş yüz yetmiş dokuz yeni başvuru yapıldı. Bu çalışmalar, afetlere müdahale edecek ekiplerin eğitimini ve kurumlar arası eşgüdümü güçlendirmeye yönelik.",
+      "photo": [],
+      "sources": [
+        "https://www.aa.com.tr/tr/gundem/afad-gecen-yil-11-yeni-deprem-gozlem-istasyonu-kurdu/4177897"
+      ],
+      "pauseAfterMs": 480
+    },
+    {
+      "name": "late-04",
+      "shot": "a",
+      "category": "SPOR • FUTBOL",
+      "lowerThird": "CHAMPIONSHIP | WEST HAM DEPLASMANDA KAZANDI",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "Bristol City 1–2 West Ham",
+        "Castellanos 3’ • Morrison 55’ • Kanté 84’",
+        "Birmingham 2–1 Portsmouth"
+      ],
+      "narration": "İngiltere futbolunda Vest Hem Yunayıtıd, Bristıl Siti deplasmanından iki bir galibiyetle döndü. Konuk ekip üçüncü dakikada Kastelyanos ile öne geçti. Ev sahibi takım ikinci yarıda eşitliği yakaladı ancak seksen dördüncü dakikada Mohamadu Kante'nin golü karşılaşmanın sonucunu belirledi. Bir diğer karşılaşmada Börmingım Siti, Portsmit karşısında ilk yarıdaki geriye düşüşünü ikinci yarıda tersine çevirdi ve iki bir kazandı.",
+      "photo": [
+        "ashton"
+      ],
+      "sources": [
+        "https://www.footballwebpages.co.uk/championship/fixtures-results",
+        "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live"
+      ],
+      "pauseAfterMs": 480
+    },
+    {
+      "name": "late-05",
+      "shot": "b",
+      "category": "SPOR • FUTBOL",
+      "lowerThird": "CHAMPIONSHIP | DİĞER SONUÇLAR",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "West Bromwich 1–0 Stoke",
+        "Swansea 3–1 Charlton • Norwich 3–0 Lincoln",
+        "Southampton 2–1 Cardiff • Wrexham 1–2 Bolton"
+      ],
+      "narration": "İngiltere ikinci liginde tamamlanan diğer maçlara baktığımızda, Vest Bromiç Albiyon Stok Siti'yi Kallım Stayls'ın elli yedinci dakikadaki golüyle bir sıfır yendi. Suonsi, Çarlton karşısında üç bir, Norviç ise Linkoln karşısında üç sıfır kazandı. Sauthemptın Kardif Siti'yi iki bir mağlup etti. Boltion Vandırs, Reksım deplasmanından iki bir galibiyetle ayrıldı. Derbi Kaunti ile Blekbörn Rovırs bir bir berabere kaldı. Kuins Park Reyncırs, Watford'u deplasmanda bir sıfır yendi.",
+      "photo": [
+        "hawthorns"
+      ],
+      "sources": [
+        "https://www.footballwebpages.co.uk/championship/fixtures-results"
+      ],
+      "pauseAfterMs": 480
+    },
+    {
+      "name": "late-06",
+      "shot": "c",
+      "category": "SPOR • KAYAK",
+      "lowerThird": "DÖRT TEPE | GARMISCH SONUÇLARI",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "1. Gregor Deschwanden • 151,5 puan",
+        "2. Jan Hörl • 148,8",
+        "3. Marius Lindvik • 147,1"
+      ],
+      "narration": "Almanya'da düzenlenen dört tepe kayakla atlama turnuvasının erkekler ikinci ayağını İsviçreli Gregor Deşvanden kazandı. Resmi sonuçlarda tek atlayış üzerinden sıralama belirlendi. Deşvanden yüz otuz altı metrelik atlayışıyla yüz elli bir buçuk puana ulaştı. Avusturyalı Yan Hörl ikinci, Norveçli Marius Lindvik üçüncü sırada yer aldı. Hava ve atlayış koşullarına göre uygulanan puan düzeltmeleri nedeniyle yalnızca atlayış mesafesi sıralamayı belirlemiyor.",
+      "photo": [
+        "garmisch"
+      ],
+      "sources": [
+        "https://assets.fis-ski.com/DB/v2/download/competition-attachment/82261f25-fc4b-40de-9cf9-0064d863d774.pdf"
+      ],
+      "pauseAfterMs": 480
+    },
+    {
+      "name": "late-07",
+      "shot": "a",
+      "category": "SPOR • KAYAK",
+      "lowerThird": "DÖRT TEPE | GENEL SIRALAMA",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "Lindvik 455,5 • Deschwanden 429,4",
+        "Embacher 426,7 • Prevc 425,9",
+        "3 Ocak Innsbruck • 6 Ocak Bischofshofen"
+      ],
+      "narration": "İki ayak sonunda genel klasmanda Marius Lindvik dört yüz elli beş buçuk puanla liderliğini sürdürüyor. Gregor Deşvanden ikinci sıraya yükseldi. Stephan Embaher üçüncü, Domen Prevc dördüncü basamakta. Erkekler yarışmasında sıradaki durak üç Ocak günü Avusturya'nın İnsbruk kenti olacak. Turnuvanın kapanış ayağı ise altı Ocak'ta Bişofshofen'de yapılacak. Dört yarışta elde edilen puanların toplamı şampiyonu belirleyecek.",
+      "photo": [],
+      "sources": [
+        "https://assets.fis-ski.com/DB/v2/download/competition-attachment/468a1539-29f2-461b-ad81-a8396e416a35.pdf"
+      ],
+      "pauseAfterMs": 480
+    }
+  ],
+  "photos": {
+    "garmisch": {
+      "file": "garmisch.jpg",
+      "label": "Garmisch Olimpiyat atlama rampası • 8 Haziran 2023",
+      "credit": "Flocci Nivis / Livia Rasp",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20230608_Olympiaschanze_Garmisch-Partenkirchen.jpg",
+      "note": "Boyutlandırıldı | https://creativecommons.org/licenses/by/4.0/",
+      "visualKind": "archive",
+      "sha256": "a97cb820e6fae60ab52302f2fb9ceaa197e7c200705957e31755217135a9a2cd",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/20230608_Olympiaschanze_Garmisch-Partenkirchen.jpg",
+      "originalAssetSha256": "47727871f9ab889d028be05d57ef5fdcad3dabf0361d636d0bbc5cd52778236e"
+    },
+    "ashton": {
+      "file": "ashton.jpg",
+      "label": "Ashton Gate • 2007, Bristol derbisi",
+      "credit": "BadboyIain",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Ashton_Gate_vs_Gas.jpg",
+      "note": "Boyutlandırıldı | Yazar tarafından kamu malına bırakılmıştır.",
+      "visualKind": "archive",
+      "sha256": "769d3da46abe4d549851550b570542ba1cdefa18236567852059769d3c0aac5e",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Ashton_Gate_vs_Gas.jpg",
+      "originalAssetSha256": "27c4c6698535a9e16365c7b23c8777886da228bf06da401532ce6ed4c45cf568"
+    },
+    "hawthorns": {
+      "file": "hawthorns.jpg",
+      "label": "The Hawthorns Stadı • 19 Mayıs 2009",
+      "credit": "Tony Hisgett",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Hawthorns_pitch_level.jpg",
+      "note": "Boyutlandırıldı | https://creativecommons.org/licenses/by/2.0/",
+      "visualKind": "archive",
+      "sha256": "bbc33ffd31f86d53e6aa6f31cedb333e121cbb46c1dcf48c6f52434dedea92c0",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/The_Hawthorns_pitch_level.jpg",
+      "originalAssetSha256": "5af335cf3e7ac92a4cdf90a0fb56b9463351b12e366ceab959395fb2deb14fac"
+    },
+    "construction": {
+      "file": "construction.jpg",
+      "label": "Konut inşaatı • genel fotoğraf, 2024",
+      "credit": "Hhhlx",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_residential_area_under_construction.jpg",
+      "note": "Boyutlandırıldı | https://creativecommons.org/publicdomain/zero/1.0/",
+      "visualKind": "representative",
+      "sha256": "b20ce01e63954c58ca30ac92d39f3d066a922e80a02fbc7188839b97c7404c2c",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/A_residential_area_under_construction.jpg",
+      "originalAssetSha256": "0b2049b0c7153d58dfa2acfcd5e5f23a7fab61693ba1d813bc25a2b20a0361ad"
+    },
+    "station": {
+      "file": "station.jpg",
+      "label": "Sismometre kurulumu • Porto Riko, 10 Ocak 2020",
+      "credit": "Thomas Pratt / USGS",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Installing_a_temporary_seismometer.jpg",
+      "note": "USGS kamu malı görseli | boyutlandırıldı",
+      "visualKind": "representative",
+      "sha256": "a8737d8f1e1f3e9741fd206e5406f98b795ac0edb94e1e9603bdd30d51ae49e8",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Installing_a_temporary_seismometer.jpg",
+      "originalAssetSha256": "9d1ba497fc883d9ecb071153b9f1afacb105559626d9c96f57612c8c67eccf4c"
+    },
+    "workclip": {
+      "file": "construction-video.jpg",
+      "label": "İnşaat çalışması • Nijerya, 12 Mart 2024",
+      "credit": "Akum20",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Men_at_work_in_building_site.webm",
+      "note": "4,96 sn sessiz kesit | https://creativecommons.org/publicdomain/zero/1.0/",
+      "visualKind": "representative",
+      "sha256": "574ff662bedd606f800fd0e251a15d4f8cde9fe7197af403e7687f1da45e2796",
+      "videoFile": "construction-clip.mp4",
+      "videoSHA256": "c688648972607c388598f4cbb6a9316f8fa1355bc24a6d3eb688ccbffadbb268",
+      "videoSeconds": 4.96,
+      "originalAssetSha256": "f7cbf03f56e0a864ddba057c47b8a67c57f176e10e04995c59e14d8ab00024d7"
+    }
+  }
+}

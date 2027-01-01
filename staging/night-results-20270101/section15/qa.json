@@ -1,0 +1,22 @@
+{
+  "duration": 203.3,
+  "frames": 6099,
+  "bytes": 13091449,
+  "sha256": "7a7326313b6a0ecc2bc30407686050e0be7d704902e0a0e8d54ce63f9a7b0147",
+  "lufs": -17.0,
+  "truePeakDBTP": -5.5,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Konut in\u015faat\u0131 \u2022 genel foto\u011fraf, 2024",
+    "\u0130n\u015faat \u00e7al\u0131\u015fmas\u0131 \u2022 Nijerya, 12 Mart 2024",
+    "Sismometre kurulumu \u2022 Porto Riko, 10 Ocak 2020",
+    "Ashton Gate \u2022 2007, Bristol derbisi",
+    "The Hawthorns Stad\u0131 \u2022 19 May\u0131s 2009",
+    "Garmisch Olimpiyat atlama rampas\u0131 \u2022 8 Haziran 2023"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}
