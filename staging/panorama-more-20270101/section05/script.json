@@ -1,0 +1,103 @@
+{
+  "headlines": [
+    {
+      "name": "00-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Teniste yeni yıl",
+      "display": "United Cup • 1–10 Ocak 2027",
+      "photo": 29,
+      "narration": "Yeni yılın ilk gününde tenis sezonu Avustralya'da açılıyor. United Kap'ta on sekiz ülke bir araya geliyor. Bu organizasyonun öne çıkan tarafı, erkekler ve kadınlar tenisinin bir ülke takımı içinde birleşmesi. Tek erkekler, tek kadınlar ve karışık çiftler maçları aynı takım karşılaşmasının üç parçasını oluşturuyor. Bu sabah Hırvatistan ile Kazakistan arasında oynanan ilk iki tekler mücadelesi tamamlandı. Hırvat Dino Prişmiç, Aleksandr Şevçenko'yu üç sette yendi; Kazakistan'dan Yulia Putintseva ise Donna Vekiç karşısında iki sette galip geldi. Kerem, burada bireysel bir tenis maçından farklı olarak her tekler galibiyeti takımın genel sonucuna yazılıyor."
+    },
+    {
+      "name": "01-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Erkekler tekler maç sonucu",
+      "display": "Prižmić–Shevchenko • 4–6, 6–3, 6–4",
+      "photo": 27,
+      "narration": "Dino Prişmiç için ilginç bir başlangıç oldu. İlk seti dört altı kaybetti. İkinci sette sıfır üç geriye düştükten sonra üst üste altı oyun alıp maçı üçüncü sete taşıdı. Üçüncü seti altı dört kazanarak Hırvatistan'a tekler galibiyetini getirdi. Resmi tenis verilerine göre karşılaştığı dokuz servis kırma fırsatının dördünü değerlendirdi. Bu tür maçların akılda kalan yanı sadece puan tablosu değil, bir sporcunun oyun içinde çözüm bulabilmesi. İlk sette rakibinin temposunu yakalayamayan bir oyuncunun ikinci setin ortasında karşılaşmayı farklı bir noktaya çekebildiğini görüyoruz."
+    },
+    {
+      "name": "02-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Tekler kadınlar maç sonucu",
+      "display": "Putintseva–Vekić • 7–5, 6–3",
+      "photo": 28,
+      "narration": "Kadınlar maçında Yulia Putintseva, Donna Vekiç'i yedi beş ve altı üçlük setlerle mağlup etti. İki sporcunun önceki karşılaşmalarıyla ilgili ilginç bir veri de var. Putintseva rakibine karşı arka arkaya beşinci galibiyetini aldı ve toplam rekabetinde beş dört öne geçti. Fakat daha önceki maçlar yeni karşılaşmanın nasıl biteceğini belirlemiyor. Bugünkü galibiyet Kazakistan için önemliydi çünkü erkekler tekler karşılaşmasını Hırvatistan kazanmıştı. Kadınlar tekler maçının tamamlanmasıyla iki ülke birer maç kazanmış oldu. Karışık çiftlerde hangi ikilinin nasıl bir oyun kurduğu, takım tenisinin farklı bir özelliği."
+    },
+    {
+      "name": "03-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Takım tenisinde çiftler",
+      "display": "Tek erkekler • tek kadınlar • karışık çiftler",
+      "photo": null,
+      "narration": "Çiftler karşılaşmasını izlerken teklerde alışık olduğumuz saha dağılımı değişiyor. Bir tarafta iki oyuncu var. Fileye çıkış zamanı, oyuncuların birbirinin alanını kapatması ve servislerden sonraki yerleşimler daha önemli hale geliyor. İki iyi tekler oyuncusunun otomatik olarak iyi bir çiftler ikilisi oluşturması şart değil. Çiftlerde oyuncuların birbirine alışması ve takım olarak anlaşabilmesi belirleyici. United Kap formatında karışık çiftler iki set üzerinden oynanıyor; setler eşitlenirse on puanlık maç taybreki kullanılıyor. Bu format takım karşılaşmasının son bölümünü özellikle heyecanlı hale getirebiliyor."
+    },
+    {
+      "name": "04-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Perth ve Sidney",
+      "display": "18 ülke • 6 grup",
+      "photo": 29,
+      "narration": "Turnuva Avustralya'nın Perth ve Sidney kentlerinde yapılıyor. Her merkezde üç grupta üçer ülke var. Gruplar kendi aralarında karşılaşıyor; altı grup birincisinin yanında her merkezde en iyi ikinci de çeyrek finale yükseliyor. Grup aşamasında kazanılan karşılaşmaların yanında tek tek maç sonuçları, setler ve oyunların olası eşitliklerde önem kazanabildiği bir sistem var. Bu yüzden takımın her üyesinin mücadelesi değerli. Bir oyuncunun kazanması yalnız kendi istatistiğine değil, ülkesinin turnuvadaki ilerleyişine de katkı sağlayabiliyor."
+    },
+    {
+      "name": "05-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Geçen yılın şampiyonu",
+      "display": "Polonya • 2026 şampiyonu",
+      "photo": null,
+      "narration": "Geçtiğimiz yılın United Kap şampiyonu Polonya. İki bin yirmi dört ve iki bin yirmi beşte finale kadar gelmiş, iki bin yirmi altıda İsviçre'yi iki bir yenerek şampiyon olmuştu. Bu sezon iki ülke turnuvanın açılış gününde Perth'te yeniden karşılaşacak. Polonya'nın kadın teklerdeki önemli ismi geçen yıl Roland Garos finalinde oynayan Maya Hvalinska, erkeklerde Hubert Hurkaç. İsviçre'nin takımında Belinda Bençiç gibi tecrübeli bir isim bulunuyor. Geçen finalin tekrarına benzeyen bu karşılaşmada önceki başarıları not ediyoruz ama günün mücadelesi yeniden oynanacak."
+    },
+    {
+      "name": "06-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Sidney'de yarının programı",
+      "display": "2 Ocak • Fransa–Büyük Britanya • Çekya–Yunanistan",
+      "photo": null,
+      "narration": "Sidney'de ise turnuva yarın başlayacak. Fransa ile Büyük Britanya ve Çekya ile Yunanistan karşılaşmaları programın öne çıkan başlıkları. Resmi turnuva haberinde Fransız Diane Pari ile iki bin yirmi bir Amerika Açık şampiyonu Emma Radukanu'nun tek kadınlar mücadelesi bekleniyor. Dünya tenisinin takipçileri için Radukanu'nun yeni sezondaki performansı ayrı bir merak konusu. Yunanistan takımında Maria Sakkari ile Stefanos Tsitsipas yer alıyor. Takım formatında bu isimler hem kendi maçlarında hem de gerektiğinde çiftlerde ülkelerinin başarısına katkı yapabilir. Mevsim farkı nedeniyle Avrupa kışı yaşarken Avustralya yazında tenis sezonu açılıyor."
+    },
+    {
+      "name": "07-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Sezon başlangıcını okumak",
+      "display": "Sert kort • hazırlık • maç ritmi",
+      "photo": null,
+      "narration": "Kerem, ilk turnuvanın sonuçları sezonun geri kalanı hakkında ne kadar bilgi verir? Teniste bunun tek bir cevabı yok. Bir sporcu kış hazırlığında fiziksel kapasitesini artırmaya, başka biri servis tekniğini değiştirmeye, bir diğeri sakatlıktan sonra maç ritmini yeniden kazanmaya odaklanabilir. Yeni sezonun ilk karşılaşmalarında görülen hatalar sonraki haftalarda azalabilir. Tam tersi, ilk maçta çok iyi oynayan sporcu yoğun turnuva takvimi içinde yorgunluk yaşayabilir. Bu nedenle ilk karşılaşmayı sezonun tamamına dair bir hüküm yerine, yeni yılın gerçek performansına dair ilk veri noktası olarak almak daha doğru."
+    },
+    {
+      "name": "08-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Karışık çiftleri nasıl izleyelim?",
+      "display": "Servis yönü • file kontrolü • iletişim",
+      "photo": null,
+      "narration": "Seyircilerimizin sonraki karışık çiftler maçlarında bakabileceği birkaç noktayı söyleyeyim. Servis kullanan oyuncunun partneri filede nerede bekliyor, rakip return vuruşunda hangi boşluğu arıyor, ikililer topun ortalarından gelmesi halinde nasıl iletişim kuruyor? File kontrolü iyi olan bir ikili kısa toplardan avantaj sağlayabiliyor. Fakat rakip geriden derin vuruşlarla ikiliyi geri çekmeye çalışabilir. Bir oyuncunun ötekinin alanına saygı göstermesi ve rakiplerin pozisyonuna göre birlikte hareket etmesi önem taşıyor. Bu durum futboldaki savunma hattının bir bütün olarak çalışmasına da biraz benziyor. Tek kişinin öne çıkması bazen arkada bir boşluk yaratabiliyor."
+    },
+    {
+      "name": "09-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Çeyrek finalden finale",
+      "display": "6–8 Ocak • çeyrek final; 9–10 Ocak • final haftası",
+      "photo": null,
+      "narration": "Turnuvanın eleme aşamasına geldiğimizde grup puanları yerini doğrudan kazanma zorunluluğuna bırakacak. Perth'teki çeyrek final altı Ocak'ta oynanacak. Sidney'deki çeyrek finaller yedi ve sekiz Ocak programına yayılıyor. Yarı finaller dokuz Ocak, final de on Ocak'ta Sidney'de yapılacak. Böylece yeni sezonun ilk takım şampiyonu on Ocak'ta belli olacak. Bizim için bu takvimin güzel yanı, tenis gündeminin yeni yılın daha ilk haftasında düzenli takip edilebilmesi. Bir maçın istatistiklerini karşılaştırırken turnuvanın hangi aşamasında oynandığını da belirtmek her zaman önemli."
+    },
+    {
+      "name": "10-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Teniste yeni yılın gündemi",
+      "display": "Güncel tekler sonuçları ve turnuva takvimi",
+      "photo": null,
+      "narration": "United Kap'ın açılışında Hırvatistan ile Kazakistan'ın iki ayrı tekler galibiyetini gördük. Bunlar tamamlanmış maçların sonuçları. Günün diğer karşılaşmaları kesinleştikçe sonuçları yeniden incelemek gerekiyor. Bu programı hazırlarken doğrulanmış maçları ve duyurulmuş takvimi birleştirdik. Tenis sezonu boyunca yalnız kupaları kaldıran isimleri değil, genç sporcuları, çiftler uzmanlarını, ülke takımlarının hikâyelerini de takip etmek istiyoruz. Futbolu tüm kalbimizle izliyoruz ama sporun yalnız futboldan ibaret olmadığını da her zaman söylüyoruz. Yeni yılın ilk gününde kortlardan kalan başlıkları not ettik; Spor Panorama'nın diğer spor dosyalarıyla devam ediyoruz."
+    }
+  ]
+}
