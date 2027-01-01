@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T04:09:59Z",
+  "updatedAt": "2027-01-01T04:14:31Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -3442,6 +3442,34 @@
       "license": "Club-owned",
       "notes": "Özgün 20 Selin/Ozan konuşma sırası, 6 lisanslı gerçek arşiv fotoğrafı (tarih ve ilgili karşılaşma belirtilmiş), gerçek sonuçlar ve resmi haftalık fikstür. 720p30 H264/AAC stereo, -17.9 LUFS; müziksiz. Fotoğrafların ayrı CC hakları korunur.",
       "publishedAt": "2027-01-01T04:09:59Z"
+    },
+    {
+      "id": "a73090bc6ed6f90ee45ffcebe4857f870d59db35d321a82f5d172ceabdd763fa",
+      "title": "Günaydın Özmacırlar | Yeni yıl ekonomisi ve Manisa konseri",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 260,
+      "bytes": 6673783,
+      "sha256": "a73090bc6ed6f90ee45ffcebe4857f870d59db35d321a82f5d172ceabdd763fa",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c9ea1dfa8e55bcf67735edfb1eb1edb793c3f494/staging/morning-civic-culture-20270101/part1.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c9ea1dfa8e55bcf67735edfb1eb1edb793c3f494/staging/morning-civic-culture-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "20 özgün Selin/Ozan konuşma sırası; resmi 2027 bütçe/asgari ücret verileri ve Manisa-İzmir etkinlik takvimi, 6 lisanslı gerçek arşiv fotoğrafı, animasyonlu sunucu açılış/kapanış; 720p30 H264/AAC stereo, müziksiz. Fotoğrafların ayrı hakları korunur.",
+      "publishedAt": "2027-01-01T04:14:31Z"
+    },
+    {
+      "id": "8729fe971ea55ff0c08e7e9628a0d4f4ce405b6345d73974de71ba3e0485d8a4",
+      "title": "Günaydın Özmacırlar | Kurşunlu Han ve İzmir kültür ajandası",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 257,
+      "bytes": 7101700,
+      "sha256": "8729fe971ea55ff0c08e7e9628a0d4f4ce405b6345d73974de71ba3e0485d8a4",
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c9ea1dfa8e55bcf67735edfb1eb1edb793c3f494/staging/morning-civic-culture-20270101/part2.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c9ea1dfa8e55bcf67735edfb1eb1edb793c3f494/staging/morning-civic-culture-20270101/rights.json",
+      "license": "Club-owned",
+      "notes": "20 özgün Selin/Ozan konuşma sırası; resmi 2027 bütçe/asgari ücret verileri ve Manisa-İzmir etkinlik takvimi, 6 lisanslı gerçek arşiv fotoğrafı, animasyonlu sunucu açılış/kapanış; 720p30 H264/AAC stereo, müziksiz. Fotoğrafların ayrı hakları korunur.",
+      "publishedAt": "2027-01-01T04:14:31Z"
     }
   ],
   "retiredIds": [
