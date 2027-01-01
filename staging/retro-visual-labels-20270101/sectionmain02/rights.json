@@ -1,0 +1,73 @@
+{
+  "date": "2027-01-01",
+  "programme": "Münevver Şimşek'le Ana Haber",
+  "section": "02",
+  "sourceAsOf": "15.05 TSİ",
+  "sources": [
+    {
+      "title": "İSTANBUL | GALATA KÖPRÜSÜ’NDE DAYANIŞMA",
+      "urls": [
+        "https://www.aa.com.tr/tr/gundem/filistine-destek-eylemi-icin-yaklasik-670-bin-kisi-galata-koprusunde-bulustu/4177657",
+        "https://aa.com.tr/tr/gundem/turkiyenin-dort-bir-yanindan-vatandaslar-filistine-destek-icin-galata-koprusunde-bulustu/4177872"
+      ]
+    },
+    {
+      "title": "GALATA | FARKLI İLLERDEN KATILIM",
+      "urls": [
+        "https://www.aa.com.tr/tr/gundem/filistine-destek-eylemi-icin-yaklasik-670-bin-kisi-galata-koprusunde-bulustu/4177657",
+        "https://aa.com.tr/tr/gundem/turkiyenin-dort-bir-yanindan-vatandaslar-filistine-destek-icin-galata-koprusunde-bulustu/4177872"
+      ]
+    },
+    {
+      "title": "ERZURUM | OTOBÜS KAZASI SORUŞTURMASI",
+      "urls": [
+        "https://www.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-26-kisi-yaralandi/4176367"
+      ]
+    },
+    {
+      "title": "ERZURUM | AİLELER CENAZELERİNİ TESLİM ALIYOR",
+      "urls": [
+        "https://www.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-26-kisi-yaralandi/4176367"
+      ]
+    },
+    {
+      "title": "YENİ YIL | İLK BEBEKLER",
+      "urls": [
+        "https://u.aa.com.tr/tr/gundem/yeni-yilin-ilk-bebekleri-dunyaya-geldi/4177556"
+      ]
+    },
+    {
+      "title": "1 OCAK | RAYLI SİSTEMLERDE ÜCRETSİZ SEYAHAT",
+      "urls": [
+        "https://www.mevzuat.gov.tr/MevzuatMetin/20.5.12173.pdf"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "galata.jpg",
+      "label": "Galata Köprüsü, İstanbul • Ağustos 2012",
+      "credit": "Stefan64",
+      "license": "CC BY-SA 3.0",
+      "note": "Konum fotoğrafı; bugünkü yürüyüş değildir. creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:GalataBridgeIstanbul.jpg",
+      "sha256": "f7aae22152f79a335f37ec2f02b24ce0a302fe24fd37d8f6d7275c0ff490b3fc"
+    }
+  ],
+  "rights": "Özgün Türkçe haber metni, lisanslı arşiv fotoğrafları, Münevver Şimşek yapay zekâ sunucu; müzik yok.",
+  "visualLabels": {
+    "TEMSİLİ GÖRSEL": [
+      [
+        645,
+        1170,
+        "Galata Köprüsü, İstanbul • Ağustos 2012"
+      ],
+      [
+        1911,
+        2440,
+        "Galata Köprüsü, İstanbul • Ağustos 2012"
+      ]
+    ]
+  },
+  "priorVersion": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/dbdbccf7ef5bdcff48df92b0f625ec11c2711ab7/staging/main-early-20270101/section02/programme.mp4"
+}

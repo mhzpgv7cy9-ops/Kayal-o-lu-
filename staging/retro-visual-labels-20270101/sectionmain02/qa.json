@@ -1,0 +1,34 @@
+{
+  "duration": 251.0,
+  "frames": 7529,
+  "bytes": 14120922,
+  "sha256": "4220ef513e9aaff99cc0ef835a6fee9b3ca8de15efeba4b0e319c072399ec19d",
+  "lufs": -16.9,
+  "truePeakDBTP": -3.1,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Galata Köprüsü, İstanbul • Ağustos 2012",
+    "Galata Köprüsü, İstanbul • Ağustos 2012"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ],
+  "visualLabels": {
+    "TEMSİLİ GÖRSEL": [
+      [
+        645,
+        1170,
+        "Galata Köprüsü, İstanbul • Ağustos 2012"
+      ],
+      [
+        1911,
+        2440,
+        "Galata Köprüsü, İstanbul • Ağustos 2012"
+      ]
+    ]
+  },
+  "originalSHA": "83faf638777639d1c5ce1159160911bc50ed7ac52cab78e96c7697aff8d10319",
+  "audioPreserved": true
+}
