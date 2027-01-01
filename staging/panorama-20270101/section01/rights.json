@@ -1,0 +1,24 @@
+{
+  "date": "2027-01-01",
+  "programme": "Spor Panorama",
+  "section": "İngiltere",
+  "description": "Original dialogue with dated official matchweek data, reasoned commentary, no score predictions. One licensed Elland Road archive photo.",
+  "sources": [
+    "https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/info",
+    "https://www.premierleague.com/en/clubs/2/leeds-united",
+    "https://www.premierleague.com/en/clubs/11/news/overview",
+    "https://www.premierleague.com/en/news/4814880/everton-team-news-for-2027-opener-at-leeds",
+    "https://www.premierleague.com/en/news/4803819/premier-league-referee-appointments-matchweek-19-officials",
+    "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released"
+  ],
+  "images": [
+    {
+      "title": "Elland Road (11th August 2023) 014.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Elland_Road_(11th_August_2023)_014.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Mtaylor848",
+      "note": "archive location, explicitly dated; reused already licensed press source photograph"
+    }
+  ],
+  "audio": "Original spoken Turkish dialogue with existing Yazgı voices; no music."
+}
