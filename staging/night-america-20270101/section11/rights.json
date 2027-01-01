@@ -1,0 +1,121 @@
+{
+  "date": "2027-01-01",
+  "title": "Gece Bülteni • Kuzey Amerika basketbol ve buz hokeyi sonuçları",
+  "photos": {
+    "booker": {
+      "file": "booker.jpg",
+      "label": "Devin Booker • 2022 All-Star",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Devin_Booker_(51914772928).jpg",
+      "credit": "Erik Drost",
+      "note": "Arşiv fotoğrafı | https://creativecommons.org/licenses/by/2.0",
+      "visualKind": "archive",
+      "sha256": "6a07df44c6b83ad1a24a8e109419e6bba8c60e3eb86c00628bd95dc59c890160",
+      "originalAssetSha256": "f09ee2b0ed13d0f285efa6cb485a7a6cb028311256290a1bfdd8f624eb04dd9e"
+    },
+    "shai": {
+      "file": "shai.jpg",
+      "label": "Shai Gilgeous-Alexander • 2022",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shai_Gilgeous-Alexander_(51815871018)_(cropped).jpg",
+      "credit": "All-Pro Reels",
+      "note": "Arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/2.0",
+      "visualKind": "archive",
+      "sha256": "9e5ad024f7f71c0fc8e2ca37bcd86223a244aa3db5c0101887faae4c3cac3977",
+      "originalAssetSha256": "de89b2936867721b13a924c928a34248dcf3dd410a4e92d36be05f09ba9fdd0f"
+    },
+    "luka": {
+      "file": "luka.jpg",
+      "label": "Luka Dončić • 2021",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Luka_Doncic_(51175598947).jpg",
+      "credit": "Erik Drost",
+      "note": "Arşiv fotoğrafı | https://creativecommons.org/licenses/by/2.0",
+      "visualKind": "archive",
+      "sha256": "201c873a2f61de39b451b0d233984b5bc36b3c530c2656ac69d85bd5350e33e5",
+      "originalAssetSha256": "d84a6eaf22b3275c9c5d3b1c9167b808c710ec3bf987056cd8f68cf286f55927"
+    },
+    "rice": {
+      "file": "rice.jpg",
+      "label": "Rice-Eccles Stadyumu • 2017",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Rice-Eccles_Stadium_(36686745331).jpg",
+      "credit": "Ben P L",
+      "note": "Arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/2.0",
+      "visualKind": "archive",
+      "sha256": "378bc57189107cc7738bac2f3212735e1da21f76917e9d096319ea4e98330a3c",
+      "originalAssetSha256": "a8d35a652931996fd83be71d73158fe7e020c18b06c29ad0ae381022819d4cef"
+    },
+    "trocheck": {
+      "file": "trocheck.jpg",
+      "label": "Vincent Trocheck • 18.02.2013",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vincent_Trocheck_Whalers_2013.jpg",
+      "credit": "Tabercil",
+      "note": "Arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/3.0",
+      "visualKind": "archive",
+      "sha256": "9e2659f213c1ea44e6d5e60f16365087d0bfce949928d2f2dac0edd581c99d2f",
+      "originalAssetSha256": "8c6f26e94359fd1a990a46e3d8a2e6e655c8ded30e23f546859121ce891c9fd1"
+    },
+    "holloway": {
+      "file": "holloway.jpg",
+      "label": "Dylan Holloway • 05.03.2025",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dylan_Holloway.jpg",
+      "credit": "Ryan Tanner",
+      "note": "Arşiv fotoğrafı | https://creativecommons.org/licenses/by/4.0",
+      "visualKind": "archive",
+      "sha256": "160f1c02cbfd4496a9de2fc4b59dc07accf76b6e5b3fcc496666081006f9b7c6",
+      "originalAssetSha256": "e6d7b54888f4819813acf6263af56c14ba1c306da9873929983b3916532b3087"
+    },
+    "hokeyclip": {
+      "file": "hokeyclip.jpg",
+      "videoFile": "hokeyclip.mp4",
+      "videoSeconds": 9.966667,
+      "videoSHA256": "5b860827b885f3eb8c8aeb7d5219bcf012e2d0e6445a83ceca9459f8cef39753",
+      "label": "Cenevre–Rouen, 11.08.2017 • temsili hokey videosu",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:GSHC_-_Dragons_de_Rouen,_11_ao%C3%BBt_2017_-_26.webm",
+      "credit": "Shev123",
+      "note": "Temsili video, kaynak ses kullanılmadı | http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "visualKind": "representative",
+      "sha256": "b76916f297c5f7440aee123f4e87b0ca6706ad45890f846e2d1d058431a4c7d8",
+      "originalAssetSha256": "d5308f0bca033c5b5a34149b0e3a9f08b8331958399e73e4cd6f4d50bc6c9894"
+    },
+    "basketclip": {
+      "file": "basketclip.jpg",
+      "videoFile": "basketclip.mp4",
+      "videoSeconds": 5.0,
+      "videoSHA256": "ddbadb9253cd455b42b936a60136ca8fec377a830d9366d7924a11701a7ed97b",
+      "label": "ASVEL–Gravelines, 28.04.2018 • temsili basketbol videosu",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Basketpass.webm",
+      "credit": "Benoît Prieur",
+      "note": "Temsili video, kaynak ses kullanılmadı | http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "visualKind": "representative",
+      "sha256": "ccccba87107a8edeb339f880eda8163d7e54a0e5c61aac7d3cebe9356d72e54b",
+      "originalAssetSha256": "a5d909156fef2abcf08428aaea2f15a234d9d7ac9aadd81f57a01e2b7dc2b1eb"
+    }
+  },
+  "facts": [
+    "https://www.nba.com/game/nyk-vs-phx-0022600485",
+    "https://www.nba.com/",
+    "https://statsdmz.nba.com/pdfs/20261231/20261231_NYKPHX_book.pdf",
+    "https://www.nba.com/game/mia-vs-okc-0022600484/photos",
+    "https://www.nba.com/pelicans/news/lakers-116-pelicans-111-jeremiah-fears-27-points-postgame-wrap",
+    "https://www.nba.com/game/sas-vs-cha-0022600477",
+    "https://www.nba.com/game/0022600481?watchLive=",
+    "https://www.nba.com/nuggets/news/nuggets-bounce-back-with-win-over-timberwolves",
+    "https://www.nba.com/mavs/game/0022600490-mavericks-vs-rockets-houston-tx-01-01-2027",
+    "https://www.nba.com/news/2027-nba-all-star-usa-vs-world-format",
+    "https://www.nba.com/news/nba-all-star-faq-2027",
+    "https://www.nba.com/news/voting-for-2027-nba-all-star-game-set-to-tip-off-on-dec-15",
+    "https://www.nhl.com/avalanche/news/game-recap-12-31-26",
+    "https://www.nhl.com/news/topic/winter-classic/vincent-trocheck-delivers-late-heroics-for-utah-mammoth-in-winter-classic",
+    "https://media.nhl.com/public/news/20317",
+    "https://www.nhl.com/goldenknights/news/golden-knights-fall-4-2-to-blues-on-new-year-s-eve",
+    "https://www.nhl.com/news/washington-capitals-columbus-blue-jackets-game-recap-december-31-2026",
+    "https://www.nhl.com/scores/htmlreports/20262027/RO020645.HTM"
+  ],
+  "rights": "Original spoken coverage of official sport results and dates. Licensed dated photos and two CC0 genuine sports video excerpts, marked TEMSİLİ GÖRSEL throughout, unrelated to current match; original audio removed, no external music."
+}
