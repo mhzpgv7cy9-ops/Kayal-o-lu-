@@ -13,7 +13,14 @@ for d in rows:
   if x['low'] is not None and x['high'] is not None:
    assert x['station'] and x['low']<=x['high']
    j=json.loads((P/f"raw/forecast-{x['station']}.json").read_text());raw=next(y for y in j if str(y['istNo'])==str(x['station']))
-   matching=[k for k in range(6) if raw.get('tarihGun'+str(k),'')[:10]==x['date']];assert len(matching)==1
+   # The API's UTC timestamp can fall on the preceding UTC calendar day; verify exact instant and Turkish calendar date.
+   from zoneinfo import ZoneInfo
+   def parse(raw_stamp):
+    try:return datetime.datetime.fromisoformat(str(raw_stamp).replace('Z','+00:00'))
+    except (ValueError,TypeError):return None
+   target=parse(x['sourceValidTimestamp'])
+   assert target is not None and target.astimezone(ZoneInfo('Europe/Istanbul')).date().isoformat()==x['date']
+   matching=[k for k in range(6) if parse(raw.get('tarihGun'+str(k)))==target];assert len(matching)==1
    k=matching[0];assert raw['enDusukGun'+str(k)]==x['low'] and raw['enYuksekGun'+str(k)]==x['high'] and raw['hadiseGun'+str(k)]==x['code']
    forecast_count+=1
   else:missing.append({'district':d['district'],'date':x['date']})
