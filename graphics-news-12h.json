@@ -1,14 +1,38 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T05:05:10Z",
+  "checkedAt": "2027-01-01T06:04:09Z",
   "headlines": [
+    {
+      "source": "Türkiye Basketbol Federasyonu • fikstür kontrolü",
+      "url": "https://www.tbf.org.tr/res/Dosya/Hakem%20G%C3%B6revlendirme%20B%C3%BClteni%202627-18.pdf",
+      "publishedAt": "2027-01-01T06:04:09Z",
+      "category": "TÜRKİYE • BASKETBOL FİKSTÜR",
+      "title": "Basketbol Süper Ligi'nde 14. hafta bugün başlıyor",
+      "body": "1 Ocak saat 19.00: Biotekno Körfez Basket–Pizzabulls Bordo Bandırma. Yarın 15.30 Fenerbahçe–Galatasaray derbisi."
+    },
+    {
+      "source": "Manisa ASKF • 19. hafta bülteni, fikstür kontrolü",
+      "url": "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2",
+      "publishedAt": "2027-01-01T06:04:09Z",
+      "category": "MANİSA • 1. AMATÖR FİKSTÜR",
+      "title": "3 Ocak Pazar günü 3 karşılaşma",
+      "body": "13.00 Çatalköprü–Ege Spor, 14.00 Ahmetli Belediyespor–Turgutlu Futbol, 15.30 Turgutlu Avşar–Kasaba."
+    },
+    {
+      "source": "Türkiye Futbol Federasyonu • fikstür kontrolü",
+      "url": "https://www.tff.org/default.aspx?ftxtID=52116&pageID=285",
+      "publishedAt": "2027-01-01T06:04:09Z",
+      "category": "TÜRKİYE • SÜPER KUPA FİKSTÜR",
+      "title": "Süper Kupa yarı finalleri 4 ve 5 Ocak",
+      "body": "4 Ocak 20.30 Galatasaray–Konyaspor Adana’da; 5 Ocak 20.30 Trabzonspor–Fenerbahçe İzmir’de. Final 9 Ocak."
+    },
     {
       "source": "United Cup resmî sitesi",
       "url": "https://www.unitedcup.com/en/media/news/croatia-kazakhstan-united-cup-2027-friday",
       "publishedAt": "2027-01-01T05:05:10Z",
       "category": "TENİS • MAÇ SONU",
       "title": "Dino Prižmić, Aleksandr Şevçenko'yu 2–1 yendi",
-      "body": "4-6, 6-3, 6-4. Perth A Grubu’nda Hırvatistan ilk tekler maçını kazandı; ülke eşleşmesi henüz tamamlanmadı."
+      "body": "Perth A Grubu’nun ilk tekler karşılaşmasında 4-6, 6-3, 6-4. Prižmić ikinci sette 0-3'ten dönerek Hırvatistan'a ilk maç galibiyetini getirdi."
     },
     {
       "source": "ESPN NBA maç verisi",
