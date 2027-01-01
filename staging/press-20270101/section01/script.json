@@ -1,0 +1,184 @@
+{
+  "headlines": [
+    {
+      "name": "00-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Sporun Manşetleri",
+      "display": "1 Ocak 2027 • Cuma",
+      "photo": null,
+      "narration": "Günaydın Özmacırlar. Ben Derya Akın. Yeni yılın ilk Sporun Manşetleri programında sizlerle birlikteyiz. Kerem, masamızda bugün gerçekten bir Ocak tarihini taşıyan iki farklı spor gazetesi var. Fotomaç ile Fanatik'in ilk sayfalarında ara transfer hareketliliği geniş yer tutuyor. Her iki gazetenin ortak haberleriyle başlayacağız. Ardından farklı yaklaşımlarını, kulüplerden gelen resmi açıklamaları ve sahalarda bizi bekleyen karşılaşmaları konuşacağız."
+    },
+    {
+      "name": "01-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Yeni yılın ilk baskıları",
+      "display": "Fanatik • Sayı 11367",
+      "photo": null,
+      "narration": "Günaydın Derya, günaydın değerli izleyiciler. Önce gazetelerin tarihini teyit ettik. Fanatik'in üst kısmında bir Ocak iki bin yirmi yedi Cuma, otuz birinci yayın yılı ve on bir bin üç yüz altmış yedi numaralı sayı yazıyor. Fotomaç'ta da aynı tarih var. Bu iki baskıyı konuşmamızın sebebi, sadece büyük puntolar değil, yeni yılın futbol gündemine hangi pencereden baktıklarını anlamak. Çayımız hazır, o halde başlayalım."
+    },
+    {
+      "name": "02-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "İki gazetenin ortak gündemi",
+      "display": "1 Ocak • Kış transfer penceresi",
+      "photo": null,
+      "narration": "Gazeteleri yan yana koyduğumuzda Fenerbahçe'nin hücum hattına dair aynı ismin dikkat çektiğini görüyoruz. Folarin Balogun. Fanatik oyuncunun yanında Julio Enciso'yu da öne çıkarıyor. Fotomaç ise Balogun konusunda teklif yapıldığı yönündeki transfer haberine ağırlık veriyor. Bunlar gazetelerin manşet tercihleri, kulübün yeni oyuncuyu tescil ettirdiği anlamına gelmiyor. Bir gazeteci olarak ben burada önemli bir ayrım görüyorum. İlgi gösterilen oyuncu, pazarlık yapılan oyuncu ve imzalanan futbolcu aynı haber değildir."
+    },
+    {
+      "name": "03-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Folarin Balogun",
+      "display": "Fenerbahçe • Basın gündemi",
+      "photo": 0,
+      "narration": "Balogun'un iki gazetede birden yer alması, bugünkü sarı lacivertli transfer tartışmasının merkezine santrfor pozisyonunu koyuyor. Oyuncunun Monaco'da görev yapması, transfer sürecinde mevcut kulübünün de önemli olduğunu gösteriyor. Yeni bir santrfor alınırken genellikle ceza alanında bitiricilik kadar, topu sırtı dönük tutabilme ve takım arkadaşlarını oyuna katma becerileri de değerlendiriliyor. Ancak hangi teknik özelliklerin Fenerbahçe için öncelikli olacağı kulübün kendi planlamasına bağlı."
+    },
+    {
+      "name": "04-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Santrfor seçimi",
+      "display": "Bitiricilik • Bağlantı oyunu",
+      "photo": null,
+      "narration": "Peki Kerem, yalnızca bir oyuncunun gol sayısına bakmak yeterli mi? Bir forvetin ne kadar süre oynadığı, hangi tür pozisyonlardan gol bulduğu ve oynadığı takımın topa ne ölçüde sahip olduğu bu sayının yorumunu değiştirebilir. Bir ekip daha fazla pasla ceza alanına girebilir, diğeri hızlı geçişlerle fırsat arayabilir. Aynı oyuncu farklı oyun düzenlerinde farklı verim gösterebilir. Bu nedenle transfer değerlendirmesinde takım ihtiyacını oyuncunun istatistiğinden ayrı tutmak gerekmiyor, ikisini beraber düşünmek gerekiyor."
+    },
+    {
+      "name": "05-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Julio Enciso",
+      "display": "Fanatik • Hücum orta sahası gündemi",
+      "photo": 1,
+      "narration": "Fanatik'in diğer öne çıkardığı isim Julio Enciso. Bu noktada gazetenin çizdiği resim iki ayrı rolün bir araya gelmesi. Bir santrfor ve hücum orta sahasında görev alabilecek bir futbolcu. Biri en uçta savunmayı meşgul ederken öteki ceza alanı çevresinde boşluk bulabilir. Böyle bir fikir kağıt üzerinde ilgi çekici olsa da takımın pres düzeni, top kaybından sonraki savunma dengesi ve sahadaki diğer oyuncular hesaba katılmalıdır. Yeni transfer, tek başına oyun planının yerine geçmez."
+    },
+    {
+      "name": "06-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Fenerbahçe için Ocak ajandası",
+      "display": "5 Ocak • Süper Kupa yarı finali",
+      "photo": null,
+      "narration": "Fenerbahçe'nin önünde sadece transfer takvimi yok. Beş Ocak Salı günü Trabzonspor ile Süper Kupa yarı finali var. Oyuncu değişiklikleri, antrenman süreci ve kupadaki uygunluk şartları bu nedenle gündeme taşınıyor. Gazetelerde yeni isimlerin kısa zamanda takıma katılması beklentisi anlatılıyor. Bir maçın hemen öncesinde yeni bir oyuncunun gelmesi, onu otomatik olarak ilk on bire yazmak için yeterli değil. Teknik ekip, oyuncunun hazır bulunuşluğu ve takımın hazırlıkları konusunda karar verecek."
+    },
+    {
+      "name": "07-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Galatasaray gündemi",
+      "display": "Fotomaç • Marcus Rashford",
+      "photo": 2,
+      "narration": "Galatasaray tarafında iki farklı gazete manşeti görüyoruz. Fotomaç, Marcus Rashford adını ön plana çıkarmış. Fanatik ise George İlenikhena isminden söz ediyor. İki farklı hücum oyuncusunun aynı gün gazetelerde anılması, kulüplerin çevresinde çok sayıda transfer haberinin dolaşabileceğini hatırlatıyor. Rashford'un geniş alanlarda koşu yapabilen, kanat ve ileri bölgelerde farklı roller alabilen bir futbolcu olarak bilindiğini söyleyebiliriz. Bu özellikler, transfer haberinden bağımsız olarak futbol açısından tartışılabilir."
+    },
+    {
+      "name": "08-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Galatasaray'ın kadro ihtiyaçları",
+      "display": "Kanat • Santrfor • Oyun çeşitliliği",
+      "photo": null,
+      "narration": "Bir oyuncunun büyük kulüplerde oynamış olması, yeni takımında hangi görevleri yapacağını tek başına belirlemez. Galatasaray gibi ligde zirve yarışında olan takım için önemli sorulardan biri, mevcut oyuncuların görevlerini tamamlayacak bir transferin nasıl seçileceği. Kanattan içeri kat eden bir isimle çizgide genişliği koruyan oyuncu aynı işi yapmaz. Bir futbolcunun iki rolde görev yapabilmesi kadroya seçenek katabilir. Ancak farklı pozisyonlardan en verimli olanı, teknik direktörün kullandığı düzenle birlikte değerlendirilmelidir."
+    },
+    {
+      "name": "09-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Fanatik'in Galatasaray sayfası",
+      "display": "İlenikhena • Basın gündemi",
+      "photo": null,
+      "narration": "Galatasaray'ın Fanatik'teki başka başlıkları arasında genç forvet İlenikhena'nın adı var. Bu haber, farklı yaş ve deneyim profillerindeki oyuncuların basında yan yana yer alabildiğine iyi bir örnek. Bir kulübün geleceğe yönelik yatırım gözüyle baktığı bir oyuncuyla, kadroya hemen katkı beklediği bir oyuncu için değerlendirme biçimi farklı olabilir. Genç bir oyuncunun gelişim süreci, mevcut takımındaki maç süreleri, yeni ligdeki uyumu ve ilerideki rolü bir bütün olarak düşünülür."
+    },
+    {
+      "name": "10-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Beşiktaş gündemi",
+      "display": "Hadj Moussa • İki gazete",
+      "photo": 3,
+      "narration": "Beşiktaş için iki gazetenin de konuştuğu isim Anis Hadj Moussa. Fotomaç bu oyuncuya ilişkin süreci daha ileri bir aşamada anlatırken Fanatik, başka bir seçenek olarak Florian Thauvin'i de sayfasına taşımış. Sağ kanat pozisyonunda bir transfer bekleyen taraftarların iki farklı haberle karşılaşması doğal. Bugün bu konuyu futbol diliyle ele alalım. Bir kanat oyuncusu yalnız birebir adam geçme becerisiyle değil, takım topu kaybettiğinde yaptığı geri dönüşlerle de değer taşır."
+    },
+    {
+      "name": "11-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Beşiktaş'ta alternatif isim",
+      "display": "Florian Thauvin • Basın gündemi",
+      "photo": 4,
+      "narration": "Thauvin gibi sol ayağını kullanabilen tecrübeli bir kanat oyuncusu, takımın sağ tarafından içeriye yönelerek pas ve şut seçenekleri oluşturabilir. Hadj Moussa için de sağ tarafta top taşıma ve birebir hücum başlıkları öne çıkıyor. Elbette bunlar oyuncuların genel futbol profiline dair değerlendirmeler. Beşiktaş'ın resmi kadrosuna yeni bir isim eklenmesi halinde asıl önemli olan, sahadaki bağlantılar olacak. Sağ bekle kanadın birbirlerini tamamlaması, orta sahanın alanı desteklemesi ve hücumdaki oyuncuların koşuları gerekiyor."
+    },
+    {
+      "name": "12-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Transferde alternatiflerin önemi",
+      "display": "Fiyat • Rol • Uyum",
+      "photo": null,
+      "narration": "Yılın ilk günü gazetelere bakarken alternatif plan kavramını özellikle not etmek istiyorum. Bir kulüp bir pozisyon için yalnızca tek oyuncuya yönelirse pazarlıkta esnekliğini azaltabilir. Birkaç farklı profili incelemek, maliyeti ve sportif gereklilikleri karşılaştırmaya yarar. Buna karşılık sürekli yeni isim açıklanması taraftarlarda beklenti oluşturur. Bu yüzden biz gazeteci olarak her haberin kaynağını, hangi aşamada olduğunu ve daha önce yapılan resmi açıklamalarla nasıl ilişkilendiğini birbirinden ayırıyoruz."
+    },
+    {
+      "name": "13-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Trabzonspor yeni yıl gündemi",
+      "display": "Fanatik ve Fotomaç • Orta saha",
+      "photo": null,
+      "narration": "Trabzonspor sayfalarında da orta saha takviyesi öne çıkıyor. Fanatik, başkanın bu bölge için görüşme temaslarını manşete taşımış. Fotomaç ise Yasin Ayari ile Danilo isimlerini haberleştirmiş. Orta saha transferi konuşulurken genellikle hücum sayıları daha çok dikkat çekiyor. Oysa takımın geriden çıkışında pas bağlantısı kurmak, rakibin baskısını aşmak ve savunmanın önünü korumak da orta sahanın önemli görevleri. Kulüplere dair yorum yaparken bu rollerin birbiriyle uyumuna bakmak gerekiyor."
+    },
+    {
+      "name": "14-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Richarlison ve Trabzonspor",
+      "display": "Yeni yıl • Hücum hattı",
+      "photo": 5,
+      "narration": "Trabzonspor'un daha önce açıkladığı Richarlison transferi de bugün her iki gazetenin sayfasında yer bulmuş. Brezilyalı futbolcunun Trabzon'a gelişine dair günün programı haberleştiriliyor. Bir oyuncunun yeni kulübüne katıldığı süreçte uyum, fiziksel hazırlık ve takım arkadaşlarıyla geçirdiği süre önemli. Arşivde Brezilya formasıyla gördüğümüz Richarlison, farklı hücum rollerinde görev alabilmiş bir isim. Sportif gözle, forvetin etrafında oluşturulan pas bağlantılarının ne kadar başarılı olacağı önümüzdeki maçlarda değerlendirilebilir."
+    },
+    {
+      "name": "15-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Resmi transfer açıklaması",
+      "display": "Trabzonspor → Gençlerbirliği",
+      "photo": null,
+      "narration": "Şimdi gazetelerdeki kulislerden ayrılıp resmi bir açıklamayı aktaralım. Trabzonspor, otuz bir Aralık günü Mehmet Umut Nayir'in Gençlerbirliği'ne kesin transferi konusunda anlaşma sağlandığını duyurdu. Bu haberin kulüp tarafından yayımlanmış olması onu listedeki birçok transfer tartışmasından ayırıyor. Bir futbolcunun yeni takımında rol almaya başlamasıyla birlikte teknik ekip için hücum seçenekleri de değişebilir. Gençlerbirliği'nin bu transferiyle hangi oyun düzenini kuracağını sahada gördükçe daha sağlıklı konuşacağız."
+    },
+    {
+      "name": "16-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Son maçtan bir örnek",
+      "display": "24 Aralık • Trabzonspor 4–1 Sebat Spor",
+      "photo": null,
+      "narration": "Umut Nayir'in Trabzonspor'daki son dönemine bakarken yakın bir kupa karşılaşmasını hatırlayalım. Yirmi dört Aralık günü Trabzonspor, Sebat Spor Kulübünü dört bir mağlup etti. Maçın son bölümünde Umut Nayir de gol atan oyuncular arasındaydı. Bu maçta Malinovskyi, Franculino Dju ve Tim Jabol Folcarelli diğer golleri attı. Kupa mücadelesinden sonra yeni yıla transfer gündemiyle girilirken profesyonel futbolun ne kadar hızlı değiştiğini bir kez daha görüyoruz."
+    },
+    {
+      "name": "17-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Transfer haberi nasıl okunur?",
+      "display": "Gazete • Kulüp • Tescil",
+      "photo": null,
+      "narration": "Bir transfer haberini okurken şu üç soruyu sormak gerektiğini düşünüyorum. Birincisi, haber bir kulüp açıklamasına mı dayanıyor? İkincisi, sözleşmenin veya anlaşmanın ayrıntıları doğrulanmış mı? Üçüncüsü, yeni kulüpte rekabet etmeye başlayacağı tarihte gerekli tescil işlemleri tamamlanmış mı? Bu üç aşama arasında fark bulunuyor. Taraftarların heyecanını anlamak mümkün ama özellikle takımının yeni kadrosunu kurmaya çalışan yerel spor kulüplerimiz de bu farklılıkları çok iyi biliyor."
+    },
+    {
+      "name": "18-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Transfer penceresi bugün açıldı",
+      "display": "1 Ocak – 5 Şubat 2027",
+      "photo": null,
+      "narration": "Şimdi manşetlerin neden bugün bu kadar hareketli olduğuna gelelim. Türkiye Futbol Federasyonu, iki bin yirmi altı iki bin yirmi yedi sezonunun ikinci transfer ve tescil döneminin bir Ocakta başlayıp beş Şubatta tamamlanacağını önceden duyurdu. Başlangıç ve bitiş günleri birlikte hesaplandığında otuz altı günlük bir dönem var. Bu süreçte kulüpler gerekli şartları yerine getirerek kadrolarında değişiklik yapabilecek. Taraftar açısından takip edilecek en önemli başlıklardan biri de her kulübün resmi açıklamaları olacak."
+    },
+    {
+      "name": "19-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Günün manşetlerinden çıkarım",
+      "display": "Teyitli haber • Sportif yorum",
+      "photo": null,
+      "narration": "Bugün iki gazetenin gerçek birinci sayfasındaki isimleri konuştuk. İki baskının da ortak yanı Fenerbahçe'de santrfor ve Beşiktaş'ta kanat gündemine geniş yer vermeleri. Farklılaştıkları nokta ise Galatasaray için öne çıkan hücumcu isimleri ve Trabzonspor'daki orta saha haberlerinin sunuluşu. Bizim yorumumuz, transferin yalnızca oyuncunun adıyla değil takımın ihtiyacıyla değerlendirilmesi gerektiği. Birazdan mali limitlere, kupanın takvimine ve diğer spor branşlarına geçeceğiz."
+    }
+  ]
+}
