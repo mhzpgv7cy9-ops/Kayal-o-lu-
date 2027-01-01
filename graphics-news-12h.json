@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T17:33:55Z",
+  "checkedAt": "2027-01-01T18:06:40Z",
   "headlines": [
     {
       "source": "İHA • 1 Ocak 15.18 TSİ",
@@ -17,14 +17,6 @@
       "category": "MANİSA • AKHİSAR FİKSTÜR",
       "title": "Kayalıoğluspor'un sıradaki maçı 10 Ocak için planlı",
       "body": "Karabulutspor–Kayalıoğluspor: 10 Ocak Pazar 13.00 Kovalık. Kesin haftalık bülten bekleniyor."
-    },
-    {
-      "source": "Manisa ASKF • 19. hafta bülteni, fikstür kontrolü",
-      "url": "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2",
-      "publishedAt": "2027-01-01T06:04:09Z",
-      "category": "MANİSA • 1. AMATÖR",
-      "title": "3 Ocak Pazar günü 3 karşılaşma",
-      "body": "13.00 Çatalköprü–Ege Spor, 14.00 Ahmetli Belediyespor–Turgutlu Futbol, 15.30 Turgutlu Avşar–Kasaba."
     },
     {
       "source": "TBF resmî fikstürü • 1 Ocak kontrolü",
@@ -49,6 +41,22 @@
       "category": "MANİSA • VOLEYBOL",
       "title": "Akhisar Gücü pazar günü evinde",
       "body": "3 Ocak 18.00 Akhisar Gücü–Al-Ka Altın Kanatlar (Akhisar Spor Salonu). 2 Ocak 12.30 Manisa BBSK–Karşıyaka; 3 Ocak 14.00 Turgutlu Bld.–Arkas Spor."
+    },
+    {
+      "source": "45 Haber • 1 Ocak 16.13 TSİ",
+      "url": "https://www.45haber.com/manisada-ocak-ayi-sanatla-dolu-gececek-iste-etkinlik-takvimi",
+      "publishedAt": "2027-01-01T13:13:00Z",
+      "category": "MANİSA • KÜLTÜR",
+      "title": "Şehir Tiyatrosu ocak ayı programı açıklandı",
+      "body": "Uğur Mumcu Sahnesi’nde 6 Ocak saat 19.00’da G.D.K., 9 Ocak saat 14.00’te Çizmeli Kedi; 17 Ocak saat 20.00’de fasıl konseri var."
+    },
+    {
+      "source": "TRT Haber • 1 Ocak 20.19 TSİ",
+      "url": "https://www.trthaber.com/haber/gundem/filenin-sultanlari-dunyanin-en-iyi-9-takimi-968806.html",
+      "publishedAt": "2027-01-01T17:19:00Z",
+      "category": "SPOR • VOLEYBOL",
+      "title": "Filenin Sultanları AIPS yılın takımı oylamasında 9.",
+      "body": "130 ülkeden 757 spor gazetecisinin katıldığı 2026 oylamasında Türkiye Kadın Milli Voleybol Takımı 238 puanla 9. sırada yer aldı."
     },
     {
       "category": "TÜRKİYE • SATRANÇ",
@@ -161,14 +169,6 @@
       "category": "TÜRKİYE • FUTBOL",
       "title": "Ara transfer ve tescil dönemi bugün başladı",
       "body": "Profesyonel futbol liglerinde 1 Ocak–5 Şubat 2027 arası ikinci transfer dönemi."
-    },
-    {
-      "source": "Türkiye Futbol Federasyonu • fikstür kontrolü",
-      "url": "https://www.tff.org/default.aspx?ftxtID=52116&pageID=285",
-      "publishedAt": "2027-01-01T06:04:09Z",
-      "category": "TÜRKİYE • SÜPER KUPA",
-      "title": "Süper Kupa yarı finalleri 4 ve 5 Ocak",
-      "body": "4 Ocak 20.30 Galatasaray–Konyaspor Adana’da; 5 Ocak 20.30 Trabzonspor–Fenerbahçe İzmir’de. Final 9 Ocak."
     },
     {
       "source": "TVF resmî fikstürü • 17.05 TSİ kontrolü",
