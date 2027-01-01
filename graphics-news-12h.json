@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T18:06:40Z",
+  "checkedAt": "2027-01-01T18:38:24Z",
   "headlines": [
     {
       "source": "İHA • 1 Ocak 15.18 TSİ",
@@ -99,6 +99,14 @@
       "publishedAt": "2027-01-01T15:36:00Z"
     },
     {
+      "title": "Al Nassr 0–1 Al Hilal | MAÇ SONU",
+      "body": "Riyad derbisinde Al Hilal, Mandash’ın golüyle Al Nassr’ı deplasmanda mağlup etti.",
+      "category": "SUUDİ ARABİSTAN",
+      "source": "AS • 1 Ocak 21.33 TSİ",
+      "url": "https://as.com/futbol/internacional/cristiano-doble-ko-f202701-n/",
+      "publishedAt": "2027-01-01T18:33:17Z"
+    },
+    {
       "source": "FIS • resmî sonuç 1 Ocak 19.17 TSİ",
       "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/82261f25-fc4b-40de-9cf9-0064d863d774.pdf",
       "publishedAt": "2027-01-01T16:17:00Z",
@@ -185,14 +193,6 @@
       "category": "İNGİLTERE • FİKSTÜR",
       "title": "Leeds United–Everton bugün 23.00 TSİ",
       "body": "19. hafta karşılaşması Elland Road’da. İngiltere yerel saati 20.00."
-    },
-    {
-      "category": "TÜRKİYE • EKONOMİ",
-      "title": "2027’de ekonomi politikasının öncelikleri açıklandı",
-      "body": "Hazine ve Maliye Bakanı Mehmet Şimşek, emeklilerin alım gücünü artırma, sosyal konut projeleri, genç istihdamı, üretim ve ihracatı destekleme hedeflerini açıkladı.",
-      "url": "https://www.trthaber.com/haber/ekonomi/mehmet-simsek-emeklilerin-alim-gucunu-iyilestirecegiz-kazanimlar-refaha-yansiyacak-968791.html",
-      "source": "AA/TRT Haber • 16.15 TSİ",
-      "publishedAt": "2027-01-01T13:15:00Z"
     }
   ]
 }

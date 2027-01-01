@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T18:33:40Z",
+  "updatedAt": "2027-01-01T18:38:24Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5535,6 +5535,21 @@
       "creator": "Kayalıoğluspor TV (özgün derleme ve müzik)",
       "notes": "Koral Valladolid Flying the Coop (2021), Melissa Flores Indigo (2016): CC BY 3.0; Émile Cohl Fantasmagorie (1908): kamu malı. Kaynak hakları saklı, özgün müzik. Kaynak kredileri ekranda, tam A/V ve SHA doğrulandı.",
       "publishedAt": "2027-01-01T18:33:40Z"
+    },
+    {
+      "id": "ec3a8d3f2fc110bce3e167a1a6edbecec9c708d0bac46f8e804d4bced0724daf",
+      "sha256": "ec3a8d3f2fc110bce3e167a1a6edbecec9c708d0bac46f8e804d4bced0724daf",
+      "title": "22.00 | Gece Bülteni • Manisa kültür ajandası ve Filenin Sultanları",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 144,
+      "bytes": 8822745,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2aa5d8dd765e1c05955ebf1a2c8c3e7721211785/staging/night-culturelate-20270101/section16/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2aa5d8dd765e1c05955ebf1a2c8c3e7721211785/staging/night-culturelate-20270101/section16/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak 2027. Manisa tiyatro ve çocuk gösterileri; AIPS oylaması, 2027 Dünya Kupası. Lisanslı temsili/gerçek arşiv görselleri; tam A/V ve SHA doğrulandı.",
+      "publishedAt": "2027-01-01T18:38:24Z"
     }
   ],
   "retiredIds": [
