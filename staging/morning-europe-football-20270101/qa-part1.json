@@ -1,0 +1,27 @@
+{
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "30/1",
+      "nb_frames": "8060"
+    },
+    {
+      "codec_name": "aac",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "nb_frames": "12595"
+    }
+  ],
+  "format": {
+    "duration": "268.666667",
+    "size": "7024746"
+  },
+  "sha256": "4c6a86d6beacf07ddfcf8dde5d4c5ded71080b14cbb69a961580515e3c691a7c",
+  "decode": "complete -xerror",
+  "integratedLUFS": -17.7,
+  "truePeakDbtp": -5.4
+}

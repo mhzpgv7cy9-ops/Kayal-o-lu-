@@ -1,0 +1,64 @@
+{
+  "date": "2027-01-01",
+  "photos": [
+    {
+      "title": "Elland Road (11th August 2023) 013.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Elland_Road_(11th_August_2023)_013.jpg",
+      "author": "Mtaylor848",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "aa5ab76d375e1c528b04902102d24565577986ee814ce773ac92e14ec2ac1d7e",
+      "changes": "Photo resized to fit broadcast graphic; stadium archive label indicates no claim of current match footage; original license retained."
+    },
+    {
+      "title": "RCD Espanyol.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:RCD_Espanyol.jpg",
+      "author": "Arup",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sha256": "a09eb25e2346caadc37da07eaa1e80e84a63fc14e244a2482207f3022b1a00c1",
+      "changes": "Photo resized to fit broadcast graphic; stadium archive label indicates no claim of current match footage; original license retained."
+    },
+    {
+      "title": "San Siro 2011.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:San_Siro_2011.jpg",
+      "author": "robin bos",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sha256": "3dbf6daddf2335bfe7e7b1a14d29f3209f32993e27192e007249dee2ba0abe89",
+      "changes": "Photo resized to fit broadcast graphic; stadium archive label indicates no claim of current match footage; original license retained."
+    },
+    {
+      "title": "Stade Bollaert Delelis.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Stade_Bollaert_Delelis.JPG",
+      "author": "Liondartois",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "025c7ed0e57203d78182c6b64d295e828c0944948d1631786ce6469a846923ec",
+      "changes": "Photo resized to fit broadcast graphic; stadium archive label indicates no claim of current match footage; original license retained."
+    },
+    {
+      "title": "Allianz Arena.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Allianz_Arena.jpg",
+      "author": "werkunz",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sha256": "96fb9a7feeadaca0ae18a497aebb8cbe7aec8af649b2206d19e1e8551ae974b2",
+      "changes": "Photo resized to fit broadcast graphic; stadium archive label indicates no claim of current match footage; original license retained."
+    }
+  ],
+  "textSources": [
+    "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released",
+    "https://www.premierleague.com/en/matchweek/2026_18/blog",
+    "https://www.premierleague.com/en/tables/premier-league?co=1&ha=-1&se=489",
+    "https://www.laliga.com/iframes/external-consumer-broadcast",
+    "https://www.laliga.com/en-GB/laliga-easports/standing",
+    "https://en.legaseriea.it/serie-a/news/the-referees-for-the-17th-round-x1074",
+    "https://www.legaseriea.it/serie-a/classifica",
+    "https://ligue1.com/en/calendar/ligue1",
+    "https://ligue1.com/fr/articles/l1_article_6216-reprise-ou-et-quand-regarder-la-j15-ligue-1-2026-2027",
+    "https://www.bundesliga.com/en/bundesliga/table",
+    "https://www.bundesliga.com/en/bundesliga/news/winter-break-plans-2026-27-bayern-munich-dortmund-training-camp-friendlies-40472"
+  ],
+  "editorialNote": "Official league sources and current standings checked 07:19 TSİ. Ligue 1 official standings Marseille 26 points; ESPN raw 27 overlooked point adjustment; official table used. Fixture times converted from GMT/CET to TSİ. Original paraphrased text, two fictional AI voices with pronunciation spellings in speech.json; no music or protected match footage."
+}
