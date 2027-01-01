@@ -1,0 +1,305 @@
+{
+  "headlines": [
+    {
+      "name": "01-tab",
+      "shot": "c",
+      "lowerThird": "SÜPER LIG | PUAN DURUMU",
+      "category": "TÜRKİYE • FUTBOL",
+      "subtitle": "30 Aralık 2026 • son tablo",
+      "rows": [
+        "1. Galatasaray  •  39 puan / 16 maç",
+        "2. Beşiktaş  •  35 puan / 16 maç",
+        "3. Trabzonspor  •  34 puan / 16 maç",
+        "30.12.2026 tarihli federasyon tablosu"
+      ],
+      "photo": [],
+      "narration": "Profesyonel futbolda Süper Lig için otuz Aralık tarihli son kontrol edilen puan tablosuna geçiyoruz. Galatasaray, on altı maçta otuz dokuz puanla ilk sırada. Beşiktaş otuz beş puanla ikinci, Trabzonspor ise otuz dört puanla üçüncü sırada bulunuyor. Amed Sportif Faaliyetler otuz üç, Kocaelispor otuz puanda. Ligin ikinci yarısına geçilirken takımların ilk on altı haftadaki performansını bu sıralamalar ortaya koyuyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.tff.org/Default.aspx?pageID=198",
+        "https://www.tff.org/Default.aspx?pageID=198&hafta=16",
+        "https://www.tff.org/Default.aspx?pageID=198&hafta=17"
+      ]
+    },
+    {
+      "name": "01-fix",
+      "shot": "a",
+      "lowerThird": "SÜPER LIG | MAÇ TAKVİMİ",
+      "category": "TÜRKİYE • FUTBOL",
+      "subtitle": "17. hafta",
+      "rows": [
+        "15 Ocak 20:00  •  Gaziantep – Galatasaray",
+        "17 Ocak 16:00  •  Erzurumspor Fk – Trabzonspor",
+        "17 Ocak 19:00  •  Göztepe – Beşiktaş"
+      ],
+      "photo": [
+        "17"
+      ],
+      "narration": "Süper Lig için on yedinci hafta maç takviminde öne çıkan karşılaşmalar şöyle. on beş Ocak günü saat yirmi Gaziantep, Galatasaray ile karşılaşacak. on yedi Ocak günü saat on altı Erzurumspor futbol kulübü, Trabzonspor ile karşılaşacak. on yedi Ocak günü saat on dokuz Göztepe, Beşiktaş ile karşılaşacak. Yeni haftanın karşılaşmaları tamamlandığında puan tablosu yeniden şekillenecek.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.tff.org/Default.aspx?pageID=198",
+        "https://www.tff.org/Default.aspx?pageID=198&hafta=16",
+        "https://www.tff.org/Default.aspx?pageID=198&hafta=17"
+      ]
+    },
+    {
+      "name": "02-tab",
+      "shot": "b",
+      "lowerThird": "1. LIG | PUAN DURUMU",
+      "category": "TÜRKİYE • FUTBOL",
+      "subtitle": "30 Aralık 2026 • son tablo",
+      "rows": [
+        "1. Bursaspor  •  45 puan / 19 maç",
+        "2. Metro Holding Kayserispor  •  38 puan / 19 maç",
+        "3. Alagöz Holding Iğdır  •  38 puan / 19 maç",
+        "30.12.2026 tarihli federasyon tablosu"
+      ],
+      "photo": [],
+      "narration": "Profesyonel futbolda birinci Lig için otuz Aralık tarihli son kontrol edilen puan tablosuna geçiyoruz. Bursaspor, on dokuz maçta kırk beş puanla ilk sırada. Metro Holding Kayserispor otuz sekiz puanla ikinci, Alagöz Holding Iğdır ise otuz sekiz puanla üçüncü sırada bulunuyor. Bursaspor'un takipçileri Kayserispor ve Iğdır, otuz sekizer puanla sıralanıyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.tff.org/Default.aspx?pageID=142",
+        "https://www.tff.org/Default.aspx?pageID=142&hafta=19",
+        "https://www.tff.org/Default.aspx?pageID=142&hafta=20"
+      ]
+    },
+    {
+      "name": "02-fix",
+      "shot": "c",
+      "lowerThird": "1. LIG | MAÇ TAKVİMİ",
+      "category": "TÜRKİYE • FUTBOL",
+      "subtitle": "20. hafta",
+      "rows": [
+        "08 Ocak 20:00  •  Bursaspor – Bodrum Fk",
+        "10 Ocak 16:00  •  Mısırlıcomtr Fatih Karagümrük – Alagöz Holding Iğdır",
+        "10 Ocak 16:00  •  Metro Holding Kayserispor – Artı Değer Van Spor"
+      ],
+      "photo": [],
+      "narration": "birinci Lig için yirmi. hafta maç takviminde öne çıkan karşılaşmalar şöyle. sekiz Ocak günü saat yirmi Bursaspor, Bodrum futbol kulübü ile karşılaşacak. on Ocak günü saat on altı Mısırlıcomtr Fatih Karagümrük, Alagöz Holding Iğdır ile karşılaşacak. on Ocak günü saat on altı Metro Holding Kayserispor, Artı Değer Van Spor ile karşılaşacak. Yeni haftanın karşılaşmaları tamamlandığında puan tablosu yeniden şekillenecek.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.tff.org/Default.aspx?pageID=142",
+        "https://www.tff.org/Default.aspx?pageID=142&hafta=19",
+        "https://www.tff.org/Default.aspx?pageID=142&hafta=20"
+      ]
+    },
+    {
+      "name": "03-tab",
+      "shot": "a",
+      "lowerThird": "2. LIG · BEYAZ GRUP | PUAN DURUMU",
+      "category": "TÜRKİYE • FUTBOL",
+      "subtitle": "30 Aralık 2026 • son tablo",
+      "rows": [
+        "1. Seza Çimento Elazığspor  •  42 puan / 17 maç",
+        "2. Muş Spor Kulübü  •  39 puan / 17 maç",
+        "3. Güzide Gebze Spor Kulübü  •  39 puan / 17 maç",
+        "30.12.2026 tarihli federasyon tablosu"
+      ],
+      "photo": [],
+      "narration": "Profesyonel futbolda ikinci Lig , Beyaz Grup için otuz Aralık tarihli son kontrol edilen puan tablosuna geçiyoruz. Seza Çimento Elazığspor, on yedi maçta kırk iki puanla ilk sırada. Muş Spor Kulübü otuz dokuz puanla ikinci, Güzide Gebze Spor Kulübü ise otuz dokuz puanla üçüncü sırada bulunuyor. İlk üç takımın puanları, ara dönemde zirve mücadelesinin ne kadar yakın olduğunu gösteriyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.tff.org/Default.aspx?pageID=976&grupID=3541",
+        "https://www.tff.org/Default.aspx?pageID=976&grupID=3541&hafta=17",
+        "https://www.tff.org/Default.aspx?pageID=976&grupID=3541&hafta=18"
+      ]
+    },
+    {
+      "name": "03-fix",
+      "shot": "b",
+      "lowerThird": "2. LIG · BEYAZ GRUP | MAÇ TAKVİMİ",
+      "category": "TÜRKİYE • FUTBOL",
+      "subtitle": "18. hafta",
+      "rows": [
+        "16 Ocak 13:00  •  Güzide Gebze Spor Kulübü – Hatayspor",
+        "17 Ocak 13:00  •  Muş Spor Kulübü – Efor Çay Erbaaspor",
+        "17 Ocak 13:00  •  Sebat Spor Kulübü – Seza Çimento Elazığspor"
+      ],
+      "photo": [],
+      "narration": "ikinci Lig , Beyaz Grup için on sekizinci hafta maç takviminde öne çıkan karşılaşmalar şöyle. on altı Ocak günü saat on üç Güzide Gebze Spor Kulübü, Hatayspor ile karşılaşacak. on yedi Ocak günü saat on üç Muş Spor Kulübü, Efor Çay Erbaaspor ile karşılaşacak. on yedi Ocak günü saat on üç Sebat Spor Kulübü, Seza Çimento Elazığspor ile karşılaşacak. Yeni haftanın karşılaşmaları tamamlandığında puan tablosu yeniden şekillenecek.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.tff.org/Default.aspx?pageID=976&grupID=3541",
+        "https://www.tff.org/Default.aspx?pageID=976&grupID=3541&hafta=17",
+        "https://www.tff.org/Default.aspx?pageID=976&grupID=3541&hafta=18"
+      ]
+    },
+    {
+      "name": "04-tab",
+      "shot": "c",
+      "lowerThird": "2. LIG · KIRMIZI GRUP | PUAN DURUMU",
+      "category": "TÜRKİYE • FUTBOL",
+      "subtitle": "30 Aralık 2026 • son tablo",
+      "rows": [
+        "1. 52 Orduspor Fk  •  34 puan / 16 maç",
+        "2. Erzincan Futbol Yatırımları  •  33 puan / 16 maç",
+        "3. Beyoğlu Yeni Çarşı Spor Faaliyetleri  •  31 puan / 16 maç",
+        "30.12.2026 tarihli federasyon tablosu"
+      ],
+      "photo": [],
+      "narration": "Profesyonel futbolda ikinci Lig , Kırmızı Grup için otuz Aralık tarihli son kontrol edilen puan tablosuna geçiyoruz. elli iki Orduspor futbol kulübü, on altı maçta otuz dört puanla ilk sırada. Erzincan Futbol Yatırımları otuz üç puanla ikinci, Beyoğlu Yeni Çarşı Spor Faaliyetleri ise otuz bir puanla üçüncü sırada bulunuyor. İlk üç takımın puanları, ara dönemde zirve mücadelesinin ne kadar yakın olduğunu gösteriyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.tff.org/Default.aspx?pageID=976&grupID=3542",
+        "https://www.tff.org/Default.aspx?pageID=976&grupID=3542&hafta=17",
+        "https://www.tff.org/Default.aspx?pageID=976&grupID=3542&hafta=18"
+      ]
+    },
+    {
+      "name": "04-fix",
+      "shot": "a",
+      "lowerThird": "2. LIG · KIRMIZI GRUP | MAÇ TAKVİMİ",
+      "category": "TÜRKİYE • FUTBOL",
+      "subtitle": "18. hafta",
+      "rows": [
+        "16 Ocak 13:00  •  Beyoğlu Yeni Çarşı Spor Faaliyetleri – Akedaş Kahramanmaraş Istiklal Spor",
+        "17 Ocak 15:30  •  Erzincan Futbol Yatırımları – Adana 01  Sk",
+        "17 Ocak 15:30  •  52 Orduspor Fk – Fethiyespor"
+      ],
+      "photo": [],
+      "narration": "ikinci Lig , Kırmızı Grup için on sekizinci hafta maç takviminde öne çıkan karşılaşmalar şöyle. on altı Ocak günü saat on üç Beyoğlu Yeni Çarşı Spor Faaliyetleri, Akedaş Kahramanmaraş Istiklal Spor ile karşılaşacak. on yedi Ocak günü saat on beş otuz Erzincan Futbol Yatırımları, Adana sıfır bir  spor kulübü ile karşılaşacak. on yedi Ocak günü saat on beş otuz elli iki Orduspor futbol kulübü, Fethiyespor ile karşılaşacak. Yeni haftanın karşılaşmaları tamamlandığında puan tablosu yeniden şekillenecek.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.tff.org/Default.aspx?pageID=976&grupID=3542",
+        "https://www.tff.org/Default.aspx?pageID=976&grupID=3542&hafta=17",
+        "https://www.tff.org/Default.aspx?pageID=976&grupID=3542&hafta=18"
+      ]
+    },
+    {
+      "name": "05-tab",
+      "shot": "b",
+      "lowerThird": "3. LIG · 1. GRUP | PUAN DURUMU",
+      "category": "TÜRKİYE • FUTBOL",
+      "subtitle": "30 Aralık 2026 • son tablo",
+      "rows": [
+        "1. Fatsa Belediyespor  •  32 puan / 17 maç",
+        "2. Küçükçekmece Sinop Spor  •  30 puan / 17 maç",
+        "3. Pazarspor  •  29 puan / 17 maç",
+        "30.12.2026 tarihli federasyon tablosu"
+      ],
+      "photo": [],
+      "narration": "Profesyonel futbolda üçüncü Lig , birinci Grup için otuz Aralık tarihli son kontrol edilen puan tablosuna geçiyoruz. Fatsa Belediyespor, on yedi maçta otuz iki puanla ilk sırada. Küçükçekmece Sinop Spor otuz puanla ikinci, Pazarspor ise yirmi dokuz puanla üçüncü sırada bulunuyor. İlk üç takımın puanları, ara dönemde zirve mücadelesinin ne kadar yakın olduğunu gösteriyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3543",
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3543&hafta=17",
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3543&hafta=18"
+      ]
+    },
+    {
+      "name": "05-fix",
+      "shot": "c",
+      "lowerThird": "3. LIG · 1. GRUP | MAÇ TAKVİMİ",
+      "category": "TÜRKİYE • FUTBOL",
+      "subtitle": "18. hafta",
+      "rows": [
+        "16 Ocak 13:00  •  Fatsa Belediyespor – Kdz.Ereğli 1980 Spor Kulübü",
+        "17 Ocak 13:00  •  Pazarspor – Galata Spor Kulübü",
+        "17 Ocak 13:00  •  Küçükçekmece Sinop Spor – Beykoz Anadolu Spor"
+      ],
+      "photo": [],
+      "narration": "üçüncü Lig , birinci Grup için on sekizinci hafta maç takviminde öne çıkan karşılaşmalar şöyle. on altı Ocak günü saat on üç Fatsa Belediyespor, Karadeniz Ereğli bin dokuz yüz seksen Spor Kulübü ile karşılaşacak. on yedi Ocak günü saat on üç Pazarspor, Galata Spor Kulübü ile karşılaşacak. on yedi Ocak günü saat on üç Küçükçekmece Sinop Spor, Beykoz Anadolu Spor ile karşılaşacak. Yeni haftanın karşılaşmaları tamamlandığında puan tablosu yeniden şekillenecek.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3543",
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3543&hafta=17",
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3543&hafta=18"
+      ]
+    },
+    {
+      "name": "06-tab",
+      "shot": "a",
+      "lowerThird": "3. LIG · 2. GRUP | PUAN DURUMU",
+      "category": "TÜRKİYE • FUTBOL",
+      "subtitle": "30 Aralık 2026 • son tablo",
+      "rows": [
+        "1. Eskişehirspor Kulübü  •  40 puan / 17 maç",
+        "2. Etimesgut Spor Kulübü  •  39 puan / 17 maç",
+        "3. Karşıyaka  •  36 puan / 17 maç",
+        "30.12.2026 tarihli federasyon tablosu"
+      ],
+      "photo": [],
+      "narration": "Profesyonel futbolda üçüncü Lig , ikinci Grup için otuz Aralık tarihli son kontrol edilen puan tablosuna geçiyoruz. Eskişehirspor Kulübü, on yedi maçta kırk puanla ilk sırada. Etimesgut Spor Kulübü otuz dokuz puanla ikinci, Karşıyaka ise otuz altı puanla üçüncü sırada bulunuyor. İlk üç takımın puanları, ara dönemde zirve mücadelesinin ne kadar yakın olduğunu gösteriyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3544",
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3544&hafta=17",
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3544&hafta=18"
+      ]
+    },
+    {
+      "name": "06-fix",
+      "shot": "b",
+      "lowerThird": "3. LIG · 2. GRUP | MAÇ TAKVİMİ",
+      "category": "TÜRKİYE • FUTBOL",
+      "subtitle": "18. hafta",
+      "rows": [
+        "16 Ocak 13:00  •  Alanya 1221 Futbol Spor Kulübü – Eskişehirspor Kulübü",
+        "16 Ocak 13:00  •  Uşak Spor – Bigaspor",
+        "17 Ocak 15:30  •  Karşıyaka – Etimesgut Spor Kulübü"
+      ],
+      "photo": [],
+      "narration": "üçüncü Lig , ikinci Grup için on sekizinci hafta maç takviminde öne çıkan karşılaşmalar şöyle. on altı Ocak günü saat on üç Alanya bin iki yüz yirmi bir Futbol Spor Kulübü, Eskişehirspor Kulübü ile karşılaşacak. on altı Ocak günü saat on üç Uşak Spor, Bigaspor ile karşılaşacak. on yedi Ocak günü saat on beş otuz Karşıyaka, Etimesgut Spor Kulübü ile karşılaşacak. Yeni haftanın karşılaşmaları tamamlandığında puan tablosu yeniden şekillenecek.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3544",
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3544&hafta=17",
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3544&hafta=18"
+      ]
+    },
+    {
+      "name": "07-tab",
+      "shot": "c",
+      "lowerThird": "3. LIG · 3. GRUP | PUAN DURUMU",
+      "category": "TÜRKİYE • FUTBOL",
+      "subtitle": "30 Aralık 2026 • son tablo",
+      "rows": [
+        "1. Malatya Yeşilyurt Spor Kulübü  •  40 puan / 17 maç",
+        "2. Bitlis 1916 Futbol Spor Kulübü  •  38 puan / 17 maç",
+        "3. Niğde Belediyesi Spor  •  38 puan / 17 maç",
+        "30.12.2026 tarihli federasyon tablosu"
+      ],
+      "photo": [],
+      "narration": "Profesyonel futbolda üçüncü Lig , üçüncü Grup için otuz Aralık tarihli son kontrol edilen puan tablosuna geçiyoruz. Malatya Yeşilyurt Spor Kulübü, on yedi maçta kırk puanla ilk sırada. Bitlis bin dokuz yüz on altı Futbol Spor Kulübü otuz sekiz puanla ikinci, Niğde Belediyesi Spor ise otuz sekiz puanla üçüncü sırada bulunuyor. İlk üç takımın puanları, ara dönemde zirve mücadelesinin ne kadar yakın olduğunu gösteriyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3545",
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3545&hafta=17",
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3545&hafta=18"
+      ]
+    },
+    {
+      "name": "07-fix",
+      "shot": "a",
+      "lowerThird": "3. LIG · 3. GRUP | MAÇ TAKVİMİ",
+      "category": "TÜRKİYE • FUTBOL",
+      "subtitle": "18. hafta",
+      "rows": [
+        "17 Ocak 13:00  •  1964 Silifke Spor Kulübü – Bitlis 1916 Futbol Spor Kulübü",
+        "17 Ocak 15:30  •  Malatya Yeşilyurt Spor Kulübü – Diyarbekir Spor",
+        "17 Ocak 15:30  •  Niğde Belediyesi Spor – Adanaspor"
+      ],
+      "photo": [],
+      "narration": "üçüncü Lig , üçüncü Grup için on sekizinci hafta maç takviminde öne çıkan karşılaşmalar şöyle. on yedi Ocak günü saat on üç bin dokuz yüz altmış dört Silifke Spor Kulübü, Bitlis bin dokuz yüz on altı Futbol Spor Kulübü ile karşılaşacak. on yedi Ocak günü saat on beş otuz Malatya Yeşilyurt Spor Kulübü, Diyarbekir Spor ile karşılaşacak. on yedi Ocak günü saat on beş otuz Niğde Belediyesi Spor, Adanaspor ile karşılaşacak. Yeni haftanın karşılaşmaları tamamlandığında puan tablosu yeniden şekillenecek.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3545",
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3545&hafta=17",
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3545&hafta=18"
+      ]
+    }
+  ],
+  "photos": {
+    "17": {
+      "file": "photo17.jpg",
+      "label": "Şükrü Saracoğlu Stadyumu • 27.10.2024",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C5%9E%C3%BCkr%C3%BC_Sara%C3%A7o%C4%9Flu_Stadyumu_27102024.jpg",
+      "credit": "Kayra",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by/4.0",
+      "sha256": "0359882f257714ab5ed559e6913d2c1349ef0228053a922cb3d149110f7e641f",
+      "originalAssetSha256": "ffe2da771eae3dcf5485c48027afcb0a7f737c22ed46b1dbae4558978c382db1"
+    }
+  }
+}
