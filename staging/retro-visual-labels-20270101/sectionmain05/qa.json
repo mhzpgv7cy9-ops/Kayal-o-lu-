@@ -1,0 +1,60 @@
+{
+  "duration": 238.0,
+  "frames": 7139,
+  "bytes": 15635306,
+  "sha256": "25796b2143cb7bc8f64ee6a17f39a367bb7a66401872067a6f1d1e31022f84e7",
+  "lufs": -16.9,
+  "truePeakDBTP": -6.1,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Catherine Pollard • Viyana, 2025",
+    "Birleşmiş Milletler Genel Merkezi • Eylül 2022",
+    "Birleşmiş Milletler Genel Merkezi • Eylül 2022",
+    "Catherine Pollard • Viyana, 2025",
+    "Birleşmiş Milletler Genel Merkezi • Eylül 2022",
+    "NASA • 21 Ağustos 2017 tam Güneş tutulması"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ],
+  "visualLabels": {
+    "ARŞİV": [
+      [
+        444,
+        767,
+        "Catherine Pollard • Viyana, 2025"
+      ],
+      [
+        1864,
+        2144,
+        "Catherine Pollard • Viyana, 2025"
+      ]
+    ],
+    "TEMSİLİ GÖRSEL": [
+      [
+        768,
+        1091,
+        "Birleşmiş Milletler Genel Merkezi • Eylül 2022"
+      ],
+      [
+        1583,
+        1863,
+        "Birleşmiş Milletler Genel Merkezi • Eylül 2022"
+      ],
+      [
+        2893,
+        3430,
+        "Birleşmiş Milletler Genel Merkezi • Eylül 2022"
+      ],
+      [
+        6535,
+        7048,
+        "NASA • 21 Ağustos 2017 tam Güneş tutulması"
+      ]
+    ]
+  },
+  "originalSHA": "ecdc52bec6d126d54decaef971b06679fa9df92b47b5d56c6858160882a45884",
+  "audioPreserved": true
+}

@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-01",
+  "programme": "Münevver Şimşek'le Ana Haber",
+  "section": "04",
+  "sourceAsOf": "15.05 TSİ",
+  "sources": [
+    {
+      "title": "BİRLEŞMİŞ MİLLETLER | TARİHİ GÖREV DEĞİŞİKLİĞİ",
+      "urls": [
+        "https://www.un.org/en/desa-en/un-general-assembly-appoints-catherine-pollard-caretaker-secretary-general",
+        "https://thailand.un.org/en/328135-meet-uns-new-caretaker-secretary-general-catherine-pollard"
+      ]
+    },
+    {
+      "title": "BİRLEŞMİŞ MİLLETLER | İLK HAFTA TOPLANTILARI",
+      "urls": [
+        "https://www.un.org/sg/es/node/401528",
+        "https://main.un.org/securitycouncil/content/presidency"
+      ]
+    },
+    {
+      "title": "GÖÇ | 2026 DENİZ YOLLARI RAPORU",
+      "urls": [
+        "https://www.unhcr.org/news/press-releases/unhcr-urges-action-even-declining-maritime-arrivals-deaths-are-rising-places"
+      ]
+    },
+    {
+      "title": "ÇİN | DÜNYA SAĞLIK ÖRGÜTÜ MERS AÇIKLAMASI",
+      "urls": [
+        "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON639"
+      ]
+    },
+    {
+      "title": "BİRLEŞİK KRALLIK | TÜTÜN SATIŞINDA YENİ KURAL",
+      "urls": [
+        "https://www.gov.uk/guidance/selling-tobacco-herbal-smoking-products-and-cigarette-papers"
+      ]
+    },
+    {
+      "title": "2027 | ASTRONOMİ GÜNDEMİ",
+      "urls": [
+        "https://www.nasa.gov/blogs/watch-the-skies/2026/12/31/most-notable-2027-astronomical-events-your-yearlong-guide-to-the-night-sky/",
+        "https://eclipse.gsfc.nasa.gov/OH/OH2027.html",
+        "https://eclipse.gsfc.nasa.gov/solar.html"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "solar.jpg",
+      "label": "NASA • 21 Ağustos 2017 tam Güneş tutulması",
+      "credit": "NASA/Carla Thomas",
+      "license": "Public domain",
+      "note": "https://creativecommons.org/publicdomain/mark/1.0/ • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:2017_Total_Solar_Eclipse_(AFRC2017-0233-005).jpg",
+      "sha256": "b30a90c9be8a8e364515dd28b7d9436e752180ba38902039941501d5b9264aed",
+      "originalAssetSha256": "4613b31b4bd329da259033af8dd98bd64c67d6da54b82caa6b52b609fafc4918"
+    },
+    {
+      "file": "un.jpg",
+      "label": "Birleşmiş Milletler Genel Merkezi • Eylül 2022",
+      "credit": "Ministerie van Buitenlandse Zaken",
+      "license": "CC BY-SA 2.0",
+      "note": "https://creativecommons.org/licenses/by-sa/2.0 • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters,_September_2022.jpg",
+      "sha256": "30efbd77142e6df40506d84d968b557aba6f02ce453b9c735e3bad746273b956",
+      "originalAssetSha256": "f9718b0d28b1b88af661901b99d8f5e6ba826f3657da12637629b961d61d0dd7"
+    },
+    {
+      "file": "pollard.jpg",
+      "label": "Catherine Pollard • Viyana, 2025",
+      "credit": "Dean Calma / IAEA",
+      "license": "CC BY 4.0",
+      "note": "https://creativecommons.org/licenses/by/4.0 • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:Catherine_Pollard,_2025.jpg",
+      "sha256": "145b4efd33bdb28221129c3c8e3996e002c41076454897546b3b127a68ce7fa1",
+      "originalAssetSha256": "14ec4dab5a5a607c50a835c90499fc6441694bbdbfaa5830224713eff8e52c6d"
+    }
+  ],
+  "rights": "Özgün Türkçe haber metni, lisanslı arşiv fotoğrafları, Münevver Şimşek yapay zekâ sunucu; müzik yok.",
+  "visualLabels": {
+    "ARŞİV": [
+      [
+        444,
+        767,
+        "Catherine Pollard • Viyana, 2025"
+      ],
+      [
+        1864,
+        2144,
+        "Catherine Pollard • Viyana, 2025"
+      ]
+    ],
+    "TEMSİLİ GÖRSEL": [
+      [
+        768,
+        1091,
+        "Birleşmiş Milletler Genel Merkezi • Eylül 2022"
+      ],
+      [
+        1583,
+        1863,
+        "Birleşmiş Milletler Genel Merkezi • Eylül 2022"
+      ],
+      [
+        2893,
+        3430,
+        "Birleşmiş Milletler Genel Merkezi • Eylül 2022"
+      ],
+      [
+        6535,
+        7048,
+        "NASA • 21 Ağustos 2017 tam Güneş tutulması"
+      ]
+    ]
+  },
+  "priorVersion": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/1dd83e370104e924044e96ea61fb5df0d9f3ba0d/staging/main-early-20270101/section04/programme.mp4"
+}
