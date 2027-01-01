@@ -1,0 +1,110 @@
+[
+  {
+    "file": "00-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "a",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 34,
+      "blinks": [
+        [
+          1.6,
+          0.17
+        ]
+      ],
+      "audioRms": 0.05197129771113396
+    }
+  },
+  {
+    "file": "00-10.mp4",
+    "frames": 457,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "00-11.mp4",
+    "frames": 458,
+    "audit": {
+      "visual": "photo",
+      "photo": "Karabulutspor taziye payla\u015f\u0131m\u0131 \u2022 31.12.2026"
+    }
+  },
+  {
+    "file": "00-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "a",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 17,
+      "blinks": [
+        [
+          1.6,
+          0.17
+        ]
+      ],
+      "audioRms": 0.046600647270679474
+    }
+  },
+  {
+    "file": "01-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 26,
+      "blinks": [
+        [
+          1.77,
+          0.195
+        ]
+      ],
+      "audioRms": 0.048080142587423325
+    }
+  },
+  {
+    "file": "01-10.mp4",
+    "frames": 231,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "01-11.mp4",
+    "frames": 231,
+    "audit": {
+      "visual": "photo",
+      "photo": "Kayal\u0131o\u011fluspor\u2013Sazobaspor ma\u00e7 ar\u015fivi \u2022 12.12.2025"
+    }
+  },
+  {
+    "file": "01-12.mp4",
+    "frames": 231,
+    "audit": {
+      "visual": "photo",
+      "photo": "Karabulutspor taziye payla\u015f\u0131m\u0131 \u2022 31.12.2026"
+    }
+  },
+  {
+    "file": "01-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 18,
+      "blinks": [
+        [
+          1.77,
+          0.195
+        ]
+      ],
+      "audioRms": 0.05061455816030502
+    }
+  }
+]
