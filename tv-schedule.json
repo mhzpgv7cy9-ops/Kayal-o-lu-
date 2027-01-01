@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2027-01-01T20:27:00Z",
+  "updatedAt": "2027-01-01T20:55:58Z",
   "days": [
     {
       "date": "2026-12-30",
@@ -449,6 +449,17 @@
             "6d6f430431c1086192b38610273064fadd8fceec2b0de22f33e056f5f15b9163",
             "ec3a8d3f2fc110bce3e167a1a6edbecec9c708d0bac46f8e804d4bced0724daf",
             "382ed74a55032a64f8163d0599b031f8c849b3bb244cd5b8d8c15800849a6249"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "slots": {
+        "headlines": {
+          "programId": "2027-01-02-headlines",
+          "items": [
+            "55ea7ac46cb0e39f65e0ec1cdf1cceca4581aa57fcdbfe9515f32fdde76f6977"
           ]
         }
       }

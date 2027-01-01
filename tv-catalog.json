@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T20:27:00Z",
+  "updatedAt": "2027-01-01T20:55:58Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5625,6 +5625,21 @@
       "creator": "Kayalıoğluspor TV • özgün çizgi sitcom",
       "notes": "Kullanıcının 23.23 TSİ yeniden yayın isteği, özgün ses ve görüntü akışı aynı; mevcut kopya arşivde korunuyor.",
       "publishedAt": "2027-01-01T20:27:00Z"
+    },
+    {
+      "id": "55ea7ac46cb0e39f65e0ec1cdf1cceca4581aa57fcdbfe9515f32fdde76f6977",
+      "sha256": "55ea7ac46cb0e39f65e0ec1cdf1cceca4581aa57fcdbfe9515f32fdde76f6977",
+      "title": "Özmacırlar Kahvesi | 1–10. Bölüm Kesintisiz Maraton",
+      "type": "feature",
+      "date": "2027-01-01",
+      "durationSeconds": 798,
+      "bytes": 35602728,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/6af55a1936dddc9273edaa8e5731b568e22f348f/staging/ozmacirlar-kahvesi-marathon-20270102/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/6af55a1936dddc9273edaa8e5731b568e22f348f/staging/ozmacirlar-kahvesi-marathon-20270102/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV • özgün çizgi sitcom",
+      "notes": "Kullanıcı isteğiyle 1. orijinal bölüm ve 2–10 yeni bölümler tek dosyada, 66 CC BY 3.0 seyirci kahkahası, 720p30 AAC48 stereo, doğrulanmış 797.554 sn. Tek gösterim; üçüncü taraf efekt lisansı ve atıf kaydı source dosyasında.",
+      "publishedAt": "2027-01-01T20:55:58Z"
     }
   ],
   "retiredIds": [
