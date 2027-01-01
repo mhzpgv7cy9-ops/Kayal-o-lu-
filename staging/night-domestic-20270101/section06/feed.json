@@ -1,0 +1,208 @@
+{
+  "headlines": [
+    {
+      "name": "domestic-night-01",
+      "shot": "c",
+      "lowerThird": "KASIMPAŞA | HAYEN İLE GÖRÜŞMELER",
+      "category": "SPOR • TÜRKİYE FUTBOLU",
+      "subtitle": "1 Ocak • kulüp açıklaması",
+      "rows": [
+        "Nicky Hayen",
+        "Resmî görüşmeler başladı",
+        "Nihai anlaşma için görüşme"
+      ],
+      "narration": "Türkiye'de transfer ve teknik direktör değişikliklerinin gündeme geldiği yeni yılın ilk gününde, Kasımpaşa'dan bir açıklama geldi. İstanbul ekibi Belçikalı teknik adam Nicky Hayen ile resmî görüşmelere başladığını bildirdi. Kulübün açıklamasında, son görüşmeleri gerçekleştirmek üzere Hayen'in bugün İstanbul'a geleceği belirtildi. Kasımpaşa, Alfred Schreuder'in ayrılığı sonrası yeni teknik direktörünü belirlemeye çalışıyor. Hayen daha önce Belçika'da Club Brugge ile lig şampiyonluğu yaşamıştı. Son olarak İngiltere'de Burnley takımında görev yaptı. Kasımpaşa, ligde on altı maç sonunda yirmi sekiz puanla yedinci sırada bulunuyor. Kulübün yeni çalıştırıcıyla ilgili nihai açıklaması takip edilecek.",
+      "photo": [],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.haberturk.com/spor/kasimpasa-da-nicky-hayen-donemi-3939414",
+        "https://www.cumhuriyet.com.tr/spor/kasimpasa-nin-yeni-hocasi-istanbul-a-geliyor-2569815",
+        "https://www.tff.org/Default.aspx?hafta=17&macId=283843&pageId=198"
+      ]
+    },
+    {
+      "name": "domestic-night-02",
+      "shot": "b",
+      "lowerThird": "TRANSFER DÖNEMİ | OCAK TAKVİMİ",
+      "category": "SPOR • TÜRKİYE FUTBOLU",
+      "subtitle": "1 Ocak–5 Şubat",
+      "rows": [
+        "2. transfer ve tescil dönemi",
+        "1 Ocak açılış • 5 Şubat kapanış",
+        "Kulüplerin kadro planlaması"
+      ],
+      "narration": "Profesyonel futbolun ikinci transfer ve tescil dönemi bugün itibarıyla başladı. Türkiye Futbol Federasyonunun ilan ettiği takvimde dönem beş şubata kadar devam edecek. Kulüpler bu süreçte kadrolarını güncelleyebilecek, ihtiyaç duydukları pozisyonlar için yeni oyuncularla anlaşabilecek. Ancak transferlerin yalnızca bir görüşme veya iddiadan ibaret olup olmadığına dikkat etmek gerekiyor. Kulüpler, imza ve tescil süreçlerini tamamladıklarında yeni oyuncuların durumu netlik kazanıyor. İlk yarının ardından bazı ekipler savunma hattını, bazıları orta sahasını ve hücum seçeneklerini güçlendirmek istiyor. Ocak boyunca açıklanacak transferleri kulüplerin duyurularına göre takip edeceğiz.",
+      "photo": [],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687"
+      ]
+    },
+    {
+      "name": "domestic-night-03",
+      "shot": "a",
+      "lowerThird": "SÜPER LİG | TAKIM HARCAMA LİMİTLERİ",
+      "category": "SPOR • TÜRKİYE FUTBOLU",
+      "subtitle": "31 Aralık kararı • 2026–27 sezonu",
+      "rows": [
+        "Galatasaray: 11,695 milyar TL",
+        "Fenerbahçe: 11,410 milyar TL",
+        "Beşiktaş: 7,039 milyar TL",
+        "Trabzonspor: 4,469 milyar TL"
+      ],
+      "narration": "Transfer dönemi başlarken futbolun mali boyutu da önem taşıyor. Türkiye Futbol Federasyonu Kulüp Lisans Kurulu, Süper Lig takımlarının sezon için geçerli harcama limitlerini açıkladı. Dört büyük kulübe bakıldığında Galatasaray'ın limiti yaklaşık on bir milyar altı yüz doksan beş milyon lira. Fenerbahçe için on bir milyar dört yüz on milyon, Beşiktaş için yedi milyar otuz dokuz milyon, Trabzonspor için dört milyar dört yüz altmış dokuz milyon liralık sınır açıklandı. Bu rakamların tamamı yeni transferlere ayrılmış para anlamına gelmiyor. Federasyonun finansal sürdürülebilirlik düzenlemesi kapsamında belirlenen takım harcama sınırları söz konusu. Kulüplerin mevcut taahhütleri ve mali koşulları da kadro planlamasında dikkate alınmalı.",
+      "photo": [
+        "stad"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.tff.org/default.aspx?ftxtID=52292&pageID=687"
+      ]
+    },
+    {
+      "name": "domestic-night-04",
+      "shot": "c",
+      "lowerThird": "SÜPER KUPA | 4, 5 VE 9 OCAK",
+      "category": "SPOR • TÜRKİYE FUTBOLU",
+      "subtitle": "Tüm maçlar 20.30",
+      "rows": [
+        "4 Ocak: Galatasaray–Konyaspor (Adana)",
+        "5 Ocak: Trabzonspor–Fenerbahçe (İzmir)",
+        "9 Ocak: final (Antalya)"
+      ],
+      "narration": "Türkiye'de ocak ayının ilk büyük futbol organizasyonu Süper Kupa olacak. Dört ocak pazartesi günü Yeni Adana Stadyumunda Galatasaray ile Konyaspor ilk yarı finalde karşı karşıya gelecek. Beş ocak salı günü İzmir'deki Gürsel Aksel Spor ve Sağlıklı Yaşam Merkezinde Trabzonspor ile Fenerbahçe oynayacak. İki yarı finalin kazananları dokuz ocak cumartesi günü Antalya Stadyumundaki finalde buluşacak. Üç maç da saat yirmi otuzda başlayacak. Federasyon, organizasyon öncesinde kulüpler ve ilgili şehirlerin temsilcileriyle güvenlik, tribün düzeni, bilet ve antrenman hazırlıkları üzerine toplantılar gerçekleştirdi. Yılın ilk kupasının sahibi Antalya'da belli olacak.",
+      "photo": [],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.tff.org/default.aspx?ftxtID=52176&pageID=200",
+        "https://www.tff.org/default.aspx?ftxtID=52255&pageID=267"
+      ]
+    },
+    {
+      "name": "domestic-night-05",
+      "shot": "b",
+      "lowerThird": "TRABZONSPOR | KADRO HABERİ",
+      "category": "SPOR • TÜRKİYE FUTBOLU",
+      "subtitle": "24 Aralık açıklaması • Richarlison",
+      "rows": [
+        "Richarlison de Andrade",
+        "Tottenham ve futbolcuyla anlaşma açıklandı",
+        "Kulübün 24 Aralık duyurusu"
+      ],
+      "narration": "Trabzonspor'un yeni sezon bölümüne girerken kadrosuna ilişkin önemli açıklamalarından biri aralık ayının yirmi dördünde geldi. Kulüp, Brezilyalı futbolcu Richarlison'un transferi konusunda Tottenham Hotspur ve oyuncunun kendisiyle anlaşma sağlandığını kamuoyuna duyurdu. Ekranımızda Richarlison'un iki bin yirmi iki Dünya Kupasındaki arşiv fotoğrafı bulunuyor. Trabzonspor ligde otuz dört puanla üçüncü sırada. Ocak ayında hem Süper Kupa hem Türkiye Kupası hem de lig karşılaşmaları nedeniyle hareketli bir takvim izleyecek. Beş ocakta Fenerbahçe ile oynanacak kupa karşılaşmasını, on üç ocakta Çorum deplasmanı ve on yedi ocakta Erzurumspor deplasmanı takip edecek.",
+      "photo": [
+        "rich"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.trabzonspor.org.tr/tr/haberler/kamuoyuna-duyuru-84-24-12-2026",
+        "https://www.tff.org/default.aspx?ftxtID=52176&pageID=200",
+        "https://www.tff.org/default.aspx?pageID=598",
+        "https://www.tff.org/Default.aspx?hafta=17&macId=283843&pageId=198"
+      ]
+    },
+    {
+      "name": "domestic-night-06",
+      "shot": "a",
+      "lowerThird": "TÜRKİYE KUPASI | SON 16 TURU",
+      "category": "SPOR • TÜRKİYE FUTBOLU",
+      "subtitle": "12 Ocak • 3 karşılaşma",
+      "rows": [
+        "15.30 Konyaspor–Erzurumspor",
+        "18.00 Amedspor–Samsunspor",
+        "20.30 Gaziantep FK–Galatasaray"
+      ],
+      "narration": "Ziraat Türkiye Kupasında son on altı turu on iki ocakta başlayacak. Programın ilk maçında Konyaspor ile Erzurumspor saat on beş otuzda karşılaşacak. Saat on sekizde Amedspor, Samsunspor'u konuk edecek. Akşam saat yirmi otuzda ise Gaziantep Futbol Kulübü, Galatasaray ile karşılaşacak. Bu eşleşmeler, takımların ligdeki konumlarından bağımsız bir kupa mücadelesi sunuyor. Amedspor bir önceki turda Adana sıfır biri üç bir mağlup ederek, Samsunspor ise Sivasspor'u iki sıfır yenerek son on altıya kalmıştı. Galatasaray önceki turda Muş Spor Kulübünü yedi sıfır, Gaziantep ise Balıkesirspor'u beş sıfır mağlup etmişti. Yeni yılda kupanın heyecanı yeniden başlayacak.",
+      "photo": [],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.tff.org/default.aspx?pageID=598"
+      ]
+    },
+    {
+      "name": "domestic-night-07",
+      "shot": "c",
+      "lowerThird": "TÜRKİYE KUPASI | 13–14 OCAK",
+      "category": "SPOR • TÜRKİYE FUTBOLU",
+      "subtitle": "Son 16 • diğer 5 karşılaşma",
+      "rows": [
+        "13 Ocak 15.30 Gençlerbirliği–Başakşehir",
+        "13 Ocak 18.00 Çorum–Trabzonspor",
+        "13 Ocak 20.30 Fenerbahçe–Kocaelispor",
+        "14 Ocak 17.00 Rizespor–Alanyaspor",
+        "14 Ocak 20.30 Kasımpaşa–Beşiktaş"
+      ],
+      "narration": "Kupanın ikinci gününde üç karşılaşma daha var. On üç ocakta Gençlerbirliği ile Başakşehir saat on beş otuzda, Çorum ile Trabzonspor saat on sekizde, Fenerbahçe ile Kocaelispor saat yirmi otuzda karşılaşacak. On dört ocakta önce saat on yedide Çaykur Rizespor ve Alanyaspor, ardından saat yirmi otuzda Kasımpaşa ve Beşiktaş mücadele edecek. Çorum Futbol Kulübü önceki turda İzmir'de Göztepe'yi uzatmada bir sıfır mağlup ederek bu tura ulaşmıştı. Kocaelispor da Keçiörengücü deplasmanında dört iki kazanmıştı. Bu kez her iki takımın da karşısına güçlü rakipler çıkacak. Son on altı turunun tamamlanmasıyla çeyrek finale yükselen takımlar belli olacak.",
+      "photo": [
+        "stad"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.tff.org/default.aspx?pageID=598"
+      ]
+    },
+    {
+      "name": "domestic-night-08",
+      "shot": "b",
+      "lowerThird": "SÜPER LİG | 17. HAFTA PROGRAMI",
+      "category": "SPOR • TÜRKİYE FUTBOLU",
+      "subtitle": "15–18 Ocak",
+      "rows": [
+        "15 Ocak 20.00 Gaziantep–Galatasaray",
+        "16 Ocak 16.00 Çorum–Konya",
+        "16 Ocak 19.00 Fenerbahçe–Amedspor",
+        "17 Ocak 19.00 Göztepe–Beşiktaş"
+      ],
+      "narration": "Süper Lig'de on yedinci hafta kupanın son on altı turundan hemen sonra oynanacak. On beş ocak cuma akşamı Gaziantep ile Galatasaray saat yirmide bir kez daha karşılaşacak. Ertesi gün saat on altıda Çorum ile Konyaspor, saat on dokuzda Fenerbahçe ile Amedspor oynayacak. Pazar günü saat on üç otuzda Rizespor, Gençlerbirliği'ni ağırlayacak. Saat on altıda Eyüpspor ile Samsunspor, Erzurumspor ile Trabzonspor maçları var. Saat on dokuzda Göztepe ile Beşiktaş karşı karşıya gelecek. On sekiz ocak pazartesi akşamı Alanyaspor ile Başakşehir ve Kocaelispor ile Kasımpaşa maçları saat yirmide başlayacak. Tüm program, federasyonun güncel fikstürüne göre aktarıldı.",
+      "photo": [
+        "stad"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.tff.org/Default.aspx?hafta=17&macId=283843&pageId=198"
+      ]
+    },
+    {
+      "name": "domestic-night-09",
+      "shot": "a",
+      "lowerThird": "FUTBOL KÜLTÜRÜ | RADYODA 100 YIL",
+      "category": "SPOR • TÜRKİYE FUTBOLU",
+      "subtitle": "TamSaha • Ocak 2027, sayı 266",
+      "rows": [
+        "22 Ocak 1927",
+        "Arsenal–Sheffield United",
+        "Radyoda ilk canlı futbol anlatımının 100. yılı"
+      ],
+      "narration": "Futbol yalnızca sonuçlardan ve transfer haberlerinden oluşmuyor. Türkiye Futbol Federasyonunun bugün yayımladığı TamSaha dergisinin ocak sayısı, spor yayıncılığı tarihindeki önemli bir yıl dönümüne yer veriyor. Yirmi iki ocak bin dokuz yüz yirmi yedide Arsenal ile Sheffield United, Londra'daki Highbury Stadında karşılaşmıştı. Bu müsabaka BBC'nin ilk canlı futbol anlatımı olarak yayıncılık tarihine geçti. Radyo sayesinde stada gidemeyen dinleyiciler, maçın gelişmelerini anlatıcının sesiyle takip edebildi. Bugün bir asır sonra futbolun görüntüyle, sesle ve dijital yayın platformlarıyla takip edildiği yeni bir dönem yaşıyoruz. TamSaha'nın yeni sayısında futbolun tercümanları, antrenör Osvaldo Zubeldia, Arjen Robben ve Gianluigi Buffon gibi farklı isimler de ele alınıyor.",
+      "photo": [],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.tff.org/default.aspx?ftxtID=52289&pageID=286"
+      ]
+    }
+  ],
+  "photos": {
+    "stad": {
+      "file": "photo17.jpg",
+      "label": "Şükrü Saracoğlu Stadyumu • 27.10.2024",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C5%9E%C3%BCkr%C3%BC_Sara%C3%A7o%C4%9Flu_Stadyumu_27102024.jpg",
+      "credit": "Kayra",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by/4.0",
+      "sha256": "0359882f257714ab5ed559e6913d2c1349ef0228053a922cb3d149110f7e641f",
+      "originalAssetSha256": "ffe2da771eae3dcf5485c48027afcb0a7f737c22ed46b1dbae4558978c382db1",
+      "visualKind": "archive"
+    },
+    "rich": {
+      "file": "richarlison.jpg",
+      "label": "Richarlison • 2022 Dünya Kupası",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Richarlison_Copa_do_Mundo_2022.jpg",
+      "credit": "Hossein Zohrevand",
+      "note": "Arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "f02ba41fbdf2e7f16a1d91aae57f86df3d711589a2843490a88ca9a136bb0139",
+      "originalAssetSha256": "37b9769dec4338d2b48041e0403a1d806764ddc57ef839afd673f63955bdd873",
+      "visualKind": "archive"
+    }
+  }
+}

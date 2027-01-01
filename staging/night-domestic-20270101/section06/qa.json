@@ -1,0 +1,20 @@
+{
+  "duration": 391.8,
+  "frames": 11752,
+  "bytes": 21670797,
+  "sha256": "91f375782717dfa350ab435e5bc46e5d22091f42072f3637031993629dabe1e1",
+  "lufs": -16.9,
+  "truePeakDBTP": -3.0,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "\u015e\u00fckr\u00fc Saraco\u011flu Stadyumu \u2022 27.10.2024",
+    "Richarlison \u2022 2022 D\u00fcnya Kupas\u0131",
+    "\u015e\u00fckr\u00fc Saraco\u011flu Stadyumu \u2022 27.10.2024",
+    "\u015e\u00fckr\u00fc Saraco\u011flu Stadyumu \u2022 27.10.2024"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}

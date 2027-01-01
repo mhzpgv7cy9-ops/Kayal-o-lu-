@@ -1,0 +1,41 @@
+{
+  "date": "2027-01-01",
+  "title": "Gece Bülteni • Türkiye futbol gündemi ve ocak takvimi",
+  "photos": {
+    "stad": {
+      "file": "photo17.jpg",
+      "label": "Şükrü Saracoğlu Stadyumu • 27.10.2024",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C5%9E%C3%BCkr%C3%BC_Sara%C3%A7o%C4%9Flu_Stadyumu_27102024.jpg",
+      "credit": "Kayra",
+      "note": "Konum veya sporcu arşiv fotoğrafı | https://creativecommons.org/licenses/by/4.0",
+      "sha256": "0359882f257714ab5ed559e6913d2c1349ef0228053a922cb3d149110f7e641f",
+      "originalAssetSha256": "ffe2da771eae3dcf5485c48027afcb0a7f737c22ed46b1dbae4558978c382db1",
+      "visualKind": "archive"
+    },
+    "rich": {
+      "file": "richarlison.jpg",
+      "label": "Richarlison • 2022 Dünya Kupası",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Richarlison_Copa_do_Mundo_2022.jpg",
+      "credit": "Hossein Zohrevand",
+      "note": "Arşiv fotoğrafı | https://creativecommons.org/licenses/by-sa/4.0",
+      "sha256": "f02ba41fbdf2e7f16a1d91aae57f86df3d711589a2843490a88ca9a136bb0139",
+      "originalAssetSha256": "37b9769dec4338d2b48041e0403a1d806764ddc57ef839afd673f63955bdd873",
+      "visualKind": "archive"
+    }
+  },
+  "facts": [
+    "https://www.haberturk.com/spor/kasimpasa-da-nicky-hayen-donemi-3939414",
+    "https://www.cumhuriyet.com.tr/spor/kasimpasa-nin-yeni-hocasi-istanbul-a-geliyor-2569815",
+    "https://www.tff.org/Default.aspx?hafta=17&macId=283843&pageId=198",
+    "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
+    "https://www.tff.org/default.aspx?ftxtID=52292&pageID=687",
+    "https://www.tff.org/default.aspx?ftxtID=52176&pageID=200",
+    "https://www.tff.org/default.aspx?ftxtID=52255&pageID=267",
+    "https://www.trabzonspor.org.tr/tr/haberler/kamuoyuna-duyuru-84-24-12-2026",
+    "https://www.tff.org/default.aspx?pageID=598",
+    "https://www.tff.org/default.aspx?ftxtID=52289&pageID=286"
+  ],
+  "rights": "Original narration and graphics; actual licensed archive photos with ARŞİV label, all assets byte verified, no music"
+}
