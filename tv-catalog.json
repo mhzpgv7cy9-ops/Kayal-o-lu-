@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T13:10:13Z",
+  "updatedAt": "2027-01-01T13:15:31Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -4875,6 +4875,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "1 Ocak 2027, özgün haberler, tarihli ve lisanslı fotoğraflar, SHA/tam decode/ses/görsel QA geçti.",
       "publishedAt": "2027-01-01T13:10:13Z"
+    },
+    {
+      "id": "c5c8ba9da7170c07b24a8448b20c73be0237892d14fd863de58e0092fd736e81",
+      "sha256": "c5c8ba9da7170c07b24a8448b20c73be0237892d14fd863de58e0092fd736e81",
+      "title": "19.00 | Münevver Şimşek'le Ana Haber • Ekonomi, ulaşım ve Dünya gözlemleri",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 225,
+      "bytes": 13922202,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/fdfe96a366a8ab8f9dff8608a50341a4ad950505/staging/main-more3-20270101/section11/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/fdfe96a366a8ab8f9dff8608a50341a4ad950505/staging/main-more3-20270101/section11/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak 2027, özgün metin ve NASA gerçek görseller, bağımsız SHA/tam decode/ses/görsel QA geçti.",
+      "publishedAt": "2027-01-01T13:15:31Z"
     }
   ],
   "retiredIds": [
