@@ -1,0 +1,90 @@
+{
+  "date": "2027-01-01",
+  "title": "Büyük Kanyon: Patikalarda Keşif",
+  "sourceLibrary": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd_index.htm",
+  "audioLibrary": "https://www.nps.gov/yell/learn/photosmultimedia/soundlibrary.htm",
+  "narrationSources": [
+    "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd_index.htm",
+    "https://www.nps.gov/grca/learn/nature/index.htm",
+    "https://www.nps.gov/grca/learn/nature/grca-geology.htm",
+    "https://www.nps.gov/grca/learn/management/statistics.htm",
+    "https://www.nps.gov/grca/learn/nature/bighorn-sheep.htm",
+    "https://www.nps.gov/grca/learn/nature/california-condors.htm"
+  ],
+  "clips": [
+    {
+      "name": "grca-086",
+      "source": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd17.htm",
+      "direct": "https://www.nps.gov/nps-audiovideo/audiovideo/0771438d-5fc2-4839-8ddc-723a3ba77137720p.mp4",
+      "sourceSHA256": "d9e344baa6d1351522826c35078a8316439e06386b5ec6cd87a6e21544a0eae7",
+      "actualDuration": 101.559792,
+      "renderFrames": 3047,
+      "license": "Public domain, Grand Canyon NPS official B-Roll archive",
+      "credit": "National Park Service, Grand Canyon National Park",
+      "narrationSeconds": 31.8,
+      "tempo": 1,
+      "naturalSourceAudio": false
+    },
+    {
+      "name": "grca-087",
+      "source": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd17.htm",
+      "direct": "https://www.nps.gov/nps-audiovideo/audiovideo/5d878af8-d70f-4fd3-aaff-e49d746a9874720p.mp4",
+      "sourceSHA256": "d721c5ed08c53bb3a1e3e28cf29c07cf85491a964befa3fb03bf888366a8d3fd",
+      "actualDuration": 96.513083,
+      "renderFrames": 2895,
+      "license": "Public domain, Grand Canyon NPS official B-Roll archive",
+      "credit": "National Park Service, Grand Canyon National Park",
+      "narrationSeconds": 32.4,
+      "tempo": 1,
+      "naturalSourceAudio": false
+    },
+    {
+      "name": "grca-088",
+      "source": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd17.htm",
+      "direct": "https://www.nps.gov/nps-audiovideo/audiovideo/46da34b5-045f-42ce-b9b7-4363287020d5720p.mp4",
+      "sourceSHA256": "697ac97f0d8fc7bb26d11ce71fb52d5065ce362d185bda2218c08dd1b447d0d4",
+      "actualDuration": 93.968875,
+      "renderFrames": 2819,
+      "license": "Public domain, Grand Canyon NPS official B-Roll archive",
+      "credit": "National Park Service, Grand Canyon National Park",
+      "narrationSeconds": 34.27,
+      "tempo": 1,
+      "naturalSourceAudio": false
+    },
+    {
+      "name": "grca-089",
+      "source": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd17.htm",
+      "direct": "https://www.nps.gov/nps-audiovideo/audiovideo/7e4d7685-1289-4172-af7b-117df37c0118720p.mp4",
+      "sourceSHA256": "931bd47d5891959523e2392e1b081ff4c04ea5c7892e196c815099dc85ac8805",
+      "actualDuration": 60.541667,
+      "renderFrames": 1816,
+      "license": "Public domain, Grand Canyon NPS official B-Roll archive",
+      "credit": "National Park Service, Grand Canyon National Park",
+      "narrationSeconds": 25.15,
+      "tempo": 1,
+      "naturalSourceAudio": false
+    },
+    {
+      "name": "grca-065",
+      "source": "https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd13.htm",
+      "direct": "https://www.nps.gov/nps-audiovideo/audiovideo/e6991c11-31d1-44db-a316-58a2c0365f95720p.mp4",
+      "sourceSHA256": "97aa28b3c8f3c4500f7d802b2c5234bc3b4c24672a1cc2dfd6b9b1865bb29684",
+      "actualDuration": 38.163125,
+      "renderFrames": 1145,
+      "license": "Public domain, Grand Canyon NPS official B-Roll archive",
+      "credit": "National Park Service, Grand Canyon National Park",
+      "narrationSeconds": 20.94,
+      "tempo": 1,
+      "naturalSourceAudio": false
+    }
+  ],
+  "ambient": {
+    "url": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-040201LowerGeyserBasinWindInTreesBinaural01011.mp3",
+    "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-soundscapes.htm",
+    "label": "NPS Yellowstone field-recorded wind; separate sound design",
+    "license": "Public domain, NPS sound library",
+    "credit": "National Park Service • Yellowstone ayrı rüzgâr kaydı, Büyük Kanyon görüntüsüyle senkron ses değildir.",
+    "sha256": "99c01be96dea5aa960175cad7ce7ac7f0d232a6d8a6fe9c03f88e3f73fb95146"
+  },
+  "rights": "NPS public domain footage and separate natural public domain audio. No protected music; original Turkish narration. No overlaid captions."
+}
