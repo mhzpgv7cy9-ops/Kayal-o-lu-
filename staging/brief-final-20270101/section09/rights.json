@@ -1,0 +1,67 @@
+{
+  "date": "2027-01-01",
+  "programme": "Ara Haber",
+  "section": "09",
+  "sourceAsOf": "14.45 TSİ",
+  "sources": [
+    {
+      "title": "2027 GÖKYÜZÜ | ŞUBAT TUTULMASI",
+      "urls": [
+        "https://www.nasa.gov/blogs/watch-the-skies/2026/12/31/most-notable-2027-astronomical-events-your-yearlong-guide-to-the-night-sky/",
+        "https://eclipse.gsfc.nasa.gov/OH/OH2027.html"
+      ]
+    },
+    {
+      "title": "2027 GÖKYÜZÜ | AĞUSTOS TAM TUTULMASI",
+      "urls": [
+        "https://www.nasa.gov/blogs/watch-the-skies/2026/12/31/most-notable-2027-astronomical-events-your-yearlong-guide-to-the-night-sky/",
+        "https://eclipse.gsfc.nasa.gov/OH/OH2027.html",
+        "https://eclipse.gsfc.nasa.gov/solar.html"
+      ]
+    },
+    {
+      "title": "2027 GÖKYÜZÜ | AY TUTULMALARI",
+      "urls": [
+        "https://www.nasa.gov/blogs/watch-the-skies/2026/12/31/most-notable-2027-astronomical-events-your-yearlong-guide-to-the-night-sky/",
+        "https://eclipse.gsfc.nasa.gov/OH/OH2027.html"
+      ]
+    },
+    {
+      "title": "KALİFORNİYA | ROSE PARADE ERTELENDİ",
+      "urls": [
+        "https://tournamentofroses.com/event/rose-parade/",
+        "https://tournamentofroses.com/about/parade-day-guide/"
+      ]
+    },
+    {
+      "title": "PASADENA | ETKİNLİK TAKVİMİ",
+      "urls": [
+        "https://tournamentofroses.com/event/rose-parade/",
+        "https://tournamentofroses.com/about/parade-day-guide/"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "rose.jpg",
+      "label": "Pasadena Rose Parade • 1 Ocak 2019",
+      "credit": "U.S. Space Force image by Van Ha",
+      "license": "Public domain",
+      "note": "https://creativecommons.org/publicdomain/mark/1.0/ • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:Rose_Parade_and_Rose_Bowl_(5014072).jpeg",
+      "sha256": "cf4f6a1ae544d13ffb21f386d4f6b20bade3f5dda89ca87e1a0d3e76b8eee1c6",
+      "originalAssetSha256": "a68f40f7bf8d45cf9e0f6c3f81c1c6bb4fb09111e7c03757b6a7c263d858f903"
+    },
+    {
+      "file": "solar.jpg",
+      "label": "NASA • 21 Ağustos 2017 tam Güneş tutulması",
+      "credit": "NASA/Carla Thomas",
+      "license": "Public domain",
+      "note": "https://creativecommons.org/publicdomain/mark/1.0/ • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:2017_Total_Solar_Eclipse_(AFRC2017-0233-005).jpg",
+      "sha256": "b30a90c9be8a8e364515dd28b7d9436e752180ba38902039941501d5b9264aed",
+      "originalAssetSha256": "4613b31b4bd329da259033af8dd98bd64c67d6da54b82caa6b52b609fafc4918"
+    }
+  ],
+  "rights": "Özgün anlatım ve yapay zekâ sunucu; tarihli lisanslı arşiv görselleri, müzik yok."
+}

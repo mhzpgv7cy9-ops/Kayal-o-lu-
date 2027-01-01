@@ -1,0 +1,21 @@
+{
+  "duration": 198.8,
+  "frames": 5964,
+  "bytes": 12628921,
+  "sha256": "367da4462564f676d0db74704da3b369d32b65a0d9902215ce872d59425c5c2f",
+  "lufs": -17.0,
+  "truePeakDBTP": -7.0,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "NASA \u2022 21 A\u011fustos 2017 tam G\u00fcne\u015f tutulmas\u0131",
+    "NASA \u2022 21 A\u011fustos 2017 tam G\u00fcne\u015f tutulmas\u0131",
+    "NASA \u2022 21 A\u011fustos 2017 tam G\u00fcne\u015f tutulmas\u0131",
+    "Pasadena Rose Parade \u2022 1 Ocak 2019",
+    "Pasadena Rose Parade \u2022 1 Ocak 2019"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}

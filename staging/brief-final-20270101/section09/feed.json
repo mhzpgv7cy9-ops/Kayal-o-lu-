@@ -1,0 +1,127 @@
+{
+  "headlines": [
+    {
+      "name": "09-01",
+      "shot": "c",
+      "lowerThird": "2027 GÖKYÜZÜ | ŞUBAT TUTULMASI",
+      "category": "BİLİM",
+      "subtitle": "NASA’nın 31 Aralık tarihli yeni yıl rehberi",
+      "rows": [
+        "6 Şubat: halkalı Güneş tutulması",
+        "2 Ağustos: tam Güneş tutulması"
+      ],
+      "photo": [
+        "solar"
+      ],
+      "narration": "Yeni yıl, gökyüzünü takip edenler için de önemli bir takvimle başladı. Amerikan Havacılık ve Uzay Dairesinin otuz bir Aralık tarihinde yayımladığı iki bin yirmi yedi gökyüzü rehberinde, yıl içerisinde gerçekleşecek tutulmalara dikkat çekiliyor. Altı Şubat tarihinde halkalı Güneş tutulması meydana gelecek. Halkalı tutulmada Ay, Güneş’in tamamını kapatacak kadar büyük görünmediği için çevresinde parlak bir halka kalıyor. Bu olay yalnızca belirli bir güzergâhta halkalı olarak izlenebiliyor; başka bölgelerde kısmi tutulma görülebiliyor. Bir tutulma sırasında göz sağlığına dikkat edilmeli. Güneş’e çıplak gözle bakılmamalı, uygun standartta tutulma gözlüğü ya da güvenli dolaylı gözlem yöntemi kullanılmalı.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.nasa.gov/blogs/watch-the-skies/2026/12/31/most-notable-2027-astronomical-events-your-yearlong-guide-to-the-night-sky/",
+        "https://eclipse.gsfc.nasa.gov/OH/OH2027.html"
+      ]
+    },
+    {
+      "name": "09-02",
+      "shot": "a",
+      "lowerThird": "2027 GÖKYÜZÜ | AĞUSTOS TAM TUTULMASI",
+      "category": "BİLİM",
+      "subtitle": "2 Ağustos 2027",
+      "rows": [
+        "Tam tutulma: belirli bir güzergâhta",
+        "En uzun tam evre: 6 dakika 23 saniye"
+      ],
+      "photo": [
+        "solar"
+      ],
+      "narration": "Yılın en çok beklenen astronomi olaylarından biri ise iki Ağustos tarihinde gerçekleşecek tam Güneş tutulması. NASA hesaplamalarına göre tutulmanın tam evresi, güzergâh üzerindeki en elverişli noktada yaklaşık altı dakika yirmi üç saniyeye kadar sürebilecek. Tam tutulma ile parçalı tutulma arasında önemli bir fark bulunuyor. Tam tutulmanın görüldüğü dar bölgenin dışında Güneş’in yalnızca bir kısmı örtülüyor. O nedenle gözlem planı yapacak kişilerin etkinliğin kendi şehirlerinden hangi biçimde ve hangi saatlerde görüneceğini önceden astronomi takvimlerinden kontrol etmeleri gerekiyor. Fotoğraf ve teleskopla gözlem yaparken de çıplak göz için kullanılan önlemlerle yetinilmemeli, cihazlara uygun koruyucu filtreler tercih edilmeli.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.nasa.gov/blogs/watch-the-skies/2026/12/31/most-notable-2027-astronomical-events-your-yearlong-guide-to-the-night-sky/",
+        "https://eclipse.gsfc.nasa.gov/OH/OH2027.html",
+        "https://eclipse.gsfc.nasa.gov/solar.html"
+      ]
+    },
+    {
+      "name": "09-03",
+      "shot": "b",
+      "lowerThird": "2027 GÖKYÜZÜ | AY TUTULMALARI",
+      "category": "BİLİM",
+      "subtitle": "Yılın tutulma takvimi",
+      "rows": [
+        "2027: 2 Güneş tutulması",
+        "2027: 3 Ay tutulması"
+      ],
+      "photo": [
+        "solar"
+      ],
+      "narration": "NASA’nın yıllık tutulma tablosuna göre iki bin yirmi yedi yılında toplam iki Güneş ve üç Ay tutulması yer alıyor. Ay tutulmaları, Dünya’nın gölgesine giren Ay’ın izlenmesiyle oluşuyor. Bu olayın gözlenebilir olması için Ay’ın bulunduğunuz yerde ufkun üzerinde olması gerekiyor. Güneş tutulmalarından farklı olarak Ay tutulmasını izlemek için özel Güneş filtreleri gerekmiyor. Astronomi meraklıları için yalnızca tutulmalar değil, yıl içinde gezegenlerin gökyüzündeki görünümü ve mevsimsel değişiklikler de takip edilecek konular arasında. Yeni yılın bilim gündemine gökyüzü takvimini de ekliyoruz.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.nasa.gov/blogs/watch-the-skies/2026/12/31/most-notable-2027-astronomical-events-your-yearlong-guide-to-the-night-sky/",
+        "https://eclipse.gsfc.nasa.gov/OH/OH2027.html"
+      ]
+    },
+    {
+      "name": "09-04",
+      "shot": "c",
+      "lowerThird": "KALİFORNİYA | ROSE PARADE ERTELENDİ",
+      "category": "KÜLTÜR",
+      "subtitle": "Pasadena, ABD",
+      "rows": [
+        "Yeni tarih: 2 Ocak",
+        "08:00 yerel / 19:00 Türkiye"
+      ],
+      "photo": [
+        "rose"
+      ],
+      "narration": "Amerika Birleşik Devletleri’nin Kaliforniya eyaletinde geleneksel Rose Parade geçit töreni bu yıl hava koşulları nedeniyle ertelendi. Pasadena kentinde düzenlenen programın yeni tarihi iki Ocak Cumartesi. Organizasyonun duyurusuna göre geçit töreni yerel saatle sabah sekizde başlayacak. Bu saat Türkiye’de akşam yediye karşılık geliyor. Geçit töreni, çiçeklerle süslenen araçlar ve katılımcı ekiplerin kent sokaklarında ilerlediği bir gelenek. Binlerce izleyicinin katıldığı etkinlikte hava koşulları nedeniyle yapılan takvim değişikliği, yılbaşı programını planlayan ziyaretçiler için de önemli.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://tournamentofroses.com/event/rose-parade/",
+        "https://tournamentofroses.com/about/parade-day-guide/"
+      ]
+    },
+    {
+      "name": "09-05",
+      "shot": "a",
+      "lowerThird": "PASADENA | ETKİNLİK TAKVİMİ",
+      "category": "KÜLTÜR",
+      "subtitle": "Organizasyonun güncel duyurusu",
+      "rows": [
+        "5 kilometre koşusu iptal",
+        "Floatfest: 2–3 Ocak"
+      ],
+      "photo": [
+        "rose"
+      ],
+      "narration": "Pasadena’daki programın diğer etkinliklerinde de değişiklik var. Organizasyonun güncel rehberinde beş kilometrelik koşunun hava koşulları nedeniyle iptal edildiği belirtiliyor. Geçit araçlarının sergilendiği Floatfest ise iki ve üç Ocak tarihlerinde ziyaretçilere açık olacak. İki Ocak günü sergi yerel saatle öğleden sonra birde, üç Ocak günü sabah dokuzda başlayacak. Programı izlemek isteyen ziyaretçiler için etkinliklerin yeni tarihleri önem taşıyor. Böylece yeni yılın ilk hafta sonu kültür takviminde Pasadena’daki geçit, bir günlük ertelemenin ardından yerini almış olacak.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://tournamentofroses.com/event/rose-parade/",
+        "https://tournamentofroses.com/about/parade-day-guide/"
+      ]
+    }
+  ],
+  "photos": {
+    "rose": {
+      "file": "rose.jpg",
+      "label": "Pasadena Rose Parade • 1 Ocak 2019",
+      "credit": "U.S. Space Force image by Van Ha",
+      "license": "Public domain",
+      "note": "https://creativecommons.org/publicdomain/mark/1.0/ • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:Rose_Parade_and_Rose_Bowl_(5014072).jpeg",
+      "sha256": "cf4f6a1ae544d13ffb21f386d4f6b20bade3f5dda89ca87e1a0d3e76b8eee1c6",
+      "originalAssetSha256": "a68f40f7bf8d45cf9e0f6c3f81c1c6bb4fb09111e7c03757b6a7c263d858f903"
+    },
+    "solar": {
+      "file": "solar.jpg",
+      "label": "NASA • 21 Ağustos 2017 tam Güneş tutulması",
+      "credit": "NASA/Carla Thomas",
+      "license": "Public domain",
+      "note": "https://creativecommons.org/publicdomain/mark/1.0/ • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:2017_Total_Solar_Eclipse_(AFRC2017-0233-005).jpg",
+      "sha256": "b30a90c9be8a8e364515dd28b7d9436e752180ba38902039941501d5b9264aed",
+      "originalAssetSha256": "4613b31b4bd329da259033af8dd98bd64c67d6da54b82caa6b52b609fafc4918"
+    }
+  }
+}
