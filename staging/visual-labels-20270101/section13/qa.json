@@ -1,0 +1,72 @@
+{
+  "duration": 244.1,
+  "frames": 7323,
+  "bytes": 16647902,
+  "sha256": "eab256516c8174a6ea2d0233497ecfafdfb95cc98c407769f89dbcd581f6c65c",
+  "lufs": -17.0,
+  "truePeakDBTP": -7.1,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Sapanca Gölü • 2020",
+    "Sapanca Gölü, havadan • 2012",
+    "Sapanca Gölü, havadan • 2012",
+    "Sapanca Gölü • 2020",
+    "Kandilli, tarihî sismograf • 2018",
+    "Kandilli, tarihî sismograf • 2018",
+    "Türkiye otoyolu • arşiv",
+    "1915 Çanakkale Köprüsü • 25.10.2024"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ],
+  "visualLabels": {
+    "ARŞİV": [
+      [
+        466,
+        811,
+        "Sapanca Gölü • 2020"
+      ],
+      [
+        812,
+        1157,
+        "Sapanca Gölü, havadan • 2012"
+      ],
+      [
+        1668,
+        1968,
+        "Sapanca Gölü, havadan • 2012"
+      ],
+      [
+        1969,
+        2269,
+        "Sapanca Gölü • 2020"
+      ],
+      [
+        3066,
+        3652,
+        "Kandilli, tarihî sismograf • 2018"
+      ],
+      [
+        4359,
+        4855,
+        "Kandilli, tarihî sismograf • 2018"
+      ],
+      [
+        6767,
+        7232,
+        "1915 Çanakkale Köprüsü • 25.10.2024"
+      ]
+    ],
+    "TEMSİLİ GÖRSEL": [
+      [
+        5578,
+        6090,
+        "Türkiye otoyolu • arşiv"
+      ]
+    ]
+  },
+  "originalSHA": "f45b0cbc781de952f82d7b9c26b52045db7bc97114034f88d277a8196c661c37",
+  "audioPreserved": true
+}
