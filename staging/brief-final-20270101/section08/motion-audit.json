@@ -1,0 +1,218 @@
+[
+  {
+    "file": "00-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 27,
+      "blinks": [
+        [
+          1.6,
+          0.17
+        ]
+      ],
+      "audioRms": 0.04854453355073929
+    }
+  },
+  {
+    "file": "00-10.mp4",
+    "frames": 412,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "00-11.mp4",
+    "frames": 413,
+    "audit": {
+      "visual": "photo",
+      "photo": "Catherine Pollard \u2022 Viyana, 2025"
+    }
+  },
+  {
+    "file": "00-12.mp4",
+    "frames": 413,
+    "audit": {
+      "visual": "photo",
+      "photo": "Birle\u015fmi\u015f Milletler Genel Merkezi \u2022 Eyl\u00fcl 2022"
+    }
+  },
+  {
+    "file": "00-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 14,
+      "blinks": [
+        [
+          1.6,
+          0.17
+        ]
+      ],
+      "audioRms": 0.04640766233205795
+    }
+  },
+  {
+    "file": "01-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "a",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 30,
+      "blinks": [
+        [
+          1.77,
+          0.195
+        ]
+      ],
+      "audioRms": 0.05064632371068001
+    }
+  },
+  {
+    "file": "01-10.mp4",
+    "frames": 380,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "01-11.mp4",
+    "frames": 380,
+    "audit": {
+      "visual": "photo",
+      "photo": "Birle\u015fmi\u015f Milletler Genel Merkezi \u2022 Eyl\u00fcl 2022"
+    }
+  },
+  {
+    "file": "01-12.mp4",
+    "frames": 380,
+    "audit": {
+      "visual": "photo",
+      "photo": "Catherine Pollard \u2022 Viyana, 2025"
+    }
+  },
+  {
+    "file": "01-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "a",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 21,
+      "blinks": [
+        [
+          1.77,
+          0.195
+        ]
+      ],
+      "audioRms": 0.044794823974370956
+    }
+  },
+  {
+    "file": "02-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "b",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 27,
+      "blinks": [
+        [
+          1.9400000000000002,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.049533624202013016
+    }
+  },
+  {
+    "file": "02-10.mp4",
+    "frames": 636,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "02-11.mp4",
+    "frames": 636,
+    "audit": {
+      "visual": "photo",
+      "photo": "Birle\u015fmi\u015f Milletler Genel Merkezi \u2022 Eyl\u00fcl 2022"
+    }
+  },
+  {
+    "file": "02-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "b",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 19,
+      "blinks": [
+        [
+          1.9400000000000002,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.0429791621863842
+    }
+  },
+  {
+    "file": "03-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 31,
+      "blinks": [
+        [
+          2.1100000000000003,
+          0.17
+        ]
+      ],
+      "audioRms": 0.0485466867685318
+    }
+  },
+  {
+    "file": "03-10.mp4",
+    "frames": 497,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "03-11.mp4",
+    "frames": 498,
+    "audit": {
+      "visual": "photo",
+      "photo": "Galata K\u00f6pr\u00fcs\u00fc, \u0130stanbul \u2022 A\u011fustos 2012"
+    }
+  },
+  {
+    "file": "03-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 19,
+      "blinks": [
+        [
+          2.1100000000000003,
+          0.17
+        ]
+      ],
+      "audioRms": 0.04140642657876015
+    }
+  }
+]

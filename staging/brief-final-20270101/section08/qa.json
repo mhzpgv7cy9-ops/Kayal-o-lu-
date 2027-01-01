@@ -1,0 +1,22 @@
+{
+  "duration": 182.9,
+  "frames": 5485,
+  "bytes": 12508071,
+  "sha256": "d31ac39d3fb55f12681e82938b143ad70688db254b4e807e6b120bc7e80f94cb",
+  "lufs": -17.1,
+  "truePeakDBTP": -4.6,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Catherine Pollard \u2022 Viyana, 2025",
+    "Birle\u015fmi\u015f Milletler Genel Merkezi \u2022 Eyl\u00fcl 2022",
+    "Birle\u015fmi\u015f Milletler Genel Merkezi \u2022 Eyl\u00fcl 2022",
+    "Catherine Pollard \u2022 Viyana, 2025",
+    "Birle\u015fmi\u015f Milletler Genel Merkezi \u2022 Eyl\u00fcl 2022",
+    "Galata K\u00f6pr\u00fcs\u00fc, \u0130stanbul \u2022 A\u011fustos 2012"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}
