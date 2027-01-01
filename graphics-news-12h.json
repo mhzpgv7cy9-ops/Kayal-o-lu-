@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T21:10:31Z",
+  "checkedAt": "2027-01-01T22:04:39Z",
   "headlines": [
     {
       "source": "İHA • 1 Ocak 15.18 TSİ",
@@ -19,14 +19,6 @@
       "body": "Halkbank Kadınlar Basketbol Süper Ligi 14. hafta: 2 Ocak Cumartesi 17.00, Beşiktaş BOA–Turgutlu Belediyespor."
     },
     {
-      "source": "TVF resmî puan tablosu • 1 Ocak kontrolü",
-      "url": "https://fikstur.tvf.org.tr/PTW/MjAyNi0yMDI3/Sw%3D%3D/U1VMVEFOTEFS/Vm9kYWZvbmUgU3VsdGFubGFyIExpZ2k%3D",
-      "publishedAt": "2027-01-01T09:15:11Z",
-      "category": "MANİSA • VOLEYBOL",
-      "title": "Manisa 2 Ocak’ta Kuzeyboru deplasmanında",
-      "body": "Sultanlar Ligi tablosunda Manisa BBSK 12 maçta 5 puan, Kuzeyboru 14 maçta 14 puan. 2 Ocak’ta Aksaray’da 13.00."
-    },
-    {
       "source": "45 Haber • 1 Ocak 16.13 TSİ",
       "url": "https://www.45haber.com/manisada-ocak-ayi-sanatla-dolu-gececek-iste-etkinlik-takvimi",
       "publishedAt": "2027-01-01T13:13:00Z",
@@ -36,11 +28,19 @@
     },
     {
       "category": "İNGİLTERE • FUTBOL",
-      "title": "Leeds United 3–0 Everton | İLK YARI SONU",
-      "body": "Elland Road’da ilk yarıda Noah Okafor, Sean Longstaff ve Dominic Calvert-Lewin gol attı.",
-      "source": "The Guardian • ilk yarı kontrolü",
+      "title": "Leeds United 3–1 Everton | 90+2. DAKİKA",
+      "body": "1 Ocak karşılaşmasında Okafor, Longstaff ve Calvert-Lewin gol attı; Everton’ın golü Alcaraz’dan geldi. Son teyit: 2 Ocak 00.57 TSİ.",
+      "source": "The Guardian • 2 Ocak 00.57 TSİ",
       "url": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
-      "publishedAt": "2027-01-01T21:10:31Z"
+      "publishedAt": "2027-01-01T21:57:35Z"
+    },
+    {
+      "category": "DÜNYA • DART",
+      "title": "Luke Littler 3–2 Rob Cross | 6. SET",
+      "body": "Dünya Şampiyonası çeyrek finalinde son teyit edilen skor 2 Ocak 00.56 TSİ itibarıyla Littler lehine 3–2.",
+      "source": "The Guardian • 2 Ocak 00.56 TSİ",
+      "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+      "publishedAt": "2027-01-01T21:56:00Z"
     },
     {
       "category": "DÜNYA • DART SONUÇ",
@@ -84,11 +84,11 @@
     },
     {
       "category": "TÜRKİYE • FUTBOL",
-      "title": "Richarlison Trabzon'a geldi",
-      "body": "Brezilyalı forvet Trabzon Havalimanı'nda bordo-mavili taraftarlar tarafından karşılandı. Yeni transfer 22 numaralı formayla taraftarları selamladı.",
-      "source": "AA • 1 Ocak 16.24 TSİ",
-      "publishedAt": "2027-01-01T13:24:00Z",
-      "url": "https://u.aa.com.tr/tr/spor/trabzonsporun-yeni-transferi-richarlison-trabzonda/4178065"
+      "title": "Richarlison Trabzonspor ile ilk antrenmanına çıktı",
+      "body": "Yeni transfer, 5 Ocak’ta Fenerbahçe ile oynanacak Süper Kupa yarı finali öncesindeki hazırlıklara katıldı.",
+      "source": "Haber61 • 1 Ocak 21.02 TSİ",
+      "publishedAt": "2027-01-01T18:02:00Z",
+      "url": "https://www.haber61.net/trabzonspor/trabzonspor-da-richarlison-ruzg-ri-ilk-antrenmaninda-golunu-atti/654603"
     },
     {
       "category": "DÜNYA • BASKETBOL",
