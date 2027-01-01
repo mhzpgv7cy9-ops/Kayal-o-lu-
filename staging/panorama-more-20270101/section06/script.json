@@ -1,0 +1,112 @@
+{
+  "headlines": [
+    {
+      "name": "00-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "En Bi Ey gece özeti",
+      "display": "31 Aralık ABD • 1 Ocak TSİ",
+      "photo": null,
+      "narration": "Basketbol masasında yeni yılın ilk saatlerini Amerika'daki dokuz karşılaşmanın sonuçlarıyla açıyoruz. Son maçlar Türkiye saatiyle bu sabaha kadar sürdü. San Antonio'nun Charlotte deplasmanındaki galibiyetiyle başlayıp Doğu ve Batı konferanslarında tamamlanan diğer maçlara geçeceğiz. Bu programda yalnızca bitmiş maçların sonuçlarını ve resmi maç verilerinde yer alan bireysel rakamları kullanıyoruz. Bir oyuncunun skoru ile maçın genel hikâyesini birbirinden ayırmaya çalışacağız. Kerem, bu gece birden fazla oyuncu kırk sayıya yaklaştı ya da kırk sayıyı geçti. Fakat özellikle takım arkadaşlarını oyuna dahil eden isimlerin istatistikleri dikkat çekiyor."
+    },
+    {
+      "name": "01-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "San Antonio deplasmanda kazandı",
+      "display": "Charlotte 93–115 San Antonio • Wembanyama 31 sayı, 13 ribaund",
+      "photo": 30,
+      "narration": "San Antonio Spurs, Charlotte Hornets'i deplasmanda yüz on beşe doksan üç mağlup etti. Fransız Victor Vembanyama otuz bir sayı ve on üç ribaundla takımının her iki kategoride de lideriydi. Stefon Kesıl ise on dört asist yaptı. Bir uzun oyuncunun sayı ve ribaund liderliğine, takım arkadaşının çift haneli asistinin eklenmesi farklı rollerin uyumunu gösteriyor. Spor yorumunda bazen sadece en çok sayıyı atan oyuncuyu konuşuyoruz. Oysa pasla şut pozisyonu yaratan oyuncular ve ribaundla ikinci hücum için fırsat üretenler takımın toplam üretiminde büyük pay sahibi olabiliyor. Charlotte tarafında Grayson Allen on sekiz sayıyla takımın en skoreri oldu."
+    },
+    {
+      "name": "02-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Atlanta ve Milwaukee",
+      "display": "Atlanta 128–111 Milwaukee • Alexander-Walker 32 sayı, 9 asist",
+      "photo": null,
+      "narration": "Atlanta sahasında Milwaukee Bucks'ı yüz yirmi sekiz, yüz on bir yendi. Nikeyl Aleksandır Volker otuz iki sayı ve dokuz asistle Atlanta'nın ön plana çıkan ismi. Dyson Daniels on bir ribaund aldı. Milwaukee tarafında Kel El Veır yirmi dokuz sayı, on üç ribaund üretti. Bu karşılaşmaya ilişkin bireysel rakamlar, rakip takımdaki yüksek performansın her zaman maçın sonucunu belirlemediğini yeniden gösteriyor. Basketbolun takım oyunu, iyi bir bireysel istatistiğin başka oyuncularla nasıl tamamlandığına bağlı. Bir oyuncu hem sayı hem ribaund üretebilir; buna rağmen takımın savunma veya hücum verimi toplamda rakibin gerisinde kalabilir."
+    },
+    {
+      "name": "03-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Cleveland galip",
+      "display": "Cleveland 135–123 LA Clippers • Mitchell 42 sayı, 9 asist",
+      "photo": 31,
+      "narration": "Cleveland Cavaliers, Los Angeles Clippers'ı yüz otuz beş, yüz yirmi üç mağlup etti. Donovan Miçıl kırk iki sayı ve dokuz asistle takımına önemli katkı verdi. Evan Mobli on ribaund aldı. Clippers tarafında Deryıs Garland yirmi üç sayıya ulaştı. Miçıl'ın bu maçta sayı üretiminin yanında takım arkadaşlarına dokuz asist yapması önemli bir ayrıntı. Skorer bir oyuncu sürekli kendi şutunu arıyor gibi görünebilir ama savunma o oyuncuya yardım getirdiğinde boşta kalan takım arkadaşına pas vermek de doğru hücum kararı olabilir. Bir sonraki maçta oyuncuların aynı istatistikleri tekrarlaması beklentisinden ziyade bu kararların sürdürülebilir olup olmadığını izlemek daha anlamlı."
+    },
+    {
+      "name": "04-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Orlando'nun deplasman galibiyeti",
+      "display": "Indiana 110–135 Orlando • Suggs 13 asist",
+      "photo": null,
+      "narration": "Orlando Magic, Indiana Pacers deplasmanında yüz otuz beş, yüz on kazandı. Dezmond Beyn yirmi iki sayı, Jeylın Sagz on üç asist yaptı. Nikola Vuçeviç dokuz ribaundla Orlando'nun bu kategoride öne çıkan ismi oldu. Indiana'da Aaron Nesmith yirmi sayı üretti. Bu maçın yirmi beş sayılık farkla bitmesi yüksek skorlu bir galibiyet. Ancak bizim değerlendirebileceğimiz en kesin şey sonuç ve doğrulanmış bireysel veriler. Pozisyon görüntülerine sahip olmadan hangi hücum setinin hangi anda kullanıldığını uydurmuyoruz. Basketbol meraklıları için asist, takımın top dolaşımını yorumlamada yararlı bir gösterge olsa da tek başına bütün oyun yapısını açıklamaz."
+    },
+    {
+      "name": "05-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Denver Minnesota'da kazandı",
+      "display": "Minnesota 114–123 Denver • Murray 32 sayı, 8 asist",
+      "photo": null,
+      "narration": "Denver Nuggets, Minnesota Timberwolves deplasmanında yüz yirmi üç, yüz on dört kazandı. Camal Marey otuz iki sayı ve sekiz asist, Nikola Yokiç on ribaund üretti. Minnesota tarafında Lamelo Bol yirmi üç sayı, Rudi Gobert on altı ribaundla öne çıktı. Ribaunt kategorisinde Gobert'in yüksek rakamı, sonucun Minnesota lehine olmasını sağlamadı. Bize basketbolda toplam hücum verimi ve savunma disiplininin neden birden fazla ölçütle değerlendirilmesi gerektiğini hatırlatıyor. Bir takımın kaç top kazandığı, o topları nasıl hücuma dönüştürdüğü ve şutlarını hangi alanlardan kullandığı da sonuca etkili olabilir."
+    },
+    {
+      "name": "06-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Brooklyn Sacramento deplasmanında",
+      "display": "Sacramento 105–129 Brooklyn • Murphy III 23 sayı",
+      "photo": null,
+      "narration": "Brooklyn Nets, Sacramento Kings'i deplasmanda yüz yirmi dokuz, yüz beş mağlup etti. Trey Mörfi üçüncü yirmi üç sayıyla Brooklyn'in en skoreri. Sacramento tarafında Zak Lavin yirmi dokuz sayı attı. Bir takımın rakibinin en skorer oyuncusundan daha az sayı atan bir isimle maçı yirmi dört sayı farkla kazanabilmesi, diğer oyuncuların katkısının önemini anlatıyor. Maçın çeyrek çeyrek anlatımında kesinleşmiş rakamları kullanmak gerekiyor. Bugün bu bölümde nihai skor ve maç liderlerini aktarıyoruz. Basketbol analizinin görevi her sayıyı dramatikleştirmek değil, sonuçları izleyiciye anlaşılır bir çerçeveyle sunmak."
+    },
+    {
+      "name": "07-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Lakers'ın deplasman galibiyeti",
+      "display": "New Orleans 111–116 Lakers • Dončić 36 sayı, 11 asist, 8 ribaund",
+      "photo": 31,
+      "narration": "Los Angeles Lakers, New Orleans Pelicans deplasmanında yüz on altı, yüz on bir kazandı. Luka Donçiç otuz altı sayı, on bir asist ve sekiz ribaundla Lakers'ın en öne çıkan ismi oldu. New Orleans'ta Ceremaya Fırs yirmi yedi sayı, Derik Kuin on ribaund aldı. Yalnızca beş sayılık farkla kapanan bu karşılaşmada iki ülke ve iki spor kültürünün yıldızlarının aynı ligde buluşmasını görmek de güzel. Sloven basketbolcu Donçiç'in istatistiği hem kendi skor katkısını hem takım arkadaşlarına sayı hazırlama becerisini ortaya koyuyor. Sekiz ribaundla üç ayrı kategoride yüksek bir performans verdi."
+    },
+    {
+      "name": "08-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Oklahoma City'nin galibiyeti",
+      "display": "Oklahoma City 114–109 Miami • Gilgeous-Alexander 40 sayı",
+      "photo": null,
+      "narration": "Oklahoma City Thunder ile Miami Heat karşılaştı. Oklahoma City yüz on dört, yüz dokuz kazandı. Şey Gilcıs Aleksandır kırk sayı ve yedi asistle takımının hücum lideri oldu. Miami'de Yannis Antetokunmpo yirmi yedi sayı, on üç ribaund ve sekiz asist üretti. İki takım arasındaki beş sayılık fark, bir maçın son skoruna bakarken en küçük ayrıntıların önemini hatırlatıyor. İki hücumda yapılan isabetli bir şut ya da bir savunma ribaundu sonuç üzerinde büyük etkiye sahip olabiliyor. Ancak bunun maçın hangi dakikalarında gerçekleştiğini ilgili görsel veya play by play verisi olmadan kesinleştirmiyoruz."
+    },
+    {
+      "name": "09-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Phoenix'le gece tamamlandı",
+      "display": "Phoenix 121–102 New York • Booker 37 sayı, 9 asist",
+      "photo": 32,
+      "narration": "Phoenix Suns, New York Knicks'i yüz yirmi bir, yüz iki mağlup etti. Devin Bukır otuz yedi sayı attı ve dokuz asist yaptı. New York'ta Karl Entoni Tavns yirmi dört sayı ve yirmi ribaundla mücadeleyi tamamladı. Yirmi ribaund basketbolda gerçekten dikkat çekici bir rakam. Yine de maçın sonucu Phoenix lehine. Bukır'ın hem bireysel skor katkısı hem takım arkadaşlarının şutlarına hazırlık yapması önemli. Bu gece içinden örnekleri seçerken amacımız bir oyuncuyu diğerinden daha üstün ilan etmek değil, basketbolun farklı kategorilerini anlaşılır bir şekilde ele almak."
+    },
+    {
+      "name": "10-f",
+      "sex": "f",
+      "host": "Derya Akın",
+      "title": "Yeni gecenin maç takvimi",
+      "display": "2 Ocak TSİ • 01.00–05.30",
+      "photo": 7,
+      "narration": "Yeni yılın ikinci gününün erken saatlerinde En Bi Ey'de altı maç oynanacak. Saat birde San Antonio, Washington deplasmanında. Üç otuzda Orlando Detroit'e, Los Angeles Clippers Toronto'ya konuk olacak. Saat dörtte Philadelphia ile Milwaukee, dört otuzda Dallas ile Houston, beş otuzda Boston ile Utah karşılaşacak. Özellikle Türkiye'deki basketbol takipçileri için Houston'ın maçı ayrı ilgi taşıyor; milli basketbolcumuz Alperen Şengün'ün takımı kendi evinde Dallas'ı ağırlayacak. Karşılaşmalar başlamadan hiçbir skor ya da bireysel performans tahmini vermiyoruz. Maç sonuçları kesinleştiğinde ekranlarımızda yeniden değerlendireceğiz."
+    },
+    {
+      "name": "11-m",
+      "sex": "m",
+      "host": "Kerem Yalçın",
+      "title": "Basketbol dosyasının kapanışı",
+      "display": "9 tamamlanan maç • 6 sıradaki maç",
+      "photo": null,
+      "narration": "Bu gecenin dokuz karşılaşmasının tamamı kesin skorla sona erdi. Wembanyama otuz bir sayı ve on üç ribaund, Miçıl kırk iki sayı, Donçiç otuz altı sayı ve on bir asist, Gilcıs Aleksandır kırk sayı, Bukır otuz yedi sayı ile kendi takımlarında ön plana çıktı. Bunlar birbirinden farklı maçlardaki performanslar. Yeni sezonda Türk basketbolcularını, Türkiye liglerini ve Avrupa kupalarını da birlikte takip edeceğiz. Saat ve tarih bilgilerinde özellikle Amerika ile Türkiye arasındaki gün farkına dikkat ediyoruz; dün Amerika'da başlayan karşılaşmaların bazıları bu sabah Türkiye'de tamamlandı. Sonuçları doğru güne yerleştirmek spor haberciliğinin önemli bir parçası."
+    }
+  ]
+}
