@@ -1,0 +1,42 @@
+[
+  {
+    "name": "01-akhisar",
+    "frames": 881,
+    "seconds": 29.366666666666667
+  },
+  {
+    "name": "02-manisa",
+    "frames": 1106,
+    "seconds": 36.86666666666667
+  },
+  {
+    "name": "03-sultanlar",
+    "frames": 921,
+    "seconds": 30.7
+  },
+  {
+    "name": "04-sultanlar",
+    "frames": 992,
+    "seconds": 33.06666666666667
+  },
+  {
+    "name": "05-basket",
+    "frames": 945,
+    "seconds": 31.5
+  },
+  {
+    "name": "06-basket-derbi",
+    "frames": 1099,
+    "seconds": 36.63333333333333
+  },
+  {
+    "name": "07-basket-pazar",
+    "frames": 849,
+    "seconds": 28.3
+  },
+  {
+    "name": "08-tenis",
+    "frames": 1138,
+    "seconds": 37.93333333333333
+  }
+]
