@@ -1,0 +1,69 @@
+{
+  "main00": {
+    "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/f5cfaecb7a8efa7134d8dd8cb7b9572b7b3d27df/staging/main-early-20270101/section01/",
+    "sha": "0ae9033b490cba315df545e346bf9b10e30d6bf86080607e3a51dfa3799fd8ba",
+    "representative": [
+      "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024"
+    ],
+    "previousId": "0ae9033b490cba315df545e346bf9b10e30d6bf86080607e3a51dfa3799fd8ba",
+    "title": "19.00 | Münevver Şimşek'le Ana Haber • Manisa ve Akhisar"
+  },
+  "main02": {
+    "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/dbdbccf7ef5bdcff48df92b0f625ec11c2711ab7/staging/main-early-20270101/section02/",
+    "sha": "83faf638777639d1c5ce1159160911bc50ed7ac52cab78e96c7697aff8d10319",
+    "representative": [
+      "Galata Köprüsü, İstanbul • Ağustos 2012"
+    ],
+    "previousId": "83faf638777639d1c5ce1159160911bc50ed7ac52cab78e96c7697aff8d10319",
+    "title": "19.00 | Münevver Şimşek'le Ana Haber • Türkiye gündemi"
+  },
+  "main05": {
+    "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/1dd83e370104e924044e96ea61fb5df0d9f3ba0d/staging/main-early-20270101/section04/",
+    "sha": "ecdc52bec6d126d54decaef971b06679fa9df92b47b5d56c6858160882a45884",
+    "representative": [
+      "NASA • 21 Ağustos 2017 tam Güneş tutulması",
+      "Birleşmiş Milletler Genel Merkezi • Eylül 2022"
+    ],
+    "previousId": "ecdc52bec6d126d54decaef971b06679fa9df92b47b5d56c6858160882a45884",
+    "title": "19.00 | Münevver Şimşek'le Ana Haber • Dünya ve bilim"
+  },
+  "main06": {
+    "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/ecdd8231ec9b178293332566f7ae86fb1014973e/staging/main-sport-early-20270101/section05/",
+    "sha": "d4f84a4f088627f7ad9aca36ba74fc47d3963a445e606a95e14869296bb35fbb",
+    "representative": [
+      "Akhisar Stadyumu • 18.11.2018",
+      "Şükrü Saracoğlu Stadyumu • 27.10.2024"
+    ],
+    "previousId": "d4f84a4f088627f7ad9aca36ba74fc47d3963a445e606a95e14869296bb35fbb",
+    "title": "19.00 | Münevver Şimşek'le Ana Haber • Manisa ve Türkiye futbolu"
+  },
+  "night00": {
+    "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/afd60dc48ee219e4687fbcd301eacab597faee9a/staging/night-first-20270101/section01/",
+    "sha": "41273dca68c6342ae6184fcc5897dd6489a0f4629a6141acd6dda04d3c625f86",
+    "representative": [
+      "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024",
+      "Akhisar Stadyumu • 18.11.2018"
+    ],
+    "previousId": "41273dca68c6342ae6184fcc5897dd6489a0f4629a6141acd6dda04d3c625f86",
+    "title": "22.00 | Münevver Şimşek'le Gece Bülteni • Manisa ve Akhisar"
+  },
+  "night01": {
+    "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/7af4e49d353b48a6ced281f5e568809f4c64928f/staging/night-first-20270101/section02/",
+    "sha": "74a6f9d034df144095ca9c04af813c1f04057d514093c29f842468b7f127b234",
+    "representative": [
+      "Norveç Melkøya LNG terminali • 2015",
+      "General Motors tesisi, Oshawa, Kanada • arşiv"
+    ],
+    "previousId": "74a6f9d034df144095ca9c04af813c1f04057d514093c29f842468b7f127b234",
+    "title": "22.00 | Münevver Şimşek'le Gece Bülteni • Dünya gündemi"
+  },
+  "night02": {
+    "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9c90c1e7171e576cf9af2743648b48b6e10e653a/staging/night-economy-20270101/section03/",
+    "sha": "e6f835c82adc706a20d134f676075357d2af2c3dd4455840301a19ab506728f4",
+    "representative": [
+      "Gebze doğal gaz santrali • arşiv"
+    ],
+    "previousId": "e6f835c82adc706a20d134f676075357d2af2c3dd4455840301a19ab506728f4",
+    "title": "22.00 | Münevver Şimşek'le Gece Bülteni • Türkiye ekonomisi ve ulaşım"
+  }
+}
