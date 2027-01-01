@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T14:09:50Z",
+  "updatedAt": "2027-01-01T14:17:42Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5085,6 +5085,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "1 Ocak yeni cenaze haberi, kullanıcıya ait taziye ve 2025 maç arşivi görselleri tarihli; özgün anlatım. Tam decode, SHA, ses ve görsel QA tamam.",
       "publishedAt": "2027-01-01T14:09:50Z"
+    },
+    {
+      "id": "0886545308b8a07837c0b451b0804081dc6d449080932d4d3619553ea653afe2",
+      "sha256": "0886545308b8a07837c0b451b0804081dc6d449080932d4d3619553ea653afe2",
+      "title": "22.00 | Gece Bülteni • Salon sporları ve hafta sonu",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 308,
+      "bytes": 20941919,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2ad2f50df05d53060b34c17fe54f4c0fb50b3e9d/staging/night-salon-20270101/section04/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/2ad2f50df05d53060b34c17fe54f4c0fb50b3e9d/staging/night-salon-20270101/section04/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "1 Ocak güncel resmî TVF/TBF fikstürü, gerçek ve tarihli lisanslı arşiv görselleri, özgün metin. Tam decode, SHA, ses ve görsel QA tamam.",
+      "publishedAt": "2027-01-01T14:17:42Z"
     }
   ],
   "retiredIds": [
