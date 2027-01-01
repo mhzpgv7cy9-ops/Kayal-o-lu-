@@ -1,0 +1,74 @@
+{
+  "title": "Günaydın Özmacırlar | Türkiye’nin Olimpiyat Yolculuğu",
+  "edition": "2027-01-01",
+  "sourceFacts": [
+    "https://olimpiyat.org.tr/olimpiyat-madalyalarimiz",
+    "https://api.olimpiyat.org.tr/upload/1741976267_paris_2024_rapor.pdf",
+    "https://olimpiyat.org.tr/Haber-Detay/100-yilin-takimi-paris-2024-olimpiyat-oyunlarinda-turkiyeye-yeni-zaferler-yasatacak/11781",
+    "https://olimpiyat.org.tr/Oyun-Detay/tokyo-2020-yaz-olimpiyat-oyunlari/138",
+    "https://api.olimpiyat.org.tr/upload/Olimpiyat_Dunyasi/s55/files/assets/downloads/publication.pdf#page=40",
+    "https://olimpiyat.org.tr/Haber-Detay/istanbul-2027-avrupa-oyunlarinda-geri-sayim-hizlandi-komisyon-uyeleri-istanbuldaki-hazirliklari-ve-tesisleri-inceledi/12119",
+    "https://la28.org/en/newsroom/LA28_Announces_Games_Dates.html",
+    "https://la28.org/en/newsroom/la28-reveals-comprehensive-olympic-competition-schedule.html",
+    "https://olimpiyat.org.tr/Haber-Detay/T%C3%BCrkiye%E2%80%99s%20Vision%20and%20Project%20Plans%20for%20Hosting%20the%20Olympic%20Games%20in%20Istanbul%20Presented%20to%20the%20IOC/12120"
+  ],
+  "sourceNotes": "TMOK 2024 report is current official historical total medal table; where old magazine text conflicts, use report not outdated numbers. 2036 dialogue is not award. All dates historically identified. No sports video or protected music.",
+  "photos": {
+    "berlin": {
+      "caption": "Berlin Olimpiyat Stadı • 1936",
+      "credit": "FOTO:FORTEPAN / Lőrincze Judit • CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Olimpiai_Stadion._Fortepan_17418.jpg",
+      "sha256": "579f6e108c27c6a3247bf8f8e5a778294356dc97d265b23a1b97a86e4bb94b25"
+    },
+    "roma": {
+      "caption": "Roma • Açılış töreni, 25 Ağustos 1960",
+      "credit": "Harry Pot / Anefo, Nationaal Archief • CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Olympische_Spelen_te_Rome_Opening_Intocht_der_atleten_in_het_Olympisch_Stadion,_Bestanddeelnr_911-5401.jpg",
+      "sha256": "256431b98287ba9435274930f06f891ce56b50f7232d2f294b4b9b2928d852a0"
+    },
+    "barcelona": {
+      "caption": "Barselona Olimpiyat Stadı • 2019",
+      "credit": "Ronnie Macdonald • CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Barcelona_Olympic_Stadium_(48189741667).jpg",
+      "sha256": "8bf6b52f25ee913187127f87006ca3fa0da21700e58bb60ca353e6151c6baed3"
+    },
+    "mete": {
+      "caption": "Mete Gazoz • 2021",
+      "credit": "Türkiye Milli Olimpiyat Komitesi • CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Mete_Gazoz_(51830013773).jpg",
+      "sha256": "81d9fd0f46b6a2deaab584977406f8d7a70167216967591b7d2526b98471892c"
+    },
+    "busenaz": {
+      "caption": "Busenaz Sürmeneli • 2020",
+      "credit": "Türkiye Milli Olimpiyat Komitesi • CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Busenaz_S%C3%BCrmeneli_(51828949512).jpg",
+      "sha256": "5658b03bfbb03ce1564310caccb37dd615ed19d89faf6a4265fc23fd0612e304"
+    },
+    "buse": {
+      "caption": "Buse Naz Çakıroğlu • 2020",
+      "credit": "Türkiye Milli Olimpiyat Komitesi • CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Buse_Naz_%C3%87ak%C4%B1ro%C4%9Flu_(51828948142).jpg",
+      "sha256": "5069ad5217c637b3c6cf3492d50ecb51f7a6e8d1acafa72182f8a5a8a3f577c3"
+    },
+    "taha": {
+      "caption": "Taha Akgül • 2019",
+      "credit": "Türkiye Milli Olimpiyat Komitesi • CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Taha_Akg%C3%BCl_(51829904956).jpg",
+      "sha256": "a39488ad7c0973bcc3127e445fceaeaf10473988bcac2628857612cdb5e211d9"
+    },
+    "ferhat": {
+      "caption": "Ferhat Arıcan • 2021",
+      "credit": "Türkiye Milli Olimpiyat Komitesi • CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Ferhat_Ar%C4%B1can_(51830032193).jpg",
+      "sha256": "892ae0041fff19336a7dbb76338ab67c7440228b8bc498d86957d562cc5029a0"
+    }
+  },
+  "rights": "44 original paraphrased editorial turns. Archived photos are credited on screen, scaled to fit, remain separable third-party licensed works. New graphics and narration are original. Synthetic Selin/Ozan hosts labeled. All 4 parts individually decoded."
+}
