@@ -1,0 +1,189 @@
+{
+  "headlines": [
+    {
+      "name": "agri-01",
+      "shot": "a",
+      "lowerThird": "KIRSAL EKONOMİ | 2027–2029 TARIM KREDİLERİ",
+      "category": "TÜRKİYE • TARIM VE GIDA",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "Yeni dönem: 1 Ocak 2027–31 Aralık 2029",
+        "Mikro üretim üst sınırı: 500 bin TL",
+        "Faiz indirimi: %100, koşullara bağlı"
+      ],
+      "narration": "Yeni yılın ilk günü, tarımsal üretimin finansmanı açısından yeni bir dönem başladı. Otuz bir Aralık tarihli Resmî Gazetede yayımlanan karar, Hazine faiz destekli kredilerin iki bin yirmi yedi ile iki bin yirmi dokuz arasındaki uygulama çerçevesini belirliyor. Mikro bitkisel ve hayvansal üretim kredilerinde beş yüz bin liraya kadar faiz indirimi yüzde yüz olarak düzenlendi. Üreticilerin koşulları karşılaması, kredi değerlendirmesinin yapılması ve belirlenen limitlere uyması gerekiyor. Özellikle küçük aile işletmeleri için bu yeni çerçevenin yatırım planlarında önemli bir başlık olması bekleniyor.",
+      "photo": [
+        "tractor"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-8.pdf",
+        "https://www.aa.com.tr/tr/ekonomi/turkiyenin-kirsal-kalkinma-hamlesi-yeni-destek-kosullariyla-guclenecek/4177736"
+      ]
+    },
+    {
+      "name": "agri-02",
+      "shot": "b",
+      "lowerThird": "TARIMSAL KREDİLER | SULAMA VE ENERJİ",
+      "category": "TÜRKİYE • TARIM VE GIDA",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "Sulama ve tarımsal işletmeler",
+        "Elektrik faturaları: 5 milyon TL üst limit",
+        "%75 faiz indirimi, koşullara bağlı"
+      ],
+      "narration": "Sulama, yeni finansman düzenlemesinin ayrı bir başlığını oluşturuyor. Sulama birlikleri, sulama kooperatifleri ve üreticilerin tarımsal elektrik faturaları için beş milyon lira üst limitli, yüzde yetmiş beş faiz indirimli işletme kredisi tanımlandı. Basınçlı sulama sistemleri ile sulama birliklerinin güneş enerjisi yatırımlarında ise üst sınır yirmi milyon lira olarak belirlendi. Suya erişim, enerji kullanımı ve üretimde süreklilik, aynı yatırım planının birbirini tamamlayan unsurları. Bu nedenle düzenleme sulama altyapısı ile işletme giderlerini farklı kredi konuları olarak ele alıyor.",
+      "photo": [],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-8.pdf",
+        "https://www.aa.com.tr/tr/ekonomi/turkiyenin-kirsal-kalkinma-hamlesi-yeni-destek-kosullariyla-guclenecek/4177736"
+      ]
+    },
+    {
+      "name": "agri-03",
+      "shot": "c",
+      "lowerThird": "KIRSAL YATIRIM | HİBE ÇERÇEVESİ",
+      "category": "TÜRKİYE • TARIM VE GIDA",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "Kırsal kalkınma yatırımları",
+        "%50–%70 hibe oranı çerçevesi",
+        "Uygulama süresi: 2027–2029"
+      ],
+      "narration": "Kırsal Kalkınma Yatırım Programına ilişkin yeni karar da bugün yürürlükte. Tarım ürünlerinin işlenmesi, paketlenmesi ve depolanması, hayvansal üretim, su ürünleri, ortak makine parkları ve modern sulama yatırımları kapsamda. Hibeye esas proje tutarına uygulanacak oranların yüzde elli ile yüzde yetmiş arasında belirlenebilmesine imkân tanınıyor. Bu oranlar her projenin otomatik olarak aynı desteği alacağı anlamına gelmiyor. Uygulamanın ayrıntılarını Bakanlık belirleyecek. Kırsal işletmeler açısından yalnızca ürünü yetiştirmek değil, ürünü işleyerek daha yüksek katma değer oluşturmak da programın önemli boyutlarından biri.",
+      "photo": [
+        "tillage"
+      ],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-13.pdf",
+        "https://www.aa.com.tr/tr/ekonomi/kirsal-kalkinma-desteklerine-iliskin-usul-ve-esaslar-belirlendi/4176605"
+      ]
+    },
+    {
+      "name": "agri-04",
+      "shot": "a",
+      "lowerThird": "KIRSAL KALKINMA | KADIN VE GENÇ GİRİŞİMCİ",
+      "category": "TÜRKİYE • TARIM VE GIDA",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "Kadın ve genç girişimciler öncelikli",
+        "Bütçenin en az %20’si",
+        "Akıllı tarım, sensör ve otomasyon"
+      ],
+      "narration": "Yeni kırsal kalkınma çerçevesinde kadınlar, gençler ve birinci derece tarımsal amaçlı örgütlerin projeleri öncelikli olarak ele alınacak. Program bütçesinin en az yüzde yirmisinin kadın ve genç girişimcilerin yatırımlarına ayrılması öngörülüyor. Modern tarım teknolojileri de destek kapsamının içinde. Sensörler, veri yönetimi, otomasyon, üretimi izlemeye yönelik sistemler ve kooperatiflere ait ortak makine yatırımları, geleneksel üretim yöntemlerini verimlilik odaklı bir altyapıyla bir araya getiriyor. Böylece kırsal girişimcilik başlığı sadece tek bir ürünün üretimine değil, üretim zincirinin farklı aşamalarına da odaklanıyor.",
+      "photo": [],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-13.pdf"
+      ]
+    },
+    {
+      "name": "agri-05",
+      "shot": "b",
+      "lowerThird": "ÜRETİCİYE DESTEK | 31 ARALIK AÇIKLAMASI",
+      "category": "TÜRKİYE • TARIM VE GIDA",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "Toplam: 286.259.677 TL",
+        "Sulama: 48.606.448 TL",
+        "Kırsal yatırım: 189.238.932 TL",
+        "Biyolojik mücadele: 48.414.297 TL"
+      ],
+      "narration": "Tarım ve Orman Bakanlığı yılın son günü yaptığı açıklamada, iki yüz seksen altı milyon iki yüz elli dokuz bin altı yüz yetmiş yedi lira tarımsal destekleme ödemesinin üreticilerin hesaplarına aktarılacağını bildirdi. Ödemelerin kırk sekiz milyon lirayı aşan bölümü tasarruflu sulama sistemlerine, yüz seksen dokuz milyon lirayı aşan bölümü kırsal kalkınma yatırımlarına, diğer kırk sekiz milyon lirayı aşan bölümüyse biyolojik ve biyoteknik mücadeleye ayrıldı. Bu üç başlık, üretimde su tasarrufu, yatırımların geliştirilmesi ve zararlılarla mücadele gibi farklı alanları kapsıyor.",
+      "photo": [],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.tarimorman.gov.tr/Sayfalar/Detay.aspx?TermId=fb841593-eb13-4a7b-90e6-762d1dc46795&TermSetId=2d27772a-6e08-4899-8453-5694a9eb6e6e&TermStoreId=368e785b-af33-487d-a98d-c11d5495130b&UrlSuffix=7480%2FCiftcilere-2863-Milyon-Liralik-Tarimsal-Destekleme-Odemesi-Yapilacak"
+      ]
+    },
+    {
+      "name": "agri-06",
+      "shot": "c",
+      "lowerThird": "GIDA | ETİKETLERDE YENİ DÖNEM",
+      "category": "TÜRKİYE • TARIM VE GIDA",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "1 Ocak 2027 itibarıyla",
+        "Ürünün adı ve net miktarı görünür",
+        "Yanıltıcı aroma görsellerine sınır"
+      ],
+      "narration": "Market alışverişinde yeni etiket kuralları bugün zorunlu hale geldi. Gıdanın adı ve net miktarı tüketicinin kolay görebileceği yerde bulunacak. Bir ürünün aromasıyla, gerçek bileşeniyle ilgili yanıltıcı tanıtımlarına izin verilmeyecek. Örneğin yalnızca aroma kullanılarak hazırlanan bir ürünün ambalajında o meyvenin kendisi varmış izlenimi oluşturulmayacak. Bitkisel yağlarla hazırlanan bir ürünün yalnızca tereyağlı ya da zeytinyağlı gibi yanıltıcı ifadelerle tanıtılmasının önüne geçilecek. Yeni dönemin amacı, alışveriş yapan kişinin etiket bilgisiyle ürünü daha doğru değerlendirebilmesi.",
+      "photo": [],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.tarimorman.gov.tr/Haber/7475/",
+        "https://www.trthaber.com/haber/ekonomi/gidada-yeni-donem-basladi-etiketten-menuye-bircok-kural-degisti-968738.html"
+      ]
+    },
+    {
+      "name": "agri-07",
+      "shot": "a",
+      "lowerThird": "GIDA | RESTORAN MENÜLERİNDE BİLGİ",
+      "category": "TÜRKİYE • TARIM VE GIDA",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "Aynı ilde en az 3 şube",
+        "Ürün içeriği ve kalori bilgisi",
+        "1 Ocak’tan itibaren"
+      ],
+      "narration": "Restoran ve hazır yemek sektöründe de yeni bir uygulama başladı. Aynı ilde üç veya daha fazla şubesi olan işletmeler için menülerde ürün içeriğinin ve kalori bilgisinin bulunması bugün itibarıyla zorunlu hale geldi. Satın alma kararını etkileyebilecek bazı bileşenlerin ayrıca açık şekilde belirtilmesi gerekiyor. Örneğin yer fıstığı kullanılan bir ürünün yalnızca fıstıklı olarak tanıtılmaması hedefleniyor. Bu değişiklik, özellikle tüketicinin içeriği karşılaştırabilmesi ve ne satın aldığını daha açık biçimde anlayabilmesi açısından önem taşıyor.",
+      "photo": [],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.tarimorman.gov.tr/Haber/7475/",
+        "https://www.trthaber.com/haber/ekonomi/gidada-yeni-donem-basladi-etiketten-menuye-bircok-kural-degisti-968738.html"
+      ]
+    },
+    {
+      "name": "agri-08",
+      "shot": "b",
+      "lowerThird": "GIDA | NİSAN VE MAYIS TAKVİMİ",
+      "category": "TÜRKİYE • TARIM VE GIDA",
+      "subtitle": "1 Ocak 2027 • Gece Bülteni",
+      "rows": [
+        "1 Nisan: süt ve et ürünleri",
+        "1 Mayıs: peynir kuralları",
+        "Yeni takvim, kademeli yürürlük"
+      ],
+      "narration": "Yeni yılın gıda takviminde bugün başlayan etiket uygulamalarının yanı sıra ilerleyen aylarda devreye girecek ayrı düzenlemeler de var. İçme sütleri ile et ve et ürünlerine ilişkin kuralların bir Nisan, peynir düzenlemelerinin ise bir Mayıs itibarıyla zorunlu hale gelmesi planlandı. Aromalı sütlerde şeker içeriğine ilişkin yeni sınırlar ve geleneksel et ürünlerinin doğru tanımlanması bu takvimde yer alıyor. Peynirde tür adlarının yanıltıcı kullanılmasına yönelik sınırlamalar da mayıs ayından itibaren uygulanacak. Bu başlıkların farklı yürürlük tarihleri olduğunu vurgulayarak, gece bültenimizin diğer haberlerine geçelim.",
+      "photo": [],
+      "pauseAfterMs": 480,
+      "sources": [
+        "https://www.tarimorman.gov.tr/Haber/7475/",
+        "https://www.trthaber.com/haber/ekonomi/gidada-yeni-donem-basladi-etiketten-menuye-bircok-kural-degisti-968738.html"
+      ]
+    }
+  ],
+  "photos": {
+    "tractor": {
+      "file": "tractor.jpg",
+      "videoFile": "tractor.mp4",
+      "videoSeconds": 8.0,
+      "videoSHA256": "f65f54ff287f930f255aa249e95734856b99d55e3d21dc935fc5463f31197cfb",
+      "label": "Tarım makinesi • 2013 temsili görüntü",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Video_Codec_Test_tractor_1080p25.y4m.webm",
+      "credit": "Taurus Media Technik",
+      "note": "Temsili video; kaynak sesi kullanılmadı | https://creativecommons.org/publicdomain/zero/1.0/",
+      "visualKind": "representative",
+      "sha256": "458bcbd4db71342a73c3f759fa9f6495b6a99f9d3a27659e45c5be7856159e28",
+      "originalAssetSha256": "9aaec0608d7c3128c20061b92f04911c20c4cc85c90d0bb5816b188f65e582d6"
+    },
+    "tillage": {
+      "file": "tillage.jpg",
+      "videoFile": "tillage.mp4",
+      "videoSeconds": 8.0,
+      "videoSHA256": "ba52ef69693ac368500af51b9fa378d2ecf516121d9f70f4c9d907a213d34beb",
+      "label": "Toprak işleme • 20.11.2023 temsili video",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tillage_video.webm",
+      "credit": "Wikideas1",
+      "note": "Temsili video; kaynak sesi kullanılmadı | https://creativecommons.org/publicdomain/zero/1.0/",
+      "visualKind": "representative",
+      "sha256": "f09ec2c4ad5f51ff47a97308a393c2fdac826baef0dd1f54ef101d8b83717465",
+      "originalAssetSha256": "c91e8901e5a473b72383a6ebc1e1a216ac845a29fb39b2b6a9191609267874b9"
+    }
+  }
+}

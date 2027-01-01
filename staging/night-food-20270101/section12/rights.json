@@ -1,0 +1,45 @@
+{
+  "programme": "Gece Bülteni • Tarım ve gıda",
+  "date": "2027-01-01",
+  "creator": "Kayalıoğluspor TV",
+  "narration": "Original paraphrases, official factual sources; synthetic Turkish studio presenter, no source audio or third-party music",
+  "photos": {
+    "tractor": {
+      "file": "tractor.jpg",
+      "videoFile": "tractor.mp4",
+      "videoSeconds": 8.0,
+      "videoSHA256": "f65f54ff287f930f255aa249e95734856b99d55e3d21dc935fc5463f31197cfb",
+      "label": "Tarım makinesi • 2013 temsili görüntü",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Video_Codec_Test_tractor_1080p25.y4m.webm",
+      "credit": "Taurus Media Technik",
+      "note": "Temsili video; kaynak sesi kullanılmadı | https://creativecommons.org/publicdomain/zero/1.0/",
+      "visualKind": "representative",
+      "sha256": "458bcbd4db71342a73c3f759fa9f6495b6a99f9d3a27659e45c5be7856159e28",
+      "originalAssetSha256": "9aaec0608d7c3128c20061b92f04911c20c4cc85c90d0bb5816b188f65e582d6"
+    },
+    "tillage": {
+      "file": "tillage.jpg",
+      "videoFile": "tillage.mp4",
+      "videoSeconds": 8.0,
+      "videoSHA256": "ba52ef69693ac368500af51b9fa378d2ecf516121d9f70f4c9d907a213d34beb",
+      "label": "Toprak işleme • 20.11.2023 temsili video",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tillage_video.webm",
+      "credit": "Wikideas1",
+      "note": "Temsili video; kaynak sesi kullanılmadı | https://creativecommons.org/publicdomain/zero/1.0/",
+      "visualKind": "representative",
+      "sha256": "f09ec2c4ad5f51ff47a97308a393c2fdac826baef0dd1f54ef101d8b83717465",
+      "originalAssetSha256": "c91e8901e5a473b72383a6ebc1e1a216ac845a29fb39b2b6a9191609267874b9"
+    }
+  },
+  "sources": [
+    "https://www.aa.com.tr/tr/ekonomi/kirsal-kalkinma-desteklerine-iliskin-usul-ve-esaslar-belirlendi/4176605",
+    "https://www.aa.com.tr/tr/ekonomi/turkiyenin-kirsal-kalkinma-hamlesi-yeni-destek-kosullariyla-guclenecek/4177736",
+    "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-13.pdf",
+    "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-8.pdf",
+    "https://www.tarimorman.gov.tr/Haber/7475/",
+    "https://www.tarimorman.gov.tr/Sayfalar/Detay.aspx?TermId=fb841593-eb13-4a7b-90e6-762d1dc46795&TermSetId=2d27772a-6e08-4899-8453-5694a9eb6e6e&TermStoreId=368e785b-af33-487d-a98d-c11d5495130b&UrlSuffix=7480%2FCiftcilere-2863-Milyon-Liralik-Tarimsal-Destekleme-Odemesi-Yapilacak",
+    "https://www.trthaber.com/haber/ekonomi/gidada-yeni-donem-basladi-etiketten-menuye-bircok-kural-degisti-968738.html"
+  ]
+}

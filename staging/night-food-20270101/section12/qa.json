@@ -1,0 +1,18 @@
+{
+  "duration": 295.6,
+  "frames": 8867,
+  "bytes": 21744588,
+  "sha256": "87b12d7eca722c5c2fb3e5f21bc5392bc8666c0ffa6aba091f8ddb54fc8568ca",
+  "lufs": -16.9,
+  "truePeakDBTP": -2.5,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Tar\u0131m makinesi \u2022 2013 temsili g\u00f6r\u00fcnt\u00fc",
+    "Toprak i\u015fleme \u2022 20.11.2023 temsili video"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}
