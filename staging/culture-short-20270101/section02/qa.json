@@ -1,0 +1,20 @@
+{
+  "duration": 114.5,
+  "frames": 3435,
+  "bytes": 7237862,
+  "sha256": "6f3bd4531661dca76cd7c5d6dd2bc4d3d1a075e56b76a12b8a69bf0fc435245d",
+  "lufs": -17.0,
+  "truePeakDBTP": -7.6,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "\u0130zmir K\u00fclt\u00fcrpark \u2022 ar\u015fiv foto\u011fraf\u0131",
+    "N\u00e2z\u0131m Hikmet \u2022 Berlin, 1956",
+    "N\u00e2z\u0131m Hikmet \u2022 Berlin, 1956",
+    "\u0130zmir K\u00fclt\u00fcrpark \u2022 ar\u015fiv foto\u011fraf\u0131"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ]
+}

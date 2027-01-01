@@ -1,0 +1,160 @@
+[
+  {
+    "file": "00-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 33,
+      "blinks": [
+        [
+          1.6,
+          0.17
+        ]
+      ],
+      "audioRms": 0.04982340708374977
+    }
+  },
+  {
+    "file": "00-10.mp4",
+    "frames": 296,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "00-11.mp4",
+    "frames": 296,
+    "audit": {
+      "visual": "photo",
+      "photo": "\u0130zmir K\u00fclt\u00fcrpark \u2022 ar\u015fiv foto\u011fraf\u0131"
+    }
+  },
+  {
+    "file": "00-12.mp4",
+    "frames": 296,
+    "audit": {
+      "visual": "photo",
+      "photo": "N\u00e2z\u0131m Hikmet \u2022 Berlin, 1956"
+    }
+  },
+  {
+    "file": "00-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 22,
+      "blinks": [
+        [
+          1.6,
+          0.17
+        ]
+      ],
+      "audioRms": 0.04735444486141205
+    }
+  },
+  {
+    "file": "01-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "a",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 37,
+      "blinks": [
+        [
+          1.77,
+          0.195
+        ]
+      ],
+      "audioRms": 0.049441348761320114
+    }
+  },
+  {
+    "file": "01-10.mp4",
+    "frames": 487,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "01-11.mp4",
+    "frames": 487,
+    "audit": {
+      "visual": "photo",
+      "photo": "N\u00e2z\u0131m Hikmet \u2022 Berlin, 1956"
+    }
+  },
+  {
+    "file": "01-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "a",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 14,
+      "blinks": [
+        [
+          1.77,
+          0.195
+        ]
+      ],
+      "audioRms": 0.04900144413113594
+    }
+  },
+  {
+    "file": "02-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "b",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 31,
+      "blinks": [
+        [
+          1.9400000000000002,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.05528698489069939
+    }
+  },
+  {
+    "file": "02-10.mp4",
+    "frames": 471,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "02-11.mp4",
+    "frames": 472,
+    "audit": {
+      "visual": "photo",
+      "photo": "\u0130zmir K\u00fclt\u00fcrpark \u2022 ar\u015fiv foto\u011fraf\u0131"
+    }
+  },
+  {
+    "file": "02-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "b",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 24,
+      "blinks": [
+        [
+          1.9400000000000002,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.054083120077848434
+    }
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-01",
+  "programme": "Kültür Sanat Ajandası",
+  "sources": [
+    "https://www.izmir.bel.tr/tr/Haberler/n%C3%A2zim-hikmet-in-yasamina-cok-katmanli-bir-yolculuk/59259/156",
+    "https://www.izmir.bel.tr/tr/Haberler/n%C3%A2zim-in-dunyasi-romantika-ile-izmir-de/59199/156"
+  ],
+  "images": [
+    {
+      "file": "park.jpg",
+      "label": "İzmir Kültürpark • arşiv fotoğrafı",
+      "credit": "BSRF",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:K%C3%BClt%C3%BCrpark_aerial_view_01.jpg",
+      "sha256": "84d70f00ea5ed33fc34e4670651269cb0ba9c9833e773bb9b4ff15321cca1902",
+      "originalAssetSha256": "85f42046bcfb61ebdad2a28cb99c861cf030b62e2511443f23429cf896e026e1"
+    },
+    {
+      "file": "nazim.jpg",
+      "label": "Nâzım Hikmet • Berlin, 1956",
+      "credit": "Hans-Joachim Koch",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:N%C3%A2z%C4%B1m_Hikmet,_Berlin_1956.jpg",
+      "sha256": "b6bce58e2a0e9fe1e9aef39daafcf432d20a6b10d9c2f38674be11232e76e6a9",
+      "originalAssetSha256": "81ed0a46586f1ae48a8b6a08264b531b352bac6ebad3e4fdc5e088a293239354"
+    }
+  ],
+  "audio": "Özgün Türkçe anlatım; müzik veya şiir alıntısı yok."
+}

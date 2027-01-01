@@ -1,0 +1,90 @@
+{
+  "headlines": [
+    {
+      "name": "02-01",
+      "shot": "c",
+      "lowerThird": "KÜLTÜR AJANDASI | İZMİR’DE NÂZIM HİKMET",
+      "category": "KÜLTÜR SANAT",
+      "subtitle": "15 Ocak 2027’ye kadar • Atlas Pavyonu",
+      "rows": [
+        "ROMANTİKA / Bir Ömrün Seyrüseferi",
+        "Kültürpark, İzmir",
+        "Son ziyaret tarihi: 15 Ocak 2027"
+      ],
+      "photo": [
+        "park",
+        "nazim"
+      ],
+      "narration": "Kültür sanat ajandamızda edebiyatseverler için bir hatırlatma var. İzmir Kültürpark Atlas Pavyonu’nda beş Eylül iki bin yirmi altıda açılan Romantika, Bir Ömrün Seyrüseferi adlı Nâzım Hikmet sergisi, on beş Ocak iki bin yirmi yediye kadar ziyaret edilebiliyor. İzmir Büyükşehir Belediyesinin katkıları ve ev sahipliğinde düzenlenen sergi, şairin yaşamını yalnızca tarih sırasına göre aktarmak yerine farklı dönemleri, belgeleri ve sanat eserleri üzerinden bir araya getiriyor. Yeni yılın ilk iki haftasında İzmir’e yolu düşecek edebiyatseverler için takvimde halen yer alan bir sergi.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.izmir.bel.tr/tr/Haberler/n%C3%A2zim-hikmet-in-yasamina-cok-katmanli-bir-yolculuk/59259/156",
+        "https://www.izmir.bel.tr/tr/Haberler/n%C3%A2zim-in-dunyasi-romantika-ile-izmir-de/59199/156"
+      ]
+    },
+    {
+      "name": "02-02",
+      "shot": "a",
+      "lowerThird": "ROMANTİKA | BİR ŞAİRİN BELGELERİ",
+      "category": "KÜLTÜR SANAT",
+      "subtitle": "Sergi içeriği",
+      "rows": [
+        "El yazmaları, mektuplar ve kişisel eşyalar",
+        "Fotoğraflar ve sanat eserleri",
+        "Farklı dönemlerden arşiv belgeleri"
+      ],
+      "photo": [
+        "nazim"
+      ],
+      "narration": "Serginin hazırlığında Nâzım Hikmet Kültür ve Sanat Vakfı ile farklı ülkelerdeki arşivlerden yararlanıldı. Belediyenin tanıtımında, şairin kişisel eşyalarının, mektuplarının, el yazmalarının ve farklı sanatçıların eserlerinin bir araya getirildiği belirtiliyor. Hem Türkiye’de hem de yurt dışında geçen yaşamının farklı yönleri, şiirlerinin ortaya çıktığı tarihsel ortamı düşünmek isteyen ziyaretçiler için bir araya getirilmiş. Nâzım Hikmet’in edebiyata getirdiği yenilikler, yalnızca yazdığı şiirlerle değil, edebiyatın farklı sanat dallarıyla kurduğu ilişkilerle de incelenebilir. Sergi şairi, sanat ve düşünce tarihiyle birlikte ele almayı amaçlıyor.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.izmir.bel.tr/tr/Haberler/n%C3%A2zim-hikmet-in-yasamina-cok-katmanli-bir-yolculuk/59259/156",
+        "https://www.izmir.bel.tr/tr/Haberler/n%C3%A2zim-in-dunyasi-romantika-ile-izmir-de/59199/156"
+      ]
+    },
+    {
+      "name": "02-03",
+      "shot": "b",
+      "lowerThird": "İZMİR | KÜLTÜRPARK’TA BİR EDEBİYAT DURAĞI",
+      "category": "KÜLTÜR SANAT",
+      "subtitle": "Ziyaret planı",
+      "rows": [
+        "Atlas Pavyonu, Kültürpark",
+        "15 Ocak’a kadar",
+        "Ziyaret koşulları için belediye duyuruları"
+      ],
+      "photo": [
+        "park"
+      ],
+      "narration": "Kültürpark aynı zamanda İzmir’in yıllardır kültür, sanat ve fuar etkinliklerine ev sahipliği yapan önemli mekânlarından biri. Atlas Pavyonu, çok katmanlı sergilerin kentle buluştuğu yapılardan biri olarak kullanılıyor. Romantika sergisinin bitiş tarihi on beş Ocak olarak duyuruldu. Manisa ve Akhisar’dan İzmir’e ziyaret planlayan izleyicilerimiz, sergiye gitmeden önce tatil günleri ve ziyaret saatleriyle ilgili güncel duyuruları kontrol edebilir. Bu hafta sonu Ege kıyılarında yağış beklendiğini de hatırlatalım. Kültür sanat ajandamızla yeni yılın konser, sinema, sergi ve müze programlarına yer vermeye devam edeceğiz.",
+      "pauseAfterMs": 410,
+      "sources": [
+        "https://www.izmir.bel.tr/tr/Haberler/n%C3%A2zim-hikmet-in-yasamina-cok-katmanli-bir-yolculuk/59259/156",
+        "https://www.izmir.bel.tr/tr/Haberler/n%C3%A2zim-in-dunyasi-romantika-ile-izmir-de/59199/156"
+      ]
+    }
+  ],
+  "photos": {
+    "park": {
+      "file": "park.jpg",
+      "label": "İzmir Kültürpark • arşiv fotoğrafı",
+      "credit": "BSRF",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:K%C3%BClt%C3%BCrpark_aerial_view_01.jpg",
+      "sha256": "84d70f00ea5ed33fc34e4670651269cb0ba9c9833e773bb9b4ff15321cca1902",
+      "originalAssetSha256": "85f42046bcfb61ebdad2a28cb99c861cf030b62e2511443f23429cf896e026e1"
+    },
+    "nazim": {
+      "file": "nazim.jpg",
+      "label": "Nâzım Hikmet • Berlin, 1956",
+      "credit": "Hans-Joachim Koch",
+      "license": "CC BY-SA 4.0",
+      "note": "https://creativecommons.org/licenses/by-sa/4.0 • yeniden boyutlandırılmış arşiv fotoğrafı",
+      "source": "https://commons.wikimedia.org/wiki/File:N%C3%A2z%C4%B1m_Hikmet,_Berlin_1956.jpg",
+      "sha256": "b6bce58e2a0e9fe1e9aef39daafcf432d20a6b10d9c2f38674be11232e76e6a9",
+      "originalAssetSha256": "81ed0a46586f1ae48a8b6a08264b531b352bac6ebad3e4fdc5e088a293239354"
+    }
+  }
+}
