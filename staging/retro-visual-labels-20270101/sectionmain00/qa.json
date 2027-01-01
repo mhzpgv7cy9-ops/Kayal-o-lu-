@@ -1,0 +1,40 @@
+{
+  "duration": 252.2,
+  "frames": 7566,
+  "bytes": 13724473,
+  "sha256": "a03bf2bd75bd24a72810dc1b643f1715d7ee13a0652343acbec8ce23475de548",
+  "lufs": -17.0,
+  "truePeakDBTP": -7.0,
+  "fullDecodePassed": true,
+  "imagesUsed": [
+    "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024",
+    "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024",
+    "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024"
+  ],
+  "studioAngles": [
+    "a",
+    "b",
+    "c"
+  ],
+  "visualLabels": {
+    "TEMSİLİ GÖRSEL": [
+      [
+        526,
+        931,
+        "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024"
+      ],
+      [
+        1765,
+        2387,
+        "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024"
+      ],
+      [
+        7054,
+        7475,
+        "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024"
+      ]
+    ]
+  },
+  "originalSHA": "0ae9033b490cba315df545e346bf9b10e30d6bf86080607e3a51dfa3799fd8ba",
+  "audioPreserved": true
+}
