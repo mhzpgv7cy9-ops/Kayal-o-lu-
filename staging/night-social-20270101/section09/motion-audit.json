@@ -1,0 +1,384 @@
+[
+  {
+    "file": "00-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "a",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 30,
+      "blinks": [
+        [
+          1.6,
+          0.17
+        ]
+      ],
+      "audioRms": 0.05998203903436661
+    }
+  },
+  {
+    "file": "00-10.mp4",
+    "frames": 483,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "00-11.mp4",
+    "frames": 484,
+    "audit": {
+      "visual": "photo",
+      "photo": "Ala\u015fehir Ovas\u0131 \u2022 18.04.1988"
+    }
+  },
+  {
+    "file": "00-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "a",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 23,
+      "blinks": [
+        [
+          1.6,
+          0.17
+        ]
+      ],
+      "audioRms": 0.039255138486623764
+    }
+  },
+  {
+    "file": "01-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "b",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 32,
+      "blinks": [
+        [
+          1.77,
+          0.195
+        ]
+      ],
+      "audioRms": 0.05098698288202286
+    }
+  },
+  {
+    "file": "01-10.mp4",
+    "frames": 198,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "01-11.mp4",
+    "frames": 198,
+    "audit": {
+      "visual": "photo",
+      "photo": "Ala\u015fehir Ovas\u0131 \u2022 18.04.1988"
+    }
+  },
+  {
+    "file": "01-12.mp4",
+    "frames": 199,
+    "audit": {
+      "visual": "photo",
+      "photo": "T\u00fcrkiye\u2019de K\u0131z\u0131lay kan ba\u011f\u0131\u015f\u0131 arac\u0131 \u2022 2023"
+    }
+  },
+  {
+    "file": "01-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "b",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 19,
+      "blinks": [
+        [
+          1.77,
+          0.195
+        ]
+      ],
+      "audioRms": 0.04167655110359192
+    }
+  },
+  {
+    "file": "02-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 27,
+      "blinks": [
+        [
+          1.9400000000000002,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.045688696205616
+    }
+  },
+  {
+    "file": "02-10.mp4",
+    "frames": 324,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "02-11.mp4",
+    "frames": 324,
+    "audit": {
+      "visual": "photo",
+      "photo": "Ala\u015fehir Ovas\u0131 \u2022 18.04.1988"
+    }
+  },
+  {
+    "file": "02-12.mp4",
+    "frames": 325,
+    "audit": {
+      "visual": "photo",
+      "photo": "T\u00fcrkiye\u2019de K\u0131z\u0131lay kan ba\u011f\u0131\u015f\u0131 arac\u0131 \u2022 2023"
+    }
+  },
+  {
+    "file": "02-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 20,
+      "blinks": [
+        [
+          1.9400000000000002,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.04674416780471802
+    }
+  },
+  {
+    "file": "03-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "a",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 32,
+      "blinks": [
+        [
+          2.1100000000000003,
+          0.17
+        ]
+      ],
+      "audioRms": 0.057198744267225266
+    }
+  },
+  {
+    "file": "03-10.mp4",
+    "frames": 410,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "03-11.mp4",
+    "frames": 411,
+    "audit": {
+      "visual": "photo",
+      "photo": "Soma\u2019n\u0131n Manisa i\u00e7indeki konumu \u2022 2010"
+    }
+  },
+  {
+    "file": "03-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "a",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 14,
+      "blinks": [
+        [
+          2.1100000000000003,
+          0.17
+        ]
+      ],
+      "audioRms": 0.040580589324235916
+    }
+  },
+  {
+    "file": "04-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "b",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 29,
+      "blinks": [
+        [
+          2.2800000000000002,
+          0.195
+        ]
+      ],
+      "audioRms": 0.048230428248643875
+    }
+  },
+  {
+    "file": "04-10.mp4",
+    "frames": 172,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "04-11.mp4",
+    "frames": 172,
+    "audit": {
+      "visual": "photo",
+      "photo": "Manisa \u015fehir g\u00f6r\u00fcn\u00fcm\u00fc \u2022 2007"
+    }
+  },
+  {
+    "file": "04-12.mp4",
+    "frames": 172,
+    "audit": {
+      "visual": "photo",
+      "photo": "Manisa Kuvay\u0131 Milliye ve Cumhuriyet An\u0131t\u0131 \u2022 29.04.2024"
+    }
+  },
+  {
+    "file": "04-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "b",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 16,
+      "blinks": [
+        [
+          2.2800000000000002,
+          0.195
+        ]
+      ],
+      "audioRms": 0.04284883663058281
+    }
+  },
+  {
+    "file": "05-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "c",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 28,
+      "blinks": [
+        [
+          2.45,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.05194318667054176
+    }
+  },
+  {
+    "file": "05-10.mp4",
+    "frames": 299,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "05-11.mp4",
+    "frames": 300,
+    "audit": {
+      "visual": "photo",
+      "photo": "Manisa \u015fehir g\u00f6r\u00fcn\u00fcm\u00fc \u2022 2007"
+    }
+  },
+  {
+    "file": "05-12.mp4",
+    "frames": 300,
+    "audit": {
+      "visual": "photo",
+      "photo": "Manisa Kuvay\u0131 Milliye ve Cumhuriyet An\u0131t\u0131 \u2022 29.04.2024"
+    }
+  },
+  {
+    "file": "05-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "c",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 18,
+      "blinks": [
+        [
+          2.45,
+          0.22000000000000003
+        ]
+      ],
+      "audioRms": 0.04357891157269478
+    }
+  },
+  {
+    "file": "06-00.mp4",
+    "frames": 120,
+    "audit": {
+      "shot": "a",
+      "frames": 120,
+      "seconds": 4.0,
+      "visemes": 28,
+      "blinks": [
+        [
+          2.62,
+          0.17
+        ]
+      ],
+      "audioRms": 0.04901774600148201
+    }
+  },
+  {
+    "file": "06-10.mp4",
+    "frames": 466,
+    "audit": {
+      "visual": "fact card",
+      "photo": null
+    }
+  },
+  {
+    "file": "06-11.mp4",
+    "frames": 467,
+    "audit": {
+      "visual": "photo",
+      "photo": "T\u00fcrkiye\u2019de K\u0131z\u0131lay kan ba\u011f\u0131\u015f\u0131 arac\u0131 \u2022 2023"
+    }
+  },
+  {
+    "file": "06-02.mp4",
+    "frames": 90,
+    "audit": {
+      "shot": "a",
+      "frames": 90,
+      "seconds": 3.0,
+      "visemes": 14,
+      "blinks": [
+        [
+          2.62,
+          0.17
+        ]
+      ],
+      "audioRms": 0.03680738806724548
+    }
+  }
+]

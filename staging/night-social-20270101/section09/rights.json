@@ -1,0 +1,69 @@
+{
+  "date": "2027-01-01",
+  "title": "Gece Bülteni • Manisa dayanışma ve kamu hizmeti",
+  "photos": {
+    "alasehir": {
+      "file": "alasehir.jpg",
+      "label": "Alaşehir Ovası • 18.04.1988",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ala%C5%9Fehir_Ovas%C4%B1_18_04_1988_Gediz-Graben_mit_Bozda%C4%9Flar_(G%C3%B6zl%C3%BCbaba_Da%C4%9F%C4%B1).jpg",
+      "credit": "Volker Höhfeld",
+      "note": "Temsili görsel; önceki tarihli fotoğraf veya konum haritası | https://creativecommons.org/licenses/by-sa/4.0",
+      "visualKind": "representative",
+      "sha256": "58115571597816f271e041c759b2ab854d3e69b64b9d37dbda3945e07a46e129",
+      "originalAssetSha256": "5e038dbc62d5f37a965d9a5ce3c176679bb5d38da768e5ef4fc42559b8a2536b"
+    },
+    "kan": {
+      "file": "kan.jpg",
+      "label": "Türkiye’de Kızılay kan bağışı aracı • 2023",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_blood_collection_bus_(bloodmobile)_inTurkey_(PB32).jpg",
+      "credit": "Zalasem1",
+      "note": "Temsili görsel; önceki tarihli fotoğraf veya konum haritası | https://creativecommons.org/licenses/by/4.0",
+      "visualKind": "representative",
+      "sha256": "f7eee1aa55be4e4597f99829753e965bb48ef8677a37eae3bdbaed518d2cf3d5",
+      "originalAssetSha256": "e02b434262154194189c2c06fcb846cff7a11a219824525edfff4e04ce5df100"
+    },
+    "soma": {
+      "file": "soma.jpg",
+      "label": "Soma’nın Manisa içindeki konumu • 2010",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Manisa_location_Soma.svg",
+      "credit": "The Emirr",
+      "note": "Temsili görsel; önceki tarihli fotoğraf veya konum haritası | https://creativecommons.org/licenses/by/3.0",
+      "visualKind": "representative",
+      "sha256": "739a4543f4f42f36c8acde4e67c4173b5afa073f12e41f467a52e28f2185f880",
+      "originalAssetSha256": "b54924df0b622e1032038b484d0326f554457f6698abcecabb691c8a60ae174d"
+    },
+    "manisa2": {
+      "file": "manisa2.jpg",
+      "label": "Manisa şehir görünümü • 2007",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Manisa_-_cityscape_6129.jpg",
+      "credit": "Dosseman",
+      "note": "Temsili görsel; önceki tarihli fotoğraf veya konum haritası | https://creativecommons.org/licenses/by-sa/4.0",
+      "visualKind": "representative",
+      "sha256": "695658a79e4a68761151572a88b4fcbee856e71ecf8d29fa1ceb21cd3ef501c7",
+      "originalAssetSha256": "25b31c185c1cdff04c3d4967eb2f0657a16ccefad2033f3976ee55c586d09040"
+    },
+    "manisa": {
+      "file": "manisa.jpg",
+      "label": "Manisa Kuvayı Milliye ve Cumhuriyet Anıtı • 29.04.2024",
+      "credit": "BSRF",
+      "license": "CC BY-SA 4.0",
+      "note": "Kent görüntüsü. creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuva-yi_Milliye_Monument_01.jpg",
+      "sha256": "0550a8e9b77bb255105d5cb3aa66f4df328396dc1f9ced9456798b9c4535f602",
+      "visualKind": "representative"
+    }
+  },
+  "facts": [
+    "https://www.kanalf.com.tr/haber/turk-kizilay-alasehir-subesi-2026-da-ihtiyac-sahiplerine-nakdi-ve-ayni-destek-verdi",
+    "https://enkayseri.com/haber/64557/alasehir-kizilay-dan-2026-da-milyonluk-yardim-seferberligi",
+    "https://www.saraymedya.com/haber/kaymakam-koc-yeni-yila-gorevde-girenlere-ziyaret-etti_340440/",
+    "https://yerel-haberler.haberturk.com/manisa-haberleri/manisa-valisi-ozkan-yilbasi-tedbirlerini-inceledi-119567863",
+    "https://www.denizlihaber.com/egeden/turkiyede-ilk-kez-manisa-il-tarim-ve-orman-mudurlugu-bebek-dostu-oldu/",
+    "https://www.kizilay.org.tr/Haber/KurumsalHaberDetay/8270"
+  ],
+  "rights": "Original Turkish news script. Verified dated sources, prior photos and map explicitly labelled TEMSİLİ GÖRSEL. No music, no agency photographs."
+}
