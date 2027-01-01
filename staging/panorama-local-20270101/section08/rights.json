@@ -1,0 +1,49 @@
+{
+  "date": "2027-01-01",
+  "programme": "Spor Panorama",
+  "section": "United Cup kesin sonucu ve Akhisar amatör futbol analizi",
+  "sources": [
+    "https://www.unitedcup.com/en/media/news/croatia-kazakhstan-united-cup-2027-friday",
+    "https://www.unitedcup.com/en/about/overview",
+    "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2",
+    "https://www.tff.org/default.aspx?pageID=1000"
+  ],
+  "images": [
+    {
+      "title": "Dino Prižmić (2023 French Open) 03.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dino_Pri%C5%BEmi%C4%87_%282023_French_Open%29_03.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Dino_Pri%C5%BEmi%C4%87_%282023_French_Open%29_03.jpg/960px-Dino_Pri%C5%BEmi%C4%87_%282023_French_Open%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Hameltion",
+      "originalSha256": "66f918f69cf2db8035a6d6ebfec449c6430759e9cdad82b4a1c8394ef0f1ffb5",
+      "sha256": "8e63330742b7c017f6d386ecb6b397a098433fed4fe3c776f3ae5e3fdc1de376",
+      "archive_label": "2023 • Dino Prižmić",
+      "attribution": "Resized to 720px and re-encoded JPEG only; archive date and license credited."
+    },
+    {
+      "title": "Yulia Putintseva (53807182958).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Yulia_Putintseva_%2853807182958%29.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Yulia_Putintseva_%2853807182958%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "author": "Peter Menzel",
+      "originalSha256": "736d0cd52a554e373c7514c999de70c79e0a13b188efcd0212b245729fa9c33d",
+      "sha256": "070cb3146756ce339cd94d83fccd3b00615f4db30dd39a9c50433b2a280a2864",
+      "archive_label": "2024 • Yulia Putintseva",
+      "attribution": "Resized to 720px and re-encoded JPEG only; archive date and license credited."
+    },
+    {
+      "title": "Spor Toto Akhisar Stadyumu 20181118 (1).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Spor_Toto_Akhisar_Stadyumu_20181118_(1).jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Spor_Toto_Akhisar_Stadyumu_20181118_%281%29.jpg/960px-Spor_Toto_Akhisar_Stadyumu_20181118_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Sakhalinio",
+      "sha256": "85ea74b0d52c1646a7abed31a7a85049b119a4174490a59e6c0d9c699d0f3cde",
+      "attribution": "Original photo resized only for editorial context; no endorsement; archive date displayed."
+    }
+  ],
+  "audio": "Original Kayalıoğluspor TV Turkish dialogue, approved distinct Yazgi-TTS voices; no music.",
+  "editorial": "United Cup 13.12 confirmed final; Akhisar table dated 27 December, 10 January fixture planned; 3 January match programme ASKF weekly bulletin. Original analysis."
+}
