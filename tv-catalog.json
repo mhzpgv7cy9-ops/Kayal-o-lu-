@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T08:13:50Z",
+  "updatedAt": "2027-01-01T08:18:34Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -4050,6 +4050,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "Münevver V7, 1 Ocak 2027, doğrulanmış yerel voleybol, basketbol ve tenis, özgün grafikler. 720p30 H264 AAC48 stereo, -18.1 LUFS, -3.3 dBTP tam decode, SHA ve görsel doğrulandı. Müziksiz.",
       "publishedAt": "2027-01-01T08:13:50Z"
+    },
+    {
+      "id": "055eaefc7d0a80f6492f510c466104ee907e450425b71cc891e70e722a3ae501",
+      "sha256": "055eaefc7d0a80f6492f510c466104ee907e450425b71cc891e70e722a3ae501",
+      "title": "Öğle Haberleri | 1 Ocak yayın akışı",
+      "type": "programme",
+      "date": "2027-01-01",
+      "durationSeconds": 75,
+      "bytes": 2986614,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9083450e07ca169e68edf91ecf66c4bb44855364/staging/noon-guide-20270101/section09/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/9083450e07ca169e68edf91ecf66c4bb44855364/staging/noon-guide-20270101/section09/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Münevver V7 özgün sesli günlük yayın akışı. 720p30 H264 AAC48 stereo; tam decode, SHA ve örnek kare doğrulandı; gerçek program akışı, müziksiz.",
+      "publishedAt": "2027-01-01T08:18:34Z"
     }
   ],
   "retiredIds": [
