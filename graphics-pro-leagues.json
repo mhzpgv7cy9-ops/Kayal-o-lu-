@@ -1,1 +1,3754 @@
-{"source":"Profesyonel ligler","checkedAt":"2026-12-31T05:00:57+03:00","schema":1,"groups":[{"sourceUrls":["https://www.tff.org/Default.aspx?pageID=198","https://www.tff.org/Default.aspx?pageID=198&hafta=16","https://www.tff.org/Default.aspx?pageID=198&hafta=17"],"league":6,"source":"TFF","name":"Türkiye Süper Lig","standings":[{"played":16,"rank":1,"gd":18,"points":39,"team":"GALATASARAY A.Ş."},{"points":35,"team":"BEŞİKTAŞ A.Ş.","played":16,"rank":2,"gd":22},{"played":16,"gd":20,"rank":3,"points":34,"team":"TRABZONSPOR A.Ş."},{"points":33,"team":"AMED SPORTİF FAALİYETLER","gd":19,"rank":4,"played":16},{"played":16,"rank":5,"gd":7,"points":30,"team":"KOCAELİSPOR"},{"gd":24,"rank":6,"played":16,"team":"FENERBAHÇE A.Ş.","points":28},{"team":"KASIMPAŞA A.Ş.","points":28,"played":16,"gd":7,"rank":7},{"played":16,"gd":6,"rank":8,"points":25,"team":"İSTANBUL BAŞAKŞEHİR FK"},{"team":"ÇAYKUR RİZESPOR A.Ş.","points":23,"played":16,"rank":9,"gd":-2},{"team":"GÖZTEPE A.Ş.","points":22,"played":16,"gd":2,"rank":10},{"team":"GENÇLERBİRLİĞİ","points":18,"gd":-10,"rank":11,"played":16},{"played":16,"rank":12,"gd":-8,"points":17,"team":"TÜMOSAN KONYASPOR"},{"rank":13,"gd":-11,"played":16,"points":16,"team":"ARCA ÇORUM FK"},{"played":16,"rank":14,"gd":-12,"points":16,"team":"ERZURUMSPOR FK"},{"points":14,"team":"CORENDON ALANYASPOR","played":16,"gd":-12,"rank":15},{"team":"SAMSUNSPOR A.Ş.","points":14,"played":16,"gd":-17,"rank":16},{"gd":-16,"rank":17,"played":16,"points":9,"team":"GAZİANTEP FUTBOL KULÜBÜ A.Ş."},{"gd":-37,"rank":18,"played":16,"team":"EYÜPSPOR","points":4}],"previous":{"week":16,"fixtureAt":"2026-12-30T17:48:37+03:00","matches":[{"away":"FENERBAHÇE A.Ş.","home":"KASIMPAŞA A.Ş.","status":"Oynandı","date":"2026-12-18","score":"0 - 0","time":"20:00"},{"home":"AMED SPORTİF FAALİYETLER","status":"Oynandı","away":"GÖZTEPE A.Ş.","date":"2026-12-18","time":"20:00","score":"3 - 0"},{"time":"13:30","score":"1 - 0","status":"Oynandı","home":"TÜMOSAN KONYASPOR","away":"EYÜPSPOR","date":"2026-12-19"},{"date":"2026-12-19","time":"16:00","status":"Oynandı","home":"İSTANBUL BAŞAKŞEHİR FK","away":"ERZURUMSPOR FK","score":"1 - 1"},{"score":"1 - 1","away":"CORENDON ALANYASPOR","status":"Oynandı","home":"GALATASARAY A.Ş.","time":"19:00","date":"2026-12-19"},{"score":"2 - 1","away":"ARCA ÇORUM FK","home":"GENÇLERBİRLİĞİ","status":"Oynandı","time":"13:30","date":"2026-12-20"},{"score":"1 - 1","time":"16:00","date":"2026-12-20","away":"GAZİANTEP FUTBOL KULÜBÜ A.Ş.","status":"Oynandı","home":"SAMSUNSPOR A.Ş."},{"away":"ÇAYKUR RİZESPOR A.Ş.","status":"Oynandı","home":"BEŞİKTAŞ A.Ş.","score":"3 - 0","date":"2026-12-20","time":"19:00"},{"score":"0 - 1","time":"20:00","date":"2026-12-21","away":"KOCAELİSPOR","home":"TRABZONSPOR A.Ş.","status":"Oynandı"}]},"fixture":{"week":17,"fixtureAt":"2026-12-30T17:48:37+03:00","matches":[{"score":"—","time":"20:00","away":"GALATASARAY A.Ş.","status":"Programlandı","home":"GAZİANTEP FUTBOL KULÜBÜ A.Ş.","date":"2027-01-15"},{"time":"16:00","date":"2027-01-16","score":"—","home":"ARCA ÇORUM FK","status":"Programlandı","away":"TÜMOSAN KONYASPOR"},{"score":"—","away":"AMED SPORTİF FAALİYETLER","status":"Programlandı","home":"FENERBAHÇE A.Ş.","time":"19:00","date":"2027-01-16"},{"date":"2027-01-17","away":"GENÇLERBİRLİĞİ","home":"ÇAYKUR RİZESPOR A.Ş.","status":"Programlandı","score":"—","time":"13:30"},{"away":"SAMSUNSPOR A.Ş.","status":"Programlandı","home":"EYÜPSPOR","date":"2027-01-17","score":"—","time":"16:00"},{"time":"16:00","score":"—","status":"Programlandı","home":"ERZURUMSPOR FK","away":"TRABZONSPOR A.Ş.","date":"2027-01-17"},{"home":"GÖZTEPE A.Ş.","status":"Programlandı","away":"BEŞİKTAŞ A.Ş.","date":"2027-01-17","time":"19:00","score":"—"},{"score":"—","home":"CORENDON ALANYASPOR","status":"Programlandı","away":"İSTANBUL BAŞAKŞEHİR FK","time":"20:00","date":"2027-01-18"},{"time":"20:00","score":"—","date":"2027-01-18","status":"Programlandı","home":"KOCAELİSPOR","away":"KASIMPAŞA A.Ş."}]},"id":101,"standingsAt":"2026-12-30T17:48:37+03:00"},{"league":6,"sourceUrls":["https://www.tff.org/Default.aspx?pageID=142","https://www.tff.org/Default.aspx?pageID=142&hafta=19","https://www.tff.org/Default.aspx?pageID=142&hafta=20"],"name":"Türkiye 1. Lig","standings":[{"points":45,"team":"BURSASPOR","played":19,"gd":27,"rank":1},{"team":"METRO HOLDİNG KAYSERİSPOR","points":38,"played":19,"rank":2,"gd":24},{"rank":3,"gd":9,"played":19,"team":"ALAGÖZ HOLDİNG IĞDIR FUTBOL KULÜBÜ","points":38},{"played":19,"gd":9,"rank":4,"points":36,"team":"BATMAN PETROL SPOR A.Ş."},{"gd":15,"rank":5,"played":19,"points":33,"team":"TURKA ESENLER EROKSPOR"},{"played":19,"gd":12,"rank":6,"points":33,"team":"BODRUM FK"},{"gd":10,"rank":7,"played":19,"team":"KEÇTAŞ ANKARA KEÇİÖRENGÜCÜ","points":33},{"played":19,"rank":8,"gd":1,"team":"ANTALYASPOR A.Ş.","points":27},{"played":19,"gd":1,"rank":9,"points":27,"team":"MARDİN 1969 SPOR"},{"rank":10,"gd":3,"played":19,"team":"MISIRLICOMTR FATİH KARAGÜMRÜK A.Ş.","points":26},{"played":19,"rank":11,"gd":4,"team":"EMİNEVİM ÜMRANİYESPOR","points":25},{"team":"MUĞLASPOR KULÜBÜ","points":25,"played":19,"rank":12,"gd":-7},{"points":21,"team":"MANİSA FUTBOL KULÜBÜ","gd":2,"rank":13,"played":19},{"points":21,"team":"SMS GRUP SARIYER","rank":14,"gd":-11,"played":19},{"team":"BANDIRMA SPOR","points":18,"played":19,"gd":-11,"rank":15},{"points":18,"team":"ORFA YAPI PENDİKSPOR FUTBOL A.Ş.","rank":16,"gd":-11,"played":19},{"points":17,"team":"ARTI DEĞER VAN SPOR FUTBOL KULÜBÜ","played":19,"gd":-13,"rank":17},{"gd":-18,"rank":18,"played":19,"team":"İSTANBULSPOR A.Ş.","points":17},{"rank":19,"gd":-17,"played":19,"points":13,"team":"EKENLER BETON SİVASSPOR"},{"played":19,"gd":-29,"rank":20,"points":6,"team":"BOLUSPOR"}],"source":"TFF","previous":{"fixtureAt":"2026-12-30T17:48:37+03:00","matches":[{"date":"2026-12-18","status":"Oynandı","home":"BURSASPOR","away":"EMİNEVİM ÜMRANİYESPOR","time":"20:00","score":"2 - 0"},{"score":"3 - 2","time":"13:30","away":"ANTALYASPOR A.Ş.","home":"BATMAN PETROL SPOR A.Ş.","status":"Oynandı","date":"2026-12-19"},{"away":"BOLUSPOR","home":"METRO HOLDİNG KAYSERİSPOR","status":"Oynandı","score":"1 - 1","date":"2026-12-19","time":"16:00"},{"home":"TURKA ESENLER EROKSPOR","status":"Oynandı","away":"BANDIRMA SPOR","date":"2026-12-19","time":"16:00","score":"8 - 1"},{"time":"19:00","date":"2026-12-19","score":"1 - 2","home":"MISIRLICOMTR FATİH KARAGÜMRÜK A.Ş.","status":"Oynandı","away":"BODRUM FK"},{"date":"2026-12-20","time":"13:30","away":"EKENLER BETON SİVASSPOR","home":"İSTANBULSPOR A.Ş.","status":"Oynandı","score":"3 - 0"},{"time":"16:00","score":"2 - 0","status":"Oynandı","home":"ALAGÖZ HOLDİNG IĞDIR FUTBOL KULÜBÜ","away":"ARTI DEĞER VAN SPOR FUTBOL KULÜBÜ","date":"2026-12-20"},{"score":"1 - 3","time":"19:00","away":"KEÇTAŞ ANKARA KEÇİÖRENGÜCÜ","home":"MUĞLASPOR KULÜBÜ","status":"Oynandı","date":"2026-12-20"},{"date":"2026-12-21","time":"17:00","status":"Oynandı","home":"MARDİN 1969 SPOR","away":"ORFA YAPI PENDİKSPOR FUTBOL A.Ş.","score":"1 - 1"},{"away":"SMS GRUP SARIYER","home":"MANİSA FUTBOL KULÜBÜ","status":"Oynandı","date":"2026-12-21","score":"6 - 2","time":"20:00"}],"week":19},"fixture":{"week":20,"fixtureAt":"2026-12-30T17:48:37+03:00","matches":[{"score":"—","time":"20:00","away":"BODRUM FK","status":"Programlandı","home":"BURSASPOR","date":"2027-01-08"},{"away":"EMİNEVİM ÜMRANİYESPOR","home":"MARDİN 1969 SPOR","status":"Programlandı","score":"—","date":"2027-01-09","time":"13:30"},{"score":"—","time":"16:00","away":"ANTALYASPOR A.Ş.","status":"Programlandı","home":"KEÇTAŞ ANKARA KEÇİÖRENGÜCÜ","date":"2027-01-09"},{"away":"BANDIRMA SPOR","home":"İSTANBULSPOR A.Ş.","status":"Programlandı","date":"2027-01-09","score":"—","time":"16:00"},{"date":"2027-01-09","away":"EKENLER BETON SİVASSPOR","status":"Programlandı","home":"TURKA ESENLER EROKSPOR","score":"—","time":"19:00"},{"time":"13:30","date":"2027-01-10","score":"—","away":"ORFA YAPI PENDİKSPOR FUTBOL A.Ş.","status":"Programlandı","home":"BATMAN PETROL SPOR A.Ş."},{"time":"16:00","score":"—","date":"2027-01-10","status":"Programlandı","home":"MISIRLICOMTR FATİH KARAGÜMRÜK A.Ş.","away":"ALAGÖZ HOLDİNG IĞDIR FUTBOL KULÜBÜ"},{"time":"16:00","date":"2027-01-10","score":"—","home":"METRO HOLDİNG KAYSERİSPOR","status":"Programlandı","away":"ARTI DEĞER VAN SPOR FUTBOL KULÜBÜ"},{"away":"BOLUSPOR","home":"MANİSA FUTBOL KULÜBÜ","status":"Programlandı","date":"2027-01-10","score":"—","time":"19:00"},{"time":"20:00","score":"—","status":"Programlandı","home":"MUĞLASPOR KULÜBÜ","away":"SMS GRUP SARIYER","date":"2027-01-11"}]},"id":102,"standingsAt":"2026-12-30T17:48:37+03:00"},{"league":6,"sourceUrls":["https://www.tff.org/Default.aspx?pageID=976&grupID=3541","https://www.tff.org/Default.aspx?pageID=976&grupID=3541&hafta=17","https://www.tff.org/Default.aspx?pageID=976&grupID=3541&hafta=18"],"standings":[{"played":17,"gd":36,"rank":1,"points":42,"team":"SEZA ÇİMENTO ELAZIĞSPOR"},{"team":"MUŞ SPOR KULÜBÜ","points":39,"played":17,"rank":2,"gd":32},{"played":17,"gd":23,"rank":3,"team":"GÜZİDE GEBZE SPOR KULÜBÜ","points":39},{"points":35,"team":"KIZILKAYA TARIM ŞANLIURFASPOR","gd":19,"rank":4,"played":17},{"team":"ALİAĞA FUTBOL A.Ş.","points":35,"played":17,"rank":5,"gd":9},{"gd":6,"rank":6,"played":17,"team":"İNEGÖL KAFKAS SPOR KULÜBÜ","points":30},{"rank":7,"gd":1,"played":17,"points":27,"team":"ÇORLU SPOR 1947"},{"points":25,"team":"SEBAT SPOR KULÜBÜ","rank":8,"gd":16,"played":17},{"team":"EFOR ÇAY ERBAASPOR","points":24,"gd":6,"rank":9,"played":17},{"played":17,"gd":4,"rank":10,"points":24,"team":"68 AKSARAY BELEDİYE SPOR"},{"played":17,"gd":0,"rank":11,"team":"ANKARASPOR","points":22},{"played":17,"rank":12,"gd":-5,"team":"SOMASPOR","points":19},{"points":19,"team":"ISBAŞ ISPARTA 32 SPOR KULÜBÜ","played":17,"rank":13,"gd":-10},{"points":19,"team":"MENEMEN FUTBOL KULÜBÜ","played":17,"rank":14,"gd":-10},{"team":"GMG KASTAMONUSPOR","points":5,"rank":15,"gd":-45,"played":17},{"points":3,"team":"ARKENT ARNAVUTKÖY BELEDİYESİ FUTBOL SK","played":17,"gd":-25,"rank":16},{"played":17,"rank":17,"gd":-35,"points":-10,"team":"HATAYSPOR"},{"team":"ADANA DEMİRSPOR A.Ş.","points":-68,"played":17,"gd":-22,"rank":18}],"name":"Türkiye 2. Lig · Beyaz Grup","source":"TFF","fixture":{"matches":[{"time":"13:00","score":"—","date":"2027-01-16","status":"Programlandı","home":"ANKARASPOR","away":"KIZILKAYA TARIM ŞANLIURFASPOR"},{"away":"HATAYSPOR","home":"GÜZİDE GEBZE SPOR KULÜBÜ","status":"Programlandı","score":"—","date":"2027-01-16","time":"13:00"},{"date":"2027-01-16","time":"13:00","status":"Programlandı","home":"İNEGÖL KAFKAS SPOR KULÜBÜ","away":"MENEMEN FUTBOL KULÜBÜ","score":"—"},{"date":"2027-01-16","home":"ADANA DEMİRSPOR A.Ş.","status":"Programlandı","away":"ISBAŞ ISPARTA 32 SPOR KULÜBÜ","time":"15:30","score":"—"},{"score":"—","time":"13:00","away":"EFOR ÇAY ERBAASPOR","home":"MUŞ SPOR KULÜBÜ","status":"Programlandı","date":"2027-01-17"},{"status":"Programlandı","home":"ÇORLU SPOR 1947","away":"GMG KASTAMONUSPOR","score":"—","date":"2027-01-17","time":"13:00"},{"date":"2027-01-17","status":"Programlandı","home":"68 AKSARAY BELEDİYE SPOR","away":"SOMASPOR","time":"13:00","score":"—"},{"date":"2027-01-17","time":"13:00","away":"SEZA ÇİMENTO ELAZIĞSPOR","home":"SEBAT SPOR KULÜBÜ","status":"Programlandı","score":"—"},{"date":"2027-01-17","status":"Programlandı","home":"ALİAĞA FUTBOL A.Ş.","away":"ARKENT ARNAVUTKÖY BELEDİYESİ FUTBOL SK","time":"15:30","score":"—"}],"fixtureAt":"2026-12-30T17:48:37+03:00","week":18},"previous":{"fixtureAt":"2026-12-30T17:48:37+03:00","matches":[{"status":"Oynandı","home":"MUŞ SPOR KULÜBÜ","away":"KIZILKAYA TARIM ŞANLIURFASPOR","score":"0 - 0","date":"2026-12-19","time":"13:00"},{"score":"5 - 1","time":"13:00","date":"2026-12-19","away":"MENEMEN FUTBOL KULÜBÜ","status":"Oynandı","home":"68 AKSARAY BELEDİYE SPOR"},{"score":"2 - 0","time":"15:00","date":"2026-12-19","away":"HATAYSPOR","status":"Oynandı","home":"ALİAĞA FUTBOL A.Ş."},{"away":"ÇORLU SPOR 1947","status":"Oynandı","home":"GÜZİDE GEBZE SPOR KULÜBÜ","date":"2026-12-19","score":"3 - 0","time":"15:00"},{"date":"2026-12-19","home":"SOMASPOR","status":"Oynandı","away":"GMG KASTAMONUSPOR","time":"15:30","score":"4 - 0"},{"time":"13:00","score":"2 - 2","date":"2026-12-20","home":"ADANA DEMİRSPOR A.Ş.","status":"Oynandı","away":"ARKENT ARNAVUTKÖY BELEDİYESİ FUTBOL SK"},{"score":"3 - 4","time":"13:00","date":"2026-12-20","away":"ISBAŞ ISPARTA 32 SPOR KULÜBÜ","home":"SEBAT SPOR KULÜBÜ","status":"Oynandı"},{"time":"13:00","score":"0 - 3","date":"2026-12-20","home":"ANKARASPOR","status":"Oynandı","away":"SEZA ÇİMENTO ELAZIĞSPOR"},{"away":"EFOR ÇAY ERBAASPOR","status":"Oynandı","home":"İNEGÖL KAFKAS SPOR KULÜBÜ","score":"2 - 1","date":"2026-12-20","time":"15:00"}],"week":17},"standingsAt":"2026-12-30T17:48:37+03:00","id":103},{"id":104,"standingsAt":"2026-12-30T17:48:37+03:00","previous":{"matches":[{"score":"3 - 2","time":"13:00","date":"2026-12-19","away":"KCT 1461 TRABZON FK","home":"ERZİNCAN FUTBOL YATIRIMLARI A.Ş.","status":"Oynandı"},{"score":"1 - 1","time":"15:00","away":"ADANA 01 FUTBOL KULÜBÜ SK","status":"Oynandı","home":"BEYOĞLU YENİ ÇARŞI SPOR FAALİYETLERİ A.Ş.","date":"2026-12-19"},{"date":"2026-12-20","time":"13:00","away":"AKEDAŞ KAHRAMANMARAŞ İSTİKLAL SPOR","home":"EKİNCİLER İSKENDERUNSPOR A.Ş.","status":"Oynandı","score":"0 - 3"},{"away":"SULTAN SU İNEGÖLSPOR","home":"ANKARA DEMİRSPOR","status":"Oynandı","date":"2026-12-20","score":"3 - 2","time":"13:00"},{"date":"2026-12-20","time":"14:00","away":"KARACABEY BELEDİYE SPOR A.Ş.","status":"Oynandı","home":"12 BİNGÖL SPOR","score":"1 - 3"},{"time":"15:00","date":"2026-12-20","score":"2 - 1","status":"Oynandı","home":"KIRKLARELİSPOR","away":"KÜTAHYASPOR FUTBOL SPOR KULÜBÜ"},{"score":"2 - 3","time":"15:30","away":"MKE ANKARAGÜCÜ","home":"52 ORDUSPOR FK","status":"Oynandı","date":"2026-12-20"},{"score":"0 - 1","away":"FETHİYESPOR","home":"SAKARYASPOR A.Ş.","status":"Oynandı","time":"15:30","date":"2026-12-20"}],"fixtureAt":"2026-12-30T17:48:37+03:00","week":17},"fixture":{"matches":[{"time":"13:00","score":"—","date":"2027-01-16","home":"SAKARYASPOR A.Ş.","status":"Programlandı","away":"KCT 1461 TRABZON FK"},{"date":"2027-01-16","status":"Programlandı","home":"BEYOĞLU YENİ ÇARŞI SPOR FAALİYETLERİ A.Ş.","away":"AKEDAŞ KAHRAMANMARAŞ İSTİKLAL SPOR","time":"13:00","score":"—"},{"score":"—","home":"SERİK SPOR FUTBOL A.Ş.","status":"Programlandı","away":"KARACABEY BELEDİYE SPOR A.Ş.","time":"13:00","date":"2027-01-17"},{"time":"13:00","score":"—","date":"2027-01-17","status":"Programlandı","home":"ANKARA DEMİRSPOR","away":"MKE ANKARAGÜCÜ"},{"score":"—","home":"12 BİNGÖL SPOR","status":"Programlandı","away":"SULTAN SU İNEGÖLSPOR","time":"13:00","date":"2027-01-17"},{"status":"Programlandı","home":"EKİNCİLER İSKENDERUNSPOR A.Ş.","away":"KÜTAHYASPOR FUTBOL SPOR KULÜBÜ","date":"2027-01-17","time":"13:00","score":"—"},{"date":"2027-01-17","home":"ERZİNCAN FUTBOL YATIRIMLARI A.Ş.","status":"Programlandı","away":"ADANA 01 FUTBOL KULÜBÜ SK","time":"15:30","score":"—"},{"time":"15:30","date":"2027-01-17","score":"—","away":"FETHİYESPOR","status":"Programlandı","home":"52 ORDUSPOR FK"}],"fixtureAt":"2026-12-30T17:48:37+03:00","week":18},"standings":[{"team":"52 ORDUSPOR FK","points":34,"gd":16,"rank":1,"played":16},{"points":33,"team":"ERZİNCAN FUTBOL YATIRIMLARI A.Ş.","rank":2,"gd":12,"played":16},{"played":16,"rank":3,"gd":18,"points":31,"team":"BEYOĞLU YENİ ÇARŞI SPOR FAALİYETLERİ A.Ş."},{"played":16,"gd":14,"rank":4,"team":"ANKARA DEMİRSPOR","points":29},{"played":16,"gd":14,"rank":5,"points":29,"team":"AKEDAŞ KAHRAMANMARAŞ İSTİKLAL SPOR"},{"rank":6,"gd":10,"played":16,"points":29,"team":"SAKARYASPOR A.Ş."},{"played":16,"gd":7,"rank":7,"points":26,"team":"ADANA 01 FUTBOL KULÜBÜ SK"},{"points":26,"team":"KARACABEY BELEDİYE SPOR A.Ş.","played":16,"gd":-1,"rank":8},{"gd":-2,"rank":9,"played":16,"team":"KÜTAHYASPOR FUTBOL SPOR KULÜBÜ","points":25},{"rank":10,"gd":3,"played":16,"team":"KCT 1461 TRABZON FK","points":24},{"played":16,"gd":1,"rank":11,"points":17,"team":"MKE ANKARAGÜCÜ"},{"points":17,"team":"KIRKLARELİSPOR","played":16,"rank":12,"gd":-8},{"team":"12 BİNGÖL SPOR","points":17,"played":16,"rank":13,"gd":-8},{"points":17,"team":"FETHİYESPOR","played":16,"gd":-11,"rank":14},{"rank":15,"gd":-13,"played":16,"team":"SULTAN SU İNEGÖLSPOR","points":8},{"played":16,"gd":-14,"rank":16,"points":8,"team":"SERİK SPOR FUTBOL A.Ş."},{"team":"EKİNCİLER İSKENDERUNSPOR A.Ş.","points":-1,"played":16,"rank":17,"gd":-38}],"name":"Türkiye 2. Lig · Kırmızı Grup","source":"TFF","league":6,"sourceUrls":["https://www.tff.org/Default.aspx?pageID=976&grupID=3542","https://www.tff.org/Default.aspx?pageID=976&grupID=3542&hafta=17","https://www.tff.org/Default.aspx?pageID=976&grupID=3542&hafta=18"]},{"fixture":{"week":18,"matches":[{"score":"—","home":"BÜYÜKÇEKMECE GÜCÜ FK SPOR A.Ş.","status":"Programlandı","away":"SİLİVRİSPOR","time":"13:00","date":"2027-01-16"},{"date":"2027-01-16","time":"13:00","away":"KDZ.EREĞLİ 1980 SPOR KULÜBÜ","status":"Programlandı","home":"FATSA BELEDİYESPOR","score":"—"},{"time":"13:00","date":"2027-01-16","score":"—","home":"DÜZCE CAM DÜZCESPOR","status":"Programlandı","away":"ORDUSPOR 1967 A.Ş."},{"date":"2027-01-17","away":"KARABÜK İDMANYURDU SPOR","home":"KARTAL BULVAR KARTALİMEN SPOR A.Ş.","status":"Programlandı","score":"—","time":"13:00"},{"date":"2027-01-17","time":"13:00","away":"GALATA SPOR KULÜBÜ","home":"PAZARSPOR","status":"Programlandı","score":"—"},{"score":"—","time":"13:00","away":"İNKILAP FUTBOL SPOR KULÜBÜ","home":"ZONGULDAK SPOR FUTBOL KULÜBÜ A.Ş.","status":"Programlandı","date":"2027-01-17"},{"time":"13:00","score":"—","date":"2027-01-17","status":"Programlandı","home":"KÜÇÜKÇEKMECE SİNOP SPOR A.Ş.","away":"BEYKOZ ANADOLU SPOR A.Ş."},{"date":"2027-01-17","away":"AMASYASPOR FK","home":"GÖLCÜKSPOR","status":"Programlandı","score":"—","time":"13:00"},{"home":"TOKAT BELEDİYE SPOR KULÜBÜ","status":"Programlandı","away":"YALOVA FK 77 SPOR KULÜBÜ","date":"2027-01-17","time":"13:00","score":"—"}],"fixtureAt":"2026-12-30T17:48:37+03:00"},"previous":{"week":17,"fixtureAt":"2026-12-30T17:48:37+03:00","matches":[{"date":"2026-12-19","status":"Oynandı","home":"ZONGULDAK SPOR FUTBOL KULÜBÜ A.Ş.","away":"GALATA SPOR KULÜBÜ","time":"13:00","score":"2 - 1"},{"score":"3 - 2","time":"13:00","away":"BEYKOZ ANADOLU SPOR A.Ş.","home":"PAZARSPOR","status":"Oynandı","date":"2026-12-19"},{"score":"0 - 0","time":"13:00","date":"2026-12-19","away":"KARTAL BULVAR KARTALİMEN SPOR A.Ş.","status":"Oynandı","home":"FATSA BELEDİYESPOR"},{"date":"2026-12-19","time":"13:00","home":"KÜÇÜKÇEKMECE SİNOP SPOR A.Ş.","status":"Oynandı","away":"ORDUSPOR 1967 A.Ş.","score":"1 - 1"},{"score":"2 - 0","time":"15:00","away":"KARABÜK İDMANYURDU SPOR","home":"İNKILAP FUTBOL SPOR KULÜBÜ","status":"Oynandı","date":"2026-12-19"},{"home":"DÜZCE CAM DÜZCESPOR","status":"Oynandı","away":"YALOVA FK 77 SPOR KULÜBÜ","date":"2026-12-20","time":"13:00","score":"2 - 2"},{"time":"13:00","date":"2026-12-20","score":"0 - 0","home":"TOKAT BELEDİYE SPOR KULÜBÜ","status":"Oynandı","away":"SİLİVRİSPOR"},{"date":"2026-12-20","home":"BÜYÜKÇEKMECE GÜCÜ FK SPOR A.Ş.","status":"Oynandı","away":"AMASYASPOR FK","time":"15:00","score":"3 - 2"},{"date":"2026-12-20","time":"15:00","status":"Oynandı","home":"GÖLCÜKSPOR","away":"KDZ.EREĞLİ 1980 SPOR KULÜBÜ","score":"3 - 1"}]},"standingsAt":"2026-12-30T17:48:37+03:00","id":105,"league":6,"sourceUrls":["https://www.tff.org/Default.aspx?pageID=971&grupID=3543","https://www.tff.org/Default.aspx?pageID=971&grupID=3543&hafta=17","https://www.tff.org/Default.aspx?pageID=971&grupID=3543&hafta=18"],"name":"Türkiye 3. Lig · 1. Grup","standings":[{"team":"FATSA BELEDİYESPOR","points":32,"played":17,"gd":13,"rank":1},{"played":17,"gd":8,"rank":2,"points":30,"team":"KÜÇÜKÇEKMECE SİNOP SPOR A.Ş."},{"team":"PAZARSPOR","points":29,"played":17,"rank":3,"gd":7},{"points":29,"team":"AMASYASPOR FK","played":17,"gd":4,"rank":4},{"points":28,"team":"KARABÜK İDMANYURDU SPOR","rank":5,"gd":1,"played":17},{"gd":4,"rank":6,"played":17,"points":25,"team":"ORDUSPOR 1967 A.Ş."},{"points":25,"team":"SİLİVRİSPOR","rank":7,"gd":4,"played":17},{"team":"KARTAL BULVAR KARTALİMEN SPOR A.Ş.","points":24,"played":17,"rank":8,"gd":9},{"played":17,"rank":9,"gd":-2,"points":24,"team":"İNKILAP FUTBOL SPOR KULÜBÜ"},{"team":"ZONGULDAK SPOR FUTBOL KULÜBÜ A.Ş.","points":22,"rank":10,"gd":1,"played":17},{"gd":1,"rank":11,"played":17,"team":"DÜZCE CAM DÜZCESPOR","points":22},{"rank":12,"gd":-1,"played":17,"team":"GALATA SPOR KULÜBÜ","points":21},{"points":20,"team":"TOKAT BELEDİYE SPOR KULÜBÜ","rank":13,"gd":-3,"played":17},{"played":17,"gd":-5,"rank":14,"points":18,"team":"GÖLCÜKSPOR"},{"points":18,"team":"YALOVA FK 77 SPOR KULÜBÜ","rank":15,"gd":-8,"played":17},{"points":17,"team":"BEYKOZ ANADOLU SPOR A.Ş.","played":17,"gd":-5,"rank":16},{"played":17,"gd":-12,"rank":17,"points":17,"team":"KDZ.EREĞLİ 1980 SPOR KULÜBÜ"},{"points":8,"team":"BÜYÜKÇEKMECE GÜCÜ FK SPOR A.Ş.","gd":-16,"rank":18,"played":17}],"source":"TFF"},{"standings":[{"team":"ESKİŞEHİRSPOR KULÜBÜ","points":40,"gd":34,"rank":1,"played":17},{"points":39,"team":"ETİMESGUT SPOR KULÜBÜ","played":17,"gd":34,"rank":2},{"gd":20,"rank":3,"played":17,"points":36,"team":"KARŞIYAKA"},{"played":17,"gd":28,"rank":4,"team":"GEMLİK SÜMERBEY FUTBOL SPOR A.Ş.","points":34},{"team":"BALIKESİRSPOR","points":33,"played":17,"rank":5,"gd":17},{"played":17,"rank":6,"gd":7,"team":"BURSA YILDIRIM SPOR KULÜBÜ","points":29},{"points":29,"team":"BİGASPOR","rank":7,"gd":6,"played":17},{"points":29,"team":"AYVALIKGÜCÜ BELEDİYESPOR","played":17,"gd":2,"rank":8},{"team":"ESKİŞEHİR ANADOLU SPOR FAALİYETLERİ A.Ş.","points":26,"played":17,"gd":3,"rank":9},{"rank":10,"gd":-5,"played":17,"points":24,"team":"GAZİEMİR G.O.G. SPOR YAT. A.Ş."},{"team":"KEPEZ SPOR FUTBOL A.Ş.","points":18,"gd":-7,"rank":11,"played":17},{"team":"ALANYA 1221 FUTBOL SPOR KULÜBÜ","points":18,"rank":12,"gd":-16,"played":17},{"points":17,"team":"UŞAK SPOR A.Ş.","played":17,"rank":13,"gd":-10},{"team":"SÖKE 1970 SPOR KULÜBÜ","points":13,"rank":14,"gd":-22,"played":17},{"points":11,"team":"1922 AKŞEHİR SPOR KULÜBÜ","rank":15,"gd":-22,"played":17},{"team":"DENİZLİ İDMANYURDU 1959 SPOR KULÜBÜ","points":11,"gd":-26,"rank":16,"played":17},{"gd":-18,"rank":17,"played":17,"team":"ALTAY","points":10},{"played":17,"rank":18,"gd":-25,"team":"BUCASPOR 1928","points":8}],"name":"Türkiye 3. Lig · 2. Grup","source":"TFF","league":6,"sourceUrls":["https://www.tff.org/Default.aspx?pageID=971&grupID=3544","https://www.tff.org/Default.aspx?pageID=971&grupID=3544&hafta=17","https://www.tff.org/Default.aspx?pageID=971&grupID=3544&hafta=18"],"id":106,"standingsAt":"2026-12-30T17:48:37+03:00","previous":{"week":17,"matches":[{"score":"3 - 2","status":"Oynandı","home":"KEPEZ SPOR FUTBOL A.Ş.","away":"BİGASPOR","time":"13:00","date":"2026-12-19"},{"date":"2026-12-19","away":"BALIKESİRSPOR","home":"GEMLİK SÜMERBEY FUTBOL SPOR A.Ş.","status":"Oynandı","score":"2 - 1","time":"15:00"},{"away":"ALTAY","status":"Oynandı","home":"SÖKE 1970 SPOR KULÜBÜ","date":"2026-12-19","score":"2 - 1","time":"15:00"},{"score":"3 - 2","away":"BURSA YILDIRIM SPOR KULÜBÜ","status":"Oynandı","home":"AYVALIKGÜCÜ BELEDİYESPOR","time":"15:00","date":"2026-12-19"},{"status":"Oynandı","home":"DENİZLİ İDMANYURDU 1959 SPOR KULÜBÜ","away":"ETİMESGUT SPOR KULÜBÜ","score":"1 - 3","date":"2026-12-19","time":"15:30"},{"date":"2026-12-20","time":"13:00","away":"UŞAK SPOR A.Ş.","status":"Oynandı","home":"ALANYA 1221 FUTBOL SPOR KULÜBÜ","score":"1 - 1"},{"score":"4 - 4","away":"GAZİEMİR G.O.G. SPOR YAT. A.Ş.","status":"Oynandı","home":"ESKİŞEHİR ANADOLU SPOR FAALİYETLERİ A.Ş.","time":"13:00","date":"2026-12-20"},{"date":"2026-12-20","time":"15:30","home":"BUCASPOR 1928","status":"Oynandı","away":"ESKİŞEHİRSPOR KULÜBÜ","score":"1 - 3"},{"away":"1922 AKŞEHİR SPOR KULÜBÜ","home":"KARŞIYAKA","status":"Oynandı","date":"2026-12-20","score":"3 - 1","time":"15:30"}],"fixtureAt":"2026-12-30T17:48:37+03:00"},"fixture":{"matches":[{"time":"13:00","score":"—","home":"UŞAK SPOR A.Ş.","status":"Programlandı","away":"BİGASPOR","date":"2027-01-16"},{"status":"Programlandı","home":"ESKİŞEHİR ANADOLU SPOR FAALİYETLERİ A.Ş.","away":"KEPEZ SPOR FUTBOL A.Ş.","date":"2027-01-16","time":"13:00","score":"—"},{"time":"13:00","date":"2027-01-16","score":"—","away":"GAZİEMİR G.O.G. SPOR YAT. A.Ş.","status":"Programlandı","home":"AYVALIKGÜCÜ BELEDİYESPOR"},{"date":"2027-01-16","time":"13:00","home":"ALANYA 1221 FUTBOL SPOR KULÜBÜ","status":"Programlandı","away":"ESKİŞEHİRSPOR KULÜBÜ","score":"—"},{"score":"—","away":"BALIKESİRSPOR","status":"Programlandı","home":"BUCASPOR 1928","time":"15:30","date":"2027-01-16"},{"home":"GEMLİK SÜMERBEY FUTBOL SPOR A.Ş.","status":"Programlandı","away":"1922 AKŞEHİR SPOR KULÜBÜ","score":"—","date":"2027-01-17","time":"13:00"},{"score":"—","time":"13:00","date":"2027-01-17","away":"BURSA YILDIRIM SPOR KULÜBÜ","home":"SÖKE 1970 SPOR KULÜBÜ","status":"Programlandı"},{"score":"—","time":"15:30","away":"ALTAY","home":"DENİZLİ İDMANYURDU 1959 SPOR KULÜBÜ","status":"Programlandı","date":"2027-01-17"},{"score":"—","time":"15:30","date":"2027-01-17","away":"ETİMESGUT SPOR KULÜBÜ","status":"Programlandı","home":"KARŞIYAKA"}],"fixtureAt":"2026-12-30T17:48:37+03:00","week":18}},{"id":107,"standingsAt":"2026-12-30T17:48:37+03:00","previous":{"week":17,"matches":[{"score":"2 - 4","time":"13:00","date":"2026-12-19","away":"KIRIKKALE FK SPOR KULÜBÜ","status":"Oynandı","home":"ADANA ADALETGÜCÜ SPOR SPORTİF FAALİYETLER A.Ş."},{"time":"13:00","score":"9 - 0","home":"EJDEROĞLU KIRŞEHİR FUTBOL SPOR KULÜBÜ","status":"Oynandı","away":"ADANASPOR A.Ş.","date":"2026-12-19"},{"time":"13:00","score":"3 - 1","date":"2026-12-19","status":"Oynandı","home":"BİTLİS 1916 FUTBOL SPOR KULÜBÜ","away":"AĞRI 1970 SPOR KULÜBÜ"},{"date":"2026-12-19","time":"13:08","away":"YENİ MERSİN İDMANYURDU FUTBOL A.Ş.","home":"MALATYA YEŞİLYURT SPOR KULÜBÜ","status":"Oynandı","score":"1 - 0"},{"away":"YENİ MALATYASPOR","status":"Oynandı","home":"1964 SİLİFKE SPOR KULÜBÜ","date":"2026-12-20","score":"3 - 0","time":"—"},{"date":"2026-12-20","time":"13:00","away":"YOZGAT BELEDİYESİ BOZOK SPOR","status":"Oynandı","home":"KARAMAN FUTBOL KULÜBÜ","score":"1 - 3"},{"time":"13:00","score":"1 - 1","date":"2026-12-20","status":"Oynandı","home":"ETİ GÜBRE MAZIDAĞI FOSFAT SPOR","away":"AÇIKALIN ERCİYES 38 FUTBOL SPOR KULÜBÜ"},{"home":"NİĞDE BELEDİYESİ SPOR","status":"Oynandı","away":"AYOS OSMANİYESPOR FUTBOL KULÜBÜ","date":"2026-12-20","time":"13:00","score":"7 - 1"},{"score":"5 - 1","time":"13:00","date":"2026-12-20","away":"DİYARBEKİR SPOR A.Ş.","home":"HALİL BAYRAM İNŞAAT KARAKÖPRÜ BELEDİYESPOR","status":"Oynandı"}],"fixtureAt":"2026-12-30T17:48:37+03:00"},"fixture":{"fixtureAt":"2026-12-30T17:48:37+03:00","matches":[{"time":"—","score":"—","date":"2027-01-17","status":"Programlandı","home":"KARAMAN FUTBOL KULÜBÜ","away":"YENİ MALATYASPOR"},{"date":"2027-01-17","status":"Programlandı","home":"EJDEROĞLU KIRŞEHİR FUTBOL SPOR KULÜBÜ","away":"YOZGAT BELEDİYESİ BOZOK SPOR","time":"13:00","score":"—"},{"time":"13:00","date":"2027-01-17","score":"—","status":"Programlandı","home":"AÇIKALIN ERCİYES 38 FUTBOL SPOR KULÜBÜ","away":"AĞRI 1970 SPOR KULÜBÜ"},{"date":"2027-01-17","away":"BİTLİS 1916 FUTBOL SPOR KULÜBÜ","home":"1964 SİLİFKE SPOR KULÜBÜ","status":"Programlandı","score":"—","time":"13:00"},{"score":"—","time":"13:00","date":"2027-01-17","away":"YENİ MERSİN İDMANYURDU FUTBOL A.Ş.","status":"Programlandı","home":"ETİ GÜBRE MAZIDAĞI FOSFAT SPOR"},{"home":"HALİL BAYRAM İNŞAAT KARAKÖPRÜ BELEDİYESPOR","status":"Programlandı","away":"KIRIKKALE FK SPOR KULÜBÜ","date":"2027-01-17","time":"13:00","score":"—"},{"home":"ADANA ADALETGÜCÜ SPOR SPORTİF FAALİYETLER A.Ş.","status":"Programlandı","away":"AYOS OSMANİYESPOR FUTBOL KULÜBÜ","date":"2027-01-17","time":"13:00","score":"—"},{"score":"—","time":"15:30","away":"DİYARBEKİR SPOR A.Ş.","home":"MALATYA YEŞİLYURT SPOR KULÜBÜ","status":"Programlandı","date":"2027-01-17"},{"time":"15:30","date":"2027-01-17","score":"—","away":"ADANASPOR A.Ş.","status":"Programlandı","home":"NİĞDE BELEDİYESİ SPOR"}],"week":18},"source":"TFF","name":"Türkiye 3. Lig · 3. Grup","standings":[{"gd":40,"rank":1,"played":17,"points":40,"team":"MALATYA YEŞİLYURT SPOR KULÜBÜ"},{"points":38,"team":"BİTLİS 1916 FUTBOL SPOR KULÜBÜ","rank":2,"gd":29,"played":17},{"rank":3,"gd":23,"played":17,"points":38,"team":"NİĞDE BELEDİYESİ SPOR"},{"team":"ETİ GÜBRE MAZIDAĞI FOSFAT SPOR","points":38,"rank":4,"gd":22,"played":17},{"team":"AÇIKALIN ERCİYES 38 FUTBOL SPOR KULÜBÜ","points":37,"gd":21,"rank":5,"played":17},{"played":17,"gd":12,"rank":6,"points":34,"team":"YENİ MERSİN İDMANYURDU FUTBOL A.Ş."},{"team":"EJDEROĞLU KIRŞEHİR FUTBOL SPOR KULÜBÜ","points":33,"rank":7,"gd":25,"played":17},{"played":17,"rank":8,"gd":10,"team":"KIRIKKALE FK SPOR KULÜBÜ","points":30},{"gd":12,"rank":9,"played":17,"team":"HALİL BAYRAM İNŞAAT KARAKÖPRÜ BELEDİYESPOR","points":29},{"played":17,"rank":10,"gd":-8,"points":23,"team":"AYOS OSMANİYESPOR FUTBOL KULÜBÜ"},{"rank":11,"gd":-7,"played":17,"points":19,"team":"DİYARBEKİR SPOR A.Ş."},{"gd":-7,"rank":12,"played":17,"team":"1964 SİLİFKE SPOR KULÜBÜ","points":18},{"gd":-17,"rank":13,"played":17,"points":18,"team":"YOZGAT BELEDİYESİ BOZOK SPOR"},{"points":14,"team":"AĞRI 1970 SPOR KULÜBÜ","played":17,"gd":-11,"rank":14},{"played":17,"rank":15,"gd":-17,"points":13,"team":"ADANA ADALETGÜCÜ SPOR SPORTİF FAALİYETLER A.Ş."},{"team":"KARAMAN FUTBOL KULÜBÜ","points":10,"rank":16,"gd":-31,"played":17},{"team":"ADANASPOR A.Ş.","points":7,"gd":-45,"rank":17,"played":17},{"rank":18,"gd":-51,"played":17,"team":"YENİ MALATYASPOR","points":-3}],"sourceUrls":["https://www.tff.org/Default.aspx?pageID=971&grupID=3545","https://www.tff.org/Default.aspx?pageID=971&grupID=3545&hafta=17","https://www.tff.org/Default.aspx?pageID=971&grupID=3545&hafta=18"],"league":6},{"sourceUrls":["https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings?season=2026","https://www.espn.com/soccer/schedule/_/league/eng.1","https://www.premierleague.com/en/tables/premier-league","https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17","https://www.premierleague.com/en/news/4675097/all-380-fixtures-2026-27","https://www.premierleague.com/en/news/4811134/key-talking-points-from-wednesdays-matches","https://www.reuters.com/sports/soccer/arsenal-go-six-points-clear-with-win-fulham-man-utd-rise-2026-12-30/"],"league":6,"source":"ESPN / Premier League","name":"İngiltere Premier League","standings":[{"rank":1,"team":"Arsenal","played":18,"gd":15,"points":41},{"rank":2,"team":"Manchester City","played":18,"gd":12,"points":35},{"rank":3,"team":"Brighton & Hove Albion","played":18,"gd":25,"points":34},{"rank":4,"team":"Liverpool","played":18,"gd":10,"points":33},{"rank":5,"team":"Leeds United","played":18,"gd":13,"points":30},{"rank":6,"team":"Brentford","played":18,"gd":14,"points":29},{"rank":7,"team":"Chelsea","played":18,"gd":7,"points":29},{"rank":8,"team":"Aston Villa","played":18,"gd":5,"points":28},{"rank":9,"team":"Newcastle United","played":18,"gd":3,"points":26},{"rank":10,"team":"AFC Bournemouth","played":18,"gd":1,"points":26},{"rank":11,"team":"Hull City","played":18,"gd":1,"points":25},{"rank":12,"team":"Tottenham Hotspur","played":18,"gd":1,"points":24},{"rank":13,"team":"Nottingham Forest","played":18,"gd":-6,"points":19},{"rank":14,"team":"Everton","played":18,"gd":-7,"points":19},{"rank":15,"team":"Manchester United","played":18,"gd":-10,"points":17},{"rank":16,"team":"Sunderland","played":18,"gd":-11,"points":17},{"rank":17,"team":"Coventry City","played":18,"gd":-21,"points":16},{"rank":18,"team":"Fulham","played":18,"gd":-13,"points":13},{"rank":19,"team":"Crystal Palace","played":18,"gd":-18,"points":13},{"rank":20,"team":"Ipswich Town","played":18,"gd":-21,"points":13}],"next":{"matches":[{"date":"2027-01-01","status":"Programlandı","home":"Leeds United","away":"Everton","time":"23:00","score":"—"},{"time":"15:30","date":"2027-01-02","score":"—","away":"Manchester United","status":"Programlandı","home":"Brighton & Hove Albion"},{"time":"18:00","score":"—","date":"2027-01-02","home":"Arsenal","status":"Programlandı","away":"Ipswich Town"},{"date":"2027-01-02","away":"Crystal Palace","home":"Brentford","status":"Programlandı","score":"—","time":"18:00"},{"away":"Coventry City","home":"Liverpool","status":"Programlandı","date":"2027-01-02","score":"—","time":"18:00"},{"home":"Nottingham Forest","status":"Programlandı","away":"Fulham","date":"2027-01-02","time":"18:00","score":"—"},{"home":"Sunderland","status":"Programlandı","away":"Hull City","date":"2027-01-02","time":"18:00","score":"—"},{"score":"—","time":"20:30","away":"Aston Villa","home":"AFC Bournemouth","status":"Programlandı","date":"2027-01-02"},{"score":"—","time":"17:00","away":"Newcastle United","home":"Chelsea","status":"Programlandı","date":"2027-01-03"},{"status":"Programlandı","home":"Manchester City","away":"Tottenham Hotspur","date":"2027-01-03","time":"19:30","score":"—"}],"fixtureAt":"2026-12-30T17:48:37+03:00","week":19},"fixture":{"fixtureAt":"2026-12-31T01:20:00+03:00","matches":[{"time":"22:30","date":"2026-12-29","score":"0 - 5","home":"Hull City","status":"Oynandı","away":"Leeds United"},{"score":"1 - 1","home":"Tottenham Hotspur","status":"Oynandı","away":"Brighton & Hove Albion","time":"22:30","date":"2026-12-29"},{"home":"Everton","status":"Oynandı","away":"Manchester City","date":"2026-12-29","time":"23:15","score":"0 - 0"},{"time":"22:30","score":"1 - 3","date":"2026-12-30","status":"Oynandı","home":"Coventry City","away":"Brentford"},{"score":"0 - 2","time":"22:30","date":"2026-12-30","away":"AFC Bournemouth","status":"Oynandı","home":"Crystal Palace"},{"date":"2026-12-30","away":"Arsenal","status":"Oynandı","home":"Fulham","score":"1 - 2","time":"22:30"},{"time":"22:30","score":"2 - 0","date":"2026-12-30","status":"Oynandı","home":"Manchester United","away":"Sunderland"},{"status":"Oynandı","home":"Newcastle United","away":"Nottingham Forest","date":"2026-12-30","time":"22:30","score":"2 - 2"},{"score":"2 - 5","status":"Oynandı","home":"Aston Villa","away":"Liverpool","time":"23:15","date":"2026-12-30"},{"time":"23:15","date":"2026-12-30","score":"0 - 4","away":"Chelsea","home":"Ipswich Town","status":"Oynandı"}],"week":18},"previous":{"matches":[{"score":"2 - 0","home":"Aston Villa","status":"Oynandı","away":"Leeds United","time":"15:30","date":"2026-12-26"},{"date":"2026-12-26","home":"Everton","status":"Oynandı","away":"Sunderland","time":"18:00","score":"0 - 2"},{"score":"0 - 4","time":"18:00","date":"2026-12-26","away":"Brighton & Hove Albion","home":"Fulham","status":"Oynandı"},{"time":"18:00","score":"0 - 0","home":"Ipswich Town","status":"Oynandı","away":"Brentford","date":"2026-12-26"},{"date":"2026-12-26","away":"AFC Bournemouth","status":"Oynandı","home":"Tottenham Hotspur","score":"1 - 0","time":"18:00"},{"score":"1 - 1","time":"20:30","away":"Liverpool","status":"Oynandı","home":"Hull City","date":"2026-12-26"},{"score":"1 - 2","away":"Manchester City","status":"Oynandı","home":"Newcastle United","time":"23:00","date":"2026-12-26"},{"away":"Chelsea","status":"Oynandı","home":"Coventry City","date":"2026-12-27","score":"1 - 3","time":"17:00"},{"time":"19:30","score":"2 - 0","status":"Oynandı","home":"Manchester United","away":"Nottingham Forest","date":"2026-12-27"},{"time":"22:00","date":"2026-12-27","score":"1 - 1","home":"Crystal Palace","status":"Oynandı","away":"Arsenal"}],"fixtureAt":"2026-12-30T17:48:37+03:00","week":17},"standingsAt":"2026-12-31T05:00:57+03:00","id":108},{"standings":[{"rank":1,"gd":53,"played":18,"points":51,"team":"Barcelona"},{"played":18,"gd":33,"rank":2,"team":"Real Madrid","points":43},{"team":"Atlético Madrid","points":38,"played":18,"rank":3,"gd":17},{"team":"Real Betis","points":31,"rank":4,"gd":4,"played":17},{"points":29,"team":"Sevilla","rank":5,"gd":9,"played":17},{"rank":6,"gd":10,"played":17,"points":27,"team":"Athletic Club"},{"team":"Villarreal","points":27,"gd":8,"rank":7,"played":17},{"points":25,"team":"Real Sociedad","gd":-9,"rank":8,"played":18},{"points":24,"team":"Alavés","played":17,"rank":9,"gd":3},{"team":"Espanyol","points":21,"played":17,"rank":10,"gd":2},{"played":17,"rank":11,"gd":-11,"team":"Rayo Vallecano","points":21},{"played":17,"gd":-15,"rank":12,"team":"Racing Santander","points":21},{"played":17,"rank":13,"gd":-7,"team":"Deportivo","points":19},{"points":19,"team":"Osasuna","gd":-15,"rank":14,"played":17},{"rank":15,"gd":-10,"played":17,"team":"Valencia","points":17},{"points":16,"team":"Getafe","gd":-17,"rank":16,"played":17},{"rank":17,"gd":-7,"played":17,"team":"Celta Vigo","points":14},{"played":17,"gd":-9,"rank":18,"points":13,"team":"Levante"},{"points":12,"team":"Elche","rank":19,"gd":-11,"played":17},{"points":5,"team":"Málaga","played":17,"rank":20,"gd":-28}],"name":"İspanya La Liga","source":"ESPN","league":6,"sourceUrls":["https://site.api.espn.com/apis/v2/sports/soccer/esp.1/standings?season=2026","https://www.espn.com/soccer/schedule/_/league/esp.1","https://www.laliga.com/laliga-easports/clasificacion","https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17","https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-18"],"standingsAt":"2026-12-30T17:48:37+03:00","id":109,"fixture":{"week":18,"matches":[{"date":"2027-01-02","status":"Programlandı","home":"Rayo Vallecano","away":"Atlético Madrid","time":"16:00","score":"—"},{"time":"18:15","score":"—","home":"Levante","status":"Programlandı","away":"Valencia","date":"2027-01-02"},{"score":"—","away":"Osasuna","status":"Programlandı","home":"Real Sociedad","time":"20:30","date":"2027-01-02"},{"status":"Programlandı","home":"Espanyol","away":"Barcelona","date":"2027-01-02","time":"23:00","score":"—"},{"time":"16:00","score":"—","date":"2027-01-03","status":"Programlandı","home":"Villarreal","away":"Sevilla"},{"home":"Real Madrid","status":"Programlandı","away":"Getafe","date":"2027-01-03","time":"18:15","score":"—"},{"date":"2027-01-03","time":"20:30","away":"Elche","status":"Programlandı","home":"Málaga","score":"—"},{"status":"Programlandı","home":"Racing Santander","away":"Athletic Club","date":"2027-01-03","time":"20:30","score":"—"},{"time":"23:00","score":"—","date":"2027-01-03","home":"Celta Vigo","status":"Programlandı","away":"Deportivo"},{"status":"Programlandı","home":"Real Betis","away":"Alavés","date":"2027-01-04","time":"23:00","score":"—"}],"fixtureAt":"2026-12-30T17:48:37+03:00"},"previous":{"fixtureAt":"2026-12-30T17:48:37+03:00","matches":[{"date":"2026-12-19","away":"Racing Santander","status":"Oynandı","home":"Sevilla","score":"4 - 0","time":"16:00"},{"score":"0 - 2","status":"Oynandı","home":"Valencia","away":"Espanyol","time":"18:15","date":"2026-12-19"},{"time":"20:30","score":"1 - 3","date":"2026-12-19","home":"Osasuna","status":"Oynandı","away":"Villarreal"},{"time":"23:00","date":"2026-12-19","score":"3 - 0","home":"Barcelona","status":"Oynandı","away":"Real Sociedad"},{"status":"Oynandı","home":"Rayo Vallecano","away":"Málaga","date":"2026-12-20","time":"16:00","score":"3 - 2"},{"away":"Atlético Madrid","status":"Oynandı","home":"Celta Vigo","date":"2026-12-20","score":"0 - 2","time":"18:15"},{"time":"20:30","date":"2026-12-20","score":"2 - 0","away":"Elche","status":"Oynandı","home":"Alavés"},{"date":"2026-12-20","away":"Levante","status":"Oynandı","home":"Getafe","score":"1 - 0","time":"20:30"},{"time":"23:00","score":"0 - 3","date":"2026-12-20","status":"Oynandı","home":"Deportivo","away":"Real Madrid"},{"time":"23:00","date":"2026-12-21","score":"2 - 1","away":"Real Betis","status":"Oynandı","home":"Athletic Club"}],"week":17}},{"league":6,"sourceUrls":["https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings?season=2026","https://www.espn.com/soccer/schedule/_/league/ger.1","https://www.bundesliga.com/en/bundesliga/table","https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14","https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15"],"name":"Almanya Bundesliga","standings":[{"rank":1,"gd":16,"played":14,"team":"Bayer Leverkusen","points":31},{"played":14,"gd":15,"rank":2,"points":30,"team":"SC Freiburg"},{"rank":3,"gd":10,"played":14,"team":"Borussia Dortmund","points":30},{"team":"Bayern Munich","points":29,"played":14,"rank":4,"gd":21},{"team":"RB Leipzig","points":25,"played":14,"rank":5,"gd":15},{"played":14,"rank":6,"gd":7,"team":"FC Augsburg","points":21},{"gd":-1,"rank":7,"played":14,"team":"SV Elversberg","points":20},{"played":14,"rank":8,"gd":-6,"points":20,"team":"Eintracht Frankfurt"},{"team":"TSG Hoffenheim","points":19,"played":14,"rank":9,"gd":0},{"played":14,"rank":10,"gd":0,"points":19,"team":"Werder Bremen"},{"gd":2,"rank":11,"played":14,"team":"FC Cologne","points":17},{"rank":12,"gd":-3,"played":14,"team":"Mainz","points":17},{"rank":13,"gd":-3,"played":14,"points":17,"team":"VfB Stuttgart"},{"points":17,"team":"Hamburg SV","gd":-15,"rank":14,"played":14},{"points":13,"team":"SC Paderborn 07","gd":-5,"rank":15,"played":14},{"rank":16,"gd":-11,"played":14,"team":"Schalke 04","points":13},{"played":14,"gd":-25,"rank":17,"team":"1. FC Union Berlin","points":7},{"gd":-17,"rank":18,"played":14,"team":"Borussia Mönchengladbach","points":6}],"source":"ESPN","fixture":{"fixtureAt":"2026-12-30T17:48:37+03:00","matches":[{"date":"2027-01-08","away":"Mainz","home":"Borussia Dortmund","status":"Programlandı","score":"—","time":"22:30"},{"time":"17:30","score":"—","home":"Eintracht Frankfurt","status":"Programlandı","away":"Schalke 04","date":"2027-01-09"},{"date":"2027-01-09","home":"FC Cologne","status":"Programlandı","away":"SC Freiburg","time":"17:30","score":"—"},{"away":"RB Leipzig","status":"Programlandı","home":"SC Paderborn 07","date":"2027-01-09","score":"—","time":"17:30"},{"home":"TSG Hoffenheim","status":"Programlandı","away":"SV Elversberg","score":"—","date":"2027-01-09","time":"17:30"},{"time":"17:30","score":"—","status":"Programlandı","home":"VfB Stuttgart","away":"FC Augsburg","date":"2027-01-09"},{"date":"2027-01-09","away":"Bayern Munich","home":"Borussia Mönchengladbach","status":"Programlandı","score":"—","time":"20:30"},{"status":"Programlandı","home":"Werder Bremen","away":"1. FC Union Berlin","date":"2027-01-10","time":"17:30","score":"—"},{"date":"2027-01-10","time":"19:30","status":"Programlandı","home":"Hamburg SV","away":"Bayer Leverkusen","score":"—"}],"week":15},"previous":{"fixtureAt":"2026-12-30T17:48:37+03:00","matches":[{"date":"2026-12-18","time":"22:30","away":"Werder Bremen","status":"Oynandı","home":"Bayern Munich","score":"2 - 0"},{"score":"4 - 1","time":"17:30","away":"Eintracht Frankfurt","status":"Oynandı","home":"Bayer Leverkusen","date":"2026-12-19"},{"date":"2026-12-19","away":"SC Paderborn 07","status":"Oynandı","home":"FC Augsburg","score":"3 - 2","time":"17:30"},{"date":"2026-12-19","away":"FC Cologne","status":"Oynandı","home":"Mainz","score":"2 - 2","time":"17:30"},{"date":"2026-12-19","away":"Hamburg SV","home":"SV Elversberg","status":"Oynandı","score":"1 - 1","time":"17:30"},{"away":"Borussia Dortmund","home":"RB Leipzig","status":"Oynandı","score":"2 - 0","date":"2026-12-19","time":"20:30"},{"score":"2 - 1","away":"VfB Stuttgart","home":"SC Freiburg","status":"Oynandı","time":"17:30","date":"2026-12-20"},{"home":"1. FC Union Berlin","status":"Oynandı","away":"TSG Hoffenheim","score":"1 - 5","date":"2026-12-20","time":"19:30"},{"score":"2 - 1","time":"21:30","date":"2026-12-20","away":"Borussia Mönchengladbach","home":"Schalke 04","status":"Oynandı"}],"week":14},"standingsAt":"2026-12-30T17:48:37+03:00","id":110},{"previous":{"week":16,"matches":[{"date":"2026-12-18","home":"Frosinone","status":"Oynandı","away":"Lazio","time":"20:30","score":"2 - 6"},{"date":"2026-12-18","away":"Internazionale","home":"Lecce","status":"Oynandı","score":"1 - 5","time":"22:45"},{"time":"17:00","score":"4 - 1","date":"2026-12-19","status":"Oynandı","home":"Sassuolo","away":"Parma"},{"away":"Como","status":"Oynandı","home":"AC Milan","date":"2026-12-19","score":"1 - 1","time":"20:00"},{"score":"0 - 3","time":"22:45","away":"Juventus","home":"AS Roma","status":"Oynandı","date":"2026-12-19"},{"home":"Fiorentina","status":"Oynandı","away":"Bologna","date":"2026-12-20","time":"14:30","score":"1 - 3"},{"time":"17:00","score":"1 - 0","date":"2026-12-20","status":"Oynandı","home":"Torino","away":"Cagliari"},{"date":"2026-12-20","time":"17:00","away":"Monza","home":"Venezia","status":"Oynandı","score":"1 - 2"},{"status":"Oynandı","home":"Genoa","away":"Udinese","date":"2026-12-20","time":"20:00","score":"0 - 2"},{"score":"2 - 2","time":"22:45","date":"2026-12-20","away":"Napoli","home":"Atalanta","status":"Oynandı"}],"fixtureAt":"2026-12-30T17:48:37+03:00"},"fixture":{"fixtureAt":"2026-12-30T17:48:37+03:00","matches":[{"time":"14:30","score":"—","home":"Cagliari","status":"Programlandı","away":"Genoa","date":"2027-01-02"},{"time":"17:00","score":"—","date":"2027-01-02","status":"Programlandı","home":"Fiorentina","away":"Lazio"},{"date":"2027-01-02","time":"17:00","home":"Torino","status":"Programlandı","away":"Venezia","score":"—"},{"time":"20:00","score":"—","date":"2027-01-02","home":"AS Roma","status":"Programlandı","away":"Frosinone"},{"score":"—","time":"22:45","date":"2027-01-02","away":"AC Milan","home":"Monza","status":"Programlandı"},{"time":"14:30","score":"—","date":"2027-01-03","home":"Internazionale","status":"Programlandı","away":"Sassuolo"},{"away":"Lecce","home":"Como","status":"Programlandı","date":"2027-01-03","score":"—","time":"17:00"},{"home":"Udinese","status":"Programlandı","away":"Atalanta","date":"2027-01-03","time":"17:00","score":"—"},{"date":"2027-01-03","home":"Parma","status":"Programlandı","away":"Napoli","time":"20:00","score":"—"},{"time":"22:45","date":"2027-01-03","score":"—","home":"Bologna","status":"Programlandı","away":"Juventus"}],"week":17},"id":111,"standingsAt":"2026-12-30T17:48:37+03:00","league":6,"sourceUrls":["https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings?season=2026","https://www.espn.com/soccer/schedule/_/league/ita.1","https://en.legaseriea.it/serie-a/standings","https://en.legaseriea.it/serie-a/fixtures-results"],"name":"İtalya Serie A","standings":[{"team":"Lazio","points":42,"played":16,"rank":1,"gd":25},{"points":37,"team":"Internazionale","played":16,"gd":23,"rank":2},{"team":"AC Milan","points":35,"played":16,"gd":16,"rank":3},{"played":16,"rank":4,"gd":24,"team":"AS Roma","points":33},{"team":"Como","points":33,"played":16,"rank":5,"gd":12},{"gd":10,"rank":6,"played":16,"team":"Juventus","points":27},{"played":16,"rank":7,"gd":5,"team":"Frosinone","points":27},{"played":16,"rank":8,"gd":4,"team":"Bologna","points":25},{"played":16,"gd":1,"rank":9,"points":23,"team":"Atalanta"},{"rank":10,"gd":4,"played":16,"team":"Napoli","points":21},{"points":19,"team":"Torino","played":16,"rank":11,"gd":-3},{"team":"Monza","points":19,"rank":12,"gd":-5,"played":16},{"rank":13,"gd":-11,"played":16,"team":"Cagliari","points":17},{"played":16,"rank":14,"gd":-12,"points":17,"team":"Genoa"},{"team":"Sassuolo","points":15,"gd":-12,"rank":15,"played":16},{"team":"Lecce","points":13,"gd":-18,"rank":16,"played":16},{"gd":-13,"rank":17,"played":16,"team":"Fiorentina","points":12},{"team":"Udinese","points":12,"played":16,"gd":-15,"rank":18},{"rank":19,"gd":-17,"played":16,"points":11,"team":"Venezia"},{"played":16,"gd":-18,"rank":20,"points":11,"team":"Parma"}],"source":"ESPN"},{"source":"ESPN / LFP","standings":[{"team":"Paris Saint-Germain","points":35,"played":14,"rank":1,"gd":19},{"points":26,"team":"Marseille","played":14,"rank":2,"gd":11},{"points":24,"team":"Paris FC","gd":8,"rank":3,"played":14},{"played":14,"rank":4,"gd":5,"team":"Lyon","points":23},{"played":14,"gd":3,"rank":5,"team":"AS Monaco","points":23},{"gd":2,"rank":6,"played":14,"points":23,"team":"Stade Rennais"},{"points":22,"team":"Lille","played":14,"rank":7,"gd":3},{"gd":3,"rank":8,"played":14,"points":22,"team":"Lorient"},{"rank":9,"gd":6,"played":14,"points":21,"team":"Brest"},{"team":"Lens","points":20,"gd":5,"rank":10,"played":14},{"points":20,"team":"Nice","played":14,"rank":11,"gd":3},{"played":14,"rank":12,"gd":0,"team":"Toulouse","points":18},{"points":15,"team":"Le Mans","played":14,"rank":13,"gd":-7},{"team":"Troyes","points":14,"gd":-11,"rank":14,"played":14},{"played":14,"rank":15,"gd":-6,"team":"Strasbourg","points":13},{"rank":16,"gd":-13,"played":14,"team":"AJ Auxerre","points":13},{"played":14,"rank":17,"gd":-17,"team":"Angers","points":11},{"points":8,"team":"Le Havre AC","gd":-14,"rank":18,"played":14}],"name":"Fransa Ligue 1","sourceUrls":["https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings?season=2026","https://www.espn.com/soccer/schedule/_/league/fra.1","https://ligue1.com/fr/calendar/ligue1","https://ligue1.com/fr/competitions/ligue1mcdonalds/standings","https://www.lfp.fr/article/ligue-1-mc-donald-s-le-calendrier-de-la-saison-2026-2027","https://www.lfp.fr/article/decision-de-la-commission-de-controle-des-clubs-professionnels-du-17-12-2026"],"league":6,"standingsAt":"2026-12-30T17:48:37+03:00","id":112,"fixture":{"week":15,"fixtureAt":"2026-12-30T17:48:37+03:00","matches":[{"score":"—","time":"19:00","date":"2027-01-02","away":"Marseille","home":"Brest","status":"Programlandı"},{"date":"2027-01-02","home":"AS Monaco","status":"Programlandı","away":"Nice","time":"23:00","score":"—"},{"time":"23:00","date":"2027-01-02","score":"—","away":"AJ Auxerre","home":"Lorient","status":"Programlandı"},{"date":"2027-01-02","time":"23:00","away":"Angers","status":"Programlandı","home":"Toulouse","score":"—"},{"away":"Stade Rennais","status":"Programlandı","home":"Troyes","date":"2027-01-02","score":"—","time":"23:00"},{"away":"Lyon","status":"Programlandı","home":"Le Mans","date":"2027-01-03","score":"—","time":"17:00"},{"score":"—","time":"19:15","away":"Strasbourg","home":"Lille","status":"Programlandı","date":"2027-01-03"},{"score":"—","time":"19:15","away":"Le Havre AC","home":"Paris FC","status":"Programlandı","date":"2027-01-03"},{"date":"2027-01-03","time":"22:45","away":"Paris Saint-Germain","home":"Lens","status":"Programlandı","score":"—"}]},"previous":{"week":14,"fixtureAt":"2026-12-30T17:48:37+03:00","matches":[{"date":"2026-12-11","time":"22:45","status":"Oynandı","home":"AJ Auxerre","away":"Toulouse","score":"1 - 1"},{"time":"19:15","score":"2 - 0","status":"Oynandı","home":"Paris Saint-Germain","away":"Paris FC","date":"2026-12-12"},{"date":"2026-12-12","status":"Oynandı","home":"Angers","away":"Strasbourg","time":"22:45","score":"1 - 0"},{"date":"2026-12-12","time":"22:45","home":"Brest","status":"Oynandı","away":"Troyes","score":"0 - 1"},{"away":"Le Mans","status":"Oynandı","home":"Le Havre AC","score":"2 - 0","date":"2026-12-12","time":"22:45"},{"away":"Lens","home":"Nice","status":"Oynandı","score":"1 - 2","date":"2026-12-12","time":"22:45"},{"date":"2026-12-13","time":"17:00","home":"Lorient","status":"Oynandı","away":"Lille","score":"2 - 0"},{"date":"2026-12-13","time":"19:15","away":"AS Monaco","status":"Oynandı","home":"Stade Rennais","score":"4 - 2"},{"home":"Lyon","status":"Oynandı","away":"Marseille","date":"2026-12-13","time":"22:45","score":"1 - 2"}]}}]}
+{
+  "source": "Profesyonel ligler",
+  "checkedAt": "2027-01-02T08:22:16+03:00",
+  "schema": 1,
+  "groups": [
+    {
+      "sourceUrls": [
+        "https://www.tff.org/Default.aspx?pageID=198",
+        "https://www.tff.org/Default.aspx?pageID=198&hafta=16",
+        "https://www.tff.org/Default.aspx?pageID=198&hafta=17"
+      ],
+      "league": 6,
+      "source": "TFF",
+      "name": "Türkiye Süper Lig",
+      "standings": [
+        {
+          "played": 16,
+          "rank": 1,
+          "gd": 18,
+          "points": 39,
+          "team": "GALATASARAY A.Ş."
+        },
+        {
+          "points": 35,
+          "team": "BEŞİKTAŞ A.Ş.",
+          "played": 16,
+          "rank": 2,
+          "gd": 22
+        },
+        {
+          "played": 16,
+          "gd": 20,
+          "rank": 3,
+          "points": 34,
+          "team": "TRABZONSPOR A.Ş."
+        },
+        {
+          "points": 33,
+          "team": "AMED SPORTİF FAALİYETLER",
+          "gd": 19,
+          "rank": 4,
+          "played": 16
+        },
+        {
+          "played": 16,
+          "rank": 5,
+          "gd": 7,
+          "points": 30,
+          "team": "KOCAELİSPOR"
+        },
+        {
+          "gd": 24,
+          "rank": 6,
+          "played": 16,
+          "team": "FENERBAHÇE A.Ş.",
+          "points": 28
+        },
+        {
+          "team": "KASIMPAŞA A.Ş.",
+          "points": 28,
+          "played": 16,
+          "gd": 7,
+          "rank": 7
+        },
+        {
+          "played": 16,
+          "gd": 6,
+          "rank": 8,
+          "points": 25,
+          "team": "İSTANBUL BAŞAKŞEHİR FK"
+        },
+        {
+          "team": "ÇAYKUR RİZESPOR A.Ş.",
+          "points": 23,
+          "played": 16,
+          "rank": 9,
+          "gd": -2
+        },
+        {
+          "team": "GÖZTEPE A.Ş.",
+          "points": 22,
+          "played": 16,
+          "gd": 2,
+          "rank": 10
+        },
+        {
+          "team": "GENÇLERBİRLİĞİ",
+          "points": 18,
+          "gd": -10,
+          "rank": 11,
+          "played": 16
+        },
+        {
+          "played": 16,
+          "rank": 12,
+          "gd": -8,
+          "points": 17,
+          "team": "TÜMOSAN KONYASPOR"
+        },
+        {
+          "rank": 13,
+          "gd": -11,
+          "played": 16,
+          "points": 16,
+          "team": "ARCA ÇORUM FK"
+        },
+        {
+          "played": 16,
+          "rank": 14,
+          "gd": -12,
+          "points": 16,
+          "team": "ERZURUMSPOR FK"
+        },
+        {
+          "points": 14,
+          "team": "CORENDON ALANYASPOR",
+          "played": 16,
+          "gd": -12,
+          "rank": 15
+        },
+        {
+          "team": "SAMSUNSPOR A.Ş.",
+          "points": 14,
+          "played": 16,
+          "gd": -17,
+          "rank": 16
+        },
+        {
+          "gd": -16,
+          "rank": 17,
+          "played": 16,
+          "points": 9,
+          "team": "GAZİANTEP FUTBOL KULÜBÜ A.Ş."
+        },
+        {
+          "gd": -37,
+          "rank": 18,
+          "played": 16,
+          "team": "EYÜPSPOR",
+          "points": 4
+        }
+      ],
+      "previous": {
+        "week": 16,
+        "fixtureAt": "2026-12-30T17:48:37+03:00",
+        "matches": [
+          {
+            "away": "FENERBAHÇE A.Ş.",
+            "home": "KASIMPAŞA A.Ş.",
+            "status": "Oynandı",
+            "date": "2026-12-18",
+            "score": "0 - 0",
+            "time": "20:00"
+          },
+          {
+            "home": "AMED SPORTİF FAALİYETLER",
+            "status": "Oynandı",
+            "away": "GÖZTEPE A.Ş.",
+            "date": "2026-12-18",
+            "time": "20:00",
+            "score": "3 - 0"
+          },
+          {
+            "time": "13:30",
+            "score": "1 - 0",
+            "status": "Oynandı",
+            "home": "TÜMOSAN KONYASPOR",
+            "away": "EYÜPSPOR",
+            "date": "2026-12-19"
+          },
+          {
+            "date": "2026-12-19",
+            "time": "16:00",
+            "status": "Oynandı",
+            "home": "İSTANBUL BAŞAKŞEHİR FK",
+            "away": "ERZURUMSPOR FK",
+            "score": "1 - 1"
+          },
+          {
+            "score": "1 - 1",
+            "away": "CORENDON ALANYASPOR",
+            "status": "Oynandı",
+            "home": "GALATASARAY A.Ş.",
+            "time": "19:00",
+            "date": "2026-12-19"
+          },
+          {
+            "score": "2 - 1",
+            "away": "ARCA ÇORUM FK",
+            "home": "GENÇLERBİRLİĞİ",
+            "status": "Oynandı",
+            "time": "13:30",
+            "date": "2026-12-20"
+          },
+          {
+            "score": "1 - 1",
+            "time": "16:00",
+            "date": "2026-12-20",
+            "away": "GAZİANTEP FUTBOL KULÜBÜ A.Ş.",
+            "status": "Oynandı",
+            "home": "SAMSUNSPOR A.Ş."
+          },
+          {
+            "away": "ÇAYKUR RİZESPOR A.Ş.",
+            "status": "Oynandı",
+            "home": "BEŞİKTAŞ A.Ş.",
+            "score": "3 - 0",
+            "date": "2026-12-20",
+            "time": "19:00"
+          },
+          {
+            "score": "0 - 1",
+            "time": "20:00",
+            "date": "2026-12-21",
+            "away": "KOCAELİSPOR",
+            "home": "TRABZONSPOR A.Ş.",
+            "status": "Oynandı"
+          }
+        ]
+      },
+      "fixture": {
+        "week": 17,
+        "fixtureAt": "2026-12-30T17:48:37+03:00",
+        "matches": [
+          {
+            "score": "—",
+            "time": "20:00",
+            "away": "GALATASARAY A.Ş.",
+            "status": "Programlandı",
+            "home": "GAZİANTEP FUTBOL KULÜBÜ A.Ş.",
+            "date": "2027-01-15"
+          },
+          {
+            "time": "16:00",
+            "date": "2027-01-16",
+            "score": "—",
+            "home": "ARCA ÇORUM FK",
+            "status": "Programlandı",
+            "away": "TÜMOSAN KONYASPOR"
+          },
+          {
+            "score": "—",
+            "away": "AMED SPORTİF FAALİYETLER",
+            "status": "Programlandı",
+            "home": "FENERBAHÇE A.Ş.",
+            "time": "19:00",
+            "date": "2027-01-16"
+          },
+          {
+            "date": "2027-01-17",
+            "away": "GENÇLERBİRLİĞİ",
+            "home": "ÇAYKUR RİZESPOR A.Ş.",
+            "status": "Programlandı",
+            "score": "—",
+            "time": "13:30"
+          },
+          {
+            "away": "SAMSUNSPOR A.Ş.",
+            "status": "Programlandı",
+            "home": "EYÜPSPOR",
+            "date": "2027-01-17",
+            "score": "—",
+            "time": "16:00"
+          },
+          {
+            "time": "16:00",
+            "score": "—",
+            "status": "Programlandı",
+            "home": "ERZURUMSPOR FK",
+            "away": "TRABZONSPOR A.Ş.",
+            "date": "2027-01-17"
+          },
+          {
+            "home": "GÖZTEPE A.Ş.",
+            "status": "Programlandı",
+            "away": "BEŞİKTAŞ A.Ş.",
+            "date": "2027-01-17",
+            "time": "19:00",
+            "score": "—"
+          },
+          {
+            "score": "—",
+            "home": "CORENDON ALANYASPOR",
+            "status": "Programlandı",
+            "away": "İSTANBUL BAŞAKŞEHİR FK",
+            "time": "20:00",
+            "date": "2027-01-18"
+          },
+          {
+            "time": "20:00",
+            "score": "—",
+            "date": "2027-01-18",
+            "status": "Programlandı",
+            "home": "KOCAELİSPOR",
+            "away": "KASIMPAŞA A.Ş."
+          }
+        ]
+      },
+      "id": 101,
+      "standingsAt": "2026-12-30T17:48:37+03:00"
+    },
+    {
+      "league": 6,
+      "sourceUrls": [
+        "https://www.tff.org/Default.aspx?pageID=142",
+        "https://www.tff.org/Default.aspx?pageID=142&hafta=19",
+        "https://www.tff.org/Default.aspx?pageID=142&hafta=20"
+      ],
+      "name": "Türkiye 1. Lig",
+      "standings": [
+        {
+          "points": 45,
+          "team": "BURSASPOR",
+          "played": 19,
+          "gd": 27,
+          "rank": 1
+        },
+        {
+          "team": "METRO HOLDİNG KAYSERİSPOR",
+          "points": 38,
+          "played": 19,
+          "rank": 2,
+          "gd": 24
+        },
+        {
+          "rank": 3,
+          "gd": 9,
+          "played": 19,
+          "team": "ALAGÖZ HOLDİNG IĞDIR FUTBOL KULÜBÜ",
+          "points": 38
+        },
+        {
+          "played": 19,
+          "gd": 9,
+          "rank": 4,
+          "points": 36,
+          "team": "BATMAN PETROL SPOR A.Ş."
+        },
+        {
+          "gd": 15,
+          "rank": 5,
+          "played": 19,
+          "points": 33,
+          "team": "TURKA ESENLER EROKSPOR"
+        },
+        {
+          "played": 19,
+          "gd": 12,
+          "rank": 6,
+          "points": 33,
+          "team": "BODRUM FK"
+        },
+        {
+          "gd": 10,
+          "rank": 7,
+          "played": 19,
+          "team": "KEÇTAŞ ANKARA KEÇİÖRENGÜCÜ",
+          "points": 33
+        },
+        {
+          "played": 19,
+          "rank": 8,
+          "gd": 1,
+          "team": "ANTALYASPOR A.Ş.",
+          "points": 27
+        },
+        {
+          "played": 19,
+          "gd": 1,
+          "rank": 9,
+          "points": 27,
+          "team": "MARDİN 1969 SPOR"
+        },
+        {
+          "rank": 10,
+          "gd": 3,
+          "played": 19,
+          "team": "MISIRLICOMTR FATİH KARAGÜMRÜK A.Ş.",
+          "points": 26
+        },
+        {
+          "played": 19,
+          "rank": 11,
+          "gd": 4,
+          "team": "EMİNEVİM ÜMRANİYESPOR",
+          "points": 25
+        },
+        {
+          "team": "MUĞLASPOR KULÜBÜ",
+          "points": 25,
+          "played": 19,
+          "rank": 12,
+          "gd": -7
+        },
+        {
+          "points": 21,
+          "team": "MANİSA FUTBOL KULÜBÜ",
+          "gd": 2,
+          "rank": 13,
+          "played": 19
+        },
+        {
+          "points": 21,
+          "team": "SMS GRUP SARIYER",
+          "rank": 14,
+          "gd": -11,
+          "played": 19
+        },
+        {
+          "team": "BANDIRMA SPOR",
+          "points": 18,
+          "played": 19,
+          "gd": -11,
+          "rank": 15
+        },
+        {
+          "points": 18,
+          "team": "ORFA YAPI PENDİKSPOR FUTBOL A.Ş.",
+          "rank": 16,
+          "gd": -11,
+          "played": 19
+        },
+        {
+          "points": 17,
+          "team": "ARTI DEĞER VAN SPOR FUTBOL KULÜBÜ",
+          "played": 19,
+          "gd": -13,
+          "rank": 17
+        },
+        {
+          "gd": -18,
+          "rank": 18,
+          "played": 19,
+          "team": "İSTANBULSPOR A.Ş.",
+          "points": 17
+        },
+        {
+          "rank": 19,
+          "gd": -17,
+          "played": 19,
+          "points": 13,
+          "team": "EKENLER BETON SİVASSPOR"
+        },
+        {
+          "played": 19,
+          "gd": -29,
+          "rank": 20,
+          "points": 6,
+          "team": "BOLUSPOR"
+        }
+      ],
+      "source": "TFF",
+      "previous": {
+        "fixtureAt": "2026-12-30T17:48:37+03:00",
+        "matches": [
+          {
+            "date": "2026-12-18",
+            "status": "Oynandı",
+            "home": "BURSASPOR",
+            "away": "EMİNEVİM ÜMRANİYESPOR",
+            "time": "20:00",
+            "score": "2 - 0"
+          },
+          {
+            "score": "3 - 2",
+            "time": "13:30",
+            "away": "ANTALYASPOR A.Ş.",
+            "home": "BATMAN PETROL SPOR A.Ş.",
+            "status": "Oynandı",
+            "date": "2026-12-19"
+          },
+          {
+            "away": "BOLUSPOR",
+            "home": "METRO HOLDİNG KAYSERİSPOR",
+            "status": "Oynandı",
+            "score": "1 - 1",
+            "date": "2026-12-19",
+            "time": "16:00"
+          },
+          {
+            "home": "TURKA ESENLER EROKSPOR",
+            "status": "Oynandı",
+            "away": "BANDIRMA SPOR",
+            "date": "2026-12-19",
+            "time": "16:00",
+            "score": "8 - 1"
+          },
+          {
+            "time": "19:00",
+            "date": "2026-12-19",
+            "score": "1 - 2",
+            "home": "MISIRLICOMTR FATİH KARAGÜMRÜK A.Ş.",
+            "status": "Oynandı",
+            "away": "BODRUM FK"
+          },
+          {
+            "date": "2026-12-20",
+            "time": "13:30",
+            "away": "EKENLER BETON SİVASSPOR",
+            "home": "İSTANBULSPOR A.Ş.",
+            "status": "Oynandı",
+            "score": "3 - 0"
+          },
+          {
+            "time": "16:00",
+            "score": "2 - 0",
+            "status": "Oynandı",
+            "home": "ALAGÖZ HOLDİNG IĞDIR FUTBOL KULÜBÜ",
+            "away": "ARTI DEĞER VAN SPOR FUTBOL KULÜBÜ",
+            "date": "2026-12-20"
+          },
+          {
+            "score": "1 - 3",
+            "time": "19:00",
+            "away": "KEÇTAŞ ANKARA KEÇİÖRENGÜCÜ",
+            "home": "MUĞLASPOR KULÜBÜ",
+            "status": "Oynandı",
+            "date": "2026-12-20"
+          },
+          {
+            "date": "2026-12-21",
+            "time": "17:00",
+            "status": "Oynandı",
+            "home": "MARDİN 1969 SPOR",
+            "away": "ORFA YAPI PENDİKSPOR FUTBOL A.Ş.",
+            "score": "1 - 1"
+          },
+          {
+            "away": "SMS GRUP SARIYER",
+            "home": "MANİSA FUTBOL KULÜBÜ",
+            "status": "Oynandı",
+            "date": "2026-12-21",
+            "score": "6 - 2",
+            "time": "20:00"
+          }
+        ],
+        "week": 19
+      },
+      "fixture": {
+        "week": 20,
+        "fixtureAt": "2026-12-30T17:48:37+03:00",
+        "matches": [
+          {
+            "score": "—",
+            "time": "20:00",
+            "away": "BODRUM FK",
+            "status": "Programlandı",
+            "home": "BURSASPOR",
+            "date": "2027-01-08"
+          },
+          {
+            "away": "EMİNEVİM ÜMRANİYESPOR",
+            "home": "MARDİN 1969 SPOR",
+            "status": "Programlandı",
+            "score": "—",
+            "date": "2027-01-09",
+            "time": "13:30"
+          },
+          {
+            "score": "—",
+            "time": "16:00",
+            "away": "ANTALYASPOR A.Ş.",
+            "status": "Programlandı",
+            "home": "KEÇTAŞ ANKARA KEÇİÖRENGÜCÜ",
+            "date": "2027-01-09"
+          },
+          {
+            "away": "BANDIRMA SPOR",
+            "home": "İSTANBULSPOR A.Ş.",
+            "status": "Programlandı",
+            "date": "2027-01-09",
+            "score": "—",
+            "time": "16:00"
+          },
+          {
+            "date": "2027-01-09",
+            "away": "EKENLER BETON SİVASSPOR",
+            "status": "Programlandı",
+            "home": "TURKA ESENLER EROKSPOR",
+            "score": "—",
+            "time": "19:00"
+          },
+          {
+            "time": "13:30",
+            "date": "2027-01-10",
+            "score": "—",
+            "away": "ORFA YAPI PENDİKSPOR FUTBOL A.Ş.",
+            "status": "Programlandı",
+            "home": "BATMAN PETROL SPOR A.Ş."
+          },
+          {
+            "time": "16:00",
+            "score": "—",
+            "date": "2027-01-10",
+            "status": "Programlandı",
+            "home": "MISIRLICOMTR FATİH KARAGÜMRÜK A.Ş.",
+            "away": "ALAGÖZ HOLDİNG IĞDIR FUTBOL KULÜBÜ"
+          },
+          {
+            "time": "16:00",
+            "date": "2027-01-10",
+            "score": "—",
+            "home": "METRO HOLDİNG KAYSERİSPOR",
+            "status": "Programlandı",
+            "away": "ARTI DEĞER VAN SPOR FUTBOL KULÜBÜ"
+          },
+          {
+            "away": "BOLUSPOR",
+            "home": "MANİSA FUTBOL KULÜBÜ",
+            "status": "Programlandı",
+            "date": "2027-01-10",
+            "score": "—",
+            "time": "19:00"
+          },
+          {
+            "time": "20:00",
+            "score": "—",
+            "status": "Programlandı",
+            "home": "MUĞLASPOR KULÜBÜ",
+            "away": "SMS GRUP SARIYER",
+            "date": "2027-01-11"
+          }
+        ]
+      },
+      "id": 102,
+      "standingsAt": "2026-12-30T17:48:37+03:00"
+    },
+    {
+      "league": 6,
+      "sourceUrls": [
+        "https://www.tff.org/Default.aspx?pageID=976&grupID=3541",
+        "https://www.tff.org/Default.aspx?pageID=976&grupID=3541&hafta=17",
+        "https://www.tff.org/Default.aspx?pageID=976&grupID=3541&hafta=18"
+      ],
+      "standings": [
+        {
+          "played": 17,
+          "gd": 36,
+          "rank": 1,
+          "points": 42,
+          "team": "SEZA ÇİMENTO ELAZIĞSPOR"
+        },
+        {
+          "team": "MUŞ SPOR KULÜBÜ",
+          "points": 39,
+          "played": 17,
+          "rank": 2,
+          "gd": 32
+        },
+        {
+          "played": 17,
+          "gd": 23,
+          "rank": 3,
+          "team": "GÜZİDE GEBZE SPOR KULÜBÜ",
+          "points": 39
+        },
+        {
+          "points": 35,
+          "team": "KIZILKAYA TARIM ŞANLIURFASPOR",
+          "gd": 19,
+          "rank": 4,
+          "played": 17
+        },
+        {
+          "team": "ALİAĞA FUTBOL A.Ş.",
+          "points": 35,
+          "played": 17,
+          "rank": 5,
+          "gd": 9
+        },
+        {
+          "gd": 6,
+          "rank": 6,
+          "played": 17,
+          "team": "İNEGÖL KAFKAS SPOR KULÜBÜ",
+          "points": 30
+        },
+        {
+          "rank": 7,
+          "gd": 1,
+          "played": 17,
+          "points": 27,
+          "team": "ÇORLU SPOR 1947"
+        },
+        {
+          "points": 25,
+          "team": "SEBAT SPOR KULÜBÜ",
+          "rank": 8,
+          "gd": 16,
+          "played": 17
+        },
+        {
+          "team": "EFOR ÇAY ERBAASPOR",
+          "points": 24,
+          "gd": 6,
+          "rank": 9,
+          "played": 17
+        },
+        {
+          "played": 17,
+          "gd": 4,
+          "rank": 10,
+          "points": 24,
+          "team": "68 AKSARAY BELEDİYE SPOR"
+        },
+        {
+          "played": 17,
+          "gd": 0,
+          "rank": 11,
+          "team": "ANKARASPOR",
+          "points": 22
+        },
+        {
+          "played": 17,
+          "rank": 12,
+          "gd": -5,
+          "team": "SOMASPOR",
+          "points": 19
+        },
+        {
+          "points": 19,
+          "team": "ISBAŞ ISPARTA 32 SPOR KULÜBÜ",
+          "played": 17,
+          "rank": 13,
+          "gd": -10
+        },
+        {
+          "points": 19,
+          "team": "MENEMEN FUTBOL KULÜBÜ",
+          "played": 17,
+          "rank": 14,
+          "gd": -10
+        },
+        {
+          "team": "GMG KASTAMONUSPOR",
+          "points": 5,
+          "rank": 15,
+          "gd": -45,
+          "played": 17
+        },
+        {
+          "points": 3,
+          "team": "ARKENT ARNAVUTKÖY BELEDİYESİ FUTBOL SK",
+          "played": 17,
+          "gd": -25,
+          "rank": 16
+        },
+        {
+          "played": 17,
+          "rank": 17,
+          "gd": -35,
+          "points": -10,
+          "team": "HATAYSPOR"
+        },
+        {
+          "team": "ADANA DEMİRSPOR A.Ş.",
+          "points": -68,
+          "played": 17,
+          "gd": -22,
+          "rank": 18
+        }
+      ],
+      "name": "Türkiye 2. Lig · Beyaz Grup",
+      "source": "TFF",
+      "fixture": {
+        "matches": [
+          {
+            "time": "13:00",
+            "score": "—",
+            "date": "2027-01-16",
+            "status": "Programlandı",
+            "home": "ANKARASPOR",
+            "away": "KIZILKAYA TARIM ŞANLIURFASPOR"
+          },
+          {
+            "away": "HATAYSPOR",
+            "home": "GÜZİDE GEBZE SPOR KULÜBÜ",
+            "status": "Programlandı",
+            "score": "—",
+            "date": "2027-01-16",
+            "time": "13:00"
+          },
+          {
+            "date": "2027-01-16",
+            "time": "13:00",
+            "status": "Programlandı",
+            "home": "İNEGÖL KAFKAS SPOR KULÜBÜ",
+            "away": "MENEMEN FUTBOL KULÜBÜ",
+            "score": "—"
+          },
+          {
+            "date": "2027-01-16",
+            "home": "ADANA DEMİRSPOR A.Ş.",
+            "status": "Programlandı",
+            "away": "ISBAŞ ISPARTA 32 SPOR KULÜBÜ",
+            "time": "15:30",
+            "score": "—"
+          },
+          {
+            "score": "—",
+            "time": "13:00",
+            "away": "EFOR ÇAY ERBAASPOR",
+            "home": "MUŞ SPOR KULÜBÜ",
+            "status": "Programlandı",
+            "date": "2027-01-17"
+          },
+          {
+            "status": "Programlandı",
+            "home": "ÇORLU SPOR 1947",
+            "away": "GMG KASTAMONUSPOR",
+            "score": "—",
+            "date": "2027-01-17",
+            "time": "13:00"
+          },
+          {
+            "date": "2027-01-17",
+            "status": "Programlandı",
+            "home": "68 AKSARAY BELEDİYE SPOR",
+            "away": "SOMASPOR",
+            "time": "13:00",
+            "score": "—"
+          },
+          {
+            "date": "2027-01-17",
+            "time": "13:00",
+            "away": "SEZA ÇİMENTO ELAZIĞSPOR",
+            "home": "SEBAT SPOR KULÜBÜ",
+            "status": "Programlandı",
+            "score": "—"
+          },
+          {
+            "date": "2027-01-17",
+            "status": "Programlandı",
+            "home": "ALİAĞA FUTBOL A.Ş.",
+            "away": "ARKENT ARNAVUTKÖY BELEDİYESİ FUTBOL SK",
+            "time": "15:30",
+            "score": "—"
+          }
+        ],
+        "fixtureAt": "2026-12-30T17:48:37+03:00",
+        "week": 18
+      },
+      "previous": {
+        "fixtureAt": "2026-12-30T17:48:37+03:00",
+        "matches": [
+          {
+            "status": "Oynandı",
+            "home": "MUŞ SPOR KULÜBÜ",
+            "away": "KIZILKAYA TARIM ŞANLIURFASPOR",
+            "score": "0 - 0",
+            "date": "2026-12-19",
+            "time": "13:00"
+          },
+          {
+            "score": "5 - 1",
+            "time": "13:00",
+            "date": "2026-12-19",
+            "away": "MENEMEN FUTBOL KULÜBÜ",
+            "status": "Oynandı",
+            "home": "68 AKSARAY BELEDİYE SPOR"
+          },
+          {
+            "score": "2 - 0",
+            "time": "15:00",
+            "date": "2026-12-19",
+            "away": "HATAYSPOR",
+            "status": "Oynandı",
+            "home": "ALİAĞA FUTBOL A.Ş."
+          },
+          {
+            "away": "ÇORLU SPOR 1947",
+            "status": "Oynandı",
+            "home": "GÜZİDE GEBZE SPOR KULÜBÜ",
+            "date": "2026-12-19",
+            "score": "3 - 0",
+            "time": "15:00"
+          },
+          {
+            "date": "2026-12-19",
+            "home": "SOMASPOR",
+            "status": "Oynandı",
+            "away": "GMG KASTAMONUSPOR",
+            "time": "15:30",
+            "score": "4 - 0"
+          },
+          {
+            "time": "13:00",
+            "score": "2 - 2",
+            "date": "2026-12-20",
+            "home": "ADANA DEMİRSPOR A.Ş.",
+            "status": "Oynandı",
+            "away": "ARKENT ARNAVUTKÖY BELEDİYESİ FUTBOL SK"
+          },
+          {
+            "score": "3 - 4",
+            "time": "13:00",
+            "date": "2026-12-20",
+            "away": "ISBAŞ ISPARTA 32 SPOR KULÜBÜ",
+            "home": "SEBAT SPOR KULÜBÜ",
+            "status": "Oynandı"
+          },
+          {
+            "time": "13:00",
+            "score": "0 - 3",
+            "date": "2026-12-20",
+            "home": "ANKARASPOR",
+            "status": "Oynandı",
+            "away": "SEZA ÇİMENTO ELAZIĞSPOR"
+          },
+          {
+            "away": "EFOR ÇAY ERBAASPOR",
+            "status": "Oynandı",
+            "home": "İNEGÖL KAFKAS SPOR KULÜBÜ",
+            "score": "2 - 1",
+            "date": "2026-12-20",
+            "time": "15:00"
+          }
+        ],
+        "week": 17
+      },
+      "standingsAt": "2026-12-30T17:48:37+03:00",
+      "id": 103
+    },
+    {
+      "id": 104,
+      "standingsAt": "2026-12-30T17:48:37+03:00",
+      "previous": {
+        "matches": [
+          {
+            "score": "3 - 2",
+            "time": "13:00",
+            "date": "2026-12-19",
+            "away": "KCT 1461 TRABZON FK",
+            "home": "ERZİNCAN FUTBOL YATIRIMLARI A.Ş.",
+            "status": "Oynandı"
+          },
+          {
+            "score": "1 - 1",
+            "time": "15:00",
+            "away": "ADANA 01 FUTBOL KULÜBÜ SK",
+            "status": "Oynandı",
+            "home": "BEYOĞLU YENİ ÇARŞI SPOR FAALİYETLERİ A.Ş.",
+            "date": "2026-12-19"
+          },
+          {
+            "date": "2026-12-20",
+            "time": "13:00",
+            "away": "AKEDAŞ KAHRAMANMARAŞ İSTİKLAL SPOR",
+            "home": "EKİNCİLER İSKENDERUNSPOR A.Ş.",
+            "status": "Oynandı",
+            "score": "0 - 3"
+          },
+          {
+            "away": "SULTAN SU İNEGÖLSPOR",
+            "home": "ANKARA DEMİRSPOR",
+            "status": "Oynandı",
+            "date": "2026-12-20",
+            "score": "3 - 2",
+            "time": "13:00"
+          },
+          {
+            "date": "2026-12-20",
+            "time": "14:00",
+            "away": "KARACABEY BELEDİYE SPOR A.Ş.",
+            "status": "Oynandı",
+            "home": "12 BİNGÖL SPOR",
+            "score": "1 - 3"
+          },
+          {
+            "time": "15:00",
+            "date": "2026-12-20",
+            "score": "2 - 1",
+            "status": "Oynandı",
+            "home": "KIRKLARELİSPOR",
+            "away": "KÜTAHYASPOR FUTBOL SPOR KULÜBÜ"
+          },
+          {
+            "score": "2 - 3",
+            "time": "15:30",
+            "away": "MKE ANKARAGÜCÜ",
+            "home": "52 ORDUSPOR FK",
+            "status": "Oynandı",
+            "date": "2026-12-20"
+          },
+          {
+            "score": "0 - 1",
+            "away": "FETHİYESPOR",
+            "home": "SAKARYASPOR A.Ş.",
+            "status": "Oynandı",
+            "time": "15:30",
+            "date": "2026-12-20"
+          }
+        ],
+        "fixtureAt": "2026-12-30T17:48:37+03:00",
+        "week": 17
+      },
+      "fixture": {
+        "matches": [
+          {
+            "time": "13:00",
+            "score": "—",
+            "date": "2027-01-16",
+            "home": "SAKARYASPOR A.Ş.",
+            "status": "Programlandı",
+            "away": "KCT 1461 TRABZON FK"
+          },
+          {
+            "date": "2027-01-16",
+            "status": "Programlandı",
+            "home": "BEYOĞLU YENİ ÇARŞI SPOR FAALİYETLERİ A.Ş.",
+            "away": "AKEDAŞ KAHRAMANMARAŞ İSTİKLAL SPOR",
+            "time": "13:00",
+            "score": "—"
+          },
+          {
+            "score": "—",
+            "home": "SERİK SPOR FUTBOL A.Ş.",
+            "status": "Programlandı",
+            "away": "KARACABEY BELEDİYE SPOR A.Ş.",
+            "time": "13:00",
+            "date": "2027-01-17"
+          },
+          {
+            "time": "13:00",
+            "score": "—",
+            "date": "2027-01-17",
+            "status": "Programlandı",
+            "home": "ANKARA DEMİRSPOR",
+            "away": "MKE ANKARAGÜCÜ"
+          },
+          {
+            "score": "—",
+            "home": "12 BİNGÖL SPOR",
+            "status": "Programlandı",
+            "away": "SULTAN SU İNEGÖLSPOR",
+            "time": "13:00",
+            "date": "2027-01-17"
+          },
+          {
+            "status": "Programlandı",
+            "home": "EKİNCİLER İSKENDERUNSPOR A.Ş.",
+            "away": "KÜTAHYASPOR FUTBOL SPOR KULÜBÜ",
+            "date": "2027-01-17",
+            "time": "13:00",
+            "score": "—"
+          },
+          {
+            "date": "2027-01-17",
+            "home": "ERZİNCAN FUTBOL YATIRIMLARI A.Ş.",
+            "status": "Programlandı",
+            "away": "ADANA 01 FUTBOL KULÜBÜ SK",
+            "time": "15:30",
+            "score": "—"
+          },
+          {
+            "time": "15:30",
+            "date": "2027-01-17",
+            "score": "—",
+            "away": "FETHİYESPOR",
+            "status": "Programlandı",
+            "home": "52 ORDUSPOR FK"
+          }
+        ],
+        "fixtureAt": "2026-12-30T17:48:37+03:00",
+        "week": 18
+      },
+      "standings": [
+        {
+          "team": "52 ORDUSPOR FK",
+          "points": 34,
+          "gd": 16,
+          "rank": 1,
+          "played": 16
+        },
+        {
+          "points": 33,
+          "team": "ERZİNCAN FUTBOL YATIRIMLARI A.Ş.",
+          "rank": 2,
+          "gd": 12,
+          "played": 16
+        },
+        {
+          "played": 16,
+          "rank": 3,
+          "gd": 18,
+          "points": 31,
+          "team": "BEYOĞLU YENİ ÇARŞI SPOR FAALİYETLERİ A.Ş."
+        },
+        {
+          "played": 16,
+          "gd": 14,
+          "rank": 4,
+          "team": "ANKARA DEMİRSPOR",
+          "points": 29
+        },
+        {
+          "played": 16,
+          "gd": 14,
+          "rank": 5,
+          "points": 29,
+          "team": "AKEDAŞ KAHRAMANMARAŞ İSTİKLAL SPOR"
+        },
+        {
+          "rank": 6,
+          "gd": 10,
+          "played": 16,
+          "points": 29,
+          "team": "SAKARYASPOR A.Ş."
+        },
+        {
+          "played": 16,
+          "gd": 7,
+          "rank": 7,
+          "points": 26,
+          "team": "ADANA 01 FUTBOL KULÜBÜ SK"
+        },
+        {
+          "points": 26,
+          "team": "KARACABEY BELEDİYE SPOR A.Ş.",
+          "played": 16,
+          "gd": -1,
+          "rank": 8
+        },
+        {
+          "gd": -2,
+          "rank": 9,
+          "played": 16,
+          "team": "KÜTAHYASPOR FUTBOL SPOR KULÜBÜ",
+          "points": 25
+        },
+        {
+          "rank": 10,
+          "gd": 3,
+          "played": 16,
+          "team": "KCT 1461 TRABZON FK",
+          "points": 24
+        },
+        {
+          "played": 16,
+          "gd": 1,
+          "rank": 11,
+          "points": 17,
+          "team": "MKE ANKARAGÜCÜ"
+        },
+        {
+          "points": 17,
+          "team": "KIRKLARELİSPOR",
+          "played": 16,
+          "rank": 12,
+          "gd": -8
+        },
+        {
+          "team": "12 BİNGÖL SPOR",
+          "points": 17,
+          "played": 16,
+          "rank": 13,
+          "gd": -8
+        },
+        {
+          "points": 17,
+          "team": "FETHİYESPOR",
+          "played": 16,
+          "gd": -11,
+          "rank": 14
+        },
+        {
+          "rank": 15,
+          "gd": -13,
+          "played": 16,
+          "team": "SULTAN SU İNEGÖLSPOR",
+          "points": 8
+        },
+        {
+          "played": 16,
+          "gd": -14,
+          "rank": 16,
+          "points": 8,
+          "team": "SERİK SPOR FUTBOL A.Ş."
+        },
+        {
+          "team": "EKİNCİLER İSKENDERUNSPOR A.Ş.",
+          "points": -1,
+          "played": 16,
+          "rank": 17,
+          "gd": -38
+        }
+      ],
+      "name": "Türkiye 2. Lig · Kırmızı Grup",
+      "source": "TFF",
+      "league": 6,
+      "sourceUrls": [
+        "https://www.tff.org/Default.aspx?pageID=976&grupID=3542",
+        "https://www.tff.org/Default.aspx?pageID=976&grupID=3542&hafta=17",
+        "https://www.tff.org/Default.aspx?pageID=976&grupID=3542&hafta=18"
+      ]
+    },
+    {
+      "fixture": {
+        "week": 18,
+        "matches": [
+          {
+            "score": "—",
+            "home": "BÜYÜKÇEKMECE GÜCÜ FK SPOR A.Ş.",
+            "status": "Programlandı",
+            "away": "SİLİVRİSPOR",
+            "time": "13:00",
+            "date": "2027-01-16"
+          },
+          {
+            "date": "2027-01-16",
+            "time": "13:00",
+            "away": "KDZ.EREĞLİ 1980 SPOR KULÜBÜ",
+            "status": "Programlandı",
+            "home": "FATSA BELEDİYESPOR",
+            "score": "—"
+          },
+          {
+            "time": "13:00",
+            "date": "2027-01-16",
+            "score": "—",
+            "home": "DÜZCE CAM DÜZCESPOR",
+            "status": "Programlandı",
+            "away": "ORDUSPOR 1967 A.Ş."
+          },
+          {
+            "date": "2027-01-17",
+            "away": "KARABÜK İDMANYURDU SPOR",
+            "home": "KARTAL BULVAR KARTALİMEN SPOR A.Ş.",
+            "status": "Programlandı",
+            "score": "—",
+            "time": "13:00"
+          },
+          {
+            "date": "2027-01-17",
+            "time": "13:00",
+            "away": "GALATA SPOR KULÜBÜ",
+            "home": "PAZARSPOR",
+            "status": "Programlandı",
+            "score": "—"
+          },
+          {
+            "score": "—",
+            "time": "13:00",
+            "away": "İNKILAP FUTBOL SPOR KULÜBÜ",
+            "home": "ZONGULDAK SPOR FUTBOL KULÜBÜ A.Ş.",
+            "status": "Programlandı",
+            "date": "2027-01-17"
+          },
+          {
+            "time": "13:00",
+            "score": "—",
+            "date": "2027-01-17",
+            "status": "Programlandı",
+            "home": "KÜÇÜKÇEKMECE SİNOP SPOR A.Ş.",
+            "away": "BEYKOZ ANADOLU SPOR A.Ş."
+          },
+          {
+            "date": "2027-01-17",
+            "away": "AMASYASPOR FK",
+            "home": "GÖLCÜKSPOR",
+            "status": "Programlandı",
+            "score": "—",
+            "time": "13:00"
+          },
+          {
+            "home": "TOKAT BELEDİYE SPOR KULÜBÜ",
+            "status": "Programlandı",
+            "away": "YALOVA FK 77 SPOR KULÜBÜ",
+            "date": "2027-01-17",
+            "time": "13:00",
+            "score": "—"
+          }
+        ],
+        "fixtureAt": "2026-12-30T17:48:37+03:00"
+      },
+      "previous": {
+        "week": 17,
+        "fixtureAt": "2026-12-30T17:48:37+03:00",
+        "matches": [
+          {
+            "date": "2026-12-19",
+            "status": "Oynandı",
+            "home": "ZONGULDAK SPOR FUTBOL KULÜBÜ A.Ş.",
+            "away": "GALATA SPOR KULÜBÜ",
+            "time": "13:00",
+            "score": "2 - 1"
+          },
+          {
+            "score": "3 - 2",
+            "time": "13:00",
+            "away": "BEYKOZ ANADOLU SPOR A.Ş.",
+            "home": "PAZARSPOR",
+            "status": "Oynandı",
+            "date": "2026-12-19"
+          },
+          {
+            "score": "0 - 0",
+            "time": "13:00",
+            "date": "2026-12-19",
+            "away": "KARTAL BULVAR KARTALİMEN SPOR A.Ş.",
+            "status": "Oynandı",
+            "home": "FATSA BELEDİYESPOR"
+          },
+          {
+            "date": "2026-12-19",
+            "time": "13:00",
+            "home": "KÜÇÜKÇEKMECE SİNOP SPOR A.Ş.",
+            "status": "Oynandı",
+            "away": "ORDUSPOR 1967 A.Ş.",
+            "score": "1 - 1"
+          },
+          {
+            "score": "2 - 0",
+            "time": "15:00",
+            "away": "KARABÜK İDMANYURDU SPOR",
+            "home": "İNKILAP FUTBOL SPOR KULÜBÜ",
+            "status": "Oynandı",
+            "date": "2026-12-19"
+          },
+          {
+            "home": "DÜZCE CAM DÜZCESPOR",
+            "status": "Oynandı",
+            "away": "YALOVA FK 77 SPOR KULÜBÜ",
+            "date": "2026-12-20",
+            "time": "13:00",
+            "score": "2 - 2"
+          },
+          {
+            "time": "13:00",
+            "date": "2026-12-20",
+            "score": "0 - 0",
+            "home": "TOKAT BELEDİYE SPOR KULÜBÜ",
+            "status": "Oynandı",
+            "away": "SİLİVRİSPOR"
+          },
+          {
+            "date": "2026-12-20",
+            "home": "BÜYÜKÇEKMECE GÜCÜ FK SPOR A.Ş.",
+            "status": "Oynandı",
+            "away": "AMASYASPOR FK",
+            "time": "15:00",
+            "score": "3 - 2"
+          },
+          {
+            "date": "2026-12-20",
+            "time": "15:00",
+            "status": "Oynandı",
+            "home": "GÖLCÜKSPOR",
+            "away": "KDZ.EREĞLİ 1980 SPOR KULÜBÜ",
+            "score": "3 - 1"
+          }
+        ]
+      },
+      "standingsAt": "2026-12-30T17:48:37+03:00",
+      "id": 105,
+      "league": 6,
+      "sourceUrls": [
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3543",
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3543&hafta=17",
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3543&hafta=18"
+      ],
+      "name": "Türkiye 3. Lig · 1. Grup",
+      "standings": [
+        {
+          "team": "FATSA BELEDİYESPOR",
+          "points": 32,
+          "played": 17,
+          "gd": 13,
+          "rank": 1
+        },
+        {
+          "played": 17,
+          "gd": 8,
+          "rank": 2,
+          "points": 30,
+          "team": "KÜÇÜKÇEKMECE SİNOP SPOR A.Ş."
+        },
+        {
+          "team": "PAZARSPOR",
+          "points": 29,
+          "played": 17,
+          "rank": 3,
+          "gd": 7
+        },
+        {
+          "points": 29,
+          "team": "AMASYASPOR FK",
+          "played": 17,
+          "gd": 4,
+          "rank": 4
+        },
+        {
+          "points": 28,
+          "team": "KARABÜK İDMANYURDU SPOR",
+          "rank": 5,
+          "gd": 1,
+          "played": 17
+        },
+        {
+          "gd": 4,
+          "rank": 6,
+          "played": 17,
+          "points": 25,
+          "team": "ORDUSPOR 1967 A.Ş."
+        },
+        {
+          "points": 25,
+          "team": "SİLİVRİSPOR",
+          "rank": 7,
+          "gd": 4,
+          "played": 17
+        },
+        {
+          "team": "KARTAL BULVAR KARTALİMEN SPOR A.Ş.",
+          "points": 24,
+          "played": 17,
+          "rank": 8,
+          "gd": 9
+        },
+        {
+          "played": 17,
+          "rank": 9,
+          "gd": -2,
+          "points": 24,
+          "team": "İNKILAP FUTBOL SPOR KULÜBÜ"
+        },
+        {
+          "team": "ZONGULDAK SPOR FUTBOL KULÜBÜ A.Ş.",
+          "points": 22,
+          "rank": 10,
+          "gd": 1,
+          "played": 17
+        },
+        {
+          "gd": 1,
+          "rank": 11,
+          "played": 17,
+          "team": "DÜZCE CAM DÜZCESPOR",
+          "points": 22
+        },
+        {
+          "rank": 12,
+          "gd": -1,
+          "played": 17,
+          "team": "GALATA SPOR KULÜBÜ",
+          "points": 21
+        },
+        {
+          "points": 20,
+          "team": "TOKAT BELEDİYE SPOR KULÜBÜ",
+          "rank": 13,
+          "gd": -3,
+          "played": 17
+        },
+        {
+          "played": 17,
+          "gd": -5,
+          "rank": 14,
+          "points": 18,
+          "team": "GÖLCÜKSPOR"
+        },
+        {
+          "points": 18,
+          "team": "YALOVA FK 77 SPOR KULÜBÜ",
+          "rank": 15,
+          "gd": -8,
+          "played": 17
+        },
+        {
+          "points": 17,
+          "team": "BEYKOZ ANADOLU SPOR A.Ş.",
+          "played": 17,
+          "gd": -5,
+          "rank": 16
+        },
+        {
+          "played": 17,
+          "gd": -12,
+          "rank": 17,
+          "points": 17,
+          "team": "KDZ.EREĞLİ 1980 SPOR KULÜBÜ"
+        },
+        {
+          "points": 8,
+          "team": "BÜYÜKÇEKMECE GÜCÜ FK SPOR A.Ş.",
+          "gd": -16,
+          "rank": 18,
+          "played": 17
+        }
+      ],
+      "source": "TFF"
+    },
+    {
+      "standings": [
+        {
+          "team": "ESKİŞEHİRSPOR KULÜBÜ",
+          "points": 40,
+          "gd": 34,
+          "rank": 1,
+          "played": 17
+        },
+        {
+          "points": 39,
+          "team": "ETİMESGUT SPOR KULÜBÜ",
+          "played": 17,
+          "gd": 34,
+          "rank": 2
+        },
+        {
+          "gd": 20,
+          "rank": 3,
+          "played": 17,
+          "points": 36,
+          "team": "KARŞIYAKA"
+        },
+        {
+          "played": 17,
+          "gd": 28,
+          "rank": 4,
+          "team": "GEMLİK SÜMERBEY FUTBOL SPOR A.Ş.",
+          "points": 34
+        },
+        {
+          "team": "BALIKESİRSPOR",
+          "points": 33,
+          "played": 17,
+          "rank": 5,
+          "gd": 17
+        },
+        {
+          "played": 17,
+          "rank": 6,
+          "gd": 7,
+          "team": "BURSA YILDIRIM SPOR KULÜBÜ",
+          "points": 29
+        },
+        {
+          "points": 29,
+          "team": "BİGASPOR",
+          "rank": 7,
+          "gd": 6,
+          "played": 17
+        },
+        {
+          "points": 29,
+          "team": "AYVALIKGÜCÜ BELEDİYESPOR",
+          "played": 17,
+          "gd": 2,
+          "rank": 8
+        },
+        {
+          "team": "ESKİŞEHİR ANADOLU SPOR FAALİYETLERİ A.Ş.",
+          "points": 26,
+          "played": 17,
+          "gd": 3,
+          "rank": 9
+        },
+        {
+          "rank": 10,
+          "gd": -5,
+          "played": 17,
+          "points": 24,
+          "team": "GAZİEMİR G.O.G. SPOR YAT. A.Ş."
+        },
+        {
+          "team": "KEPEZ SPOR FUTBOL A.Ş.",
+          "points": 18,
+          "gd": -7,
+          "rank": 11,
+          "played": 17
+        },
+        {
+          "team": "ALANYA 1221 FUTBOL SPOR KULÜBÜ",
+          "points": 18,
+          "rank": 12,
+          "gd": -16,
+          "played": 17
+        },
+        {
+          "points": 17,
+          "team": "UŞAK SPOR A.Ş.",
+          "played": 17,
+          "rank": 13,
+          "gd": -10
+        },
+        {
+          "team": "SÖKE 1970 SPOR KULÜBÜ",
+          "points": 13,
+          "rank": 14,
+          "gd": -22,
+          "played": 17
+        },
+        {
+          "points": 11,
+          "team": "1922 AKŞEHİR SPOR KULÜBÜ",
+          "rank": 15,
+          "gd": -22,
+          "played": 17
+        },
+        {
+          "team": "DENİZLİ İDMANYURDU 1959 SPOR KULÜBÜ",
+          "points": 11,
+          "gd": -26,
+          "rank": 16,
+          "played": 17
+        },
+        {
+          "gd": -18,
+          "rank": 17,
+          "played": 17,
+          "team": "ALTAY",
+          "points": 10
+        },
+        {
+          "played": 17,
+          "rank": 18,
+          "gd": -25,
+          "team": "BUCASPOR 1928",
+          "points": 8
+        }
+      ],
+      "name": "Türkiye 3. Lig · 2. Grup",
+      "source": "TFF",
+      "league": 6,
+      "sourceUrls": [
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3544",
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3544&hafta=17",
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3544&hafta=18"
+      ],
+      "id": 106,
+      "standingsAt": "2026-12-30T17:48:37+03:00",
+      "previous": {
+        "week": 17,
+        "matches": [
+          {
+            "score": "3 - 2",
+            "status": "Oynandı",
+            "home": "KEPEZ SPOR FUTBOL A.Ş.",
+            "away": "BİGASPOR",
+            "time": "13:00",
+            "date": "2026-12-19"
+          },
+          {
+            "date": "2026-12-19",
+            "away": "BALIKESİRSPOR",
+            "home": "GEMLİK SÜMERBEY FUTBOL SPOR A.Ş.",
+            "status": "Oynandı",
+            "score": "2 - 1",
+            "time": "15:00"
+          },
+          {
+            "away": "ALTAY",
+            "status": "Oynandı",
+            "home": "SÖKE 1970 SPOR KULÜBÜ",
+            "date": "2026-12-19",
+            "score": "2 - 1",
+            "time": "15:00"
+          },
+          {
+            "score": "3 - 2",
+            "away": "BURSA YILDIRIM SPOR KULÜBÜ",
+            "status": "Oynandı",
+            "home": "AYVALIKGÜCÜ BELEDİYESPOR",
+            "time": "15:00",
+            "date": "2026-12-19"
+          },
+          {
+            "status": "Oynandı",
+            "home": "DENİZLİ İDMANYURDU 1959 SPOR KULÜBÜ",
+            "away": "ETİMESGUT SPOR KULÜBÜ",
+            "score": "1 - 3",
+            "date": "2026-12-19",
+            "time": "15:30"
+          },
+          {
+            "date": "2026-12-20",
+            "time": "13:00",
+            "away": "UŞAK SPOR A.Ş.",
+            "status": "Oynandı",
+            "home": "ALANYA 1221 FUTBOL SPOR KULÜBÜ",
+            "score": "1 - 1"
+          },
+          {
+            "score": "4 - 4",
+            "away": "GAZİEMİR G.O.G. SPOR YAT. A.Ş.",
+            "status": "Oynandı",
+            "home": "ESKİŞEHİR ANADOLU SPOR FAALİYETLERİ A.Ş.",
+            "time": "13:00",
+            "date": "2026-12-20"
+          },
+          {
+            "date": "2026-12-20",
+            "time": "15:30",
+            "home": "BUCASPOR 1928",
+            "status": "Oynandı",
+            "away": "ESKİŞEHİRSPOR KULÜBÜ",
+            "score": "1 - 3"
+          },
+          {
+            "away": "1922 AKŞEHİR SPOR KULÜBÜ",
+            "home": "KARŞIYAKA",
+            "status": "Oynandı",
+            "date": "2026-12-20",
+            "score": "3 - 1",
+            "time": "15:30"
+          }
+        ],
+        "fixtureAt": "2026-12-30T17:48:37+03:00"
+      },
+      "fixture": {
+        "matches": [
+          {
+            "time": "13:00",
+            "score": "—",
+            "home": "UŞAK SPOR A.Ş.",
+            "status": "Programlandı",
+            "away": "BİGASPOR",
+            "date": "2027-01-16"
+          },
+          {
+            "status": "Programlandı",
+            "home": "ESKİŞEHİR ANADOLU SPOR FAALİYETLERİ A.Ş.",
+            "away": "KEPEZ SPOR FUTBOL A.Ş.",
+            "date": "2027-01-16",
+            "time": "13:00",
+            "score": "—"
+          },
+          {
+            "time": "13:00",
+            "date": "2027-01-16",
+            "score": "—",
+            "away": "GAZİEMİR G.O.G. SPOR YAT. A.Ş.",
+            "status": "Programlandı",
+            "home": "AYVALIKGÜCÜ BELEDİYESPOR"
+          },
+          {
+            "date": "2027-01-16",
+            "time": "13:00",
+            "home": "ALANYA 1221 FUTBOL SPOR KULÜBÜ",
+            "status": "Programlandı",
+            "away": "ESKİŞEHİRSPOR KULÜBÜ",
+            "score": "—"
+          },
+          {
+            "score": "—",
+            "away": "BALIKESİRSPOR",
+            "status": "Programlandı",
+            "home": "BUCASPOR 1928",
+            "time": "15:30",
+            "date": "2027-01-16"
+          },
+          {
+            "home": "GEMLİK SÜMERBEY FUTBOL SPOR A.Ş.",
+            "status": "Programlandı",
+            "away": "1922 AKŞEHİR SPOR KULÜBÜ",
+            "score": "—",
+            "date": "2027-01-17",
+            "time": "13:00"
+          },
+          {
+            "score": "—",
+            "time": "13:00",
+            "date": "2027-01-17",
+            "away": "BURSA YILDIRIM SPOR KULÜBÜ",
+            "home": "SÖKE 1970 SPOR KULÜBÜ",
+            "status": "Programlandı"
+          },
+          {
+            "score": "—",
+            "time": "15:30",
+            "away": "ALTAY",
+            "home": "DENİZLİ İDMANYURDU 1959 SPOR KULÜBÜ",
+            "status": "Programlandı",
+            "date": "2027-01-17"
+          },
+          {
+            "score": "—",
+            "time": "15:30",
+            "date": "2027-01-17",
+            "away": "ETİMESGUT SPOR KULÜBÜ",
+            "status": "Programlandı",
+            "home": "KARŞIYAKA"
+          }
+        ],
+        "fixtureAt": "2026-12-30T17:48:37+03:00",
+        "week": 18
+      }
+    },
+    {
+      "id": 107,
+      "standingsAt": "2026-12-30T17:48:37+03:00",
+      "previous": {
+        "week": 17,
+        "matches": [
+          {
+            "score": "2 - 4",
+            "time": "13:00",
+            "date": "2026-12-19",
+            "away": "KIRIKKALE FK SPOR KULÜBÜ",
+            "status": "Oynandı",
+            "home": "ADANA ADALETGÜCÜ SPOR SPORTİF FAALİYETLER A.Ş."
+          },
+          {
+            "time": "13:00",
+            "score": "9 - 0",
+            "home": "EJDEROĞLU KIRŞEHİR FUTBOL SPOR KULÜBÜ",
+            "status": "Oynandı",
+            "away": "ADANASPOR A.Ş.",
+            "date": "2026-12-19"
+          },
+          {
+            "time": "13:00",
+            "score": "3 - 1",
+            "date": "2026-12-19",
+            "status": "Oynandı",
+            "home": "BİTLİS 1916 FUTBOL SPOR KULÜBÜ",
+            "away": "AĞRI 1970 SPOR KULÜBÜ"
+          },
+          {
+            "date": "2026-12-19",
+            "time": "13:08",
+            "away": "YENİ MERSİN İDMANYURDU FUTBOL A.Ş.",
+            "home": "MALATYA YEŞİLYURT SPOR KULÜBÜ",
+            "status": "Oynandı",
+            "score": "1 - 0"
+          },
+          {
+            "away": "YENİ MALATYASPOR",
+            "status": "Oynandı",
+            "home": "1964 SİLİFKE SPOR KULÜBÜ",
+            "date": "2026-12-20",
+            "score": "3 - 0",
+            "time": "—"
+          },
+          {
+            "date": "2026-12-20",
+            "time": "13:00",
+            "away": "YOZGAT BELEDİYESİ BOZOK SPOR",
+            "status": "Oynandı",
+            "home": "KARAMAN FUTBOL KULÜBÜ",
+            "score": "1 - 3"
+          },
+          {
+            "time": "13:00",
+            "score": "1 - 1",
+            "date": "2026-12-20",
+            "status": "Oynandı",
+            "home": "ETİ GÜBRE MAZIDAĞI FOSFAT SPOR",
+            "away": "AÇIKALIN ERCİYES 38 FUTBOL SPOR KULÜBÜ"
+          },
+          {
+            "home": "NİĞDE BELEDİYESİ SPOR",
+            "status": "Oynandı",
+            "away": "AYOS OSMANİYESPOR FUTBOL KULÜBÜ",
+            "date": "2026-12-20",
+            "time": "13:00",
+            "score": "7 - 1"
+          },
+          {
+            "score": "5 - 1",
+            "time": "13:00",
+            "date": "2026-12-20",
+            "away": "DİYARBEKİR SPOR A.Ş.",
+            "home": "HALİL BAYRAM İNŞAAT KARAKÖPRÜ BELEDİYESPOR",
+            "status": "Oynandı"
+          }
+        ],
+        "fixtureAt": "2026-12-30T17:48:37+03:00"
+      },
+      "fixture": {
+        "fixtureAt": "2026-12-30T17:48:37+03:00",
+        "matches": [
+          {
+            "time": "—",
+            "score": "—",
+            "date": "2027-01-17",
+            "status": "Programlandı",
+            "home": "KARAMAN FUTBOL KULÜBÜ",
+            "away": "YENİ MALATYASPOR"
+          },
+          {
+            "date": "2027-01-17",
+            "status": "Programlandı",
+            "home": "EJDEROĞLU KIRŞEHİR FUTBOL SPOR KULÜBÜ",
+            "away": "YOZGAT BELEDİYESİ BOZOK SPOR",
+            "time": "13:00",
+            "score": "—"
+          },
+          {
+            "time": "13:00",
+            "date": "2027-01-17",
+            "score": "—",
+            "status": "Programlandı",
+            "home": "AÇIKALIN ERCİYES 38 FUTBOL SPOR KULÜBÜ",
+            "away": "AĞRI 1970 SPOR KULÜBÜ"
+          },
+          {
+            "date": "2027-01-17",
+            "away": "BİTLİS 1916 FUTBOL SPOR KULÜBÜ",
+            "home": "1964 SİLİFKE SPOR KULÜBÜ",
+            "status": "Programlandı",
+            "score": "—",
+            "time": "13:00"
+          },
+          {
+            "score": "—",
+            "time": "13:00",
+            "date": "2027-01-17",
+            "away": "YENİ MERSİN İDMANYURDU FUTBOL A.Ş.",
+            "status": "Programlandı",
+            "home": "ETİ GÜBRE MAZIDAĞI FOSFAT SPOR"
+          },
+          {
+            "home": "HALİL BAYRAM İNŞAAT KARAKÖPRÜ BELEDİYESPOR",
+            "status": "Programlandı",
+            "away": "KIRIKKALE FK SPOR KULÜBÜ",
+            "date": "2027-01-17",
+            "time": "13:00",
+            "score": "—"
+          },
+          {
+            "home": "ADANA ADALETGÜCÜ SPOR SPORTİF FAALİYETLER A.Ş.",
+            "status": "Programlandı",
+            "away": "AYOS OSMANİYESPOR FUTBOL KULÜBÜ",
+            "date": "2027-01-17",
+            "time": "13:00",
+            "score": "—"
+          },
+          {
+            "score": "—",
+            "time": "15:30",
+            "away": "DİYARBEKİR SPOR A.Ş.",
+            "home": "MALATYA YEŞİLYURT SPOR KULÜBÜ",
+            "status": "Programlandı",
+            "date": "2027-01-17"
+          },
+          {
+            "time": "15:30",
+            "date": "2027-01-17",
+            "score": "—",
+            "away": "ADANASPOR A.Ş.",
+            "status": "Programlandı",
+            "home": "NİĞDE BELEDİYESİ SPOR"
+          }
+        ],
+        "week": 18
+      },
+      "source": "TFF",
+      "name": "Türkiye 3. Lig · 3. Grup",
+      "standings": [
+        {
+          "gd": 40,
+          "rank": 1,
+          "played": 17,
+          "points": 40,
+          "team": "MALATYA YEŞİLYURT SPOR KULÜBÜ"
+        },
+        {
+          "points": 38,
+          "team": "BİTLİS 1916 FUTBOL SPOR KULÜBÜ",
+          "rank": 2,
+          "gd": 29,
+          "played": 17
+        },
+        {
+          "rank": 3,
+          "gd": 23,
+          "played": 17,
+          "points": 38,
+          "team": "NİĞDE BELEDİYESİ SPOR"
+        },
+        {
+          "team": "ETİ GÜBRE MAZIDAĞI FOSFAT SPOR",
+          "points": 38,
+          "rank": 4,
+          "gd": 22,
+          "played": 17
+        },
+        {
+          "team": "AÇIKALIN ERCİYES 38 FUTBOL SPOR KULÜBÜ",
+          "points": 37,
+          "gd": 21,
+          "rank": 5,
+          "played": 17
+        },
+        {
+          "played": 17,
+          "gd": 12,
+          "rank": 6,
+          "points": 34,
+          "team": "YENİ MERSİN İDMANYURDU FUTBOL A.Ş."
+        },
+        {
+          "team": "EJDEROĞLU KIRŞEHİR FUTBOL SPOR KULÜBÜ",
+          "points": 33,
+          "rank": 7,
+          "gd": 25,
+          "played": 17
+        },
+        {
+          "played": 17,
+          "rank": 8,
+          "gd": 10,
+          "team": "KIRIKKALE FK SPOR KULÜBÜ",
+          "points": 30
+        },
+        {
+          "gd": 12,
+          "rank": 9,
+          "played": 17,
+          "team": "HALİL BAYRAM İNŞAAT KARAKÖPRÜ BELEDİYESPOR",
+          "points": 29
+        },
+        {
+          "played": 17,
+          "rank": 10,
+          "gd": -8,
+          "points": 23,
+          "team": "AYOS OSMANİYESPOR FUTBOL KULÜBÜ"
+        },
+        {
+          "rank": 11,
+          "gd": -7,
+          "played": 17,
+          "points": 19,
+          "team": "DİYARBEKİR SPOR A.Ş."
+        },
+        {
+          "gd": -7,
+          "rank": 12,
+          "played": 17,
+          "team": "1964 SİLİFKE SPOR KULÜBÜ",
+          "points": 18
+        },
+        {
+          "gd": -17,
+          "rank": 13,
+          "played": 17,
+          "points": 18,
+          "team": "YOZGAT BELEDİYESİ BOZOK SPOR"
+        },
+        {
+          "points": 14,
+          "team": "AĞRI 1970 SPOR KULÜBÜ",
+          "played": 17,
+          "gd": -11,
+          "rank": 14
+        },
+        {
+          "played": 17,
+          "rank": 15,
+          "gd": -17,
+          "points": 13,
+          "team": "ADANA ADALETGÜCÜ SPOR SPORTİF FAALİYETLER A.Ş."
+        },
+        {
+          "team": "KARAMAN FUTBOL KULÜBÜ",
+          "points": 10,
+          "rank": 16,
+          "gd": -31,
+          "played": 17
+        },
+        {
+          "team": "ADANASPOR A.Ş.",
+          "points": 7,
+          "gd": -45,
+          "rank": 17,
+          "played": 17
+        },
+        {
+          "rank": 18,
+          "gd": -51,
+          "played": 17,
+          "team": "YENİ MALATYASPOR",
+          "points": -3
+        }
+      ],
+      "sourceUrls": [
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3545",
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3545&hafta=17",
+        "https://www.tff.org/Default.aspx?pageID=971&grupID=3545&hafta=18"
+      ],
+      "league": 6
+    },
+    {
+      "sourceUrls": [
+        "https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings?season=2026",
+        "https://www.espn.com/soccer/schedule/_/league/eng.1",
+        "https://www.premierleague.com/en/tables/premier-league",
+        "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17",
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-2026-27",
+        "https://www.premierleague.com/en/news/4811134/key-talking-points-from-wednesdays-matches",
+        "https://www.reuters.com/sports/soccer/arsenal-go-six-points-clear-with-win-fulham-man-utd-rise-2026-12-30/"
+      ],
+      "league": 6,
+      "source": "Premier League / skor verisi",
+      "name": "İngiltere Premier League",
+      "standings": [
+        {
+          "rank": 1,
+          "team": "Arsenal",
+          "played": 18,
+          "gd": 15,
+          "points": 41
+        },
+        {
+          "rank": 2,
+          "team": "Manchester City",
+          "played": 18,
+          "gd": 12,
+          "points": 35
+        },
+        {
+          "rank": 3,
+          "team": "Brighton & Hove Albion",
+          "played": 18,
+          "gd": 25,
+          "points": 34
+        },
+        {
+          "rank": 4,
+          "team": "Leeds United",
+          "played": 19,
+          "gd": 15,
+          "points": 33
+        },
+        {
+          "rank": 5,
+          "team": "Liverpool",
+          "played": 18,
+          "gd": 10,
+          "points": 33
+        },
+        {
+          "rank": 6,
+          "team": "Brentford",
+          "played": 18,
+          "gd": 14,
+          "points": 29
+        },
+        {
+          "rank": 7,
+          "team": "Chelsea",
+          "played": 18,
+          "gd": 7,
+          "points": 29
+        },
+        {
+          "rank": 8,
+          "team": "Aston Villa",
+          "played": 18,
+          "gd": 5,
+          "points": 28
+        },
+        {
+          "rank": 9,
+          "team": "Newcastle United",
+          "played": 18,
+          "gd": 3,
+          "points": 26
+        },
+        {
+          "rank": 10,
+          "team": "AFC Bournemouth",
+          "played": 18,
+          "gd": 1,
+          "points": 26
+        },
+        {
+          "rank": 11,
+          "team": "Hull City",
+          "played": 18,
+          "gd": 1,
+          "points": 25
+        },
+        {
+          "rank": 12,
+          "team": "Tottenham Hotspur",
+          "played": 18,
+          "gd": 1,
+          "points": 24
+        },
+        {
+          "rank": 13,
+          "team": "Nottingham Forest",
+          "played": 18,
+          "gd": -6,
+          "points": 19
+        },
+        {
+          "rank": 14,
+          "team": "Everton",
+          "played": 19,
+          "gd": -9,
+          "points": 19
+        },
+        {
+          "rank": 15,
+          "team": "Manchester United",
+          "played": 18,
+          "gd": -10,
+          "points": 17
+        },
+        {
+          "rank": 16,
+          "team": "Sunderland",
+          "played": 18,
+          "gd": -11,
+          "points": 17
+        },
+        {
+          "rank": 17,
+          "team": "Coventry City",
+          "played": 18,
+          "gd": -21,
+          "points": 16
+        },
+        {
+          "rank": 18,
+          "team": "Fulham",
+          "played": 18,
+          "gd": -13,
+          "points": 13
+        },
+        {
+          "rank": 19,
+          "team": "Crystal Palace",
+          "played": 18,
+          "gd": -18,
+          "points": 13
+        },
+        {
+          "rank": 20,
+          "team": "Ipswich Town",
+          "played": 18,
+          "gd": -21,
+          "points": 13
+        }
+      ],
+      "next": {
+        "week": 20,
+        "matches": [
+          {
+            "date": "2027-01-05",
+            "time": "22:30",
+            "home": "Arsenal",
+            "away": "Brentford",
+            "score": "—",
+            "status": "Programlandı"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "22:30",
+            "home": "Brighton & Hove Albion",
+            "away": "AFC Bournemouth",
+            "score": "—",
+            "status": "Programlandı"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "22:30",
+            "home": "Everton",
+            "away": "Aston Villa",
+            "score": "—",
+            "status": "Programlandı"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "22:30",
+            "home": "Nottingham Forest",
+            "away": "Hull City",
+            "score": "—",
+            "status": "Programlandı"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "23:15",
+            "home": "Sunderland",
+            "away": "Liverpool",
+            "score": "—",
+            "status": "Programlandı"
+          },
+          {
+            "date": "2027-01-06",
+            "time": "22:30",
+            "home": "Crystal Palace",
+            "away": "Chelsea",
+            "score": "—",
+            "status": "Programlandı"
+          },
+          {
+            "date": "2027-01-06",
+            "time": "22:30",
+            "home": "Fulham",
+            "away": "Tottenham Hotspur",
+            "score": "—",
+            "status": "Programlandı"
+          },
+          {
+            "date": "2027-01-06",
+            "time": "22:30",
+            "home": "Ipswich Town",
+            "away": "Coventry City",
+            "score": "—",
+            "status": "Programlandı"
+          },
+          {
+            "date": "2027-01-06",
+            "time": "23:15",
+            "home": "Leeds United",
+            "away": "Manchester City",
+            "score": "—",
+            "status": "Programlandı"
+          },
+          {
+            "date": "2027-01-07",
+            "time": "23:00",
+            "home": "Manchester United",
+            "away": "Newcastle United",
+            "score": "—",
+            "status": "Programlandı"
+          }
+        ],
+        "fixtureAt": "2027-01-02T08:22:16+03:00"
+      },
+      "fixture": {
+        "week": 19,
+        "matches": [
+          {
+            "date": "2027-01-01",
+            "time": "23:00",
+            "home": "Leeds United",
+            "away": "Everton",
+            "score": "3 - 1",
+            "status": "Oynandı"
+          },
+          {
+            "date": "2027-01-02",
+            "time": "15:30",
+            "home": "Brighton & Hove Albion",
+            "away": "Manchester United",
+            "score": "—",
+            "status": "Programlandı"
+          },
+          {
+            "date": "2027-01-02",
+            "time": "18:00",
+            "home": "Arsenal",
+            "away": "Ipswich Town",
+            "score": "—",
+            "status": "Programlandı"
+          },
+          {
+            "date": "2027-01-02",
+            "time": "18:00",
+            "home": "Brentford",
+            "away": "Crystal Palace",
+            "score": "—",
+            "status": "Programlandı"
+          },
+          {
+            "date": "2027-01-02",
+            "time": "18:00",
+            "home": "Liverpool",
+            "away": "Coventry City",
+            "score": "—",
+            "status": "Programlandı"
+          },
+          {
+            "date": "2027-01-02",
+            "time": "18:00",
+            "home": "Nottingham Forest",
+            "away": "Fulham",
+            "score": "—",
+            "status": "Programlandı"
+          },
+          {
+            "date": "2027-01-02",
+            "time": "18:00",
+            "home": "Sunderland",
+            "away": "Hull City",
+            "score": "—",
+            "status": "Programlandı"
+          },
+          {
+            "date": "2027-01-02",
+            "time": "20:30",
+            "home": "AFC Bournemouth",
+            "away": "Aston Villa",
+            "score": "—",
+            "status": "Programlandı"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "17:00",
+            "home": "Chelsea",
+            "away": "Newcastle United",
+            "score": "—",
+            "status": "Programlandı"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "19:30",
+            "home": "Manchester City",
+            "away": "Tottenham Hotspur",
+            "score": "—",
+            "status": "Programlandı"
+          }
+        ],
+        "fixtureAt": "2027-01-02T08:22:16+03:00"
+      },
+      "previous": {
+        "fixtureAt": "2026-12-31T01:20:00+03:00",
+        "matches": [
+          {
+            "time": "22:30",
+            "date": "2026-12-29",
+            "score": "0 - 5",
+            "home": "Hull City",
+            "status": "Oynandı",
+            "away": "Leeds United"
+          },
+          {
+            "score": "1 - 1",
+            "home": "Tottenham Hotspur",
+            "status": "Oynandı",
+            "away": "Brighton & Hove Albion",
+            "time": "22:30",
+            "date": "2026-12-29"
+          },
+          {
+            "home": "Everton",
+            "status": "Oynandı",
+            "away": "Manchester City",
+            "date": "2026-12-29",
+            "time": "23:15",
+            "score": "0 - 0"
+          },
+          {
+            "time": "22:30",
+            "score": "1 - 3",
+            "date": "2026-12-30",
+            "status": "Oynandı",
+            "home": "Coventry City",
+            "away": "Brentford"
+          },
+          {
+            "score": "0 - 2",
+            "time": "22:30",
+            "date": "2026-12-30",
+            "away": "AFC Bournemouth",
+            "status": "Oynandı",
+            "home": "Crystal Palace"
+          },
+          {
+            "date": "2026-12-30",
+            "away": "Arsenal",
+            "status": "Oynandı",
+            "home": "Fulham",
+            "score": "1 - 2",
+            "time": "22:30"
+          },
+          {
+            "time": "22:30",
+            "score": "2 - 0",
+            "date": "2026-12-30",
+            "status": "Oynandı",
+            "home": "Manchester United",
+            "away": "Sunderland"
+          },
+          {
+            "status": "Oynandı",
+            "home": "Newcastle United",
+            "away": "Nottingham Forest",
+            "date": "2026-12-30",
+            "time": "22:30",
+            "score": "2 - 2"
+          },
+          {
+            "score": "2 - 5",
+            "status": "Oynandı",
+            "home": "Aston Villa",
+            "away": "Liverpool",
+            "time": "23:15",
+            "date": "2026-12-30"
+          },
+          {
+            "time": "23:15",
+            "date": "2026-12-30",
+            "score": "0 - 4",
+            "away": "Chelsea",
+            "home": "Ipswich Town",
+            "status": "Oynandı"
+          }
+        ],
+        "week": 18
+      },
+      "standingsAt": "2027-01-02T08:22:16+03:00",
+      "id": 108
+    },
+    {
+      "standings": [
+        {
+          "rank": 1,
+          "gd": 53,
+          "played": 18,
+          "points": 51,
+          "team": "Barcelona"
+        },
+        {
+          "played": 18,
+          "gd": 33,
+          "rank": 2,
+          "team": "Real Madrid",
+          "points": 43
+        },
+        {
+          "team": "Atlético Madrid",
+          "points": 38,
+          "played": 18,
+          "rank": 3,
+          "gd": 17
+        },
+        {
+          "team": "Real Betis",
+          "points": 31,
+          "rank": 4,
+          "gd": 4,
+          "played": 17
+        },
+        {
+          "points": 29,
+          "team": "Sevilla",
+          "rank": 5,
+          "gd": 9,
+          "played": 17
+        },
+        {
+          "rank": 6,
+          "gd": 10,
+          "played": 17,
+          "points": 27,
+          "team": "Athletic Club"
+        },
+        {
+          "team": "Villarreal",
+          "points": 27,
+          "gd": 8,
+          "rank": 7,
+          "played": 17
+        },
+        {
+          "points": 25,
+          "team": "Real Sociedad",
+          "gd": -9,
+          "rank": 8,
+          "played": 18
+        },
+        {
+          "points": 24,
+          "team": "Alavés",
+          "played": 17,
+          "rank": 9,
+          "gd": 3
+        },
+        {
+          "team": "Espanyol",
+          "points": 21,
+          "played": 17,
+          "rank": 10,
+          "gd": 2
+        },
+        {
+          "played": 17,
+          "rank": 11,
+          "gd": -11,
+          "team": "Rayo Vallecano",
+          "points": 21
+        },
+        {
+          "played": 17,
+          "gd": -15,
+          "rank": 12,
+          "team": "Racing Santander",
+          "points": 21
+        },
+        {
+          "played": 17,
+          "rank": 13,
+          "gd": -7,
+          "team": "Deportivo",
+          "points": 19
+        },
+        {
+          "points": 19,
+          "team": "Osasuna",
+          "gd": -15,
+          "rank": 14,
+          "played": 17
+        },
+        {
+          "rank": 15,
+          "gd": -10,
+          "played": 17,
+          "team": "Valencia",
+          "points": 17
+        },
+        {
+          "points": 16,
+          "team": "Getafe",
+          "gd": -17,
+          "rank": 16,
+          "played": 17
+        },
+        {
+          "rank": 17,
+          "gd": -7,
+          "played": 17,
+          "team": "Celta Vigo",
+          "points": 14
+        },
+        {
+          "played": 17,
+          "gd": -9,
+          "rank": 18,
+          "points": 13,
+          "team": "Levante"
+        },
+        {
+          "points": 12,
+          "team": "Elche",
+          "rank": 19,
+          "gd": -11,
+          "played": 17
+        },
+        {
+          "points": 5,
+          "team": "Málaga",
+          "played": 17,
+          "rank": 20,
+          "gd": -28
+        }
+      ],
+      "name": "İspanya La Liga",
+      "source": "ESPN",
+      "league": 6,
+      "sourceUrls": [
+        "https://site.api.espn.com/apis/v2/sports/soccer/esp.1/standings?season=2026",
+        "https://www.espn.com/soccer/schedule/_/league/esp.1",
+        "https://www.laliga.com/laliga-easports/clasificacion",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17",
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-18"
+      ],
+      "standingsAt": "2026-12-30T17:48:37+03:00",
+      "id": 109,
+      "fixture": {
+        "week": 18,
+        "matches": [
+          {
+            "date": "2027-01-02",
+            "status": "Programlandı",
+            "home": "Rayo Vallecano",
+            "away": "Atlético Madrid",
+            "time": "16:00",
+            "score": "—"
+          },
+          {
+            "time": "18:15",
+            "score": "—",
+            "home": "Levante",
+            "status": "Programlandı",
+            "away": "Valencia",
+            "date": "2027-01-02"
+          },
+          {
+            "score": "—",
+            "away": "Osasuna",
+            "status": "Programlandı",
+            "home": "Real Sociedad",
+            "time": "20:30",
+            "date": "2027-01-02"
+          },
+          {
+            "status": "Programlandı",
+            "home": "Espanyol",
+            "away": "Barcelona",
+            "date": "2027-01-02",
+            "time": "23:00",
+            "score": "—"
+          },
+          {
+            "time": "16:00",
+            "score": "—",
+            "date": "2027-01-03",
+            "status": "Programlandı",
+            "home": "Villarreal",
+            "away": "Sevilla"
+          },
+          {
+            "home": "Real Madrid",
+            "status": "Programlandı",
+            "away": "Getafe",
+            "date": "2027-01-03",
+            "time": "18:15",
+            "score": "—"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "20:30",
+            "away": "Elche",
+            "status": "Programlandı",
+            "home": "Málaga",
+            "score": "—"
+          },
+          {
+            "status": "Programlandı",
+            "home": "Racing Santander",
+            "away": "Athletic Club",
+            "date": "2027-01-03",
+            "time": "20:30",
+            "score": "—"
+          },
+          {
+            "time": "23:00",
+            "score": "—",
+            "date": "2027-01-03",
+            "home": "Celta Vigo",
+            "status": "Programlandı",
+            "away": "Deportivo"
+          },
+          {
+            "status": "Programlandı",
+            "home": "Real Betis",
+            "away": "Alavés",
+            "date": "2027-01-04",
+            "time": "23:00",
+            "score": "—"
+          }
+        ],
+        "fixtureAt": "2027-01-02T08:22:16+03:00"
+      },
+      "previous": {
+        "fixtureAt": "2026-12-30T17:48:37+03:00",
+        "matches": [
+          {
+            "date": "2026-12-19",
+            "away": "Racing Santander",
+            "status": "Oynandı",
+            "home": "Sevilla",
+            "score": "4 - 0",
+            "time": "16:00"
+          },
+          {
+            "score": "0 - 2",
+            "status": "Oynandı",
+            "home": "Valencia",
+            "away": "Espanyol",
+            "time": "18:15",
+            "date": "2026-12-19"
+          },
+          {
+            "time": "20:30",
+            "score": "1 - 3",
+            "date": "2026-12-19",
+            "home": "Osasuna",
+            "status": "Oynandı",
+            "away": "Villarreal"
+          },
+          {
+            "time": "23:00",
+            "date": "2026-12-19",
+            "score": "3 - 0",
+            "home": "Barcelona",
+            "status": "Oynandı",
+            "away": "Real Sociedad"
+          },
+          {
+            "status": "Oynandı",
+            "home": "Rayo Vallecano",
+            "away": "Málaga",
+            "date": "2026-12-20",
+            "time": "16:00",
+            "score": "3 - 2"
+          },
+          {
+            "away": "Atlético Madrid",
+            "status": "Oynandı",
+            "home": "Celta Vigo",
+            "date": "2026-12-20",
+            "score": "0 - 2",
+            "time": "18:15"
+          },
+          {
+            "time": "20:30",
+            "date": "2026-12-20",
+            "score": "2 - 0",
+            "away": "Elche",
+            "status": "Oynandı",
+            "home": "Alavés"
+          },
+          {
+            "date": "2026-12-20",
+            "away": "Levante",
+            "status": "Oynandı",
+            "home": "Getafe",
+            "score": "1 - 0",
+            "time": "20:30"
+          },
+          {
+            "time": "23:00",
+            "score": "0 - 3",
+            "date": "2026-12-20",
+            "status": "Oynandı",
+            "home": "Deportivo",
+            "away": "Real Madrid"
+          },
+          {
+            "time": "23:00",
+            "date": "2026-12-21",
+            "score": "2 - 1",
+            "away": "Real Betis",
+            "status": "Oynandı",
+            "home": "Athletic Club"
+          }
+        ],
+        "week": 17
+      }
+    },
+    {
+      "league": 6,
+      "sourceUrls": [
+        "https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings?season=2026",
+        "https://www.espn.com/soccer/schedule/_/league/ger.1",
+        "https://www.bundesliga.com/en/bundesliga/table",
+        "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14",
+        "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15"
+      ],
+      "name": "Almanya Bundesliga",
+      "standings": [
+        {
+          "rank": 1,
+          "gd": 16,
+          "played": 14,
+          "team": "Bayer Leverkusen",
+          "points": 31
+        },
+        {
+          "played": 14,
+          "gd": 15,
+          "rank": 2,
+          "points": 30,
+          "team": "SC Freiburg"
+        },
+        {
+          "rank": 3,
+          "gd": 10,
+          "played": 14,
+          "team": "Borussia Dortmund",
+          "points": 30
+        },
+        {
+          "team": "Bayern Munich",
+          "points": 29,
+          "played": 14,
+          "rank": 4,
+          "gd": 21
+        },
+        {
+          "team": "RB Leipzig",
+          "points": 25,
+          "played": 14,
+          "rank": 5,
+          "gd": 15
+        },
+        {
+          "played": 14,
+          "rank": 6,
+          "gd": 7,
+          "team": "FC Augsburg",
+          "points": 21
+        },
+        {
+          "gd": -1,
+          "rank": 7,
+          "played": 14,
+          "team": "SV Elversberg",
+          "points": 20
+        },
+        {
+          "played": 14,
+          "rank": 8,
+          "gd": -6,
+          "points": 20,
+          "team": "Eintracht Frankfurt"
+        },
+        {
+          "team": "TSG Hoffenheim",
+          "points": 19,
+          "played": 14,
+          "rank": 9,
+          "gd": 0
+        },
+        {
+          "played": 14,
+          "rank": 10,
+          "gd": 0,
+          "points": 19,
+          "team": "Werder Bremen"
+        },
+        {
+          "gd": 2,
+          "rank": 11,
+          "played": 14,
+          "team": "FC Cologne",
+          "points": 17
+        },
+        {
+          "rank": 12,
+          "gd": -3,
+          "played": 14,
+          "team": "Mainz",
+          "points": 17
+        },
+        {
+          "rank": 13,
+          "gd": -3,
+          "played": 14,
+          "points": 17,
+          "team": "VfB Stuttgart"
+        },
+        {
+          "points": 17,
+          "team": "Hamburg SV",
+          "gd": -15,
+          "rank": 14,
+          "played": 14
+        },
+        {
+          "points": 13,
+          "team": "SC Paderborn 07",
+          "gd": -5,
+          "rank": 15,
+          "played": 14
+        },
+        {
+          "rank": 16,
+          "gd": -11,
+          "played": 14,
+          "team": "Schalke 04",
+          "points": 13
+        },
+        {
+          "played": 14,
+          "gd": -25,
+          "rank": 17,
+          "team": "1. FC Union Berlin",
+          "points": 7
+        },
+        {
+          "gd": -17,
+          "rank": 18,
+          "played": 14,
+          "team": "Borussia Mönchengladbach",
+          "points": 6
+        }
+      ],
+      "source": "ESPN",
+      "fixture": {
+        "fixtureAt": "2027-01-02T08:22:16+03:00",
+        "matches": [
+          {
+            "date": "2027-01-08",
+            "away": "Mainz",
+            "home": "Borussia Dortmund",
+            "status": "Programlandı",
+            "score": "—",
+            "time": "22:30"
+          },
+          {
+            "time": "17:30",
+            "score": "—",
+            "home": "Eintracht Frankfurt",
+            "status": "Programlandı",
+            "away": "Schalke 04",
+            "date": "2027-01-09"
+          },
+          {
+            "date": "2027-01-09",
+            "home": "FC Cologne",
+            "status": "Programlandı",
+            "away": "SC Freiburg",
+            "time": "17:30",
+            "score": "—"
+          },
+          {
+            "away": "RB Leipzig",
+            "status": "Programlandı",
+            "home": "SC Paderborn 07",
+            "date": "2027-01-09",
+            "score": "—",
+            "time": "17:30"
+          },
+          {
+            "home": "TSG Hoffenheim",
+            "status": "Programlandı",
+            "away": "SV Elversberg",
+            "score": "—",
+            "date": "2027-01-09",
+            "time": "17:30"
+          },
+          {
+            "time": "17:30",
+            "score": "—",
+            "status": "Programlandı",
+            "home": "VfB Stuttgart",
+            "away": "FC Augsburg",
+            "date": "2027-01-09"
+          },
+          {
+            "date": "2027-01-09",
+            "away": "Bayern Munich",
+            "home": "Borussia Mönchengladbach",
+            "status": "Programlandı",
+            "score": "—",
+            "time": "20:30"
+          },
+          {
+            "status": "Programlandı",
+            "home": "Werder Bremen",
+            "away": "1. FC Union Berlin",
+            "date": "2027-01-10",
+            "time": "17:30",
+            "score": "—"
+          },
+          {
+            "date": "2027-01-10",
+            "time": "19:30",
+            "status": "Programlandı",
+            "home": "Hamburg SV",
+            "away": "Bayer Leverkusen",
+            "score": "—"
+          }
+        ],
+        "week": 15
+      },
+      "previous": {
+        "fixtureAt": "2026-12-30T17:48:37+03:00",
+        "matches": [
+          {
+            "date": "2026-12-18",
+            "time": "22:30",
+            "away": "Werder Bremen",
+            "status": "Oynandı",
+            "home": "Bayern Munich",
+            "score": "2 - 0"
+          },
+          {
+            "score": "4 - 1",
+            "time": "17:30",
+            "away": "Eintracht Frankfurt",
+            "status": "Oynandı",
+            "home": "Bayer Leverkusen",
+            "date": "2026-12-19"
+          },
+          {
+            "date": "2026-12-19",
+            "away": "SC Paderborn 07",
+            "status": "Oynandı",
+            "home": "FC Augsburg",
+            "score": "3 - 2",
+            "time": "17:30"
+          },
+          {
+            "date": "2026-12-19",
+            "away": "FC Cologne",
+            "status": "Oynandı",
+            "home": "Mainz",
+            "score": "2 - 2",
+            "time": "17:30"
+          },
+          {
+            "date": "2026-12-19",
+            "away": "Hamburg SV",
+            "home": "SV Elversberg",
+            "status": "Oynandı",
+            "score": "1 - 1",
+            "time": "17:30"
+          },
+          {
+            "away": "Borussia Dortmund",
+            "home": "RB Leipzig",
+            "status": "Oynandı",
+            "score": "2 - 0",
+            "date": "2026-12-19",
+            "time": "20:30"
+          },
+          {
+            "score": "2 - 1",
+            "away": "VfB Stuttgart",
+            "home": "SC Freiburg",
+            "status": "Oynandı",
+            "time": "17:30",
+            "date": "2026-12-20"
+          },
+          {
+            "home": "1. FC Union Berlin",
+            "status": "Oynandı",
+            "away": "TSG Hoffenheim",
+            "score": "1 - 5",
+            "date": "2026-12-20",
+            "time": "19:30"
+          },
+          {
+            "score": "2 - 1",
+            "time": "21:30",
+            "date": "2026-12-20",
+            "away": "Borussia Mönchengladbach",
+            "home": "Schalke 04",
+            "status": "Oynandı"
+          }
+        ],
+        "week": 14
+      },
+      "standingsAt": "2026-12-30T17:48:37+03:00",
+      "id": 110
+    },
+    {
+      "previous": {
+        "week": 16,
+        "matches": [
+          {
+            "date": "2026-12-18",
+            "home": "Frosinone",
+            "status": "Oynandı",
+            "away": "Lazio",
+            "time": "20:30",
+            "score": "2 - 6"
+          },
+          {
+            "date": "2026-12-18",
+            "away": "Internazionale",
+            "home": "Lecce",
+            "status": "Oynandı",
+            "score": "1 - 5",
+            "time": "22:45"
+          },
+          {
+            "time": "17:00",
+            "score": "4 - 1",
+            "date": "2026-12-19",
+            "status": "Oynandı",
+            "home": "Sassuolo",
+            "away": "Parma"
+          },
+          {
+            "away": "Como",
+            "status": "Oynandı",
+            "home": "AC Milan",
+            "date": "2026-12-19",
+            "score": "1 - 1",
+            "time": "20:00"
+          },
+          {
+            "score": "0 - 3",
+            "time": "22:45",
+            "away": "Juventus",
+            "home": "AS Roma",
+            "status": "Oynandı",
+            "date": "2026-12-19"
+          },
+          {
+            "home": "Fiorentina",
+            "status": "Oynandı",
+            "away": "Bologna",
+            "date": "2026-12-20",
+            "time": "14:30",
+            "score": "1 - 3"
+          },
+          {
+            "time": "17:00",
+            "score": "1 - 0",
+            "date": "2026-12-20",
+            "status": "Oynandı",
+            "home": "Torino",
+            "away": "Cagliari"
+          },
+          {
+            "date": "2026-12-20",
+            "time": "17:00",
+            "away": "Monza",
+            "home": "Venezia",
+            "status": "Oynandı",
+            "score": "1 - 2"
+          },
+          {
+            "status": "Oynandı",
+            "home": "Genoa",
+            "away": "Udinese",
+            "date": "2026-12-20",
+            "time": "20:00",
+            "score": "0 - 2"
+          },
+          {
+            "score": "2 - 2",
+            "time": "22:45",
+            "date": "2026-12-20",
+            "away": "Napoli",
+            "home": "Atalanta",
+            "status": "Oynandı"
+          }
+        ],
+        "fixtureAt": "2026-12-30T17:48:37+03:00"
+      },
+      "fixture": {
+        "fixtureAt": "2027-01-02T08:22:16+03:00",
+        "matches": [
+          {
+            "time": "14:30",
+            "score": "—",
+            "home": "Cagliari",
+            "status": "Programlandı",
+            "away": "Genoa",
+            "date": "2027-01-02"
+          },
+          {
+            "time": "17:00",
+            "score": "—",
+            "date": "2027-01-02",
+            "status": "Programlandı",
+            "home": "Fiorentina",
+            "away": "Lazio"
+          },
+          {
+            "date": "2027-01-02",
+            "time": "17:00",
+            "home": "Torino",
+            "status": "Programlandı",
+            "away": "Venezia",
+            "score": "—"
+          },
+          {
+            "time": "20:00",
+            "score": "—",
+            "date": "2027-01-02",
+            "home": "AS Roma",
+            "status": "Programlandı",
+            "away": "Frosinone"
+          },
+          {
+            "score": "—",
+            "time": "22:45",
+            "date": "2027-01-02",
+            "away": "AC Milan",
+            "home": "Monza",
+            "status": "Programlandı"
+          },
+          {
+            "time": "14:30",
+            "score": "—",
+            "date": "2027-01-03",
+            "home": "Internazionale",
+            "status": "Programlandı",
+            "away": "Sassuolo"
+          },
+          {
+            "away": "Lecce",
+            "home": "Como",
+            "status": "Programlandı",
+            "date": "2027-01-03",
+            "score": "—",
+            "time": "17:00"
+          },
+          {
+            "home": "Udinese",
+            "status": "Programlandı",
+            "away": "Atalanta",
+            "date": "2027-01-03",
+            "time": "17:00",
+            "score": "—"
+          },
+          {
+            "date": "2027-01-03",
+            "home": "Parma",
+            "status": "Programlandı",
+            "away": "Napoli",
+            "time": "20:00",
+            "score": "—"
+          },
+          {
+            "time": "22:45",
+            "date": "2027-01-03",
+            "score": "—",
+            "home": "Bologna",
+            "status": "Programlandı",
+            "away": "Juventus"
+          }
+        ],
+        "week": 17
+      },
+      "id": 111,
+      "standingsAt": "2026-12-30T17:48:37+03:00",
+      "league": 6,
+      "sourceUrls": [
+        "https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings?season=2026",
+        "https://www.espn.com/soccer/schedule/_/league/ita.1",
+        "https://en.legaseriea.it/serie-a/standings",
+        "https://en.legaseriea.it/serie-a/fixtures-results"
+      ],
+      "name": "İtalya Serie A",
+      "standings": [
+        {
+          "team": "Lazio",
+          "points": 42,
+          "played": 16,
+          "rank": 1,
+          "gd": 25
+        },
+        {
+          "points": 37,
+          "team": "Internazionale",
+          "played": 16,
+          "gd": 23,
+          "rank": 2
+        },
+        {
+          "team": "AC Milan",
+          "points": 35,
+          "played": 16,
+          "gd": 16,
+          "rank": 3
+        },
+        {
+          "played": 16,
+          "rank": 4,
+          "gd": 24,
+          "team": "AS Roma",
+          "points": 33
+        },
+        {
+          "team": "Como",
+          "points": 33,
+          "played": 16,
+          "rank": 5,
+          "gd": 12
+        },
+        {
+          "gd": 10,
+          "rank": 6,
+          "played": 16,
+          "team": "Juventus",
+          "points": 27
+        },
+        {
+          "played": 16,
+          "rank": 7,
+          "gd": 5,
+          "team": "Frosinone",
+          "points": 27
+        },
+        {
+          "played": 16,
+          "rank": 8,
+          "gd": 4,
+          "team": "Bologna",
+          "points": 25
+        },
+        {
+          "played": 16,
+          "gd": 1,
+          "rank": 9,
+          "points": 23,
+          "team": "Atalanta"
+        },
+        {
+          "rank": 10,
+          "gd": 4,
+          "played": 16,
+          "team": "Napoli",
+          "points": 21
+        },
+        {
+          "points": 19,
+          "team": "Torino",
+          "played": 16,
+          "rank": 11,
+          "gd": -3
+        },
+        {
+          "team": "Monza",
+          "points": 19,
+          "rank": 12,
+          "gd": -5,
+          "played": 16
+        },
+        {
+          "rank": 13,
+          "gd": -11,
+          "played": 16,
+          "team": "Cagliari",
+          "points": 17
+        },
+        {
+          "played": 16,
+          "rank": 14,
+          "gd": -12,
+          "points": 17,
+          "team": "Genoa"
+        },
+        {
+          "team": "Sassuolo",
+          "points": 15,
+          "gd": -12,
+          "rank": 15,
+          "played": 16
+        },
+        {
+          "team": "Lecce",
+          "points": 13,
+          "gd": -18,
+          "rank": 16,
+          "played": 16
+        },
+        {
+          "gd": -13,
+          "rank": 17,
+          "played": 16,
+          "team": "Fiorentina",
+          "points": 12
+        },
+        {
+          "team": "Udinese",
+          "points": 12,
+          "played": 16,
+          "gd": -15,
+          "rank": 18
+        },
+        {
+          "rank": 19,
+          "gd": -17,
+          "played": 16,
+          "points": 11,
+          "team": "Venezia"
+        },
+        {
+          "played": 16,
+          "gd": -18,
+          "rank": 20,
+          "points": 11,
+          "team": "Parma"
+        }
+      ],
+      "source": "ESPN"
+    },
+    {
+      "source": "ESPN / LFP",
+      "standings": [
+        {
+          "team": "Paris Saint-Germain",
+          "points": 35,
+          "played": 14,
+          "rank": 1,
+          "gd": 19
+        },
+        {
+          "points": 26,
+          "team": "Marseille",
+          "played": 14,
+          "rank": 2,
+          "gd": 11
+        },
+        {
+          "points": 24,
+          "team": "Paris FC",
+          "gd": 8,
+          "rank": 3,
+          "played": 14
+        },
+        {
+          "played": 14,
+          "rank": 4,
+          "gd": 5,
+          "team": "Lyon",
+          "points": 23
+        },
+        {
+          "played": 14,
+          "gd": 3,
+          "rank": 5,
+          "team": "AS Monaco",
+          "points": 23
+        },
+        {
+          "gd": 2,
+          "rank": 6,
+          "played": 14,
+          "points": 23,
+          "team": "Stade Rennais"
+        },
+        {
+          "points": 22,
+          "team": "Lille",
+          "played": 14,
+          "rank": 7,
+          "gd": 3
+        },
+        {
+          "gd": 3,
+          "rank": 8,
+          "played": 14,
+          "points": 22,
+          "team": "Lorient"
+        },
+        {
+          "rank": 9,
+          "gd": 6,
+          "played": 14,
+          "points": 21,
+          "team": "Brest"
+        },
+        {
+          "team": "Lens",
+          "points": 20,
+          "gd": 5,
+          "rank": 10,
+          "played": 14
+        },
+        {
+          "points": 20,
+          "team": "Nice",
+          "played": 14,
+          "rank": 11,
+          "gd": 3
+        },
+        {
+          "played": 14,
+          "rank": 12,
+          "gd": 0,
+          "team": "Toulouse",
+          "points": 18
+        },
+        {
+          "points": 15,
+          "team": "Le Mans",
+          "played": 14,
+          "rank": 13,
+          "gd": -7
+        },
+        {
+          "team": "Troyes",
+          "points": 14,
+          "gd": -11,
+          "rank": 14,
+          "played": 14
+        },
+        {
+          "played": 14,
+          "rank": 15,
+          "gd": -6,
+          "team": "Strasbourg",
+          "points": 13
+        },
+        {
+          "rank": 16,
+          "gd": -13,
+          "played": 14,
+          "team": "AJ Auxerre",
+          "points": 13
+        },
+        {
+          "played": 14,
+          "rank": 17,
+          "gd": -17,
+          "team": "Angers",
+          "points": 11
+        },
+        {
+          "points": 8,
+          "team": "Le Havre AC",
+          "gd": -14,
+          "rank": 18,
+          "played": 14
+        }
+      ],
+      "name": "Fransa Ligue 1",
+      "sourceUrls": [
+        "https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings?season=2026",
+        "https://www.espn.com/soccer/schedule/_/league/fra.1",
+        "https://ligue1.com/fr/calendar/ligue1",
+        "https://ligue1.com/fr/competitions/ligue1mcdonalds/standings",
+        "https://www.lfp.fr/article/ligue-1-mc-donald-s-le-calendrier-de-la-saison-2026-2027",
+        "https://www.lfp.fr/article/decision-de-la-commission-de-controle-des-clubs-professionnels-du-17-12-2026"
+      ],
+      "league": 6,
+      "standingsAt": "2026-12-30T17:48:37+03:00",
+      "id": 112,
+      "fixture": {
+        "week": 15,
+        "fixtureAt": "2027-01-02T08:22:16+03:00",
+        "matches": [
+          {
+            "score": "—",
+            "time": "19:00",
+            "date": "2027-01-02",
+            "away": "Marseille",
+            "home": "Brest",
+            "status": "Programlandı"
+          },
+          {
+            "date": "2027-01-02",
+            "home": "AS Monaco",
+            "status": "Programlandı",
+            "away": "Nice",
+            "time": "23:00",
+            "score": "—"
+          },
+          {
+            "time": "23:00",
+            "date": "2027-01-02",
+            "score": "—",
+            "away": "AJ Auxerre",
+            "home": "Lorient",
+            "status": "Programlandı"
+          },
+          {
+            "date": "2027-01-02",
+            "time": "23:00",
+            "away": "Angers",
+            "status": "Programlandı",
+            "home": "Toulouse",
+            "score": "—"
+          },
+          {
+            "away": "Stade Rennais",
+            "status": "Programlandı",
+            "home": "Troyes",
+            "date": "2027-01-02",
+            "score": "—",
+            "time": "23:00"
+          },
+          {
+            "away": "Lyon",
+            "status": "Programlandı",
+            "home": "Le Mans",
+            "date": "2027-01-03",
+            "score": "—",
+            "time": "17:00"
+          },
+          {
+            "score": "—",
+            "time": "19:15",
+            "away": "Strasbourg",
+            "home": "Lille",
+            "status": "Programlandı",
+            "date": "2027-01-03"
+          },
+          {
+            "score": "—",
+            "time": "19:15",
+            "away": "Le Havre AC",
+            "home": "Paris FC",
+            "status": "Programlandı",
+            "date": "2027-01-03"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "22:45",
+            "away": "Paris Saint-Germain",
+            "home": "Lens",
+            "status": "Programlandı",
+            "score": "—"
+          }
+        ]
+      },
+      "previous": {
+        "week": 14,
+        "fixtureAt": "2026-12-30T17:48:37+03:00",
+        "matches": [
+          {
+            "date": "2026-12-11",
+            "time": "22:45",
+            "status": "Oynandı",
+            "home": "AJ Auxerre",
+            "away": "Toulouse",
+            "score": "1 - 1"
+          },
+          {
+            "time": "19:15",
+            "score": "2 - 0",
+            "status": "Oynandı",
+            "home": "Paris Saint-Germain",
+            "away": "Paris FC",
+            "date": "2026-12-12"
+          },
+          {
+            "date": "2026-12-12",
+            "status": "Oynandı",
+            "home": "Angers",
+            "away": "Strasbourg",
+            "time": "22:45",
+            "score": "1 - 0"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "22:45",
+            "home": "Brest",
+            "status": "Oynandı",
+            "away": "Troyes",
+            "score": "0 - 1"
+          },
+          {
+            "away": "Le Mans",
+            "status": "Oynandı",
+            "home": "Le Havre AC",
+            "score": "2 - 0",
+            "date": "2026-12-12",
+            "time": "22:45"
+          },
+          {
+            "away": "Lens",
+            "home": "Nice",
+            "status": "Oynandı",
+            "score": "1 - 2",
+            "date": "2026-12-12",
+            "time": "22:45"
+          },
+          {
+            "date": "2026-12-13",
+            "time": "17:00",
+            "home": "Lorient",
+            "status": "Oynandı",
+            "away": "Lille",
+            "score": "2 - 0"
+          },
+          {
+            "date": "2026-12-13",
+            "time": "19:15",
+            "away": "AS Monaco",
+            "status": "Oynandı",
+            "home": "Stade Rennais",
+            "score": "4 - 2"
+          },
+          {
+            "home": "Lyon",
+            "status": "Oynandı",
+            "away": "Marseille",
+            "date": "2026-12-13",
+            "time": "22:45",
+            "score": "1 - 2"
+          }
+        ]
+      }
+    }
+  ]
+}
