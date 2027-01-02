@@ -1,0 +1,42 @@
+name: Assemble verified 2 January noon programme media
+on:
+  push:
+    branches: [tv-hourly]
+    paths:
+      - .github/workflows/assemble-noon-final-20270102.yml
+permissions:
+  contents: write
+concurrency:
+  group: assemble-noon-final-20270102
+  cancel-in-progress: false
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: tv-hourly
+          fetch-depth: 1
+          sparse-checkout: |
+            staging/noon-final-20270102
+      - name: Assemble and verify each chunked programme
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "KayaliCast program assembler"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for d in staging/noon-final-20270102/section*; do
+            if [[ -f "$d/chunks.sha256" ]]; then
+              (cd "$d"; sha256sum -c chunks.sha256; cat chunk-*.bin > programme.mp4; sha256sum -c manifest.sha256; test "$(stat -c%s programme.mp4)" -lt 95000000)
+              git add "$d/programme.mp4"
+              git rm "$d"/chunk-*.bin
+            fi
+          done
+          git commit -m "Assemble verified midday news completion and weather"
+          for i in 1 2 3; do
+            if git push origin HEAD:tv-hourly; then exit 0; fi
+            git fetch origin tv-hourly
+            git rebase origin/tv-hourly
+          done
+          exit 1

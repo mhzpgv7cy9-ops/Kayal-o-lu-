@@ -1,0 +1,485 @@
+{
+  "date": "2027-01-02",
+  "checked": "11:08-11:15 TSİ",
+  "sources": [
+    {
+      "title": "2027 ticari ödemelerde yeni oran",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2027/01/20270102-2.pdf"
+    },
+    {
+      "title": "Gıda düzenlemelerinde yeni yıl",
+      "url": "https://www.tarimorman.gov.tr/Haber/7475/"
+    },
+    {
+      "title": "İzmir sosyal destek bilançosu",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/izmir-de-dayanismanin-gucu-1-milyar-lirayi-asti/60168/156"
+    },
+    {
+      "title": "İzmir’de kamu enerji tedariki",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/izetas-tan-15-kuruma-enerji-izmir-e-101-milyon-lira-tasarruf/60166/156"
+    },
+    {
+      "title": "İzmir otopark tarifeleri",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/izmir-de-otopark-ucretlerine-2027-de-zam-yok/60165/156"
+    },
+    {
+      "title": "İzmir’in kültür sanat bilançosu",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/izmir-de-sanat-var/60167/156"
+    },
+    {
+      "title": "Efes Mimas Yolu ve Ege’nin doğa rotaları",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/efes-mimas-yolu-nda-adim-adim-yarimada-yi-kesfedin/60164/156"
+    },
+    {
+      "title": "Manisa’nın 17 ilçesinde 3 günlük hava",
+      "url": "https://www.mgm.gov.tr/sunu/tbmm/il_tahmini_gor.aspx?m=MANISA"
+    }
+  ],
+  "weather": [
+    {
+      "district": "Akhisar",
+      "source": "https://www.mgm.gov.tr/sunum/tahmin-show-2.aspx?m=AKHISAR&basla=1&bitir=5",
+      "forecast": [
+        [
+          "2 OCA • CMT",
+          7,
+          16,
+          "Sağanak"
+        ],
+        [
+          "3 OCA • PAZ",
+          6,
+          16,
+          "Çok bulutlu"
+        ],
+        [
+          "4 OCA • PZT",
+          5,
+          15,
+          "Sağanak"
+        ]
+      ]
+    },
+    {
+      "district": "Ahmetli",
+      "source": "https://www.mgm.gov.tr/sunum/tahmin-show-2.aspx?m=AHMETLI&basla=1&bitir=5",
+      "forecast": [
+        [
+          "2 OCA • CMT",
+          7,
+          16,
+          "Sağanak"
+        ],
+        [
+          "3 OCA • PAZ",
+          6,
+          16,
+          "Çok bulutlu"
+        ],
+        [
+          "4 OCA • PZT",
+          5,
+          15,
+          "Sağanak"
+        ]
+      ]
+    },
+    {
+      "district": "Alaşehir",
+      "source": "https://www.mgm.gov.tr/sunum/tahmin-show-2.aspx?m=ALASEHIR&basla=1&bitir=5",
+      "forecast": [
+        [
+          "2 OCA • CMT",
+          8,
+          16,
+          "Çok bulutlu"
+        ],
+        [
+          "3 OCA • PAZ",
+          7,
+          16,
+          "Çok bulutlu"
+        ],
+        [
+          "4 OCA • PZT",
+          6,
+          15,
+          "Sağanak"
+        ]
+      ]
+    },
+    {
+      "district": "Demirci",
+      "source": "https://www.mgm.gov.tr/sunum/tahmin-show-2.aspx?m=DEMIRCI&basla=1&bitir=5",
+      "forecast": [
+        [
+          "2 OCA • CMT",
+          6,
+          14,
+          "Hafif sağanak"
+        ],
+        [
+          "3 OCA • PAZ",
+          6,
+          14,
+          "Çok bulutlu"
+        ],
+        [
+          "4 OCA • PZT",
+          5,
+          13,
+          "Sağanak"
+        ]
+      ]
+    },
+    {
+      "district": "Gölmarmara",
+      "source": "https://www.mgm.gov.tr/sunum/tahmin-show-2.aspx?m=GOLMARMARA&basla=1&bitir=5",
+      "forecast": [
+        [
+          "2 OCA • CMT",
+          7,
+          15,
+          "Sağanak"
+        ],
+        [
+          "3 OCA • PAZ",
+          6,
+          16,
+          "Çok bulutlu"
+        ],
+        [
+          "4 OCA • PZT",
+          5,
+          15,
+          "Sağanak"
+        ]
+      ]
+    },
+    {
+      "district": "Gördes",
+      "source": "https://www.mgm.gov.tr/sunum/tahmin-show-2.aspx?m=GORDES&basla=1&bitir=5",
+      "forecast": [
+        [
+          "2 OCA • CMT",
+          7,
+          15,
+          "Hafif sağanak"
+        ],
+        [
+          "3 OCA • PAZ",
+          6,
+          15,
+          "Çok bulutlu"
+        ],
+        [
+          "4 OCA • PZT",
+          5,
+          14,
+          "Sağanak"
+        ]
+      ]
+    },
+    {
+      "district": "Kırkağaç",
+      "source": "https://www.mgm.gov.tr/sunum/tahmin-show-2.aspx?m=KIRKAGAC&basla=1&bitir=5",
+      "forecast": [
+        [
+          "2 OCA • CMT",
+          6,
+          15,
+          "Sağanak"
+        ],
+        [
+          "3 OCA • PAZ",
+          5,
+          15,
+          "Çok bulutlu"
+        ],
+        [
+          "4 OCA • PZT",
+          5,
+          14,
+          "Sağanak"
+        ]
+      ]
+    },
+    {
+      "district": "Köprübaşı",
+      "source": "https://www.mgm.gov.tr/sunum/tahmin-show-2.aspx?m=KOPRUBASI-MANISA&basla=1&bitir=5",
+      "forecast": [
+        [
+          "2 OCA • CMT",
+          6,
+          15,
+          "Sağanak"
+        ],
+        [
+          "3 OCA • PAZ",
+          6,
+          16,
+          "Çok bulutlu"
+        ],
+        [
+          "4 OCA • PZT",
+          5,
+          15,
+          "Sağanak"
+        ]
+      ]
+    },
+    {
+      "district": "Kula",
+      "source": "https://www.mgm.gov.tr/sunum/tahmin-show-2.aspx?m=KULA&basla=1&bitir=5",
+      "forecast": [
+        [
+          "2 OCA • CMT",
+          6,
+          15,
+          "Hafif sağanak"
+        ],
+        [
+          "3 OCA • PAZ",
+          5,
+          15,
+          "Çok bulutlu"
+        ],
+        [
+          "4 OCA • PZT",
+          4,
+          15,
+          "Sağanak"
+        ]
+      ]
+    },
+    {
+      "district": "Salihli",
+      "source": "https://www.mgm.gov.tr/sunum/tahmin-show-2.aspx?m=SALIHLI&basla=1&bitir=5",
+      "forecast": [
+        [
+          "2 OCA • CMT",
+          8,
+          16,
+          "Sağanak"
+        ],
+        [
+          "3 OCA • PAZ",
+          7,
+          17,
+          "Çok bulutlu"
+        ],
+        [
+          "4 OCA • PZT",
+          6,
+          16,
+          "Sağanak"
+        ]
+      ]
+    },
+    {
+      "district": "Sarıgöl",
+      "source": "https://www.mgm.gov.tr/sunum/tahmin-show-2.aspx?m=SARIGOL&basla=1&bitir=5",
+      "forecast": [
+        [
+          "2 OCA • CMT",
+          7,
+          16,
+          "Çok bulutlu"
+        ],
+        [
+          "3 OCA • PAZ",
+          6,
+          16,
+          "Çok bulutlu"
+        ],
+        [
+          "4 OCA • PZT",
+          5,
+          15,
+          "Sağanak"
+        ]
+      ]
+    },
+    {
+      "district": "Saruhanlı",
+      "source": "https://www.mgm.gov.tr/sunum/tahmin-show-2.aspx?m=SARUHANLI&basla=1&bitir=5",
+      "forecast": [
+        [
+          "2 OCA • CMT",
+          7,
+          16,
+          "Sağanak"
+        ],
+        [
+          "3 OCA • PAZ",
+          6,
+          17,
+          "Çok bulutlu"
+        ],
+        [
+          "4 OCA • PZT",
+          5,
+          16,
+          "Sağanak"
+        ]
+      ]
+    },
+    {
+      "district": "Selendi",
+      "source": "https://www.mgm.gov.tr/sunum/tahmin-show-2.aspx?m=SELENDI&basla=1&bitir=5",
+      "forecast": [
+        [
+          "2 OCA • CMT",
+          6,
+          15,
+          "Hafif sağanak"
+        ],
+        [
+          "3 OCA • PAZ",
+          5,
+          16,
+          "Çok bulutlu"
+        ],
+        [
+          "4 OCA • PZT",
+          5,
+          15,
+          "Sağanak"
+        ]
+      ]
+    },
+    {
+      "district": "Soma",
+      "source": "https://www.mgm.gov.tr/sunum/tahmin-show-2.aspx?m=SOMA&basla=1&bitir=5",
+      "forecast": [
+        [
+          "2 OCA • CMT",
+          8,
+          16,
+          "Sağanak"
+        ],
+        [
+          "3 OCA • PAZ",
+          7,
+          16,
+          "Çok bulutlu"
+        ],
+        [
+          "4 OCA • PZT",
+          6,
+          16,
+          "Sağanak"
+        ]
+      ]
+    },
+    {
+      "district": "Şehzadeler",
+      "source": "https://www.mgm.gov.tr/sunum/tahmin-show-2.aspx?m=SEHZADELER&basla=1&bitir=5",
+      "forecast": [
+        [
+          "2 OCA • CMT",
+          8,
+          12,
+          "Sağanak"
+        ],
+        [
+          "3 OCA • PAZ",
+          8,
+          14,
+          "Parçalı bulutlu"
+        ],
+        [
+          "4 OCA • PZT",
+          7,
+          14,
+          "Sağanak"
+        ]
+      ]
+    },
+    {
+      "district": "Turgutlu",
+      "source": "https://www.mgm.gov.tr/sunum/tahmin-show-2.aspx?m=TURGUTLU&basla=1&bitir=5",
+      "forecast": [
+        [
+          "2 OCA • CMT",
+          7,
+          16,
+          "Sağanak"
+        ],
+        [
+          "3 OCA • PAZ",
+          6,
+          16,
+          "Çok bulutlu"
+        ],
+        [
+          "4 OCA • PZT",
+          5,
+          16,
+          "Sağanak"
+        ]
+      ]
+    },
+    {
+      "district": "Yunusemre",
+      "source": "https://www.mgm.gov.tr/sunum/tahmin-show-2.aspx?m=YUNUSEMRE&basla=1&bitir=5",
+      "forecast": [
+        [
+          "2 OCA • CMT",
+          8,
+          12,
+          "Sağanak"
+        ],
+        [
+          "3 OCA • PAZ",
+          8,
+          14,
+          "Parçalı bulutlu"
+        ],
+        [
+          "4 OCA • PZT",
+          7,
+          14,
+          "Sağanak"
+        ]
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "asset": "market.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Village_vegetables_market.jpg",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "c7bf4b85a455443ae9ac9595a8e49916b912a068f748427e28570ddf5b447d3f",
+      "note": "TEMSİLİ GÖRSEL, Commons contributor"
+    },
+    {
+      "asset": "books.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Library_books_1.jpg",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "63416a00383b604dc768f1c28a6363e298f197772b37d596f03fe3f3fbb707c0",
+      "note": "TEMSİLİ GÖRSEL, Commons contributor"
+    },
+    {
+      "asset": "efes.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Efes_Celsus_K%C3%BCt%C3%BCphanesi.jpg",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "9e76cfadbdf654a918cf1a9f6c6623a4312078ab7ede130703f6c84a4647b31e",
+      "note": "Efes arşivi 2013, Hamdigumus"
+    },
+    {
+      "asset": "solar.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Solar_panels-5.jpg",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "71ad0ed6804184f54c38eb480cf64dbf875446aa6ccc006c4ad3badf0acc0e46",
+      "note": "TEMSİLİ GÖRSEL, Commons contributor"
+    }
+  ],
+  "graphics": "Original graphics from official factual data, not copying the MGM chart art. Resmi Gazete direct official PDF read, no third-party report footage.",
+  "studio": "User-owned existing studio, AI presenter explicitly labeled; current original local Turkish narration, no source audio or music.",
+  "audio": "Clarvia female_2, local Apache-2.0 speech; no music."
+}
