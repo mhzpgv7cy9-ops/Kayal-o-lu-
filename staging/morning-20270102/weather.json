@@ -1,0 +1,308 @@
+[
+  {
+    "district": "Ahmetli",
+    "lat": 38.61845779418945,
+    "lon": 28.671642303466797,
+    "loc": "Ahmetli",
+    "min": 4.1,
+    "max": 14.4,
+    "hours": [
+      {
+        "temp": 3.4,
+        "desc": "Bulutlu"
+      },
+      {
+        "temp": 13,
+        "desc": "Bulutlu"
+      }
+    ]
+  },
+  {
+    "district": "Akhisar",
+    "lat": 38.921207427978516,
+    "lon": 27.83716583251953,
+    "loc": "Akhisar",
+    "min": 6.3,
+    "max": 14.5,
+    "hours": [
+      {
+        "temp": 8.3,
+        "desc": "Sağanak Yağışlar"
+      },
+      {
+        "temp": 13.9,
+        "desc": "Aralıklı bulutlar"
+      }
+    ]
+  },
+  {
+    "district": "Alaşehir",
+    "lat": 38.3541145324707,
+    "lon": 28.515146255493164,
+    "loc": "Alaşehir",
+    "min": 7.6,
+    "max": 15.5,
+    "hours": [
+      {
+        "temp": 7,
+        "desc": "Bulutlu"
+      },
+      {
+        "temp": 14.5,
+        "desc": "Aralıklı bulutlar"
+      }
+    ]
+  },
+  {
+    "district": "Demirci",
+    "lat": 39.0462532043457,
+    "lon": 28.65358543395996,
+    "loc": "Demirci",
+    "min": 7,
+    "max": 12.3,
+    "hours": [
+      {
+        "temp": 5.9,
+        "desc": "Bulutlu"
+      },
+      {
+        "temp": 11.5,
+        "desc": "Çok bulutlu"
+      }
+    ]
+  },
+  {
+    "district": "Gölmarmara",
+    "lat": 38.707862854003906,
+    "lon": 27.916778564453125,
+    "loc": "Gölmarmara",
+    "min": 5.4,
+    "max": 11.5,
+    "hours": [
+      {
+        "temp": 6.9,
+        "desc": "Çok bulutlu"
+      },
+      {
+        "temp": 10.2,
+        "desc": "Aralıklı bulutlar"
+      }
+    ]
+  },
+  {
+    "district": "Gördes",
+    "lat": 38.93452072143555,
+    "lon": 28.288616180419922,
+    "loc": "Gördes, Gördes",
+    "min": 2.9,
+    "max": 7.4,
+    "hours": [
+      {
+        "temp": 4.2,
+        "desc": "Bulutlu"
+      },
+      {
+        "temp": 6.6,
+        "desc": "Aralıklı bulutlar"
+      }
+    ]
+  },
+  {
+    "district": "Kırkağaç",
+    "lat": 39.1058235168457,
+    "lon": 27.672990798950195,
+    "loc": "Kırkağaç, Kırkağaç",
+    "min": 6.3,
+    "max": 14.5,
+    "hours": [
+      {
+        "temp": 8.3,
+        "desc": "Sağanak Yağışlar"
+      },
+      {
+        "temp": 13.9,
+        "desc": "Aralıklı bulutlar"
+      }
+    ]
+  },
+  {
+    "district": "Köprübaşı",
+    "lat": 38.748016357421875,
+    "lon": 28.399547576904297,
+    "loc": "Köprübaşı, Köprübaşı",
+    "min": 4.8,
+    "max": 15.1,
+    "hours": [
+      {
+        "temp": 5.1,
+        "desc": "Bulutlu"
+      },
+      {
+        "temp": 13.2,
+        "desc": "Aralıklı bulutlar"
+      }
+    ]
+  },
+  {
+    "district": "Kula",
+    "lat": 38.544673919677734,
+    "lon": 28.644651412963867,
+    "loc": "Kula",
+    "min": 4.3,
+    "max": 11.6,
+    "hours": [
+      {
+        "temp": 3.8,
+        "desc": "Bulutlu"
+      },
+      {
+        "temp": 10.3,
+        "desc": "Çok bulutlu"
+      }
+    ]
+  },
+  {
+    "district": "Salihli",
+    "lat": 38.479698181152344,
+    "lon": 28.130985260009766,
+    "loc": "Salihli",
+    "min": 5.4,
+    "max": 11.5,
+    "hours": [
+      {
+        "temp": 6.9,
+        "desc": "Çok bulutlu"
+      },
+      {
+        "temp": 10.2,
+        "desc": "Aralıklı bulutlar"
+      }
+    ]
+  },
+  {
+    "district": "Sarıgöl",
+    "lat": 38.23802947998047,
+    "lon": 28.69667625427246,
+    "loc": "Sarıgöl, Sarıgöl",
+    "min": 6.4,
+    "max": 13.4,
+    "hours": [
+      {
+        "temp": 5.7,
+        "desc": "Bulutlu"
+      },
+      {
+        "temp": 12.3,
+        "desc": "Aralıklı bulutlar"
+      }
+    ]
+  },
+  {
+    "district": "Saruhanlı",
+    "lat": 38.73528289794922,
+    "lon": 27.57069969177246,
+    "loc": "Saruhanlı, Saruhanlı",
+    "min": 9.8,
+    "max": 16.6,
+    "hours": [
+      {
+        "temp": 9.8,
+        "desc": "Çok bulutlu"
+      },
+      {
+        "temp": 16.6,
+        "desc": "Aralıklı bulutlar"
+      }
+    ]
+  },
+  {
+    "district": "Selendi",
+    "lat": 38.743141174316406,
+    "lon": 28.865163803100586,
+    "loc": "Selendi, Selendi",
+    "min": 4.1,
+    "max": 14.4,
+    "hours": [
+      {
+        "temp": 3.4,
+        "desc": "Bulutlu"
+      },
+      {
+        "temp": 13,
+        "desc": "Bulutlu"
+      }
+    ]
+  },
+  {
+    "district": "Soma",
+    "lat": 39.1810302734375,
+    "lon": 27.603151321411133,
+    "loc": "Soma",
+    "min": 8.4,
+    "max": 14.6,
+    "hours": [
+      {
+        "temp": 8.7,
+        "desc": "Çok bulutlu"
+      },
+      {
+        "temp": 13.7,
+        "desc": "Aralıklı bulutlar"
+      }
+    ]
+  },
+  {
+    "district": "Şehzadeler",
+    "lat": 38.61316680908203,
+    "lon": 27.429975509643555,
+    "loc": "Şehzadeler, Şehzadeler",
+    "min": 9.8,
+    "max": 16.6,
+    "hours": [
+      {
+        "temp": 9.8,
+        "desc": "Çok bulutlu"
+      },
+      {
+        "temp": 16.6,
+        "desc": "Aralıklı bulutlar"
+      }
+    ]
+  },
+  {
+    "district": "Turgutlu",
+    "lat": 38.496768951416016,
+    "lon": 27.705259323120117,
+    "loc": "Turgutlu",
+    "min": 8.4,
+    "max": 14.1,
+    "hours": [
+      {
+        "temp": 8.6,
+        "desc": "Yağmur"
+      },
+      {
+        "temp": 14.1,
+        "desc": "Sağanak Yağışlar"
+      }
+    ]
+  },
+  {
+    "district": "Yunusemre",
+    "lat": 38.60844802856445,
+    "lon": 27.418338775634766,
+    "loc": "Yunusemre, Türkiye",
+    "min": 9.8,
+    "max": 16.6,
+    "hours": [
+      {
+        "temp": 9.8,
+        "desc": "Çok bulutlu"
+      },
+      {
+        "temp": 16.6,
+        "desc": "Aralıklı bulutlar"
+      }
+    ]
+  }
+]

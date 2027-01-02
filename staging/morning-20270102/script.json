@@ -1,0 +1,306 @@
+[
+  {
+    "name": "Manisa ve Akhisar",
+    "desc": "Yerel gündem, kültür ve altyapı",
+    "rows": [
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Günaydın Özmacırlar",
+        "display": "2 OCAK 2027 • CUMARTESİ",
+        "narration": "Günaydın Özmacırlar. Kayalıoğlu'nda yeni yılın ilk hafta sonuna birlikte başlıyoruz. Ben Selin Kaya. Bugünkü programımızda Akhisar ve Manisa gündemini, sahalardaki maçları, kültür sanat ajandasını ve hava tahminini konuşacağız. Ozan, günaydın.",
+        "photo": 1
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Cumartesi sabahı",
+        "display": "Selin Kaya • Ozan Ege",
+        "narration": "Günaydın Selin, günaydın Kayalıoğlu. Yeni yılın ikinci gününde yine birlikteyiz. Takımımızın mahallesinden başlayan gündem turumuzda bu kez özellikle genç futbolcularımızın maç programına bakacağız. Ama önce, spor camiamızın hepimizi üzen haberine yer verelim.",
+        "photo": 3
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Akhisar iki futbolcusunu uğurladı",
+        "display": "1 Ocak • Ramazan Akadar ve Muhammed Enes Akgün",
+        "narration": "Akhisar'ın amatör futbol camiası dün iki genç sporcusuna veda etti. Denizli'deki trafik kazasında hayatını kaybeden yirmi iki yaşındaki Ramazan Akadar ve yirmi yaşındaki Muhammed Enes Akgün, Söğütlü Mahallesi'nde cuma namazının ardından uğurlandı. Kayalıoğluspor ailesi olarak yakınlarına ve Karabulutspor camiasına başsağlığı diliyoruz.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Spor camiası dayanışmada",
+        "display": "Akhisar • Söğütlü Mahallesi",
+        "narration": "İki futbolcunun cenazesinde ailelerinin yanı sıra futbol camiasından da çok sayıda kişi vardı. Spor, yalnızca sahadaki doksan dakika değildir. Mahallelerimizi, arkadaşlıklarımızı ve hayatımızı bir araya getirir. İki gencimizi saygıyla anıyoruz.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Manisa altyapı futbolu",
+        "display": "U16 • 11.00 / U17 • 13.00",
+        "narration": "Bugünün altyapı programına geçelim. Akhisar Belediyespor, Kovalık sahasında Uşakspor'u ağırlayacak. On altı yaş altı gelişim ligi karşılaşması saat on birde, on yedi yaş altı grubunun karşılaşması saat on üçte başlayacak. Aynı saatlerde Manisa Futbol Kulübü, Tevfik Lav tesislerinde Alanyaspor ile karşılaşacak.",
+        "photo": 3
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Salihli gelişim ligi",
+        "display": "1984 Salihlispor – Buca Belediye • 11.00 ve 13.00",
+        "narration": "Salihli'de de bugün iki gelişim ligi maçı var. Bin dokuz yüz seksen dört Salihlispor ile Buca Belediye, A İ Karayiğit sahasında on altı yaş altı ve on yedi yaş altı takımlarıyla karşı karşıya gelecek. İlk karşılaşma on birde, ikincisi on üçte. Hafta sonunu gençlerin futboluna ayırmak isteyenler için dolu bir takvim.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "U14 Play-off",
+        "display": "13.00 Gölmarmara – Akhisarspor • Saruhanlı",
+        "narration": "On dört yaş altı play-off grubunda Gölmarmara ile Akhisarspor bugün Saruhanlı sahasında saat on üçte buluşuyor. Atatepe'de aynı saatte T Egeli Spor ile Turgutlu Futbol Spor Kulübü karşılaşacak. Bu yaş gruplarında takım oyunu ve gelişim, sonuç kadar değerli.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "U14 Play-off devamı",
+        "display": "Kovalık 15.00 • İ. D. Erdinç 14.00 / 16.00",
+        "narration": "Kovalık'ta saat on beşte A Yıldırım ile Kırkağaçspor maçı yer alıyor. İ D Erdinç sahasında on dörtte Alaşehir Kavaklıdere ile Mavitaş, on altıda Alaşehir bin dokuz yüz yetmiş iki ile Saruhanlı Belediyesi karşılaşacak. Sekiz Eylül sahasında da öğlen Yıldızspor kırk beş ve Manisa iki bin on dört karşı karşıya gelecek.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "3 Ocak • 1. Amatör Lig",
+        "display": "13.00 Çatalköprü–Egespor / 14.00 Ahmetli Bld.–Turgutlu Futbol",
+        "narration": "Yarın büyükler birinci amatör liginde üç karşılaşma görünüyor. Çatalköprü ile Egespor saat on üçte Atatepe'de, Ahmetli Belediyespor ile Turgutlu Futbol saat on dörtte Ahmetli'de. Saat on beş otuzda Atatepe'de Turgutlu Avşar ile Kasabaspor kozlarını paylaşacak. Bu takvim, federasyonun on dokuzuncu hafta bülteninden.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Kültür sanat ajandası",
+        "display": "3 Ocak 20.00 • Ücretsiz konser",
+        "narration": "Sahadan sonra kültür ajandasını açalım. Şehzadeler Belediyesi Türk sanat müziği korosu yarın akşam saat yirmide Ferdi Zeyrek Millet Çarşısı'nda konser verecek. Aydın Özen'in yönettiği etkinlik ücretsiz. Manisa merkezde pazar akşamını müzikle geçirmek isteyenler için güzel bir seçenek.",
+        "photo": 0
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Kütüphane yeniden normal düzeninde",
+        "display": "2 Ocak • Sessiz çalışma 08–23 / Okuma 10–19",
+        "narration": "Şehzadeler Belediyesi Kütüphanesi dün resmi tatil nedeniyle kapalıydı. Bugün itibarıyla normal çalışma saatlerine dönüyor. Sessiz çalışma salonu sabah sekizden gece on bire kadar, okuma salonu ve çocuk kütüphanesi ise ondan akşam yediye kadar hizmet veriyor.",
+        "photo": 0
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Hafta sonu planı",
+        "display": "Spor • kültür • kitap",
+        "narration": "Ozan, hafta sonu için insanın önünde birden fazla seçenek olması güzel. Sabah altyapı futbolu, yarın akşam konser, aralarda okumaya zaman ayırmak. Yağmur ihtimalini de hesaba katıp dışarı çıkmadan plan yapmakta yarar var. Birazdan salon sporlarının ayrıntılarına geçiyoruz.",
+        "photo": 1
+      }
+    ]
+  },
+  {
+    "name": "Salon sporları",
+    "desc": "Manisa temsilcileri ve Türkiye maç takvimi",
+    "rows": [
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Manisa Sultanlar Ligi deplasmanında",
+        "display": "13.00 Kuzeyboru – Manisa BBSK",
+        "narration": "Salon sporlarında ilk durağımız Aksaray. Vodafone Sultanlar Ligi'nin on beşinci haftasında Manisa Büyükşehir Belediyespor bugün saat on üçte Kuzeyboru'nun konuğu. Karşılaşma Aksaray Spor Salonu'nda oynanacak. Bu, Manisa temsilcisi için yeni yılın ilk lig müsabakası.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Sultanlar Ligi 15. hafta",
+        "display": "13.00 THY–Afyon / 14.00 VakıfBank–Göztepe",
+        "narration": "Aynı saatte İstanbul'da Türk Hava Yolları, Afyon Belediye Yüntaş'ı ağırlayacak. Saat on dörtte ise Vakıfbank ile Göztepe karşı karşıya. Servis karşılaması, hücum temposu ve blok savunması bu karşılaşmalarda teknik açıdan izleyeceğimiz temel noktalar.",
+        "photo": 2
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Voleybol derbisi",
+        "display": "19.00 Fenerbahçe Medicana – Beşiktaş",
+        "narration": "Akşam saat on dokuzda iki maç var. Fenerbahçe Medicana ile Beşiktaş'ın buluşması Burhan Felek Vestel Voleybol Salonu'nda. Ankara'da İlbank ile Zeren Spor karşılaşacak. İstanbul'daki derbide ritim ve servis baskısı iki takım için de önemli olacak.",
+        "photo": 2
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Pazar voleybol ajandası",
+        "display": "16.00 Nilüfer–Galatasaray / 19.00 Aras Kargo–Eczacıbaşı",
+        "narration": "Yarın saat on altıda Nilüfer Belediyespor Eker, Galatasaray Daikin'i ağırlayacak. İzmir'de saat on dokuzda Aras Kargo ile Eczacıbaşı Peron İstanbul oynayacak. Üç gün sonra Afyon Belediye Yüntaş ile Eczacıbaşı'nın erteleme müsabakası da var. Vakıfbank ile Fenerbahçe ise çarşamba saat on yedide buluşacak.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Turgutlu kadın basketbolu",
+        "display": "17.00 Beşiktaş BOA – Turgutlu Belediyespor",
+        "narration": "Sırada basketbol var. Halkbank Kadınlar Basketbol Süper Ligi bugün on dördüncü haftaya başlıyor. Manisa temsilcisi Turgutlu Belediyespor, saat on yedide deplasmanda Beşiktaş ile karşılaşacak. Turgutlu için zorlu bir İstanbul deplasmanı.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Kadınlar basketbolu",
+        "display": "14.00 Nesibe Aydın – BOTAŞ",
+        "narration": "Haftanın açılış karşılaşması Ankara'da saat on dörtte Nesibe Aydın Okulları ile Botaş arasında. Yarın saat on dörtte Emlak Konut ile Ormanspor, Mersin ile Galatasaray ve saat on altıda Melikgazi ile Fenerbahçe karşılaşacak. Türkiye Basketbol Federasyonunun programı bu şekilde.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Erkekler basketbol derbisi",
+        "display": "15.30 Fenerbahçe Tarfin – Galatasaray MCT Technic",
+        "narration": "Erkekler Basketbol Süper Ligi'nde de İstanbul derbisi var. Fenerbahçe Tarfin bugün saat on beş otuzda Galatasaray em ce te Teknik'i ağırlayacak. Derbi atmosferi, iki kulübün taraftarları kadar Türk basketbolunu izleyenler için de haftanın önemli randevularından.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Basketbol takvimi",
+        "display": "13.00 Erokspor–Denizli / 18.00 Türk Telekom–Bahçeşehir / 20.30 TOFAŞ–Bursaspor",
+        "narration": "Bugünkü diğer karşılaşmalarda saat on üçte Esenler Erokspor ile Denizli Basket, on sekizde Türk Telekom ile Bahçeşehir Koleji, yirmi otuzda Tofaş ile Bursaspor oynayacak. Takımların ikinci yarı hazırlıklarında süreklilik, rotasyon ve savunma organizasyonu da önemli.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Pazar • Basketbol Süper Ligi",
+        "display": "Petkim–Beşiktaş 13.00 / Efes–Karşıyaka 15.30 / Trabzon–Çayırova 18.00",
+        "narration": "Yarın Ege'de iki önemli basketbol buluşması var. Aliağa Petkimspor, Beşiktaş'ı saat on üçte ağırlayacak. Anadolu Efes ile Karşıyaka saat on beş otuzda İstanbul'da karşı karşıya. Haftanın kapanışında Trabzonspor ile Çayırova Belediyesi saat on sekizde oynayacak.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Spor günü",
+        "display": "Sahada başarılar Manisa!",
+        "narration": "Selin, bugün Kumanda bir spor salonundan ötekine yetişmeye çalışacak. Ama şakanın bir tarafında, voleybol ve basketbol takımlarımızın Manisa'yı ülke çapında temsil etmesi var. İki ekibimize de başarılar diliyoruz. Birazdan futbolun Avrupa takvimine bakacağız.",
+        "photo": null
+      }
+    ]
+  },
+  {
+    "name": "Dünya futbolu ve gündem",
+    "desc": "2 Ocak Avrupa programı ve uluslararası gündem",
+    "rows": [
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "İngiltere • Premier Lig",
+        "display": "1 Ocak • Leeds United 3–1 Everton",
+        "narration": "İngiltere Premier Lig'de önce dün akşamın sonucuyla başlayalım. Lids United, Everton'ı üç bir mağlup etti. Bugün ise on dokuzuncu hafta yedi karşılaşmayla devam ediyor. Brighton ile Manchester United Türkiye saatiyle on beş otuzda başlayacak.",
+        "photo": 4
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Premier Lig • 18.00",
+        "display": "Arsenal–Ipswich / Brentford–Crystal Palace / Liverpool–Coventry",
+        "narration": "Saat on sekizde beş karşılaşma var. Arsenal Ipsviç'i, Brentford Kristal Palas'ı, Livırpul Koventri'yi ağırlayacak. Nottingham Forest ile Fulham ve Sandırlınd ile Hull da aynı saatte başlayacak. Bu karşılaşmaların ardından akşam futbolu güney sahiline taşınacak.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Premier Lig • 20.30",
+        "display": "Bournemouth – Aston Villa",
+        "narration": "Bornmıt ile Aston Villa, Türkiye saatiyle yirmi otuzda karşı karşıya gelecek. Yarın ise Londra'da Çelsi ile Newcastle ve Manchester City ile Tottenham maçları oynanacak. Türkiye saatine göre ilk maç on yedide, ikinci maç on dokuz otuzda.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Transfer penceresi",
+        "display": "Profesyonel • 1 Ocak–5 Şubat",
+        "narration": "Türkiye'de profesyonel futbolun ikinci transfer ve tescil dönemi dün açıldı. Beş Şubat'a kadar kulüpler yeni oyuncularını tescil ettirebilecek. Transfer döneminde kadro planlaması kadar mevcut oyuncuların dengesi ve kulüplerin mali koşulları da önemli. Resmî açıklamalarla gelişmeleri takip etmeye devam edeceğiz.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Dünya gündemi",
+        "display": "2 Ocak • Yılbaşı ateşkesi sona erdi",
+        "narration": "Şimdi spor dışındaki uluslararası gündeme geçelim. Rusya ile Ukrayna arasında yılbaşı için ilan edilen geçici ateşkesin süresi bu gece saat sıfır sıfır biri itibarıyla sona erdi. Taraflar ateşkesin uygulanması konusunda karşılıklı suçlamalarda bulundu. Kalıcı barış için diplomatik temasların sürmesi bekleniyor.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Cumartesi gündemi",
+        "display": "2 Ocak • Gelişmeler gün boyunca",
+        "narration": "Yeni yılın ilk hafta sonunda spor karşılaşmalarının yanı sıra uluslararası gelişmeleri de izleyeceğiz. Bizim için önemli olan, gündemi doğru zamanıyla aktarmak. Sabah programımızın devamında Manisa ilçelerinin hava durumuna geçiyoruz.",
+        "photo": 1
+      }
+    ]
+  },
+  {
+    "name": "Manisa hava durumu",
+    "desc": "17 ilçe • 08.00 ve 14.00 tahminleri",
+    "rows": [
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Manisa • İlçe hava tahmini",
+        "display": "Ahmetli  3° / 13° | Akhisar  8° / 14° | Alaşehir  7° / 14°",
+        "narration": "Ahmetli ilçesinde sabah sekizde üç derece ve bulutlu, öğleden sonra iki civarında ise on üç derece ve bulutlu bekleniyor. Akhisar ilçesinde sabah sekizde sekiz derece ve sağanak yağışlar, öğleden sonra iki civarında ise on dört derece ve aralıklı bulutlar bekleniyor. Alaşehir ilçesinde sabah sekizde yedi derece ve bulutlu, öğleden sonra iki civarında ise on dört derece ve aralıklı bulutlar bekleniyor.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Manisa • İlçe hava tahmini",
+        "display": "Demirci  6° / 12° | Gölmarmara  7° / 10° | Gördes  4° / 7°",
+        "narration": "Demirci ilçesinde sabah sekizde altı derece ve bulutlu, öğleden sonra iki civarında ise on iki derece ve çok bulutlu bekleniyor. Gölmarmara ilçesinde sabah sekizde yedi derece ve çok bulutlu, öğleden sonra iki civarında ise on derece ve aralıklı bulutlar bekleniyor. Gördes ilçesinde sabah sekizde dört derece ve bulutlu, öğleden sonra iki civarında ise yedi derece ve aralıklı bulutlar bekleniyor.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Manisa • İlçe hava tahmini",
+        "display": "Kırkağaç  8° / 14° | Köprübaşı  5° / 13° | Kula  4° / 10°",
+        "narration": "Kırkağaç ilçesinde sabah sekizde sekiz derece ve sağanak yağışlar, öğleden sonra iki civarında ise on dört derece ve aralıklı bulutlar bekleniyor. Köprübaşı ilçesinde sabah sekizde beş derece ve bulutlu, öğleden sonra iki civarında ise on üç derece ve aralıklı bulutlar bekleniyor. Kula ilçesinde sabah sekizde dört derece ve bulutlu, öğleden sonra iki civarında ise on derece ve çok bulutlu bekleniyor.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Manisa • İlçe hava tahmini",
+        "display": "Salihli  7° / 10° | Sarıgöl  6° / 12° | Saruhanlı  10° / 17°",
+        "narration": "Salihli ilçesinde sabah sekizde yedi derece ve çok bulutlu, öğleden sonra iki civarında ise on derece ve aralıklı bulutlar bekleniyor. Sarıgöl ilçesinde sabah sekizde altı derece ve bulutlu, öğleden sonra iki civarında ise on iki derece ve aralıklı bulutlar bekleniyor. Saruhanlı ilçesinde sabah sekizde on derece ve çok bulutlu, öğleden sonra iki civarında ise on yedi derece ve aralıklı bulutlar bekleniyor.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Manisa • İlçe hava tahmini",
+        "display": "Selendi  3° / 13° | Soma  9° / 14° | Şehzadeler  10° / 17°",
+        "narration": "Selendi ilçesinde sabah sekizde üç derece ve bulutlu, öğleden sonra iki civarında ise on üç derece ve bulutlu bekleniyor. Soma ilçesinde sabah sekizde dokuz derece ve çok bulutlu, öğleden sonra iki civarında ise on dört derece ve aralıklı bulutlar bekleniyor. Şehzadeler ilçesinde sabah sekizde on derece ve çok bulutlu, öğleden sonra iki civarında ise on yedi derece ve aralıklı bulutlar bekleniyor.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Manisa • İlçe hava tahmini",
+        "display": "Turgutlu  9° / 14° | Yunusemre  10° / 17°",
+        "narration": "Turgutlu ilçesinde sabah sekizde dokuz derece ve yağmur, öğleden sonra iki civarında ise on dört derece ve sağanak yağışlar bekleniyor. Yunusemre ilçesinde sabah sekizde on derece ve çok bulutlu, öğleden sonra iki civarında ise on yedi derece ve aralıklı bulutlar bekleniyor.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Hava tahmini • 2 Ocak",
+        "display": "08.00 ve 14.00 tahmini • °C",
+        "narration": "Bugün sabah saatlerinde yağış görülebilecek ilçelerde şemsiyenizi yanınıza alın. Hava bilgileri bu sabah alınan saatlik tahminlerdir. Spor karşılaşmalarına giden tüm izleyicilerimize iyi yolculuklar. Günaydın Özmacırlar'da bizden şimdilik bu kadar.",
+        "photo": 1
+      }
+    ]
+  }
+]

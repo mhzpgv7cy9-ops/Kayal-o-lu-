@@ -1,0 +1,139 @@
+{
+  "date": "2027-01-02",
+  "createdAt": "2027-01-02T01:37:00Z",
+  "facts": [
+    [
+      "Akhisar veda haberi",
+      "https://www.denizlihaber.com/guncel/kazada-hayatini-kaybeden-iki-genc-futbolcu-son-yolculuklarina-ugurlandi/",
+      "2027-01-01 15:12 TSİ; facts paraphrased"
+    ],
+    [
+      "Akhisar veda haberi ikinci kaynak",
+      "https://www.aydindenge.com.tr/manisa/01/01/2027/kazada-hayatini-kaybeden-iki-genc-futbolcu-son-yolculuklarina-ugurlandi",
+      "2027-01-01; no agency footage used"
+    ],
+    [
+      "Manisa ASKF 19. hafta bülteni",
+      "https://manisaaskf.com.tr/haftalik-bultenler/19hafta-bulten-2/indir/pdf",
+      "31.12.2026; Jan 2–3 dates; factual fixtures"
+    ],
+    [
+      "Şehzadeler koro konseri",
+      "https://www.sehzadeler.bel.tr/tr/Haberler/Detay/3896",
+      "29.12.2026; free Jan 3 20:00"
+    ],
+    [
+      "Şehzadeler kütüphanesi",
+      "https://www.sehzadeler.bel.tr/tr/Haberler/Detay/3898",
+      "30.12.2026; Jan 2 regular hours"
+    ],
+    [
+      "TVF Sultanlar Ligi",
+      "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53",
+      "30.12.2026 official schedule"
+    ],
+    [
+      "TBF kadın lig 14",
+      "https://tbf.org.tr/ligler/11320/haber/halkbank-kadinlar-basketbol-super-ligi-nde-14-hafta-karsilasmalari-oynanacak-2026-12-31",
+      "31.12.2026 official"
+    ],
+    [
+      "TBF erkek maç programı",
+      "https://www.tbf.org.tr/",
+      "checked 02.01.2027 04:34 TSİ"
+    ],
+    [
+      "Premier League matches",
+      "https://www.premierleague.com/en/news/4713230",
+      "official fixtures; Jan 2–3; GMT+3"
+    ],
+    [
+      "Leeds 3–1 Everton",
+      "https://www.footballwebpages.co.uk/internationals/internationals/fixtures-results/premier-league",
+      "genui soccer_schedule_summary_source confirmed complete 2027-01-02 04:35:28 TSİ"
+    ],
+    [
+      "TFF ara transfer",
+      "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
+      "01.01–05.02.2027"
+    ],
+    [
+      "Rusya Ukrayna ateşkes süresi",
+      "https://u.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-sona-erdi/4178352",
+      "02.01.2027, mutual allegations treated as allegations"
+    ],
+    [
+      "Weather structured forecast",
+      "genui://weather_source",
+      "17 district names + coordinates checked; 2 Jan 08:00 and 14:00, collected 04:32 TSİ; not official MGM"
+    ]
+  ],
+  "media": [
+    {
+      "path": "photos/0.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Manisabb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Manisabb.jpg",
+      "author": "Horrificdetective",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2024-11-15 15:24:22",
+      "sha256": "556be55b3142747451bf969d154a9b064a4f831ca5d16f45e0a30c74ef3174d0",
+      "usage": "ARŞİV; photo fitted, no false event image; license preserved."
+    },
+    {
+      "path": "photos/1.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/MAN%C4%B0Sa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:MAN%C4%B0Sa.jpg",
+      "author": "TheKutay",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2020-08-02",
+      "sha256": "63d1eb050c7be57893348eaaaed9d54ca188ab3f75d833eb9e5580cd7acf8b89",
+      "usage": "ARŞİV; photo fitted, no false event image; license preserved."
+    },
+    {
+      "path": "photos/2.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Ana_Cristina_de_Souza_12_Fenerbah%C3%A7e_WV_TWVL_20260416_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Ana_Cristina_de_Souza_12_Fenerbah%C3%A7e_WV_TWVL_20260416_(11).jpg",
+      "author": "Zafer",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "16 April 2026, 21:02",
+      "sha256": "e0562d66273e847b14a430d15c91aacc5ec3d4f99fcbcc37cf107f781e03cb15",
+      "usage": "ARŞİV; photo fitted, no false event image; license preserved."
+    },
+    {
+      "path": "photos/3.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Akhisar_merkez_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Akhisar_merkez_1.jpg",
+      "author": "Citrat at Turkish Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "date": "3 April 2007 (original upload date)",
+      "sha256": "de88f13d518145cc8f27ca6172bda7f958091fd9a0f07294c989c90f21b05fa8",
+      "usage": "ARŞİV; photo fitted, no false event image; license preserved."
+    },
+    {
+      "path": "photos/4.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Leeds_United_Football_Ground%2C_Elland_Road_%28geograph_5756006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Leeds_United_Football_Ground,_Elland_Road_(geograph_5756006).jpg",
+      "author": "Bill Henderson",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2018-04-28",
+      "sha256": "5deeaa96a977ab4d2d8ba81389eb1459ab494c87c96ff306e104c1f146f0c0c8",
+      "usage": "ARŞİV; photo fitted, no false event image; license preserved."
+    },
+    {
+      "path": "rain.webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/20140404-OC-LSC-9207-Timelapse-Soil-Climate_Station-Rain.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:20140404-OC-LSC-9207-Timelapse-Soil-Climate_Station-Rain.webm",
+      "author": "USDA Multimedia / Lance Cheung",
+      "license": "Public domain (US federal employee work)",
+      "date": "2014-04-03 (described capture; upload metadata 2020)",
+      "sha256": "f51b6f0d4337783a3e275679e13db8576e3400ff812c3aac72b3c65174c67c21",
+      "usage": "TEMSİLİ GÖRSEL clearly visible throughout; Alabama weather station; never claim live Manisa footage; sequential nonlooping clips, original audio not used."
+    }
+  ],
+  "presenters": "Selin Kaya & Ozan Ege existing fictional approved source photos. Clarvia Turkish Tiny Apache-2.0, fixed female_2/male_2 voices. No commercial music or external paid service. Original scripts and original presenter graphics. Original commentary/graphics are club-owned; each included archival image retains its individual license and attribution, resizing and orientation correction only. Source-derived image adaptations retain the source license. No license grant is made over the whole programme."
+}
