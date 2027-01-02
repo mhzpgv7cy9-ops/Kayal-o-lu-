@@ -1,0 +1,122 @@
+[
+  {
+    "section": 1,
+    "duration": 163.954667,
+    "bytes": 9163852,
+    "sha256": "e914bb0f4ef74443995f492e23b7a0f30fabdeb2af4d06f543a9f06e11a59754",
+    "v": "h264",
+    "a": "aac"
+  },
+  {
+    "section": 2,
+    "duration": 133.887696,
+    "bytes": 4793064,
+    "sha256": "abded8686cead2b57e15c69ee45223388034f28812dd84e19cedb4db70ff186d",
+    "v": "h264",
+    "a": "aac"
+  },
+  {
+    "section": 3,
+    "duration": 103.787696,
+    "bytes": 3443466,
+    "sha256": "45aa92b5fe7e7ae6bf7624b5b9ca61842e72562bb92188550477091c9e2e6774",
+    "v": "h264",
+    "a": "aac"
+  },
+  {
+    "section": 4,
+    "duration": 115.287696,
+    "bytes": 3857002,
+    "sha256": "c72bcaa1d6ee9e0af258b50be54082769407f4b8144ba1e0329d239d099b7d2b",
+    "v": "h264",
+    "a": "aac"
+  },
+  {
+    "section": 5,
+    "duration": 129.187696,
+    "bytes": 4530666,
+    "sha256": "6a478a3f1ab8fa9d6833c9d6bfb41bef1b7204c0a048879b2a15a1a5244a68ae",
+    "v": "h264",
+    "a": "aac"
+  },
+  {
+    "section": 6,
+    "duration": 114.454667,
+    "bytes": 4815927,
+    "sha256": "b56054a5b76008eb810f05cda7897f8fd9cedfe66cde3b7a61a7bed5176a4c2e",
+    "v": "h264",
+    "a": "aac"
+  },
+  {
+    "section": 7,
+    "duration": 103.754362,
+    "bytes": 3408786,
+    "sha256": "6aa5990a58fb051997751976d2d0ddb66da4331f736d8a362386e9e79d16b4b9",
+    "v": "h264",
+    "a": "aac"
+  },
+  {
+    "section": 8,
+    "duration": 107.687696,
+    "bytes": 3469403,
+    "sha256": "ccbdfebadd74aa02fa0e1b893603ca1d70d114d31c01d085b7bdfa2d12a39a3b",
+    "v": "h264",
+    "a": "aac"
+  },
+  {
+    "section": 9,
+    "duration": 114.320703,
+    "bytes": 5777673,
+    "sha256": "52703b1ebffaf840d803f8ddf73067d48c5714b9e2900ef6ced8200cce7c030f",
+    "v": "h264",
+    "a": "aac"
+  },
+  {
+    "section": 10,
+    "duration": 93.354362,
+    "bytes": 3116711,
+    "sha256": "d8e836e7bc8f22cd6078e74e163df5aaad811a0d42d41cf799eb1ad373a4e23f",
+    "v": "h264",
+    "a": "aac"
+  },
+  {
+    "section": 11,
+    "duration": 92.787696,
+    "bytes": 2982383,
+    "sha256": "48f29fde6882c74435eec400d8ff938d8979996f1e5f6d6ff8bb641d22e9c3ae",
+    "v": "h264",
+    "a": "aac"
+  },
+  {
+    "section": 12,
+    "duration": 90.387696,
+    "bytes": 3010198,
+    "sha256": "42b9afbb62f422522fca5433f5750a0c9cc77e3b80aeee59b860cc18188d92bb",
+    "v": "h264",
+    "a": "aac"
+  },
+  {
+    "section": 13,
+    "duration": 93.021333,
+    "bytes": 2942039,
+    "sha256": "4c07c22f22b844419e8755c63fa5173ec9bd3ec52d753ba07a3d5dc654b88a24",
+    "v": "h264",
+    "a": "aac"
+  },
+  {
+    "section": 14,
+    "duration": 88.187696,
+    "bytes": 3124645,
+    "sha256": "577ae1a6f57d09b534bcab46ed62278f616cd80da7d839ebe672c1b0c8f2e14f",
+    "v": "h264",
+    "a": "aac"
+  },
+  {
+    "section": 15,
+    "duration": 90.021333,
+    "bytes": 3878882,
+    "sha256": "7d62d710e1619704250266785279775fc78b5151fbe5cd2694c9b6726b4884c4",
+    "v": "h264",
+    "a": "aac"
+  }
+]
