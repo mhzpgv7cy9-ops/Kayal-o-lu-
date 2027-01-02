@@ -1,0 +1,616 @@
+{
+  "schemaVersion": 1,
+  "title": "Spor Panorama • 2 Ocak 2027",
+  "editorialCutoff": "2027-01-02T09:30:00Z",
+  "ownership": "Original Turkish text, manually derived factual summaries/editorial analysis, original factual cards, local synthetic voice via Apache-2.0 Yazgi-TTS; no music. Scores and fixtures attributed internally, not purported live footage. All representative media continuously labelled TEMSİLİ GÖRSEL and no original video audio. No Vercel transfer or paid service.",
+  "media": [
+    {
+      "id": "football",
+      "file": "Football kickoff.jpg",
+      "label": "TEMSİLİ GÖRSEL | Futbol, Orlando–Atlas, 2025",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Football_kickoff.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/9/92/Football_kickoff.jpg",
+      "sha256": "7541325e07363924f6fcbfb50e1b0c91fbd90cdafa6d2b4a9eb2f9b7fddb0da2"
+    },
+    {
+      "id": "volley",
+      "file": "Volleyball match.jpg",
+      "label": "TEMSİLİ GÖRSEL | Voleybol karşılaşması, Uganda",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Volleyball_match.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Volleyball_match.jpg",
+      "sha256": "006bc59cee5992fee4e21107f9d38825bb51a7d72fad7dd4af4009a6fa8162ad"
+    },
+    {
+      "id": "tennis",
+      "file": "Parc Aragon, court de tennis 1.jpg",
+      "label": "TEMSİLİ GÖRSEL | Tenis kortu, Fransa",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Parc_Aragon%2C_court_de_tennis_1.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/0/00/Parc_Aragon%2C_court_de_tennis_1.jpg",
+      "sha256": "5dbe9550e09724aef93509f7876a47a37bb317e5e8b2f637028dbc74ed5748ea"
+    },
+    {
+      "id": "basket",
+      "file": "Womens Basketball Game Jan 10th, 2024-062.jpg",
+      "label": "TEMSİLİ GÖRSEL | Kolej basketbolu, 2024",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Womens_Basketball_Game_Jan_10th%2C_2024-062.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Womens_Basketball_Game_Jan_10th%2C_2024-062.jpg",
+      "sha256": "f5a8155de2f09353ae2dfc63e841aa2416b7fe41dacf8239b2a967e08602bf98"
+    },
+    {
+      "id": "ice",
+      "file": "Yost Ice Arena, Michigan Ice Hockey Game During Intermission.jpg",
+      "label": "TEMSİLİ GÖRSEL | Michigan buz hokeyi salonu, 2017",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Yost_Ice_Arena%2C_Michigan_Ice_Hockey_Game_During_Intermission.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Yost_Ice_Arena%2C_Michigan_Ice_Hockey_Game_During_Intermission.jpg",
+      "sha256": "84d71266e42f1c48d500cbc8514c212ed61e95705493a34435134dbf57add940"
+    },
+    {
+      "id": "dart",
+      "file": "Bristle dartboard with blue darts.jpg",
+      "label": "TEMSİLİ GÖRSEL | Dart tahtası",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Bristle_dartboard_with_blue_darts.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Bristle_dartboard_with_blue_darts.jpg",
+      "sha256": "ec04cbf558f79f264d62a9becee4b978510952be492b1fcb98ee9fb2807374ce"
+    },
+    {
+      "id": "basketvid",
+      "file": "Indiana Legends Versus Indiana Lyons, 20240224 183141 (165) (165).webm",
+      "author": "Koavf",
+      "label": "TEMSİLİ GÖRSEL | Basketbol, ABD, 2024",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Indiana_Legends_Versus_Indiana_Lyons,_20240224_183141_(165)_(165).webm",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/3/30/Indiana_Legends_Versus_Indiana_Lyons%2C_20240224_183141_%28165%29_%28165%29.webm",
+      "sha256": "a0efebc2a31a793b70cb80e8c7fcff610658df6818f734d2e8ff2af0b0edb845",
+      "usage": "Short visual-only excerpt: original audio not included; label during entire appearance"
+    },
+    {
+      "id": "chessvid",
+      "file": "Buganda clans chess tournament.webm",
+      "author": "Samson Ssemakadde",
+      "label": "TEMSİLİ GÖRSEL | Satranç, Uganda, 2026",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Buganda_clans_chess_tournament.webm",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Buganda_clans_chess_tournament.webm",
+      "sha256": "8638c36f2251137d5552b194f9976d252a18d8b11739d6bd1b36ab32ab3685cd",
+      "usage": "Short visual-only excerpt: original audio not included; label during entire appearance"
+    }
+  ],
+  "order": [
+    1,
+    26,
+    27,
+    28,
+    2,
+    21,
+    22,
+    3,
+    4,
+    5,
+    6,
+    14,
+    15,
+    7,
+    8,
+    16,
+    29,
+    9,
+    33,
+    10,
+    11,
+    20,
+    25,
+    30,
+    12,
+    17,
+    18,
+    19,
+    23,
+    24,
+    13,
+    31,
+    32,
+    34
+  ],
+  "modules": [
+    {
+      "number": 1,
+      "title": "Süper Kupa: iki yarı final",
+      "sources": [
+        "https://www.tff.org/default.aspx?ftxtID=2966&pageID=600",
+        "https://www.tff.org/default.aspx?ftxtID=52300&pageID=267"
+      ],
+      "sourceMedia": [
+        "football"
+      ],
+      "duration": 105.254362,
+      "bytes": 2008048,
+      "sha256": "719cae0da38615544a2bf1915b627da3303dba9fa3a9dcd8e9c30bac7470d723",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 2,
+      "title": "Manisa futbolu: pazarın saha haritası",
+      "sources": [
+        "https://manisaaskf.com.tr/haftalik-bultenler"
+      ],
+      "sourceMedia": [
+        "football"
+      ],
+      "duration": 95.421029,
+      "bytes": 1811713,
+      "sha256": "9c10dab56c4d8f895e34bca9ad79cba96212f90f6f73ae87aee95dc5294d8534",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 3,
+      "title": "Premier League: liderlik yarışı",
+      "sources": [
+        "https://www.premierleague.com/en/clubs/2/leeds-united",
+        "https://www.premierleague.com/en/matches/premier-league/2026-27?cl=15&co=1",
+        "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released"
+      ],
+      "sourceMedia": [],
+      "duration": 109.521029,
+      "bytes": 2060053,
+      "sha256": "813dacb809882174425de410a72119da204d8b3d6d298020ea44f90eafb4f165",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 4,
+      "title": "Premier League: yoğun fikstür ve takip rehberi",
+      "sources": [
+        "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released",
+        "https://www.premierleague.com/en/news/4814885/preview-sunderland-start-2027-against-hull"
+      ],
+      "sourceMedia": [
+        "football"
+      ],
+      "duration": 102.854362,
+      "bytes": 1977090,
+      "sha256": "cb403adef4cabbcdb1399463445b246330b6882a09a22960a984c1067eb0cfef",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 5,
+      "title": "La Liga: Barselona derbisi ve hafta sonu",
+      "sources": [
+        "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-18"
+      ],
+      "sourceMedia": [],
+      "duration": 104.354362,
+      "bytes": 1950870,
+      "sha256": "0a4832f708bbf7af0a0dc29148b71d6d33c16bad673387733dfe3124cfcb9359",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 6,
+      "title": "Serie A: İtalya'da 17. hafta",
+      "sources": [
+        "https://www.legaseriea.it/serie-a/news/le-designazioni-della-17a-giornata"
+      ],
+      "sourceMedia": [],
+      "duration": 95.721333,
+      "bytes": 1725817,
+      "sha256": "36da6c4d4ec5606b996a0738fa9543368f5fe99b1d853164f7e339c95ea0bb89",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 7,
+      "title": "Manisa voleybolu: Sultanlar Ligi",
+      "sources": [
+        "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53",
+        "https://tvf.org.tr/lig/sultanlar-ligi"
+      ],
+      "sourceMedia": [
+        "volley"
+      ],
+      "duration": 104.221029,
+      "bytes": 2098313,
+      "sha256": "a0c6f57f7a07171bd30a80306b2b9eb9348deda497c1ebf3f9b2ec50ceafe412",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 8,
+      "title": "Filenin Sultanları: yılın uluslararası değerlendirmesi",
+      "sources": [
+        "https://tvf.org.tr/icerik/filenin-sultanlari-aips-oylamasinda-dunyanin-en-iyi-9-takimi1"
+      ],
+      "sourceMedia": [],
+      "duration": 99.221029,
+      "bytes": 1836831,
+      "sha256": "76ea506672ffa54507bbafbf36db4928db5d76d08cd180d4fef91c8922b14d55",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 9,
+      "title": "Basketbol: altı NBA karşılaşmasının sonuçları",
+      "sources": [
+        "https://www.nba.com/games?date=2027-01-01"
+      ],
+      "sourceMedia": [
+        "basket"
+      ],
+      "duration": 110.688,
+      "bytes": 2183232,
+      "sha256": "2a6730760a408aa7adf98b399717b4b0fb54a07fc42d2c48884e148849bf288b",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 10,
+      "title": "Basketbol: gecenin NBA fikstürü",
+      "sources": [
+        "https://www.nba.com/games?date=2027-01-02"
+      ],
+      "sourceMedia": [],
+      "duration": 98.121029,
+      "bytes": 1801929,
+      "sha256": "1e3e57773da2769fb6a89f818df0aa3c34216d635ec3f0317809ba0c1afd4206",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 11,
+      "title": "United Cup: ülkeler arasında tenis",
+      "sources": [
+        "https://www.unitedcup.com/en/scores/schedule?day=2",
+        "https://www.unitedcup.com/en/media/news/italy-denmark-united-cup-2027-saturday"
+      ],
+      "sourceMedia": [
+        "tennis"
+      ],
+      "duration": 108.787696,
+      "bytes": 2160836,
+      "sha256": "97b3a38261eedb8747d7557da8f44b1d1fea129fc2acfc4d7ae567f4f22e9256",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 12,
+      "title": "Buz hokeyi: Dünya Gençler Şampiyonası",
+      "sources": [
+        "https://stats.iihf.com/Hydra/781/index.html"
+      ],
+      "sourceMedia": [
+        "ice"
+      ],
+      "duration": 96.954362,
+      "bytes": 1942743,
+      "sha256": "f861a886572a1f9dd4af7558ef1c547e6261d8962f30b75d7d5033b3aaf0cddc",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 13,
+      "title": "Dart: Dünya Şampiyonası yarı finalleri",
+      "sources": [
+        "https://www.pdc.tv/news/2027/january/01/littler-and-humphries-set-up-mouthwatering-semi-final-showdown"
+      ],
+      "sourceMedia": [
+        "dart"
+      ],
+      "duration": 107.687696,
+      "bytes": 2080716,
+      "sha256": "9cc27031e2c966059631c471c3c860c16d415c579a6bb2bda0c3f2e50909ab35",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 14,
+      "title": "Ligue 1: yılın ilk futbol hafta sonu",
+      "sources": [
+        "https://ligue1.com/fr/articles/l1_article_6216-reprise-ou-et-quand-regarder-la-j15-ligue-1-2026-2027"
+      ],
+      "sourceMedia": [],
+      "duration": 94.354667,
+      "bytes": 1705326,
+      "sha256": "c97b4af9b28c5dc9f9808701d072a00b4862bcb6a1def47a86430a0f1195981a",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 15,
+      "title": "Bundesliga: kış arasından dönüş",
+      "sources": [
+        "https://www.bundesliga.com/en/bundesliga/news/what-when-is-the-winter-break-how-long-does-it-last-8158/",
+        "https://www.bundesliga.com/en/bundesliga/news/return-winter-break-2027-title-race-bayern-munich-leverkusen-dortmund-freiburg-40570",
+        "https://products.bundesliga.com/fixtures/export/pdf?league%5B0%5D=1d570dd9-b10b-44de-9f64-8c91e56bf168&matchday%5B0%5D=15&season=b2f90c16-d6ef-40b1-a974-e6b1bf102c2a#page=1"
+      ],
+      "sourceMedia": [],
+      "duration": 99.454362,
+      "bytes": 1864406,
+      "sha256": "f33f6529567b1191c041e010a9db3d1129ae57433a687115a8d7f51e3cd86f98",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 16,
+      "title": "Türkiye basketbolu: derbi ve Ege ekipleri",
+      "sources": [
+        "https://www.tbf.org.tr/ligler/bsl2026-2027/haber/turkiye-sigorta-basketbol-super-ligi-nde-14-hafta-heyecani-yasanacak-2026-12-31",
+        "https://tbf.org.tr/ligler/13544/haber/halkbank-kadinlar-basketbol-super-ligi-nde-14-hafta-karsilasmalari-oynanacak-2026-12-31"
+      ],
+      "sourceMedia": [],
+      "duration": 94.121029,
+      "bytes": 1737190,
+      "sha256": "4131f657947024fa5bd16a65e9bbffdd606b8ec3e77a76dd6afc4315b224d2b8",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 17,
+      "title": "Dört Tepe Turnuvası: Innsbruck etabı",
+      "sources": [
+        "https://www.fis-ski.com/DB/general/event-details.html?eventid=63032&seasoncode=2027&sectorcode=JP",
+        "https://beta.fis-ski.com/ski-jumping/news/2026-27/stroem-claims-garmisch-partenkirchen-victory-as-home-fans-celebrate-scharfenberg-s-surprise-podium",
+        "https://www.fis-ski.com/ski-jumping/news/2026-27/deschwanden-wins-in-garmisch-after-second-round-cancellation"
+      ],
+      "sourceMedia": [],
+      "duration": 100.921029,
+      "bytes": 1890610,
+      "sha256": "80b3a5370cb2796537d8b77e69887aa0d617f9bbae1b2b46166ef6ce82ae5607",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 18,
+      "title": "Tour de Ski: Fransa, Almanya ve İtalya",
+      "sources": [
+        "https://assets.fis-ski.com/DB/v2/download/competition-attachment/0b046471-5c3e-4dc6-9cf6-91a9dfad3226.pdf#page=1"
+      ],
+      "sourceMedia": [],
+      "duration": 94.987696,
+      "bytes": 1702608,
+      "sha256": "1b31d881aa2993ba97ffdf459b67ccf33d69435989dfe1247217dbc6a575f38e",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 19,
+      "title": "Dakar 2027: yarışın yeni rotası",
+      "sources": [
+        "https://www.dakar.com/en/news/2027/portugal-and-morocco-to-exceptionally-host-the-49th-edition/208359",
+        "https://www.dakar.com/en/overall-route",
+        "https://www.dakar.com/en/news/2027/dakar-2027-will-not-take-place-in-saudi-arabia-the-rally-will-return-to-the-kingdom-in-2028-for-its-50th-edition"
+      ],
+      "sourceMedia": [],
+      "duration": 106.054362,
+      "bytes": 1970832,
+      "sha256": "b2ae3c2b773a1703cacb61f0e19db7b614ca898a83dd1dfaaf86282ac00dd4cb",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 20,
+      "title": "Tenis takvimi: 2027 sezonunun ilk ayı",
+      "sources": [
+        "https://www.atptour.com/-/media/files/calendar-pdfs/2026/2027-atp-tour-calendar-14-january-2026.pdf#page=1"
+      ],
+      "sourceMedia": [],
+      "duration": 102.321029,
+      "bytes": 1833105,
+      "sha256": "7bb09a05fee91ffd4399053751bcf1192de2237f40f9af72885308f47b2b3b64",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 21,
+      "title": "Şampiyonlar Ligi: temsilcilerimiz ve son iki hafta",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/"
+      ],
+      "sourceMedia": [],
+      "duration": 136.654667,
+      "bytes": 2581171,
+      "sha256": "e846cb6fc140d17f208566b99106cd87e9b7aedaaddc83670fcf28dc1b866bb3",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 22,
+      "title": "Şampiyonlar Ligi: 7 ve 8. haftanın diğer randevuları",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/"
+      ],
+      "sourceMedia": [],
+      "duration": 93.154362,
+      "bytes": 1713055,
+      "sha256": "3a134c7badab72d7f2ceecd5e67dddfd1e2cb05089b81eff2b2b0eb62e46b1c9",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 23,
+      "title": "Formula 1: Türkiye yeniden takvimde",
+      "sources": [
+        "https://www.formula1.com/en/racing/2027?googsrc=ai-uk",
+        "https://corp.formula1.com/2027-calendar-announced-with-10-sprint-events/"
+      ],
+      "sourceMedia": [],
+      "duration": 129.787696,
+      "bytes": 2389250,
+      "sha256": "8bf3a008833f961e9f8ec14cd5f25728a9133c758677a94d8f9871711c8868c6",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 24,
+      "title": "Yol bisikleti: Dünya Turu'nun açılışı",
+      "sources": [
+        "https://www.uci.org/competition-details/2027/ROA/79669",
+        "https://www.uci.org/pressrelease/the-uci-management-committee-reviews-the-development-of-cycling-in-india-and-modifies-provisions-governing-the-participation-of-belarusian-and-russian-athletes-in-international-competitions-in-line-with-the-recommendations-of-the-ioc/3gcQrTKviMYusno70LIePJ"
+      ],
+      "sourceMedia": [],
+      "duration": 96.721333,
+      "bytes": 1749026,
+      "sha256": "49c4de9a060dbf8736f08876bcdeec8269828095a17acdb91db5a5bc25159415",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 25,
+      "title": "Kadın tenisi: Avustralya sezonu",
+      "sources": [
+        "https://www.wtatennis.com/tournaments/"
+      ],
+      "sourceMedia": [],
+      "duration": 100.921029,
+      "bytes": 1845859,
+      "sha256": "a88d194878db45ec301d63010b4180279a48703440b84d07f95b1dd10920a3d8",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 26,
+      "title": "Manisa FK: ikinci devre öncesi tablo ve fikstür",
+      "sources": [
+        "https://www.tff.org/Default.aspx?esriotmwsrpclgtt=&hafta=20&pageID=142"
+      ],
+      "sourceMedia": [],
+      "duration": 124.721029,
+      "bytes": 2304657,
+      "sha256": "3c39c00bafa2b1d694154af033945faa99be5aaf6b15affa45d5b4ee7f63ea8e",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 27,
+      "title": "Birinci Lig: 20. hafta maç programı",
+      "sources": [
+        "https://www.tff.org/Default.aspx?esriotmwsrpclgtt=&hafta=20&pageID=142"
+      ],
+      "sourceMedia": [],
+      "duration": 102.421029,
+      "bytes": 1937328,
+      "sha256": "ea76c80323d294471f128b6700c35e2761d6b1a44ab89219a31acb1c8a61b0c9",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 28,
+      "title": "Ziraat Türkiye Kupası: son 16",
+      "sources": [
+        "https://www.tff.org/default.aspx?pageID=598"
+      ],
+      "sourceMedia": [],
+      "duration": 93.021029,
+      "bytes": 1715445,
+      "sha256": "ef4ee1038cc04507d0e9350def2ab424698ba0446737a314b724971cb3f59ed1",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 29,
+      "title": "Türkiye Basketbol Ligi: Göztepe, Balıkesir ve 18. hafta",
+      "sources": [
+        "https://www.tbf.org.tr/ligler/national-teams/haber/turkiye-sigorta-turkiye-basketbol-ligi-nde-18-hafta-programi-2026-12-31"
+      ],
+      "sourceMedia": [],
+      "duration": 105.054667,
+      "bytes": 1992039,
+      "sha256": "1f6ee4fc4464c725eb191d7834f68f55540f7c17f60ffe36da3edbbcbf29bcbf",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 30,
+      "title": "Hentbol: Türkiye ilk Dünya Şampiyonasına hazırlanıyor",
+      "sources": [
+        "https://www.ihf.info/media-center/events/30th-ihf-mens-world-championship",
+        "https://www.ihf.info/competitions/men/308/30th-ihf-mens-world-handball-championship-2027-germany/263667/news/320055"
+      ],
+      "sourceMedia": [],
+      "duration": 123.254362,
+      "bytes": 2251530,
+      "sha256": "0c89096d0005d195473debffe5eb004f01ed0646f5af44fc01e06604084e192b",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 31,
+      "title": "Manisa satranç ajandası: ocak ve şubat",
+      "sources": [
+        "https://manisa.tsf.org.tr/turnuvalar/turnuva-haberleri/1310-hzla-satranc-manisa-il-birinciligi",
+        "https://manisa.tsf.org.tr/turnuvalar/turnuva-haberleri?limitstart=0",
+        "https://manisa.tsf.org.tr/turnuvalar/turnuva-haberleri/1313-2026-2027-oegretim-yili-okullar-arasi-mahalli-manisa-satranc-yarismalari",
+        "https://manisa.tsf.org.tr/"
+      ],
+      "sourceMedia": [],
+      "duration": 106.754362,
+      "bytes": 2005039,
+      "sha256": "d23e84ff26901f275856bd5da32fcafa8c478ddaab56a92fc3ef357804ed3cc0",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 32,
+      "title": "Ege satrancı: hafta sonu turnuvaları ve gençlerin hazırlığı",
+      "sources": [
+        "https://www.isparta.tsf.org.tr/",
+        "https://aydin.tsf.org.tr/",
+        "https://denizli.tsf.org.tr/satranc-haberleri?limitstart=0",
+        "https://denizli.tsf.org.tr/satranc-haberleri"
+      ],
+      "sourceMedia": [],
+      "duration": 94.021029,
+      "bytes": 1703779,
+      "sha256": "da0d8c37f4acbeecd285dfb93a201c272967524b5772143b76d3afb0b50e0fbf",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 33,
+      "title": "NBA istatistik masası: maç skorlarının arkasındaki sayılar",
+      "sources": [
+        "https://www.nba.com/games?date=2027-01-01",
+        "https://www.nba.com/game/sas-vs-was-0022600486/blueprint"
+      ],
+      "sourceMedia": [
+        "basketvid"
+      ],
+      "duration": 133.621029,
+      "bytes": 3734009,
+      "sha256": "dd8596befd121395b36422c4b802ef5b128da68cb12e01dce5ee0d3b165e1ca9",
+      "v": "h264",
+      "a": "aac"
+    },
+    {
+      "number": 34,
+      "title": "Satranç masası: turnuva deneyimi",
+      "sources": [
+        "https://manisa.tsf.org.tr/",
+        "https://www.fide.com/"
+      ],
+      "sourceMedia": [
+        "chessvid"
+      ],
+      "duration": 124.854362,
+      "bytes": 2611765,
+      "sha256": "e9bedc0dd84e06a02c2d9783679ac34a31cde1f4f617f811b07b24580964311f",
+      "v": "h264",
+      "a": "aac"
+    }
+  ]
+}
