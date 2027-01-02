@@ -1,0 +1,1553 @@
+{
+  "programme": "15:00 Kültür Sanat Ajandası",
+  "date": "2027-01-02",
+  "checkedAt": "2027-01-02T10:32:42Z",
+  "production": "Original Kayalıoğluspor TV Turkish editorial script; offline Clarvia Turkish TTS (Apache-2.0); original cards; no music; source footage original sound excluded; no unauthorized film clips/posters, no paid providers. Generic visuals labeled TEMSİLİ GÖRSEL during exposure, dated archive visuals labeled ARŞİV.",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Manisa'da bugün: Duyduk Ki",
+      "urls": [
+        "https://biletinial.com/tr-tr/tiyatro/duyduk-ki?cinemaBranchId=16480"
+      ],
+      "visuals": [
+        {
+          "file": "empty-theatre.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Paramount_Theatre_Seating_View_%28empty%29.jpg",
+          "license": "CC0",
+          "label": "TEMSİLİ GÖRSEL"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Şehir Tiyatrosu: GDK ocak sahneleri",
+      "urls": [
+        "https://biletinial.com/tr-tr/etkinlikleri/manisa-buyuksehir-belediyesi-sehir-tiyatrosu",
+        "https://cdn.biletinial.com/tr-tr/tiyatro/gdk-genetigi-degistirilmis-kadin-projesi",
+        "https://www.manisa.bel.tr/Haberler/46334_sehir-tiyatrosu-20-yilina-gdk%C2%A0-promiyeriyle-merhab.aspx"
+      ],
+      "visuals": []
+    },
+    {
+      "id": 3,
+      "title": "Akhisar: çocuk tiyatrosu ve ocak konseri",
+      "urls": [
+        "https://biletinial.com/tr-tr/tiyatro/yaramaz-sirki-cocuk-tiyatrosu",
+        "https://www.biletix.com/performance/6BRL0/001/TURKIYE/tr",
+        "https://www.akhisar.bel.tr/tesis/ugur-mumcu-kultur-ve-sanat-merkezi"
+      ],
+      "visuals": []
+    },
+    {
+      "id": 4,
+      "title": "Salihli: iki edebiyat uyarlaması",
+      "urls": [
+        "https://www.biletix.com/performance/6ATO1/001/TURKIYE/tr",
+        "https://www.biletix.com/performance/6ATO0/001/TURKIYE/tr"
+      ],
+      "visuals": []
+    },
+    {
+      "id": 5,
+      "title": "Sinemada ne var? Akhisar akşam seansları",
+      "urls": [
+        "https://cinemap.com.tr/sinemalar/manisa/cinegreen-akhisar/",
+        "https://cdn.biletinial.com/tr-tr/mekan/cinegreen-akhisar?cityId=69"
+      ],
+      "visuals": [
+        {
+          "file": "projector.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Film_projector_%28Cinema-vikonda%2C_Koryazhma%29.jpg",
+          "license": "CC0",
+          "label": "TEMSİLİ GÖRSEL"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Sinema dosyası: Kazım Yarım Kalan",
+      "urls": [
+        "https://cdn.biletinial.com/tr-tr/sinema/kazim-yarim-kalan?cinemaBranchId=1096",
+        "https://www.cinetime.com.tr/tr/",
+        "https://cinemap.com.tr/sinemalar/manisa/cinegreen-akhisar/"
+      ],
+      "visuals": []
+    },
+    {
+      "id": 7,
+      "title": "Manisa merkez sinema seansları",
+      "urls": [
+        "https://cinemap.com.tr/sinemalar/manisa/cinens-sinemalari-manisa/"
+      ],
+      "visuals": []
+    },
+    {
+      "id": 8,
+      "title": "Turgutlu vizyon rehberi",
+      "urls": [
+        "https://cinemap.com.tr/sinemalar/manisa/cinetime-ozdilek-manisa-turgutlu/"
+      ],
+      "visuals": []
+    },
+    {
+      "id": 9,
+      "title": "Salihli ve Soma sinema rehberi",
+      "urls": [
+        "https://cinemap.com.tr/sinemalar/manisa/cinens-sinemalari-luna-manisa-salihli/",
+        "https://cinemap.com.tr/sinemalar/manisa/soma-ataturk-kultur-merkezi-cinema-pink/"
+      ],
+      "visuals": []
+    },
+    {
+      "id": 10,
+      "title": "Manisa Müzesi: yeni ziyaret mekânı",
+      "urls": [
+        "https://muze.gov.tr/muzeler/manisa-muzesi"
+      ],
+      "visuals": [
+        {
+          "file": "manisa-miniature.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Manisa.jpg",
+          "license": "Public domain",
+          "label": "ARŞİV • MİNYATÜR • 16. YY"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Kula'nın jeolojik mirası",
+      "urls": [
+        "https://www.unesco.org/en/iggp/kula-salihli-unesco-global-geopark"
+      ],
+      "visuals": [
+        {
+          "file": "kula-rock.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Kuladokkia.jpg",
+          "license": "Public domain",
+          "label": "ARŞİV • KULA • 2008"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Kula sokakları: geleneksel mimari",
+      "urls": [
+        "https://www.unesco.org/en/iggp/kula-salihli-unesco-global-geopark"
+      ],
+      "visuals": [
+        {
+          "file": "kula.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Home_in_Kula.jpg",
+          "license": "Public domain",
+          "label": "ARŞİV • KULA • 2008"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Sardes: spor avlusundan kültür mirasına",
+      "urls": [
+        "https://muze.gov.tr/muze-detay?DistId=MRK&SectionId=SAR02"
+      ],
+      "visuals": [
+        {
+          "file": "sardes.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:SardisGymnasium1February2003.JPG",
+          "license": "Public domain",
+          "label": "ARŞİV • SARDES • 2003"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Aigai: Yunt Dağı'ndaki antik kent",
+      "urls": [
+        "https://muze.gov.tr/muzeler/aigai-orenyeri"
+      ],
+      "visuals": [
+        {
+          "file": "aigai-plan.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:AigaiStadtplanBohn.jpg",
+          "license": "Public domain",
+          "label": "ARŞİV • AIGAI • 1889"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Alaşehir: Philadelphia ve St. Jean kalıntıları",
+      "urls": [
+        "https://muze.gov.tr/muzeler/alasehir-orenyeri"
+      ],
+      "visuals": []
+    },
+    {
+      "id": 16,
+      "title": "İzmir: bugün resim atölyesi ve yarın çocuk tiyatrosu",
+      "urls": [
+        "https://www.biletix.com/performance/60051/001/TURKIYE/tr",
+        "https://www.biletix.com/performance/6FEL0/001/DIGER/tr",
+        "https://www.biletix.com/mekan/350FW/IZMIR/tr"
+      ],
+      "visuals": []
+    },
+    {
+      "id": 17,
+      "title": "Beethoven yılı: Fazıl Say İzmir resitali",
+      "urls": [
+        "https://www.biletix.com/performance/6UVAA/001/IZMIR/tr",
+        "https://www.biletix.com/mekan/350FF/ISTANBUL/tr/ahmed-adnan-saygun-sanat-merkezi-izmir"
+      ],
+      "visuals": [
+        {
+          "file": "beethoven.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Beethoven.jpg",
+          "license": "Public domain",
+          "label": "ARŞİV • BEETHOVEN • 1820"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "İzmir: ocak ayı sahne takvimi",
+      "urls": [
+        "https://www.biletix.com/mekan/350KH/IZMIR/tr",
+        "https://www.biletix.com/mekan/350FW/IZMIR/tr"
+      ],
+      "visuals": [
+        {
+          "file": "theatre.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Theatre_Malibran_%28Int%C3%A9rieur%29.jpg",
+          "license": "CC0",
+          "label": "TEMSİLİ GÖRSEL"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Arkas Sanat: Modernin İnşası",
+      "urls": [
+        "https://arkassanat.com/portfolio/modernin-insasi-andre-lhote-ve-turkiyeden-ogrencileri/"
+      ],
+      "visuals": []
+    },
+    {
+      "id": 20,
+      "title": "İzmir Kültür Sanat Fabrikası",
+      "urls": [
+        "https://muze.gov.tr/muzeler/izmir-kultur-sanat-fabrikasi",
+        "https://izmirkultursanatfabrikasi.gov.tr/tr/muzeler"
+      ],
+      "visuals": []
+    },
+    {
+      "id": 21,
+      "title": "İzmir Resim ve Heykel Müzesi",
+      "urls": [
+        "https://izmirkultursanatfabrikasi.gov.tr/tr/muzeler/izmir-resim-heykel-muzesi"
+      ],
+      "visuals": []
+    },
+    {
+      "id": 22,
+      "title": "İzmir Agora: kentin kamusal alanı",
+      "urls": [
+        "https://muze.gov.tr/muzeler/agora-orenyeri"
+      ],
+      "visuals": [
+        {
+          "file": "agora.webm",
+          "source": "https://commons.wikimedia.org/wiki/File:Smyrna_Agora.webm",
+          "license": "CC0",
+          "label": "ARŞİV • İZMİR AGORA • 2023"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "İzmir Atatürk Müzesi ve Arkeoloji Müzesi",
+      "urls": [
+        "https://muze.gov.tr/muzeler/izmir-ataturk-muzesi",
+        "https://muze.gov.tr/muzeler/izmir-arkeoloji-muzesi"
+      ],
+      "visuals": []
+    },
+    {
+      "id": 24,
+      "title": "Canlandırma sineması: stop-motion nasıl çalışır?",
+      "urls": [
+        "https://commons.wikimedia.org/wiki/File:Stop-Motion_Animation_(Basic).webm"
+      ],
+      "visuals": [
+        {
+          "file": "stopmotion.webm",
+          "source": "https://commons.wikimedia.org/wiki/File:Stop-Motion_Animation_%28Basic%29.webm",
+          "license": "CC0",
+          "label": "TEMSİLİ GÖRSEL"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Manisa'da çocuk tiyatrosu: Çizmeli Kedi",
+      "urls": [
+        "https://biletinial.com/tr-tr/tiyatro/cizmeli-kedi-manisabb?cinemaId=3660"
+      ],
+      "visuals": []
+    },
+    {
+      "id": 26,
+      "title": "Manisa ocak sahnesi: komedi programı",
+      "urls": [
+        "https://biletinial.com/tr-tr/tiyatro/siddetli-gecimsizlik?cinemaId=3660",
+        "https://cdn.biletinial.com/tr-tr/tiyatro/mizojini-kuller-ve-hatiralar-manisa-bb",
+        "https://www.biletix.com/performance/6RVRL/001/IZMIR/tr",
+        "https://www.biletix.com/performance/6FN00/001/TURKIYE/tr"
+      ],
+      "visuals": []
+    },
+    {
+      "id": 27,
+      "title": "Pera Müzesi: Frank Bowling sergisi",
+      "urls": [
+        "https://www.peramuzesi.org.tr/sergi",
+        "https://www.peramuzesi.org.tr/etkinlik/ezgi-bakcay-ile-frank-bowling-yaratim-ve-yikim-sergi-turu/7757"
+      ],
+      "visuals": [
+        {
+          "file": "pera.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Pera_Museum%2C_2024.jpg",
+          "license": "CC0",
+          "label": "ARŞİV • PERA MÜZESİ • 2024"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "title": "Pera: Cumhuriyetin Kamera Arkası",
+      "urls": [
+        "https://www.peramuzesi.org.tr/sergi",
+        "https://peramuzesi.org.tr/sergi/gelecek-sergiler",
+        "https://www.peramuzesi.org.tr/ajanda"
+      ],
+      "visuals": []
+    },
+    {
+      "id": 29,
+      "title": "Pera Müzesi: çocukların ocak atölyeleri",
+      "urls": [
+        "https://www.peramuzesi.org.tr/pera-ogrenme/atolye/isikla-ciz/8317",
+        "https://www.peramuzesi.org.tr/pera-ogrenme/atolye/fotograftan-tasan-figurler/8320",
+        "https://www.peramuzesi.org.tr/pera-ogrenme/atolye/denize-bakmak-cocuklar-icin-felsefe-ve-deniz-okuryazarligi/8321"
+      ],
+      "visuals": []
+    },
+    {
+      "id": 30,
+      "title": "İstanbul Modern: VİTRİN sergisi",
+      "urls": [
+        "https://www.istanbulmodern.org/sergi/vitrin-tasidigimiz-hikayeler"
+      ],
+      "visuals": [
+        {
+          "file": "modern.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_Modern_2023.jpg",
+          "license": "CC0",
+          "label": "ARŞİV • İSTANBUL MODERN • 2023"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "title": "Salt Beyoğlu: Özer Kabaş ve sanatın farklı alanları",
+      "urls": [
+        "https://saltonline.org/tr/sergi-turlari-denizasiri-ozer-kabas-ve-zamanlari-3110"
+      ],
+      "visuals": [
+        {
+          "file": "salt.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Salt_Beyo%C4%9Flu%2C_2024.jpg",
+          "license": "CC0",
+          "label": "ARŞİV • SALT BEYOĞLU • 2024"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "title": "Salt Galata: çalışma ve endüstri mirası",
+      "urls": [
+        "https://saltonline.org/tr/sergi-turlari-isi-olmayan-giremez-3125",
+        "https://saltonline.org/tr/okullar-icin-sergi-turlari-isi-olmayan-giremez-3126"
+      ],
+      "visuals": [
+        {
+          "file": "saltgalata.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Salt_Galata%2C_2024.jpg",
+          "license": "CC0",
+          "label": "ARŞİV • SALT GALATA • 2024"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "title": "İstanbul AKM: bugün ve ocak ayı",
+      "urls": [
+        "https://www.akmistanbul.gov.tr/tr/takvim",
+        "https://www.akmistanbul.gov.tr/tr/etkinlik/yeni-yil-konseri"
+      ],
+      "visuals": []
+    },
+    {
+      "id": 34,
+      "title": "Ankara: bugün edebiyat sahnede",
+      "urls": [
+        "https://www.biletix.com/mekan/06A07/ANKARA/tr",
+        "https://www.biletix.com/performance/69I03/001/ANKARA/tr",
+        "https://www.biletix.com/performance/6MS12/002/TURKIYE/tr"
+      ],
+      "visuals": []
+    },
+    {
+      "id": 35,
+      "title": "Akhisar Müzesi: Kulaksızlar'dan Kilya tipi idoller",
+      "urls": [
+        "https://muze.gov.tr/muzeler/manisa-akhisar-muzesi-ve-akhisar-tepe-mezarligi",
+        "https://commons.wikimedia.org/wiki/File:Kilia_type_idol_heads,_Kulaksızlar,_Akhisar,_Manisa_(Akhisar_Museum).jpg"
+      ],
+      "visuals": [
+        {
+          "file": "kilia.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Kilia_type_idol_heads%2C_Kulaks%C4%B1zlar%2C_Akhisar%2C_Manisa_%28Akhisar_Museum%29.jpg",
+          "license": "CC0",
+          "label": "ARŞİV • AKHİSAR MÜZESİ • 2025"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "title": "Ankara Anadolu Medeniyetleri Müzesi",
+      "urls": [
+        "https://muze.gov.tr/muzeler/anadolu-medeniyetleri-muzesi"
+      ],
+      "visuals": []
+    },
+    {
+      "id": 37,
+      "title": "Kültür Sanat Ajandası: kapanış",
+      "urls": [
+        "https://biletinial.com/tr-tr/tiyatro/duyduk-ki?cinemaBranchId=16480",
+        "https://biletinial.com/tr-tr/tiyatro/cizmeli-kedi-manisabb?cinemaId=3660",
+        "https://biletinial.com/tr-tr/tiyatro/yaramaz-sirki-cocuk-tiyatrosu",
+        "https://www.biletix.com/performance/6BRL0/001/TURKIYE/tr"
+      ],
+      "visuals": []
+    }
+  ],
+  "assets": [
+    {
+      "file": "empty-theatre.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Paramount_Theatre_Seating_View_%28empty%29.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Paramount_Theatre_Seating_View_%28empty%29.jpg",
+      "license": "CC0",
+      "label": "TEMSİLİ GÖRSEL",
+      "date": "2026-02-23",
+      "author": "Avacado-pie",
+      "sha256": "980d756ba5fccdfcaedafab7c5a16e4cc6133f4b769423723a4741aa2a251350",
+      "bytes": 381755
+    },
+    {
+      "file": "projector.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Film_projector_%28Cinema-vikonda%2C_Koryazhma%29.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Film_projector_%28Cinema-vikonda%2C_Koryazhma%29.jpg",
+      "license": "CC0",
+      "label": "TEMSİLİ GÖRSEL",
+      "date": "2019-01-02",
+      "author": "Georg Pik",
+      "sha256": "46de2db8cc5f5433c8ce049bb0ad69e76e0c708d286f76668483900c02d9c0af",
+      "bytes": 2710821
+    },
+    {
+      "file": "manisa-miniature.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Manisa.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Manisa.jpg",
+      "license": "Public domain",
+      "label": "ARŞİV • MİNYATÜR • 16. YY",
+      "date": "16th century",
+      "author": "Talikizade",
+      "sha256": "5f5c5235a472ee5e9fe201cc7d60823223aa5b3518d8d8bc6cad30144ac16586",
+      "bytes": 352820
+    },
+    {
+      "file": "kula-rock.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuladokkia.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Kuladokkia.jpg",
+      "license": "Public domain",
+      "label": "ARŞİV • KULA • 2008",
+      "date": "2008",
+      "author": "Hotkot",
+      "sha256": "75bd6b666d4b2ab3373f3a8dde21c973722f289ac4ab39d4b3d8aada6aae6fd6",
+      "bytes": 56506
+    },
+    {
+      "file": "kula.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Home_in_Kula.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Home_in_Kula.jpg",
+      "license": "Public domain",
+      "label": "ARŞİV • KULA • 2008",
+      "date": "2008",
+      "author": "Hotkot",
+      "sha256": "5f35a2e4e616e94cc75a260e702e7b25be4de31eb0c8b1946f0ca23548acab65",
+      "bytes": 54406
+    },
+    {
+      "file": "sardes.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:SardisGymnasium1February2003.JPG",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/SardisGymnasium1February2003.JPG",
+      "license": "Public domain",
+      "label": "ARŞİV • SARDES • 2003",
+      "date": "2003",
+      "author": "AtilimGunesBaydin",
+      "sha256": "00510eea5a2563f7d3cc8a06260491ac74d56322007a1da9a2e69dad6ffa1019",
+      "bytes": 111921
+    },
+    {
+      "file": "aigai-plan.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:AigaiStadtplanBohn.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/AigaiStadtplanBohn.jpg",
+      "license": "Public domain",
+      "label": "ARŞİV • AIGAI • 1889",
+      "date": "1889",
+      "author": "Richard Bohn",
+      "sha256": "722a7ef51d2434b04e2e67e2e5c4fcc52787522a8d0afa8f2b1ac6d86c50615d",
+      "bytes": 2219036
+    },
+    {
+      "file": "beethoven.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Beethoven.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Beethoven.jpg",
+      "license": "Public domain",
+      "label": "ARŞİV • BEETHOVEN • 1820",
+      "date": "1820",
+      "author": "Joseph Karl Stieler",
+      "sha256": "8ce5e2ffdc2190766d64ec2378ade480723dde2d677b37c25bded2de11a58c21",
+      "bytes": 1004262
+    },
+    {
+      "file": "theatre.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Theatre_Malibran_%28Int%C3%A9rieur%29.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Theatre_Malibran_%28Int%C3%A9rieur%29.jpg",
+      "license": "CC0",
+      "label": "TEMSİLİ GÖRSEL",
+      "date": "2025-03-07",
+      "author": "Van Der Meulen Christofle",
+      "sha256": "dcf8a40792c7ec992dc18e6d087ea6461a4fd9e585f1dcbdb2fa581c8ed55233",
+      "bytes": 1747309
+    },
+    {
+      "file": "agora.webm",
+      "source": "https://commons.wikimedia.org/wiki/File:Smyrna_Agora.webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Smyrna_Agora.webm",
+      "license": "CC0",
+      "label": "ARŞİV • İZMİR AGORA • 2023",
+      "date": "2023-08-23",
+      "author": "Saalihafatima",
+      "sha256": "c80003f5f20797c441f42d8c303ad60f16af08e9043e62718e980c47eebc8e5b",
+      "bytes": 8576515
+    },
+    {
+      "file": "stopmotion.webm",
+      "source": "https://commons.wikimedia.org/wiki/File:Stop-Motion_Animation_%28Basic%29.webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stop-Motion_Animation_%28Basic%29.webm",
+      "license": "CC0",
+      "label": "TEMSİLİ GÖRSEL",
+      "date": "2020-08-31",
+      "author": "Teja Silaparasetty",
+      "sha256": "9d475b6bcdc1813a4a71401f7c0b5088e04a088fa4a900d4f2b2ce3691882aed",
+      "bytes": 6071792
+    },
+    {
+      "file": "pera.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pera_Museum%2C_2024.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Pera_Museum%2C_2024.jpg",
+      "license": "CC0",
+      "label": "ARŞİV • PERA MÜZESİ • 2024",
+      "date": "2024",
+      "author": "Mtls88",
+      "sha256": "db2403857740eaac562cadf4f92597d694858ab15a3a84259bc5ecab7f687c23",
+      "bytes": 3474428
+    },
+    {
+      "file": "modern.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_Modern_2023.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/%C4%B0stanbul_Modern_2023.jpg",
+      "license": "CC0",
+      "label": "ARŞİV • İSTANBUL MODERN • 2023",
+      "date": "2023-08-09",
+      "author": "Antoloji",
+      "sha256": "176c3d356e1f5d84f64b85ae0bebf3ba0acbb35a6c11c0d03669586dc3ab0363",
+      "bytes": 3967588
+    },
+    {
+      "file": "salt.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Salt_Beyo%C4%9Flu%2C_2024.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Salt_Beyo%C4%9Flu%2C_2024.jpg",
+      "license": "CC0",
+      "label": "ARŞİV • SALT BEYOĞLU • 2024",
+      "date": "2024-04-19",
+      "author": "Mtls88",
+      "sha256": "6787a0625e929f2856520e5729750ef1b13d5f94038d3c7feb012087647fbfee",
+      "bytes": 2923409
+    },
+    {
+      "file": "saltgalata.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Salt_Galata%2C_2024.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Salt_Galata%2C_2024.jpg",
+      "license": "CC0",
+      "label": "ARŞİV • SALT GALATA • 2024",
+      "date": "2024-03-29",
+      "author": "Mtls88",
+      "sha256": "cff3dbb30fd7324e1503346e9d8bbf3b13cd17c377834908d764c124a38c7148",
+      "bytes": 1643597
+    },
+    {
+      "file": "kilia.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kilia_type_idol_heads%2C_Kulaks%C4%B1zlar%2C_Akhisar%2C_Manisa_%28Akhisar_Museum%29.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Kilia_type_idol_heads%2C_Kulaks%C4%B1zlar%2C_Akhisar%2C_Manisa_%28Akhisar_Museum%29.jpg",
+      "license": "CC0",
+      "label": "ARŞİV • AKHİSAR MÜZESİ • 2025",
+      "date": "2025-06-15",
+      "author": "Pragdon",
+      "sha256": "32754302c7bd4f8dfd92c07f6f9ede1a4494d7c97d1ca836e10a308f64419260",
+      "bytes": 2257977
+    }
+  ],
+  "qa": [
+    {
+      "id": 1,
+      "title": "Manisa'da bugün: Duyduk Ki",
+      "duration": 89.221333,
+      "bytes": 2347153,
+      "sha256": "83935099a0e0c650f81fda7f0fd13ae39aaadeb55f6f9718fb69bc20a5cdb725",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Şehir Tiyatrosu: GDK ocak sahneleri",
+      "duration": 82.821333,
+      "bytes": 2037197,
+      "sha256": "d424f9f829ec3691b6629f6c77fe7a63a3bc61fce896c741b8b97cdc25027e55",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Akhisar: çocuk tiyatrosu ve ocak konseri",
+      "duration": 91.321333,
+      "bytes": 2149409,
+      "sha256": "0005d87dc7791d0e6ce9bd5ef72d52d37124346dbe3756bf82a432b556f711b3",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Salihli: iki edebiyat uyarlaması",
+      "duration": 84.321333,
+      "bytes": 2016281,
+      "sha256": "80be7f82f46c9feb1ffe7d74297ad0eaba07850838663b3263032ea0da3375a1",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Sinemada ne var? Akhisar akşam seansları",
+      "duration": 94.921333,
+      "bytes": 2426729,
+      "sha256": "b787e531b262e29a905de4c9031405158814c323a5460286e7b4ef011633a789",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Sinema dosyası: Kazım Yarım Kalan",
+      "duration": 81.521333,
+      "bytes": 2013768,
+      "sha256": "e0a28cd02c29bfbe680f96bf9c30cfc2cb8234aff632890ec3937e905133d3ed",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Manisa merkez sinema seansları",
+      "duration": 79.621333,
+      "bytes": 1914626,
+      "sha256": "47dcbcd19bf68a5c45c006e589b3d716a81b974aecfe6604097b24ecef6a3024",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Turgutlu vizyon rehberi",
+      "duration": 73.121333,
+      "bytes": 1763810,
+      "sha256": "6125a8cec07b97b24a5ce9cc73064665224e45b4613e80123411f24bbcd0a5f3",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Salihli ve Soma sinema rehberi",
+      "duration": 80.221333,
+      "bytes": 1941776,
+      "sha256": "7973d478a55f000c619c0a57f7398e0b401ec6dafbe52c0726739bf19a60c914",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Manisa Müzesi: yeni ziyaret mekânı",
+      "duration": 77.521333,
+      "bytes": 2153335,
+      "sha256": "17a9e2cbdd016e6a576a292eee460e5a0bc92f964eb4d2f18bb6b56e38bcb176",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Kula'nın jeolojik mirası",
+      "duration": 81.721333,
+      "bytes": 2106008,
+      "sha256": "9086b9c421c43adc52708b70056bc2b2623b28449906e6c3e33bce2f53903141",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Kula sokakları: geleneksel mimari",
+      "duration": 78.621333,
+      "bytes": 2081482,
+      "sha256": "02b8926550d0f3fd3c57268b25e242abf42376ddc97988aadb2214c5feafb6e6",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Sardes: spor avlusundan kültür mirasına",
+      "duration": 89.221333,
+      "bytes": 2312254,
+      "sha256": "3212b0b500edc54e6b707bd01fe508d8bbd2a784b525140615ce2457e9bf7732",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Aigai: Yunt Dağı'ndaki antik kent",
+      "duration": 83.021333,
+      "bytes": 2055099,
+      "sha256": "c92649bfe3d61ee139163fc8acc5fd6ef8c28dd5ca1668929cdc3e3f5a143fb8",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Alaşehir: Philadelphia ve St. Jean kalıntıları",
+      "duration": 82.321333,
+      "bytes": 2033084,
+      "sha256": "52efb95497e6054b4fe371b607fd40461fa14208373cc2c5d13fba0901ec9ae1",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "İzmir: bugün resim atölyesi ve yarın çocuk tiyatrosu",
+      "duration": 82.021333,
+      "bytes": 2056134,
+      "sha256": "ef5be7a1e67aae57536ae2f080fafcc8d9c1a431e3e2267486658e2a6190279d",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Beethoven yılı: Fazıl Say İzmir resitali",
+      "duration": 88.921333,
+      "bytes": 2189870,
+      "sha256": "a51ae0b1813f24971f32d6d41a6404ea83aac9a393a9996e0d4167293d423e21",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "İzmir: ocak ayı sahne takvimi",
+      "duration": 76.421333,
+      "bytes": 1952722,
+      "sha256": "a094c8b4fc06bf1714d247ccb81f95b083f82ca50a7898a593879c95a643eccb",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Arkas Sanat: Modernin İnşası",
+      "duration": 87.921333,
+      "bytes": 2119232,
+      "sha256": "041d1fb7d6768009a41308a05645e737e42a195c43d00252bbfa706f790b76ff",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "İzmir Kültür Sanat Fabrikası",
+      "duration": 78.521333,
+      "bytes": 1963033,
+      "sha256": "36b7216044e97687e4590dddf2401531df884e61599687a999744452c1768ec8",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "İzmir Resim ve Heykel Müzesi",
+      "duration": 86.121333,
+      "bytes": 2086735,
+      "sha256": "a50e60947e90f8958f3d8911c65076ef4d8878cb86536b1e167c27de02b6727c",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "İzmir Agora: kentin kamusal alanı",
+      "duration": 84.021333,
+      "bytes": 3493044,
+      "sha256": "d8a44973ca41c4b2bacad4e5945bb28a5eabadcdff3538a9b0ebe65138d6f0e2",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "İzmir Atatürk Müzesi ve Arkeoloji Müzesi",
+      "duration": 82.621333,
+      "bytes": 2015494,
+      "sha256": "3afa224e8e2c548d85f2c0890d1a02da87b1080f9856c72217189f58e05748b8",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Canlandırma sineması: stop-motion nasıl çalışır?",
+      "duration": 83.021333,
+      "bytes": 4170895,
+      "sha256": "83214b87bf3a304cbbab295ce6d77914a38f2dc284c019b323a0ab8f1d141d96",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Manisa'da çocuk tiyatrosu: Çizmeli Kedi",
+      "duration": 145.521333,
+      "bytes": 3623200,
+      "sha256": "efc1929816652337367939384928c81f7b9df9486f220fc4cd4c382416b575d1",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "title": "Manisa ocak sahnesi: komedi programı",
+      "duration": 123.621333,
+      "bytes": 3034126,
+      "sha256": "fdf527132174c2c93bb9d6b198155cbe1f8ac81cafd30d827c34c816b3ade03e",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "title": "Pera Müzesi: Frank Bowling sergisi",
+      "duration": 148.021333,
+      "bytes": 3743379,
+      "sha256": "905687e2181e07e23aab4f7a102ba2960b20695483af1596d8464e8821f87311",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "title": "Pera: Cumhuriyetin Kamera Arkası",
+      "duration": 126.821333,
+      "bytes": 3084402,
+      "sha256": "60caac32334ec936b0dd15eb6abd74ed254a18bdf6d1a86575150b884276b50f",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "title": "Pera Müzesi: çocukların ocak atölyeleri",
+      "duration": 134.321333,
+      "bytes": 3111808,
+      "sha256": "38618994adc9c2e6d0132a5ea71c5f90054807b3b8360f9ea64a6e5d4a76d124",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "title": "İstanbul Modern: VİTRİN sergisi",
+      "duration": 131.421333,
+      "bytes": 3373868,
+      "sha256": "301e73d3f88a79825704db3c6642505301ccb90ee934cb27443d5a42a8d469d9",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "title": "Salt Beyoğlu: Özer Kabaş ve sanatın farklı alanları",
+      "duration": 138.921333,
+      "bytes": 3530955,
+      "sha256": "747155b06eae31c8b94a644b0eb8d7a03c1abec87f69de1de99383912341777c",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "title": "Salt Galata: çalışma ve endüstri mirası",
+      "duration": 123.921333,
+      "bytes": 3152049,
+      "sha256": "242b7ceab6711642b17dcfdb70996eb6687c16f6d75a42c9e2ec1f6796e5d9b9",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "title": "İstanbul AKM: bugün ve ocak ayı",
+      "duration": 111.421333,
+      "bytes": 2697445,
+      "sha256": "3f702537f05da2a84901db4e4dc609eae3621f6442ae96bc1edd4e2eb9960356",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "title": "Ankara: bugün edebiyat sahnede",
+      "duration": 107.921333,
+      "bytes": 2588528,
+      "sha256": "5dabd23870b005172f657cb32b07339db278edfd3aa9a28df9c49ba88a49aa5c",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "title": "Akhisar Müzesi: Kulaksızlar'dan Kilya tipi idoller",
+      "duration": 123.221333,
+      "bytes": 3167062,
+      "sha256": "00c9a69fe45bf3b861e65d964df45aa623dffbc7aa6297a36b4f239875278c08",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "title": "Ankara Anadolu Medeniyetleri Müzesi",
+      "duration": 107.121333,
+      "bytes": 2698323,
+      "sha256": "dcd28e107ff5edeb19245f1eb329f035bb28d49a848ae7eff9f9eab52d4bfc9b",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "title": "Kültür Sanat Ajandası: kapanış",
+      "duration": 72.121333,
+      "bytes": 1694276,
+      "sha256": "15ad7e6e2caa99514ff1e7d59019e99ee63b5c45370a8ff58c0ae32db5ab4868",
+      "streams": [
+        {
+          "codec": "h264",
+          "type": "video",
+          "rate": null,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "codec": "aac",
+          "type": "audio",
+          "rate": "48000",
+          "width": null,
+          "height": null,
+          "fps": "0/0"
+        }
+      ]
+    }
+  ],
+  "totalSeconds": 3593.489321
+}
