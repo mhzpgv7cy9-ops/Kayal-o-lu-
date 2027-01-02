@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T17:07:07Z",
+  "checkedAt": "2027-01-02T17:36:14Z",
   "headlines": [
     {
       "category": "MANİSA • BASKETBOL",
@@ -9,6 +9,46 @@
       "source": "Beşiktaş JK • 2 Ocak 19.05 kontrolü",
       "url": "https://bjk.com.tr/tr/mac_merkezi/canli/26191",
       "publishedAt": "2027-01-02T16:05:00Z"
+    },
+    {
+      "category": "TÜRKİYE • BASKETBOL",
+      "title": "Türk Telekom 79–83 Bahçeşehir Koleji | MAÇ SONU",
+      "body": "Bahçeşehir Koleji Ankara deplasmanından galibiyetle döndü. Devre 31–44, üçüncü çeyrek 55–62 sonuçlandı.",
+      "source": "Sofascore • 2 Ocak 20.35 kontrolü",
+      "url": "https://www.sofascore.com/basketball/match/bahcesehir-koleji-turk-telekomk/KGjsUrgc",
+      "publishedAt": "2027-01-02T17:35:00Z"
+    },
+    {
+      "category": "TÜRKİYE • VOLEYBOL",
+      "title": "Fenerbahçe Medicana 3–0 Beşiktaş | MAÇ SONU",
+      "body": "Sultanlar Ligi’nde Fenerbahçe setleri 25–16, 25–19 ve 25–23 kazandı.",
+      "source": "TVF VolleyStation • 2 Ocak 20.35 kontrolü",
+      "url": "https://sultanlar.volleystation.com/de/phase-6225-lig-etabi/matches/2615667/",
+      "publishedAt": "2027-01-02T17:35:00Z"
+    },
+    {
+      "category": "TÜRKİYE • VOLEYBOL",
+      "title": "İlbank 3–0 Zeren Spor | MAÇ SONU",
+      "body": "İlbank Sultanlar Ligi’nde setleri 25–13, 25–21 ve 25–23 kazandı.",
+      "source": "TVF VolleyStation • 2 Ocak 20.35 kontrolü",
+      "url": "https://sultanlar.volleystation.com/tr/matches/2615664/",
+      "publishedAt": "2027-01-02T17:35:00Z"
+    },
+    {
+      "category": "İNGİLTERE • FUTBOL",
+      "title": "Brentford 4–4 Crystal Palace | MAÇ SONU",
+      "body": "Premier League’de sekiz gollü karşılaşma beraberlikle sona erdi.",
+      "source": "The Guardian • 2 Ocak 20.35 kontrolü",
+      "url": "https://www.theguardian.com/football/live/2027/jan/02/arsenal-ipswich-town-liverpool-coventry-city-premier-league-live",
+      "publishedAt": "2027-01-02T17:35:00Z"
+    },
+    {
+      "category": "İSPANYA • FUTBOL",
+      "title": "Levante 0–0 Valencia | MAÇ SONU",
+      "body": "La Liga karşılaşmasında iki takım da gol bulamadı ve sahadan birer puanla ayrıldı.",
+      "source": "Sofascore • 2 Ocak 20.35 kontrolü",
+      "url": "https://www.sofascore.com/football/match/levante-ud-valencia/DgbsZgb",
+      "publishedAt": "2027-01-02T17:35:00Z"
     },
     {
       "category": "DÜNYA • GÜNDEM",
@@ -38,14 +78,6 @@
       "category": "İNGİLTERE • FUTBOL",
       "title": "Liverpool 2–1 Coventry City | MAÇ SONU",
       "body": "Liverpool, Nyoni ve Mac Allister’ın golleriyle kazandı. Coventry’nin golünü Torp kaydetti.",
-      "source": "The Guardian • 2 Ocak 20.05 kontrolü",
-      "url": "https://www.theguardian.com/football/live/2027/jan/02/arsenal-ipswich-town-liverpool-coventry-city-premier-league-live",
-      "publishedAt": "2027-01-02T17:05:00Z"
-    },
-    {
-      "category": "İNGİLTERE • FUTBOL",
-      "title": "N. Forest 1–0 Fulham; Sunderland 0–1 Hull | MAÇ SONU",
-      "body": "Premier League’de Nottingham Forest ve Hull City karşılaşmalarını tek golle kazandı.",
       "source": "The Guardian • 2 Ocak 20.05 kontrolü",
       "url": "https://www.theguardian.com/football/live/2027/jan/02/arsenal-ipswich-town-liverpool-coventry-city-premier-league-live",
       "publishedAt": "2027-01-02T17:05:00Z"
@@ -99,14 +131,6 @@
       "publishedAt": "2027-01-02T15:04:00Z"
     },
     {
-      "category": "İSPANYA • FUTBOL",
-      "title": "Rayo Vallecano 1–2 Atlético Madrid | MAÇ SONU",
-      "body": "La Liga’da Atlético Madrid, Julián Álvarez ve Giuliano Simeone’nin golleriyle deplasmanda galip geldi.",
-      "source": "Sofascore • 2 Ocak 18.04 TSİ",
-      "url": "https://www.sofascore.com/es-la/football/match/atletico-madrid-rayo-vallecano/tgbsLgb",
-      "publishedAt": "2027-01-02T15:04:00Z"
-    },
-    {
       "category": "TÜRKİYE • VOLEYBOL",
       "title": "VakıfBank 3–0 Göztepe Yuppo | MAÇ SONU",
       "body": "Sultanlar Ligi 15. hafta maçında VakıfBank setleri 25–14, 25–18 ve 25–16 kazandı.",
@@ -147,22 +171,6 @@
       "publishedAt": "2027-01-02T13:09:30Z"
     },
     {
-      "category": "TÜRKİYE • BASKETBOL",
-      "title": "Esenler Erokspor 86–78 Denizli Basket | MAÇ SONU",
-      "body": "Basketbol Süper Ligi 14. hafta maçında Erokspor 8 sayı farkla kazandı. Devre 43–35.",
-      "source": "Sofascore • 2 Ocak 15.12 TSİ",
-      "url": "https://www.sofascore.com/tr/basketball/match/esenler-erokspor-yukatel-merkezefendi-belediyesi-basket/QOwcsHcJd",
-      "publishedAt": "2027-01-02T12:12:29Z"
-    },
-    {
-      "category": "TÜRKİYE • VOLEYBOL",
-      "title": "Türk Hava Yolları 3–0 Afyon Bld. Yüntaş | MAÇ SONU",
-      "body": "Sultanlar Ligi 15. hafta karşılaşmasında setler 25–12, 25–18, 25–18.",
-      "source": "TVF • 2 Ocak 15.12 TSİ",
-      "url": "https://tvf.org.tr/gunluk-fikstur",
-      "publishedAt": "2027-01-02T12:12:29Z"
-    },
-    {
       "category": "AKHİSAR • BASKETBOL",
       "title": "Akhisar Belediye yarın Çorum Belediyesi’ni ağırlıyor",
       "body": "Türkiye Basketbol 2. Ligi programına göre 3 Ocak Pazar günü Akhisar Belediye–Çorum Belediyesi saat 14.00, Kütahya Belediye–Manisa BBSK saat 17.00.",
@@ -185,14 +193,6 @@
       "source": "İzmir Büyükşehir Belediyesi • 2 Ocak",
       "url": "https://www.izmir.bel.tr/tr/Haberler/izmir-de-otopark-ucretlerine-2027-de-zam-yok/60165/156",
       "publishedAt": "2027-01-02T08:10:00Z"
-    },
-    {
-      "category": "DÜNYA",
-      "title": "ABD 7 Orta Doğu ülkesi için seyahat uyarısını yükseltti",
-      "body": "ABD Dışişleri Bakanlığı Bahreyn, Ürdün, Kuveyt, Umman, Katar, Suudi Arabistan ve BAE için en yüksek seyahat uyarısı seviyesine geçti.",
-      "source": "AA • 2 Ocak 10.25 TSİ",
-      "url": "https://f.aa.com.tr/tr/dunya/abd-orta-dogudaki-7-ulkeye-yonelik-seyahat-uyarisini-en-ust-seviyeye-cikardi/4179283",
-      "publishedAt": "2027-01-02T07:25:00Z"
     }
   ]
 }
