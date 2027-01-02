@@ -1,0 +1,37 @@
+{
+  "title": "Şehirlerin Hafızası: Londra ve Paris, 1920 dolayları",
+  "sources": [
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Seeing_London.webm",
+      "raw": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Seeing_London.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha256": "a19c1de08a5572110bb6664dfae18af11d4ef30d7c70cc0a770c023c2b845b42",
+      "bytes": 104882350,
+      "creator": "Burton Holmes",
+      "date": "circa 1920",
+      "license": "Public Domain Dedication from Prelinger Archives"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Seeing_Paris_Part_One.webm",
+      "raw": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Seeing_Paris_Part_One.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha256": "57cbb029e754ed4a414e1d3fde32ebe3d49d8490bc99029f47d14c769ea5b55a",
+      "bytes": 104536470,
+      "creator": "Burton Holmes",
+      "date": "circa 1920",
+      "license": "Public Domain Dedication from Prelinger Archives"
+    },
+    {
+      "page": "https://commons.wikimedia.org/wiki/File:Seeing_Paris_Part_Four.webm",
+      "raw": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Seeing_Paris_Part_Four.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha256": "b8d9b75b9497d2f7fd9a0e3d85bd5b6223ff3ec454f7f5ff45820b13b8070f39",
+      "bytes": 24663466,
+      "creator": "Burton Holmes",
+      "date": "circa 1920",
+      "license": "Public Domain Dedication from Prelinger Archives"
+    }
+  ],
+  "facts": [
+    "https://www.toureiffel.paris/en/the-monument/history",
+    "https://www.towerbridge.org.uk/stories/timeline-the-construction-of-tower-bridge"
+  ],
+  "notes": "Burton Holmes, Prelinger Archives public-domain dedication by rights holder; exact public domain mark sources, source video only, no source music. Original Turkish voice and quiet synthetic low-level nonmusical ambient; not genuine archival sound. Source intertitles and parade sequences removed, visual and luma QA. No copied copyrighted music."
+}
