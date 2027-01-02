@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T04:09:03Z",
+  "checkedAt": "2027-01-02T05:05:00Z",
   "headlines": [
     {
       "category": "DÜNYA",
@@ -12,11 +12,11 @@
     },
     {
       "category": "DÜNYA • SON DAKİKA",
-      "title": "ABD Başkanı İran’a yeni saldırıları açıkladı",
-      "body": "Donald Trump, İran’a yönelik yeni saldırılar düzenlendiğini duyurdu. İran yönetimi karşılık verdiğini açıkladı. Bölgedeki gelişmeler izleniyor.",
-      "url": "https://www.aa.com.tr/tr/dunya/trump-abdnin-irana-esine-az-rastlanir-bir-fuze-hava-ve-iha-saldirisi-duzenledigini-bildirdi/4178607",
-      "source": "AA • 2 Ocak 06.05 kontrolü",
-      "publishedAt": "2027-01-02T03:05:00Z"
+      "title": "Bölgesel gerilim: İran’dan yeni açıklama",
+      "body": "İran ordusu, ABD ve İsrail’in saldırılarının ardından karşılık verdiğini bildirdi. Bölgedeki hükümetler güvenlik uyarılarını sürdürüyor.",
+      "url": "https://aa.com.tr/tr/live-blog/iran-ordusu-bolgedeki-abd-uslerine-yonelik-fecr-iha-operasyonu-baslattigini-duyurdu/7622",
+      "source": "AA • 2 Ocak 08.04 kontrolü",
+      "publishedAt": "2027-01-02T05:05:00Z"
     },
     {
       "category": "TÜRKİYE",
@@ -25,6 +25,14 @@
       "url": "https://www.resmigazete.gov.tr/ilanlar/",
       "source": "Resmî Gazete • 2 Ocak",
       "publishedAt": "2027-01-02T03:05:00Z"
+    },
+    {
+      "category": "NBA • MAÇ SONU",
+      "title": "Boston 121–107 Utah | MAÇ SONU",
+      "body": "Boston deplasmanda 14 sayı farkla kazandı. Paul George 33, Derrick White 28 sayı üretti; Boston ribaundlarda 57–43 üstünlük kurdu.",
+      "url": "https://www.nba.com/games?date=2027-01-01",
+      "source": "NBA skor verisi • 2 Ocak 08.03 TSİ",
+      "publishedAt": "2027-01-02T05:03:46Z"
     },
     {
       "category": "NBA • MAÇ SONU",
@@ -57,14 +65,6 @@
       "url": "https://www.nba.com/games?date=2027-01-01",
       "source": "NBA skor verisi • 2 Ocak 06.54 TSİ",
       "publishedAt": "2027-01-02T03:54:00Z"
-    },
-    {
-      "category": "NBA • 07.09 TSİ",
-      "title": "Boston 85–78 Utah | 3. PERİYOT",
-      "body": "07.09 TSİ kontrolünde 3. periyodun bitimine 6:43 kala Boston, Utah karşısında 7 sayı önde.",
-      "url": "https://www.nba.com/games?date=2027-01-01",
-      "source": "NBA skor verisi • 2 Ocak 07.09 TSİ",
-      "publishedAt": "2027-01-02T04:09:03Z"
     },
     {
       "category": "NBA • MAÇ SONU",
