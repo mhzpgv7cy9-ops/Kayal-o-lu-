@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T04:09:00Z",
+  "updatedAt": "2027-01-02T04:58:53Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -6435,6 +6435,21 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "Özgün Türkçe anlatım; 1950’ler kamu malı maket canlandırma arşivi, özgün kaynak sesi çıkarıldı, ARŞİV etiketi; 720p30 AAC48 stereo; no music.",
       "publishedAt": "2027-01-02T04:09:00Z"
+    },
+    {
+      "id": "4f017231b435f3e6d9fef5f180466c46ce2e6a3562e094bb1e14cafef010c1af",
+      "sha256": "4f017231b435f3e6d9fef5f180466c46ce2e6a3562e094bb1e14cafef010c1af",
+      "title": "Yayın Akışı | Müzikli Bekleme Ekranı",
+      "type": "feature",
+      "date": "2027-01-02",
+      "durationSeconds": 30,
+      "bytes": 1226282,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/79ae6be572fd78684e415c429b9100cf34cafde1/staging/idle-music-20270102/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/79ae6be572fd78684e415c429b9100cf34cafde1/staging/idle-music-20270102/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "Sadece planlı içerik yokken otomatik alternatif olarak seçilebilir; mevcut slotlara eklenmedi. Özgün müzik, 30 saniye.",
+      "publishedAt": "2027-01-02T04:58:53Z"
     }
   ],
   "retiredIds": [
