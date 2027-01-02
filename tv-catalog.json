@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T04:58:53Z",
+  "updatedAt": "2027-01-02T05:12:44Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -6450,6 +6450,36 @@
       "creator": "Kayalıoğluspor TV",
       "notes": "Sadece planlı içerik yokken otomatik alternatif olarak seçilebilir; mevcut slotlara eklenmedi. Özgün müzik, 30 saniye.",
       "publishedAt": "2027-01-02T04:58:53Z"
+    },
+    {
+      "id": "29e6c5d5b8c78c5fc2d5c2e66830163c09777ac66fde9807bad1dfa1bfe4a035",
+      "sha256": "29e6c5d5b8c78c5fc2d5c2e66830163c09777ac66fde9807bad1dfa1bfe4a035",
+      "title": "Spor Dosyası | Boston–Utah maç sonu",
+      "type": "programme",
+      "date": "2027-01-02",
+      "durationSeconds": 215,
+      "bytes": 7245671,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c09860d2e55020124fdc6a43beefa4ce2eacbbeb/staging/basket-20270102/part1/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c09860d2e55020124fdc6a43beefa4ce2eacbbeb/staging/basket-20270102/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "2 Ocak hafta sonu spor dosyası; özgün Derya/Kerem yorumları, etiketli CC0 temsili foto/video; no music.",
+      "publishedAt": "2027-01-02T05:12:44Z"
+    },
+    {
+      "id": "c3db12b4cc491522800cd18a0aa518aa506f5825cabd41294c96c9f32967e0dd",
+      "sha256": "c3db12b4cc491522800cd18a0aa518aa506f5825cabd41294c96c9f32967e0dd",
+      "title": "Spor Dosyası | Basketbolda oyunu okumak",
+      "type": "programme",
+      "date": "2027-01-02",
+      "durationSeconds": 274,
+      "bytes": 9549939,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c09860d2e55020124fdc6a43beefa4ce2eacbbeb/staging/basket-20270102/part2/programme.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c09860d2e55020124fdc6a43beefa4ce2eacbbeb/staging/basket-20270102/rights.json",
+      "license": "Club-owned",
+      "creator": "Kayalıoğluspor TV",
+      "notes": "2 Ocak hafta sonu spor dosyası; özgün Derya/Kerem yorumları, etiketli CC0 temsili foto/video; no music.",
+      "publishedAt": "2027-01-02T05:12:44Z"
     }
   ],
   "retiredIds": [
