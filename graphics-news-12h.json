@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T17:36:14Z",
+  "checkedAt": "2027-01-02T18:05:35Z",
   "headlines": [
     {
       "category": "MANİSA • BASKETBOL",
@@ -9,6 +9,46 @@
       "source": "Beşiktaş JK • 2 Ocak 19.05 kontrolü",
       "url": "https://bjk.com.tr/tr/mac_merkezi/canli/26191",
       "publishedAt": "2027-01-02T16:05:00Z"
+    },
+    {
+      "category": "AKHİSAR • FUTBOL",
+      "title": "Akhisargücü kadın futboluna yeni sporcular bekliyor",
+      "body": "Kulüp başkanı Nihat Uz, takımın çalışmalarını geliştirmek için futbola ilgi duyan kadınları kulübe davet etti.",
+      "source": "Akhisar’da Haber • 2 Ocak 21.05 kontrolü",
+      "url": "https://www.akhisardahaber.com/spor/akhisargucu-kadin-futbol-takimi-calismalari-yeni-yilda-hiz-kazanacak/849",
+      "publishedAt": "2027-01-02T17:04:00Z"
+    },
+    {
+      "category": "AKHİSAR • VOLEYBOL",
+      "title": "Akhisar Belediyespor yarın İstanbul deplasmanında",
+      "body": "Kadın voleybol takımı 3 Ocak Pazar 13.30’da Cebeci Spor Salonu’nda İstanbul Büyükşehir Belediyespor’a konuk olacak.",
+      "source": "Akhisar’da Haber • 2 Ocak 21.05 kontrolü",
+      "url": "https://www.akhisardahaber.com/spor/akhisar-belediyesporun-yeni-yildaki-filede-ilk-sinavi-istanbulda/847",
+      "publishedAt": "2027-01-02T17:18:00Z"
+    },
+    {
+      "category": "TÜRKİYE • GÜNDEM",
+      "title": "Fidan, Erdoğan–Trump telefon görüşmesini duyurdu",
+      "body": "Dışişleri Bakanı Hakan Fidan’ın açıklamasına göre Cumhurbaşkanı Erdoğan, ABD Başkanı Trump ile telefon görüşmesi yaptı.",
+      "source": "Taşköprü Gazetesi • 2 Ocak 21.05 kontrolü",
+      "url": "https://www.taskoprugazetesi.com/erdogan-trump-gorusmesinde-ne-konusuldu/18627",
+      "publishedAt": "2027-01-02T17:26:00Z"
+    },
+    {
+      "category": "FRANSA • FUTBOL",
+      "title": "Brest 2–1 Marsilya | MAÇ SONU",
+      "body": "Brest’in gollerini Ludovic Ajorque (65 ve 77), Marsilya’nın golünü Amine Gouiri (79) attı.",
+      "source": "Sofascore • 2 Ocak 21.05 kontrolü",
+      "url": "https://www.sofascore.com/de/football/match/stade-brestois-olympique-de-marseille/QHspJ",
+      "publishedAt": "2027-01-02T18:05:00Z"
+    },
+    {
+      "category": "TÜRKİYE • BASKETBOL",
+      "title": "Kahramanmaraş İstiklal 99–74 Göztepe | MAÇ SONU",
+      "body": "Türkiye Basketbol Ligi’nin 18. haftasında Kahramanmaraş İstiklal sahasında Göztepe’yi mağlup etti.",
+      "source": "Sofascore • 2 Ocak 21.05 kontrolü",
+      "url": "https://www.sofascore.com/tr/basketball/match/kahramanmaras-istiklal-goztepe-sk/VvHgsjOAh",
+      "publishedAt": "2027-01-02T18:05:00Z"
     },
     {
       "category": "TÜRKİYE • BASKETBOL",
@@ -32,22 +72,6 @@
       "body": "İlbank Sultanlar Ligi’nde setleri 25–13, 25–21 ve 25–23 kazandı.",
       "source": "TVF VolleyStation • 2 Ocak 20.35 kontrolü",
       "url": "https://sultanlar.volleystation.com/tr/matches/2615664/",
-      "publishedAt": "2027-01-02T17:35:00Z"
-    },
-    {
-      "category": "İNGİLTERE • FUTBOL",
-      "title": "Brentford 4–4 Crystal Palace | MAÇ SONU",
-      "body": "Premier League’de sekiz gollü karşılaşma beraberlikle sona erdi.",
-      "source": "The Guardian • 2 Ocak 20.35 kontrolü",
-      "url": "https://www.theguardian.com/football/live/2027/jan/02/arsenal-ipswich-town-liverpool-coventry-city-premier-league-live",
-      "publishedAt": "2027-01-02T17:35:00Z"
-    },
-    {
-      "category": "İSPANYA • FUTBOL",
-      "title": "Levante 0–0 Valencia | MAÇ SONU",
-      "body": "La Liga karşılaşmasında iki takım da gol bulamadı ve sahadan birer puanla ayrıldı.",
-      "source": "Sofascore • 2 Ocak 20.35 kontrolü",
-      "url": "https://www.sofascore.com/football/match/levante-ud-valencia/DgbsZgb",
       "publishedAt": "2027-01-02T17:35:00Z"
     },
     {
@@ -100,14 +124,6 @@
     },
     {
       "category": "DIŞ POLİTİKA",
-      "title": "Fidan R4 ülkeleriyle acil toplantı yaptı",
-      "body": "Dışişleri Bakanı Hakan Fidan, bölgesel gelişmeler üzerine Pakistan, Suudi Arabistan ve Mısır dışişleri bakanlarıyla çevrim içi toplantı düzenledi.",
-      "source": "AA • 2 Ocak 19.05 kontrolü",
-      "url": "https://aa.com.tr/tr/gundem/bakan-fidan-r4-ulkelerinin-disisleri-bakanlari-ile-cevrim-ici-acil-toplanti-duzenledi/4180297",
-      "publishedAt": "2027-01-02T16:05:00Z"
-    },
-    {
-      "category": "DIŞ POLİTİKA",
       "title": "Bağdat Büyükelçiliğinden Türk vatandaşlarına uyarı",
       "body": "Irak’taki Türk vatandaşlarından güvenlik şartları nedeniyle kalabalık alanlardan, askeri bölgelerden ve kritik altyapı tesislerinden uzak durmaları istendi.",
       "source": "AA • 2 Ocak 19.05 kontrolü",
@@ -120,14 +136,6 @@
       "body": "Yılın ilk lig derbisinde Fenerbahçe 13 sayı farkla kazandı. Çeyrek sonları 22–15, 44–39, 68–67, 93–80.",
       "source": "Sofascore • 2 Ocak 18.04 TSİ",
       "url": "https://www.sofascore.com/tr/basketball/match/galatasaray-mct-technic-fenerbahce-beko/ovbsBik",
-      "publishedAt": "2027-01-02T15:04:00Z"
-    },
-    {
-      "category": "İNGİLTERE • FUTBOL",
-      "title": "Brighton 4–2 Manchester United | MAÇ SONU",
-      "body": "Premier Lig’de Brighton üç puanı dört golle aldı. Ferdi Kadıoğlu 49. dakikada Jack Hinshelwood’a asist yaptı.",
-      "source": "Sofascore • 2 Ocak 18.04 TSİ",
-      "url": "https://www.sofascore.com/football/match/manchester-united-brighton-and-hove-albion/FsK",
       "publishedAt": "2027-01-02T15:04:00Z"
     },
     {
@@ -185,14 +193,6 @@
       "source": "AA • 2 Ocak 11.16 TSİ",
       "url": "https://www.aa.com.tr/tr/ekonomi/istanbuldaki-gida-toptancilari-ramazan-ayi-boyunca-fiyatlari-sabitledi/4179365",
       "publishedAt": "2027-01-02T08:16:00Z"
-    },
-    {
-      "category": "EGE",
-      "title": "İzmir’de mevcut belediye otoparklarına zam yok",
-      "body": "2027’de İZELMAN’ın mevcut otoparklarında saatlik, günlük ve abonelik ücretleri değişmiyor; iki yeni işletme alanı ayrı tarifede.",
-      "source": "İzmir Büyükşehir Belediyesi • 2 Ocak",
-      "url": "https://www.izmir.bel.tr/tr/Haberler/izmir-de-otopark-ucretlerine-2027-de-zam-yok/60165/156",
-      "publishedAt": "2027-01-02T08:10:00Z"
     }
   ]
 }
