@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Istanbul",
-  "updatedAt": "2027-01-01T20:55:58Z",
+  "updatedAt": "2027-01-02T00:11:50Z",
   "days": [
     {
       "date": "2026-12-30",
@@ -459,7 +459,10 @@
         "headlines": {
           "programId": "2027-01-02-headlines",
           "items": [
-            "55ea7ac46cb0e39f65e0ec1cdf1cceca4581aa57fcdbfe9515f32fdde76f6977"
+            "55ea7ac46cb0e39f65e0ec1cdf1cceca4581aa57fcdbfe9515f32fdde76f6977",
+            "791c12376cd1dae380aa187929350a454d982609a726c89f647a3570bd184d60",
+            "f807204480f048e5d506f866bf3d054e599c3b6917c051da759804bf32c74df4",
+            "d902a8554853bf8c57744ad7280e387dde293c0d1a0d07fabe838f94f2ae31d9"
           ]
         }
       }

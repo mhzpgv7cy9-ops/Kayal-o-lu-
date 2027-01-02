@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T20:55:58Z",
+  "updatedAt": "2027-01-02T00:11:50Z",
   "items": [
     {
       "id": "2edf9cb09f56869823a682e8c05183aa92dc3a82de5f2328f9043d80df37c715",
@@ -5640,6 +5640,51 @@
       "creator": "Kayalıoğluspor TV • özgün çizgi sitcom",
       "notes": "Kullanıcı isteğiyle 1. orijinal bölüm ve 2–10 yeni bölümler tek dosyada, 66 CC BY 3.0 seyirci kahkahası, 720p30 AAC48 stereo, doğrulanmış 797.554 sn. Tek gösterim; üçüncü taraf efekt lisansı ve atıf kaydı source dosyasında.",
       "publishedAt": "2027-01-01T20:55:58Z"
+    },
+    {
+      "id": "791c12376cd1dae380aa187929350a454d982609a726c89f647a3570bd184d60",
+      "sha256": "791c12376cd1dae380aa187929350a454d982609a726c89f647a3570bd184d60",
+      "title": "Spor Bilimi | Yerçekimi Olmadan Antrenman – 1: Neden antrenman?",
+      "type": "documentary",
+      "date": "2027-01-02",
+      "durationSeconds": 63,
+      "bytes": 6106273,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c079465affddf63019ddb86dc907724c50b7d9b3/staging/spacefitness-20270102/part1.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c079465affddf63019ddb86dc907724c50b7d9b3/staging/spacefitness-20270102/rights.json",
+      "license": "Public Domain",
+      "creator": "NASA Johnson / Kayalıoğluspor TV",
+      "notes": "NASA PD arşivi; özgün Türkçe sentetik anlatım (Clarvia Apache 2.0), orijinal ses ve müzik yok, tarih ve yapay zekâ anlatımı ekranda. 720p30 AAC48 stereo.",
+      "publishedAt": "2027-01-02T00:11:50Z"
+    },
+    {
+      "id": "f807204480f048e5d506f866bf3d054e599c3b6917c051da759804bf32c74df4",
+      "sha256": "f807204480f048e5d506f866bf3d054e599c3b6917c051da759804bf32c74df4",
+      "title": "Spor Bilimi | Yerçekimi Olmadan Antrenman – 2: Yörüngede koşu",
+      "type": "documentary",
+      "date": "2027-01-02",
+      "durationSeconds": 68,
+      "bytes": 6735561,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c079465affddf63019ddb86dc907724c50b7d9b3/staging/spacefitness-20270102/part2.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c079465affddf63019ddb86dc907724c50b7d9b3/staging/spacefitness-20270102/rights.json",
+      "license": "Public Domain",
+      "creator": "NASA Johnson / Kayalıoğluspor TV",
+      "notes": "NASA PD arşivi; özgün Türkçe sentetik anlatım (Clarvia Apache 2.0), orijinal ses ve müzik yok, tarih ve yapay zekâ anlatımı ekranda. 720p30 AAC48 stereo.",
+      "publishedAt": "2027-01-02T00:11:50Z"
+    },
+    {
+      "id": "d902a8554853bf8c57744ad7280e387dde293c0d1a0d07fabe838f94f2ae31d9",
+      "sha256": "d902a8554853bf8c57744ad7280e387dde293c0d1a0d07fabe838f94f2ae31d9",
+      "title": "Spor Bilimi | Yerçekimi Olmadan Antrenman – 3: Kuvvet antrenmanı",
+      "type": "documentary",
+      "date": "2027-01-02",
+      "durationSeconds": 61,
+      "bytes": 5862444,
+      "url": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c079465affddf63019ddb86dc907724c50b7d9b3/staging/spacefitness-20270102/part3.mp4",
+      "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/c079465affddf63019ddb86dc907724c50b7d9b3/staging/spacefitness-20270102/rights.json",
+      "license": "Public Domain",
+      "creator": "NASA Johnson / Kayalıoğluspor TV",
+      "notes": "NASA PD arşivi; özgün Türkçe sentetik anlatım (Clarvia Apache 2.0), orijinal ses ve müzik yok, tarih ve yapay zekâ anlatımı ekranda. 720p30 AAC48 stereo.",
+      "publishedAt": "2027-01-02T00:11:50Z"
     }
   ],
   "retiredIds": [
