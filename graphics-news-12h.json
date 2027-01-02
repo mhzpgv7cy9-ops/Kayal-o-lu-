@@ -1,22 +1,30 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T00:06:20Z",
+  "checkedAt": "2027-01-02T01:07:10Z",
   "headlines": [
     {
-      "source": "İHA • 1 Ocak 15.18 TSİ",
-      "url": "https://www.ihavideo.com.tr/Video/Detay/2051373-kazada-hayatini-kaybeden-iki-genc-futbolcu-son-yolculuklarina-ugurlandi",
-      "publishedAt": "2027-01-01T12:18:58Z",
-      "category": "MANİSA • AKHİSAR",
-      "title": "Karabulutspor’un iki genç futbolcusu son yolculuğuna uğurlandı",
-      "body": "Ramazan Akadar ve Muhammed Akgün, Akhisar’ın Söğütlü Mahallesi’nde cuma namazı sonrasında defnedildi. Spor camiası ve yakınları cenazede bir araya geldi."
+      "category": "MANİSA • BASKETBOL",
+      "title": "Turgutlu Belediyespor bugün Beşiktaş deplasmanında",
+      "body": "Kadınlar Basketbol Süper Ligi’nde bugün saat 17.00’de Beşiktaş BOA ile Turgutlu Belediyespor karşılaşacak.",
+      "source": "AA • 2 Ocak 00.00 TSİ / TBF fikstürü",
+      "url": "https://www.ensondakika.com.tr/gundem-ozeti-2-ocak-2027/774154/",
+      "publishedAt": "2027-01-01T21:00:00Z"
     },
     {
-      "source": "TBF resmî fikstürü • 1 Ocak kontrolü",
-      "url": "https://tbf.org.tr/ligler/kbsl-2026-2027/haber/halkbank-kadinlar-basketbol-super-ligi-nde-14-hafta-karsilasmalari-oynanacak-2026-12-31",
-      "publishedAt": "2027-01-01T14:09:50Z",
-      "category": "MANİSA • BASKETBOL",
-      "title": "Turgutlu Belediyespor 2 Ocak’ta Beşiktaş deplasmanında",
-      "body": "Halkbank Kadınlar Basketbol Süper Ligi 14. hafta: 2 Ocak Cumartesi 17.00, Beşiktaş BOA–Turgutlu Belediyespor."
+      "category": "TÜRKİYE • BASKETBOL",
+      "title": "Basketbolda bugün yılın ilk derbisi",
+      "body": "Fenerbahçe Tarfin–Galatasaray MCT Technic 15.30; Erokspor–Denizli 13.00; Türk Telekom–Bahçeşehir 18.00; TOFAŞ–Bursaspor 20.30.",
+      "source": "AA • 2 Ocak 00.00 TSİ",
+      "url": "https://www.ensondakika.com.tr/gundem-ozeti-2-ocak-2027/774154/",
+      "publishedAt": "2027-01-01T21:00:00Z"
+    },
+    {
+      "category": "DÜNYA",
+      "title": "Rusya–Ukrayna yılbaşı ateşkesi sona erdi",
+      "body": "48 saatlik geçici ateşkesin süresi doldu. Taraflar karşılıklı ihlal iddialarında bulundu; yeni ateşkesin 6–8 Ocak arasında uygulanması bekleniyor.",
+      "source": "Sözcü • 2 Ocak 00.27 TSİ",
+      "url": "https://www.sozcu.com.tr/amp/rusya-ukrayna-arasindaki-ateskes-sona-erdi-p395556",
+      "publishedAt": "2027-01-01T21:27:00Z"
     },
     {
       "category": "MANİSA • VOLEYBOL",
@@ -25,6 +33,14 @@
       "source": "TVF fikstürü • 2 Ocak kontrolü",
       "url": "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53",
       "publishedAt": "2027-01-01T23:07:47Z"
+    },
+    {
+      "category": "NBA • 04.06 TSİ",
+      "title": "Detroit 34–23 Orlando | 1. periyot sonu",
+      "body": "2 Ocak saat 04.06 kontrolünde Detroit ilk periyodu 11 sayı farkla önde tamamladı. Bu ara skordur, maç sonucu değildir.",
+      "source": "NBA skor verisi • 2 Ocak 04.06 TSİ",
+      "url": "https://www.nba.com/games?date=2027-01-01",
+      "publishedAt": "2027-01-02T01:06:56Z"
     },
     {
       "category": "TÜRKİYE • FUTBOL",
@@ -177,22 +193,6 @@
       "category": "DÜNYA • KAYAK",
       "title": "Gregor Deschwanden Garmisch’te kazandı",
       "body": "Dört Tepe Turnuvası erkekler 2. ayağında İsviçreli sporcu 151,5 puanla birinci. Jan Hörl 148,8 ve Marius Lindvik 147,1 puanla podyumda."
-    },
-    {
-      "source": "The Guardian • 1 Ocak 19.54 TSİ",
-      "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
-      "publishedAt": "2027-01-01T16:54:00Z",
-      "category": "İNGİLTERE • FUTBOL",
-      "title": "Middlesbrough 7–1 Preston | MAÇ SONU",
-      "body": "Championship lideri Middlesbrough yılın ilk maçında Preston North End karşısında farklı kazandı. Preston son golünü uzatma dakikalarında buldu."
-    },
-    {
-      "source": "United Cup • 1 Ocak sonuç kontrolü",
-      "url": "https://www.unitedcup.com/en/media/news/poland-switzerland-united-cup-2027-friday",
-      "publishedAt": "2027-01-01T17:04:15Z",
-      "category": "DÜNYA • TENİS",
-      "title": "İsviçre 2–1 Polonya | MAÇ SONU",
-      "body": "Perth’te Jerome Kym erkekler tekler maçı, Belinda Bencic ve Jakub Paul ise belirleyici karışık çiftler maçıyla İsviçre’yi galibiyete taşıdı."
     }
   ]
 }
