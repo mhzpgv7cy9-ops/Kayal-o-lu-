@@ -1,0 +1,11 @@
+{
+ "programme": "Spor Bilimi: Yerçekimi Olmadan Antrenman",
+ "sourceFootage": [
+ {"part":1,"source":"https://commons.wikimedia.org/wiki/File:STEMonstrations-_Exercise.webm","date":"2017-12-07","sha256":"038412c99c33f579109f3c83157cf3faaf540545ab00bd6bab99779f9fb18fab","creator":"NASA Johnson","license":"Public domain (PD-NASA)","start":15},
+ {"part":2,"source":"https://commons.wikimedia.org/wiki/File:Running_in_Space!.webm","date":"2013-09-20","sha256":"185a636d9c8f60c73139c6ee9d1d0345f50a87138ed6b25b00d5dcf0b6480c72","creator":"NASA Johnson","license":"Public domain (PD-NASA)","start":12},
+ {"part":3,"source":"https://commons.wikimedia.org/wiki/File:Astronaut_Mike_Hopkins-_Workout_in_Space_4.webm","date":"2014-04-09","sha256":"2561759d87d8d47c32c1a0215c7e8d0c83aee2ddd9b2899be14ce1aa2566669e","creator":"NASA Johnson","license":"Public domain (PD-NASA)","start":45}
+ ],
+ "editorialSources":["https://www.nasa.gov/missions/station/iss-research/counteracting-bone-and-muscle-loss-in-microgravity/","https://www.nasa.gov/missions/station/iss-research/astronaut-exercise/"],
+ "audio":"Original Turkish narration, synthetic male_2, Clarvia-TTS-Tiny Apache 2.0 https://huggingface.co/wite-tech/clarvia-tts-tiny ; phonemizer Apache 2.0 https://huggingface.co/wite-tech/clarvia-phonemizer ; no source audio or music; no NASA endorsement implied.",
+ "producer":"Kayalıoğluspor TV", "note":"Archive year and AI narration disclosed on screen. Original explanatory text; no looping. NASA insignia only incidentally in genuine archive footage."
+}
