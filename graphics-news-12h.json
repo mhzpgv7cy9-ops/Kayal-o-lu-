@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T23:07:47Z",
+  "checkedAt": "2027-01-02T00:06:20Z",
   "headlines": [
     {
       "source": "İHA • 1 Ocak 15.18 TSİ",
@@ -25,6 +25,30 @@
       "source": "TVF fikstürü • 2 Ocak kontrolü",
       "url": "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53",
       "publishedAt": "2027-01-01T23:07:47Z"
+    },
+    {
+      "category": "TÜRKİYE • FUTBOL",
+      "title": "Süper Kupa yarı finali öncesi ortak basın toplantıları",
+      "body": "Galatasaray–Konyaspor toplantısı 3 Ocak 20.00’de Adana’da, Trabzonspor–Fenerbahçe toplantısı 4 Ocak 19.00’da İzmir’de yapılacak.",
+      "source": "TFF/AA • 1 Ocak 23.01 TSİ",
+      "url": "https://www.tff.org/default.aspx?ftxtID=52300&pageID=267",
+      "publishedAt": "2027-01-01T20:01:00Z"
+    },
+    {
+      "category": "TÜRKİYE • BASKETBOL",
+      "title": "Fenerbahçe, Kazys Maksvytis ile yollarını ayırdı",
+      "body": "Yardımcı antrenör, başantrenörlük görevine geçmek üzere kulübün ve Sarunas Jasikevicius’un onayıyla ayrıldı.",
+      "source": "İstanbul Milat/kulüp • 1 Ocak 23.48 TSİ",
+      "url": "https://istanbulmilat.com.tr/fenerbahce-tarfin-de-ayrilik-resmilesti",
+      "publishedAt": "2027-01-01T20:48:00Z"
+    },
+    {
+      "category": "İNGİLTERE • FİKSTÜR",
+      "title": "Premier League’de bugün 7 karşılaşma var",
+      "body": "Brighton–Manchester United 15.30, Arsenal–Ipswich 18.00, Bournemouth–Aston Villa 20.30 TSİ.",
+      "source": "Premier League • 2 Ocak fikstür kontrolü",
+      "url": "https://www.premierleague.com/en/matches/premier-league/2026-27",
+      "publishedAt": "2027-01-02T00:06:20Z"
     },
     {
       "source": "45 Haber • 1 Ocak 16.13 TSİ",
@@ -139,14 +163,6 @@
       "publishedAt": "2027-01-01T14:54:00Z"
     },
     {
-      "category": "DÜNYA • HAVA",
-      "title": "Eric Fırtınası Fransa’da elektrik kesintilerine yol açtı",
-      "body": "Enedis, fırtınadan dolayı 400 bin hanenin elektriksiz kaldığını bildirdi. En çok etkilenen bölgeler arasında Bretonya var; tren ulaşımında da aksamalar yaşandı.",
-      "source": "AA/Enedis • 1 Ocak 16.40 TSİ",
-      "publishedAt": "2027-01-01T13:40:00Z",
-      "url": "https://f.aa.com.tr/tr/dunya/-fransada-eric-firtinasi-nedeniyle-400-bin-hane-elektriksiz-kaldi/4178084"
-    },
-    {
       "title": "Al Nassr 0–1 Al Hilal | MAÇ SONU",
       "body": "Riyad derbisinde Al Hilal, Mandash’ın golüyle Al Nassr’ı deplasmanda mağlup etti.",
       "category": "SUUDİ ARABİSTAN",
@@ -177,22 +193,6 @@
       "category": "DÜNYA • TENİS",
       "title": "İsviçre 2–1 Polonya | MAÇ SONU",
       "body": "Perth’te Jerome Kym erkekler tekler maçı, Belinda Bencic ve Jakub Paul ise belirleyici karışık çiftler maçıyla İsviçre’yi galibiyete taşıdı."
-    },
-    {
-      "source": "The Guardian maç sonu • 18.42 TSİ",
-      "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
-      "publishedAt": "2027-01-01T15:42:48Z",
-      "category": "DÜNYA • DART SONUÇ",
-      "title": "Dünya Dart Şampiyonası: Smith ve Joyce yarı finalde",
-      "body": "Ross Smith, Gary Anderson’ı 5–2; Ryan Joyce, Alan Soutar’ı 5–1 yendi. Smith ile Joyce yarı finalde karşılaşacak."
-    },
-    {
-      "source": "TFF resmî karar • 1 Ocak uygulama",
-      "url": "https://www.tff.org/default.aspx?ftxtID=50633&pageID=687",
-      "publishedAt": "2027-01-01T12:04:37Z",
-      "category": "TÜRKİYE • FUTBOL",
-      "title": "Ara transfer ve tescil dönemi 1 Ocak’ta başladı",
-      "body": "Profesyonel futbol liglerinde 1 Ocak–5 Şubat 2027 arası ikinci transfer dönemi."
     }
   ]
 }
