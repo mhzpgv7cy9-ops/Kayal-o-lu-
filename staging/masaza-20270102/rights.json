@@ -1,0 +1,15 @@
+{
+  "date": "2027-01-02",
+  "programme": "Spor Belgeseli | Amatör futbolun dünyası",
+  "sources": [
+    {
+      "file": "masaza.mov",
+      "title": "2025 Masaza cup group stages",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Masaza_cup_group_stages.webm",
+      "author": "Samson Ssemakadde",
+      "license": "CC0",
+      "notes": "Source title identifies 2025 group stages; file uploaded 4 Nov 2026; Buluuli and Buddu in Nakasongola. No score asserted. Original soundtrack removed, exact nonrepeating source spans, crop letterbox, original Turkish AI narration.",
+      "sha256": "dcbee19299007200773c743504d90c4fddf177660504d57752181a35a8cd0e4a"
+    }
+  ]
+}
