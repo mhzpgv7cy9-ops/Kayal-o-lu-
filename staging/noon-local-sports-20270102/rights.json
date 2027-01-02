@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-02",
+  "programme": "Öğle Haberleri",
+  "verified": "09:18 TSİ official TVF/TBF fixtures and standings",
+  "sources": [
+    {
+      "section": "Manisa salon sporları: yerel ligler ve Sultanlar Ligi",
+      "urls": [
+        "https://manisa.voleyboliltemsilciligi.com/",
+        "https://tvf.org.tr/?lig=2.Lig+Bayan+B+Grubu",
+        "https://tvf.org.tr/lig/sultanlar-ligi?sekme=puan-durumu",
+        "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53"
+      ]
+    },
+    {
+      "section": "Basketbol: haftanın diğer karşılaşmaları ve Ege ajandası",
+      "urls": [
+        "https://www.tbf.org.tr/ligler/bsl2026-2027/haber/turkiye-sigorta-basketbol-super-ligi-nde-14-hafta-heyecani-yasanacak-2026-12-31",
+        "https://www.tbf.org.tr/ligler/t%C3%BCrkiye-basketbol-ligi/haber/halkbank-kadinlar-basketbol-super-ligi-nde-14-hafta-karsilasmalari-oynanacak-2026-12-31",
+        "https://www.tbf.org.tr/haber/turkiye-sigorta-turkiye-basketbol-ligi-nde-18-hafta-programi-2026-12-31"
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "file": "basket.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Basketball_on_Hardwood_Court.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Commons contributor",
+      "notes": "representative",
+      "sha256": "8b2271434cd82569293a74af6f75ef361256bfadedc323c93d1f1231a41b2109"
+    }
+  ],
+  "studio": "User-owned existing newsroom graphic cropped above prior lower-third from immutable 9c2a835b5d23a434232e87ac9bffd74216b1f0dd/staging/noon-20270101/section03/programme.mp4, original audio discarded. New captions and voice; not replaying previous bulletin.",
+  "voice": "Clarvia female_2 local synthetic disclosed, no external upload, new original Turkish narration.",
+  "music": "none"
+}
