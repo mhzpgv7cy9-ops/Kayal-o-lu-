@@ -1,0 +1,154 @@
+{
+  "date": "2027-01-02",
+  "programme": "Öğle Haberleri",
+  "verified": "09:05 TSİ editorial snapshot; later results need update",
+  "sources": [
+    {
+      "section": "Manisa ve Akhisar: elektrik ve yağış gündemi",
+      "urls": [
+        "https://dokuzeylul.com/manisada-2-ocak-elektrik-kesintisi-9-ilcede-mahalle-mahalle-saatler",
+        "https://www.manisakulishaber.com/manisa-genelinde-kesinti-uyarisi",
+        "https://www.mgm.gov.tr/tahmin/uyari-goster.aspx?sN=27010001y"
+      ]
+    },
+    {
+      "section": "Türkiye: Resmî Gazete ve araştırma etiği",
+      "urls": [
+        "https://resmigazete.gov.tr/f316",
+        "https://www.resmigazete.gov.tr/eskiler/2027/01/20270102-1.htm",
+        "https://www.resmigazete.gov.tr/eskiler/2027/01/20270102-2.pdf"
+      ]
+    },
+    {
+      "section": "Dünya: sivil yaşam ve diplomasi",
+      "urls": [
+        "https://www.aa.com.tr/tr/live-blog/tahranda-kamu-kurumlari-uzaktan-calismaya-okullar-uzaktan-egitime-gecti/7796",
+        "https://f.aa.com.tr/tr/dunya/lubnan-basbakani-selamdan-ulkesinin-yeniden-savasa-suruklenmemesi-icin-birlik-cagrisi/4178645",
+        "https://aa.com.tr/tr/dunya/abdden-katardaki-vatandaslarina-bulunduklari-yerlerde-kalmalari-cagrisi/4178956",
+        "https://qa.usembassy.gov/security-alertu-s-embassy-doha-december-22-2026/"
+      ]
+    },
+    {
+      "section": "Fransa: Eric fırtınası ve elektrik şebekesi",
+      "urls": [
+        "https://www.enedis.fr/presse/tempete-eric-point-de-situation-vendredi-1er-janvier-19h",
+        "https://www.enedis.fr/presse/tempete-eric-point-de-situation-vendredi-1er-janvier-11h",
+        "https://f.aa.com.tr/tr/dunya/fransada-eric-firtinasi-nedeniyle-550-bin-hane-elektriksiz-kaldi/4178084"
+      ]
+    },
+    {
+      "section": "Dünya sporu: United Cup tenis sonuçları",
+      "urls": [
+        "https://www.unitedcup.com/en/media/news/france-great-britain-united-cup-2027-saturday",
+        "https://www.unitedcup.com/en/media/news/italy-denmark-united-cup-2027-saturday"
+      ]
+    },
+    {
+      "section": "İzmir ve Türkiye: karate, basketbol ve hafta sonu ajandası",
+      "urls": [
+        "https://karate.gov.tr/faaliyet_detay.php?id=149",
+        "https://karate.gov.tr/musabaka-kontrol-listeleri.php",
+        "https://karate.gov.tr/uploads/faaliyet_belgeler/fb_1798618034_5592.pdf",
+        "https://aa.com.tr/tr/spor/basketbol-super-liginde-yilin-ilk-derbisi-bugun-oynanacak/4177989",
+        "https://f.aa.com.tr/tr/spor/turkiye-sigorta-basketbol-super-liginde-14-hafta-karsilasmalari-oynanacak/4177653",
+        "https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur",
+        "https://www.tff.org/default.aspx?ftxtID=52300&pageID=267"
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "file": "tehran.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tehran_is_the_capital_city_of_Iran.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Reza Ghanbarzadeh",
+      "notes": "2026-07-01, actual archive",
+      "sha256": "f38d19bf5b4dec3b0769e52be732da8ecb8fa5f6db3f20d7be6b19a6030dd1b9"
+    },
+    {
+      "file": "pylon.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Electricity_pylon_File_005.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Commons contributor",
+      "notes": "representative",
+      "sha256": "a93456423bd17733f7aaae2f49eab516e1feadca52af1416555fee80b4df4e39"
+    },
+    {
+      "file": "pylon2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Electricity-00004.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Commons contributor",
+      "notes": "representative",
+      "sha256": "2cc0473d75f826ca2f1dd587a109e73e56a5f14ff9cbbe10db680122cfcb2509"
+    },
+    {
+      "file": "emma.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Emma_Raducanu.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "author": "Chris Czermak / https://tenniscreative.com/",
+      "notes": "Nottingham 2021 archive, scaled for program",
+      "sha256": "baa97abcd34d8a09dbc4701ee73da2a0932bcc08e817869fb6f68247bad9f2e2"
+    },
+    {
+      "file": "emma2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Emma_Raducanu_Forehand_%2851748121911%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "author": "Chris Czermak / https://tenniscreative.com/",
+      "notes": "Nottingham 2021 archive, scaled for program",
+      "sha256": "8d1c3c4d7a23f9c337279ba3829be761a733dc9473957d2f65988d39b03f033d"
+    },
+    {
+      "file": "rain.webm",
+      "source": "https://commons.wikimedia.org/wiki/File:Rain_in_Rivne.webm",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Commons contributor",
+      "notes": "representative, excerpt, all source audio omitted",
+      "sha256": "90a9258fbd977f8488ba33e01eb925fdd9761be701f73ca6ffc0400ae4051ce5"
+    },
+    {
+      "file": "rain2.webm",
+      "source": "https://commons.wikimedia.org/wiki/File:Rain_in_Rivne_2.webm",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Commons contributor",
+      "notes": "representative, excerpt, all source audio omitted",
+      "sha256": "140ca4f0b07f108a8d86edb72182d6cd3ffb30274192a728bcdfe03b8152afc1"
+    },
+    {
+      "file": "lab.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chemistry-lab.JPG",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Commons contributor",
+      "notes": "representative",
+      "sha256": "033c3c055fe52a5819a548369e87a926aef932f2a7c12435410ae5f81c00e2f5"
+    },
+    {
+      "file": "lab2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Observing_Bacteria_with_a_Microscope.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Commons contributor",
+      "notes": "representative",
+      "sha256": "6c333bf7bb9d107756977269eae8ea6a98e156581d6f0d1db2470833744f3139"
+    },
+    {
+      "file": "basket.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Basketball_on_Hardwood_Court.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Commons contributor",
+      "notes": "representative",
+      "sha256": "8b2271434cd82569293a74af6f75ef361256bfadedc323c93d1f1231a41b2109"
+    }
+  ],
+  "studio": "User-owned existing newsroom graphic cropped above prior lower-third from immutable 9c2a835b5d23a434232e87ac9bffd74216b1f0dd/staging/noon-20270101/section03/programme.mp4, original audio discarded. New captions and voice; not replaying previous bulletin.",
+  "voice": "Clarvia female_2 local synthetic disclosed, no external upload, new original Turkish narration.",
+  "music": "none"
+}
