@@ -1,0 +1,49 @@
+{
+  "date": "2027-01-02",
+  "verifiedAt": "2027-01-02T03:47:00Z",
+  "sources": [
+    "https://www.nba.com/games?date=2027-01-01",
+    "https://www.tbf.org.tr/ligler/bsl2026-2027/haber/turkiye-sigorta-basketbol-super-ligi-nde-14-hafta-heyecani-yasanacak-2026-12-31",
+    "https://tvf.org.tr/lig/sultanlar-ligi?sekme=fikstur",
+    "https://tvf.org.tr/icerik/haftanin-hakemleri-aciklandi-53",
+    "https://www.tff.org/default.aspx?ftxtID=52300&pageID=267",
+    "https://www.tff.org/Default.aspx?macID=376896&pageID=29",
+    "https://aa.com.tr/tr/spor/1920-kosusunun-kayitlari-basladi/4177893",
+    "https://f.aa.com.tr/tr/spor/genc-milli-satranccilar-dunya-siralamasinda-1-ve-2-numaraya-yukseldi/4178176",
+    "https://www.aa.com.tr/tr/spor/antalyada-kis-doneminde-1650-futbol-takiminin-kamp-yapmasi-bekleniyor/4177762",
+    "https://mobile.aa.com.tr/tr/spor/a-milli-kadin-voleybol-takimi-dunyanin-en-iyi-9-takimi/4178231",
+    "https://www.sehzadeler.bel.tr/tr/Haberler/Detay/3896",
+    "https://devtiyatro.gov.tr/oyunlar/yunus-benem-kumdan-sehir",
+    "https://www.devtiyatro.gov.tr/oyunlar/biz-size-hayraniz",
+    "https://devtiyatro.gov.tr/oyunlar/bence-katil-oldurdu",
+    "https://mobile.aa.com.tr/tr/ekonomi/demir-yollarinda-2026da-yaklasik-294-milyon-yolcu-seyahat-etti/4177782",
+    "https://aa.com.tr/tr/latest"
+  ],
+  "media": "Original fictional hosts Selin Kaya / Ozan Ege; original factual cards and generic CC0 imagery labeled TEMSİLİ GÖRSEL throughout photo visibility; all spoken audio local Clarvia Apache-2.0; no music.",
+  "photos": [
+    {
+      "file": "0.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Volleyball_match.jpg",
+      "license": "CC0",
+      "caption": "TEMSİLİ GÖRSEL • Uganda 2026"
+    },
+    {
+      "file": "1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chess_board_game.jpg",
+      "license": "CC0",
+      "caption": "TEMSİLİ GÖRSEL • Satranç tahtası"
+    },
+    {
+      "file": "2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:KendallSquareOrchestra_SymphonyForScience-Concert_DSC7221.webp",
+      "license": "CC0",
+      "caption": "TEMSİLİ GÖRSEL • Boston 2019"
+    }
+  ],
+  "teaser": {
+    "source": "https://raw.githubusercontent.com/mhzpgv7cy9-ops/Kayal-o-lu-/6af55a1936dddc9273edaa8e5731b568e22f348f/staging/ozmacirlar-kahvesi-marathon-20270102/programme.mp4",
+    "sourceSha256": "55ea7ac46cb0e39f65e0ec1cdf1cceca4581aa57fcdbfe9515f32fdde76f6977",
+    "license": "Club-owned",
+    "use": "Two stills from own series, original voiceover; original soundtrack not used."
+  }
+}

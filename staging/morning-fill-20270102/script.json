@@ -1,0 +1,581 @@
+[
+  {
+    "name": "NBA: Philadelphia maç sonu",
+    "desc": "Gece sonuçlarına yeni eklenen tamamlanmış maç",
+    "rows": [
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Philadelphia 113–101 Milwaukee",
+        "display": "MAÇ SONU • 2 Ocak",
+        "narration": "En bi ey gecesinde tamamlanan bir başka karşılaşma Milwaukee’de oynandı. Philadelphia Seventi Siksırs, deplasmanda Milwaukee Baks karşısında yüz on üçe yüz bir galip geldi. İlk çeyreği on sayı farkla önde bitirdi. Rakibi ikinci çeyrekte farkı kapatmaya yaklaşsa da Philadelphia üstünlüğünü son bölüme taşıdı.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "İlk yarı 53–51",
+        "display": "Philadelphia önde",
+        "narration": "Selin, bu karşılaşmanın çeyrek skorları ilginç bir tablo sunuyor. Philadelphia ilk on iki dakikada yirmi dokuz, Milwaukee on dokuz sayı üretti. İkinci çeyrekteyse Milwaukee otuz iki, Philadelphia yirmi dört sayı buldu. Bu kez devreye sadece iki sayılık farkla gidildi. İlk çeyrekteki üstünlük, bütün maçın aynı şekilde devam edeceği anlamına gelmiyor.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Son çeyrek 30–21",
+        "display": "Philadelphia farkı açtı",
+        "narration": "İkinci yarıda Philadelphia üçüncü periyotta otuz, rakibi yirmi dokuz sayı kaydetti. Son çeyrekte Philadelphia otuz sayıya ulaşırken Milwaukee yirmi bir sayıda kaldı. Maçın gidişatına baktığımızda son bölümdeki dokuz sayılık farkın belirleyici olduğunu söyleyebiliriz. Bu, tamamlanan bir maçın çeyrek sonuçlarının bize sunduğu somut bir bilgi.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "İsabet oranı",
+        "display": "Philadelphia %52,6 • Milwaukee %42,4",
+        "narration": "Bir de şut verilerine bakalım. Philadelphia’nın saha içi isabeti yüzde elli iki virgül altı, Milwaukee’nin yüzde kırk iki virgül dört. Aradaki fark on puanın üzerinde. Bir basketbol maçında sadece çok şut atmak değil, şutların ne kadar isabetli olduğu da sonuca etki eder. Tabii şutun atıldığı konum ve savunmanın baskısı da bu oranı etkileyebilir.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Asist verisi",
+        "display": "Philadelphia 25 • Milwaukee 17",
+        "narration": "Philadelphia yirmi beş asist, Milwaukee on yedi asist kaydetti. Bir takımın arkadaşları için uygun şut fırsatları oluşturabilmesi, hücum organizasyonunun değerli bir özelliği. Asist sayısı, pas sonrası doğrudan sayıyla sonuçlanan pozisyonlara dair bilgi verir. Ancak atılan bütün iyi pasların istatistiğe asist olarak geçmediğini de unutmamak gerekir.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Ribaund karşılaştırması",
+        "display": "Milwaukee 48 • Philadelphia 47",
+        "narration": "Aslında toplam ribaund sayıları birbirine oldukça yakın. Milwaukee kırk sekiz, Philadelphia kırk yedi ribaund aldı. Top kazanımlarındaki bu denge, tek bir istatistiğin neden her zaman maçın sonucunu açıklamadığını gösteriyor. İsabet oranları, boyalı alan sayıları ve hücumların nasıl tamamlandığına da birlikte bakmak gerekiyor.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Boyalı alan sayıları",
+        "display": "Philadelphia 50 • Milwaukee 38",
+        "narration": "Philadelphia boyalı alandan elli sayı üretirken Milwaukee otuz sekizde kaldı. Bu istatistik potaya yakın bölgedeki sayıların toplamını gösterir. Dışarıdan yapılan şutlarla ve serbest atışlarla birlikte değerlendirildiğinde, takımların hücumda nerelerden skor bulduğu hakkında fikir edinmemiz mümkün.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Top güvenliği",
+        "display": "Philadelphia 10 • Milwaukee 12 top kaybı",
+        "narration": "İki takım arasında top kaybı bakımından çok büyük bir fark yok. Philadelphia on, Milwaukee on iki top kaybı yaptı. Ancak her top kaybının etkisi farklı olabilir. Bazıları rakibe hızlı hücum fırsatı verirken, bazılarında savunmanın tekrar yerleşmesi mümkündür. İstatistikler bize başlangıçta bir resim verir; oyunun tamamını izlemek bu resmi ayrıntılandırır.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Gece skorlarının değerlendirmesi",
+        "display": "2 Ocak • NBA tamamlanan maçlar",
+        "narration": "Özetlersek, Philadelphia bu karşılaşmayı on iki sayı farkla kazandı. Detroit ve Toronto’nun tamamlanan gece maçlarını da daha önce aktardık. Kalan maçların sonuçları kesinleştiğinde spor ekranımızda güncellenecek. Bu değerlendirme, elimizdeki tamamlanmış maç verilerine dayanan bir analizdi. Şimdi Türkiye’de bugünün basketbol programına geçiyoruz.",
+        "photo": null
+      }
+    ]
+  },
+  {
+    "name": "Hafta sonu basketbol ajandası",
+    "desc": "Türkiye Sigorta Basketbol Süper Ligi 14. hafta",
+    "rows": [
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Cumartesi basketbol programı",
+        "display": "14. hafta • 2 Ocak 2027",
+        "narration": "Türkiye Sigorta Basketbol Süper Ligi’nde on dördüncü haftanın cumartesi programı yoğun. Günün ilk karşılaşması saat on üçte Esenler Erokspor ile Yukatel Denizli Basket arasında oynanacak. Programın ardından yılın ilk derbi karşılaşmalarından Fenerbahçe Tarfin ile Galatasaray karşı karşıya gelecek. Basketbolseverler için gün içinde dört mücadele var.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Fenerbahçe–Galatasaray",
+        "display": "15.30 • Ülker Spor ve Etkinlik Salonu",
+        "narration": "Derbi saat on beş otuzda İstanbul’da, Ülker Spor ve Etkinlik Salonu’nda başlayacak. İki kulübün karşılaşması her branşta büyük ilgi görüyor. Basketbol derbilerinde izleyici için önemli başlıklardan biri de takımların tempoyu nasıl yöneteceği. Bir takım hızlı hücuma çıkmak isterken diğeri savunmasını yerleştirmeye çalışabilir.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Derbide hücum ritmi",
+        "display": "Set hücumu ve hızlı geçişler",
+        "narration": "Bir basketbol derbisini izlerken hücumların ne kadar hızlı sonuçlandığına dikkat edebiliriz. Bazen takım savunma ribaundunu aldıktan hemen sonra koşar. Bazen rakibin savunması yerleşirse, paslaşarak ve perdelemelerle uygun bir şut fırsatı arar. Bu iki oyun biçimi aynı maç içinde defalarca değişebilir.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Takım savunması",
+        "display": "Yardım savunması • ribaund",
+        "narration": "Savunma yalnız topu taşıyan oyuncuyu karşılamaktan ibaret değil. Topun uzağındaki oyuncular da kendi adamlarının hareketini izlerken arkadaşlarına yardım edebilir. Bir savunma pozisyonu şut kaçırıldığında henüz tam anlamıyla bitmiş sayılmaz; ribaundun alınması da gerekir. Bu ayrıntıları derbi sırasında gözlemlemek oyunu daha anlaşılır hale getirir.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Türk Telekom–Bahçeşehir",
+        "display": "18.00 • Ankara",
+        "narration": "Günün akşam bölümünde Türk Telekom ile Bahçeşehir Koleji saat on sekizde Ankara’da karşılaşacak. Bu maçta da oyun temposunun ve top kayıplarının skor üzerinde nasıl etkili olacağını izlemek güzel olur. Her takım kendi oyun anlayışını sahaya yansıtmak ister. Maç içinde değişen savunma düzenleri, hücum tercihlerini de etkileyebilir.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "TOFAŞ–Bursaspor",
+        "display": "20.30 • Bursa",
+        "narration": "Cumartesi programı saat yirmi otuzdaki Tofaş ile Bursaspor karşılaşmasıyla devam edecek. Bursa basketbolunun iki temsilcisinin aynı sahada karşılaşması, şehrin spor kültürü açısından ayrı bir anlam taşıyor. Yerel rekabet, seyircilerin ilgisini artırabilir. Ama rakip takıma saygı ve tribündeki sportmenlik, bu karşılaşmaların en değerli yanlarından biridir.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Haftanın diğer maçları",
+        "display": "3 Ocak Pazar programı devam ediyor",
+        "narration": "On dördüncü haftanın kalan karşılaşmaları pazar günü devam edecek. Müsabakaların güncel saatleri federasyonun resmi fikstüründe yer alıyor. Maça gitmeyi düşünen spor izleyicilerinin güncel salon ve saat bilgilerini kontrol etmesi yararlı olur. Sonuçlar tamamlandıkça puan tablosunu daha anlamlı biçimde değerlendirebileceğiz.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Basketbolu izlerken",
+        "display": "Skor dışında oyunu da takip edin",
+        "narration": "Bir hafta sonu maçını izlerken kendimize küçük bir soru sorabiliriz. Bir hücumun sayı ile bitmesinden önce hangi hareketler gerçekleşti? Bir oyuncu topu almadan önce hangi noktaya koştu? Savunma hangi anda yön değiştirdi? Bu şekilde baktığımızda basketbolun yalnız rakamlardan değil, takım arkadaşlarının birlikte aldığı kararlardan oluştuğunu görüyoruz.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Spor ekranlarımız",
+        "display": "Sonuçlar kesinleşince güncellenecek",
+        "narration": "Bugün basketbolun hem yerel hem ulusal gündeminde farklı karşılaşmalar var. Yılın başındaki bu hafta sonu, liglerin yeniden hareketlendiği günlerden biri. Maçların sonuçlarını tamamlandıkları zaman spor verilerimizde paylaşacağız. Şimdi Manisa’yı ilgilendiren voleybol karşılaşmasına daha ayrıntılı bakalım.",
+        "photo": null
+      }
+    ]
+  },
+  {
+    "name": "Manisa voleybol gündemi",
+    "desc": "Sultanlar Ligi 15. hafta",
+    "rows": [
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Kuzeyboru–Manisa BBSK",
+        "display": "13.00 • Aksaray Spor Salonu",
+        "narration": "Vodafone Sultanlar Ligi’nin on beşinci haftasında Manisa Büyükşehir Belediyespor bugün Kuzeyboru deplasmanında. Karşılaşma saat on üçte Aksaray Spor Salonu’nda oynanacak. Manisa’nın voleybol temsilcisi açısından yeni yılın ilk hafta sonu mücadelelerinden biri. İki takımın bu sezonun ilk yarısında oynadığı karşılaşmayı da hatırlayalım.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "İlk maç 3–1",
+        "display": "11 Ekim 2026 • Manisa",
+        "narration": "Manisa’da on bir Ekim tarihinde oynanan ilk karşılaşmada Manisa Büyükşehir Belediyespor, Kuzeyboru’yu üç bir mağlup etmişti. Setler yirmi beşe on sekiz, yirmi altıya yirmi sekiz, yirmi beşe yirmi bir ve yirmi beşe yirmi bir sonuçlanmıştı. Bu sonuç geçmiş haftadaki karşılaşmaya ait; bugünkü maç yeni bir mücadele.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Voleybolda servis",
+        "display": "Servis ve karşılama",
+        "narration": "Voleybol maçını izlerken en önemli başlangıçlardan biri servistir. Servis bir yandan oyunu başlatır, bir yandan da rakibin hücumu ne kadar rahat kurabileceğini etkileyebilir. Servisi karşılayan takım topu pasörüne uygun şekilde ulaştırabilirse, hücum için daha fazla seçenek oluşturur.",
+        "photo": 0
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Pasörün tercihleri",
+        "display": "Hızlı hücum • kenar hücumu",
+        "narration": "Voleybolda pasör, takım hücumunun yönünü belirleyen oyunculardan biridir. Bir pozisyonda orta oyuncuyu kullanabilir, başka bir pozisyonda kenardaki hücumcuyu tercih edebilir. Topun ne kadar rahat karşılandığı, rakip blokçuların konumu ve takım arkadaşlarının hazır oluşu bu tercihleri etkileyen unsurlardır.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Setin son bölümü",
+        "display": "Her sayı yeni bir başlangıç",
+        "narration": "Bir sette fark küçükken son bölümdeki servisler ve savunma pozisyonları büyük önem kazanabilir. Bir takım önceki sayıyı kaybetmiş olsa bile yeni sayıya hazırlanmak durumundadır. Sporcuların birbirlerine verdiği destek ve iletişim, özellikle maçın bu anlarında gözümüzün önünde gerçekleşen önemli bir ayrıntıdır.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Fenerbahçe–Beşiktaş",
+        "display": "19.00 • İstanbul",
+        "narration": "Sultanlar Ligi’nde bugün bir başka derbi de Fenerbahçe Medicana ile Beşiktaş arasında oynanacak. Karşılaşmanın başlangıç saati on dokuz. İstanbul’daki Burhan Felek Vestel Voleybol Salonu, voleybolseverleri ağırlayacak. Günün programında farklı şehirlerde başka lig karşılaşmaları da yer alıyor.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Milli takımın yılı",
+        "display": "AIPS yılın takımları oylaması: 9. sıra",
+        "narration": "Türkiye A Milli Kadın Voleybol Takımı, Uluslararası Spor Basını Birliği’nin iki bin yirmi altı yılı takım oylamasında dokuzuncu sırada yer aldı. Bu bir spor gazetecileri oylaması. Milli takımımızın farklı branşlardaki uluslararası takımlar arasında gösterdiği başarı, voleybola olan ilgimizin devam etmesi açısından sevindirici.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Manisa için spor kültürü",
+        "display": "Salon sporlarına destek",
+        "narration": "Manisa’da futbolun yanı sıra salon sporlarının da izleyiciyle buluşması çok değerli. Voleybol ve basketbol maçlarının farklı yaş gruplarından insanları tribünlere çekebilmesi, şehirde spor kültürünün gelişmesine katkı sağlar. Bir branşa ilgi duyduğumuzda diğer branşları da tanımak, sporu daha geniş bir bakışla değerlendirmemize yardımcı olur.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "2 Ocak spor ajandası",
+        "display": "13.00 Manisa deplasmanı • 19.00 derbi",
+        "narration": "Bugün voleybolda saat on üçte Manisa’nın Aksaray’daki karşılaşması, saat on dokuzda İstanbul derbisi var. Maçların sonuçlarını günün ilerleyen saatlerinde kesinleşen skorlarla birlikte ekranlarımıza yansıtacağız. Şimdilik takımların hazırlıklarını ve oynanacak karşılaşmaların takvimini biliyoruz. Şimdi futbolun yeni yılın ilk kupa maçlarına geçelim.",
+        "photo": null
+      }
+    ]
+  },
+  {
+    "name": "Futbol: Süper Kupa haftası",
+    "desc": "4–9 Ocak 2027 kupa takvimi",
+    "rows": [
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Süper Kupa yarı finalleri",
+        "display": "4 ve 5 Ocak 2027",
+        "narration": "Türkiye’de profesyonel futbolun yeni yıl gündeminde Süper Kupa yarı finalleri var. Dört Ocak Pazartesi Galatasaray ile Tümosan Konyaspor, beş Ocak Salı Trabzonspor ile Fenerbahçe karşılaşacak. İki müsabaka da saat yirmi otuzda başlayacak. Karşılaşmalar, yılın ilk haftasında futbolseverlerin gündeminde önemli bir yer tutuyor.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Galatasaray–Konyaspor",
+        "display": "4 Ocak • 20.30 • Yeni Adana Stadyumu",
+        "narration": "Galatasaray ile Konyaspor arasındaki ilk yarı final, Adana’da Yeni Adana Stadyumu’nda oynanacak. Karşılaşmadan önce her iki takımın teknik direktörleri ve kaptanları için ortak basın toplantısı düzenlenecek. Toplantının zamanı üç Ocak Pazar saat yirmi. Bu toplantıda takımların maç öncesindeki değerlendirmeleri futbol kamuoyuna yansıyacak.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Trabzonspor–Fenerbahçe",
+        "display": "5 Ocak • 20.30",
+        "narration": "Trabzonspor ile Fenerbahçe arasındaki ikinci yarı final öncesinde de ortak basın toplantısı gerçekleştirilecek. Dört Ocak Pazartesi saat on dokuzda İzmir’de düzenlenecek basın toplantısında teknik direktörler ile kaptanların açıklamaları takip edilecek. Bir kupa karşılaşmasına hazırlanırken takımların nasıl bir yaklaşım benimseyeceğini maç öncesindeki değerlendirmelerden ve sahadaki oyundan görebiliriz.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Eleme maçlarının farklılığı",
+        "display": "90 dakika ve karar anları",
+        "narration": "Lig maçları ile eleme maçlarının psikolojisi farklı olabilir. Ligde bir puan kazanmak bazı durumlarda önemli olurken, eleme usulü oynanan bir müsabakanın sonunda bir takımın bir üst tura çıkması gerekir. Takımlar maçın farklı bölümlerinde daha temkinli veya daha cesur tercihler yapabilir.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Duran toplar",
+        "display": "Korner • serbest vuruş",
+        "narration": "Eleme maçlarında duran toplar da önemli bir başlık olabilir. Bir korner veya serbest vuruş, açık oyunda oluşmayan bir fırsatı yaratabilir. Takımlar bu pozisyonlarda birlikte hareket ederek savunmanın dengesini bozacak koşular yapmayı hedefler. Rakip takım ise alanlarını ve markajını korumaya çalışır.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Oyuncu değişiklikleri",
+        "display": "Maç içinde yeni kararlar",
+        "narration": "Teknik direktör değişiklik yaparken yalnızca bir oyuncunun yorulup yorulmadığını düşünmez. Takımın oyun yapısını, rakibin tercihlerini ve skorun durumunu da hesaba katar. Bazen bir orta saha oyuncusu girişi, takımın pas alışkanlığını değiştirir. Bazen kanat oyuncusu oyunu daha geniş alana taşıyabilir.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Transfer dönemi",
+        "display": "1 Ocak–5 Şubat",
+        "narration": "Profesyonel futbolun bir diğer gündemi ikinci transfer ve tescil dönemi. Türkiye’de ara dönem bir Ocak itibarıyla başladı ve beş Şubat tarihine kadar devam edecek. Taraftarlar takımlarının kadrolarına yapılacak ilaveleri takip ederken, kesinleşen transferleri kulüplerin resmi açıklamalarından öğrenmek daha güvenilir bir yaklaşım.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Kupa haftasında taraftarlık",
+        "display": "Takımı destekle • rakibe saygı",
+        "narration": "Bir kupa maçının heyecanı tribünlere ve mahallelerdeki sohbetlere yansıyabilir. Rakip takımı küçümsemeden, hakemlerin kararlarına saygılı biçimde, kendi takımımızı desteklemek spor kültürünün önemli bir parçasıdır. Rekabetin sahada kalması, farklı renkleri taşıyan insanların aynı spor sevgisini paylaşabilmesine yardımcı olur.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Süper Kupa finali",
+        "display": "9 Ocak 2027",
+        "narration": "Yarı final maçlarının ardından kupanın finali dokuz Ocak’ta oynanacak. Finalde karşılaşacak takımlar, dört ve beş Ocak tarihlerindeki müsabakalar tamamlandığında belli olacak. Takımların resmi açıklamaları ve maçların kesinleşen sonuçlarıyla kupa haftasını spor ekranımızda izlemeyi sürdüreceğiz.",
+        "photo": null
+      }
+    ]
+  },
+  {
+    "name": "Spor dünyasının farklı branşları",
+    "desc": "Satranç, atletizm ve spor turizmi",
+    "rows": [
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Türk satrancının gençleri",
+        "display": "Dünya gençler sıralaması: 1 ve 2",
+        "narration": "Yeni yılın spor gündeminde satrançtan da sevindirici bir haber var. Uluslararası Satranç Federasyonunun Ocak ayı gençler sıralamasında Büyükusta Yağız Kaan Erdoğmuş birinci, Büyükusta Ediz Gürel ikinci sırada yer aldı. Aynı kategoride ilk yüz içinde sekiz Türk sporcu bulunuyor. Genç sporcularımızın uluslararası alandaki gelişimini takip etmek gurur verici.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Satrançta puan sistemi",
+        "display": "ELO ve turnuva performansı",
+        "narration": "Satrançta sporcuların değerlendirilmesinde elo puanı kullanılır. Bu puan, karşılaşılan rakiplerin gücü ve turnuvalarda elde edilen sonuçlarla zaman içinde değişir. Bir turnuvadaki başarı önemli olmakla birlikte, uzun süreli performans farklı yarışmalar boyunca takip edilir. Bu nedenle sıralamalar belirli dönemlerde yeniden yayımlanır.",
+        "photo": 1
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Satrancın günlük hayata katkısı",
+        "display": "Dikkat ve planlama",
+        "narration": "Satrançta bir hamle yapmadan önce tahtadaki durumu değerlendirmek, farklı seçenekleri düşünmek ve rakibin olası cevabını hesaba katmak gerekir. Bu spor, çocuklar ve yetişkinler için farklı seviyelerde öğrenilebilir. Mahallelerde ve okullarda satranç etkinliklerinin yaygınlaşması, sporun yalnız fiziksel branşlardan ibaret olmadığını da gösteriyor.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "1920 Koşusu",
+        "display": "4 Nisan 2027 • Ankara",
+        "narration": "Atletizmde Ankara’dan bir gelişme var. Anadolu Ajansının kuruluş yıl dönümü etkinlikleri kapsamında düzenlenen bin dokuz yüz yirmi koşusunun kayıtları başladı. Dört Nisan Pazar günü gerçekleştirilecek yarış, on kilometrelik yol koşusu olarak planlandı. Etkinliğin erken kayıt döneminin on beş Ocak tarihine kadar devam edeceği açıklandı.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Yol koşularının kültürü",
+        "display": "10 kilometrelik yarış",
+        "narration": "Bir yol koşusu, profesyonel sporcuların yanı sıra organizasyon koşullarını karşılayan amatör koşucuların da ilgi gösterebildiği etkinliklerden biri. Ancak herkesin spor geçmişi ve fiziksel durumu farklıdır. Yarışa hazırlanmak isteyenlerin kendine uygun bir çalışma düzeni kurması, kendi sınırlarını zorlamadan ilerlemesi önemlidir.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Antalya’da kış kampı",
+        "display": "1650 takım beklentisi",
+        "narration": "Futbol turizminde Türkiye Spor Turizmi Birliği Başkanı Nida Kiraz, Antalya’da kış döneminde bin altı yüz elli futbol takımının kamp yapmasını beklediklerini açıkladı. Bu bir beklenti, gerçekleşmiş takım sayısı değil. Antalya’nın iklimi, spor tesisleri ve konaklama imkanları, farklı ülkelerden ekiplerin hazırlık dönemleri için bölgeyi tercih etmesinde rol oynuyor.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Bir futbol kampının düzeni",
+        "display": "Antrenman • dinlenme • hazırlık",
+        "narration": "Kamp döneminin amacı, bir takımın günlük lig takviminden farklı bir çalışma ortamında hazırlanabilmesi. Bu süreçte teknik ekipler antrenmanların içeriğini, dinlenme sürelerini ve varsa hazırlık maçlarının programını birlikte planlar. Kampın yalnız fiziksel hazırlık değil, takım içindeki iletişim için de katkı sağlayabilecek yönleri vardır.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Spor turizmi ve yerel ekonomi",
+        "display": "Tesisler • konaklama • ulaşım",
+        "narration": "Bir spor organizasyonu düzenlendiğinde yalnızca müsabaka sahası kullanılmaz. Konaklama, ulaşım, yiyecek hizmetleri ve yerel tesisler gibi farklı alanlarda da hareket oluşabilir. Küçük şehirlerin spor organizasyonlarına ev sahipliği yapması, bölgenin tanınmasına katkı sağlayabilir. Bu gibi yatırımların gerçek sonuçları ise zaman içinde elde edilen verilerle değerlendirilir.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Farklı branşları tanıyalım",
+        "display": "Satranç • atletizm • futbol",
+        "narration": "Sporun farklı dallarına geniş bir pencereden bakınca, her branşın kendine özgü bir hazırlık biçimi ve izleyici kültürü olduğunu görüyoruz. Bu sabah genç satranççılarımızdan atletizm organizasyonuna, futbol kampı ekonomisinden uluslararası spor gündemine birçok konuyu ele aldık. Şimdi yeni yılın ilk hafta sonundaki kültür sanat ajandamıza geçiyoruz.",
+        "photo": null
+      }
+    ]
+  },
+  {
+    "name": "Kültür sanat ve şehir gündemi",
+    "desc": "Manisa / 3 Ocak 2027 ve haftanın kültür ajandası",
+    "rows": [
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Şehzadeler’de ücretsiz konser",
+        "display": "3 Ocak Pazar • 20.00",
+        "narration": "Manisa’da yeni yılın kültür sanat ajandasında Şehzadeler Belediyesi’nin Türk sanat müziği konseri yer alıyor. Ücretsiz etkinlik yarın, üç Ocak Pazar günü saat yirmide Ferdi Zeyrek Millet Çarşısı’nda gerçekleştirilecek. Belediye tarafından oluşturulan koronun yaklaşık kırk kişiden oluştuğu açıklandı.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Konser için ulaşım",
+        "display": "19.15 • Üç hareket noktası",
+        "narration": "Belediyenin duyurusuna göre konser için saat on dokuz on beşte Hükümet Konağı, Kafe Sera ve Murat Germen İlkokulu önünden araç kaldırılacak. Etkinliğin ardından dönüş ulaşımının da sağlanacağı belirtildi. Konseri izlemeyi planlayan Manisalıların hareket saatlerini ve belediyenin güncel duyurularını kontrol etmesi iyi olur.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Koro ve sahne kültürü",
+        "display": "Türk sanat müziği repertuvarı",
+        "narration": "Şefliğini Kültür ve Turizm Bakanlığı sanatçısı Aydın Özen’in yaptığı koronun otuz eser seslendirmesi planlanıyor. Koro çalışmaları, farklı seslerin aynı anda uyumlu biçimde bir araya gelmesini gerektiren bir sanat alanı. Solistlerin ve koro üyelerinin dinleme, zamanlama ve topluluk içinde uyum sağlama becerileri önemli.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Canlı sanat deneyimi",
+        "display": "Sahne ve seyirci",
+        "narration": "Bir konseri evde bir kayıt üzerinden dinlemek ile canlı olarak izlemek arasında farklı deneyimler var. Salondaki atmosfer, sanatçıların yorumları ve seyircilerin birbirlerine olan saygısı, konser deneyimini şekillendiriyor. Şehirlerde ücretsiz sanat etkinliklerinin olması, farklı yaş gruplarından insanların kültürel faaliyetlere katılabilmesine imkan sağlayabilir.",
+        "photo": 2
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Devlet Tiyatroları",
+        "display": "Ocak ayı repertuvarı",
+        "narration": "Devlet Tiyatroları’nın yeni ay repertuvarında Yunus Benem Kumdan Şehir, Biz Size Hayranız ve Bence Katil Öldürdü gibi oyunların Ocak ayındaki programları yer alıyor. Bir tiyatro etkinliğine gitmek isteyen izleyicilerin oyunun oynandığı şehri, sahneyi ve seansı resmi programdan doğrulaması gerekir. Her oyunun gösterim yeri ve tarihi farklı olabilir.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Bir tiyatro eserinin hazırlanması",
+        "display": "Metin • prova • ışık • sahne",
+        "narration": "Tiyatroda bir metin, sahne üzerinde oyuncuların yorumuyla yeniden hayat bulur. Prova sürecinde oyuncular replikleri, sahne hareketlerini ve birbirleriyle kurdukları ilişkiyi geliştirir. Dekor, kostüm ve ışık da anlatılan hikâyenin bir parçasıdır. İzleyicinin gördüğü sahnenin arkasında birçok farklı meslek grubunun emeği var.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Sinema ve maket sanatı",
+        "display": "Tarihî canlandırmalar",
+        "narration": "Biraz önce kültür dosyamızda maket tren filmini izledik. Film yapımında her zaman büyük stüdyolar ve gerçek mekânlar bulunmayabilir. Minyatür setler, kuklalar ve kare kare canlandırma yöntemleri, yaratıcı anlatım için farklı imkanlar sunar. Küçük ölçekte yapılan bir sahne de büyük bir hikâye anlatabilir.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Kültüre zaman ayırmak",
+        "display": "Hafta sonu planı",
+        "narration": "Yeni yılın ilk hafta sonunu değerlendirirken yalnızca spor maçlarına değil, şehrimizdeki kültür sanat etkinliklerine de zaman ayırabiliriz. Kütüphaneler, müzeler, konserler ve tiyatrolar farklı ilgi alanlarından insanların bir araya gelmesini sağlar. Etkinliğe gitmeden önce ziyaret saatlerini, erişim koşullarını ve varsa kayıt bilgilerini kontrol etmek yararlıdır.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Sabah kuşağının devamı",
+        "display": "Günaydın Özmacırlar",
+        "narration": "Günaydın Özmacırlar’ın bu sabahki ek haber ve değerlendirme dosyalarında sporun farklı alanlarını, Manisa’nın hafta sonu ajandasını ve geçmişin ilginç görüntülerini birlikte ele aldık. Programın sonunda Manisa’nın ilçelerine ait hava durumu tahminlerini de paylaşacağız. Saat onda ise hafta sonu özel gösterimiyle Özmacırlar Kahvesi’nin bölümleri ekrana gelecek.",
+        "photo": null
+      }
+    ]
+  },
+  {
+    "name": "Son açıklamalar ve ulaşım",
+    "desc": "2 Ocak sabah güncel dünya ve ulaşım dosyası",
+    "rows": [
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Bölgesel gerilim",
+        "display": "2 Ocak • Yeni açıklamalar",
+        "narration": "Dünya haberlerindeki yeni gelişmelere kısa bir dönüş yapalım. Lübnan Başbakanı Nevvaf Selam, Amerika Birleşik Devletleri ve İsrail’in İran’a yönelik saldırılarından sonra bölgedeki gerilimin artması üzerine ülkesinin yeniden savaşa sürüklenmemesi gerektiğini vurguladı. Sağduyu ve birlik çağrısı yaptı.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "ABD’de siyasi tepki",
+        "display": "Senatör Schumer açıklama yaptı",
+        "narration": "Amerika Birleşik Devletleri’nde Demokrat Senatör Çak Şumır da İran’a yönelik saldırılara tepki gösterdi. Yeni Senato çoğunluğunun bu süreçte anayasal yetkilerini kullanacağını bildirdi. Yeni Kongre döneminin üç Ocak’ta başlayacak olması, Washington’daki siyasi gelişmelerin de izlenmesine neden oluyor.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Türkiye’de demiryolu ulaşımı",
+        "display": "2026 • 294 milyon yolcu",
+        "narration": "Türkiye’nin ulaşım gündeminde iki bin yirmi altı yılına ilişkin demiryolu verileri açıklandı. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, geçen yıl yüksek hızlı, ana hat, bölgesel trenler ve kent içi raylı sistemlerle yaklaşık iki yüz doksan dört milyon yolcunun taşındığını açıkladı. Bu rakam farklı demiryolu hizmetlerini toplu olarak kapsıyor.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Kent içi raylı ulaşım",
+        "display": "273 milyon yolcu",
+        "narration": "Kent içindeki demiryolu hatlarında yaklaşık iki yüz yetmiş üç milyon yolcu taşındığı belirtildi. Marmaray iki yüz yirmi üç milyon yolcuyla bu toplamda önemli bir yer tuttu. Başkentray yirmi yedi milyon, İstanbul Havalimanı bağlantılı metro hattı on sekiz milyon, Sirkeci Kazlıçeşme hattı ise dört virgül yedi milyon yolcuya hizmet verdi.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Demiryoluyla yük taşımacılığı",
+        "display": "26,2 milyon ton",
+        "narration": "Demiryollarında yolcu taşımacılığının yanı sıra yük taşımacılığı da önemli bir faaliyet. Açıklamaya göre geçen yıl yirmi altı virgül iki milyon ton yük taşındı. Bu miktarın bir önceki yıla göre dokuz yüz kırk bin ton arttığı bildirildi. Ulaşım verilerini değerlendirirken yolcu sayıları ile taşınan yük miktarlarının farklı ölçümler olduğunu ayırmak gerekiyor.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Dijital biletler",
+        "display": "YHT dijital satış oranı: %92",
+        "narration": "Yüksek hızlı trenlerde dijital kanallar üzerinden satılan biletlerin oranının yüzde doksan ikiye ulaştığı açıklandı. Ulaşım hizmetlerinde dijital araçların kullanılması, yolculuk planlamasının değişen yönlerinden biri. Bilet alırken sefer saati ve istasyon bilgisi gibi ayrıntıları kontrol etmek, yolculuğun daha rahat geçmesine yardımcı olabilir.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Demiryolunun geçmişi",
+        "display": "Tarih ve sinema köşesine geçiş",
+        "narration": "Günün ulaşım verileri bizi bu sabahın kültür köşesine taşıyor. Birazdan demiryolu taşımacılığını anlatmak için ellili yılların başında hazırlanmış çok farklı bir maket canlandırması izleyeceğiz. Görüntüler gerçek bir tren seferine değil, geçmişin sinema sanatına ait. Küçük bir model kasabada gündüzden geceye uzanan bir yolculuk göreceğiz.",
+        "photo": null
+      }
+    ]
+  },
+  {
+    "name": "Dallas maç sonu",
+    "desc": "2 Ocak gecesi yeni kesinleşen skor",
+    "rows": [
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Dallas 114–104 Houston",
+        "display": "MAÇ SONU • 2 Ocak",
+        "narration": "Gece oynanan Dallas Mavırıks ile Houston Rokıts maçının sonucu da kesinleşti. Dallas, deplasmanda yüz on dörde yüz dört galip geldi. İlk yarıyı altmış dörde kırk yedi üstün tamamladı. Houston üçüncü çeyrekte farkı azaltmaya çalıştıysa da Dallas, son bölümde üstünlüğünü koruyarak on sayı farkla kazandı.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Dallas’ın kenardan katkısı",
+        "display": "60 sayı • Houston 29",
+        "narration": "Bu karşılaşmada Dallas’ın kenardan gelen oyuncuları altmış sayı üretti. Houston’ın yedek oyuncularının sayı toplamı yirmi dokuz oldu. Bu istatistik, bir takımın yalnız ilk beş oyuncudan ibaret olmadığını gösteriyor. Kadronun farklı oyuncularının maça katkı yapabilmesi, tempoyu ve oyun düzenini sürdürmek açısından değerli.",
+        "photo": null
+      },
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "title": "Top kayıpları",
+        "display": "Dallas 11 • Houston 18",
+        "narration": "İki takımın saha içi isabet oranları yüzde kırk dokuz virgül dört ile eşitti. Dallas on bir top kaybı yaparken Houston on sekiz kez top kaybetti. Birbirine yakın şut isabeti olan iki takım arasında top kayıpları gibi ayrıntıların da önem taşıyabileceğini bu verilerden görüyoruz.",
+        "photo": null
+      },
+      {
+        "host": "Ozan Ege",
+        "sex": "m",
+        "title": "Boyalı alan sayıları",
+        "display": "Dallas 64 • Houston 50",
+        "narration": "Dallas boyalı bölgede altmış dört, Houston elli sayı üretti. Ribaund toplamı da Dallas lehine kırk dokuza kırk beş olarak gerçekleşti. Maçın sonucunu anlamak için bu farklı verilerin birlikte değerlendirilmesi gerekir. Gece boyunca tamamlanan karşılaşmaların skorlarını spor verilerinde güncelledik.",
+        "photo": null
+      }
+    ]
+  },
+  {
+    "name": "Özmacırlar Kahvesi | 10.00 duyurusu",
+    "desc": "Saat 10.00 maraton duyurusu",
+    "rows": [
+      {
+        "host": "Selin Kaya",
+        "sex": "f",
+        "narration": "Saat onda Özmacırlar Kahvesi'nin birinci bölümünden onuncu bölümüne kadar hafta sonu özel gösterimi ekrana geliyor. Bizden ayrılmayın. Sarı kırmızı mahallenin kahvehanesinde yepyeni sohbetler ve komik anlar sizi bekliyor."
+      }
+    ]
+  }
+]
