@@ -1,0 +1,12 @@
+{
+  "title":"Chamonix 1924 — Kış olimpiyatlarının doğuşu",
+  "source":"https://commons.wikimedia.org/wiki/File:The_Olympic_Games_Held_at_Chamonix_in_1924_(1925)_by_Jean_de_Rovera.webm",
+  "original":"Jean de Rovera (1898–1939), filmed 1924, published 1925; Rapid-Film camera crew.",
+  "rights":"Public Domain Mark 1.0 per Commons file; PD country of origin, life +70, and US pre-1932. Original 1924 footage excerpts only; modern restoration credits/intertitles omitted from footage, restoration acknowledged here (IOC).",
+  "source_file":"https://upload.wikimedia.org/wikipedia/commons/2/2d/The_Olympic_Games_Held_at_Chamonix_in_1924_%281925%29_by_Jean_de_Rovera.webm",
+  "source_sha256":"782c0533292471b431731908ecaeaff4314e1310e20a5057fe5681b0f9c6f980",
+  "original_audio":"No audio stream, verified ffprobe. No third-party music.",
+  "source_facts":["https://www.olympics.com/ioc/news/the-first-olympic-winter-games-of-them-all","https://www.olympics.com/ioc/news/chamonix-1924-a-legacy-carved-in-snow","https://stillmed.olympics.com/media/Documents/Olympic-Games/Factsheets/The-Olympic-Winter-Games.pdf","https://www.olympics.com/ioc/news/sporting-highlights-x7903"],
+  "edits":"Original dark intertitles removed via luma detection and visual QA, military patrol segment excluded, separate chapter narration in Turkish. New synthetic nonmusical wind ambience at low level; not original event audio.",
+  "voice":"Clarvia TTS Tiny male_2 synthetic Turkish, Apache 2.0: https://huggingface.co/wite-tech/clarvia-tts-tiny and https://huggingface.co/wite-tech/clarvia-phonemizer"
+}
