@@ -1,0 +1,46 @@
+name: Assemble verified 2 January basketball programmes
+on:
+  push:
+    branches: [tv-hourly]
+    paths:
+      - .github/workflows/assemble-basket-20270102.yml
+permissions:
+  contents: write
+concurrency:
+  group: assemble-basket-20270102
+  cancel-in-progress: false
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: tv-hourly
+          fetch-depth: 1
+          sparse-checkout: |
+            staging/basket-20270102
+      - name: Assemble both verified programmes
+        shell: bash
+        run: |
+          set -euo pipefail
+          for n in 1 2; do
+            (cd "staging/basket-20270102/part$n"; sha256sum -c chunks.sha256; cat chunk-*.bin > programme.mp4; sha256sum -c manifest.sha256; test "$(stat -c%s programme.mp4)" -lt 95000000)
+          done
+      - name: Commit media and remove temporary chunks
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "KayaliCast program assembler"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for n in 1 2; do
+            git add "staging/basket-20270102/part$n/programme.mp4"
+            git rm "staging/basket-20270102/part$n"/chunk-*.bin
+          done
+          git commit -m "Assemble verified two-part basketball file"
+          for i in 1 2 3; do
+            if git push origin HEAD:tv-hourly; then exit 0; fi
+            git fetch origin tv-hourly
+            git rebase origin/tv-hourly
+          done
+          exit 1

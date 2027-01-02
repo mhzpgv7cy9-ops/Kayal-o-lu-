@@ -1,0 +1,284 @@
+{
+  "generatedAt": "2027-01-02T00:03:46-05:00",
+  "id": "992bf7f8-b3ee-4321-ba88-0682f48bdc8b",
+  "reference": "0022600491",
+  "status": "complete",
+  "teams": [
+    {
+      "alias": "BOS",
+      "points": 121,
+      "scoring": [
+        {
+          "type": "quarter",
+          "number": 1,
+          "sequence": 1,
+          "points": 35
+        },
+        {
+          "type": "quarter",
+          "number": 2,
+          "sequence": 2,
+          "points": 39
+        },
+        {
+          "type": "quarter",
+          "number": 3,
+          "sequence": 3,
+          "points": 23
+        },
+        {
+          "type": "quarter",
+          "number": 4,
+          "sequence": 4,
+          "points": 24
+        }
+      ],
+      "record": {
+        "wins": 26,
+        "losses": 8
+      },
+      "stats": {
+        "field_goals_made": 41,
+        "field_goals_att": 86,
+        "field_goals_pct": 47.7,
+        "three_points_made": 16,
+        "three_points_att": 48,
+        "three_points_pct": 33.3,
+        "two_points_made": 25,
+        "two_points_att": 38,
+        "two_points_pct": 65.8,
+        "blocked_att": 3,
+        "free_throws_made": 21,
+        "free_throws_att": 24,
+        "free_throws_pct": 87.5,
+        "offensive_rebounds": 10,
+        "defensive_rebounds": 36,
+        "assists": 28,
+        "steals": 5,
+        "blocks": 5,
+        "assists_turnover_ratio": 1.87,
+        "personal_fouls": 22,
+        "ejections": 0,
+        "foulouts": 0,
+        "points": 119,
+        "fast_break_pts": 8,
+        "second_chance_pts": 12,
+        "team_turnovers": 3,
+        "points_off_turnovers": 12,
+        "team_rebounds": 11,
+        "flagrant_fouls": 0,
+        "player_tech_fouls": 1,
+        "team_tech_fouls": 0,
+        "coach_tech_fouls": 0,
+        "team_points": 0,
+        "total_points": 119,
+        "points_in_paint": 40,
+        "team_offensive_rebounds": 6,
+        "team_defensive_rebounds": 5,
+        "total_rebounds": 57,
+        "total_turnovers": 15,
+        "personal_rebounds": 46,
+        "player_turnovers": 12,
+        "field_goals_at_rim_made": 4,
+        "field_goals_at_rim_att": 6,
+        "field_goals_at_rim_pct": 66.7,
+        "field_goals_at_midrange_made": 5,
+        "field_goals_at_midrange_att": 6,
+        "field_goals_at_midrange_pct": 83.3,
+        "bench_points": 40,
+        "biggest_lead": 19,
+        "effective_fg_pct": 57,
+        "efficiency": 141,
+        "efficiency_game_score": 99.1,
+        "fouls_drawn": 24,
+        "offensive_fouls": 1,
+        "pls_min": 14,
+        "points_in_paint_att": 32,
+        "points_in_paint_made": 20,
+        "points_in_paint_pct": 62.5,
+        "total_fouls": 22,
+        "true_shooting_att": 96.56,
+        "true_shooting_pct": 61.6,
+        "coach_ejections": 0,
+        "defensive_rating": 102.4904214559387,
+        "offensive_rating": 120.27833001988071,
+        "points_against": 107,
+        "possessions": 99,
+        "opponent_possessions": 100,
+        "defensive_points_per_possession": 1.08,
+        "offensive_points_per_possession": 1.2,
+        "team_fouls": 0,
+        "second_chance_att": 12,
+        "second_chance_made": 5,
+        "second_chance_pct": 41.7,
+        "fast_break_att": 4,
+        "fast_break_made": 2,
+        "fast_break_pct": 50
+      },
+      "players": [
+        {
+          "name": "Jordan Walsh",
+          "points": 12,
+          "rebounds": 3,
+          "assists": 0
+        },
+        {
+          "name": "Luka Garza",
+          "points": 11,
+          "rebounds": 4,
+          "assists": 2
+        },
+        {
+          "name": "Derrick White",
+          "points": 28,
+          "rebounds": 9,
+          "assists": 7
+        },
+        {
+          "name": "Paul George",
+          "points": 33,
+          "rebounds": 8,
+          "assists": 4
+        }
+      ]
+    },
+    {
+      "alias": "UTA",
+      "points": 107,
+      "scoring": [
+        {
+          "type": "quarter",
+          "number": 1,
+          "sequence": 1,
+          "points": 28
+        },
+        {
+          "type": "quarter",
+          "number": 2,
+          "sequence": 2,
+          "points": 36
+        },
+        {
+          "type": "quarter",
+          "number": 3,
+          "sequence": 3,
+          "points": 24
+        },
+        {
+          "type": "quarter",
+          "number": 4,
+          "sequence": 4,
+          "points": 19
+        }
+      ],
+      "record": {
+        "wins": 9,
+        "losses": 26
+      },
+      "stats": {
+        "field_goals_made": 36,
+        "field_goals_att": 86,
+        "field_goals_pct": 41.9,
+        "three_points_made": 16,
+        "three_points_att": 45,
+        "three_points_pct": 35.6,
+        "two_points_made": 20,
+        "two_points_att": 41,
+        "two_points_pct": 48.8,
+        "blocked_att": 5,
+        "free_throws_made": 19,
+        "free_throws_att": 21,
+        "free_throws_pct": 90.5,
+        "offensive_rebounds": 8,
+        "defensive_rebounds": 30,
+        "assists": 30,
+        "steals": 9,
+        "blocks": 3,
+        "assists_turnover_ratio": 2.73,
+        "personal_fouls": 23,
+        "ejections": 0,
+        "foulouts": 0,
+        "points": 107,
+        "fast_break_pts": 5,
+        "second_chance_pts": 12,
+        "team_turnovers": 0,
+        "points_off_turnovers": 18,
+        "team_rebounds": 5,
+        "flagrant_fouls": 0,
+        "player_tech_fouls": 1,
+        "team_tech_fouls": 0,
+        "coach_tech_fouls": 0,
+        "team_points": 0,
+        "total_points": 107,
+        "points_in_paint": 30,
+        "team_offensive_rebounds": 3,
+        "team_defensive_rebounds": 2,
+        "total_rebounds": 43,
+        "total_turnovers": 11,
+        "personal_rebounds": 38,
+        "player_turnovers": 11,
+        "field_goals_at_rim_made": 6,
+        "field_goals_at_rim_att": 10,
+        "field_goals_at_rim_pct": 60,
+        "field_goals_at_midrange_made": 5,
+        "field_goals_at_midrange_att": 10,
+        "field_goals_at_midrange_pct": 50,
+        "bench_points": 49,
+        "biggest_lead": 3,
+        "effective_fg_pct": 51.2,
+        "efficiency": 118,
+        "efficiency_game_score": 86.9,
+        "fouls_drawn": 23,
+        "offensive_fouls": 4,
+        "pls_min": -14,
+        "points_in_paint_att": 31,
+        "points_in_paint_made": 15,
+        "points_in_paint_pct": 48.4,
+        "total_fouls": 23,
+        "true_shooting_att": 95.24,
+        "true_shooting_pct": 56.2,
+        "coach_ejections": 0,
+        "defensive_rating": 118.62745098039215,
+        "offensive_rating": 102.88461538461539,
+        "points_against": 121,
+        "possessions": 100,
+        "opponent_possessions": 99,
+        "defensive_points_per_possession": 1.21,
+        "offensive_points_per_possession": 1.07,
+        "team_fouls": 0,
+        "second_chance_att": 7,
+        "second_chance_made": 4,
+        "second_chance_pct": 57.1,
+        "fast_break_att": 3,
+        "fast_break_made": 2,
+        "fast_break_pct": 66.7
+      },
+      "players": [
+        {
+          "name": "Keyonte George",
+          "points": 14,
+          "rebounds": 3,
+          "assists": 5
+        },
+        {
+          "name": "Lauri Markkanen",
+          "points": 12,
+          "rebounds": 2,
+          "assists": 2
+        },
+        {
+          "name": "Svi Mykhailiuk",
+          "points": 14,
+          "rebounds": 4,
+          "assists": 4
+        },
+        {
+          "name": "Cam Thomas",
+          "points": 17,
+          "rebounds": 5,
+          "assists": 3
+        }
+      ]
+    }
+  ]
+}
