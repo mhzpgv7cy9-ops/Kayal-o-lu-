@@ -1,7 +1,31 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T01:07:10Z",
+  "checkedAt": "2027-01-02T01:53:00Z",
   "headlines": [
+    {
+      "category": "NBA • MAÇ SONU",
+      "title": "San Antonio 120–101 Washington | MAÇ SONU",
+      "body": "San Antonio Spurs deplasmanda Washington Wizards’ı 120–101 yendi. 2 Ocak 04.52 TSİ kontrolünde maç sonucu doğrulandı.",
+      "source": "NBA skor verisi • 2 Ocak 04.52 TSİ",
+      "url": "https://www.nba.com/games?date=2027-01-01",
+      "publishedAt": "2027-01-02T01:52:00Z"
+    },
+    {
+      "category": "NBA • 04.52 TSİ",
+      "title": "Detroit 65–54 Orlando | Devre arası",
+      "body": "04.52 TSİ kontrolünde ilk yarı Detroit’in 65–54 üstünlüğüyle tamamlandı. Ara skordur; maç sonucu değildir.",
+      "source": "NBA skor verisi • 2 Ocak 04.52 TSİ",
+      "url": "https://www.nba.com/games?date=2027-01-01",
+      "publishedAt": "2027-01-02T01:52:00Z"
+    },
+    {
+      "category": "NBA • 04.52 TSİ",
+      "title": "Toronto 60–47 LA Clippers | Devre arası",
+      "body": "04.52 TSİ kontrolünde Toronto ilk yarıyı 13 sayı farkla önde bitirdi. Ara skordur; maç sonucu değildir.",
+      "source": "NBA skor verisi • 2 Ocak 04.52 TSİ",
+      "url": "https://www.nba.com/games?date=2027-01-01",
+      "publishedAt": "2027-01-02T01:52:00Z"
+    },
     {
       "category": "MANİSA • BASKETBOL",
       "title": "Turgutlu Belediyespor bugün Beşiktaş deplasmanında",
@@ -35,14 +59,6 @@
       "publishedAt": "2027-01-01T23:07:47Z"
     },
     {
-      "category": "NBA • 04.06 TSİ",
-      "title": "Detroit 34–23 Orlando | 1. periyot sonu",
-      "body": "2 Ocak saat 04.06 kontrolünde Detroit ilk periyodu 11 sayı farkla önde tamamladı. Bu ara skordur, maç sonucu değildir.",
-      "source": "NBA skor verisi • 2 Ocak 04.06 TSİ",
-      "url": "https://www.nba.com/games?date=2027-01-01",
-      "publishedAt": "2027-01-02T01:06:56Z"
-    },
-    {
       "category": "TÜRKİYE • FUTBOL",
       "title": "Süper Kupa yarı finali öncesi ortak basın toplantıları",
       "body": "Galatasaray–Konyaspor toplantısı 3 Ocak 20.00’de Adana’da, Trabzonspor–Fenerbahçe toplantısı 4 Ocak 19.00’da İzmir’de yapılacak.",
@@ -65,14 +81,6 @@
       "source": "Premier League • 2 Ocak fikstür kontrolü",
       "url": "https://www.premierleague.com/en/matches/premier-league/2026-27",
       "publishedAt": "2027-01-02T00:06:20Z"
-    },
-    {
-      "source": "45 Haber • 1 Ocak 16.13 TSİ",
-      "url": "https://www.45haber.com/manisada-ocak-ayi-sanatla-dolu-gececek-iste-etkinlik-takvimi",
-      "publishedAt": "2027-01-01T13:13:00Z",
-      "category": "MANİSA • KÜLTÜR",
-      "title": "Şehir Tiyatrosu ocak ayı programı açıklandı",
-      "body": "Uğur Mumcu Sahnesi’nde 6 Ocak saat 19.00’da G.D.K., 9 Ocak saat 14.00’te Çizmeli Kedi; 17 Ocak saat 20.00’de fasıl konseri var."
     },
     {
       "category": "İNGİLTERE • FUTBOL",
@@ -185,14 +193,6 @@
       "source": "AS • 1 Ocak 21.33 TSİ",
       "url": "https://as.com/futbol/internacional/cristiano-doble-ko-f202701-n/",
       "publishedAt": "2027-01-01T18:33:17Z"
-    },
-    {
-      "source": "FIS • resmî sonuç 1 Ocak 19.17 TSİ",
-      "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/82261f25-fc4b-40de-9cf9-0064d863d774.pdf",
-      "publishedAt": "2027-01-01T16:17:00Z",
-      "category": "DÜNYA • KAYAK",
-      "title": "Gregor Deschwanden Garmisch’te kazandı",
-      "body": "Dört Tepe Turnuvası erkekler 2. ayağında İsviçreli sporcu 151,5 puanla birinci. Jan Hörl 148,8 ve Marius Lindvik 147,1 puanla podyumda."
     }
   ]
 }
