@@ -1,0 +1,218 @@
+[
+  {
+    "duration": 186.0,
+    "bytes": 12173499,
+    "sha256": "1b8bc76322f3489b53ee4521023fb641f45edfb7154e4018038bda6150798440",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.8 LUFS\n    Threshold: -30.7 LUFS\n\n  Loudness range:\n    LRA:        23.9 LU\n    Threshold: -40.7 LUFS\n    LRA low:   -40.0 LUFS\n    LRA high:  -16.1 LUFS\n\n  True peak:\n    Peak:       -4.7 dBFS\n[out#0/null @ 0x55cb21a63180] video:0KiB audio:34876KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:03:06.00 bitrate=N/A speed=99.4x    \n",
+    "frame": "5580"
+  },
+  {
+    "duration": 230.0,
+    "bytes": 15409040,
+    "sha256": "476774c585135ada9c2983245a5e4bf1e37231ec5317aa0eabc36ead9d533d29",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.7 LUFS\n    Threshold: -31.0 LUFS\n\n  Loudness range:\n    LRA:        23.7 LU\n    Threshold: -41.0 LUFS\n    LRA low:   -39.7 LUFS\n    LRA high:  -16.0 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x5640e228c3c0] video:0KiB audio:43128KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:03:50.01 bitrate=N/A speed= 178x    \n",
+    "frame": "6900"
+  },
+  {
+    "duration": 115.0,
+    "bytes": 7795987,
+    "sha256": "c2f60fd92e514466e2c409f380b319049753c3417a1a7e9aa5ccd7c78a309f38",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.8 LUFS\n    Threshold: -30.8 LUFS\n\n  Loudness range:\n    LRA:        23.7 LU\n    Threshold: -40.9 LUFS\n    LRA low:   -39.7 LUFS\n    LRA high:  -16.0 LUFS\n\n  True peak:\n    Peak:       -4.0 dBFS\n[out#0/null @ 0x55b80d31aa00] video:0KiB audio:21564KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:55.00 bitrate=N/A speed= 117x    \n",
+    "frame": "3450"
+  },
+  {
+    "duration": 138.5,
+    "bytes": 9397505,
+    "sha256": "7ade5873066c7c01a743551bcf6733f73c276a06d46e46126e76b378ace62ada",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.7 LUFS\n    Threshold: -30.5 LUFS\n\n  Loudness range:\n    LRA:        23.4 LU\n    Threshold: -40.6 LUFS\n    LRA low:   -39.4 LUFS\n    LRA high:  -16.0 LUFS\n\n  True peak:\n    Peak:       -4.8 dBFS\n[out#0/null @ 0x55f6eb968400] video:0KiB audio:25972KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:02:18.51 bitrate=N/A speed= 206x    \n",
+    "frame": "4155"
+  },
+  {
+    "duration": 30.0,
+    "bytes": 2084691,
+    "sha256": "10df2dcb1dc68b17682de05742671a4826f96297b6d3bd1d77272981609302ba",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -17.2 LUFS\n    Threshold: -29.4 LUFS\n\n  Loudness range:\n    LRA:         4.0 LU\n    Threshold: -39.5 LUFS\n    LRA low:   -20.5 LUFS\n    LRA high:  -16.5 LUFS\n\n  True peak:\n    Peak:       -4.3 dBFS\n[out#0/null @ 0x55acd52b9940] video:0KiB audio:5628KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:30.01 bitrate=N/A speed=78.3x    \n",
+    "frame": "900"
+  },
+  {
+    "duration": 71.0,
+    "bytes": 4679760,
+    "sha256": "f3c08802f909a4abae3a9eabd8b2bc78d42d7e57b1140a099f061b88c7e1fd7f",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.8 LUFS\n    Threshold: -30.0 LUFS\n\n  Loudness range:\n    LRA:        23.8 LU\n    Threshold: -40.0 LUFS\n    LRA low:   -39.8 LUFS\n    LRA high:  -15.9 LUFS\n\n  True peak:\n    Peak:       -4.4 dBFS\n[out#0/null @ 0x55a2bc0c0100] video:0KiB audio:13316KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:11.01 bitrate=N/A speed= 204x    \n",
+    "frame": "2130"
+  },
+  {
+    "duration": 155.0,
+    "bytes": 10196813,
+    "sha256": "4df3a848b54b3d43dbaf5aec79b5725df121614c436685244c50082247326da1",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.6 LUFS\n    Threshold: -30.7 LUFS\n\n  Loudness range:\n    LRA:        24.0 LU\n    Threshold: -40.7 LUFS\n    LRA low:   -40.1 LUFS\n    LRA high:  -16.0 LUFS\n\n  True peak:\n    Peak:       -4.8 dBFS\n[out#0/null @ 0x560fe583ad40] video:0KiB audio:29064KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:02:35.00 bitrate=N/A speed=62.3x    \n",
+    "frame": "4650"
+  },
+  {
+    "duration": 149.0,
+    "bytes": 8667316,
+    "sha256": "eaa4f6645da96f078da13acc760f6584c284cb5df7372148ffdc85b867921e54",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.7 LUFS\n    Threshold: -31.1 LUFS\n\n  Loudness range:\n    LRA:        24.3 LU\n    Threshold: -41.1 LUFS\n    LRA low:   -40.2 LUFS\n    LRA high:  -16.0 LUFS\n\n  True peak:\n    Peak:       -4.6 dBFS\n[out#0/null @ 0x55a4e3627e80] video:0KiB audio:27940KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:02:29.01 bitrate=N/A speed=54.6x    \n",
+    "frame": "4470"
+  },
+  {
+    "duration": 180.0,
+    "bytes": 10399027,
+    "sha256": "65030d0ee02674ec0bdc83043aee782e5beff1beb8a3373a10656a1a60af081a",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.9 LUFS\n    Threshold: -31.1 LUFS\n\n  Loudness range:\n    LRA:        23.2 LU\n    Threshold: -41.1 LUFS\n    LRA low:   -39.2 LUFS\n    LRA high:  -16.0 LUFS\n\n  True peak:\n    Peak:       -4.6 dBFS\n[out#0/null @ 0x55c9c4678a40] video:0KiB audio:33752KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:03:00.01 bitrate=N/A speed=44.9x    \n",
+    "frame": "5400"
+  },
+  {
+    "duration": 92.0,
+    "bytes": 6258541,
+    "sha256": "a1501513883b294bed66da606f1a574550be1b4b5e06cce01f1ce8fbf6c1e3a8",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.8 LUFS\n    Threshold: -30.6 LUFS\n\n  Loudness range:\n    LRA:        23.8 LU\n    Threshold: -40.6 LUFS\n    LRA low:   -39.9 LUFS\n    LRA high:  -16.0 LUFS\n\n  True peak:\n    Peak:       -4.8 dBFS\n[out#0/null @ 0x558e0c68dc00] video:0KiB audio:17252KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:32.01 bitrate=N/A speed= 108x    \n",
+    "frame": "2760"
+  },
+  {
+    "duration": 135.0,
+    "bytes": 9225526,
+    "sha256": "5d6eda96f9d42eebbf11b87c2abea08bc6ed0f743137a3be888404195bf44cfc",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.7 LUFS\n    Threshold: -30.9 LUFS\n\n  Loudness range:\n    LRA:        23.0 LU\n    Threshold: -41.0 LUFS\n    LRA low:   -39.0 LUFS\n    LRA high:  -16.0 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x55906873a080] video:0KiB audio:25316KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:02:15.01 bitrate=N/A speed=42.8x    \n",
+    "frame": "4050"
+  },
+  {
+    "duration": 120.0,
+    "bytes": 8222748,
+    "sha256": "acc48046d42b5b0e1912595a26a446e38b763e01ca9c99577cb0832554462326",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.7 LUFS\n    Threshold: -30.8 LUFS\n\n  Loudness range:\n    LRA:        22.8 LU\n    Threshold: -40.8 LUFS\n    LRA low:   -38.7 LUFS\n    LRA high:  -16.0 LUFS\n\n  True peak:\n    Peak:       -4.4 dBFS\n[out#0/null @ 0x55ff894322c0] video:0KiB audio:22500KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:02:00.00 bitrate=N/A speed=38.1x    \n",
+    "frame": "3600"
+  },
+  {
+    "duration": 102.0,
+    "bytes": 6711036,
+    "sha256": "9012af7663078efbfe793dcc3a7fe6f5b56af5351a9a808b5eda9a0e891901fe",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.8 LUFS\n    Threshold: -30.8 LUFS\n\n  Loudness range:\n    LRA:        24.1 LU\n    Threshold: -40.9 LUFS\n    LRA low:   -40.1 LUFS\n    LRA high:  -16.0 LUFS\n\n  True peak:\n    Peak:       -4.6 dBFS\n[out#0/null @ 0x5582557f6c00] video:0KiB audio:19128KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:42.01 bitrate=N/A speed=38.6x    \n",
+    "frame": "3060"
+  },
+  {
+    "duration": 205.0,
+    "bytes": 13847899,
+    "sha256": "77a5832ea854676948bbf613d39c1100d369507e43c2c542c0a3c77a6b16ebc6",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.6 LUFS\n    Threshold: -30.7 LUFS\n\n  Loudness range:\n    LRA:        23.3 LU\n    Threshold: -40.7 LUFS\n    LRA low:   -39.3 LUFS\n    LRA high:  -16.0 LUFS\n\n  True peak:\n    Peak:       -4.7 dBFS\n[out#0/null @ 0x55ac176d2180] video:0KiB audio:38440KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:03:25.01 bitrate=N/A speed=29.6x    \n",
+    "frame": "6150"
+  },
+  {
+    "duration": 214.0,
+    "bytes": 13807050,
+    "sha256": "814b0dcecc77d3bbc23e6d009a935a7b467fd3289549726c3c3337a498718ffd",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.7 LUFS\n    Threshold: -31.3 LUFS\n\n  Loudness range:\n    LRA:        23.2 LU\n    Threshold: -41.3 LUFS\n    LRA low:   -39.1 LUFS\n    LRA high:  -16.0 LUFS\n\n  True peak:\n    Peak:       -4.6 dBFS\n[out#0/null @ 0x55789416b740] video:0KiB audio:40128KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:03:34.01 bitrate=N/A speed= 107x    \n",
+    "frame": "6420"
+  },
+  {
+    "duration": 207.0,
+    "bytes": 13889128,
+    "sha256": "2a26738d2f683f8201b9b68db7d4746583b1fa8c1dbb215ad9f99e1c87212f6b",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.6 LUFS\n    Threshold: -31.3 LUFS\n\n  Loudness range:\n    LRA:        22.9 LU\n    Threshold: -41.4 LUFS\n    LRA low:   -39.0 LUFS\n    LRA high:  -16.1 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x562db4e4c180] video:0KiB audio:38816KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:03:27.01 bitrate=N/A speed=47.1x    \n",
+    "frame": "6210"
+  },
+  {
+    "duration": 115.0,
+    "bytes": 7798055,
+    "sha256": "4113d50512229def704a6872e24a2eda0cd8c9dfb5784f071045c1f4ede510e4",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.7 LUFS\n    Threshold: -30.5 LUFS\n\n  Loudness range:\n    LRA:        24.4 LU\n    Threshold: -40.5 LUFS\n    LRA low:   -40.3 LUFS\n    LRA high:  -15.9 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x56363b664c00] video:0KiB audio:21564KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:55.00 bitrate=N/A speed=53.5x    \n",
+    "frame": "3450"
+  },
+  {
+    "duration": 165.0,
+    "bytes": 11214987,
+    "sha256": "6e276e6073017d3f3035c64080ca637f35d8e4895a30796aecbe88c3efdf4aa1",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.6 LUFS\n    Threshold: -31.0 LUFS\n\n  Loudness range:\n    LRA:        22.4 LU\n    Threshold: -41.1 LUFS\n    LRA low:   -38.3 LUFS\n    LRA high:  -16.0 LUFS\n\n  True peak:\n    Peak:       -4.9 dBFS\n[out#0/null @ 0x55a8b9daa180] video:0KiB audio:30940KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:02:45.01 bitrate=N/A speed=56.9x    \n",
+    "frame": "4950"
+  },
+  {
+    "duration": 133.0,
+    "bytes": 5969424,
+    "sha256": "eede168d71836bbd278409f6575043d41db05524ee85c15cd72319495d9c2272",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.6 LUFS\n    Threshold: -30.4 LUFS\n\n  Loudness range:\n    LRA:        23.2 LU\n    Threshold: -40.4 LUFS\n    LRA low:   -39.2 LUFS\n    LRA high:  -16.0 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x559bfb317a00] video:0KiB audio:24940KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:02:13.01 bitrate=N/A speed=67.1x    \n",
+    "frame": "3990"
+  },
+  {
+    "duration": 114.5,
+    "bytes": 6515669,
+    "sha256": "78b5f6377d14cb3b9e7e69f85b403ece78567e6d181a086763ddd42b6fffd965",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.8 LUFS\n    Threshold: -30.7 LUFS\n\n  Loudness range:\n    LRA:        23.3 LU\n    Threshold: -40.7 LUFS\n    LRA low:   -39.2 LUFS\n    LRA high:  -16.0 LUFS\n\n  True peak:\n    Peak:       -4.4 dBFS\n[out#0/null @ 0x55edb195ca00] video:0KiB audio:21472KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:54.51 bitrate=N/A speed=  69x    \n",
+    "frame": "3435"
+  },
+  {
+    "duration": 182.0,
+    "bytes": 8989637,
+    "sha256": "3bd9d4aff54afff08c599b901286fb06b2d3bcf28f66cbd5a470e9510aa62ba2",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.6 LUFS\n    Threshold: -31.2 LUFS\n\n  Loudness range:\n    LRA:        23.3 LU\n    Threshold: -41.2 LUFS\n    LRA low:   -39.2 LUFS\n    LRA high:  -15.9 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x5645f7b62900] video:0KiB audio:34128KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:03:02.01 bitrate=N/A speed=  75x    \n",
+    "frame": "5460"
+  },
+  {
+    "duration": 190.0,
+    "bytes": 10123004,
+    "sha256": "f1c527107b01c278fe2214070c7d6e16aca8a0211519f6ae2925ae5c5f47ee3c",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.7 LUFS\n    Threshold: -31.6 LUFS\n\n  Loudness range:\n    LRA:        23.2 LU\n    Threshold: -41.6 LUFS\n    LRA low:   -39.2 LUFS\n    LRA high:  -16.0 LUFS\n\n  True peak:\n    Peak:       -4.6 dBFS\n[out#0/null @ 0x5570d61bd180] video:0KiB audio:35628KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:03:10.01 bitrate=N/A speed=45.3x    \n",
+    "frame": "5700"
+  },
+  {
+    "duration": 184.0,
+    "bytes": 10533159,
+    "sha256": "a27cdca3bfc0d2e90ca2a3279d6373c9808aa68b2d98b39c2c6b1879c2afe196",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.7 LUFS\n    Threshold: -31.5 LUFS\n\n  Loudness range:\n    LRA:        23.2 LU\n    Threshold: -41.5 LUFS\n    LRA low:   -39.2 LUFS\n    LRA high:  -16.0 LUFS\n\n  True peak:\n    Peak:       -4.7 dBFS\n[out#0/null @ 0x55d5e0fdde00] video:0KiB audio:34500KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:03:04.00 bitrate=N/A speed=70.7x    \n",
+    "frame": "5520"
+  },
+  {
+    "duration": 182.0,
+    "bytes": 11308218,
+    "sha256": "858e3d34829a50a62ca2d60178ea321d04b20972b2aade5bddb5bc1492a854bf",
+    "v": "h264",
+    "a": "aac",
+    "loudness": "\n\n  Integrated loudness:\n    I:         -16.7 LUFS\n    Threshold: -31.4 LUFS\n\n  Loudness range:\n    LRA:        24.8 LU\n    Threshold: -41.4 LUFS\n    LRA low:   -40.8 LUFS\n    LRA high:  -16.0 LUFS\n\n  True peak:\n    Peak:       -4.8 dBFS\n[out#0/null @ 0x55d4d4684600] video:0KiB audio:34128KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:03:02.01 bitrate=N/A speed= 167x    \n",
+    "frame": "5460"
+  }
+]
